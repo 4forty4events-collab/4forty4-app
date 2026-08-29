@@ -11,20 +11,20 @@ const DURATION = 5000; // ms a story stays up before auto-advancing
 // Full-screen story viewer over the tray: segmented progress (one per story), auto-advance,
 // tap left/right to step, hold to pause. The parent owns which story is open by index and
 // closes when we run off either end. Photos only — no video, no ephemeral expiry yet.
-export function StoryViewer({ stories, index, onClose, likedIds, onToggleLike, onReply }) {
+export function StoryViewer({ stories, index, onClose, likedIds, onToggleLike, onReply, onManagePerson }) {
   const open = index != null && index >= 0 && index < (stories?.length ?? 0);
   return (
     <Modal visible={open} transparent animationType="fade" onRequestClose={onClose} statusBarTranslucent>
       {open ? (
         <StoryStage stories={stories} startIndex={index} onClose={onClose}
-          likedIds={likedIds} onToggleLike={onToggleLike} onReply={onReply} />
+          likedIds={likedIds} onToggleLike={onToggleLike} onReply={onReply} onManagePerson={onManagePerson} />
       ) : null}
     </Modal>
   );
 }
 
 // Split out so all playback state resets naturally each time the viewer opens.
-function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onReply }) {
+function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onReply, onManagePerson }) {
   const reduced = useReducedMotion();
   const insets = useSafeAreaInsets();
   const [i, setI] = useState(startIndex);
@@ -134,6 +134,20 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
           <AppText variant="bodySemi" color="#fff">{story.name || 'Traveler'}</AppText>
           <View style={styles.grow} />
           <AppText variant="caption" color="rgba(255,255,255,0.75)">now</AppText>
+          {/* Reporting a story has to be reachable from INSIDE the viewer: it is a
+              full-screen takeover, and a 24h story can be gone before you back out to
+              find the control anywhere else. Closes the viewer first so the sheet is
+              not stacked under a modal that advances on a timer. */}
+          {onManagePerson && story.authorId ? (
+            <Pressable
+              onPress={() => { const a = { id: story.authorId, name: story.name }; closeRef.current?.(); onManagePerson(a); }}
+              hitSlop={12}
+              accessibilityRole="button"
+              accessibilityLabel="Mute, block or report this person"
+            >
+              <Icon name="more" size={20} color="#fff" />
+            </Pressable>
+          ) : null}
           <Pressable onPress={() => closeRef.current?.()} hitSlop={12} accessibilityLabel="Close stories">
             <Icon name="close" size={22} color="#fff" />
           </Pressable>

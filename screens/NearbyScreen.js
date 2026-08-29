@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { View, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -9,6 +9,8 @@ import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 import { useCategoryFacets } from '../lib/discovery/hooks/useCategoryFacets';
 import { DiscoveryList } from '../components/discovery/DiscoveryList';
 import { ExploreMap } from '../components/discovery/ExploreMap';
+import { useMapExperiences } from '../lib/discovery/hooks/useMapExperiences';
+import { regionToBounds } from '../lib/discovery/repositories/mapRepository';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
@@ -51,7 +53,51 @@ export default function NearbyScreen({ navigation, route }) {
   );
   const { items: mapItems } = useDiscovery(mapQuery, { enabled: !!coords && view === 'map' });
 
+  // ---- Experiences layer ---------------------------------------------------
+  // The viewport, debounced. The map reports its region on every settle; asking the
+  // server on each one would be a request per pan. 400 ms is long enough to coalesce a
+  // flick into one query and short enough that the markers feel attached to the map.
+  const [bounds, setBounds] = useState(null);
+  const boundsTimer = useRef(null);
+  const onViewportChange = useCallback((region) => {
+    const b = regionToBounds(region);
+    if (!b) return;
+    if (boundsTimer.current) clearTimeout(boundsTimer.current);
+    boundsTimer.current = setTimeout(() => setBounds(b), 400);
+  }, []);
+  useEffect(() => () => { if (boundsTimer.current) clearTimeout(boundsTimer.current); }, []);
+
+  // Seed from the initial region so markers are present on first paint, before the map
+  // has reported a viewport of its own.
+  useEffect(() => {
+    if (!coords || bounds) return;
+    const d = Math.max((radiusM / 111000) * 2.4, 0.02) / 2;
+    setBounds({
+      minLat: coords.lat - d, maxLat: coords.lat + d,
+      minLng: coords.lng - d, maxLng: coords.lng + d,
+    });
+  }, [coords, radiusM, bounds]);
+
+  const { data: experiences = [] } = useMapExperiences(bounds, {
+    market,
+    category,   // the same chip that filters the venue layer
+    enabled: !!coords && view === 'map',
+  });
+
   const onPressItem = (item) => navigation.navigate('ListingDetail', { item });
+
+  // Marker taps route to the thing the marker represents. An outing opens its workspace
+  // (a public outing a visitor is not on still opens read-only); a busy venue opens the
+  // listing. Back returns to the map with its viewport and selection intact, because
+  // both live in this screen's state rather than in the route.
+  const onOpenExperience = useCallback((e) => {
+    if (!e) return;
+    if (e.kind === 'live_spot') {
+      if (e.placeId) navigation.navigate('ListingDetail', { id: e.placeId, kind: 'venue' });
+      return;
+    }
+    navigation.navigate('TripWorkspace', { tripId: e.id, title: e.title });
+  }, [navigation]);
 
   // Doubles as the Map tab root (no back, titled "Map") and a pushed screen (back, "Nearby").
   const canBack = navigation.canGoBack();
@@ -131,7 +177,15 @@ export default function NearbyScreen({ navigation, route }) {
       </View>
 
       {view === 'map' ? (
-        <ExploreMap items={mapItems} center={coords} radiusM={radiusM} onOpenItem={onPressItem} />
+        <ExploreMap
+          items={mapItems}
+          experiences={experiences}
+          center={coords}
+          radiusM={radiusM}
+          onOpenItem={onPressItem}
+          onOpenExperience={onOpenExperience}
+          onViewportChange={onViewportChange}
+        />
       ) : (
         <DiscoveryList
           query={query}

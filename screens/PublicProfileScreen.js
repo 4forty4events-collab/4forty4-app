@@ -1,10 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { usePublicProfile, useFollowStats, useToggleFollow, usePassport } from '../lib/social/hooks';
 import { usePublicCollections } from '../lib/collections/hooks';
 import { TrustBadge } from '../components/safety/TrustBadge';
+import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
+import { useRelationship } from '../lib/safety/hooks';
+import { useLocale } from '../providers/LocaleProvider';
+import { useMarket } from '../providers/MarketProvider';
 import { FollowButton } from '../components/social/FollowButton';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
 import { AppText, colors, space, radius } from '../lib/theme';
@@ -31,9 +35,18 @@ function CountStat({ n, label, onPress }) {
 // On your own profile the passport is followed by the progression ladder.
 export default function PublicProfileScreen({ route, navigation }) {
   const { session } = useSession();
+  const { t } = useLocale();
+  const { market } = useMarket();
   const viewerId = session?.user?.id ?? null;
   const userId = route.params?.userId;
   const isSelf = viewerId && viewerId === userId;
+  const [safetyOpen, setSafetyOpen] = useState(false);
+
+  // The viewer's own relationship to this person. Note this never reveals the reverse
+  // direction: if THEY blocked the viewer, their content is simply absent (RLS), and
+  // nothing on this screen says so. Announcing it is what turns a block into a taunt.
+  const { data: rel } = useRelationship(!isSelf ? userId : null);
+  const isBlocked = !!rel?.blocked;
 
   const { data: profile, isLoading } = usePublicProfile(userId);
   const { data: stats } = useFollowStats(userId);
@@ -57,11 +70,30 @@ export default function PublicProfileScreen({ route, navigation }) {
           <Icon name="chevronLeft" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">Profile</AppText>
-        <View style={{ width: 22 }} />
+        {isSelf || !viewerId ? (
+          <View style={{ width: 22 }} />
+        ) : (
+          <TouchableOpacity
+            onPress={() => setSafetyOpen(true)}
+            hitSlop={10}
+            accessibilityRole="button"
+            accessibilityLabel={t('safety.manageSomeone')}
+          >
+            <Icon name="more" size={22} color={colors.textHi} />
+          </TouchableOpacity>
+        )}
       </View>
 
       {isLoading ? (
         <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+      ) : isBlocked ? (
+        <View style={styles.center}>
+          <AppText variant="heading" style={styles.blockedTitle}>{t('safety.blockedEmpty')}</AppText>
+          <AppText variant="body" color={colors.textLo} style={styles.blockedBody}>{t('safety.blockedEmptyBody')}</AppText>
+          <TouchableOpacity onPress={() => setSafetyOpen(true)} style={styles.blockedAction}>
+            <AppText variant="bodySemi" color={colors.accent}>{t('safety.unblock')}</AppText>
+          </TouchableOpacity>
+        </View>
       ) : (
         <ScrollView contentContainerStyle={styles.content}>
           <View style={styles.headRow}>
@@ -107,6 +139,14 @@ export default function PublicProfileScreen({ route, navigation }) {
           )}
         </ScrollView>
       )}
+
+      <PersonSafetySheet
+        visible={safetyOpen}
+        onClose={() => setSafetyOpen(false)}
+        userId={userId}
+        name={profile?.full_name}
+        market={market}
+      />
     </SafeAreaView>
   );
 }
@@ -129,4 +169,7 @@ const styles = StyleSheet.create({
   empty: { paddingVertical: space.sm },
   colRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
   colEmoji: { width: 40, textAlign: 'center' },
+  blockedTitle: { textAlign: 'center', marginBottom: space.sm },
+  blockedBody: { textAlign: 'center', paddingHorizontal: space.xl },
+  blockedAction: { marginTop: space.lg, paddingVertical: space.sm, paddingHorizontal: space.base },
 });

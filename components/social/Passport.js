@@ -47,6 +47,25 @@ export function Passport({ passport, name, loading }) {
     streakWeeks = 0, blueprints = 0, clones = 0, helpful = 0, answers = 0, outings = 0,
   } = passport;
 
+  // A closed profile. Rendered as a deliberate, stated state rather than as an empty
+  // passport: a grid of zeroes would read "this person has done nothing", which is a
+  // different and untrue claim. It also says nothing about the viewer — a private
+  // profile looks identical to everyone who is not its owner.
+  if (passport.isPrivate) {
+    return (
+      <View style={styles.card}>
+        <LinearGradient colors={PASSPORT_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
+        <View style={styles.head}>
+          <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>PASSPORT</AppText>
+        </View>
+        {name ? <AppText variant="title" color={colors.textHi} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
+        <AppText variant="body" color={colors.textLo} style={styles.newText}>
+          This explorer keeps their passport private.
+        </AppText>
+      </View>
+    );
+  }
+
   // A brand-new explorer still gets a passport — it just says so, honestly, instead of
   // rendering a grid of zeroes.
   const isNew = experiences === 0 && outings === 0 && blueprints === 0;

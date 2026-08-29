@@ -36,6 +36,12 @@ export default function ComposeMomentScreen({ navigation, route }) {
 
   const [place, setPlace] = useState(route?.params?.place ?? null); // { kind, id, name } | null
   const [type, setType] = useState(route?.params?.experienceType ?? 'memory');
+  // The outing this post came out of, when the composer was opened from one.
+  // `posts.trip_id` and create_experience_post's p_trip have existed since Stage 5A;
+  // until now nothing passed them, so the column was never populated. Arriving here from
+  // the end-of-outing summary is that missing entry point.
+  const tripId = route?.params?.tripId ?? null;
+  const tripTitle = route?.params?.tripTitle ?? null;
   const [photoUrls, setPhotoUrls] = useState([]);
   const [body, setBody] = useState('');
   const [uploading, setUploading] = useState(false);
@@ -94,7 +100,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
     }
 
     create.mutate(
-      { body, photoUrls, place, market, experienceType: type, coords: where },
+      { body, photoUrls, place, market, experienceType: type, coords: where, tripId },
       {
         onSuccess: (res) => {
           // Say plainly when the claim was downgraded — never silently.
@@ -185,6 +191,18 @@ export default function ComposeMomentScreen({ navigation, route }) {
             maxLength={1000}
           />
 
+          {/* The outing this came from, when there is one. Shown rather than merely
+              stored: the post carries the association, so the composer should say so
+              before it is published, not surprise anyone afterwards. */}
+          {tripTitle ? (
+            <View style={styles.tripRow}>
+              <Icon name="spark" size={14} color={colors.accent} />
+              <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.tripText}>
+                From your outing · {tripTitle}
+              </AppText>
+            </View>
+          ) : null}
+
           {/* The place. Required for the present-tense types, optional otherwise. */}
           <Pressable style={styles.placeRow} onPress={() => setPickerOpen(true)}>
             <Icon name="pin" size={15} color={place ? colors.accent2 : colors.textMute} />
@@ -253,6 +271,8 @@ const styles = StyleSheet.create({
   hint: { marginTop: space.sm },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, minHeight: 120, textAlignVertical: 'top', marginTop: space.lg },
   placeRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingVertical: 12, paddingHorizontal: 12 },
+  tripRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: space.sm },
+  tripText: { flex: 1 },
   placeText: { flex: 1 },
   verifyBox: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, marginTop: space.md, borderWidth: 1, borderRadius: radius.md, padding: 12 },
   verifyGlyph: { fontSize: 13, lineHeight: 18 },

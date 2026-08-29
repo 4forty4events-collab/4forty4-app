@@ -7,6 +7,9 @@ import { useSession } from '../providers/SessionProvider';
 import { useThread, useSendMessage, useMarkThreadRead } from '../lib/social/hooks';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
+import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
+import { useMarket } from '../providers/MarketProvider';
 
 // Lightweight 1:1 DM thread. Reached from "Ask about this" on an experience, a story
 // reply, or a message notification (route 'DmThread', params { otherUserId, otherName,
@@ -30,8 +33,20 @@ export default function DmThreadScreen({ navigation, route }) {
   // where it should — about the place, not "hey".
   const [draft, setDraft] = useState(() => (origin?.placeName ? `How was ${origin.placeName}?` : ''));
   const [locked, setLocked] = useState(null);
+  const [safetyOpen, setSafetyOpen] = useState(false);
+
+  // The permission ladder, answered by the server. This decides which affordance to draw;
+  // it is not what enforces anything - every path below is refused server-side too if it
+  // should not have been offered.
+  //
+  // Only consulted when the thread is EMPTY. An existing conversation is 'allowed' by
+  // definition, and asking again on every open would be a request per thread view.
+  const { data: perm } = useMessagePermission(otherUserId, !isLoading && messages.length === 0);
+  const sendRequest = useSendMessageRequest();
+  const mode = messages.length > 0 ? 'allowed' : (perm?.state ?? 'allowed');
   const listRef = useRef(null);
   const insets = useSafeAreaInsets();
+  const { market } = useMarket();
 
   // Mark the incoming side read whenever the screen is focused (and after new arrivals).
   useFocusEffect(useCallback(() => {
@@ -43,7 +58,29 @@ export default function DmThreadScreen({ navigation, route }) {
     if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
   }, [messages.length]);
 
+  const submitRequest = () => {
+    const body = draft.trim();
+    if (!body || !otherUserId) return;
+    setDraft('');
+    setLocked(null);
+    sendRequest.mutate({ userId: otherUserId, body }, {
+      onSuccess: () => setLocked(
+        'Request sent. They will see it in their message requests - you can send one message until they accept.',
+      ),
+      onError: (e) => {
+        setDraft(body);
+        const msg = String(e?.message ?? '');
+        setLocked(
+          e?.code === '42901' || msg.includes('too many requests')
+            ? 'You have sent a lot of requests today. Try again tomorrow.'
+            : msg || 'Could not send that request.',
+        );
+      },
+    });
+  };
+
   const submit = () => {
+    if (mode === 'request') { submitRequest(); return; }
     const body = draft.trim();
     if (!body || !meId || !otherUserId) return;
     setDraft('');
@@ -54,9 +91,19 @@ export default function DmThreadScreen({ navigation, route }) {
     send.mutate({ body, postId }, {
       onError: (e) => {
         setDraft(body);
-        // 42501 is enforce_explorer_chat refusing a cold open. Say what unlocks it.
+        // Three different server refusals now share this path, and they mean very
+        // different things to the person typing. Check the specific ones first —
+        // both the block guard and the explorer gate raise 42501, so the code alone
+        // cannot tell them apart.
         const msg = String(e?.message ?? '');
-        if (e?.code === '42501' || msg.includes('Explorer Chat is locked')) {
+        if (msg.includes('This conversation is unavailable')) {
+          // A block, in whichever direction. Deliberately not phrased as "you were
+          // blocked": the person on the other side may be the one who blocked, and
+          // confirming that is exactly what a determined harasser is fishing for.
+          setLocked('This conversation is unavailable.');
+        } else if (e?.code === '42901' || msg.includes('too many new people')) {
+          setLocked('You are messaging a lot of new people right now. Try again in a little while.');
+        } else if (e?.code === '42501' || msg.includes('Explorer Chat is locked')) {
           setLocked('Explorer Chat is locked. Share a verified experience or finish an outing, then you can start conversations from anywhere.');
         }
       },
@@ -82,7 +129,12 @@ export default function DmThreadScreen({ navigation, route }) {
         <View style={styles.header}>
           <Pressable onPress={() => navigation.goBack()} hitSlop={12}><AppText variant="label" color={colors.textHi}>‹ Back</AppText></Pressable>
           <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
-          <View style={{ width: 40 }} />
+          {otherUserId && otherUserId !== meId ? (
+            <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
+              accessibilityRole="button" accessibilityLabel="Mute, block or report this person">
+              <Icon name="more" size={20} color={colors.textLo} />
+            </Pressable>
+          ) : <View style={{ width: 40 }} />}
         </View>
 
         {/* Where this conversation came from — kept visible so it never reads as a cold DM. */}
@@ -121,12 +173,52 @@ export default function DmThreadScreen({ navigation, route }) {
           />
         )}
 
+        <PersonSafetySheet
+          visible={safetyOpen}
+          onClose={() => setSafetyOpen(false)}
+          userId={otherUserId}
+          name={otherName}
+          market={market}
+          /* Blocking from inside a thread has to leave the thread: the RLS policy hides
+             every message in it the moment the block lands, so staying here would show
+             an empty screen with a composer that cannot send. */
+          onBlocked={() => navigation.goBack()}
+        />
+
+        {mode === 'request' ? (
+          <View style={styles.requestBar}>
+            <AppText variant="caption" color={colors.textLo} style={styles.requestText}>
+              You can send one message request. It waits in their requests until they
+              accept - it does not reach their inbox.
+            </AppText>
+            {/* Only rendered when the server actually returned a shared fact. */}
+            {perm?.context ? (
+              <AppText variant="caption" color={colors.accent2} style={styles.requestText}>
+                {perm.context}
+              </AppText>
+            ) : null}
+          </View>
+        ) : null}
+
+        {mode === 'refused' ? (
+          <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
+            <AppText variant="label" color={colors.textLo} style={styles.refusedText}>
+              {perm?.reason === 'not_accepting'
+                ? 'This explorer is not accepting message requests.'
+                : perm?.reason === 'no_shared_context'
+                  ? 'You can message this explorer once you have shared an outing or a place.'
+                  : perm?.reason === 'already_requested'
+                    ? 'Your request is waiting for them to respond.'
+                    : 'This conversation is unavailable.'}
+            </AppText>
+          </View>
+        ) : (
         <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
           <TextInput
             style={styles.input}
             value={draft}
             onChangeText={setDraft}
-            placeholder="Message…"
+            placeholder={mode === 'request' ? 'Introduce yourself…' : 'Message…'}
             placeholderTextColor={colors.textMute}
             multiline
             maxLength={1000}
@@ -138,9 +230,12 @@ export default function DmThreadScreen({ navigation, route }) {
             disabled={!draft.trim() || send.isPending}
             accessibilityLabel="Send message"
           >
-            {send.isPending ? <ActivityIndicator color={colors.onAccent} size="small" /> : <Icon name="send" size={18} color={colors.onAccent} />}
+            {(send.isPending || sendRequest.isPending)
+              ? <ActivityIndicator color={colors.onAccent} size="small" />
+              : <Icon name="send" size={18} color={colors.onAccent} />}
           </Pressable>
         </View>
+        )}
       </KeyboardAwareView>
     </SafeAreaView>
   );
@@ -151,6 +246,10 @@ const styles = StyleSheet.create({
   flex: { flex: 1 },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   headerTitle: { flex: 1, textAlign: 'center' },
+  headerAction: { width: 40, alignItems: 'flex-end' },
+  requestBar: { paddingHorizontal: space.base, paddingVertical: space.sm, gap: 3, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
+  requestText: { lineHeight: 16 },
+  refusedText: { flex: 1, textAlign: 'center', lineHeight: 18 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
   emptyText: { textAlign: 'center' },
   listContent: { padding: space.base, gap: space.sm },

@@ -7,6 +7,8 @@ import { discoveryService } from '../lib/discovery/services/discoveryService';
 import { useCategoryFacets } from '../lib/discovery/hooks/useCategoryFacets';
 import { useSuggestions } from '../lib/discovery/hooks/useSuggestions';
 import { DiscoveryList } from '../components/discovery/DiscoveryList';
+import { useSearchPeople } from '../lib/social/hooks';
+import { Avatar } from '../components/social/PostCard';
 import { SearchFilterSheet, DEFAULT_FILTERS } from '../components/discovery/SearchFilterSheet';
 import { getRecentSearches, addRecentSearch, clearRecentSearches } from '../lib/discovery/recentSearches';
 import { getSavedSearches, saveSearch, removeSavedSearch } from '../lib/discovery/savedSearches';
@@ -44,6 +46,13 @@ export default function SearchScreen({ navigation }) {
   const { data: suggestions = [] } = useSuggestions(market, text, coords);
   const voice = useVoiceSearch({ onResult: (t) => runTerm(t) });
 
+  // People are a separate source (search_people), so 'people' both adds the strip and
+  // suppresses the venue/event list rather than being passed to the discover RPC, which
+  // knows nothing about users.
+  const peopleOnly = filters.kind === 'people';
+  const showPeople = filters.kind === 'all' || peopleOnly;
+  const { data: people = [] } = useSearchPeople(text, active && showPeople);
+
   const filtersActive =
     filters.kind !== 'all' || filters.category !== 'all' || filters.sort !== 'relevance';
   const filterCount =
@@ -68,7 +77,7 @@ export default function SearchScreen({ navigation }) {
   const onSaveSearch = () => { saveSearch({ term: text, filters }).then(refreshSaved); };
 
   const filterSummary = [
-    filters.kind !== 'all' ? (filters.kind === 'venue' ? 'Places' : 'Events') : null,
+    filters.kind !== 'all' ? ({ venue: 'Places', event: 'Events', people: 'People' }[filters.kind] ?? null) : null,
     filters.category !== 'all' ? categoryLabel(filters.category) : null,
     filters.sort !== 'relevance' ? SORT_LABEL[filters.sort] : null,
   ].filter(Boolean).join(' · ');
@@ -131,7 +140,37 @@ export default function SearchScreen({ navigation }) {
               ))}
             </ScrollView>
           )}
-          <DiscoveryList query={query} onPressItem={onPressItem} enableAddToTrip emptyText={`No results for "${text}"`} />
+          {showPeople && people.length > 0 ? (
+            <View style={styles.peopleWrap}>
+              <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>PEOPLE</AppText>
+              {people.map((u) => (
+                <TouchableOpacity
+                  key={u.id}
+                  style={styles.personRow}
+                  onPress={() => navigation.navigate('PublicProfile', { userId: u.id })}
+                  activeOpacity={0.75}
+                >
+                  <Avatar url={u.avatarUrl} name={u.name} size={40} />
+                  <AppText variant="bodySemi" numberOfLines={1} style={styles.personName}>{u.name ?? 'Explorer'}</AppText>
+                  <Icon name="chevronRight" size={18} color={colors.textMute} />
+                </TouchableOpacity>
+              ))}
+            </View>
+          ) : null}
+
+          {peopleOnly ? (
+            people.length === 0 ? (
+              // Deliberately does not say "no such person". Only people who have made
+              // themselves discoverable appear here, so an absent result is not evidence
+              // that an account does not exist.
+              <AppText variant="body" color={colors.textLo} style={styles.hint}>
+                No explorers match "{text}". Only people who have made their profile
+                discoverable appear in search.
+              </AppText>
+            ) : null
+          ) : (
+            <DiscoveryList query={query} onPressItem={onPressItem} enableAddToTrip emptyText={`No results for "${text}"`} />
+          )}
         </>
       ) : (
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent} keyboardShouldPersistTaps="handled">
@@ -207,6 +246,9 @@ export default function SearchScreen({ navigation }) {
 
 const styles = StyleSheet.create({
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
+  peopleWrap: { paddingHorizontal: space.base, paddingTop: space.sm },
+  personRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 10 },
+  personName: { flex: 1 },
   searchBar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, paddingBottom: space.sm },
   inputWrap: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14 },
   input: { flex: 1, paddingVertical: 10, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },

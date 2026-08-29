@@ -16,6 +16,15 @@ import {
   useTripMessages, useSendTripMessage, useSetTripPublic, useSubscribeToTrip,
   useSetTripBudget, useSetTripStatus,
 } from '../lib/coordination/hooks';
+import {
+  useStartOuting, useCheckInStop, useCompleteStop, useSkipStop, useEndOuting,
+  useTripPresence, useSetPresence,
+} from '../lib/live/hooks';
+import { useLiveLocation } from '../lib/live/useLiveLocation';
+import { navigateToStop } from '../lib/live/navigate';
+import { LiveOutingPanel } from '../components/live/LiveOutingPanel';
+import { OutingSummarySheet } from '../components/live/OutingSummarySheet';
+import { LiveDot } from '../components/live/LiveDot';
 import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
@@ -24,6 +33,23 @@ import { Button } from '../components/ui/Button';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+
+// A stop's place in the run of the day, in words. Returns null on an outing that hasn't
+// started, so a plan's timeline stays clean.
+function stopStateLabel(it) {
+  switch (it?.state) {
+    case 'current':   return it.arrivedAt ? (it.checkinVerified ? 'HERE NOW - CONFIRMED' : 'HERE NOW') : 'NEXT UP';
+    case 'completed': return it.checkinVerified ? 'DONE - CONFIRMED' : 'DONE';
+    case 'skipped':   return 'SKIPPED';
+    default:          return null;
+  }
+}
+
+function stopStateColor(it) {
+  if (it?.state === 'current') return colors.accent;
+  if (it?.state === 'completed') return it.checkinVerified ? colors.success : colors.textLo;
+  return colors.textMute;
+}
 
 function groupByDay(items) {
   const map = new Map();
@@ -63,6 +89,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [editTime, setEditTime] = useState('');
   const [budgetOpen, setBudgetOpen] = useState(false);
   const [budgetDraft, setBudgetDraft] = useState('');
+  const [summaryOpen, setSummaryOpen] = useState(false);
   const { data: itin } = useTripItinerary(tripId);
   const trip = itin?.trip;
 
@@ -87,6 +114,73 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const subscribe = useSubscribeToTrip(userId, tripId);
   const { data: messages = [] } = useTripMessages(tripId);
   const send = useSendTripMessage(tripId, userId);
+
+  // ---- Live Outing Mode ----------------------------------------------------
+  // The outing stops being a plan and becomes a thing that is happening. Every state
+  // change goes through an RPC (start/check-in/complete/skip/end) rather than a direct
+  // update, so two phones driving the same outing cannot disagree about which stop is
+  // current — the server owns that decision.
+  const isLive = trip?.status === 'live';
+  const isCompleted = trip?.status === 'completed';
+
+  // Location tracking is gated on BOTH the outing being live and the viewer being able
+  // to drive it. A visitor reading a public live outing gets no permission prompt and no
+  // timer, because nothing they can do needs a fix.
+  const { coords, status: locationStatus } = useLiveLocation(isLive && canEdit);
+
+  const startOuting = useStartOuting(tripId);
+  const checkIn = useCheckInStop(tripId);
+  const completeStop = useCompleteStop(tripId);
+  const skipStop = useSkipStop(tripId);
+  const endOuting = useEndOuting(tripId);
+  const { data: presence = [] } = useTripPresence(tripId, isLive);
+  const setPresence = useSetPresence(tripId);
+
+  const myPresence = presence.find((p) => p.userId === userId)?.state ?? null;
+  const participantNames = useMemo(
+    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? 'Explorer'])),
+    [itin],
+  );
+  const liveBusy = checkIn.isPending || completeStop.isPending || skipStop.isPending || endOuting.isPending;
+
+  // Every live mutation reports failure. `useLiveMutation` has no onError of its own, so
+  // without this a refused complete/skip (a viewer tapping through a stale screen, or a
+  // lost connection) did nothing at all and said nothing - a silent failure.
+  const liveFail = (what) => (e) => Alert.alert(`Could not ${what}`, String(e?.message ?? e));
+
+  const onCheckIn = (stop) => {
+    // Coordinates are SENT so the server can measure the distance, and are never stored.
+    // An unverified arrival is still recorded — you may check in from anywhere; it simply
+    // isn't marked confirmed, the same rule a Live post follows.
+    checkIn.mutate({ itemId: stop.id, coords }, {
+      onSuccess: (res) => {
+        if (!res?.verified && coords) {
+          Alert.alert('Checked in', 'We couldn’t confirm you’re at this stop, so the arrival is recorded but not marked as confirmed.');
+        }
+      },
+      onError: (e) => Alert.alert('Could not check in', String(e?.message ?? e)),
+    });
+  };
+
+  const onEndOuting = () => {
+    const finish = () => endOuting.mutate(undefined, {
+      onSuccess: () => setSummaryOpen(true),
+      onError: (e) => Alert.alert('Could not end the outing', String(e?.message ?? e)),
+    });
+    const msg = 'End this outing? Any stop still ahead is marked skipped, and the outing moves to your past outings.';
+    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) finish(); return; }
+    Alert.alert('End outing', msg, [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: 'End outing', style: 'destructive', onPress: finish },
+    ]);
+  };
+
+  // Sharing the day afterwards is the whole point of the loop — the composer is seeded
+  // with the outing so the post carries its trip_id (posts.trip_id already exists).
+  const onShareOuting = () => {
+    setSummaryOpen(false);
+    navigation.navigate('ComposeMoment', { tripId, tripTitle: title });
+  };
 
   const openDetail = (kind, id) => { if (kind && id) navigation.navigate('ListingDetail', { id, kind }); };
   const onAddBundle = (items) => addItems.mutate(
@@ -189,6 +283,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }))
       .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_participants', filter: `trip_id=eq.${tripId}` },
         () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }))
+      // Live Outing Mode rides the SAME channel rather than opening its own. A second
+      // subscription per trip would double the connection count for no benefit, and the
+      // two extra tables invalidate queries this channel already owns.
+      //
+      // `collaborative_trips` is filtered on id, not trip_id: starting or ending an
+      // outing updates the trip row itself, and without this the person who did not
+      // press the button would keep seeing the old state until a manual refetch.
+      .on('postgres_changes', { event: 'UPDATE', schema: 'public', table: 'collaborative_trips', filter: `id=eq.${tripId}` },
+        () => { qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }); qc.invalidateQueries({ queryKey: ['tripCards'] }); })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_presence', filter: `trip_id=eq.${tripId}` },
+        () => qc.invalidateQueries({ queryKey: ['tripPresence', tripId] }))
       .subscribe();
     return () => { supabase.removeChannel(channel); };
   }, [tripId, qc]);
@@ -234,7 +339,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           )}
           <View style={styles.itemText}>
             {it.note ? <AppText variant="caption" color={colors.accent2} numberOfLines={1}>{it.note}</AppText> : null}
-            <AppText variant="bodySemi" numberOfLines={1}>{it.title ?? it.kind}</AppText>
+            <AppText variant="bodySemi" numberOfLines={1} style={it.state === 'skipped' && styles.stopSkipped}>{it.title ?? it.kind}</AppText>
+            {/* Where this stop is in the run of the day. Rendered only once the outing
+                has actually begun - on a plan every stop is 'upcoming', and labelling
+                them all would be noise rather than information. */}
+            {stopStateLabel(it) ? (
+              <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it)}</AppText>
+            ) : null}
           </View>
         </Pressable>
         {canEdit ? (
@@ -262,7 +373,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           </View>
         ) : null}
         <View style={styles.rail}>
-          <View style={styles.railDot} />
+          <View style={[styles.railDot, it.state === 'current' && styles.railDotCurrent, (it.state === 'completed' || it.state === 'skipped') && styles.railDotDone]} />
           {!last ? <View style={styles.railLine} /> : null}
         </View>
         {canEdit ? (
@@ -320,6 +431,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <View style={styles.heroBody}>
           {isCancelled ? (
             <View style={styles.heroCancelled}><AppText variant="caption" color="#fff">CANCELLED</AppText></View>
+          ) : isLive ? (
+            <View style={styles.heroLive}><LiveDot size={7} color="#fff" /><AppText variant="caption" color="#fff">LIVE NOW</AppText></View>
+          ) : isCompleted ? (
+            <View style={styles.heroDone}><AppText variant="caption" color="#fff">COMPLETED</AppText></View>
           ) : null}
           <AppText variant="display" color="#fff" numberOfLines={2} style={styles.heroTitle}>{title}</AppText>
           {(heroDate || friendCount) ? (
@@ -378,9 +493,49 @@ export default function TripWorkspaceScreen({ route, navigation }) {
                   {isCancelled ? 'Restore outing' : 'Cancel outing'}
                 </AppText>
               </TouchableOpacity>
+              {/* Starting is only offered when there is actually something to start:
+                  not on a cancelled or already-finished outing, and not on an empty
+                  itinerary, where "live" would mean nothing. */}
+              {!isCancelled && !isLive && !isCompleted && (itin?.items?.length ?? 0) > 0 ? (
+                <TouchableOpacity
+                  style={[styles.metaPill, styles.metaPillGo]}
+                  onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert('Could not start', String(e?.message ?? e)) })}
+                  disabled={startOuting.isPending}
+                  accessibilityRole="button"
+                  accessibilityLabel="Start this outing"
+                >
+                  <AppText variant="caption" color={colors.onAccent}>
+                    {startOuting.isPending ? 'Starting...' : 'Start outing'}
+                  </AppText>
+                </TouchableOpacity>
+              ) : null}
             </View>
           ) : null}
         </View>
+      ) : null}
+
+      {/* The live dashboard replaces nothing - it sits above the itinerary while the
+          outing is happening and disappears the moment it ends. */}
+      {isLive ? (
+        <LiveOutingPanel
+          trip={trip}
+          items={itin?.items ?? []}
+          coords={coords}
+          locationStatus={locationStatus}
+          presence={presence}
+          myPresence={myPresence}
+          onSetPresence={(state) => setPresence.mutate(state, { onError: liveFail('update your status') })}
+          presenceBusy={setPresence.isPending}
+          names={participantNames}
+          busy={liveBusy}
+          onCheckIn={onCheckIn}
+          onNavigate={navigateToStop}
+          onComplete={(stop) => completeStop.mutate(stop.id, { onError: liveFail('finish this stop') })}
+          onSkip={(stop) => skipStop.mutate(stop.id, { onError: liveFail('skip this stop') })}
+          onEnd={onEndOuting}
+          canEdit={canEdit}
+          canSetPresence={!!myParticipant}
+        />
       ) : null}
 
       <View style={styles.tabsWrap}>
@@ -475,6 +630,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           />
         </View>
       ) : null}
+
+      <OutingSummarySheet
+        visible={summaryOpen}
+        onClose={() => setSummaryOpen(false)}
+        trip={trip}
+        items={itin?.items ?? []}
+        onShare={onShareOuting}
+      />
 
       <VenuePickerModal
         visible={pickerOpen}
@@ -583,6 +746,12 @@ const styles = StyleSheet.create({
   budgetFill: { height: '100%', borderRadius: 4, backgroundColor: colors.accent },
   budgetOver: { backgroundColor: colors.danger },
   metaActions: { flexDirection: 'row', gap: space.sm },
+  heroLive: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', backgroundColor: colors.success, borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
+  heroDone: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.22)', borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
+  metaPillGo: { backgroundColor: colors.accent, borderColor: colors.accent },
+  stopSkipped: { textDecorationLine: 'line-through', color: colors.textMute },
+  railDotCurrent: { backgroundColor: colors.accent, transform: [{ scale: 1.4 }] },
+  railDotDone: { backgroundColor: colors.success },
   metaPill: { borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, paddingVertical: 7, paddingHorizontal: 14 },
 
   // Vertical timeline: an optional clock column, then a rail (dot + connecting line)

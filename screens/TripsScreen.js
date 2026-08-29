@@ -27,6 +27,8 @@ const BADGE_TONE = {
   upcoming: { backgroundColor: 'rgba(255,255,255,0.16)', color: '#fff' },
   muted: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
   cancelled: { backgroundColor: colors.danger, color: '#fff' },
+  live: { backgroundColor: colors.success, color: '#fff' },
+  done: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
 };
 
 const EMOJI_RULES = [
@@ -41,12 +43,20 @@ function emojiFor(title) {
 
 function toYMD(d) { return d.toLocaleDateString('en-CA'); }
 
-// "CANCELLED" always wins; then "TONIGHT" for an outing happening today whose first
-// stop is timed at/after 17:00, "TODAY" otherwise, "TOMORROW", a weekday name within
-// the week, "UPCOMING" beyond that, "MEMORIES" once it's past.
+// "CANCELLED" always wins; then LIVE NOW for an outing actually under way; then
+// "TONIGHT" for an outing happening today whose first stop is timed at/after 17:00,
+// "TODAY" otherwise, "TOMORROW", a weekday name within the week, "UPCOMING" beyond
+// that, "MEMORIES" once it's past.
+//
+// LIVE outranks every date-derived label because it is a fact about the present, while
+// the others are inferences from a calendar date. It also outranks isPast: an outing
+// that runs past midnight is still happening, and reading "MEMORIES" while you are
+// standing in the third bar would be the screen contradicting the person holding it.
 const TONIGHT_FROM = '17:00';
 function outingBadge(startDate, endDate, isPast, { status, earliestTime } = {}) {
   if (status === 'cancelled') return { label: 'CANCELLED', tone: 'cancelled' };
+  if (status === 'live') return { label: 'LIVE NOW', tone: 'live' };
+  if (status === 'completed') return { label: 'COMPLETED', tone: 'done' };
   if (isPast) return { label: 'MEMORIES', tone: 'muted' };
   if (!startDate) return null;
   const today = new Date(); today.setHours(0, 0, 0, 0);
@@ -149,7 +159,20 @@ export default function TripsScreen({ navigation }) {
   const openTrip = (tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole });
 
   const todayStr = new Date().toLocaleDateString('en-CA');
-  const isPastTrip = (tr) => { const last = tr.endDate || tr.startDate; return !!last && last < todayStr; };
+  // Where an outing files itself. Status leads, date only decides the ordinary case:
+  //
+  //   live      never past, whatever the calendar says. An outing that runs past
+  //             midnight has an end_date of yesterday while people are still out in it,
+  //             and a date-only rule would move it to Memories mid-evening.
+  //   completed always past the moment it is ended, even on today's date — that is what
+  //             "stop it appearing as an active outing" means, and it is why ending one
+  //             feels like it did something.
+  const isPastTrip = (tr) => {
+    if (tr.status === 'live') return false;
+    if (tr.status === 'completed') return true;
+    const last = tr.endDate || tr.startDate;
+    return !!last && last < todayStr;
+  };
 
   // Merge both kinds into one normalized card model. Active first, soonest/newest first.
   const cards = useMemo(() => {

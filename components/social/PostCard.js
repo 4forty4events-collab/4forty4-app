@@ -115,7 +115,7 @@ function LikeButton({ liked, count, onPress }) {
 // A card in the Explorer feed. It answers, in this order: what kind of experience, where,
 // how far, when — before it ever gets to the caption. That ordering is the difference
 // between "someone posted a photo" and "something is happening near me".
-function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk }) {
+function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onManagePerson, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk, onTagPeople, taggedPeople }) {
   const { author, place, body, photoUrls = [], rating, helpfulCount = 0 } = post;
   const uri = photoUrls[0];
   const likeCount = helpfulCount + (liked ? 1 : 0);
@@ -148,24 +148,36 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           </View>
           <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt)}</AppText>
         </View>
-        {post.source === 'post' ? (
-          <Pressable
-            hitSlop={10}
-            accessibilityRole="button"
-            accessibilityLabel="Post options"
-            onPress={() => (canDelete
-              ? Alert.alert('Your experience', null, [
-                  { text: 'Delete', style: 'destructive', onPress: () => onDelete?.(post) },
-                  { text: 'Cancel', style: 'cancel' },
-                ])
-              : Alert.alert('Experience', null, [
-                  { text: 'Report', style: 'destructive', onPress: () => onReport?.(post) },
-                  { text: 'Cancel', style: 'cancel' },
-                ]))}
-          >
-            <Icon name="more" size={18} color={colors.textLo} />
-          </Pressable>
-        ) : null}
+        {/* The menu now shows on review-posts too, not just moments. It used to be
+            gated on source === 'post' because Report targets a `posts` row and a
+            review-post's id is a REVIEW id — reporting one would have failed the foreign
+            key. That guard is kept below on the Report entry itself rather than on the
+            whole menu, so the person-level actions are reachable from every card. */}
+        <Pressable
+          hitSlop={10}
+          accessibilityRole="button"
+          accessibilityLabel="Post options"
+          onPress={() => (canDelete
+            ? Alert.alert('Your experience', null, [
+                ...(post.source === 'post' && onTagPeople
+                  ? [{ text: 'Tag people', onPress: () => onTagPeople(post) }]
+                  : []),
+                { text: 'Delete', style: 'destructive', onPress: () => onDelete?.(post) },
+                { text: 'Cancel', style: 'cancel' },
+              ])
+            : Alert.alert('Experience', null, [
+                // Reporting the CONTENT only applies to a real posts row.
+                ...(post.source === 'post'
+                  ? [{ text: 'Report this post', style: 'destructive', onPress: () => onReport?.(post) }]
+                  : []),
+                { text: 'Mute, block or report ' + (post.author?.name || 'this person'),
+                  style: 'destructive',
+                  onPress: () => onManagePerson?.(post) },
+                { text: 'Cancel', style: 'cancel' },
+              ]))}
+        >
+          <Icon name="more" size={18} color={colors.textLo} />
+        </Pressable>
       </View>
 
       <Pressable style={styles.imageWrap} onPress={() => onOpenPlace(place)} accessibilityRole="button">
@@ -197,6 +209,15 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
       ) : null}
 
       {body ? <AppText variant="body" color={colors.textHi} numberOfLines={3} style={styles.body}>{body}</AppText> : null}
+
+      {/* Who else is in this — ACCEPTED tags only. A pending offer is not an association,
+          and rendering one here would publish the association the consent step exists to
+          gate. The parent supplies the list; a card with no tags renders nothing. */}
+      {taggedPeople?.length ? (
+        <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.withRow}>
+          with {taggedPeople.map((t) => t.name ?? 'an explorer').join(', ')}
+        </AppText>
+      ) : null}
 
       <View style={styles.actions}>
         <LikeButton liked={liked} count={likeCount} onPress={() => onToggleLike(post, !liked)} />
@@ -257,6 +278,10 @@ export const PostCard = React.memo(PostCardImpl, (a, b) => (
   && a.canDelete === b.canDelete
   && a.viewerCoords === b.viewerCoords
   && a.onAsk === b.onAsk
+  // Tags arrive from a separate query after the card has already rendered, so they must
+  // participate in the comparison — otherwise an accepted tag would not show until the
+  // row happened to remount for an unrelated reason.
+  && a.taggedPeople === b.taggedPeople
 ));
 
 const styles = StyleSheet.create({
@@ -278,6 +303,7 @@ const styles = StyleSheet.create({
   contextRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, marginTop: space.sm },
   contextText: { flex: 1 },
   body: { paddingHorizontal: space.base, marginTop: 4, lineHeight: 21 },
+  withRow: { paddingHorizontal: space.base, marginTop: 3 },
 
   actions: { flexDirection: 'row', alignItems: 'center', gap: space.lg, paddingHorizontal: space.base, marginTop: space.sm },
   action: { flexDirection: 'row', alignItems: 'center', gap: 5 },

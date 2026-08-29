@@ -21,6 +21,9 @@ import { PostCard } from '../components/social/PostCard';
 import { PostCommentsSheet } from '../components/social/PostCommentsSheet';
 import { ActivityRow } from '../components/social/ActivityRow';
 import { ReportModal } from '../components/safety/ReportModal';
+import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
+import { TagPeopleSheet } from '../components/social/TagPeopleSheet';
+import { useTagsForPosts } from '../lib/social/tagHooks';
 import { ExperienceCard } from '../components/discovery/ExperienceCard';
 import { StoriesBar } from '../components/feed/StoriesBar';
 import { FeedHeroCard } from '../components/feed/FeedHeroCard';
@@ -64,6 +67,8 @@ export default function BrowseScreen({ navigation, route }) {
   const [likedMap, setLikedMap] = useState({}); // `${source}-${id}` -> bool
   const [commentPost, setCommentPost] = useState(null); // open comments sheet for this post
   const [reportPost, setReportPost] = useState(null);   // open report sheet for this post
+  const [managePerson, setManagePerson] = useState(null); // mute/block/report this post's author
+  const [tagPost, setTagPost] = useState(null);           // author tagging people in their own post
   const [createOpen, setCreateOpen] = useState(false);  // FAB create menu
   const [openStories, setOpenStories] = useState(null); // the selected author's story set (array), or null
   const [storyLikes, setStoryLikes] = useState(() => new Set()); // story ids I've liked, for the open set
@@ -97,6 +102,14 @@ export default function BrowseScreen({ navigation, route }) {
     [momentPosts, reviewPosts, viewerProfile?.favoriteCategories],
   );
   const postsLoading = reviewLoading || momentLoading;
+
+  // Accepted tags for the visible cards, in ONE request rather than one per card.
+  // Only real posts can carry tags — a review-post has no `posts` row to attach one to.
+  const taggablePostIds = useMemo(
+    () => posts.filter((p) => p.source === 'post').map((p) => p.id),
+    [posts],
+  );
+  const { data: tagsByPost } = useTagsForPosts(taggablePostIds, !!userId);
   // Times how long posts sit in the viewport -> content_views (dwell), feeding the ranker.
   const dwellPairs = useDwellTracker({ userId, market });
   const del = useDeletePost();
@@ -218,6 +231,15 @@ export default function BrowseScreen({ navigation, route }) {
     setReportPost(post);
   }, [requireAuth]);
 
+  // Acting on the PERSON rather than the post. Review-posts carry their author under
+  // `author`, moments under `ownerId`, so both shapes resolve to one id here.
+  const onManagePerson = useCallback((post) => {
+    if (!requireAuth()) return;
+    const id = post?.ownerId ?? post?.author?.id ?? null;
+    if (!id || id === userId) return;
+    setManagePerson({ id, name: post?.author?.name ?? null });
+  }, [requireAuth, userId]);
+
   const onShare = useCallback((post) => {
     const where = post.place ? ` at ${post.place.name}` : '';
     Share.share({ message: `${post.body ? `"${post.body}"` : 'A spot'}${where} — on 4forty4` }).catch(() => {});
@@ -335,6 +357,9 @@ export default function BrowseScreen({ navigation, route }) {
           canDelete={item.source === 'post' && item.ownerId === userId}
           onDelete={onDeletePost}
           onReport={onReport}
+          onManagePerson={onManagePerson}
+          onTagPeople={setTagPost}
+          taggedPeople={item.source === 'post' ? tagsByPost?.get(item.id) : undefined}
           onOpenComments={setCommentPost}
           onToggleLike={onToggleLike}
           onToggleSave={onToggleSave}
@@ -352,7 +377,7 @@ export default function BrowseScreen({ navigation, route }) {
         onAddToTrip={undefined}
       />
     );
-  }, [renderKind, likedMap, savedMap, userId, coords, onDeletePost, onReport, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
+  }, [renderKind, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
 
   const heroLikeKey = feed.hero ? `${feed.hero.source}-${feed.hero.id}` : null;
   const heroSaveKey = feed.hero?.place ? `${feed.hero.place.kind}-${feed.hero.place.id}` : null;
@@ -572,6 +597,7 @@ export default function BrowseScreen({ navigation, route }) {
         likedIds={storyLikes}
         onToggleLike={onToggleStoryLike}
         onReply={onStoryReply}
+        onManagePerson={(a) => { setOpenStories(null); setManagePerson(a); }}
       />
       <PostCommentsSheet
         visible={!!commentPost}
@@ -586,6 +612,18 @@ export default function BrowseScreen({ navigation, route }) {
         userId={userId}
         market={market}
         onClose={() => setReportPost(null)}
+      />
+      <TagPeopleSheet
+        visible={!!tagPost}
+        postId={tagPost?.id ?? null}
+        onClose={() => setTagPost(null)}
+      />
+      <PersonSafetySheet
+        visible={!!managePerson}
+        userId={managePerson?.id ?? null}
+        name={managePerson?.name}
+        market={market}
+        onClose={() => setManagePerson(null)}
       />
     </SafeAreaView>
   );

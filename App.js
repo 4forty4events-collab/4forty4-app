@@ -32,6 +32,9 @@ import OrganizerHubScreen from './screens/OrganizerHubScreen'
 import OrganizerProfileEditor from './screens/OrganizerProfileEditor'
 import ListingAnalyticsScreen from './screens/ListingAnalyticsScreen'
 import SafetyScreen from './screens/SafetyScreen'
+import HiddenPeopleScreen from './screens/HiddenPeopleScreen'
+import TagRequestsScreen from './screens/TagRequestsScreen'
+import MessageRequestsScreen from './screens/MessageRequestsScreen'
 import TripsScreen from './screens/TripsScreen'
 import CalendarScreen from './screens/CalendarScreen'
 import TripWorkspaceScreen from './screens/TripWorkspaceScreen'
@@ -191,6 +194,9 @@ function RootNavigator() {
         <Stack.Screen name="OrganizerProfileEditor" component={OrganizerProfileEditor} />
         <Stack.Screen name="ListingAnalytics" component={ListingAnalyticsScreen} />
         <Stack.Screen name="Safety" component={SafetyScreen} />
+        <Stack.Screen name="HiddenPeople" component={HiddenPeopleScreen} />
+        <Stack.Screen name="TagRequests" component={TagRequestsScreen} />
+        <Stack.Screen name="MessageRequests" component={MessageRequestsScreen} />
         <Stack.Screen name="Calendar" component={CalendarScreen} />
         <Stack.Screen name="TripWorkspace" component={TripWorkspaceScreen} />
         <Stack.Screen name="BlueprintPreview" component={BlueprintPreviewScreen} />
