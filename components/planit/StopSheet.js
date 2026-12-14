@@ -9,7 +9,7 @@ import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { StopBadges } from './StopBadges';
 import {
-  ROLES, ROLE_LABEL, ROLE_HINT, stopBadges, stopCost, switchImpact, toMins,
+  ROLES, ROLE_LABEL, ROLE_HINT, stopBadges, stopCost, switchImpact, toMins, ASK_OPTIONS,
 } from '../../lib/planit/scenario';
 import { ALT_MODES, listingAsStop } from '../../lib/planit/planitRepository';
 import {
@@ -64,10 +64,11 @@ export function StopSheet({
   const [timeDraft, setTimeDraft] = useState('');
   const [durDraft, setDurDraft] = useState('');
   const [costDraft, setCostDraft] = useState('');
+  const [askDraft, setAskDraft] = useState('');
 
   useEffect(() => {
     if (visible) {
-      setPage(initialPage); setPending(null); setKeepOriginal(true);
+      setPage(initialPage); setPending(null); setKeepOriginal(true); setAskDraft('');
       setTimeDraft(stop?.startTime ?? ''); setDurDraft(stop?.durationMins ? String(stop.durationMins) : '');
       setCostDraft(stop?.estCost != null ? String(stop.estCost) : '');
     }
@@ -195,7 +196,7 @@ export function StopSheet({
 
           <View style={styles.pills}>
             {!done ? <ActionPill icon="search" label="Find alternatives" onPress={() => setPage('find')} /> : null}
-            {onAskAi && !done ? <ActionPill icon="spark" label="Ask Purday" tone={colors.accent2} onPress={() => { onClose?.(); onAskAi(stop); }} /> : null}
+            {onAskAi && !done ? <ActionPill icon="spark" label="Ask Purday" tone={colors.accent2} onPress={() => setPage('ask')} /> : null}
             <ActionPill icon="edit" label="Time & cost" onPress={() => setPage('edit')} />
             <ActionPill label={`Role: ${ROLE_LABEL[stop.role] ?? 'Primary'}`} onPress={() => setPage('role')} />
           </View>
@@ -372,7 +373,36 @@ export function StopSheet({
     </>
   );
 
+  // Ask Purday about THIS stop. Each quick option's text carries the keyword the curator
+  // routes on (cheaper / indoor / eat) and refers to "this stop" rather than its name, so
+  // a name like "Budget Inn" can't change which question gets answered.
+  const askAbout = (text) => {
+    const t = String(text ?? '').trim();
+    if (!t) return;
+    onClose?.();
+    onAskAi(stop, t);
+  };
+  const renderAsk = () => (
+    <>
+      <Back onPress={() => setPage('main')} title="Ask Purday" />
+      <AppText variant="caption" color={colors.textMute} style={styles.lead}>
+        About {stop.title ?? 'this stop'}. The answer arrives in the chat, and only real places in Purday are suggested.
+      </AppText>
+      <View style={styles.pills}>
+        {ASK_OPTIONS.map((o) => (
+          <ActionPill key={o.id} label={o.label} onPress={() => askAbout(o.text)} />
+        ))}
+      </View>
+      <AppText variant="caption" color={colors.textMute} style={styles.section}>OR ASK IN YOUR OWN WORDS</AppText>
+      <TextInput style={styles.input} value={askDraft} onChangeText={setAskDraft}
+        placeholder="e.g. somewhere quieter nearby" placeholderTextColor={colors.textMute}
+        onSubmitEditing={() => askAbout(askDraft)} returnKeyType="send" />
+      <Button label="Ask" onPress={() => askAbout(askDraft)} disabled={!askDraft.trim()} />
+    </>
+  );
+
   const content = {
+    ask: renderAsk,
     main: renderMain, planb: renderPlanB, find: renderFind, switch: renderSwitch,
     role: renderRole, edit: renderEdit, custom: renderCustom,
   }[page] ?? renderMain;

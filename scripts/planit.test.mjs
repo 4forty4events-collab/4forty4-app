@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import path from 'node:path';
+import fs from 'node:fs';
 
 let pass = 0, fail = 0;
 const results = [];
@@ -168,6 +169,27 @@ t('placementOps with no anchor appends without moving anything', () => {
   assert.equal(ops.length, 1);
   assert.equal(ops[0].sort, 40);
   assert.equal(ops[0].role, 'optional');
+});
+
+// The curator routes a stop-scoped ask by keyword. Read its live regexes from the edge
+// function source (not a copy) so the quick options can't silently drift off them.
+const curatorSrc = fs.readFileSync(path.join(process.cwd(), 'supabase/functions/coordination-ai-curator/index.ts'), 'utf8');
+const routeRx = (name) => {
+  const m = curatorSrc.match(new RegExp(`const ${name} = (\\/.+?\\/[a-z]*)\\.test\\(lcTrigger\\)`));
+  if (!m) throw new Error(`curator regex "${name}" not found`);
+  const lit = m[1]; const end = lit.lastIndexOf('/');
+  return new RegExp(lit.slice(1, end), lit.slice(end + 1));
+};
+const ROUTES = { cheaper: routeRx('cheaper'), food: routeRx('food'), indoor: routeRx('indoor') };
+const routesOf = (text) => Object.entries(ROUTES).filter(([, rx]) => rx.test(text.toLowerCase())).map(([k]) => k);
+
+t('Ask Purday quick options each hit exactly their curator route', () => {
+  const by = Object.fromEntries(P.ASK_OPTIONS.map((o) => [o.id, routesOf(o.text)]));
+  assert.deepEqual(by, { cheaper: ['cheaper'], indoor: ['indoor'], food: ['food'], nearby: [] });
+});
+
+t('Ask Purday quick options never embed a stop name', () => {
+  for (const o of P.ASK_OPTIONS) assert.match(o.text, /this stop$/);
 });
 
 const w = Math.max(...results.map((r) => r[1].length));

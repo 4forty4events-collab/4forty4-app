@@ -40,7 +40,7 @@ import { StopBadges } from '../components/planit/StopBadges';
 import { WhatIfSheet } from '../components/planit/WhatIfSheet';
 import { AddPlaceSheet } from '../components/planit/AddPlaceSheet';
 import { useAlternativesByItem, usePlanVersion, useApplyPlanChanges, useAddAlternative } from '../lib/planit/hooks';
-import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps } from '../lib/planit/scenario';
+import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps, applyOps } from '../lib/planit/scenario';
 import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
 import { formatMoney } from '../lib/money';
 
@@ -173,6 +173,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     () => messages.filter((m) => m.pinnedAt).sort((a, b) => String(b.pinnedAt).localeCompare(String(a.pinnedAt)))[0] ?? null,
     [messages],
   );
+  const participantNames = useMemo(
+    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? 'Explorer'])),
+    [itin],
+  );
   // "Seen by" sits under my most recent message only, and lists people whose read marker
   // is at or after it. No marker = not listed; silence is never shown as "unread".
   const lastMine = useMemo(() => [...messages].reverse().find((m) => m.userId === userId && !m.isAiResponse) ?? null, [messages, userId]);
@@ -190,10 +194,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   }, [tab, newestMsgId, !!myParticipant, userId]);
 
   const myPresence = presence.find((p) => p.userId === userId)?.state ?? null;
-  const participantNames = useMemo(
-    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? 'Explorer'])),
-    [itin],
-  );
   const liveBusy = checkIn.isPending || completeStop.isPending || skipStop.isPending || endOuting.isPending;
 
   // Every live mutation reports failure. `useLiveMutation` has no onError of its own, so
@@ -246,7 +246,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     if (!venue?.id) return;
     if (placement) {
       const p = placement; setPlacement(null);
-      placeStop({ kind: 'venue', id: venue.id, role: p.role }, p.after);
+      placeStop({ kind: 'venue', id: venue.id, role: p.role }, p.after, { listing: venue });
       return;
     }
     addItem.mutate({ target: { type: 'venue', id: venue.id }, sortOrder: appendSortOrder() });
@@ -254,9 +254,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   // My Picks: insert + renumber as ONE versioned write, so a placed stop can never land
   // in an ambiguous order or over an edit someone else just made.
-  const placeStop = (add, afterId, { onDone } = {}) => {
+  const placeStop = (add, afterId, { onDone, listing } = {}) => {
     const ops = placementOps(itin?.items ?? [], afterId, add);
-    const run = (version) => applyChanges.mutate({ baseVersion: version, ops }, {
+    // What the plan will look like, shown while the write is in flight (same pure
+    // applyOps as What-If). Only what we actually know about the place is shown.
+    const { items: preview } = applyOps(itin?.items ?? [], ops, {
+      lookupListing: () => (listing ? { title: listing.name ?? listing.title ?? null, coverImageUrl: listing.coverImageUrl ?? null } : null),
+    });
+    const run = (version) => applyChanges.mutate({ baseVersion: version, ops, preview }, {
       onSuccess: () => { setAddOpen(false); onDone?.(); },
       onError: (e) => Alert.alert('Could not add that place', String(e?.message ?? e)),
     });
@@ -272,11 +277,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   // "Ask Purday" about one stop: a real curator request scoped to that stop. The server
   // resolves the stop itself; the answer arrives in the chat as a card.
-  const onAskAboutStop = (stop) => {
+  // The text is the user's choice (a quick option or their own words). Quick options
+  // deliberately don't embed the stop's name: the curator reads keywords from the whole
+  // message, and a name like "Budget Inn" or "Restaurant X" would hijack the path.
+  const onAskAboutStop = (stop, ask) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
+    const body = String(ask ?? '').trim();
+    if (!body || send.isPending) return;
     setTab('chat');
     send.mutate(
-      { body: `Suggest an alternative to ${stop.title ?? 'this stop'}`, askAi: true, itemId: stop.id },
+      { body, askAi: true, itemId: stop.id },
       { onError: (e) => Alert.alert('Could not ask Purday', String(e?.message ?? e)) },
     );
   };
@@ -363,7 +373,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   // Cinematic hero: the first stop's photo, the outing's date, and its friend count.
   const heroCover = (itin?.items ?? []).find((it) => it.coverImageUrl)?.coverImageUrl ?? null;
-  const friendCount = itin?.participants?.length ?? 0;
+  // Other people on the outing. The viewer is not their own friend: solo = no count.
+  const friendCount = (itin?.participants ?? []).filter((p) => p.userId !== userId).length;
   const heroDate = trip?.startDate
     ? new Date(`${trip.startDate}T00:00:00`).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })
     : null;
@@ -408,7 +419,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const submitMessage = (askAi) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
     const body = draft.trim();
-    if (!body) return;
+    // One send at a time: return/Enter bypasses the disabled button, and a second
+    // mutate while the first is in flight drops the first one's callbacks.
+    if (!body || send.isPending) return;
     send.mutate({ body, askAi: !!askAi, replyTo: replyTo?.id ?? null }, {
       onSuccess: () => { setDraft(''); setReplyTo(null); },
       onError: (e) => Alert.alert('Message not sent', String(e?.message ?? e)),
@@ -453,12 +466,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   };
 
   const renderStop = (it, list, idx, showTimes) => {
+    // A stop still being saved: shown, but not editable until it has a real id.
+    const saving = !!it.isPreview;
     const first = idx === 0;
     const last = idx === list.length - 1;
     const isEvent = it.kind === 'event';
     const card = (
-      <View style={styles.stopCard}>
-        <Pressable style={styles.stopMain} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
+      <View style={[styles.stopCard, saving && styles.stopSaving]}>
+        <Pressable style={styles.stopMain} disabled={saving} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
           accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
           {it.coverImageUrl ? (
             <Image source={{ uri: it.coverImageUrl }} style={styles.stopThumb} />
@@ -474,6 +489,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             {stopStateLabel(it) ? (
               <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it)}</AppText>
             ) : null}
+            {saving ? <AppText variant="caption" color={colors.textMute}>Saving…</AppText> : null}
             {stopMeta(it) ? <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{stopMeta(it)}</AppText> : null}
             {conflictIds.has(it.id) ? <AppText variant="caption" color={colors.danger}>TIME CLASH</AppText> : null}
             <StopBadges
@@ -482,7 +498,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             />
           </View>
         </Pressable>
-        {canEdit ? (
+        {canEdit && !saving ? (
           <View style={styles.itemControls}>
             <TouchableOpacity onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
               <Icon name="chevronUp" size={17} color={first ? colors.textMute : colors.textLo} />
@@ -510,7 +526,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <View style={[styles.railDot, it.state === 'current' && styles.railDotCurrent, (it.state === 'completed' || it.state === 'skipped') && styles.railDotDone]} />
           {!last ? <View style={styles.railLine} /> : null}
         </View>
-        {canEdit ? (
+        {canEdit && !saving ? (
           <View style={styles.stopFlex}>
             <Swipeable renderRightActions={() => (
               <TouchableOpacity style={styles.swipeDelete} onPress={() => removeItem.mutate(it.id)}><Icon name="trash" size={22} color="#fff" /></TouchableOpacity>
@@ -1065,6 +1081,7 @@ const styles = StyleSheet.create({
   msgMine: { alignSelf: 'flex-end', backgroundColor: colors.accent },
   msgTheirs: { alignSelf: 'flex-start', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   msgAuthor: { marginBottom: 2 },
+  stopSaving: { opacity: 0.6 },
   msgWrapMine: { alignSelf: 'stretch', alignItems: 'flex-end' },
   msgWrapTheirs: { alignSelf: 'stretch', alignItems: 'flex-start' },
   quote: { borderLeftWidth: 2, borderLeftColor: colors.line, paddingLeft: 8, marginBottom: 4, opacity: 0.85 },

@@ -185,7 +185,11 @@ export default function TripsScreen({ navigation }) {
       const spent = Number(e.spent) || 0;
       const bits = [
         fmtDate(tr.startDate),
-        e.memberCount ? `${e.memberCount} friend${e.memberCount === 1 ? '' : 's'}` : null,
+        // Friends = everyone on the outing except you; a solo outing shows no count.
+        (() => {
+          const n = (e.memberIds ?? []).filter((id) => id !== userId).length;
+          return n ? `${n} friend${n === 1 ? '' : 's'}` : null;
+        })(),
         e.placeCount ? `${e.placeCount} place${e.placeCount === 1 ? '' : 's'}` : null,
         budget > 0 ? `${Math.round(spent)} / ${Math.round(budget)} ${tr.currency}` : null,
       ].filter(Boolean);
@@ -217,7 +221,7 @@ export default function TripsScreen({ navigation }) {
       if (a.past !== b.past) return a.past ? 1 : -1;
       return String(b.sortKey).localeCompare(String(a.sortKey));
     });
-  }, [trips, plans, tripsMap, plansMap]);
+  }, [trips, plans, tripsMap, plansMap, userId]);
 
   const activeCards = cards.filter((c) => !c.past);
   const pastCards = cards.filter((c) => c.past);
