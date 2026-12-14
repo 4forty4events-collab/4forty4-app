@@ -4,15 +4,6 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space } from '../../lib/theme';
 
-// Seed handles shown only when the viewer follows no one yet, so the row never sits
-// empty. These are illustrative placeholders (not real accounts) — replaced the moment
-// the follow graph has people.
-const SEED = [
-  { id: 'seed-1', name: 'FoodieAlger' },
-  { id: 'seed-2', name: 'Ahmed' },
-  { id: 'seed-3', name: 'TravelWithZ' },
-];
-
 const RING = ['#F2B441', '#E8894A']; // thin orange gradient = unviewed story
 
 function initialOf(name) {
@@ -37,10 +28,10 @@ function StoryAvatar({ url, name, ring = true, size = 62 }) {
 
 // Horizontal stories row: "Your story" (opens the composer) + people you follow with
 // unviewed orange rings + an "Add story" button. The parent decides what a tap means:
-// sample handles play in the story viewer, real people open their profile.
+// a story author plays their stories in the viewer, anyone else opens their profile.
 export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
-  const list = people?.length ? people : SEED;
-  const isSeed = !people?.length;
+  // Real people only. With nobody yet, the row is just "Your story" — no invented handles.
+  const list = people ?? [];
 
   return (
     <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.scroll} contentContainerStyle={styles.content}>
@@ -57,7 +48,7 @@ export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
         <Pressable
           key={p.id}
           style={styles.item}
-          onPress={() => (isSeed ? null : onOpenStory?.(p))}
+          onPress={() => onOpenStory?.(p)}
           accessibilityLabel={`${p.name || 'Traveler'}'s story`}
         >
           <StoryAvatar url={p.avatarUrl} name={p.name} />

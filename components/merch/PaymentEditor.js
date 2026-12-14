@@ -3,32 +3,34 @@ import { View, TextInput, StyleSheet } from 'react-native';
 import { useQueryClient } from '@tanstack/react-query';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
-import { PAYMENT } from './catalog';
+import { PAYMENT, isPlaceholderValue, configuredPayment } from './catalog';
 import { fetchMerchPayment, upsertMerchPayment } from '../../lib/merch/merchRepository';
 
 const METHODS = ['CCP', 'EcoCash'];
 
-// Build the per-method value maps, DB values overriding the catalog placeholders.
+// Per-method values from what's saved. Starts blank — never pre-filled with sample
+// values (that is how fake CCP details once got saved as real). A saved line that still
+// holds an old sample value is blanked so the admin has to enter the real one.
 function initFrom(db) {
   const out = {};
   for (const method of METHODS) {
     const values = {};
-    PAYMENT[method].lines.forEach(([k, v]) => { values[k] = v; }); // catalog defaults
-    (db?.[method]?.lines ?? []).forEach(([k, v]) => { values[k] = v; }); // DB override
+    (db?.[method]?.lines ?? []).forEach(([k, v]) => { values[k] = isPlaceholderValue(v) ? '' : v; });
     out[method] = values;
   }
   return out;
 }
 
 // Admin editor for the CCP / EcoCash destinations shown at checkout. Writes go through
-// the admin-gated upsert_merch_payment RPC; the storefront reads them live (with the
-// catalog.js defaults as fallback). Line KEYS are fixed from the catalog; only the values
-// + the buyer note are editable, which keeps the form simple and on-shape.
+// the admin-gated upsert_merch_payment RPC; the storefront reads them live. A region
+// with no real details takes no orders (see configuredPayment). Line KEYS are fixed from
+// the catalog; only the values + the buyer note are editable.
 export function PaymentEditor() {
   const qc = useQueryClient();
   const [vals, setVals] = useState(() => initFrom({}));
   const [notes, setNotes] = useState({ CCP: PAYMENT.CCP.note, EcoCash: PAYMENT.EcoCash.note });
   const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState({});      // what checkout currently has
   const [msg, setMsg] = useState(null);
   const [err, setErr] = useState(null);
 
@@ -36,6 +38,7 @@ export function PaymentEditor() {
     let alive = true;
     fetchMerchPayment().then((db) => {
       if (!alive) return;
+      setSaved(db ?? {});
       setVals(initFrom(db));
       setNotes({
         CCP: db?.CCP?.note ?? PAYMENT.CCP.note,
@@ -52,12 +55,15 @@ export function PaymentEditor() {
     setErr(null); setMsg(null); setSaving(true);
     try {
       for (const method of METHODS) {
-        const keys = PAYMENT[method].lines.map(([k]) => k);
+        const keys = PAYMENT[method].fields;
         const lines = keys.map((k) => [k, (vals[method][k] ?? '').trim()]).filter(([, v]) => v);
         await upsertMerchPayment(method, lines, notes[method]);
       }
       qc.invalidateQueries({ queryKey: ['merch', 'payment'] });
-      setMsg('Payment details saved — live at checkout now.');
+      const next = await fetchMerchPayment().catch(() => null);
+      if (next) setSaved(next);
+      const live = METHODS.filter((mth) => configuredPayment(mth, next?.[mth]));
+      setMsg(live.length ? `Saved. Taking orders via: ${live.join(', ')}.` : 'Saved, but no method is complete yet — checkout stays closed.');
     } catch (e) {
       setErr(e?.message === 'NOT_ADMIN' ? 'You are not an admin.' : `Could not save: ${e?.message || 'unknown error'} — is the merch migration applied?`);
     } finally {
@@ -70,9 +76,14 @@ export function PaymentEditor() {
       {METHODS.map((method) => (
         <View key={method} style={styles.block}>
           <AppText variant="bodySemi" style={styles.method}>{PAYMENT[method].label}</AppText>
-          {PAYMENT[method].lines.map(([key]) => (
+          <AppText variant="caption" color={configuredPayment(method, saved?.[method]) ? colors.success : colors.danger}>
+            {configuredPayment(method, saved?.[method])
+              ? 'Live at checkout'
+              : `Not set up — checkout for this region takes no orders. Required: ${PAYMENT[method].required.join(', ')}.`}
+          </AppText>
+          {PAYMENT[method].fields.map((key) => (
             <View key={key} style={styles.field}>
-              <AppText variant="label" color={colors.textLo}>{key}</AppText>
+              <AppText variant="label" color={colors.textLo}>{key}{PAYMENT[method].required.includes(key) ? ' *' : ''}</AppText>
               <TextInput
                 style={styles.input}
                 value={vals[method][key] ?? ''}

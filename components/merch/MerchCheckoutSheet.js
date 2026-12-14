@@ -5,20 +5,12 @@ import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
-import { MARKETS, PAYMENT } from './catalog';
+import { MARKETS, configuredPayment } from './catalog';
 
-// Merge admin-edited payment rows over the catalog defaults. A method with no saved
-// lines falls back entirely to the catalog placeholder.
+// Only admin-entered, real details. A method that isn't configured is null — never a
+// sample account (see configuredPayment).
 function mergePayment(dbPay) {
-  const pick = (key) => {
-    const base = PAYMENT[key];
-    const db = dbPay?.[key];
-    if (db && Array.isArray(db.lines) && db.lines.length) {
-      return { ...base, lines: db.lines, note: db.note ?? base.note };
-    }
-    return base;
-  };
-  return { CCP: pick('CCP'), EcoCash: pick('EcoCash') };
+  return { CCP: configuredPayment('CCP', dbPay?.CCP), EcoCash: configuredPayment('EcoCash', dbPay?.EcoCash) };
 }
 
 // One payment destination, rendered as a card. The account values are `selectable`
@@ -58,9 +50,11 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
   const otherKey = primaryKey === 'CCP' ? 'EcoCash' : 'CCP';
   const isTip = order?.kind === 'tip';
 
-  // Live admin-edited destinations, falling back to the catalog placeholders.
-  const { data: dbPay } = useMerchPayment();
+  // Live admin-entered destinations only.
+  const { data: dbPay, isLoading: payLoading, isError: payError } = useMerchPayment();
   const payment = useMemo(() => mergePayment(dbPay), [dbPay]);
+  // No real account for this region (or we couldn't load one): say so, take no order.
+  const canPay = !!payment[primaryKey];
 
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
@@ -68,22 +62,25 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
   const [size, setSize] = useState(null);
   const [submitted, setSubmitted] = useState(false);
   const [placing, setPlacing] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
 
   // Reset the form each time the sheet opens for a new order.
   useEffect(() => {
-    if (visible) { setName(''); setPhone(''); setAddress(''); setSize(null); setSubmitted(false); setPlacing(false); }
+    if (visible) { setName(''); setPhone(''); setAddress(''); setSize(null); setSubmitted(false); setPlacing(false); setSaveFailed(false); }
   }, [visible, order]);
 
   const hasSizes = !isTip && Array.isArray(order?.sizes) && order.sizes.length > 0;
   // A tip needs no shipping address — just a name/phone so we can say thanks. Apparel
   // with sizes also needs a size chosen.
-  const ready = name.trim() && phone.trim() && (isTip || address.trim()) && (!hasSizes || !!size);
+  const ready = canPay && name.trim() && phone.trim() && (isTip || address.trim()) && (!hasSizes || !!size);
 
-  // Persist the order, then flip to the confirmation. Best-effort: a failed save never
-  // blocks the buyer — the summary they send with their receipt is the reliable fallback.
+  // Persist the order, then flip to the confirmation. A failed save doesn't block the
+  // buyer — the summary they send with their receipt still works — but the confirmation
+  // says plainly that the order was NOT recorded online, instead of implying it was.
   const confirm = async () => {
     if (!ready || placing) return;
     setPlacing(true);
+    setSaveFailed(false);
     try {
       await placeMerchOrder({
         kind: isTip ? 'tip' : 'product',
@@ -98,7 +95,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
         imageUrl: order?.images?.[0] ?? null,
       });
     } catch {
-      /* best-effort */
+      setSaveFailed(true);
     } finally {
       setPlacing(false);
       setSubmitted(true);
@@ -122,7 +119,17 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
             <View style={styles.handle} />
             <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
               {submitted ? (
-                <ConfirmationView order={order} market={market} name={name} phone={phone} address={address} size={size} isTip={isTip} onClose={onClose} />
+                <>
+                  {saveFailed ? (
+                    <View style={styles.notRecorded}>
+                      <AppText variant="bodySemi" color={colors.danger}>We couldn’t record this order online</AppText>
+                      <AppText variant="label" color={colors.textLo}>
+                        Nothing was saved on our side. Send the summary below with your payment receipt so we can process it.
+                      </AppText>
+                    </View>
+                  ) : null}
+                  <ConfirmationView order={order} market={market} name={name} phone={phone} address={address} size={size} isTip={isTip} onClose={onClose} />
+                </>
               ) : (
                 <>
                   <AppText variant="caption" color={colors.accent} style={styles.kicker}>MANUAL PAYMENT · NO CARD NEEDED</AppText>
@@ -197,9 +204,26 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
 
                   {/* Payment destinations */}
                   <AppText variant="caption" color={colors.textMute} style={styles.section}>PAYMENT DETAILS</AppText>
-                  <PaymentBlock p={payment[primaryKey]} primary />
-                  <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>Also accepted</AppText>
-                  <PaymentBlock p={payment[otherKey]} />
+                  {canPay ? (
+                    <PaymentBlock p={payment[primaryKey]} primary />
+                  ) : (
+                    <View style={styles.notRecorded}>
+                      <AppText variant="bodySemi">
+                        {payLoading ? 'Loading payment details…' : payError ? 'Couldn’t load payment details' : `${primaryKey} payment isn’t set up yet`}
+                      </AppText>
+                      {!payLoading ? (
+                        <AppText variant="label" color={colors.textLo}>
+                          {payError ? 'Check your connection and try again.' : `Orders in ${m.country} open as soon as the account details are added. Nothing is charged or recorded until then.`}
+                        </AppText>
+                      ) : null}
+                    </View>
+                  )}
+                  {payment[otherKey] ? (
+                    <>
+                      <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>Also accepted</AppText>
+                      <PaymentBlock p={payment[otherKey]} />
+                    </>
+                  ) : null}
 
                   {/* Delivery notice */}
                   {!isTip ? (
@@ -331,6 +355,7 @@ const styles = StyleSheet.create({
   stepNumText: { fontFamily: fonts.bodyBold, fontSize: 12, color: colors.accent },
   stepText: { flex: 1, lineHeight: 21 },
 
+  notRecorded: { gap: 4, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
   payCard: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
   payCardPrimary: { borderColor: colors.accent, backgroundColor: 'rgba(232,137,74,0.07)' },
   payHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
