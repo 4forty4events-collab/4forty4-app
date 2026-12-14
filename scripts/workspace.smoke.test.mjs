@@ -168,6 +168,14 @@ t('itinerary tab renders a live outing (current, custom, cancelled, saving stops
   assert.match(out, /Saving…/);
 });
 
+t('a saved stop awaiting its real id renders without "Saving…"', () => {
+  setFixture();
+  fixture.itin.items = fixture.itin.items.map((it) => (it.isPreview ? { ...it, isPreview: false, awaitingId: true } : it));
+  const out = text(render('itinerary'));
+  assert.match(out, /Stop preview-1/);
+  assert.doesNotMatch(out, /Saving…/);
+});
+
 t('chat tab renders replies, a missing reply target, pins, reactions and AI cards', () => {
   setFixture();
   const out = text(render('chat'));

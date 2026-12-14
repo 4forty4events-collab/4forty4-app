@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import {
   View, Image, TextInput, ScrollView, FlatList, TouchableOpacity, Pressable, KeyboardAvoidingView, Platform, Switch, ActivityIndicator, Modal, Alert, StyleSheet,
 } from 'react-native';
@@ -17,7 +17,7 @@ import {
   useSetTripBudget, useSetTripStatus,
   useToggleReaction, usePinMessage, useTripChatReads, useMarkChatRead,
 } from '../lib/coordination/hooks';
-import { CHAT_REACTIONS } from '../lib/coordination/coordinationRepository';
+import { CHAT_REACTIONS, normalizeTripMessage } from '../lib/coordination/coordinationRepository';
 import {
   useStartOuting, useCheckInStop, useCompleteStop, useSkipStop, useEndOuting,
   useTripPresence, useSetPresence,
@@ -382,35 +382,60 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // Realtime: one channel per trip. Any INSERT/DELETE on this trip's messages or
   // itinerary invalidates the matching query so human text + AI cards + pinned
   // stops sync across everyone's screens instantly (replaces the old polling).
+  // Names for messages applied straight from a realtime event (no refetch needed).
+  const namesRef = useRef(participantNames);
+  namesRef.current = participantNames;
   useEffect(() => {
     if (!tripId) return undefined;
-    const channel = supabase
-      .channel(`trip:${tripId}`)
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_messages', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_items', filter: `trip_id=eq.${tripId}` },
-        () => { qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }); qc.invalidateQueries({ queryKey: ['planVersion', tripId] }); })
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_participants', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }))
-      // Live Outing Mode rides the SAME channel rather than opening its own. A second
-      // subscription per trip would double the connection count for no benefit, and the
-      // two extra tables invalidate queries this channel already owns.
-      //
-      // `collaborative_trips` is filtered on id, not trip_id: starting or ending an
-      // outing updates the trip row itself, and without this the person who did not
-      // press the button would keep seeing the old state until a manual refetch.
-      .on('postgres_changes', { event: 'UPDATE', schema: 'public', table: 'collaborative_trips', filter: `id=eq.${tripId}` },
-        () => { qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }); qc.invalidateQueries({ queryKey: ['tripCards'] }); })
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_presence', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripPresence', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_item_alternatives', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripAlternatives', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_message_reactions', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_chat_reads', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripChatReads', tripId] }))
-      .subscribe();
-    return () => { supabase.removeChannel(channel); };
+    // A single PlanIt write fans out into many events (every renumbered stop, plus the
+    // plan_version bump on the trip for each row). Invalidating on every one restarted
+    // the in-flight refetch each time, so the screen only settled after the storm.
+    // Coalesce: one refetch per query, 200 ms after the last event for it.
+    const timers = new Map();
+    const refresh = (...keys) => keys.forEach((key) => {
+      const id = JSON.stringify(key);
+      clearTimeout(timers.get(id));
+      timers.set(id, setTimeout(() => { timers.delete(id); qc.invalidateQueries({ queryKey: key }); }, 200));
+    });
+    // Dev diagnostics: channel status, and each event's delivery delay measured from the
+    // database commit timestamp. Failures are always reported.
+    const seen = (table) => (payload) => {
+      if (__DEV__) {
+        const lag = payload?.commit_timestamp ? Date.now() - Date.parse(payload.commit_timestamp) : null;
+        console.info(`[realtime] trip:${tripId} ${table} ${payload?.eventType ?? ''}${lag != null ? ` +${lag}ms after commit` : ''}`);
+      }
+    };
+    const on = (channel, table, event, filter, handler) => channel.on('postgres_changes', { event, schema: 'public', table, filter },
+      (payload) => { seen(table)(payload); handler(payload); });
+
+    const channel = supabase.channel(`trip:${tripId}`);
+    // A new message (yours, a friend's, or the AI's) is shown from the event itself — the
+    // row is complete, only the author's name is looked up from the roster we have.
+    on(channel, 'trip_messages', '*', `trip_id=eq.${tripId}`, (payload) => {
+      const row = payload?.new;
+      if (payload?.eventType === 'INSERT' && row?.id) {
+        const names = new Map(Object.entries(namesRef.current ?? {}).map(([id, name]) => [id, { id, name }]));
+        const msg = { ...normalizeTripMessage(row, names), reactions: [] };
+        qc.setQueryData(['tripMessages', tripId], (old) => ((old ?? []).some((m) => m.id === msg.id) ? old : [...(old ?? []), msg]));
+      }
+      refresh(['tripMessages', tripId]);
+    });
+    on(channel, 'trip_items', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['planVersion', tripId]));
+    on(channel, 'trip_participants', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId]));
+    // Live Outing Mode rides the SAME channel rather than opening its own. `collaborative_trips`
+    // is filtered on id, not trip_id: starting or ending an outing updates the trip row
+    // itself, and without this the person who did not press the button would keep seeing
+    // the old state until a manual refetch.
+    on(channel, 'collaborative_trips', 'UPDATE', `id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['tripCards']));
+    on(channel, 'trip_presence', '*', `trip_id=eq.${tripId}`, () => refresh(['tripPresence', tripId]));
+    on(channel, 'trip_item_alternatives', '*', `trip_id=eq.${tripId}`, () => refresh(['tripAlternatives', tripId]));
+    on(channel, 'trip_message_reactions', '*', `trip_id=eq.${tripId}`, () => refresh(['tripMessages', tripId]));
+    on(channel, 'trip_chat_reads', '*', `trip_id=eq.${tripId}`, () => refresh(['tripChatReads', tripId]));
+    channel.subscribe((status, err) => {
+      if (status === 'SUBSCRIBED') { if (__DEV__) console.info(`[realtime] trip:${tripId} SUBSCRIBED`); }
+      else console.warn(`[realtime] trip:${tripId} ${status}${err ? `: ${err.message ?? err}` : ''}`);
+    });
+    return () => { timers.forEach(clearTimeout); supabase.removeChannel(channel); };
   }, [tripId, qc]);
 
   // Two explicit actions share one composer. Send posts a normal group message
@@ -419,12 +444,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const submitMessage = (askAi) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
     const body = draft.trim();
-    // One send at a time: return/Enter bypasses the disabled button, and a second
-    // mutate while the first is in flight drops the first one's callbacks.
-    if (!body || send.isPending) return;
-    send.mutate({ body, askAi: !!askAi, replyTo: replyTo?.id ?? null }, {
-      onSuccess: () => { setDraft(''); setReplyTo(null); },
-      onError: (e) => Alert.alert('Message not sent', String(e?.message ?? e)),
+    if (!body) return;
+    // Clear at once, so anything typed next is a NEW message. Each send has its own
+    // promise (mutateAsync), so overlapping sends each finish or fail on their own; a
+    // failed one puts its text back in front of whatever has been typed since.
+    const reply = replyTo;
+    setDraft('');
+    setReplyTo(null);
+    send.mutateAsync({ body, askAi: !!askAi, replyTo: reply?.id ?? null }).catch((e) => {
+      setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body));
+      setReplyTo((cur) => cur ?? reply);
+      Alert.alert('Message not sent', String(e?.message ?? e));
     });
   };
   const onSend = () => submitMessage(false);
@@ -466,14 +496,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   };
 
   const renderStop = (it, list, idx, showTimes) => {
-    // A stop still being saved: shown, but not editable until it has a real id.
+    // A stop still being saved shows "Saving…". Once saved but before its real id has
+    // arrived it looks normal, but stays inert — every action needs the id.
     const saving = !!it.isPreview;
+    const inert = saving || !!it.awaitingId;
     const first = idx === 0;
     const last = idx === list.length - 1;
     const isEvent = it.kind === 'event';
     const card = (
       <View style={[styles.stopCard, saving && styles.stopSaving]}>
-        <Pressable style={styles.stopMain} disabled={saving} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
+        <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
           accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
           {it.coverImageUrl ? (
             <Image source={{ uri: it.coverImageUrl }} style={styles.stopThumb} />
@@ -498,7 +530,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             />
           </View>
         </Pressable>
-        {canEdit && !saving ? (
+        {canEdit && !inert ? (
           <View style={styles.itemControls}>
             <TouchableOpacity onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
               <Icon name="chevronUp" size={17} color={first ? colors.textMute : colors.textLo} />
@@ -526,7 +558,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <View style={[styles.railDot, it.state === 'current' && styles.railDotCurrent, (it.state === 'completed' || it.state === 'skipped') && styles.railDotDone]} />
           {!last ? <View style={styles.railLine} /> : null}
         </View>
-        {canEdit && !saving ? (
+        {canEdit && !inert ? (
           <View style={styles.stopFlex}>
             <Swipeable renderRightActions={() => (
               <TouchableOpacity style={styles.swipeDelete} onPress={() => removeItem.mutate(it.id)}><Icon name="trash" size={22} color="#fff" /></TouchableOpacity>
@@ -858,17 +890,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
             <TouchableOpacity
-              style={[styles.aiSparkBtn, (send.isPending || !draft.trim()) && styles.composerDisabled]}
+              style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onAskAi}
-              disabled={send.isPending || !draft.trim()}
+              disabled={!draft.trim()}
               accessibilityLabel={t('coordination.askAi')}
             >
               {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
             <TouchableOpacity
-              style={[styles.sendBtn, (send.isPending || !draft.trim()) && styles.composerDisabled]}
+              style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onSend}
-              disabled={send.isPending || !draft.trim()}
+              disabled={!draft.trim()}
               accessibilityLabel="Send"
             >
               <Icon name="send" size={18} color={colors.onAccent} />
