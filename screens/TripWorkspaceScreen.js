@@ -108,6 +108,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [addOpen, setAddOpen] = useState(false);
   const [placement, setPlacement] = useState(null);       // { role, after } awaiting a catalog pick
   const [replyTo, setReplyTo] = useState(null);           // message being replied to
+  const composerRef = useRef(null);
   const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
   const { data: itin } = useTripItinerary(tripId);
   const trip = itin?.trip;
@@ -451,6 +452,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     const reply = replyTo;
     setDraft('');
     setReplyTo(null);
+    // Pressing Send/Ask AI moves focus to the button on web; put it back in the box.
+    composerRef.current?.focus?.();
     send.mutateAsync({ body, askAi: !!askAi, replyTo: reply?.id ?? null }).catch((e) => {
       setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body));
       setReplyTo((cur) => cur ?? reply);
@@ -882,10 +885,15 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               </TouchableOpacity>
             ) : null}
             <TextInput
+              ref={composerRef}
               style={styles.composerInput}
               value={draft} onChangeText={setDraft}
               placeholder="Ask AI anything…" placeholderTextColor={colors.textMute}
               onSubmitEditing={onSend} returnKeyType="send"
+              // Keep the keyboard up and the cursor in the box between messages.
+              // Native RN 0.81 reads submitBehavior; react-native-web 0.21 only blurOnSubmit.
+              submitBehavior="submit"
+              blurOnSubmit={false}
             />
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
