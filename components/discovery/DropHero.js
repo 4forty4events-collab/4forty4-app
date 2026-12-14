@@ -250,7 +250,7 @@ export function DropHero({ state, onPressDetail, flush }) {
           <BlurView
             intensity={75}
             tint="dark"
-            experimentalBlurMethod="dimezisBlurView"
+            blurMethod="dimezisBlurView"
             style={StyleSheet.absoluteFill}
           />
           <View style={[StyleSheet.absoluteFill, styles.veilTint]} pointerEvents="none" />

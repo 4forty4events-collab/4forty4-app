@@ -62,7 +62,9 @@
           "locationWhenInUsePermission": "Purday uses your location to show places and events near you on the map and sorted by distance."
         }
       ],
-      "expo-notifications"
+      "expo-notifications",
+      "expo-image",
+      "expo-web-browser"
     ]
   }
 }
