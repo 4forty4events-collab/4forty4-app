@@ -1,6 +1,6 @@
 # Expo SDK 54 → 58 upgrade plan
 
-Status: **PLAN ONLY — awaiting approval. No code changes are made by this document.**
+Status: **APPROVED 2026-12-15** (including dropping iOS < 16.4). Executing step by step on this branch.
 Branch: `sdk-58-upgrade-plan` (from `master` at `451ff86`). Written 2026-12-15.
 
 ## Why
@@ -212,8 +212,28 @@ The flow (`screens/SignInScreen.js`, `lib/auth/useGoogleAuth.js`): `Linking.crea
 One commit per SDK step on this branch; `master` is untouched until 58 passes on device.
 Rolling back = reset the branch to the previous step's commit and delete `android/` + `node_modules`.
 
-## Decisions needed before starting
+## Decisions (resolved 2026-12-15)
 
-1. Approve this plan.
-2. Accept dropping iOS < 16.4 devices (Step 2).
-3. Who runs the EAS dev/preview builds at Step 4 (needed for maps, R8 and iOS OAuth checks).
+1. Plan approved.
+2. Dropping iOS < 16.4 accepted.
+3. EAS builds are run from this machine (the CLI is signed in to the `4forty4_events` account).
+
+## Getting a build to a first tester: Android APK vs TestFlight
+
+Neither route needs SDK 58. That requirement only applies to the **store Expo Go app**. A
+standalone or preview build carries its own native runtime, so an SDK 54 build installs and
+runs on any supported phone.
+
+| | EAS Android preview APK (internal distribution) | TestFlight (iOS) |
+|---|---|---|
+| Account cost | Expo account (free plan works; builds queue at lower priority) | **Apple Developer Program, US$99/year**, plus the Expo account |
+| Per-build cost | Counts against the EAS plan's monthly build allowance | Same, plus App Store Connect processing |
+| Needs | `eas build --profile preview --platform android` (profile already in `eas.json`: `distribution: internal`, `buildType: apk`) | An Apple Developer membership in the business's name, an App Store Connect app record for `com.fourforty4events.app`, `eas build --platform ios --profile production` then `eas submit -p ios` |
+| Signing | EAS-managed keystore (created 2026-12-15) | EAS can create certificates and profiles, but only after signing in with the Apple account |
+| Getting it to the tester | Send the build page link or QR. The tester taps it, downloads the `.apk` and allows "install unknown apps" for the browser | Internal testers (App Store Connect users) get it straight away. **External** testers need Beta App Review (usually about a day), then an email or public link via the TestFlight app |
+| Time to first install | About 15–40 min of build queue | Days the first time (enrolment and verification, then review) |
+| Blockers today | None | The Apple membership is a purchase and legal enrolment only the owner can make |
+
+Recommendation: send the APK to the first tester now. Do TestFlight once the Apple Developer
+membership exists. Either way, Google sign-in from a build needs `fourty4://auth-callback` (or
+`fourty4://**`) on the Supabase **Authentication → URL Configuration → Redirect URLs** list.
