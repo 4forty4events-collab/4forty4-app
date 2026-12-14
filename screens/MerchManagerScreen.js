@@ -317,7 +317,7 @@ export default function MerchManagerScreen({ navigation }) {
           {loading ? (
             <AppText variant="body" color={colors.textLo}>Loading…</AppText>
           ) : items.length === 0 ? (
-            <AppText variant="body" color={colors.textLo}>No products yet — add your first above. The store shows the built-in demo pieces until you do.</AppText>
+            <AppText variant="body" color={colors.textLo}>No products yet — add your first above. The store shows an empty collection until you do.</AppText>
           ) : (
             items.map((p) => (
               <View key={p.id} style={[styles.listRow, !p.active && styles.listRowMuted]}>

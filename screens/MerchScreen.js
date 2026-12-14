@@ -9,7 +9,7 @@ import { LookbookCard } from '../components/merch/LookbookCard';
 import { TipJarCard } from '../components/merch/TipJarCard';
 import { MerchCheckoutSheet } from '../components/merch/MerchCheckoutSheet';
 import { useMerchProducts } from '../lib/merch/hooks';
-import { BRAND, PRODUCTS, PROCEEDS_TAG, MARKETS, formatPrice } from '../components/merch/catalog';
+import { BRAND, PROCEEDS_TAG, MARKETS, formatPrice } from '../components/merch/catalog';
 
 // The Merch & Support lookbook — an ultra-premium storefront for the TOZVINZWISISA
 // capsule that funds the platform. Editorial, spacious, image-forward. Checkout is
@@ -20,10 +20,10 @@ export default function MerchScreen({ navigation }) {
   const m = MARKETS[market] ?? MARKETS.DZ;
   const [order, setOrder] = useState(null); // { title, subtitle, priceLabel } | null
 
-  // Live catalog from the admin-managed table; falls back to the built-in demo pieces
-  // when empty/unreachable (offline, or before the merch_products migration is applied).
-  const { data: liveProducts } = useMerchProducts();
-  const products = liveProducts && liveProducts.length ? liveProducts : PRODUCTS;
+  // Only what's actually for sale: the admin-managed merch_products table. Offline or
+  // empty says so — a built-in list could show pieces (or prices) that aren't real.
+  const { data: liveProducts, isLoading: productsLoading, isError: productsError, refetch } = useMerchProducts();
+  const products = liveProducts ?? [];
 
   const openProduct = (p) =>
     setOrder({
@@ -72,6 +72,18 @@ export default function MerchScreen({ navigation }) {
         {products.map((p) => (
           <LookbookCard key={p.id} product={p} market={market} onPress={() => openProduct(p)} />
         ))}
+        {!products.length ? (
+          <View style={styles.collectionEmpty}>
+            <AppText variant="body" color={colors.textLo}>
+              {productsLoading ? 'Loading the collection…' : productsError ? 'Couldn’t load the collection.' : 'The next drop isn’t up yet.'}
+            </AppText>
+            {productsError ? (
+              <TouchableOpacity onPress={() => refetch()} hitSlop={8}>
+                <AppText variant="label" color={colors.accent2}>Try again</AppText>
+              </TouchableOpacity>
+            ) : null}
+          </View>
+        ) : null}
 
         {/* Direct support */}
         <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>OR JUST SUPPORT</AppText>
@@ -94,6 +106,7 @@ export default function MerchScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  collectionEmpty: { gap: space.sm, paddingVertical: space.lg, alignItems: 'flex-start' },
   container: { flex: 1, backgroundColor: colors.bgBase },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.sm },
   content: { paddingHorizontal: space.lg, paddingTop: space.md },

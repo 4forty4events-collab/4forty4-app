@@ -32,7 +32,6 @@ import { FriendsActivityCard } from '../components/feed/FriendsActivityCard';
 import { CreateMenuSheet } from '../components/feed/CreateMenuSheet';
 import { LivePulse } from '../components/feed/LivePulse';
 import { StoryViewer } from '../components/feed/StoryViewer';
-import { DEMO_FEED, DEMO_STORIES, DEMO_EVENT } from '../components/feed/demoFeed';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
@@ -135,24 +134,23 @@ export default function BrowseScreen({ navigation, route }) {
   const eventQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
   const { items: eventItems = [] } = useDiscovery(eventQuery, { enabled: pill === 'foryou' });
 
-  // Demo showcase: only when For You has finished loading with NO real posts. Sample
-  // content (see demoFeed) fills the screen so it looks alive; real posts replace it.
-  const useDemo = pill === 'foryou' && !postsLoading && posts.length === 0;
-  const trendingEvent = eventItems[0] ?? (useDemo ? DEMO_EVENT : null);
+  // Real content only (Design Bible: nothing displayed may be fabricated). An empty For
+  // You shows the empty state, which invites the first post — never sample people, posts,
+  // like counts or "verified" badges.
+  const trendingEvent = eventItems[0] ?? null;
 
   // The stories tray, in priority order: real active stories (authors with unexpired
-  // stories) → people you follow (open their profile) → sample handles on an empty
-  // feed. Real story authors carry a `.stories` array the viewer plays.
+  // stories) → people you follow (open their profile). Real story authors carry a
+  // `.stories` array the viewer plays.
   const storyPeople = useMemo(
-    () => (storyGroups.length ? storyGroups : people.length ? people : useDemo ? DEMO_STORIES : []),
-    [storyGroups, people, useDemo],
+    () => (storyGroups.length ? storyGroups : people.length ? people : []),
+    [storyGroups, people],
   );
 
   // Split the For You posts into the immersive slots so nothing repeats: a hero, a
   // multi-photo carousel, a Trending strip, a friends-activity feature, then the rest.
   const feed = useMemo(() => {
     if (pill !== 'foryou') return { hero: null, carousel: null, trendingPosts: [], friendsPost: null, recent: posts };
-    if (useDemo) return DEMO_FEED;
     if (posts.length === 0) return { hero: null, carousel: null, trendingPosts: [], friendsPost: null, recent: [] };
     const key = (p) => `${p.source}-${p.id}`;
     const used = new Set();
@@ -167,7 +165,7 @@ export default function BrowseScreen({ navigation, route }) {
     if (friendsPost) used.add(key(friendsPost));
     const recent = posts.filter((p) => !used.has(key(p)));
     return { hero, carousel, trendingPosts, friendsPost, recent };
-  }, [pill, useDemo, posts]);
+  }, [pill, posts]);
 
   // Seed like state from the server once posts arrive (keyed by `${source}-${id}` so review
   // "helpful" and post likes never collide). Reviews use helpful-reactions; posts use likes.
@@ -199,14 +197,12 @@ export default function BrowseScreen({ navigation, route }) {
 
   const openPlace = useCallback((place) => {
     if (!place) return;
-    if (place.demo) { navigation.navigate('Search'); return; } // sample card → explore real places
     navigation.navigate('ListingDetail', place.title ? { item: place } : { id: place.id, kind: place.kind });
   }, [navigation]);
 
   const onToggleSave = useCallback((target, next) => {
     if (!target) return;
     const key = `${target.kind}-${target.id}`;
-    if (target.demo) { setSavedMap((m) => ({ ...m, [key]: next })); return; } // sample — local only
     if (!requireAuth()) return;
     setSavedMap((m) => ({ ...m, [key]: next }));
     const op = next ? addSave(userId, target.kind, target.id) : removeSave(userId, target.kind, target.id);
@@ -215,7 +211,6 @@ export default function BrowseScreen({ navigation, route }) {
 
   const onToggleLike = useCallback((post, next) => {
     const key = `${post.source}-${post.id}`;
-    if (post.source === 'demo') { setLikedMap((m) => ({ ...m, [key]: next })); return; } // sample — local only
     if (!requireAuth()) return;
     setLikedMap((m) => ({ ...m, [key]: next }));
     const op = post.source === 'post' ? setPostLike(userId, post.id, next) : setHelpful(userId, post.id, next);
@@ -259,35 +254,31 @@ export default function BrowseScreen({ navigation, route }) {
   }, [navigation, requireAuth, userId]);
 
   const onOpenActor = useCallback((actorId) => {
-    if (!actorId || String(actorId).startsWith('demo')) return; // sample story — no real profile
+    if (!actorId) return;
     navigation.navigate('PublicProfile', { userId: actorId });
   }, [navigation]);
 
-  // Tapping a tray entry: a real story author plays their story set in the viewer; the
-  // sample handles play the demo set; a followed person with no active story opens their
-  // profile (there's nothing to view).
+  // Tapping a tray entry: a story author plays their story set in the viewer; a followed
+  // person with no active story opens their profile (there's nothing to view).
   const onOpenStory = useCallback((p) => {
     if (!p) return;
     if (Array.isArray(p.stories) && p.stories.length) { setOpenStories(p.stories); return; }
-    if (String(p.id).startsWith('demo')) { setOpenStories(DEMO_STORIES); return; }
     navigation.navigate('PublicProfile', { userId: p.id });
   }, [navigation]);
 
   // Seed which of the open author's stories I've already liked (real stories only).
   useEffect(() => {
     if (!userId || !openStories?.length) return;
-    const realIds = openStories.map((s) => s.id).filter((id) => !String(id).startsWith('demo'));
-    if (!realIds.length) return;
+    const ids = openStories.map((s) => s.id);
     let cancelled = false;
-    fetchMyStoryLikes(userId, realIds).then((set) => { if (!cancelled) setStoryLikes(set); }).catch(() => {});
+    fetchMyStoryLikes(userId, ids).then((set) => { if (!cancelled) setStoryLikes(set); }).catch(() => {});
     return () => { cancelled = true; };
   }, [userId, openStories]);
 
-  // Story like: private reaction (optimistic). Sample stories stay local.
+  // Story like: private reaction (optimistic).
   const onToggleStoryLike = useCallback((storyId, on) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
     setStoryLikes((prev) => { const n = new Set(prev); if (on) n.add(storyId); else n.delete(storyId); return n; });
-    if (String(storyId).startsWith('demo')) return; // sample — no DB write
     setStoryLike(userId, storyId, on).catch(() => {
       setStoryLikes((prev) => { const n = new Set(prev); if (on) n.delete(storyId); else n.add(storyId); return n; });
     });
@@ -296,10 +287,7 @@ export default function BrowseScreen({ navigation, route }) {
   // Story reply: sends a DM to the poster (never a public comment) and opens the thread.
   const onStoryReply = useCallback(({ authorId, storyId, text }) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
-    if (!authorId || String(authorId).startsWith('demo')) {
-      Alert.alert('Sample story', 'Replies open up once people post real stories.');
-      return;
-    }
+    if (!authorId) return;
     const author = storyPeople.find((p) => p.id === authorId);
     sendMessage({ senderId: userId, recipientId: authorId, body: text, storyId })
       .then(() => {
@@ -321,7 +309,7 @@ export default function BrowseScreen({ navigation, route }) {
   // The Live pill is the same ranked feed narrowed to posts still in their present tense.
   // It reads from `posts` (not `feed.recent`) so nothing is held back by the For You slots.
   const livePosts = useMemo(() => (isLive ? liveNow(posts) : []), [isLive, posts]);
-  // For You always renders the immersive post layout (real posts, or the demo seed when empty).
+  // For You always renders the immersive post layout; with no posts it shows the empty state.
   const usePosts = isForYou || isLive;
   const mainData = isFriends ? activityRows : isLive ? livePosts : isForYou ? feed.recent : listingItems;
   const renderKind = isFriends ? 'activity' : usePosts ? 'post' : 'listing';
@@ -467,7 +455,7 @@ export default function BrowseScreen({ navigation, route }) {
             event={trendingEvent}
             carousel={feed.carousel}
             posts={feed.trendingPosts}
-            onOpenEvent={(ev) => (ev.demo ? navigation.navigate('DailyPulse') : navigation.navigate('ListingDetail', { item: ev }))}
+            onOpenEvent={(ev) => navigation.navigate('ListingDetail', { item: ev })}
             onOpenPost={(p) => openPlace(p.place)}
           />
         </View>

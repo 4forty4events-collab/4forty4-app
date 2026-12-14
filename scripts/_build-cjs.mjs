@@ -16,6 +16,7 @@ const FILES = [
   'lib/safety/visibility.js',
   'lib/planit/scenario.js',
   'lib/money.js',
+  'components/merch/paymentConfig.js',
 ];
 for (const f of FILES) {
   const { code } = babel.transformFileSync(f, {
