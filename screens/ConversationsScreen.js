@@ -3,6 +3,7 @@ import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet } from 
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useConversations } from '../lib/social/hooks';
+import { useMessageRequestCount } from '../lib/social/tagHooks';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space } from '../lib/theme';
 
@@ -26,6 +27,9 @@ export default function ConversationsScreen({ navigation }) {
   const meId = session?.user?.id ?? null;
   const insets = useSafeAreaInsets();
   const { data: conversations = [], isLoading, refetch, isRefetching } = useConversations(meId);
+  // Backed by the same server function the requests list is, so the badge cannot
+  // disagree with what the screen actually shows.
+  const { data: requestCount = 0 } = useMessageRequestCount(!!meId);
 
   const open = (c) => navigation.navigate('DmThread', { otherUserId: c.otherId, otherName: c.name ?? 'Chat' });
 
@@ -70,6 +74,23 @@ export default function ConversationsScreen({ navigation }) {
           contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.md }]}
           refreshing={isRefetching}
           onRefresh={refetch}
+          /* Requests sit ABOVE the inbox but are not part of it: they are people who are
+             not yet allowed to reach you. Hidden entirely at zero rather than rendered as
+             an empty row, so the inbox stays quiet when nobody is asking. */
+          ListHeaderComponent={requestCount > 0 ? (
+            <TouchableOpacity
+              style={styles.requestRow}
+              onPress={() => navigation.navigate('MessageRequests')}
+              accessibilityRole="button"
+              accessibilityLabel={`${requestCount} message ${requestCount === 1 ? 'request' : 'requests'}`}
+            >
+              <View style={styles.requestBadge}>
+                <AppText variant="caption" color={colors.onAccent}>{requestCount}</AppText>
+              </View>
+              <AppText variant="bodySemi" style={{ flex: 1 }}>Message requests</AppText>
+              <AppText variant="label" color={colors.textLo}>Review</AppText>
+            </TouchableOpacity>
+          ) : null}
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo} style={styles.emptyText}>No messages yet.</AppText>
@@ -83,6 +104,8 @@ export default function ConversationsScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  requestRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
+  requestBadge: { minWidth: 24, height: 24, paddingHorizontal: 6, borderRadius: 12, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 80, gap: 4 },
   emptyText: { textAlign: 'center' },

@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import {
   View, Image, TextInput, ScrollView, FlatList, TouchableOpacity, Pressable, KeyboardAvoidingView, Platform, Switch, ActivityIndicator, Modal, Alert, StyleSheet,
 } from 'react-native';
@@ -15,7 +15,18 @@ import {
   useUpdateTripItem, useReorderTripItems, useAdminDeleteTrip,
   useTripMessages, useSendTripMessage, useSetTripPublic, useSubscribeToTrip,
   useSetTripBudget, useSetTripStatus,
+  useToggleReaction, usePinMessage, useTripChatReads, useMarkChatRead,
 } from '../lib/coordination/hooks';
+import { CHAT_REACTIONS, normalizeTripMessage } from '../lib/coordination/coordinationRepository';
+import {
+  useStartOuting, useCheckInStop, useCompleteStop, useSkipStop, useEndOuting,
+  useTripPresence, useSetPresence,
+} from '../lib/live/hooks';
+import { useLiveLocation } from '../lib/live/useLiveLocation';
+import { navigateToStop } from '../lib/live/navigate';
+import { LiveOutingPanel } from '../components/live/LiveOutingPanel';
+import { OutingSummarySheet } from '../components/live/OutingSummarySheet';
+import { LiveDot } from '../components/live/LiveDot';
 import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
@@ -24,6 +35,32 @@ import { Button } from '../components/ui/Button';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { StopSheet } from '../components/planit/StopSheet';
+import { StopBadges } from '../components/planit/StopBadges';
+import { WhatIfSheet } from '../components/planit/WhatIfSheet';
+import { AddPlaceSheet } from '../components/planit/AddPlaceSheet';
+import { useAlternativesByItem, usePlanVersion, useApplyPlanChanges, useAddAlternative } from '../lib/planit/hooks';
+import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps, applyOps } from '../lib/planit/scenario';
+import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
+import { formatMoney } from '../lib/money';
+
+// A stop's place in the run of the day, in words. Returns null on an outing that hasn't
+// started, so a plan's timeline stays clean.
+function stopStateLabel(it) {
+  switch (it?.state) {
+    case 'current':   return it.arrivedAt ? (it.checkinVerified ? 'HERE NOW - CONFIRMED' : 'HERE NOW') : 'NEXT UP';
+    case 'completed': return it.checkinVerified ? 'DONE - CONFIRMED' : 'DONE';
+    case 'skipped':   return 'SKIPPED';
+    case 'cancelled': return 'CANCELLED';
+    default:          return null;
+  }
+}
+
+function stopStateColor(it) {
+  if (it?.state === 'current') return colors.accent;
+  if (it?.state === 'completed') return it.checkinVerified ? colors.success : colors.textLo;
+  return colors.textMute;
+}
 
 function groupByDay(items) {
   const map = new Map();
@@ -63,6 +100,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [editTime, setEditTime] = useState('');
   const [budgetOpen, setBudgetOpen] = useState(false);
   const [budgetDraft, setBudgetDraft] = useState('');
+  const [summaryOpen, setSummaryOpen] = useState(false);
+  // PlanIt surfaces. All are sheets over the itinerary, so closing one returns you to
+  // exactly where you were in the timeline.
+  const [sheetStop, setSheetStop] = useState(null);       // { id, page }
+  const [whatIfOpen, setWhatIfOpen] = useState(false);
+  const [addOpen, setAddOpen] = useState(false);
+  const [placement, setPlacement] = useState(null);       // { role, after } awaiting a catalog pick
+  const [replyTo, setReplyTo] = useState(null);           // message being replied to
+  const composerRef = useRef(null);
+  const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
   const { data: itin } = useTripItinerary(tripId);
   const trip = itin?.trip;
 
@@ -87,6 +134,107 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const subscribe = useSubscribeToTrip(userId, tripId);
   const { data: messages = [] } = useTripMessages(tripId);
   const send = useSendTripMessage(tripId, userId);
+  const { byItem: altsByItem } = useAlternativesByItem(tripId);
+  const planVersion = usePlanVersion(canEdit ? tripId : null);
+  const applyChanges = useApplyPlanChanges(tripId);
+  const addAlt = useAddAlternative(tripId);
+  const toggleReact = useToggleReaction(tripId, userId);
+  const pinMsg = usePinMessage(tripId);
+  const markRead = useMarkChatRead(tripId, userId);
+
+  // ---- Live Outing Mode ----------------------------------------------------
+  // The outing stops being a plan and becomes a thing that is happening. Every state
+  // change goes through an RPC (start/check-in/complete/skip/end) rather than a direct
+  // update, so two phones driving the same outing cannot disagree about which stop is
+  // current — the server owns that decision.
+  const isLive = trip?.status === 'live';
+  const isCompleted = trip?.status === 'completed';
+
+  // Location tracking is gated on BOTH the outing being live and the viewer being able
+  // to drive it. A visitor reading a public live outing gets no permission prompt and no
+  // timer, because nothing they can do needs a fix.
+  const { coords, status: locationStatus } = useLiveLocation(isLive && canEdit);
+
+  const startOuting = useStartOuting(tripId);
+  const checkIn = useCheckInStop(tripId);
+  const completeStop = useCompleteStop(tripId);
+  const skipStop = useSkipStop(tripId);
+  const endOuting = useEndOuting(tripId);
+  const { data: presence = [] } = useTripPresence(tripId, isLive);
+  const setPresence = useSetPresence(tripId);
+
+  // ---- Outing chat ----------------------------------------------------------
+  // Only the roster can write (trip_messages insert policy), and a completed outing's
+  // chat is read-only — it is the memory of the day. The composer follows the server's
+  // rule instead of offering a Send that would be refused.
+  const canChat = !!myParticipant && !isCompleted;
+  const { data: chatReads = [] } = useTripChatReads(tripId, tab === 'chat' && !!myParticipant);
+  const msgById = useMemo(() => new Map(messages.map((m) => [m.id, m])), [messages]);
+  const pinned = useMemo(
+    () => messages.filter((m) => m.pinnedAt).sort((a, b) => String(b.pinnedAt).localeCompare(String(a.pinnedAt)))[0] ?? null,
+    [messages],
+  );
+  const participantNames = useMemo(
+    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? 'Explorer'])),
+    [itin],
+  );
+  // "Seen by" sits under my most recent message only, and lists people whose read marker
+  // is at or after it. No marker = not listed; silence is never shown as "unread".
+  const lastMine = useMemo(() => [...messages].reverse().find((m) => m.userId === userId && !m.isAiResponse) ?? null, [messages, userId]);
+  const seenBy = useMemo(() => {
+    if (!lastMine) return [];
+    return chatReads
+      .filter((r) => r.userId !== userId && String(r.lastReadAt) >= String(lastMine.createdAt))
+      .map((r) => participantNames[r.userId])
+      .filter(Boolean);
+  }, [chatReads, lastMine, userId, participantNames]);
+  const newestMsgId = messages[messages.length - 1]?.id ?? null;
+  useEffect(() => {
+    if (tab === 'chat' && myParticipant && userId && newestMsgId) markRead.mutate();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tab, newestMsgId, !!myParticipant, userId]);
+
+  const myPresence = presence.find((p) => p.userId === userId)?.state ?? null;
+  const liveBusy = checkIn.isPending || completeStop.isPending || skipStop.isPending || endOuting.isPending;
+
+  // Every live mutation reports failure. `useLiveMutation` has no onError of its own, so
+  // without this a refused complete/skip (a viewer tapping through a stale screen, or a
+  // lost connection) did nothing at all and said nothing - a silent failure.
+  const liveFail = (what) => (e) => Alert.alert(`Could not ${what}`, String(e?.message ?? e));
+
+  const onCheckIn = (stop) => {
+    // Coordinates are SENT so the server can measure the distance, and are never stored.
+    // An unverified arrival is still recorded — you may check in from anywhere; it simply
+    // isn't marked confirmed, the same rule a Live post follows.
+    checkIn.mutate({ itemId: stop.id, coords }, {
+      onSuccess: (res) => {
+        if (!res?.verified && coords) {
+          Alert.alert('Checked in', 'We couldn’t confirm you’re at this stop, so the arrival is recorded but not marked as confirmed.');
+        }
+      },
+      onError: (e) => Alert.alert('Could not check in', String(e?.message ?? e)),
+    });
+  };
+
+  const onEndOuting = () => {
+    const finish = () => endOuting.mutate(undefined, {
+      onSuccess: () => setSummaryOpen(true),
+      onError: (e) => Alert.alert('Could not end the outing', String(e?.message ?? e)),
+    });
+    const msg = 'End this outing? Any stop still ahead is marked skipped, and the outing moves to your past outings.';
+    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) finish(); return; }
+    Alert.alert('End outing', msg, [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: 'End outing', style: 'destructive', onPress: finish },
+    ]);
+  };
+
+  // Sharing the day afterwards is the whole point of the loop — the composer is seeded
+  // with the outing so the post carries its trip_id (posts.trip_id already exists).
+  const onShareOuting = () => {
+    setSummaryOpen(false);
+    navigation.navigate('ComposeMoment', { tripId, tripTitle: title });
+  };
 
   const openDetail = (kind, id) => { if (kind && id) navigation.navigate('ListingDetail', { id, kind }); };
   const onAddBundle = (items) => addItems.mutate(
@@ -97,8 +245,59 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const onPickVenue = (venue) => {
     setPickerOpen(false);
     if (!venue?.id) return;
+    if (placement) {
+      const p = placement; setPlacement(null);
+      placeStop({ kind: 'venue', id: venue.id, role: p.role }, p.after, { listing: venue });
+      return;
+    }
     addItem.mutate({ target: { type: 'venue', id: venue.id }, sortOrder: appendSortOrder() });
   };
+
+  // My Picks: insert + renumber as ONE versioned write, so a placed stop can never land
+  // in an ambiguous order or over an edit someone else just made.
+  const placeStop = (add, afterId, { onDone, listing } = {}) => {
+    const ops = placementOps(itin?.items ?? [], afterId, add);
+    // What the plan will look like, shown while the write is in flight (same pure
+    // applyOps as What-If). Only what we actually know about the place is shown.
+    const { items: preview } = applyOps(itin?.items ?? [], ops, {
+      lookupListing: () => (listing ? { title: listing.name ?? listing.title ?? null, coverImageUrl: listing.coverImageUrl ?? null } : null),
+    });
+    const run = (version) => applyChanges.mutate({ baseVersion: version, ops, preview }, {
+      onSuccess: () => { setAddOpen(false); onDone?.(); },
+      onError: (e) => Alert.alert('Could not add that place', String(e?.message ?? e)),
+    });
+    if (planVersion.data != null) run(planVersion.data);
+    else planVersion.refetch().then((r) => (r.data != null ? run(r.data) : Alert.alert('Could not add that place', 'Check your connection and try again.')));
+  };
+
+  const onSubmitCustom = (place, { role, after }) => {
+    let clean;
+    try { clean = sanitizeCustomPlace(place); } catch (e) { Alert.alert('Add a place', String(e?.message ?? e)); return; }
+    placeStop({ kind: 'custom', place: clean, role }, after);
+  };
+
+  // "Ask Purday" about one stop: a real curator request scoped to that stop. The server
+  // resolves the stop itself; the answer arrives in the chat as a card.
+  // The text is the user's choice (a quick option or their own words). Quick options
+  // deliberately don't embed the stop's name: the curator reads keywords from the whole
+  // message, and a name like "Budget Inn" or "Restaurant X" would hijack the path.
+  const onAskAboutStop = (stop, ask) => {
+    if (!userId) { navigation.navigate('SignIn'); return; }
+    const body = String(ask ?? '').trim();
+    if (!body || send.isPending) return;
+    setTab('chat');
+    send.mutate(
+      { body, askAi: true, itemId: stop.id },
+      { onError: (e) => Alert.alert('Could not ask Purday', String(e?.message ?? e)) },
+    );
+  };
+
+  // Live capture: the moment attaches to the stop it was taken at — no manual tagging.
+  const onCaptureAtStop = (stop) => navigation.navigate('ComposeMoment', {
+    tripId, tripTitle: title, tripItemId: stop.id,
+    place: stop.kind !== 'custom' && stop.targetId ? { kind: stop.kind, id: stop.targetId, name: stop.title } : null,
+    experienceType: stop.state === 'current' && stop.arrivedAt && stop.kind !== 'custom' ? 'live' : 'memory',
+  });
 
   // Reorder within a day group: renumber the whole group so ties (single AI adds
   // default to sort_order 0) can't leave the order ambiguous.
@@ -130,10 +329,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // absent (no budget set, or venues with no price) — the bar only shows when the
   // owner has actually committed to a number.
   const budgetTotal = Number(trip?.budget) || 0;
-  const spent = useMemo(
-    () => (itin?.items ?? []).reduce((sum, it) => sum + (Number(it.pricePerPerson) || 0), 0),
-    [itin],
-  );
+  // PlanIt totals: your estimate beats the listed price, skipped/cancelled stops don't
+  // count, and unpriced stops are COUNTED as unpriced rather than silently added as 0.
+  const totals = useMemo(() => planTotals(itin?.items ?? [], { budget: budgetTotal || null }), [itin, budgetTotal]);
+  const conflicts = useMemo(() => scheduleConflicts(itin?.items ?? []), [itin]);
+  const conflictIds = useMemo(() => new Set(conflicts.map((c) => c.itemId)), [conflicts]);
+  const spent = totals.total;
   const budgetPct = budgetTotal > 0 ? Math.min(100, Math.round((spent / budgetTotal) * 100)) : 0;
   const overBudget = budgetTotal > 0 && spent > budgetTotal;
   const isCancelled = trip?.status === 'cancelled';
@@ -167,11 +368,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   };
 
   const qc = useQueryClient();
+  // The sheet follows the LIVE row, so a realtime change (a switch by a friend) shows.
+  const sheetStopItem = sheetStop ? (itin?.items ?? []).find((it) => it.id === sheetStop.id) ?? null : null;
   const days = useMemo(() => groupByDay(itin?.items ?? []), [itin]);
 
   // Cinematic hero: the first stop's photo, the outing's date, and its friend count.
   const heroCover = (itin?.items ?? []).find((it) => it.coverImageUrl)?.coverImageUrl ?? null;
-  const friendCount = itin?.participants?.length ?? 0;
+  // Other people on the outing. The viewer is not their own friend: solo = no count.
+  const friendCount = (itin?.participants ?? []).filter((p) => p.userId !== userId).length;
   const heroDate = trip?.startDate
     ? new Date(`${trip.startDate}T00:00:00`).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })
     : null;
@@ -179,18 +383,60 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // Realtime: one channel per trip. Any INSERT/DELETE on this trip's messages or
   // itinerary invalidates the matching query so human text + AI cards + pinned
   // stops sync across everyone's screens instantly (replaces the old polling).
+  // Names for messages applied straight from a realtime event (no refetch needed).
+  const namesRef = useRef(participantNames);
+  namesRef.current = participantNames;
   useEffect(() => {
     if (!tripId) return undefined;
-    const channel = supabase
-      .channel(`trip:${tripId}`)
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_messages', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_items', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }))
-      .on('postgres_changes', { event: '*', schema: 'public', table: 'trip_participants', filter: `trip_id=eq.${tripId}` },
-        () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] }))
-      .subscribe();
-    return () => { supabase.removeChannel(channel); };
+    // A single PlanIt write fans out into many events (every renumbered stop, plus the
+    // plan_version bump on the trip for each row). Invalidating on every one restarted
+    // the in-flight refetch each time, so the screen only settled after the storm.
+    // Coalesce: one refetch per query, 200 ms after the last event for it.
+    const timers = new Map();
+    const refresh = (...keys) => keys.forEach((key) => {
+      const id = JSON.stringify(key);
+      clearTimeout(timers.get(id));
+      timers.set(id, setTimeout(() => { timers.delete(id); qc.invalidateQueries({ queryKey: key }); }, 200));
+    });
+    // Dev diagnostics: channel status, and each event's delivery delay measured from the
+    // database commit timestamp. Failures are always reported.
+    const seen = (table) => (payload) => {
+      if (__DEV__) {
+        const lag = payload?.commit_timestamp ? Date.now() - Date.parse(payload.commit_timestamp) : null;
+        console.info(`[realtime] trip:${tripId} ${table} ${payload?.eventType ?? ''}${lag != null ? ` +${lag}ms after commit` : ''}`);
+      }
+    };
+    const on = (channel, table, event, filter, handler) => channel.on('postgres_changes', { event, schema: 'public', table, filter },
+      (payload) => { seen(table)(payload); handler(payload); });
+
+    const channel = supabase.channel(`trip:${tripId}`);
+    // A new message (yours, a friend's, or the AI's) is shown from the event itself — the
+    // row is complete, only the author's name is looked up from the roster we have.
+    on(channel, 'trip_messages', '*', `trip_id=eq.${tripId}`, (payload) => {
+      const row = payload?.new;
+      if (payload?.eventType === 'INSERT' && row?.id) {
+        const names = new Map(Object.entries(namesRef.current ?? {}).map(([id, name]) => [id, { id, name }]));
+        const msg = { ...normalizeTripMessage(row, names), reactions: [] };
+        qc.setQueryData(['tripMessages', tripId], (old) => ((old ?? []).some((m) => m.id === msg.id) ? old : [...(old ?? []), msg]));
+      }
+      refresh(['tripMessages', tripId]);
+    });
+    on(channel, 'trip_items', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['planVersion', tripId]));
+    on(channel, 'trip_participants', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId]));
+    // Live Outing Mode rides the SAME channel rather than opening its own. `collaborative_trips`
+    // is filtered on id, not trip_id: starting or ending an outing updates the trip row
+    // itself, and without this the person who did not press the button would keep seeing
+    // the old state until a manual refetch.
+    on(channel, 'collaborative_trips', 'UPDATE', `id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['tripCards']));
+    on(channel, 'trip_presence', '*', `trip_id=eq.${tripId}`, () => refresh(['tripPresence', tripId]));
+    on(channel, 'trip_item_alternatives', '*', `trip_id=eq.${tripId}`, () => refresh(['tripAlternatives', tripId]));
+    on(channel, 'trip_message_reactions', '*', `trip_id=eq.${tripId}`, () => refresh(['tripMessages', tripId]));
+    on(channel, 'trip_chat_reads', '*', `trip_id=eq.${tripId}`, () => refresh(['tripChatReads', tripId]));
+    channel.subscribe((status, err) => {
+      if (status === 'SUBSCRIBED') { if (__DEV__) console.info(`[realtime] trip:${tripId} SUBSCRIBED`); }
+      else console.warn(`[realtime] trip:${tripId} ${status}${err ? `: ${err.message ?? err}` : ''}`);
+    });
+    return () => { timers.forEach(clearTimeout); supabase.removeChannel(channel); };
   }, [tripId, qc]);
 
   // Two explicit actions share one composer. Send posts a normal group message
@@ -200,12 +446,36 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     if (!userId) { navigation.navigate('SignIn'); return; }
     const body = draft.trim();
     if (!body) return;
-    send.mutate({ body, askAi: !!askAi }, { onSuccess: () => setDraft('') });
+    // Clear at once, so anything typed next is a NEW message. Each send has its own
+    // promise (mutateAsync), so overlapping sends each finish or fail on their own; a
+    // failed one puts its text back in front of whatever has been typed since.
+    const reply = replyTo;
+    setDraft('');
+    setReplyTo(null);
+    // Pressing Send/Ask AI moves focus to the button on web; put it back in the box.
+    composerRef.current?.focus?.();
+    send.mutateAsync({ body, askAi: !!askAi, replyTo: reply?.id ?? null }).catch((e) => {
+      setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body));
+      setReplyTo((cur) => cur ?? reply);
+      Alert.alert('Message not sent', String(e?.message ?? e));
+    });
   };
   const onSend = () => submitMessage(false);
   const onAskAi = () => submitMessage(true);
   const onAddSuggestion = (p) => {
     if (!p?.kind || !p?.id) return;
+    const stop = p.for_item ? (itin?.items ?? []).find((it) => it.id === p.for_item) : null;
+    if (stop) {
+      // An answer about ONE stop: offer it as that stop's backup (the plan is untouched
+      // until they choose to switch) or as an extra stop.
+      Alert.alert(p.title ?? 'Suggestion', `Suggested as an alternative to ${stop.title}.`, [
+        { text: 'Save as Plan B', onPress: () => addAlt.mutate({ itemId: stop.id, target: { type: p.kind, id: p.id }, rank: altsByItem.get(stop.id)?.length ?? 0 },
+          { onSuccess: () => { setTab('itinerary'); setSheetStop({ id: stop.id, page: 'planb' }); }, onError: (e) => Alert.alert('Could not save', String(e?.message ?? e)) }) },
+        { text: 'Add as a new stop', onPress: () => addItem.mutate({ target: { type: p.kind, id: p.id }, sortOrder: appendSortOrder() }) },
+        { text: t('common.cancel'), style: 'cancel' },
+      ]);
+      return;
+    }
     addItem.mutate({ target: { type: p.kind, id: p.id } });
   };
   // ♥ a suggested place: save it to the user's collection (venues only; best-effort).
@@ -220,13 +490,26 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // place is excluded from future suggestions.
   // A stop on the vertical timeline: a rail (dot + connecting line) beside a rich
   // card (photo, slot label, name). Editors can reorder/edit; swipe to delete.
+  const stopMeta = (it) => {
+    const c = stopCost(it);
+    return [
+      c.amount != null ? `${formatMoney(c.amount, trip?.currency)}${c.source !== 'listed' ? ' (est.)' : ''}` : null,
+      it.durationMins ? `${it.durationMins} min` : null,
+    ].filter(Boolean).join(' · ') || null;
+  };
+
   const renderStop = (it, list, idx, showTimes) => {
+    // A stop still being saved shows "Saving…". Once saved but before its real id has
+    // arrived it looks normal, but stays inert — every action needs the id.
+    const saving = !!it.isPreview;
+    const inert = saving || !!it.awaitingId;
     const first = idx === 0;
     const last = idx === list.length - 1;
     const isEvent = it.kind === 'event';
     const card = (
-      <View style={styles.stopCard}>
-        <Pressable style={styles.stopMain} onPress={() => openDetail(it.kind, it.targetId)}>
+      <View style={[styles.stopCard, saving && styles.stopSaving]}>
+        <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
+          accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
           {it.coverImageUrl ? (
             <Image source={{ uri: it.coverImageUrl }} style={styles.stopThumb} />
           ) : (
@@ -234,10 +517,23 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           )}
           <View style={styles.itemText}>
             {it.note ? <AppText variant="caption" color={colors.accent2} numberOfLines={1}>{it.note}</AppText> : null}
-            <AppText variant="bodySemi" numberOfLines={1}>{it.title ?? it.kind}</AppText>
+            <AppText variant="bodySemi" numberOfLines={1} style={(it.state === 'skipped' || it.state === 'cancelled') && styles.stopSkipped}>{it.title ?? it.kind}</AppText>
+            {/* Where this stop is in the run of the day. Rendered only once the outing
+                has actually begun - on a plan every stop is 'upcoming', and labelling
+                them all would be noise rather than information. */}
+            {stopStateLabel(it) ? (
+              <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it)}</AppText>
+            ) : null}
+            {saving ? <AppText variant="caption" color={colors.textMute}>Saving…</AppText> : null}
+            {stopMeta(it) ? <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{stopMeta(it)}</AppText> : null}
+            {conflictIds.has(it.id) ? <AppText variant="caption" color={colors.danger}>TIME CLASH</AppText> : null}
+            <StopBadges
+              badges={stopBadges(it, { altCount: altsByItem.get(it.id)?.length ?? 0 }).filter((b) => !['completed', 'in_progress', 'skipped', 'cancelled'].includes(b.key))}
+              onAction={(a) => setSheetStop({ id: it.id, page: a === 'plan_b' ? 'planb' : 'role' })}
+            />
           </View>
         </Pressable>
-        {canEdit ? (
+        {canEdit && !inert ? (
           <View style={styles.itemControls}>
             <TouchableOpacity onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
               <Icon name="chevronUp" size={17} color={first ? colors.textMute : colors.textLo} />
@@ -262,10 +558,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           </View>
         ) : null}
         <View style={styles.rail}>
-          <View style={styles.railDot} />
+          <View style={[styles.railDot, it.state === 'current' && styles.railDotCurrent, (it.state === 'completed' || it.state === 'skipped') && styles.railDotDone]} />
           {!last ? <View style={styles.railLine} /> : null}
         </View>
-        {canEdit ? (
+        {canEdit && !inert ? (
           <View style={styles.stopFlex}>
             <Swipeable renderRightActions={() => (
               <TouchableOpacity style={styles.swipeDelete} onPress={() => removeItem.mutate(it.id)}><Icon name="trash" size={22} color="#fff" /></TouchableOpacity>
@@ -297,10 +593,68 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       return <AppText variant="caption" color={colors.textMute} style={styles.systemMsg}>{m.body}</AppText>;
     }
     const mine = m.userId && m.userId === userId;
+    const quoted = m.replyTo ? msgById.get(m.replyTo) : null;
+    const open = actionMsgId === m.id;
     return (
-      <View style={[styles.msgRow, mine ? styles.msgMine : styles.msgTheirs]}>
-        {!mine ? <AppText variant="caption" color={colors.textLo} style={styles.msgAuthor}>{m.author?.name ?? '—'}</AppText> : null}
-        <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>
+      <View style={mine ? styles.msgWrapMine : styles.msgWrapTheirs}>
+        <Pressable
+          onLongPress={canChat ? () => setActionMsgId(open ? null : m.id) : undefined}
+          delayLongPress={300}
+          style={[styles.msgRow, mine ? styles.msgMine : styles.msgTheirs]}
+          accessibilityHint={canChat ? 'Long press to reply, react or pin' : undefined}
+        >
+          {!mine ? <AppText variant="caption" color={colors.textLo} style={styles.msgAuthor}>{m.author?.name ?? '—'}</AppText> : null}
+          {m.replyTo ? (
+            <View style={[styles.quote, mine && styles.quoteMine]}>
+              <AppText variant="caption" color={mine ? colors.onAccent : colors.textLo} numberOfLines={2}>
+                {/* The target can be older than the 50 loaded messages; say so rather than guess. */}
+                {quoted ? `${quoted.author?.name ?? (quoted.isAiResponse ? 'Purday AI' : '—')}: ${quoted.body ?? '…'}` : 'Replying to an earlier message'}
+              </AppText>
+            </View>
+          ) : null}
+          <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>
+          {m.pinnedAt ? <AppText variant="caption" color={mine ? colors.onAccent : colors.textMute}>📌 Pinned</AppText> : null}
+        </Pressable>
+        {m.reactions?.length ? (
+          <View style={[styles.reactRow, mine && styles.reactRowMine]}>
+            {m.reactions.map((r) => (
+              <TouchableOpacity key={r.emoji} disabled={!canChat}
+                style={[styles.reactChip, r.mine && styles.reactChipMine]}
+                onPress={() => toggleReact.mutate({ messageId: m.id, emoji: r.emoji, on: !r.mine })}
+                accessibilityLabel={`${r.emoji} ${r.count}${r.mine ? ', yours. Tap to remove.' : ''}`}>
+                <AppText variant="caption" color={colors.textHi}>{r.emoji} {r.count}</AppText>
+              </TouchableOpacity>
+            ))}
+          </View>
+        ) : null}
+        {open ? (
+          <View style={[styles.msgActions, mine && styles.reactRowMine]}>
+            {CHAT_REACTIONS.map((e) => {
+              const had = !!m.reactions?.find((r) => r.emoji === e && r.mine);
+              return (
+                <TouchableOpacity key={e} hitSlop={4} style={[styles.reactChip, had && styles.reactChipMine]}
+                  onPress={() => { toggleReact.mutate({ messageId: m.id, emoji: e, on: !had }); setActionMsgId(null); }}>
+                  <AppText variant="body">{e}</AppText>
+                </TouchableOpacity>
+              );
+            })}
+            <TouchableOpacity style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
+              <AppText variant="caption" color={colors.textHi}>Reply</AppText>
+            </TouchableOpacity>
+            {canEdit ? (
+              <TouchableOpacity style={styles.reactChip}
+                onPress={() => pinMsg.mutate({ messageId: m.id, pin: !m.pinnedAt }, {
+                  onSuccess: () => setActionMsgId(null),
+                  onError: (e) => Alert.alert('Could not pin', String(e?.message ?? e)),
+                })}>
+                <AppText variant="caption" color={colors.textHi}>{m.pinnedAt ? 'Unpin' : 'Pin'}</AppText>
+              </TouchableOpacity>
+            ) : null}
+          </View>
+        ) : null}
+        {mine && lastMine?.id === m.id && seenBy.length ? (
+          <AppText variant="caption" color={colors.textMute} style={styles.seenBy}>Seen by {seenBy.join(', ')}</AppText>
+        ) : null}
       </View>
     );
   };
@@ -320,6 +674,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <View style={styles.heroBody}>
           {isCancelled ? (
             <View style={styles.heroCancelled}><AppText variant="caption" color="#fff">CANCELLED</AppText></View>
+          ) : isLive ? (
+            <View style={styles.heroLive}><LiveDot size={7} color="#fff" /><AppText variant="caption" color="#fff">LIVE NOW</AppText></View>
+          ) : isCompleted ? (
+            <View style={styles.heroDone}><AppText variant="caption" color="#fff">COMPLETED</AppText></View>
           ) : null}
           <AppText variant="display" color="#fff" numberOfLines={2} style={styles.heroTitle}>{title}</AppText>
           {(heroDate || friendCount) ? (
@@ -357,7 +715,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               <View style={styles.metaTop}>
                 <AppText variant="caption" color={colors.textMute}>BUDGET</AppText>
                 <AppText variant="caption" color={overBudget ? colors.danger : colors.textLo}>
-                  {Math.round(spent)} / {Math.round(budgetTotal)} {trip?.currency ?? ''}
+                  {totals.isEstimate ? '~' : ''}{Math.round(spent)} / {Math.round(budgetTotal)} {trip?.currency ?? ''}
+                  {totals.unpriced ? ` · ${totals.unpriced} unpriced` : ''}
                 </AppText>
               </View>
               <View style={styles.budgetTrack}>
@@ -378,9 +737,49 @@ export default function TripWorkspaceScreen({ route, navigation }) {
                   {isCancelled ? 'Restore outing' : 'Cancel outing'}
                 </AppText>
               </TouchableOpacity>
+              {/* Starting is only offered when there is actually something to start:
+                  not on a cancelled or already-finished outing, and not on an empty
+                  itinerary, where "live" would mean nothing. */}
+              {!isCancelled && !isLive && !isCompleted && (itin?.items?.length ?? 0) > 0 ? (
+                <TouchableOpacity
+                  style={[styles.metaPill, styles.metaPillGo]}
+                  onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert('Could not start', String(e?.message ?? e)) })}
+                  disabled={startOuting.isPending}
+                  accessibilityRole="button"
+                  accessibilityLabel="Start this outing"
+                >
+                  <AppText variant="caption" color={colors.onAccent}>
+                    {startOuting.isPending ? 'Starting...' : 'Start outing'}
+                  </AppText>
+                </TouchableOpacity>
+              ) : null}
             </View>
           ) : null}
         </View>
+      ) : null}
+
+      {/* The live dashboard replaces nothing - it sits above the itinerary while the
+          outing is happening and disappears the moment it ends. */}
+      {isLive ? (
+        <LiveOutingPanel
+          trip={trip}
+          items={itin?.items ?? []}
+          coords={coords}
+          locationStatus={locationStatus}
+          presence={presence}
+          myPresence={myPresence}
+          onSetPresence={(state) => setPresence.mutate(state, { onError: liveFail('update your status') })}
+          presenceBusy={setPresence.isPending}
+          names={participantNames}
+          busy={liveBusy}
+          onCheckIn={onCheckIn}
+          onNavigate={navigateToStop}
+          onComplete={(stop) => completeStop.mutate(stop.id, { onError: liveFail('finish this stop') })}
+          onSkip={(stop) => skipStop.mutate(stop.id, { onError: liveFail('skip this stop') })}
+          onEnd={onEndOuting}
+          canEdit={canEdit}
+          canSetPresence={!!myParticipant}
+        />
       ) : null}
 
       <View style={styles.tabsWrap}>
@@ -394,10 +793,36 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       {tab === 'itinerary' ? (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.itinContent}>
           {canEdit ? (
-            <TouchableOpacity style={styles.addExpBtn} onPress={() => setPickerOpen(true)}>
-              <Icon name="plus" size={16} color={colors.accent} />
-              <AppText variant="bodySemi" color={colors.accent}>Add Experience</AppText>
-            </TouchableOpacity>
+            <View style={styles.planActions}>
+              <TouchableOpacity style={[styles.addExpBtn, { flex: 1 }]} onPress={() => setAddOpen(true)} accessibilityRole="button">
+                <Icon name="plus" size={16} color={colors.accent} />
+                <AppText variant="bodySemi" color={colors.accent}>Add a place</AppText>
+              </TouchableOpacity>
+              {(itin?.items?.length ?? 0) > 0 && !isCompleted ? (
+                <TouchableOpacity style={[styles.addExpBtn, styles.whatIfBtn]} onPress={() => setWhatIfOpen(true)} accessibilityRole="button" accessibilityLabel="What if: explore changes">
+                  <Icon name="spark" size={16} color={colors.accent2} />
+                  <AppText variant="bodySemi" color={colors.accent2}>What if…?</AppText>
+                </TouchableOpacity>
+              ) : null}
+            </View>
+          ) : null}
+
+          {(itin?.items?.length ?? 0) > 0 ? (
+            <View style={styles.planSummary}>
+              <AppText variant="caption" color={colors.textLo}>
+                {[
+                  `${totals.stops} stop${totals.stops === 1 ? '' : 's'}`,
+                  totals.completed ? `${totals.completed} done` : null,
+                  totals.total > 0 ? `${totals.isEstimate ? '~' : ''}${formatMoney(totals.total, trip?.currency)} pp` : null,
+                  totals.unpriced ? `${totals.unpriced} unpriced` : null,
+                  totals.finish ? `ends ~${totals.finish}` : null,
+                  totals.mustVisit ? `${totals.mustVisit} must-visit` : null,
+                ].filter(Boolean).join('  ·  ')}
+              </AppText>
+              {conflicts.slice(0, 2).map((c) => (
+                <AppText key={`${c.prevId}:${c.itemId}`} variant="caption" color={colors.danger}>{c.text}</AppText>
+              ))}
+            </View>
           ) : null}
 
           {days.length === 0 ? (
@@ -422,6 +847,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </ScrollView>
       ) : (
         <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
+          {pinned ? (
+            <View style={styles.pinnedBar}>
+              <AppText variant="caption" color={colors.accent2}>📌 PINNED</AppText>
+              <AppText variant="body" color={colors.textHi} numberOfLines={2}>{pinned.body ?? '…'}</AppText>
+            </View>
+          ) : null}
           <FlatList
             data={messages}
             keyExtractor={(m) => m.id}
@@ -430,32 +861,54 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             keyboardShouldPersistTaps="handled"
             ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noMessages')}</AppText>}
           />
-          <View style={styles.composer}>
+          {!canChat ? (
+            <AppText variant="caption" color={colors.textMute} style={styles.chatClosed}>
+              {isCompleted
+                ? 'This outing has ended. The chat is kept as a record and is read-only.'
+                : 'Only people on this outing can post in its chat.'}
+            </AppText>
+          ) : null}
+          {canChat && replyTo ? (
+            <View style={styles.replyBar}>
+              <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={{ flex: 1 }}>
+                Replying to {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
+              </AppText>
+              <TouchableOpacity onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
+                <Icon name="close" size={16} color={colors.textLo} />
+              </TouchableOpacity>
+            </View>
+          ) : null}
+          <View style={[styles.composer, !canChat && styles.hiddenComposer]}>
             {canEdit ? (
               <TouchableOpacity style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
             <TextInput
+              ref={composerRef}
               style={styles.composerInput}
               value={draft} onChangeText={setDraft}
               placeholder="Ask AI anything…" placeholderTextColor={colors.textMute}
               onSubmitEditing={onSend} returnKeyType="send"
+              // Keep the keyboard up and the cursor in the box between messages.
+              // Native RN 0.81 reads submitBehavior; react-native-web 0.21 only blurOnSubmit.
+              submitBehavior="submit"
+              blurOnSubmit={false}
             />
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
             <TouchableOpacity
-              style={[styles.aiSparkBtn, (send.isPending || !draft.trim()) && styles.composerDisabled]}
+              style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onAskAi}
-              disabled={send.isPending || !draft.trim()}
+              disabled={!draft.trim()}
               accessibilityLabel={t('coordination.askAi')}
             >
               {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
             <TouchableOpacity
-              style={[styles.sendBtn, (send.isPending || !draft.trim()) && styles.composerDisabled]}
+              style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onSend}
-              disabled={send.isPending || !draft.trim()}
+              disabled={!draft.trim()}
               accessibilityLabel="Send"
             >
               <Icon name="send" size={18} color={colors.onAccent} />
@@ -476,9 +929,55 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       ) : null}
 
+      <OutingSummarySheet
+        visible={summaryOpen}
+        onClose={() => setSummaryOpen(false)}
+        trip={trip}
+        items={itin?.items ?? []}
+        onShare={onShareOuting}
+      />
+
+      <StopSheet
+        visible={!!sheetStop && !!sheetStopItem}
+        onClose={() => setSheetStop(null)}
+        stop={sheetStopItem}
+        items={itin?.items ?? []}
+        alternatives={sheetStopItem ? altsByItem.get(sheetStopItem.id) ?? [] : []}
+        canEdit={canEdit}
+        market={trip?.market ?? null}
+        currency={trip?.currency ?? null}
+        tripId={tripId}
+        isLive={isLive}
+        initialPage={sheetStop?.page ?? 'main'}
+        onOpenDetail={openDetail}
+        onAskAi={onAskAboutStop}
+        onCapture={myParticipant ? onCaptureAtStop : null}
+      />
+
+      <WhatIfSheet
+        visible={whatIfOpen}
+        onClose={() => setWhatIfOpen(false)}
+        tripId={tripId}
+        items={itin?.items ?? []}
+        alternativesByItem={altsByItem}
+        budget={budgetTotal || null}
+        currency={trip?.currency ?? null}
+        canEdit={canEdit}
+      />
+
+      <AddPlaceSheet
+        visible={addOpen}
+        onClose={() => setAddOpen(false)}
+        items={itin?.items ?? []}
+        currency={trip?.currency ?? null}
+        busy={applyChanges.isPending}
+        onPickCatalog={(p) => { setPlacement(p); setAddOpen(false); setPickerOpen(true); }}
+        onSubmitCustom={onSubmitCustom}
+      />
+
       <VenuePickerModal
         visible={pickerOpen}
-        onClose={() => setPickerOpen(false)}
+        onClose={() => { setPickerOpen(false); setPlacement(null); }}
         market={trip?.market ?? null}
         onPick={onPickVenue}
         busy={addItem.isPending}
@@ -541,6 +1040,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  planActions: { flexDirection: 'row', gap: space.sm },
+  whatIfBtn: { paddingHorizontal: space.md, borderColor: colors.accent2 },
+  planSummary: { gap: 4, marginBottom: space.md, paddingHorizontal: 2 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   subscribeBar: { position: 'absolute', bottom: 0, left: 0, right: 0, padding: space.base, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, backgroundColor: colors.bgBase },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
@@ -583,6 +1085,12 @@ const styles = StyleSheet.create({
   budgetFill: { height: '100%', borderRadius: 4, backgroundColor: colors.accent },
   budgetOver: { backgroundColor: colors.danger },
   metaActions: { flexDirection: 'row', gap: space.sm },
+  heroLive: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', backgroundColor: colors.success, borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
+  heroDone: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.22)', borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
+  metaPillGo: { backgroundColor: colors.accent, borderColor: colors.accent },
+  stopSkipped: { textDecorationLine: 'line-through', color: colors.textMute },
+  railDotCurrent: { backgroundColor: colors.accent, transform: [{ scale: 1.4 }] },
+  railDotDone: { backgroundColor: colors.success },
   metaPill: { borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, paddingVertical: 7, paddingHorizontal: 14 },
 
   // Vertical timeline: an optional clock column, then a rail (dot + connecting line)
@@ -613,6 +1121,21 @@ const styles = StyleSheet.create({
   msgMine: { alignSelf: 'flex-end', backgroundColor: colors.accent },
   msgTheirs: { alignSelf: 'flex-start', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   msgAuthor: { marginBottom: 2 },
+  stopSaving: { opacity: 0.6 },
+  msgWrapMine: { alignSelf: 'stretch', alignItems: 'flex-end' },
+  msgWrapTheirs: { alignSelf: 'stretch', alignItems: 'flex-start' },
+  quote: { borderLeftWidth: 2, borderLeftColor: colors.line, paddingLeft: 8, marginBottom: 4, opacity: 0.85 },
+  quoteMine: { borderLeftColor: colors.onAccent },
+  reactRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 4, marginTop: -2, marginBottom: 2 },
+  reactRowMine: { justifyContent: 'flex-end' },
+  reactChip: { minHeight: 32, minWidth: 32, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8, borderRadius: radius.pill, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  reactChipMine: { borderColor: colors.accent },
+  msgActions: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginVertical: 4, maxWidth: '92%' },
+  seenBy: { marginTop: 2, marginBottom: 4 },
+  pinnedBar: { paddingVertical: space.sm, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line, backgroundColor: colors.bgElevated },
+  replyBar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, backgroundColor: colors.bgBase, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
+  chatClosed: { textAlign: 'center', padding: space.md, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
+  hiddenComposer: { display: 'none' },
   composer: { flexDirection: 'row', alignItems: 'center', gap: space.sm, padding: space.md, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, backgroundColor: colors.bgBase },
   composerInput: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 10, paddingHorizontal: space.base, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },
   sendBtn: { width: 44, height: 44, borderRadius: radius.pill, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },

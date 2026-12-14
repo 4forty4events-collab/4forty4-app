@@ -1,10 +1,11 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useCallback, useMemo, useRef, useState } from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import Constants from 'expo-constants';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
 import { darkMapStyle } from './mapStyle';
+import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
 
 // react-native-maps has NO Expo Go support (the native view is not bundled), so
 // importing/rendering it there crashes. We therefore load it only OUTSIDE Expo Go,
@@ -42,12 +43,23 @@ function MapFallback({ count }) {
   );
 }
 
-// The interactive exploration map. Renders the (coordinate-bearing) items as
-// category-tinted pins; tapping a pin raises a compact card that opens the listing.
-// Presentational only — takes items + center, never fetches.
-export function ExploreMap({ items, center, radiusM = 5000, onOpenItem }) {
+// The interactive exploration map.
+//
+// Two layers, deliberately separate:
+//   VENUES       category-tinted default pins — the pre-existing behaviour, untouched
+//   EXPERIENCES  what is HAPPENING: live outings, upcoming outings, and venues with
+//                present-tense activity
+//
+// Still presentational: it takes both lists and reports its viewport, and never fetches.
+// The parent owns the queries, which is what keeps the map's visibility rules identical
+// to Discover's rather than a second implementation of them.
+export function ExploreMap({
+  items, experiences, center, radiusM = 5000,
+  onOpenItem, onOpenExperience, onViewportChange,
+}) {
   const mapRef = useRef(null);
   const [selected, setSelected] = useState(null);
+  const [selectedExp, setSelectedExp] = useState(null);
 
   const region = useMemo(() => {
     const delta = Math.max((radiusM / 111000) * 2.4, 0.02);
@@ -58,6 +70,20 @@ export function ExploreMap({ items, center, radiusM = 5000, onOpenItem }) {
     () => (items ?? []).filter((it) => it.latitude != null && it.longitude != null),
     [items],
   );
+
+  const expPins = useMemo(
+    () => (experiences ?? []).filter((e) => e.latitude != null && e.longitude != null),
+    [experiences],
+  );
+
+  // The map fires this continuously while a finger is down; only the settled region is
+  // worth a query, so the parent is told once the gesture ends. It debounces further and
+  // quantizes the box, so a pan that lands near where it started is a cache hit.
+  const onRegionDone = useCallback((r) => { onViewportChange?.(r); }, [onViewportChange]);
+
+  const clearSelection = useCallback(() => { setSelected(null); setSelectedExp(null); }, []);
+
+  const liveNow = useMemo(() => expPins.filter((e) => e.isLive).length, [expPins]);
 
   if (!MAPS_AVAILABLE) return <MapFallback count={pins.length} />;
 
@@ -72,23 +98,66 @@ export function ExploreMap({ items, center, radiusM = 5000, onOpenItem }) {
         customMapStyle={darkMapStyle}
         showsUserLocation
         showsMyLocationButton={false}
-        onPress={() => setSelected(null)}
+        onPress={clearSelection}
+        onRegionChangeComplete={onRegionDone}
       >
         {pins.map((it) => (
           <Marker
             key={`${it.kind}-${it.id}`}
             coordinate={{ latitude: it.latitude, longitude: it.longitude }}
             pinColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other}
-            onPress={(e) => { e.stopPropagation?.(); setSelected(it); }}
+            onPress={(e) => { e.stopPropagation?.(); setSelected(it); setSelectedExp(null); }}
           />
         ))}
+
+        {/* Experiences ride ABOVE the venue pins: a place that is busy right now matters
+            more than the fact that it exists. `tracksViewChanges={false}` is not optional
+            on a custom-child marker — without it react-native-maps re-rasterizes the view
+            on every frame and the map stutters as soon as there are more than a handful. */}
+        {expPins.map((e) => {
+          const st = experienceStyle(e.kind);
+          return (
+            <Marker
+              key={`exp-${e.kind}-${e.id}`}
+              coordinate={{ latitude: e.latitude, longitude: e.longitude }}
+              onPress={(ev) => { ev.stopPropagation?.(); setSelectedExp(e); setSelected(null); }}
+              tracksViewChanges={false}
+              zIndex={e.isLive ? 3 : 2}
+              anchor={{ x: 0.5, y: 0.5 }}
+              accessibilityLabel={`${st.label}: ${e.title}`}
+            >
+              <View style={[styles.expPin, { borderColor: st.color }]}>
+                <View style={[styles.expDot, { backgroundColor: st.color }]} />
+                {e.kind === 'live_spot' && e.liveCount > 1 ? (
+                  <AppText variant="caption" color={st.color} style={styles.expCount}>{e.liveCount}</AppText>
+                ) : null}
+              </View>
+            </Marker>
+          );
+        })}
       </MapView>
+
+      {/* Hidden entirely when nothing is live, rather than reading "0 live nearby".
+          Same rule as the Live Pulse card: a stat with no data behind it is omitted, not
+          shown as a zero. The venue layer keeps the map useful on its own. */}
+      {liveNow > 0 ? (
+        <View style={styles.livePill} pointerEvents="none">
+          <View style={styles.liveDot} />
+          <AppText variant="caption" color={colors.textHi}>
+            {liveNow} live nearby
+          </AppText>
+        </View>
+      ) : null}
 
       <Pressable style={styles.recenter} onPress={recenter} hitSlop={8} accessibilityLabel="Recenter">
         <Icon name="pin" size={20} color={colors.textHi} />
       </Pressable>
 
-      {selected && (
+      {selectedExp && (
+        <ExperienceMarkerCard item={selectedExp} onOpen={onOpenExperience} />
+      )}
+
+      {selected && !selectedExp && (
         <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)}>
           {selected.imageUrl ? (
             <Image source={{ uri: selected.imageUrl }} style={styles.cardImg} />
@@ -118,4 +187,9 @@ const styles = StyleSheet.create({
   card: { position: 'absolute', left: space.base, right: space.base, bottom: space.base, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingRight: space.md },
   cardImg: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
   cardBody: { flex: 1, gap: 2 },
+  expPin: { minWidth: 22, height: 22, paddingHorizontal: 4, borderRadius: 11, borderWidth: 2, backgroundColor: colors.bgBase, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 3 },
+  expDot: { width: 8, height: 8, borderRadius: 4 },
+  livePill: { position: 'absolute', top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.success },
+  expCount: { fontSize: 10, lineHeight: 12 },
 });

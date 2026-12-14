@@ -9,7 +9,9 @@ import { Icon } from '../ui/Icon';
 // `.web.js` file on web and the native `ExploreMap.js` everywhere else, so the
 // maps module is never referenced on web. We show the same friendly fallback the
 // native file uses inside Expo Go, pointing users back to the working List view.
-export function ExploreMap({ items }) {
+// Signature mirrors the native component so the parent can pass the experiences layer
+// and viewport callback unconditionally; on web they are simply unused.
+export function ExploreMap({ items, experiences }) {
   const count = useMemo(
     () => (items ?? []).filter((it) => it.latitude != null && it.longitude != null).length,
     [items],

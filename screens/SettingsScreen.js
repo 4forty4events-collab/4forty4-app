@@ -101,6 +101,32 @@ export default function SettingsScreen({ navigation }) {
 
             <View style={styles.divider} />
 
+            {/* Who may ASK. Even 'Anyone' does not open the inbox: a request waits in
+                Message requests and never rings, so this controls who may knock rather
+                than who may enter. */}
+            <View style={styles.prefBlock}>
+              <AppText variant="bodySemi">{t('settings.allowRequests')}</AppText>
+              <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowRequestsDesc')}</AppText>
+              <View style={styles.segRow}>
+                {['everyone', 'shared', 'nobody'].map((k) => {
+                  const on = (s.allowRequestsFrom ?? 'everyone') === k;
+                  return (
+                    <TouchableOpacity
+                      key={k}
+                      style={[styles.seg, on && styles.segOn]}
+                      onPress={() => updateSettings.mutate({ allowRequestsFrom: k })}
+                      accessibilityRole="button"
+                      accessibilityState={{ selected: on }}
+                    >
+                      <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+            </View>
+
+            <View style={styles.divider} />
+
             <View style={styles.prefBlock}>
               <AppText variant="bodySemi" style={{ marginBottom: 6 }}>{t('settings.country')}</AppText>
               {MARKETS.map((m) => {
@@ -133,6 +159,31 @@ export default function SettingsScreen({ navigation }) {
             <View style={styles.divider} />
             <SettingRow label={t('settings.shareActivity')} description={t('settings.shareActivityDesc')} value={s.shareActivity} onValueChange={set('shareActivity')} />
             <View style={styles.divider} />
+            {/* Not a switch: three states, and the middle one is the default. This only
+                controls who may ASK — every tag still needs an explicit approval, so
+                there is no setting here that can make you appear in someone's photo
+                without answering for it. */}
+            <View style={styles.prefBlock}>
+              <AppText variant="bodySemi">{t('settings.allowTags')}</AppText>
+              <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowTagsDesc')}</AppText>
+              <View style={styles.segRow}>
+                {['everyone', 'participants', 'nobody'].map((k) => {
+                  const on = (s.allowTagsFrom ?? 'participants') === k;
+                  return (
+                    <TouchableOpacity
+                      key={k}
+                      style={[styles.seg, on && styles.segOn]}
+                      onPress={() => updateSettings.mutate({ allowTagsFrom: k })}
+                      accessibilityRole="button"
+                      accessibilityState={{ selected: on }}
+                    >
+                      <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.tags_${k}`)}</AppText>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+            </View>
+            <View style={styles.divider} />
             <SettingRow label={t('settings.personalizedRecs')} description={t('settings.personalizedRecsDesc')} value={s.personalizedRecs} onValueChange={set('personalizedRecs')} />
           </View>
 
@@ -153,6 +204,19 @@ export default function SettingsScreen({ navigation }) {
           <View style={styles.card}>
             <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('Safety')}>
               <AppText variant="bodySemi">{t('safety.directory')}</AppText>
+            </TouchableOpacity>
+            <View style={styles.divider} />
+            {/* The one place a block, mute or restriction can be reviewed and undone. */}
+            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('HiddenPeople')}>
+              <AppText variant="bodySemi">{t('safety.hiddenPeople')}</AppText>
+            </TouchableOpacity>
+            <View style={styles.divider} />
+            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('TagRequests')}>
+              <AppText variant="bodySemi">{t('settings.tagRequests')}</AppText>
+            </TouchableOpacity>
+            <View style={styles.divider} />
+            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('MessageRequests')}>
+              <AppText variant="bodySemi">{t('settings.messageRequests')}</AppText>
             </TouchableOpacity>
           </View>
 

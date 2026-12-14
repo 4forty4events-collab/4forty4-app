@@ -1,14 +1,20 @@
 import React, { useMemo, useState } from 'react';
-import { View, TextInput, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, TextInput, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { TrustBadge } from '../safety/TrustBadge';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useSession } from '../../providers/SessionProvider';
 import { useQuestions, useAskQuestion, useAnswerQuestion } from '../../lib/community/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
+import { PersonSafetySheet } from '../safety/PersonSafetySheet';
 
 // Inline Q&A for a Detail view: anyone signed in can ask; answers show their
 // author, and answers from an admin/organizer carry an "Official" verified badge.
 export function QAPanel({ item, navigation }) {
+  // Q&A answers had no route to moderation either. Same treatment as ReviewCard: the
+  // report acts on the PERSON, because `reports` has no 'answer' target type and a
+  // repeatedly abusive answerer is the actual problem.
+  const [safetyFor, setSafetyFor] = useState(null);
   const { t } = useLocale();
   const { session, profile } = useSession();
   const userId = session?.user?.id ?? null;
@@ -72,10 +78,31 @@ export function QAPanel({ item, navigation }) {
                   <AppText variant="label">{a.author?.name ?? t('profile.explorer')}</AppText>
                   <TrustBadge tier={a.author?.trustTier} compact />
                   {a.isOfficial ? <AppText variant="caption" color={colors.success} style={styles.official}>✓ {t('community.official')}</AppText> : null}
+                  <View style={styles.grow} />
+                  {userId && a.author?.id && a.author.id !== userId ? (
+                    <Pressable
+                      onPress={() => setSafetyFor({ id: a.author.id, name: a.author?.name })}
+                      hitSlop={10}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Mute, block or report ${a.author?.name ?? 'this person'}`}
+                    >
+                      <Icon name="more" size={15} color={colors.textMute} />
+                    </Pressable>
+                  ) : null}
                 </View>
                 <AppText variant="body" color={colors.textLo} style={styles.answerBody}>{a.body}</AppText>
               </View>
             ))}
+
+            {safetyFor ? (
+              <PersonSafetySheet
+                visible
+                onClose={() => setSafetyFor(null)}
+                userId={safetyFor.id}
+                name={safetyFor.name}
+                market={item.market}
+              />
+            ) : null}
 
             {userId ? (
               <View style={styles.answerInputRow}>
@@ -106,6 +133,7 @@ const styles = StyleSheet.create({
   empty: { paddingVertical: space.sm },
   qBlock: { backgroundColor: colors.bgElevated, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, padding: space.base, marginBottom: space.md },
   authorRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 3 },
+  grow: { flex: 1 },
   answer: { marginTop: space.sm, paddingLeft: space.md, borderLeftWidth: 2, borderLeftColor: colors.line },
   answerHead: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   official: { overflow: 'hidden' },

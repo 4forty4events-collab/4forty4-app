@@ -1,20 +1,23 @@
 import React, { useState } from 'react';
-import { View, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Image, ScrollView, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { StarRating } from './StarRating';
 import { TrustBadge } from '../safety/TrustBadge';
 import { useLocale } from '../../providers/LocaleProvider';
 import { setHelpful } from '../../lib/community/communityRepository';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
+import { PersonSafetySheet } from '../safety/PersonSafetySheet';
 
 function initials(name) {
   return (name?.trim()?.[0] ?? '?').toUpperCase();
 }
 
 // A single review: author, stars, verified badge, body, photos, helpful toggle.
-export function ReviewCard({ review, userId, initiallyReacted = false, navigation }) {
+export function ReviewCard({ review, userId, initiallyReacted = false, navigation, market }) {
   const { t } = useLocale();
   const [reacted, setReacted] = useState(initiallyReacted);
   const [count, setCount] = useState(review.helpfulCount ?? 0);
+  const [safetyOpen, setSafetyOpen] = useState(false);
 
   const authorId = review.author?.id ?? review.userId;
   const openProfile = () => { if (navigation && authorId) navigation.navigate('PublicProfile', { userId: authorId }); };
@@ -50,7 +53,29 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
             </View>
           </View>
         </TouchableOpacity>
+        {/* Reporting was previously reachable only from a moment's card, so an abusive
+            REVIEW had no route to moderation at all. `reports` has no 'review' target
+            type; acting on the author is both the available path and the more useful
+            one, since the same person is usually the problem across several reviews. */}
+        {userId && authorId && authorId !== userId ? (
+          <Pressable
+            onPress={() => setSafetyOpen(true)}
+            hitSlop={10}
+            accessibilityRole="button"
+            accessibilityLabel={`Mute, block or report ${review.author?.name ?? 'this person'}`}
+          >
+            <Icon name="more" size={18} color={colors.textLo} />
+          </Pressable>
+        ) : null}
       </View>
+
+      <PersonSafetySheet
+        visible={safetyOpen}
+        onClose={() => setSafetyOpen(false)}
+        userId={authorId}
+        name={review.author?.name}
+        market={market}
+      />
 
       {review.title ? <AppText variant="bodySemi" style={styles.title}>{review.title}</AppText> : null}
       {review.body ? <AppText variant="body" color={colors.textLo}>{review.body}</AppText> : null}

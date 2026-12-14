@@ -4,15 +4,20 @@ import { useToggleFollow } from '../../lib/social/hooks';
 import { FollowButton } from './FollowButton';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
-// Discover's "Travelers Nearby" row: recently-active community members you can follow,
-// as a horizontal card row. Parent supplies the list (see useActiveTravelers); follow
-// state is optimistic and per-card. Hidden entirely when there's no one to show, so it
-// never renders as a dead/empty shelf.
+// Discover's explorer row: people you may want to explore WITH, as a horizontal card row.
+// Parent supplies the list; follow state is optimistic and per-card. Hidden entirely when
+// there's no one to show, so it never renders as a dead/empty shelf.
+//
+// Each card can carry a `reason` — "You explored together", "You have both been to X".
+// That string is composed SERVER-SIDE (suggested_explorers) from the row that justifies
+// it, so the card cannot claim a connection the data does not support. When there is no
+// reason the line is omitted rather than filled with something generic; "people you may
+// know" is exactly the thing this row exists not to be.
 function initialOf(name) {
   return (name || 'T').trim().charAt(0).toUpperCase();
 }
 
-export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth, subtitle }) {
+export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth, subtitle, title = 'Travelers Nearby' }) {
   const [override, setOverride] = useState({}); // id -> bool (optimistic)
   const toggle = useToggleFollow(viewerId);
 
@@ -31,7 +36,7 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
   return (
     <View style={styles.wrap}>
       <View style={styles.header}>
-        <AppText variant="title" style={styles.title}>Travelers Nearby</AppText>
+        <AppText variant="title" style={styles.title}>{title}</AppText>
         {subtitle ? <AppText variant="label" color={colors.textLo}>{subtitle}</AppText> : null}
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.row}>
@@ -46,6 +51,11 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
                 </View>
               )}
               <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{t.full_name || 'Traveler'}</AppText>
+              {t.reason ? (
+                <AppText variant="caption" color={colors.textLo} numberOfLines={2} style={styles.reason}>
+                  {t.reason}
+                </AppText>
+              ) : null}
             </TouchableOpacity>
             <FollowButton
               isFollowing={isFollowing(t)}
@@ -60,9 +70,10 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
   );
 }
 
-const CARD_W = 118;
+const CARD_W = 132;   // widened for the reason line; a truncated reason is worthless
 const styles = StyleSheet.create({
   wrap: { marginBottom: space.lg },
+  reason: { textAlign: 'center', lineHeight: 14, marginTop: 2, paddingHorizontal: 2 },
   header: { paddingHorizontal: space.base, marginBottom: space.sm },
   title: { fontSize: 20 },
   row: { paddingHorizontal: space.base, gap: space.sm },

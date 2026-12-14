@@ -21,7 +21,7 @@ import { TravelersRow } from '../components/social/TravelersRow';
 import { BrandLogo } from '../components/common/BrandLogo';
 import { getSeason } from '../lib/discovery/seasons';
 import { useUnreadCount } from '../lib/notifications/hooks';
-import { useActiveTravelers } from '../lib/social/hooks';
+import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
 import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
@@ -106,7 +106,21 @@ export default function BrowseShelvesScreen({ navigation }) {
   const isAdmin = !!(session && profile?.is_admin);
   const place = COUNTRY[market] ?? COUNTRY.DZ;
   const marketLabel = place.country;
+  // Two sources, deliberately ordered.
+  //
+  // suggested_explorers() surfaces people you have a REAL connection to — a shared
+  // outing, the same venue, the same kind of place — and every row carries the reason.
+  // It respects profile_visibility, blocks, mutes, and who you already follow, all
+  // server-side.
+  //
+  // useActiveTravelers is the fallback for a cold graph: on a young account with no
+  // shared history there is nothing to suggest, and an empty row is worse than a
+  // reason-less one. It is the pre-existing heuristic (authors of recent reviews) and is
+  // kept rather than deleted precisely for that case.
+  const { data: suggested = [] } = useSuggestedExplorers(market, !!userId);
   const { data: travelers = [] } = useActiveTravelers(market, userId);
+  const explorers = suggested.length ? suggested : travelers;
+  const explorersAreReasoned = suggested.length > 0;
   const onPressItem = useCallback(
     (item) => navigation.navigate('ListingDetail', { item }),
     [navigation],
@@ -254,11 +268,13 @@ export default function BrowseShelvesScreen({ navigation }) {
           </View>
           <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} />
 
-          {/* Travelers Nearby — recently-active community members you can follow. */}
+          {/* People you may want to explore WITH — each card states why, when we know.
+              Falls back to recently-active members when the graph has nothing to go on. */}
           <TravelersRow
-            travelers={travelers}
+            travelers={explorers}
             viewerId={userId}
-            subtitle={`Active in ${place.country}`}
+            title={explorersAreReasoned ? 'Explore with' : 'Travelers Nearby'}
+            subtitle={explorersAreReasoned ? 'People you share something with' : `Active in ${place.country}`}
             onOpenProfile={(id) => navigation.navigate('PublicProfile', { userId: id })}
             onRequireAuth={() => navigation.navigate('SignIn')}
           />

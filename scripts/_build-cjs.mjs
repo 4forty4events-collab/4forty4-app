@@ -1,0 +1,29 @@
+// Transpile the pure modules to CommonJS so Node can execute them directly.
+// They use Metro-style extensionless imports ('../geo'), which Node ESM refuses; the
+// CJS require() resolver handles them natively.
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+import path from 'node:path';
+const require = createRequire(path.join(process.cwd(), 'noop.js'));
+const babel = require('@babel/core');
+
+const OUT = process.argv[2];
+const FILES = [
+  'lib/geo.js',
+  'lib/live/progress.js',
+  'lib/live/venueHours.js',
+  'lib/live/companion.js',
+  'lib/safety/visibility.js',
+  'lib/planit/scenario.js',
+  'lib/money.js',
+];
+for (const f of FILES) {
+  const { code } = babel.transformFileSync(f, {
+    babelrc: false, configFile: false,
+    plugins: [require.resolve('@babel/plugin-transform-modules-commonjs')],
+  });
+  const dest = path.join(OUT, f);
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.writeFileSync(dest, code);
+}
+console.log(`transpiled ${FILES.length} modules -> CJS`);

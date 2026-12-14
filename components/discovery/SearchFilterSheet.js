@@ -6,7 +6,10 @@ import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 
 export const DEFAULT_FILTERS = { kind: 'all', category: 'all', sort: 'relevance' };
 
-const KINDS = [['all', 'Everything'], ['venue', 'Places'], ['event', 'Events']];
+// 'people' is handled by the SCREEN, not by the discover RPC: people come from
+// search_people(), which enforces profile_visibility and blocks server-side. The venue
+// /event query is skipped entirely when this is selected.
+const KINDS = [['all', 'Everything'], ['venue', 'Places'], ['event', 'Events'], ['people', 'People']];
 const SORTS = [['relevance', 'Best match'], ['rating', 'Top rated'], ['distance', 'Nearest'], ['recent', 'Newest']];
 
 // Advanced filters for search — kind, sort, and category, all of which the `discover`
