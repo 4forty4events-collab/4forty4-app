@@ -42,6 +42,8 @@ export default function ComposeMomentScreen({ navigation, route }) {
   // the end-of-outing summary is that missing entry point.
   const tripId = route?.params?.tripId ?? null;
   const tripTitle = route?.params?.tripTitle ?? null;
+  // Opened from a live stop's Capture: the moment attaches to that stop automatically.
+  const tripItemId = route?.params?.tripItemId ?? null;
   const [photoUrls, setPhotoUrls] = useState([]);
   const [body, setBody] = useState('');
   const [uploading, setUploading] = useState(false);
@@ -100,7 +102,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
     }
 
     create.mutate(
-      { body, photoUrls, place, market, experienceType: type, coords: where, tripId },
+      { body, photoUrls, place, market, experienceType: type, coords: where, tripId, tripItemId },
       {
         onSuccess: (res) => {
           // Say plainly when the claim was downgraded — never silently.

@@ -14,6 +14,7 @@ const FILES = [
   'lib/live/venueHours.js',
   'lib/live/companion.js',
   'lib/safety/visibility.js',
+  'lib/planit/scenario.js',
 ];
 for (const f of FILES) {
   const { code } = babel.transformFileSync(f, {

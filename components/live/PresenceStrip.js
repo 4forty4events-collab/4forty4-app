@@ -5,7 +5,7 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 // Group presence for a live outing.
 //
 // The important thing about this component is what it CANNOT show: where anyone is.
-// `trip_presence` stores a single word per person — en_route / arrived / running_late /
+// `trip_presence` stores a single word per person — en_route / walking / driving / arrived / running_late /
 // offline — and no coordinates at all, so there is no position here to leak even by
 // accident. That is a schema decision, not a UI one: a map of your friends' live
 // locations is a different product with a different risk profile, and Purday deliberately
@@ -15,7 +15,10 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 // to the group — you say where you are in the run of the evening, or you say nothing.
 
 export const PRESENCE_STATES = [
-  { id: 'en_route', label: 'On my way', glyph: '🚶', color: colors.accent2 },
+  // walking/driving are self-reported words like the rest — nothing measures speed.
+  { id: 'en_route', label: 'On my way', glyph: '🧭', color: colors.accent2 },
+  { id: 'walking', label: 'Walking over', glyph: '🚶', color: colors.accent2 },
+  { id: 'driving', label: 'Driving over', glyph: '🚗', color: colors.accent2 },
   { id: 'arrived', label: 'I’m here', glyph: '📍', color: colors.success },
   { id: 'running_late', label: 'Running late', glyph: '⏳', color: colors.accent },
 ];

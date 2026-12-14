@@ -29,6 +29,18 @@ const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, "content-type": "application/json" } });
 const cap = (s: string | null) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : "");
 
+// Every place id offered or removed in the given recent messages (payload + venue_ids).
+function excludedIdsFrom(recent: any[]): string[] {
+  const out: string[] = [];
+  for (const m of recent) {
+    const p: any = m?.payload;
+    if (p?.id) out.push(String(p.id));
+    if (Array.isArray(p?.items)) p.items.forEach((it: any) => it?.id && out.push(String(it.id)));
+    if (Array.isArray(m?.venue_ids)) m.venue_ids.forEach((id: any) => id && out.push(String(id)));
+  }
+  return out;
+}
+
 // Run the paid loop only when the message is a recommendation / plan / location ask.
 const INTENT = /\b(recommend|recommendation|suggest|suggestion|where|best|itinerary|visit|eat|eating|dinner|lunch|breakfast|brunch|cafe|coffee|drinks?|bar|pub|club|restaurant|rooftop|museum|historic|history|cultural|culture|landmark|monument|gallery|beach|park|hike|hiking|activity|activities|event|events|shopping|nearby|hungry|thirsty|adventure|thrill|intense)\b/i;
 const INTENT_PHRASE = /(things to do|places? to|spots? to|somewhere to|go out|night out|what should we|where should we|any ideas|for the boys|full day)/i;
@@ -385,6 +397,65 @@ Deno.serve(async (req) => {
     const explicit = body?.ask_ai === true || /^\s*\/ai\b/i.test(triggerText);
     const cleanTrigger = triggerText.replace(/^\s*\/ai\b/i, "").trim();
     const lcTrigger = cleanTrigger.toLowerCase();
+
+    // ---- PLANIT: a question about ONE stop ("something cheaper than this") ----
+    // The client only NAMES the stop; the server resolves it and refuses one that is
+    // not on this trip. Candidates are real catalog rows near that stop; "cheaper"
+    // compares real listed prices and drops unpriced places rather than assuming them
+    // cheap. The card carries for_item so the app can offer Plan B / Quick Switch.
+    if (explicit && typeof body?.item_id === "string") {
+      const { data: stop } = await admin.from("trip_items")
+        .select("id, trip_id, venue_id, event_id, custom_place, est_cost, venue:venues(id, name, category, price_per_person, latitude, longitude), event:events(id, title, price_per_person, venue:venues(latitude, longitude))")
+        .eq("id", body.item_id).eq("trip_id", tripId).maybeSingle();
+      if (!stop) return json({ error: "stop not on this trip" }, 404);
+      const s: any = stop;
+      const place = s.venue ?? s.event?.venue ?? null;
+      const stopName = s.venue?.name ?? s.event?.title ?? s.custom_place?.name ?? "this stop";
+      const stopPrice = s.est_cost != null ? Number(s.est_cost)
+        : (s.venue ?? s.event)?.price_per_person != null ? Number((s.venue ?? s.event).price_per_person) : null;
+      const cheaper = /\b(cheap|cheaper|budget|less expensive|afford|save)\b/i.test(lcTrigger);
+      const food = /\b(eat|food|restaurant|lunch|dinner|breakfast|cafe|coffee)\b/i.test(lcTrigger);
+      const indoor = /\b(indoor|inside|rain|raining)\b/i.test(lcTrigger);
+      const cats = food ? ["restaurant", "cafe"] : indoor ? ["culture", "entertainment", "shopping", "wellness", "cafe", "restaurant"]
+        : (s.venue?.category ? [s.venue.category] : null);
+      const { data: onTrip } = await admin.from("trip_items").select("venue_id").eq("trip_id", tripId);
+      const skip = new Set<string>([...(onTrip ?? []).map((r: any) => r.venue_id).filter(Boolean), ...excludedIdsFrom(recent)]);
+      const { data: near } = await admin.rpc("discover", {
+        p_market: market, p_categories: cats, p_text: null,
+        p_lat: place?.latitude ?? null, p_lng: place?.longitude ?? null,
+        p_radius_m: place?.latitude != null ? 5000 : null,
+        p_kinds: ["venue"], p_sort: place?.latitude != null ? "distance" : "rating", p_limit: 40,
+      });
+      let cands = ((near ?? []) as any[])
+        .map((r) => ({ id: r.out_id, kind: "venue", title: r.item?.name, category: r.item?.category, rating: r.item?.rating, reviewCount: r.item?.review_count, price: r.item?.price_per_person != null ? Number(r.item.price_per_person) : null, note: String(r.item?.description ?? "").slice(0, 200), distanceM: r.distance_m }))
+        .filter((c) => c.id && !skip.has(String(c.id)) && !BLACKLIST_NAME.test(String(c.title ?? "")));
+      if (cheaper) {
+        if (stopPrice == null) {
+          await admin.from("trip_messages").insert({ trip_id: tripId, user_id: null, is_ai_response: true, body: `${stopName} has no price on record, so I can't tell what's cheaper. Add your estimate to the stop and ask again.`, payload: null, venue_ids: [] });
+          return json({ ok: true, action: "stop_no_price" });
+        }
+        cands = cands.filter((c) => c.price != null && c.price < stopPrice);
+      }
+      if (!cands.length) {
+        await admin.from("trip_messages").insert({ trip_id: tripId, user_id: null, is_ai_response: true, body: `I couldn't find a${cheaper ? " cheaper" : "n"} alternative to ${stopName} nearby in Purday.`, payload: null, venue_ids: [] });
+        return json({ ok: true, action: "stop_no_match" });
+      }
+      const w = (c: any) => (Number(c.rating) || 3.5) * (1 + Math.log(1 + (Number(c.reviewCount) || 0)));
+      const pick = cands.slice(0, 12).sort((a, b) => w(b) - w(a))[0];
+      const facts = [
+        pick.price != null ? `listed at ${pick.price}` : "no listed price",
+        stopPrice != null ? `the current stop is ${stopPrice}` : null,
+        pick.distanceM != null ? `${Math.round(pick.distanceM)} m from the current stop (straight line)` : null,
+      ].filter(Boolean).join("; ");
+      const userContent = `Guest ask about the stop "${stopName}": "${cleanTrigger}"\n\nSELECTION (narrate ONLY this, as an alternative to ${stopName}):\n1. "${pick.title}" | ${pick.category ?? "-"} | ${facts} | ${pick.note || "(no description)"}\n\nUse only the numbers given. Do not invent prices, times or distances.`;
+      const message = (await narrateLLM(systemPrompt(market), userContent + "\n\nThis is exactly ONE place.")) || `Instead of ${stopName}: ${pick.title}.`;
+      const payload = { kind: "venue", id: pick.id, title: pick.title, subtitle: `${cap(pick.category)} - ${CITY[market] ?? market}`, for_item: s.id, for_title: stopName };
+      const { data: ins, error: insErr } = await admin.from("trip_messages")
+        .insert({ trip_id: tripId, user_id: null, is_ai_response: true, body: message, payload, venue_ids: [pick.id] })
+        .select("id").single();
+      if (insErr) return json({ error: "insert_failed", detail: insErr.message }, 500);
+      return json({ ok: true, message_id: ins.id, action: "stop_alternative" });
+    }
 
     // ---- INTENT GATE 2a: REMOVAL (before low-signal, cooldown, and any LLM) ----
     // "remove/drop/take out ... <name>" -> match against THIS trip's current stops

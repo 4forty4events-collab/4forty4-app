@@ -15,6 +15,14 @@ const out = fs.mkdtempSync(path.join(os.tmpdir(), 'purday-test-'));
 const run = (args) => spawnSync(process.execPath, args, { stdio: 'inherit' });
 
 if (run([path.join('scripts', '_build-cjs.mjs'), out]).status !== 0) process.exit(1);
-const r = run([path.join('scripts', 'logic.test.mjs'), out]);
+// Every scripts/*.test.mjs is a self-contained suite against the same CJS build.
+const suites = fs.readdirSync('scripts').filter((f) => f.endsWith('.test.mjs')).sort();
+let failed = 0;
+for (const s of suites) {
+  console.log(`\n== ${s}`);
+  const r = run([path.join('scripts', s), out]);
+  if (r.status !== 0) failed += 1;
+}
 fs.rmSync(out, { recursive: true, force: true });
-process.exit(r.status ?? 1);
+console.log(`\n${suites.length - failed}/${suites.length} suites passed`);
+process.exit(failed ? 1 : 0);
