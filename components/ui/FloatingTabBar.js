@@ -58,7 +58,7 @@ export function FloatingTabBar({ state, navigation }) {
               style={styles.tab}
               onPress={onPress}
               accessibilityRole="button"
-              accessibilityState={{ selected: focused }}
+              aria-current={(focused) ? 'page' : undefined}
               accessibilityLabel={label}
             >
               <View style={[styles.iconWrap, focused && styles.iconGlow]}>

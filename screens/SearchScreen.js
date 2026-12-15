@@ -107,7 +107,7 @@ export default function SearchScreen({ navigation }) {
               <Icon name="close" size={18} color={colors.textLo} />
             </TouchableOpacity>
           ) : (
-            <TouchableOpacity onPress={voice.start} hitSlop={10} accessibilityLabel="Voice search">
+            <TouchableOpacity accessibilityRole="button" onPress={voice.start} hitSlop={10} accessibilityLabel="Voice search">
               <Icon name="mic" size={19} color={colors.textLo} />
             </TouchableOpacity>
           )}
@@ -122,7 +122,7 @@ export default function SearchScreen({ navigation }) {
           </AppText>
         </TouchableOpacity>
         {active ? (
-          <TouchableOpacity style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel="Save search">
+          <TouchableOpacity accessibilityRole="button" style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel="Save search">
             <Icon name="bookmark" size={16} color={colors.textLo} />
             <AppText variant="label" color={colors.textLo}>Save</AppText>
           </TouchableOpacity>

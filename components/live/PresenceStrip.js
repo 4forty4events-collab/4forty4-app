@@ -51,7 +51,7 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
               onPress={() => onSetPresence?.(on ? 'offline' : s.id)}
               disabled={busy}
               accessibilityRole="button"
-              accessibilityState={{ selected: on }}
+              aria-pressed={on}
               accessibilityLabel={on ? `${s.label}, selected. Tap to clear.` : s.label}
             >
               <AppText variant="caption" color={on ? colors.onAccent : colors.textLo}>

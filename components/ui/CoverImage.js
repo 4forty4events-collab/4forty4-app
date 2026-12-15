@@ -13,7 +13,7 @@ export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cov
   }
   return (
     <View style={[style, styles.fallback, { backgroundColor: fallbackColor }]}>
-      {label ? <AppText variant="label" color="rgba(255,255,255,0.92)">{label}</AppText> : null}
+      {label ? <AppText variant="label" color="#FFFFFF">{label}</AppText> : null}
     </View>
   );
 }

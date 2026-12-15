@@ -52,11 +52,11 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
           <AppText variant="bodySemi" numberOfLines={1}>{formatVenueTitle(node.title) ?? (isEvent ? 'Event' : 'Venue')}</AppText>
           {node.subtitle ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
         </Pressable>
-        <Pressable onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? 'Unsave' : 'Save'}>
+        <Pressable accessibilityRole="button" onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? 'Unsave' : 'Save'}>
           <Icon name="heart" size={18} color={on ? colors.danger : colors.textMute} fill={on} />
         </Pressable>
         {canEdit ? (
-          <Pressable onPress={() => onAdd?.(node)} hitSlop={6} style={styles.addChip} disabled={adding} accessibilityLabel="Add to itinerary">
+          <Pressable accessibilityRole="button" onPress={() => onAdd?.(node)} hitSlop={6} style={styles.addChip} disabled={adding} accessibilityLabel="Add to itinerary">
             <Icon name="plus" size={16} color={colors.onAccent} />
           </Pressable>
         ) : null}

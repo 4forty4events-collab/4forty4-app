@@ -624,7 +624,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         {m.reactions?.length ? (
           <View style={[styles.reactRow, mine && styles.reactRowMine]}>
             {m.reactions.map((r) => (
-              <TouchableOpacity key={r.emoji} disabled={!canChat}
+              <TouchableOpacity accessibilityRole="button" key={r.emoji} disabled={!canChat}
                 style={[styles.reactChip, r.mine && styles.reactChipMine]}
                 onPress={() => toggleReact.mutate({ messageId: m.id, emoji: r.emoji, on: !r.mine })}
                 accessibilityLabel={`${r.emoji} ${r.count}${r.mine ? ', yours. Tap to remove.' : ''}`}>
@@ -761,14 +761,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={{ flex: 1 }}>
                 Replying to {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
               </AppText>
-              <TouchableOpacity onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
+              <TouchableOpacity accessibilityRole="button" onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
                 <Icon name="close" size={16} color={colors.textLo} />
               </TouchableOpacity>
             </View>
           ) : null}
           <View style={[styles.composer, !canChat && styles.hiddenComposer]}>
             {canEdit ? (
-              <TouchableOpacity style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
+              <TouchableOpacity accessibilityRole="button" style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
@@ -785,7 +785,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             />
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onAskAi}
               disabled={!draft.trim()}
@@ -793,7 +793,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             >
               {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onSend}
               disabled={!draft.trim()}
@@ -827,7 +827,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           ) : null}
           <AppText variant="display" color="#fff" numberOfLines={2} style={styles.heroTitle}>{title}</AppText>
           {(heroDate || friendCount) ? (
-            <AppText variant="label" color="rgba(255,255,255,0.92)">
+            <AppText variant="label" color="#FFFFFF">
               {[heroDate, friendCount ? `${friendCount} friend${friendCount === 1 ? '' : 's'}` : null].filter(Boolean).join('  ·  ')}
             </AppText>
           ) : null}

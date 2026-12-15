@@ -180,7 +180,7 @@ export default function BrowseShelvesScreen({ navigation }) {
             space-between; the mark is the fixed anchor, the country label shrinks. */}
         <View style={styles.topBarLeft}>
           <BrandLogo variant="symbol" size="md" />
-          <TouchableOpacity style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={`Exploring ${place.country}. Tap to change country.`}>
+          <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={`Exploring ${place.country}. Tap to change country.`}>
             <AppText variant="label" style={styles.flag}>{place.flag}</AppText>
             <AppText variant="label" color={colors.textHi}>{place.country}</AppText>
             <AppText variant="caption" color={colors.textLo}>· {place.city}</AppText>
@@ -188,7 +188,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           </TouchableOpacity>
         </View>
         {session && (
-          <TouchableOpacity style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel="Notifications">
+          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel="Notifications">
             <Icon name="bell" size={20} color={colors.textHi} />
             {unread > 0 && (
               <View style={styles.badge}><AppText variant="caption" color="#fff">{unread > 99 ? '99+' : unread}</AppText></View>
@@ -207,7 +207,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
           <AppText variant="body" color={colors.textLo}>{part.subtitle}</AppText>
         </View>
-        <TouchableOpacity style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">
+        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">
           <Icon name="spark" size={15} color={colors.accent} fill />
           <AppText variant="label" color={colors.accent}>AI Plan</AppText>
         </TouchableOpacity>
@@ -223,7 +223,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           <Icon name="search" size={17} color={colors.textMute} />
           <AppText variant="body" color={colors.textMute}>Search places, events, cafés…</AppText>
         </TouchableOpacity>
-        <TouchableOpacity style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel="Filters">
+        <TouchableOpacity accessibilityRole="button" style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel="Filters">
           <Icon name="settings" size={19} color={colors.textHi} />
         </TouchableOpacity>
       </View>
@@ -394,7 +394,7 @@ export default function BrowseShelvesScreen({ navigation }) {
         {MARKETS.map((m) => {
           const selected = market === m.code;
           return (
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               key={m.code}
               style={styles.countryRow}
               disabled={!m.live}

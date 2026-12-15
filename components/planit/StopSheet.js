@@ -331,7 +331,7 @@ export function StopSheet({
       <Back onPress={() => setPage('main')} title="How important is this stop?" />
       {ROLES.map((r) => (
         <Pressable key={r} style={[styles.roleRow, stop.role === r && styles.roleOn]} onPress={() => canEdit && setRole(r)}
-          disabled={!canEdit || busy} accessibilityRole="radio" accessibilityState={{ selected: stop.role === r }}>
+          disabled={!canEdit || busy} accessibilityRole="radio" aria-checked={stop.role === r}>
           <View style={{ flex: 1 }}>
             <AppText variant="bodySemi">{ROLE_LABEL[r]}</AppText>
             <AppText variant="label" color={colors.textLo}>{ROLE_HINT[r]}</AppText>

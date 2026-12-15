@@ -67,7 +67,6 @@ export function DesktopRail({ width, current, onNavigate }) {
         onPress={() => onNavigate(e)}
         accessibilityRole="link"
         accessibilityLabel={name}
-        accessibilityState={{ selected: active }}
         aria-current={active ? 'page' : undefined}
         style={({ hovered, focused, pressed }) => [
           styles.item,

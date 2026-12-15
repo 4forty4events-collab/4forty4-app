@@ -3,7 +3,7 @@ import { Modal, View, TextInput, TouchableOpacity, FlatList, Image, ActivityIndi
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocale } from '../../providers/LocaleProvider';
 import { usePickerVenueSearch } from '../../lib/coordination/hooks';
-import { CATEGORY_COLORS } from '../../lib/categories';
+import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 
 // Catalog browser for the manual "+ Add stop": search real venues in the trip's
@@ -53,7 +53,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{v.name}</AppText>
                     <View style={styles.metaRow}>
-                      {v.category ? <View style={[styles.chip, { borderColor: accent }]}><AppText variant="caption" color={accent}>{v.category}</AppText></View> : null}
+                      {v.category ? <View style={[styles.chip, { borderColor: accent }]}><AppText variant="caption" color={categoryInk(v.category)}>{v.category}</AppText></View> : null}
                       {v.city ? <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.city}>{v.city}</AppText> : null}
                       {v.rating != null ? <AppText variant="caption" color={colors.star}>★ {Number(v.rating).toFixed(1)}</AppText> : null}
                     </View>

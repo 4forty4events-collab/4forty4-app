@@ -224,7 +224,7 @@ export default function DmThreadScreen({ navigation, route }) {
             maxLength={1000}
             onSubmitEditing={submit}
           />
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendBtnOff]}
             onPress={submit}
             disabled={!draft.trim() || send.isPending}

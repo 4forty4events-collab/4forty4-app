@@ -14,7 +14,7 @@ export function SegmentedTabs({ tabs, value, onChange, style }) {
             key={t.id}
             onPress={() => onChange(t.id)}
             accessibilityRole="tab"
-            accessibilityState={{ selected: on }}
+            aria-selected={on}
             style={[styles.seg, on && styles.segOn]}
           >
             <AppText variant="label" color={on ? colors.textHi : colors.textLo}>{t.label}</AppText>

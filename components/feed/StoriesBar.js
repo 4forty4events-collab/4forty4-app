@@ -36,7 +36,7 @@ export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
   return (
     <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.scroll} contentContainerStyle={styles.content}>
       {/* Your story */}
-      <Pressable style={styles.item} onPress={onAddStory} accessibilityLabel="Add to your story">
+      <Pressable accessibilityRole="button" style={styles.item} onPress={onAddStory} accessibilityLabel="Add to your story">
         <View>
           <StoryAvatar url={me?.avatarUrl} name={me?.name} ring={false} />
           <View style={styles.plusBadge}><Icon name="plus" size={13} color={colors.onAccent} /></View>
@@ -45,7 +45,7 @@ export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
       </Pressable>
 
       {list.map((p) => (
-        <Pressable
+        <Pressable accessibilityRole="button"
           key={p.id}
           style={styles.item}
           onPress={() => onOpenStory?.(p)}
@@ -57,7 +57,7 @@ export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
       ))}
 
       {/* Add story button */}
-      <Pressable style={styles.item} onPress={onAddStory} accessibilityLabel="Add story">
+      <Pressable accessibilityRole="button" style={styles.item} onPress={onAddStory} accessibilityLabel="Add story">
         <View style={styles.addCircle}><Icon name="plus" size={22} color={colors.accent} /></View>
         <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>Add story</AppText>
       </Pressable>

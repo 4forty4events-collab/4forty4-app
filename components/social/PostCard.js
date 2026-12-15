@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Image, Pressable, Animated, Easing, Alert, StyleSheet } from 'react-native';
 import { Image as ExpoImage } from 'expo-image';
-import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
+import { CATEGORY_COLORS, categoryLabel, categoryInk } from '../../lib/categories';
 import { experienceBadge, placeLabel, resolveExperience } from '../../lib/social/experiences';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
 import { Icon } from '../ui/Icon';
@@ -258,7 +258,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
       {(place?.category || rating != null) ? (
         <View style={styles.tags}>
           {place?.category ? (
-            <View style={[styles.tag, { borderColor: accent }]}><AppText variant="caption" color={accent}>{categoryLabel(place.category)}</AppText></View>
+            <View style={[styles.tag, { borderColor: accent }]}><AppText variant="caption" color={categoryInk(place.category)}>{categoryLabel(place.category)}</AppText></View>
           ) : null}
           {rating != null ? (
             <View style={styles.tag}><AppText variant="caption" color={colors.star}>{`★ ${Number(rating).toFixed(1)}`}</AppText></View>

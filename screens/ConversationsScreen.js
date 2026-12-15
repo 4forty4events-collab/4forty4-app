@@ -49,7 +49,7 @@ export default function ConversationsScreen({ navigation }) {
       onPress={() => open(c)}
       activeOpacity={0.7}
       accessibilityRole="button"
-      accessibilityState={{ selected: isDesktop && active?.otherUserId === c.otherId }}
+      aria-pressed={isDesktop && active?.otherUserId === c.otherId}
       accessibilityLabel={`${c.name ?? 'Traveler'}${c.unread > 0 ? `, ${c.unread} unread` : ''}`}
     >
       <Avatar url={c.avatarUrl} name={c.name} size={48} />

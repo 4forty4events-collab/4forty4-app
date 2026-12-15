@@ -105,8 +105,10 @@ function MainTabs() {
       tabBar={(props) => (isDesktop ? null : <FloatingTabBar {...props} />)}
       screenOptions={{
         headerShown: false,
-        // Subtle cross-fade between tab scenes (disabled under reduce-motion).
-        animation: reduced ? 'none' : 'fade',
+        // Subtle cross-fade between tab scenes on native (off under reduce-motion).
+        // Not on web: the fade leaves inactive tabs mounted at opacity 0 and still
+        // keyboard-focusable; without it they're detached from the page.
+        animation: reduced || Platform.OS === 'web' ? 'none' : 'fade',
       }}
     >
       <Tab.Screen name="BrowseTab" component={BrowseShelvesScreen} options={{ title: 'Discover' }} />
@@ -186,7 +188,29 @@ if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getEle
   document.head.appendChild(el)
 }
 
+// Web: screens that navigation hides (an inactive tab, the screen under the one on top)
+// get aria-hidden but stay in the DOM, so a keyboard user could Tab into invisible
+// content. Mirror aria-hidden onto `inert`, which removes it from focus and pointer
+// interaction too. Decorative aria-hidden elements aren't interactive anyway.
+function useInertHiddenScreens() {
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof MutationObserver === 'undefined' || typeof document === 'undefined') return undefined;
+    const sync = (el) => {
+      const hide = el.getAttribute('aria-hidden') === 'true' && el.querySelector('[tabindex],a,button,input,textarea,select');
+      if (hide && !el.inert) el.inert = true;
+      else if (!hide && el.inert && el.dataset.purdayInert !== 'keep') el.inert = false;
+    };
+    document.querySelectorAll('[aria-hidden]').forEach(sync);
+    const mo = new MutationObserver((records) => {
+      for (const r of records) if (r.target.nodeType === 1) sync(r.target);
+    });
+    mo.observe(document.body, { attributes: true, attributeFilter: ['aria-hidden'], subtree: true });
+    return () => mo.disconnect();
+  }, []);
+}
+
 function RootNavigator() {
+  useInertHiddenScreens()
   const { needsOnboarding } = useMarket()
   const { isDesktop, railW } = useLayout()
   const [current, setCurrent] = useState('BrowseTab')

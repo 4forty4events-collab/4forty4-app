@@ -97,7 +97,7 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
 
       {/* Tap zones: left third steps back, the rest steps forward. Holding either pauses. */}
       <View style={styles.zones}>
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={styles.zoneBack}
           onPress={() => go(i - 1)}
           onLongPress={pause}
@@ -105,7 +105,7 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
           delayLongPress={200}
           accessibilityLabel="Previous story"
         />
-        <Pressable
+        <Pressable accessibilityRole="button"
           style={styles.zoneFwd}
           onPress={() => go(i + 1)}
           onLongPress={pause}
@@ -148,7 +148,7 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
               <Icon name="more" size={20} color="#fff" />
             </Pressable>
           ) : null}
-          <Pressable onPress={() => closeRef.current?.()} hitSlop={12} accessibilityLabel="Close stories">
+          <Pressable accessibilityRole="button" onPress={() => closeRef.current?.()} hitSlop={12} accessibilityLabel="Close stories">
             <Icon name="close" size={22} color="#fff" />
           </Pressable>
         </View>
@@ -176,11 +176,11 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
             blurOnSubmit
           />
           {replyText.trim() ? (
-            <Pressable onPress={submitReply} hitSlop={8} style={styles.replyAction} accessibilityLabel="Send reply">
+            <Pressable accessibilityRole="button" onPress={submitReply} hitSlop={8} style={styles.replyAction} accessibilityLabel="Send reply">
               <Icon name="send" size={20} color="#fff" />
             </Pressable>
           ) : (
-            <Pressable onPress={() => onToggleLike?.(story.id, !liked)} hitSlop={8} style={styles.replyAction} accessibilityLabel={liked ? 'Unlike story' : 'Like story'}>
+            <Pressable accessibilityRole="button" onPress={() => onToggleLike?.(story.id, !liked)} hitSlop={8} style={styles.replyAction} accessibilityLabel={liked ? 'Unlike story' : 'Like story'}>
               <Icon name="heart" size={26} color={liked ? colors.danger : '#fff'} fill={liked} />
             </Pressable>
           )}

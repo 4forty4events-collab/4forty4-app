@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Image, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { CoverImage } from '../ui/CoverImage';
-import { CATEGORY_COLORS } from '../../lib/categories';
+import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 
@@ -105,7 +105,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         <View style={styles.metaRow}>
           {item.category && (
             <View style={[styles.smallChip, { borderColor: accent }]}>
-              <AppText variant="caption" color={accent}>{item.category}</AppText>
+              <AppText variant="caption" color={categoryInk(item.category)}>{item.category}</AppText>
             </View>
           )}
           {item.rating != null && (

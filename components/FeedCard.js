@@ -33,7 +33,7 @@ function ImageBlock({ item, height }) {
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
     <View style={[styles.image, styles.imagePlaceholder, { height, backgroundColor: color }]}>
-      <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'other'}</AppText>
+      <AppText variant="label" color="#FFFFFF">{item.category ?? 'other'}</AppText>
     </View>
   );
 }

@@ -21,11 +21,11 @@ function Tile({ item, onOpen, onRemove }) {
         <Image source={{ uri: item.imageUrl }} style={styles.tileImage} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
-          <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'place'}</AppText>
+          <AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText>
         </View>
       )}
       <Scrim style={{ top: '40%' }} />
-      <TouchableOpacity style={styles.remove} onPress={onRemove} hitSlop={8} accessibilityLabel="Remove from collection">
+      <TouchableOpacity accessibilityRole="button" style={styles.remove} onPress={onRemove} hitSlop={8} accessibilityLabel="Remove from collection">
         <Icon name="close" size={15} color={colors.textHi} />
       </TouchableOpacity>
       <View style={styles.tileCaption}>

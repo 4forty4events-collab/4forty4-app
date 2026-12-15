@@ -29,7 +29,7 @@ function Row({ icon, label, hint, tone = 'default', active, onPress, busy }) {
       onPress={onPress}
       disabled={busy}
       accessibilityRole="button"
-      accessibilityState={{ selected: !!active, disabled: !!busy }}
+      aria-pressed={!!active} aria-disabled={!!busy}
       accessibilityLabel={`${label}. ${hint}`}
     >
       <Icon name={icon} size={18} color={active ? colors.accent : tint} />
@@ -117,7 +117,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
               const on = reason === r;
               return (
                 <TouchableOpacity key={r} style={[styles.chip, on && styles.chipOn]} onPress={() => setReason(r)}
-                  accessibilityRole="button" accessibilityState={{ selected: on }}>
+                  accessibilityRole="button" aria-pressed={on}>
                   <AppText variant="label" color={on ? '#fff' : colors.textLo}>{t(`safety.reason_${r}`)}</AppText>
                 </TouchableOpacity>
               );
@@ -135,7 +135,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
               hearing from them again, and the server does both in one call so the block
               cannot fail after the report has already landed. */}
           <TouchableOpacity style={styles.checkRow} onPress={() => setAlsoBlock((v) => !v)}
-            accessibilityRole="checkbox" accessibilityState={{ checked: alsoBlock }}>
+            accessibilityRole="checkbox" aria-checked={alsoBlock}>
             <View style={[styles.box, alsoBlock && styles.boxOn]}>
               {alsoBlock ? <Icon name="check" size={13} color={colors.onAccent} /> : null}
             </View>

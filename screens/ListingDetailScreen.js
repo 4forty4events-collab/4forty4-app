@@ -167,7 +167,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
     <View style={styles.headerArea}>
       {gallery.length === 0 ? (
         <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
-          <AppText variant="title" color="rgba(255,255,255,0.92)">{item.category ?? 'other'}</AppText>
+          <AppText variant="title" color="#FFFFFF">{item.category ?? 'other'}</AppText>
         </View>
       ) : !isCarousel ? (
         <CoverImage

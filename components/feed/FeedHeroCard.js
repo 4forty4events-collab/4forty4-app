@@ -69,19 +69,19 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
 
       {/* Engagement */}
       <View style={styles.actions}>
-        <Pressable style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} accessibilityLabel="Like">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} accessibilityLabel="Like">
           <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
           <AppText variant="label" color={colors.textLo}>{likeCount}</AppText>
         </Pressable>
-        <Pressable style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel="Comments">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel="Comments">
           <Icon name="comment" size={19} color={colors.textLo} />
           <AppText variant="label" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
         </Pressable>
-        <Pressable style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel="Share">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel="Share">
           <Icon name="share" size={18} color={colors.textLo} />
         </Pressable>
         <View style={styles.spacer} />
-        <Pressable style={styles.saveBtn} onPress={() => onToggleSave?.(place, !saved)} hitSlop={6} accessibilityLabel="Save">
+        <Pressable accessibilityRole="button" style={styles.saveBtn} onPress={() => onToggleSave?.(place, !saved)} hitSlop={6} accessibilityLabel="Save">
           <Icon name="bookmark" size={15} fill={saved} color={saved ? colors.accent : colors.textHi} />
           <AppText variant="label" color={saved ? colors.accent : colors.textHi}>{saved ? 'Saved' : 'Save'}</AppText>
         </Pressable>

@@ -32,7 +32,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
         <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={item.category ?? 'place'} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
-          <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'place'}</AppText>
+          <AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText>
         </View>
       )}
       <Scrim style={{ top: '40%' }} />
@@ -40,7 +40,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
         <View style={styles.kindPill}>
           <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? 'EVENT' : 'PLACE'}</AppText>
         </View>
-        <Pressable style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel="Item actions">
+        <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel="Item actions">
           <Icon name="more" size={18} color={colors.textHi} />
         </Pressable>
       </View>

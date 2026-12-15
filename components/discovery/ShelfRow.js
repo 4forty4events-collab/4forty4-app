@@ -137,7 +137,7 @@ function PageButton({ dir, disabled, onPress }) {
       disabled={disabled}
       accessibilityRole="button"
       accessibilityLabel={dir < 0 ? 'Previous' : 'Next'}
-      accessibilityState={{ disabled }}
+      aria-disabled={disabled}
       style={({ hovered }) => [styles.pageBtn, dir < 0 ? { left: 8 } : { right: 8 }, disabled && { opacity: 0 }, hovered && styles.pageBtnHover]}
     >
       <Icon name={dir < 0 ? 'chevronLeft' : 'chevronRight'} size={20} color={colors.textHi} />

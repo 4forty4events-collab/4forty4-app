@@ -377,7 +377,7 @@ export default function BrowseScreen({ navigation, route }) {
       <View style={styles.titleRow}>
         <View style={styles.titleLeft}>
           {navigation.canGoBack() && !isDesktop ? (
-            <Pressable onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel="Back">
+            <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel="Back">
               <Icon name="chevronLeft" size={24} color={colors.textHi} />
             </Pressable>
           ) : null}
@@ -389,10 +389,10 @@ export default function BrowseScreen({ navigation, route }) {
         <View style={styles.headerIcons}>
           {session ? (
             <>
-              <Pressable style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel="Notifications">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel="Notifications">
                 <Icon name="bell" size={19} color={colors.textHi} />
               </Pressable>
-              <Pressable style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel="Messages">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel="Messages">
                 <Icon name="comment" size={19} color={colors.textHi} />
               </Pressable>
             </>
@@ -409,7 +409,7 @@ export default function BrowseScreen({ navigation, route }) {
           <Icon name="search" size={17} color={colors.textMute} />
           <AppText variant="body" color={colors.textMute}>Search posts, places, people…</AppText>
         </Pressable>
-        <Pressable style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel="Filters">
+        <Pressable accessibilityRole="button" style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel="Filters">
           <Icon name="settings" size={19} color={colors.textHi} />
         </Pressable>
       </View>
@@ -589,6 +589,7 @@ export default function BrowseScreen({ navigation, route }) {
       {isDesktop ? null : <Pressable
         style={styles.fab}
         onPress={() => (userId ? setCreateOpen(true) : navigation.navigate('SignIn'))}
+        accessibilityRole="button"
         accessibilityLabel="Create"
       >
         <Icon name="plus" size={26} color={colors.onAccent} />

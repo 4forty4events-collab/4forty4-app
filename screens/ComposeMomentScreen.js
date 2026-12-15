@@ -156,7 +156,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
                   style={[styles.typeChip, on && { borderColor: m.color, backgroundColor: `${m.color}1F` }]}
                   onPress={() => onSelectType(id)}
                   accessibilityRole="button"
-                  accessibilityState={{ selected: on }}
+                  aria-pressed={on}
                 >
                   <AppText style={styles.typeGlyph}>{m.glyph}</AppText>
                   <AppText variant="label" color={on ? m.color : colors.textLo}>{m.label}</AppText>
@@ -212,7 +212,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
               {place ? place.name : meta.requiresPlace ? 'Pick the place — required' : 'Tag a place (optional)'}
             </AppText>
             {place ? (
-              <Pressable onPress={() => setPlace(null)} hitSlop={8} accessibilityLabel="Clear place">
+              <Pressable accessibilityRole="button" onPress={() => setPlace(null)} hitSlop={8} accessibilityLabel="Clear place">
                 <Icon name="close" size={15} color={colors.textLo} />
               </Pressable>
             ) : (
