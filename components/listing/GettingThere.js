@@ -5,8 +5,13 @@
 // line from YOUR position (computed on the device, never sent anywhere) and is
 // labelled as such; the walking time is an estimate at city pace and only shown
 // when walking is plausible. Nothing here invents a fare, an ETA or a ride.
-import React from 'react';
-import { View, Pressable, StyleSheet, Linking } from 'react-native';
+//
+// "Show to a driver": a full-screen, high-contrast card with the place's name and
+// address in large type and "please take me here" in Arabic and French, for the
+// moment a visitor can't pronounce or spell where they're going. Fixed phrases,
+// works offline, nothing is sent anywhere.
+import React, { useState } from 'react';
+import { View, Pressable, StyleSheet, Linking, Modal, ScrollView, Platform } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocation } from '../../providers/LocationProvider';
@@ -17,6 +22,17 @@ const MODES = [
   { mode: 'transit', label: 'Public transport', icon: 'map' },
   { mode: 'driving', label: 'Drive / taxi', icon: 'pin' },
 ];
+
+const ASK_AR = 'من فضلك، خذني إلى هذا المكان';
+const ASK_FR = "S'il vous plaît, emmenez-moi ici.";
+
+// Web clipboard only (no clipboard package in the app); on native the address text is
+// selectable, so the Copy button is simply not shown there.
+const CAN_COPY = Platform.OS === 'web' && typeof navigator !== 'undefined' && !!navigator.clipboard;
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { return false; }
+}
+const INK = '#0B1220';
 
 export function directionsUrl({ lat, lng, query }, mode) {
   const dest = lat != null && lng != null ? `${lat},${lng}` : encodeURIComponent(query ?? '');
@@ -29,6 +45,16 @@ export function GettingThere({ item, style }) {
   const lng = item.longitude ?? null;
   const query = item.address || [item.venueName ?? item.title, item.city].filter(Boolean).join(', ');
   if ((lat == null || lng == null) && !query) return null;
+
+  const [driverOpen, setDriverOpen] = useState(false);
+  const [copyNote, setCopyNote] = useState(null);
+  const placeName = item.venueName ?? item.title;
+  const address = item.address || (item.city ?? null);
+  const onCopy = async () => {
+    const ok = await copyText([placeName, address].filter(Boolean).join('\n'));
+    setCopyNote(ok ? 'Address copied' : 'Could not copy');
+    setTimeout(() => setCopyNote(null), 2200);
+  };
 
   const meters = coords && lat != null ? haversineM(coords, { lat, lng }) : null;
   const walk = walkMinutes(meters);
@@ -60,6 +86,31 @@ export function GettingThere({ item, style }) {
         ))}
       </View>
       <AppText variant="caption" color={colors.textMute}>Opens Google Maps with the route.</AppText>
+
+      <View style={styles.helpRow}>
+        <Pressable accessibilityRole="button" onPress={() => setDriverOpen(true)} style={({ hovered, pressed }) => [styles.driverBtn, (hovered || pressed) && styles.driverBtnOn]}>
+          <AppText variant="bodySemi" color={colors.onAccent}>Show to a driver</AppText>
+        </Pressable>
+        {address && CAN_COPY ? (
+          <Pressable accessibilityRole="button" onPress={onCopy} hitSlop={8} style={styles.copyBtn}>
+            <AppText variant="bodySemi" color={colors.accent2}>Copy address</AppText>
+          </Pressable>
+        ) : null}
+      </View>
+      {copyNote ? <AppText variant="label" color={colors.textLo} role="status" aria-live="polite">{copyNote}</AppText> : null}
+
+      <Modal visible={driverOpen} animationType="fade" onRequestClose={() => setDriverOpen(false)}>
+        <ScrollView style={styles.cardBg} contentContainerStyle={styles.card}>
+          <AppText style={styles.cardAsk} lang="ar">{ASK_AR}</AppText>
+          <AppText style={styles.cardAskFr} lang="fr">{ASK_FR}</AppText>
+          <View style={styles.cardRule} />
+          <AppText style={styles.cardPlace} selectable>{placeName}</AppText>
+          {address ? <AppText style={styles.cardAddress} selectable>{address}</AppText> : null}
+          <Pressable accessibilityRole="button" onPress={() => setDriverOpen(false)} style={styles.cardClose}>
+            <AppText style={styles.cardCloseText}>Close</AppText>
+          </Pressable>
+        </ScrollView>
+      </Modal>
     </View>
   );
 }
@@ -69,4 +120,19 @@ const styles = StyleSheet.create({
   modes: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: 4 },
   mode: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
   modeOn: { backgroundColor: colors.bgElevated2 },
+  helpRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.lg, marginTop: space.sm },
+  driverBtn: { minHeight: 44, paddingHorizontal: space.lg, borderRadius: radius.pill, backgroundColor: colors.accent, justifyContent: 'center' },
+  driverBtnOn: { backgroundColor: colors.accentPress },
+  copyBtn: { minHeight: 44, justifyContent: 'center' },
+  // The driver card is reversed on purpose: black on white reads best in sunlight and
+  // from a driver's seat.
+  cardBg: { backgroundColor: '#FFFFFF' },
+  card: { flexGrow: 1, justifyContent: 'center', padding: 28, gap: 14, maxWidth: 760, width: '100%', alignSelf: 'center' },
+  cardAsk: { color: INK, fontSize: 30, lineHeight: 46, textAlign: 'right', writingDirection: 'rtl', fontFamily: 'IBMPlexSansArabic_600SemiBold' },
+  cardAskFr: { color: INK, fontSize: 22, lineHeight: 30, fontFamily: 'Inter_500Medium' },
+  cardRule: { height: 2, backgroundColor: '#D5DAE3', marginVertical: 6 },
+  cardPlace: { color: INK, fontSize: 40, lineHeight: 48, fontFamily: 'Fraunces_700Bold' },
+  cardAddress: { color: INK, fontSize: 24, lineHeight: 32, fontFamily: 'Inter_400Regular' },
+  cardClose: { alignSelf: 'flex-start', marginTop: 18, minHeight: 48, paddingHorizontal: 22, borderRadius: 999, borderWidth: 2, borderColor: INK, justifyContent: 'center' },
+  cardCloseText: { color: INK, fontSize: 18, fontFamily: 'Inter_600SemiBold' },
 });
