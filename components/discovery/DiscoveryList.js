@@ -18,6 +18,13 @@ const REVEAL_STEP = 300;
 // paginated, cached list out. Handles loading / empty / error / end-of-list and
 // pull-to-refresh so screens don't reimplement any of it. `ListHeaderComponent`
 // lets a screen mount chrome (filters, shelves) above the list in the same scroll.
+// Raw transport errors ("TypeError: Failed to fetch") mean nothing to a traveller.
+function friendlyLoadError(error) {
+  const m = String(error?.message ?? '');
+  if (/fetch|network|timeout|offline|Load failed/i.test(m)) return 'Purday could not be reached. Check your connection and try again.';
+  return 'Something went wrong on our side. Try again in a moment.';
+}
+
 export function DiscoveryList({
   query,
   onPressItem,
@@ -86,7 +93,8 @@ export function DiscoveryList({
     <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
   ) : isError ? (
     <View style={styles.center}>
-      <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error?.message ?? 'Could not load experiences.'}</AppText>
+      <AppText variant="bodySemi" style={styles.centerText}>{"Couldn't load places"}</AppText>
+      <AppText variant="body" color={colors.textLo} style={styles.centerText}>{friendlyLoadError(error)}</AppText>
       <Button label="Retry" variant="secondary" full={false} onPress={() => refetch()} />
     </View>
   ) : (

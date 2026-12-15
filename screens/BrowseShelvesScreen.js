@@ -26,6 +26,7 @@ import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
+import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 
 const ADMIN_LINKS = [
   ['Add listing', 'ParseListingTest'],
@@ -152,6 +153,11 @@ export default function BrowseShelvesScreen({ navigation }) {
     }
   }, [filter, market, trendingQuery, weekendQuery, mainQuery]);
   const isAll = filter === 'all';
+  // Same cached query DiscoveryList renders (no extra request). When the catalog can't be
+  // reached at all, the Featured spotlight would be an empty frame under a live heading;
+  // hide it so the list's "Couldn't load places" + Retry sits right under the controls.
+  const { isError: feedDown, items: feedItems } = useDiscovery(activeQuery);
+  const catalogUnreachable = feedDown && !(feedItems?.length);
   const { isDesktop, gutter, contentW } = useLayout();
   // Desktop masthead: the spotlight takes ~56% of the width, the controls the rest.
   const heroW = Math.round(Math.min(contentW, 1500) * 0.56);
@@ -281,7 +287,7 @@ export default function BrowseShelvesScreen({ navigation }) {
 
     </>
   );
-  const featuredEl = isAll ? (
+  const featuredEl = isAll && !catalogUnreachable ? (
     <>
           {/* Featured Today — today's live events (falls back to featured venues). */}
           <View style={styles.sectionHead}>
@@ -312,8 +318,9 @@ export default function BrowseShelvesScreen({ navigation }) {
         </>
       )}
       {/* Curated experience — shown ONLY in the "All" view. Any active filter collapses
-          the header to the chrome above and lets the filtered list below do the talking. */}
-      {isAll && (
+          the header to the chrome above and lets the filtered list below do the talking.
+          Left out when the catalog can't be reached: every shelf would be an empty frame. */}
+      {isAll && !catalogUnreachable && (
         <>
           {/* People you may want to explore WITH — each card states why, when we know.
               Falls back to recently-active members when the graph has nothing to go on. */}
