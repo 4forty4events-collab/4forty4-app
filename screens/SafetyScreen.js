@@ -42,7 +42,7 @@ export default function SafetyScreen({ navigation }) {
               </View>
               <View style={styles.callPill}>
                 <AppText color="#fff" style={styles.callPhone}>{c.phone}</AppText>
-                <AppText color="#ffd9e0" style={styles.callHint}>{t('safety.callHint')}</AppText>
+                <AppText color="#FFE4E8" style={styles.callHint}>{t('safety.callHint')}</AppText>
               </View>
             </TouchableOpacity>
           ))}
@@ -65,7 +65,8 @@ const styles = StyleSheet.create({
   icon: { fontSize: 28 },
   body: { flex: 1 },
   cat: { marginTop: 2 },
-  callPill: { alignItems: 'center', backgroundColor: colors.danger, borderRadius: radius.md, paddingVertical: space.sm, paddingHorizontal: 14, minWidth: 66 },
+  callPill: { alignItems: 'center', backgroundColor: '#B42318', // deep red: white text 6.5:1 (danger token is 3.4:1)
+    borderRadius: radius.md, paddingVertical: space.sm, paddingHorizontal: 14, minWidth: 66 },
   callPhone: { fontSize: 18, fontFamily: 'Inter_700Bold' },
   callHint: { fontSize: 9, fontFamily: 'Inter_700Bold', marginTop: 1 },
 });

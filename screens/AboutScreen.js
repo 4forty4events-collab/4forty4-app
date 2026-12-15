@@ -294,7 +294,7 @@ export default function AboutScreen({ navigation }) {
         {/* Footer — small owner mark + startup sign-off. */}
         <Reveal reduced={reduced} delay={380}>
           <View style={styles.footer}>
-            <ExpoImage source={EVENTS_LOGO} style={styles.footerLogo} contentFit="contain" accessible accessibilityRole="image" accessibilityLabel="4Forty4 Events" />
+            <ExpoImage source={EVENTS_LOGO} style={styles.footerLogo} contentFit="contain" accessible accessibilityRole="image" accessibilityLabel="4Forty4 Events" alt="4Forty4 Events" aria-label="4Forty4 Events" />
             <AppText variant="label" color={colors.textLo} style={styles.footerLine}>Made with ❤️ by 4Forty4 Developers</AppText>
             <AppText variant="caption" color={colors.textMute} style={styles.footerCopy}>© {year} 4Forty4 Events</AppText>
           </View>
