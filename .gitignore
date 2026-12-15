@@ -43,3 +43,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Firebase (owner-specific; see app.config.js)
+google-services.json
+GoogleService-Info.plist
