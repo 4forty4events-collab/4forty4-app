@@ -3,10 +3,19 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 // deliver-push -- the last mile of the notification pipeline. Sweeps notification
 // rows that have not been pushed to devices yet (pushed_at is null), sends them via
 // the Expo push service to every registered device of each recipient, then stamps
-// pushed_at so they are never re-sent. Meant to run on a short cron (about 1 min).
+// pushed_at so they are never re-sent. Runs on a 1-minute pg_cron job.
 //
-// Auth: a shared SCHEDULER_SECRET header (the cron passes it) OR nothing public --
-// this must not be openable by anyone. Uses the service role to bypass RLS.
+// Auth: FAILS CLOSED. The caller must send the x-scheduler-secret header matching the
+// SCHEDULER_SECRET function secret; if that secret is not configured the function
+// refuses every request. Deployed with --no-verify-jwt because the secret, not a user
+// JWT, is the credential. Uses the service role to bypass RLS.
+//
+// Delivery bookkeeping:
+//  - a notification is stamped only when every message for it was accepted by Expo, or
+//    when its user has no device (nothing to try). A failed HTTP batch leaves its
+//    notifications unstamped so the next run retries them (the sweep only looks back 2
+//    days, so an outage can't turn into an old backlog).
+//  - tickets that say DeviceNotRegistered delete that token.
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -18,26 +27,19 @@ const json = (body: unknown, status = 200) =>
 const EXPO_ENDPOINT = "https://exp.host/--/api/v2/push/send";
 const BATCH = 100;
 
-function chunk<T>(arr: T[], n: number): T[][] {
-  const out: T[][] = [];
-  for (let i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
-  return out;
-}
+type Msg = { to: string; title: string; body: string; data: Record<string, unknown>; sound: string };
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
     const secret = Deno.env.get("SCHEDULER_SECRET");
-    if (secret && req.headers.get("x-scheduler-secret") !== secret) {
-      return json({ error: "unauthorized" }, 401);
-    }
+    if (!secret) return json({ error: "not configured" }, 503);
+    if (req.headers.get("x-scheduler-secret") !== secret) return json({ error: "unauthorized" }, 401);
 
     const url = Deno.env.get("SUPABASE_URL")!;
     const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
     const admin = createClient(url, serviceKey);
 
-    // Pull a bounded page of undelivered notifications (recent only -- an old
-    // backlog is never worth pushing).
     const { data: notes, error: nErr } = await admin
       .from("notifications")
       .select("id, user_id, title, body, route, venue_id, event_id, payload")
@@ -46,7 +48,7 @@ Deno.serve(async (req) => {
       .order("created_at", { ascending: true })
       .limit(300);
     if (nErr) throw nErr;
-    if (!notes || notes.length === 0) return json({ delivered: 0, notifications: 0 });
+    if (!notes || notes.length === 0) return json({ notifications: 0, messages: 0, accepted: 0 });
 
     const userIds = [...new Set(notes.map((n) => n.user_id))];
     const { data: tokenRows, error: tErr } = await admin
@@ -62,42 +64,71 @@ Deno.serve(async (req) => {
       tokensByUser.set(r.user_id, list);
     }
 
-    // Build one Expo message per (notification, device token).
-    const messages: Record<string, unknown>[] = [];
+    // One message per (notification, device); remember which notification each came from.
+    const messages: Msg[] = [];
+    const owner: string[] = [];
+    const noDevice: string[] = [];
     for (const n of notes) {
       const tokens = tokensByUser.get(n.user_id) ?? [];
+      if (tokens.length === 0) { noDevice.push(n.id); continue; }
       const payload = (n.payload ?? {}) as Record<string, unknown>;
-      const data = {
-        notificationId: n.id,
-        route: n.route ?? null,
-        venueId: n.venue_id ?? null,
-        eventId: n.event_id ?? null,
-        ...payload,
-      };
+      const data = { notificationId: n.id, route: n.route ?? null, venueId: n.venue_id ?? null, eventId: n.event_id ?? null, ...payload };
       for (const to of tokens) {
         messages.push({ to, title: n.title, body: n.body ?? "", data, sound: "default" });
+        owner.push(n.id);
       }
     }
 
-    let sent = 0;
-    for (const group of chunk(messages, BATCH)) {
-      if (group.length === 0) continue;
-      const resp = await fetch(EXPO_ENDPOINT, {
-        method: "POST",
-        headers: { "content-type": "application/json", accept: "application/json" },
-        body: JSON.stringify(group),
+    const failedNotes = new Set<string>();
+    const deadTokens = new Set<string>();
+    const errors: string[] = [];
+    let accepted = 0;
+    for (let i = 0; i < messages.length; i += BATCH) {
+      const group = messages.slice(i, i + BATCH);
+      const groupOwners = owner.slice(i, i + BATCH);
+      let resp: Response | null = null;
+      try {
+        resp = await fetch(EXPO_ENDPOINT, {
+          method: "POST",
+          headers: { "content-type": "application/json", accept: "application/json" },
+          body: JSON.stringify(group),
+        });
+      } catch (e) {
+        errors.push(`network: ${String((e as Error)?.message ?? e)}`);
+      }
+      if (!resp || !resp.ok) {
+        if (resp) errors.push(`expo http ${resp.status}`);
+        groupOwners.forEach((id) => failedNotes.add(id)); // retry next run
+        continue;
+      }
+      const body = await resp.json().catch(() => ({}));
+      const tickets: Array<{ status?: string; details?: { error?: string }; message?: string }> = body?.data ?? [];
+      tickets.forEach((t, k) => {
+        if (t?.status === "ok") { accepted++; return; }
+        const err = t?.details?.error ?? t?.message ?? "unknown";
+        errors.push(err);
+        if (t?.details?.error === "DeviceNotRegistered") deadTokens.add(group[k].to);
+        // A per-message error that retrying won't fix (bad token, credentials) is not a
+        // reason to resend the notification forever: it is stamped below.
       });
-      if (resp.ok) sent += group.length;
-      // A failed batch is left unmarked below only if EVERY batch failed; partial
-      // Expo errors (bad token) are receipts we do not chase in this v1.
     }
 
-    // Stamp all swept notifications as pushed (even those whose user had no token --
-    // there is nothing more to try, and we must not re-scan them forever).
-    const ids = notes.map((n) => n.id);
-    await admin.from("notifications").update({ pushed_at: new Date().toISOString() }).in("id", ids);
+    if (deadTokens.size) await admin.from("push_tokens").delete().in("token", [...deadTokens]);
 
-    return json({ notifications: notes.length, messages: messages.length, sent });
+    const done = notes.map((n) => n.id).filter((id) => !failedNotes.has(id));
+    if (done.length) {
+      await admin.from("notifications").update({ pushed_at: new Date().toISOString() }).in("id", done);
+    }
+
+    return json({
+      notifications: notes.length,
+      no_device: noDevice.length,
+      messages: messages.length,
+      accepted,
+      retry_later: failedNotes.size,
+      pruned_tokens: deadTokens.size,
+      errors: [...new Set(errors)].slice(0, 5),
+    });
   } catch (e) {
     return json({ error: String((e as Error)?.message ?? e) }, 500);
   }

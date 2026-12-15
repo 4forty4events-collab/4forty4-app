@@ -15,7 +15,6 @@ import { VibeCollections } from '../components/discovery/VibeCollections';
 import { InlineDrop } from '../components/discovery/InlineDrop';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
 import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
-import { RadarUpsellModal } from '../components/radar/RadarUpsellModal';
 import { MerchPromoCard } from '../components/merch/MerchPromoCard';
 import { TravelersRow } from '../components/social/TravelersRow';
 import { BrandLogo } from '../components/common/BrandLogo';
@@ -82,7 +81,6 @@ export default function BrowseShelvesScreen({ navigation }) {
   const { coords } = useLocation();
   const { data: unread = 0 } = useUnreadCount(session?.user?.id ?? null);
   const userId = session?.user?.id ?? null;
-  const [radarOpen, setRadarOpen] = useState(false);
   const [adminOpen, setAdminOpen] = useState(false);
   const [countryOpen, setCountryOpen] = useState(false); // country picker sheet
   const [filter, setFilter] = useState('all'); // active feed filter (see FILTERS)
@@ -305,7 +303,7 @@ export default function BrowseShelvesScreen({ navigation }) {
         {/* Trending — tall Netflix-style posters. */}
         <LazyShelf estHeight={320}><Shelf title="Trending This Weekend" subtitle="Popular right now" query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
-        <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => setRadarOpen(true)} /></LazyShelf>
+        <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
 
         <LazyShelf><Shelf title="Hidden gems" subtitle="Underrated, highly rated" query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf title={season.label} subtitle={season.subtitle} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
@@ -341,7 +339,6 @@ export default function BrowseShelvesScreen({ navigation }) {
         lazyShelves
         emptyText={isAll ? `No experiences yet in ${marketLabel}` : 'Nothing in this filter yet — try another.'}
       />
-      <RadarUpsellModal visible={radarOpen} onClose={() => setRadarOpen(false)} />
 
       {/* Lightweight country switch — swap the whole catalog without leaving Discover. */}
       <Sheet visible={countryOpen} onClose={() => setCountryOpen(false)} title="Choose your country" avoidKeyboard={false}>

@@ -1,35 +1,32 @@
 import React from 'react';
-import { View, Pressable, Switch, StyleSheet } from 'react-native';
+import { View, Pressable, StyleSheet } from 'react-native';
 import { RadarPulse } from './RadarPulse';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
-// The Radar feed interstitial — a full-width, editorial "native advert" that divides
-// major shelf sections. An eyebrow label, the pulsing mark, a one-line pitch, and a
-// DISABLED toggle read as a premium locked feature rather than a tappable list button.
-// Warm border + ambient glow tie it to the profile showcase. Taps open the reveal.
+// The Radar entry on Discover — a full-width editorial card between shelf sections.
+// Taps open the Radar screen (a live scan of what's around you).
 export function RadarTeaserCard({ onPress, style }) {
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel="4Forty4 Radar — flagship, coming soon"
+      accessibilityLabel="Open Radar: what’s around you right now"
       style={({ pressed }) => [styles.card, pressed && styles.pressed, style]}
     >
-      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>FLAGSHIP · COMING SOON</AppText>
+      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>RADAR · LIVE SCAN</AppText>
 
       <View style={styles.row}>
         <RadarPulse size={50} />
 
         <View style={styles.body}>
-          <AppText variant="bodySemi" style={styles.title}>👑 4Forty4 Radar</AppText>
+          <AppText variant="bodySemi" style={styles.title}>Purday Radar</AppText>
           <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.subtitle}>
-            Real-time alerts the split-second you’re near premium venues & major events.
+            See what’s open, on and worth it around you — with where every result comes from.
           </AppText>
         </View>
 
-        {/* Locked tease: a disabled switch. pointerEvents:none so taps hit the card. */}
-        <View pointerEvents="none" style={styles.toggleWrap}>
-          <Switch value={false} disabled trackColor={{ true: colors.accent, false: colors.bgElevated2 }} thumbColor="#fff" />
+        <View style={styles.toggleWrap}>
+          <AppText variant="label" color={colors.accent}>Scan ›</AppText>
         </View>
       </View>
     </Pressable>

@@ -6,7 +6,7 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 // by deliver-push. Today it runs event reminders (saved events starting within 24h,
 // deduped server-side). Add more generators here as they land (nearby / weather).
 //
-// Auth: shared SCHEDULER_SECRET header. Uses the service role (the generators are
+// Auth: shared SCHEDULER_SECRET header (fails closed). Deployed --no-verify-jwt. Uses the service role (the generators are
 // revoked from anon/authenticated).
 
 const cors = {
@@ -19,10 +19,10 @@ const json = (body: unknown, status = 200) =>
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
+    // Fails closed: no configured secret -> nobody may run the generators.
     const secret = Deno.env.get("SCHEDULER_SECRET");
-    if (secret && req.headers.get("x-scheduler-secret") !== secret) {
-      return json({ error: "unauthorized" }, 401);
-    }
+    if (!secret) return json({ error: "not configured" }, 503);
+    if (req.headers.get("x-scheduler-secret") !== secret) return json({ error: "unauthorized" }, 401);
 
     const url = Deno.env.get("SUPABASE_URL")!;
     const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;

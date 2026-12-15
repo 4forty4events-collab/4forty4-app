@@ -138,6 +138,9 @@ const HOOKS = {
   useReducedMotion: () => false,
   useFonts: () => [true],
   useLiveLocation: () => ({ coords: null, status: 'idle' }),
+  // Radar: first-load shape (nothing scanned yet).
+  useRadarScan: () => ({ origin: null, locationState: 'idle', catalog: { status: 'idle', rows: [], error: null, at: null }, osm: { status: 'idle', items: [], fetchedAt: null, cached: false, error: null }, results: [], scan: async () => {}, locate: async () => null }),
+  useRadarAlertsSetting: () => ({ enabled: false, ready: true, setEnabled: async () => {} }),
 };
 const hookFor = (name) => HOOKS[name] ?? firstLoad;
 
