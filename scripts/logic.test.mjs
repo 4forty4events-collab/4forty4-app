@@ -262,6 +262,21 @@ t('weekRows starts today and skips missing days', () => {
 t('weekRows: no hours -> nothing to show', () => { assert.deepEqual(weekRows(null), []); });
 
 // ------------------------------------------------------------------ report
+// ---- notification links ---------------------------------------------------------
+{
+  const L = load('lib/notifications/links.js');
+  t('trip invite opens its outing; the inviter id stays out of the link', () => {
+    const link = L.toLink({ type: 'trip_invite', route: 'TripWorkspace', payload: { tripId: 't-1', title: 'Beach day', myRole: 'viewer', actorId: 'u-a' } });
+    assert.deepEqual(link, { screen: 'TripWorkspace', params: { tripId: 't-1', title: 'Beach day', myRole: 'viewer' } });
+    assert.equal(L.actorIdFrom({ tripId: 't-1', actorId: 'u-a' }), 'u-a');
+  });
+  t('venue and event rows open the place page; no route means no link', () => {
+    assert.deepEqual(L.toLink({ venue_id: 'v1' }), { screen: 'ListingDetail', params: { id: 'v1', kind: 'venue' } });
+    assert.deepEqual(L.toLink({ event_id: 'e1' }), { screen: 'ListingDetail', params: { id: 'e1', kind: 'event' } });
+    assert.equal(L.toLink({ type: 'recommendation' }), null);
+  });
+}
+
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
 console.log(`\n${pass} passed, ${fail} failed`);

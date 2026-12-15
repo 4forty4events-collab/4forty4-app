@@ -58,7 +58,7 @@ export default function NotificationsScreen({ navigation }) {
   const renderItem = ({ item: n }) => {
     const actor = n.actorId ? actors[n.actorId] : null;
     return (
-      <TouchableOpacity style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
+      <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : 'Unread. '}${n.title}${n.body ? `. ${n.body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
         {actor ? (
           <Avatar url={actor.avatarUrl} name={actor.name} size={40} />
         ) : (
@@ -79,18 +79,18 @@ export default function NotificationsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity accessibilityRole="button" accessibilityLabel="Back" onPress={() => navigation.goBack()} hitSlop={10}>
           <AppText style={styles.back}>‹</AppText>
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>
-        <TouchableOpacity onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
+        <TouchableOpacity accessibilityRole="button" accessibilityState={{ disabled: markAll.isPending || allRead }} onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
           <AppText variant="label" color={allRead ? colors.textMute : colors.accent2}>{t('notifications.markAllRead')}</AppText>
         </TouchableOpacity>
       </View>
 
-      <View style={styles.tabs}>
+      <View style={styles.tabs} role="tablist">
         {TABS.map(([key, label]) => (
-          <Pressable key={key} style={[styles.tab, tab === key && styles.tabOn]} onPress={() => setTab(key)}>
+          <Pressable key={key} accessibilityRole="tab" accessibilityState={{ selected: tab === key }} style={[styles.tab, tab === key && styles.tabOn]} onPress={() => setTab(key)}>
             <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{label}</AppText>
           </Pressable>
         ))}
