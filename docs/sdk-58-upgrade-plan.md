@@ -1,6 +1,19 @@
 # Expo SDK 54 → 58 upgrade plan
 
-Status: **APPROVED 2026-12-15** (including dropping iOS < 16.4). Executing step by step on this branch.
+Status: **DONE 2026-12-15 — on SDK 58** (approved incl. dropping iOS < 16.4).
+
+| Step | Commit | Gate |
+|---|---|---|
+| 0 (on 54) | e935676 | suites, Android export, web boot |
+| 55 | 4984fc6 | doctor 20/20, suites, Android export, web boot to Discover |
+| 56 | 0d95815 | doctor 21/22 (documented Hermes V1 regression; never shipped) |
+| 57 | 8375146 | doctor 21/21, suites, Android export, web boot to Discover |
+| 58 | this commit | doctor 20/20, suites, Android export (1997 modules), web boot to Discover |
+
+`react-native-worklets` had to become a direct dependency pinned to each SDK's version: as a
+transitive dependency npm resolved the newest one (peer RN 0.87+) and refused to install.
+Still unverified (needs a device or dev build): native gestures on RNGH 3.3, maps on 1.29,
+R8 release minification, iOS scene life cycle + Google OAuth redirect on a build.
 Branch: `sdk-58-upgrade-plan` (from `master` at `451ff86`). Written 2026-12-15.
 
 ## Why
