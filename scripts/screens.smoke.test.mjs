@@ -165,8 +165,16 @@ const genericModule = (spec) => new Proxy({ __esModule: true }, {
 // internals, which the stub below would otherwise replace).
 const screens = fs.readdirSync('screens').filter((f) => f.endsWith('.js')).sort();
 const compiled = new Map(screens.map((f) => [f, compile(path.join('screens', f))]));
+// Components that a screen only shows after interaction (a tab, a tap), rendered directly
+// with realistic props so they're covered too.
+const PARTICIPANTS = [{ userId: 'u1', name: 'Amina', role: 'owner' }, { userId: 'u2', name: 'Yanis', role: 'editor' }];
+const COMPONENTS = [
+  ['components/coordination/TripMoneyPanel.js', 'TripMoneyPanel', { tripId: 't1', participants: PARTICIPANTS, currency: 'DZD', userId: 'u1', canEdit: true, isParticipant: true }],
+  ['components/coordination/TripMoneyPanel.js', 'TripMoneyPanel (not a member)', { tripId: 't1', participants: PARTICIPANTS, currency: 'DZD', userId: 'u9', canEdit: false, isParticipant: false }],
+];
+const compiledComponents = new Map(COMPONENTS.map(([f]) => [f, compile(f)]));
 
-const REAL_PURE = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js'].map((f) => path.join(OUT, f)));
+const REAL_PURE = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js', 'lib/coordination/expenses.js'].map((f) => path.join(OUT, f)));
 const origLoad = Module._load;
 Module._load = function load(request, parent, isMain) {
   // Resolved from the project (the compiled files live in a temp dir with no node_modules).
@@ -217,9 +225,20 @@ for (const file of screens) {
     fail++; results.push(['FAIL', name, String(e?.message ?? e).split('\n')[0].slice(0, 160)]);
   }
 }
+for (const [file, label, props] of COMPONENTS) {
+  try {
+    const mod = origLoad(compiledComponents.get(file), null, false);
+    const C = mod[label.split(' ')[0]] ?? mod.default;
+    assert.equal(typeof C, 'function', 'component not exported');
+    renderToString(React.createElement(C, props));
+    pass++; results.push(['PASS', label, '']);
+  } catch (e) {
+    fail++; results.push(['FAIL', label, String(e?.message ?? e).split('\n')[0].slice(0, 160)]);
+  }
+}
 console.error = origError; console.warn = origWarn;
 Module._load = origLoad;
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) if (s === 'FAIL' || process.env.SMOKE_VERBOSE) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
-console.log(`\n${pass} passed, ${fail} failed (of ${screens.length} screens)`);
+console.log(`\n${pass} passed, ${fail} failed (of ${screens.length} screens + ${COMPONENTS.length} components)`);
 process.exit(fail ? 1 : 0);

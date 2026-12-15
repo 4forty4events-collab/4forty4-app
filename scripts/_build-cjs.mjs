@@ -18,6 +18,7 @@ const FILES = [
   'lib/money.js',
   'components/merch/paymentConfig.js',
   'lib/radar/radarModel.js',
+  'lib/coordination/expenses.js',
 ];
 for (const f of FILES) {
   const { code } = babel.transformFileSync(f, {

@@ -30,6 +30,7 @@ import { OutingSummarySheet } from '../components/live/OutingSummarySheet';
 import { LiveDot } from '../components/live/LiveDot';
 import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
+import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
@@ -424,6 +425,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     });
     on(channel, 'trip_items', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['planVersion', tripId]));
     on(channel, 'trip_participants', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId]));
+    on(channel, 'trip_expenses', '*', `trip_id=eq.${tripId}`, () => refresh(['tripExpenses', tripId]));
     // Live Outing Mode rides the SAME channel rather than opening its own. `collaborative_trips`
     // is filtered on id, not trip_id: starting or ending an outing updates the trip row
     // itself, and without this the person who did not press the button would keep seeing
@@ -785,7 +787,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
       <View style={styles.tabsWrap}>
         <SegmentedTabs
-          tabs={[{ id: 'itinerary', label: t('coordination.itinerary') }, { id: 'chat', label: t('coordination.chat') }]}
+          tabs={[
+            { id: 'itinerary', label: t('coordination.itinerary') },
+            { id: 'chat', label: t('coordination.chat') },
+            ...(myParticipant ? [{ id: 'money', label: 'Money' }] : []),
+          ]}
           value={tab}
           onChange={setTab}
         />
@@ -846,6 +852,15 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             </TouchableOpacity>
           ) : null}
         </ScrollView>
+      ) : tab === 'money' ? (
+        <TripMoneyPanel
+          tripId={tripId}
+          participants={itin?.participants ?? []}
+          currency={trip?.currency ?? 'DZD'}
+          userId={userId}
+          canEdit={canEdit}
+          isParticipant={!!myParticipant}
+        />
       ) : (
         <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
           {pinned ? (
