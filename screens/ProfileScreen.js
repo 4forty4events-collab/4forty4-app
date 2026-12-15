@@ -18,7 +18,7 @@ import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '../lib/profile/hooks';
 import { useFollowStats, usePassport } from '../lib/social/hooks';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
@@ -35,6 +35,7 @@ function sameSet(a, b) {
 }
 
 export default function ProfileScreen({ navigation }) {
+  const { isDesktop } = useLayout();
   const { session } = useSession();
   const { market } = useMarket();
   const { t } = useLocale();
@@ -133,10 +134,8 @@ export default function ProfileScreen({ navigation }) {
   const displayName = profile?.fullName || profile?.email || t('profile.explorer');
   const initial = (displayName[0] ?? '?').toUpperCase();
 
-  return (
-    <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <KeyboardAwareView>
-      <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+  const identityEl = (
+    <>
         <View style={styles.headerRow}>
           <TouchableOpacity onPress={changeAvatar} activeOpacity={0.85} disabled={avatarUploading} style={styles.avatarWrap} accessibilityLabel="Change profile picture" accessibilityRole="button">
             {profile?.avatarUrl
@@ -190,12 +189,18 @@ export default function ProfileScreen({ navigation }) {
         </View>
 
         <CreatorStats userId={userId} />
-
+    </>
+  );
+  const radarEl = (
+    <>
         {/* Flagship showcase — standalone asset card with breathing room above & below. */}
         <View style={styles.radarSlot}>
           <RadarShowcaseCard onPress={() => navigation.navigate('Radar')} />
         </View>
-
+    </>
+  );
+  const opsEl = (
+    <>
         {/* Operational actions — one grouped list with inset hairline separators. */}
         <View style={styles.actionCard}>
           <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('Merch')} activeOpacity={0.7}>
@@ -222,7 +227,10 @@ export default function ProfileScreen({ navigation }) {
             <Icon name="chevronRight" size={18} color={colors.textMute} />
           </TouchableOpacity>
         </View>
-
+    </>
+  );
+  const editEl = (
+    <>
         <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('profile.bio')}</AppText>
         <TextInput
           style={[styles.input, styles.bio]}
@@ -264,7 +272,23 @@ export default function ProfileScreen({ navigation }) {
             <Chip key={code} label={label} selected={languages.includes(code)} onPress={() => toggle(setLanguages, languages, code)} style={styles.pill} />
           ))}
         </View>
+    </>
+  );
 
+  return (
+    <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+      <KeyboardAwareView>
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={[styles.content, isDesktop && styles.deskContent]} keyboardShouldPersistTaps="handled">
+        {isDesktop ? (
+          // Desktop: who you are + what you can do on the left, your editable
+          // profile and the Radar on the right.
+          <View style={styles.deskRow}>
+            <View style={styles.deskLeft}>{identityEl}{opsEl}</View>
+            <View style={styles.deskRight}>{radarEl}{editEl}</View>
+          </View>
+        ) : (
+          <>{identityEl}{radarEl}{opsEl}{editEl}</>
+        )}
         <View style={{ height: 90 }} />
       </ScrollView>
       </KeyboardAwareView>
@@ -281,6 +305,10 @@ export default function ProfileScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  deskContent: { width: '100%', maxWidth: 1240, alignSelf: 'center', paddingHorizontal: space.xl },
+  deskRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl },
+  deskLeft: { width: 440 },
+  deskRight: { flex: 1, minWidth: 0 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   center: { justifyContent: 'center', alignItems: 'center' },
   content: { padding: space.lg, paddingTop: space.md },

@@ -13,7 +13,7 @@ import Module from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const WIN = { w: 390, h: 844 };
+const WIN = { w: 390, h: 844, signedIn: false };
 const OUT = process.argv[2];
 const require = createRequire(path.join(process.cwd(), 'noop.js'));
 const babel = require('@babel/core');
@@ -131,7 +131,9 @@ const layoutNow = () => {
 };
 const HOOKS = {
   useLayout: () => layoutNow(),
-  useSession: () => ({ session: null, profile: null, loading: false }),
+  useSession: () => (WIN.signedIn
+    ? { session: { user: { id: '00000000-0000-0000-0000-000000000001', email: 'smoke@example.test' } }, profile: { id: '00000000-0000-0000-0000-000000000001', full_name: 'Smoke Test', is_admin: true }, loading: false }
+    : { session: null, profile: null, loading: false }),
   useLocale: () => ({ t: (k) => k, locale: 'en', language: 'en', setLanguage: () => {}, isRTL: false }),
   useMarket: () => ({ market: 'DZ', setMarket: () => {}, ready: true }),
   useQueryClient: () => ({ invalidateQueries: () => {}, setQueryData: () => {}, cancelQueries: async () => {}, getQueryData: () => undefined, prefetchQuery: async () => {} }),
@@ -221,8 +223,8 @@ let pass = 0, fail = 0;
 const results = [];
 const origError = console.error; const origWarn = console.warn;
 console.error = () => {}; console.warn = () => {};
-for (const [pw, ph, tag] of [[390, 844, ''], [1440, 900, ' @desktop']]) {
-WIN.w = pw; WIN.h = ph;
+for (const [pw, ph, tag, signedIn] of [[390, 844, '', false], [1440, 900, ' @desktop', false], [390, 844, ' +auth', true], [1440, 900, ' @desktop+auth', true]]) {
+WIN.w = pw; WIN.h = ph; WIN.signedIn = signedIn;
 for (const file of screens) {
   const name = file.replace(/\.js$/, '') + tag;
   try {
@@ -237,7 +239,7 @@ for (const file of screens) {
   }
 }
 }
-WIN.w = 390; WIN.h = 844;
+WIN.w = 390; WIN.h = 844; WIN.signedIn = false;
 for (const [file, label, props] of COMPONENTS) {
   try {
     const mod = origLoad(compiledComponents.get(file), null, false);
@@ -253,5 +255,5 @@ console.error = origError; console.warn = origWarn;
 Module._load = origLoad;
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) if (s === 'FAIL' || process.env.SMOKE_VERBOSE) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
-console.log(`\n${pass} passed, ${fail} failed (${screens.length} screens x phone+desktop + ${COMPONENTS.length} components)`);
+console.log(`\n${pass} passed, ${fail} failed (${screens.length} screens x phone/desktop x guest/signed-in + ${COMPONENTS.length} components)`);
 process.exit(fail ? 1 : 0);

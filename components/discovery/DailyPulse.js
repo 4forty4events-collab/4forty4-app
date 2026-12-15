@@ -7,7 +7,7 @@ import { Scrim } from '../ui/Scrim';
 import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
-import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
+import { colors, space, radius, fonts, useReducedMotion, useLayout, columnsFor } from '../../lib/theme';
 
 // ── "The Daily Pulse" ────────────────────────────────────────────────────────────
 // A luxury, living heartbeat of upcoming local culture. Two tiers: a full-bleed
@@ -164,11 +164,11 @@ function SpotlightBillboard({ event, onPress, height }) {
 }
 
 // Tier 2 — a magazine-cover stream card.
-function PulseCard({ event, onPress }) {
+function PulseCard({ event, onPress, width }) {
   const status = eventStatus(event.startTime, event.endTime, event.market);
   const meta = [event.venueName, fmtDate(event.startTime, event.market)].filter(Boolean).join('   ·   ');
   return (
-    <PressableScale onPress={() => onPress?.(event)} style={styles.card}>
+    <PressableScale onPress={() => onPress?.(event)} style={[styles.card, width ? { width, marginHorizontal: 0, marginBottom: 0, height: Math.round(width * 0.72) } : null]}>
       <PosterImage uri={event.imageUrl} style={styles.cardPoster} />
       <Scrim colors={['transparent', 'rgba(0,0,0,0.45)', 'rgba(0,0,0,0.9)']} locations={[0, 0.45, 1]} />
       <View style={styles.cardTop}>
@@ -185,8 +185,12 @@ function PulseCard({ event, onPress }) {
 }
 
 export function DailyPulse({ market, cityLabel, onPressEvent }) {
-  const { contentW: width } = useLayout();
+  const { contentW: width, isDesktop, gutter } = useLayout();
   const { spotlight, stream, loading } = useDailyPulse(market);
+  // Desktop: the stream becomes a poster grid and the billboard a banner.
+  const inner = width - gutter * 2;
+  const cols = isDesktop ? columnsFor(inner, 300, space.base, 4) : 1;
+  const cellW = cols > 1 ? Math.floor((inner - space.base * (cols - 1)) / cols) : undefined;
   const { drops } = useDrops(market);
   const hasDrop = drops.length > 0;
 
@@ -201,7 +205,7 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
       {hasDrop ? (
         <InlineDrop market={market} />
       ) : spotlight ? (
-        <SpotlightBillboard event={spotlight} onPress={onPressEvent} height={Math.round(width * 1.12)} />
+        <SpotlightBillboard event={spotlight} onPress={onPressEvent} height={isDesktop ? Math.min(480, Math.round(width * 0.4)) : Math.round(width * 1.12)} />
       ) : null}
       {stream.length > 0 ? <Text style={styles.streamLabel}>UPCOMING</Text> : null}
     </View>
@@ -211,8 +215,11 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
     <FlatList
       style={styles.screen}
       data={stream}
+      key={`pulse-${cols}`}
+      numColumns={cols}
+      columnWrapperStyle={cols > 1 ? { gap: space.base, paddingHorizontal: gutter, marginBottom: space.base } : undefined}
       keyExtractor={(e) => e.id}
-      renderItem={({ item }) => <PulseCard event={item} onPress={onPressEvent} />}
+      renderItem={({ item }) => <PulseCard event={item} onPress={onPressEvent} width={cellW} />}
       ListHeaderComponent={header}
       ListEmptyComponent={
         loading
