@@ -27,6 +27,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  // Static pages (the privacy policy) are plain documents, not the app: never let them
+  // be cached as the app shell below.
+  if (url.pathname === '/privacy' || url.pathname.endsWith('.html')) return;
+
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req)

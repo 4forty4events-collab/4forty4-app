@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import {
-  View, ScrollView, TouchableOpacity, Switch, ActivityIndicator, StyleSheet,
+  View, ScrollView, TouchableOpacity, Switch, ActivityIndicator, StyleSheet, Linking, Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -15,6 +15,7 @@ import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { unregisterPushToken } from '../lib/notifications/push';
+import { webBase } from '../lib/share';
 
 // Hoisted (not defined inside render) so toggling one Switch doesn't remount all
 // the others.
@@ -236,12 +237,16 @@ export default function SettingsScreen({ navigation }) {
               translated, so they deliberately don't go through t(). */}
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>ABOUT & HELP</AppText>
           <View style={styles.card}>
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('Support')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('Support')}>
               <AppText variant="bodySemi">Help & Support</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('About')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('About')}>
               <AppText variant="bodySemi">About Purday</AppText>
+            </TouchableOpacity>
+            <View style={styles.divider} />
+            <TouchableOpacity accessibilityRole="link" style={styles.accountRow} onPress={() => Linking.openURL(Platform.OS === 'web' ? '/privacy' : `${webBase()}/privacy`)}>
+              <AppText variant="bodySemi">Privacy policy</AppText>
             </TouchableOpacity>
           </View>
 
