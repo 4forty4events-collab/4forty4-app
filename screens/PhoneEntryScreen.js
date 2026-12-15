@@ -39,7 +39,7 @@ export default function PhoneEntryScreen({ navigation }) {
   return (
     <KeyboardAwareView>
       <View style={styles.container}>
-      <AppText variant="display" style={styles.title}>Welcome to 4Forty4</AppText>
+      <AppText variant="display" style={styles.title}>Welcome to Purday</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>Enter your phone number to get started</AppText>
 
       <View style={styles.inputRow}>

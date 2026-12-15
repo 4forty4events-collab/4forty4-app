@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, Share, StyleSheet } from 'react-native';
+import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -13,6 +13,7 @@ import {
 } from '../lib/collections/hooks';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
 import { imageVariant } from '../lib/images/variants';
+import { shareContent, collectionLink } from '../lib/share';
 
 function Tile({ item, onOpen, onRemove }) {
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
@@ -60,8 +61,6 @@ export default function CollectionDetailScreen({ route, navigation }) {
 
   const onOpen = (item) => navigation.navigate('ListingDetail', { item });
 
-  const shareLink = (slug) => `https://4forty4.app/c/${slug}`;
-
   // Ensure the collection is public (mints a slug the first time), then open the
   // share sheet with the link.
   const onShare = async () => {
@@ -70,7 +69,10 @@ export default function CollectionDetailScreen({ route, navigation }) {
       if (!meta?.is_public || !slug) {
         slug = await setPublic.mutateAsync({ id: collectionId, isPublic: true });
       }
-      if (slug) await Share.share({ message: `Check out my "${meta?.name}" collection on 4forty4 — ${shareLink(slug)}` });
+      if (slug) {
+        const r = await shareContent({ title: meta?.name, text: `My "${meta?.name}" collection on Purday`, url: collectionLink(slug) });
+        if (r === 'copied') Alert.alert('Link copied', 'The collection link is on your clipboard.');
+      }
     } catch (e) {
       Alert.alert('Could not share', String(e?.message ?? e));
     }

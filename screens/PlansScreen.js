@@ -76,7 +76,7 @@ export default function PlansScreen({ navigation }) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
         <AppText variant="title" style={styles.centerText}>Sign in to plan an outing</AppText>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>Set a budget and let 4forty4 help you spend it well.</AppText>
+        <AppText variant="body" color={colors.textLo} style={styles.centerText}>Set a budget and let Purday help you spend it well.</AppText>
         <Button label="Sign in" full={false} onPress={() => navigation.navigate('SignIn')} />
       </SafeAreaView>
     );

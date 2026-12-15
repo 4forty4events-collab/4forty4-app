@@ -10,7 +10,7 @@
 import { colors } from '../../lib/theme';
 
 export const BRAND = 'TOZVINZWISISA';
-export const PROCEEDS_TAG = 'All proceeds directly fund 4Forty4 platform engineering & servers.';
+export const PROCEEDS_TAG = 'All proceeds directly fund Purday platform engineering & servers.';
 
 // Per-market money + fulfilment context. market comes from useMarket() ('DZ' | 'ZW').
 export const MARKETS = {

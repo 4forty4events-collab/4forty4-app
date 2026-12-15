@@ -10,6 +10,7 @@ import { createStackNavigator } from '@react-navigation/stack'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import './lib/auth/webOAuthReturn' // web: finish a Google redirect sign-in before navigation reads the URL
 import { SessionProvider } from './providers/SessionProvider'
 import { MarketProvider, useMarket } from './providers/MarketProvider'
 import { LocationProvider } from './providers/LocationProvider'

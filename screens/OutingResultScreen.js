@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Share, Alert, StyleSheet } from 'react-native';
+import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
@@ -10,6 +10,7 @@ import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { imageVariant } from '../lib/images/variants';
+import { shareContent } from '../lib/share';
 
 function StopRow({ index, item, currency, onPress }) {
   const slot = slotFor(item.category);
@@ -86,7 +87,7 @@ export default function OutingResultScreen({ route, navigation }) {
   const onShare = () => {
     if (!picks.length) return;
     const lines = picks.map((p, i) => `${i + 1}. ${p.title}`).join('\n');
-    Share.share({ message: `${spec.title} on 4forty4:\n${lines}\n~${result.spent} ${spec.currency} · found on 4forty4` }).catch(() => {});
+    shareContent({ title: spec.title, text: `${spec.title}, planned on Purday:\n${lines}\n~${result.spent} ${spec.currency}` });
   };
 
   return (

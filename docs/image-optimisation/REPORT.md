@@ -1,6 +1,6 @@
 # Image optimisation report
 
-Generated 2026-12-15 13:41 UTC from `manifest.csv` and `bucket-inventory.csv` in this folder. Every figure is measured (bytes from R2 / encoder output, dimensions from decoding); nothing is estimated. Units: 1 MB = 10^6 bytes, 1 GB = 10^9 bytes.
+Generated 2026-12-15 14:06 UTC from `manifest.csv` and `bucket-inventory.csv` in this folder. Every figure is measured (bytes from R2 / encoder output, dimensions from decoding); nothing is estimated. Units: 1 MB = 10^6 bytes, 1 GB = 10^9 bytes.
 
 ## Bucket inventory (before)
 
@@ -12,38 +12,38 @@ Generated 2026-12-15 13:41 UTC from `manifest.csv` and `bucket-inventory.csv` in
 
 ## Processing results
 
-- Originals processed (downloaded and decoded): **34** of 2,245 referenced.
-- Derivatives generated, uploaded and verified through the public URL: **68** of 68 (w800: 34, w1600: 34).
-- Originals with both variants verified: **34**.
-- Failed derivatives: **0**. Not processed: **2211**.
+- Originals processed (downloaded and decoded): **148** of 2,245 referenced.
+- Derivatives generated, uploaded and verified through the public URL: **296** of 296 (w800: 148, w1600: 148).
+- Originals with both variants verified: **148**.
+- Failed derivatives: **0**. Not processed: **2097**.
 
 ## Storage
 
 | | Bytes | MB | GB |
 |---|---:|---:|---:|
-| Originals (processed set) | 53,618,445 | 53.6 | 0.054 |
-| Derivatives w800 (800 px WebP) | 2,703,228 | 2.7 | 0.003 |
-| Derivatives w1600 (1600 px WebP) | 6,736,530 | 6.7 | 0.007 |
-| All derivatives | 9,439,758 | 9.4 | 0.009 |
+| Originals (processed set) | 407,300,101 | 407.3 | 0.407 |
+| Derivatives w800 (800 px WebP) | 10,601,038 | 10.6 | 0.011 |
+| Derivatives w1600 (1600 px WebP) | 30,474,534 | 30.5 | 0.030 |
+| All derivatives | 41,075,572 | 41.1 | 0.041 |
 
-- **w800 library vs originals:** 0.003 GB instead of 0.054 GB. Saves 50.9 MB (0.051 GB), a **95.0% reduction**.
-- **w1600 library vs originals:** 0.007 GB instead of 0.054 GB. Saves 46.9 MB (0.047 GB), a **87.4% reduction**.
-- **Both variants together vs originals:** 0.009 GB vs 0.054 GB, 82.4% smaller than the originals they were made from.
-- **Bucket after this task:** originals are kept, so the bucket GROWS by 0.009 GB, from 6.239 GB to 6.248 GB. The saving is in what users download, not in what is stored.
+- **w800 library vs originals:** 0.011 GB instead of 0.407 GB. Saves 396.7 MB (0.397 GB), a **97.4% reduction**.
+- **w1600 library vs originals:** 0.030 GB instead of 0.407 GB. Saves 376.8 MB (0.377 GB), a **92.5% reduction**.
+- **Both variants together vs originals:** 0.041 GB vs 0.407 GB, 89.9% smaller than the originals they were made from.
+- **Bucket after this task:** originals are kept, so the bucket GROWS by 0.041 GB, from 6.239 GB to 6.280 GB. The saving is in what users download, not in what is stored.
 
 ## What users download for these photos (the app serves the derivative where one exists; database URLs unchanged)
 
 | Context | Images | Originals | Served | Reduction |
 |---|---:|---:|---:|---:|
-| Card / cover (w800) | 15 | 25.3 MB | 1.0 MB | 96.1% |
-| Detail / gallery (w1600) | 33 | 53.6 MB | 6.7 MB | 87.5% |
+| Card / cover (w800) | 63 | 139.0 MB | 4.6 MB | 96.7% |
+| Detail / gallery (w1600) | 147 | 407.3 MB | 30.4 MB | 92.5% |
 
 ## By image category
 
 | Group | Originals | Original MB | Avg original | w800 MB | w800 cut | w1600 MB | w1600 cut |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| venue_gallery | 10 | 25.5 | 2.55 MB | 0.8 | 97.0% | 2.2 | 91.4% |
-| venue_cover | 14 | 25.2 | 1.80 MB | 1.0 | 96.1% | 3.0 | 88.1% |
+| venue_gallery | 76 | 265.4 | 3.49 MB | 5.1 | 98.1% | 14.2 | 94.6% |
+| venue_cover | 62 | 139.0 | 2.24 MB | 4.6 | 96.7% | 14.7 | 89.4% |
 | event_cover | 7 | 2.5 | 0.35 MB | 0.9 | 64.0% | 1.5 | 40.8% |
 | merch | 1 | 0.3 | 0.28 MB | 0.0 | 95.5% | 0.0 | 94.6% |
 | user_upload_post | 1 | 0.1 | 0.07 MB | 0.0 | 59.8% | 0.0 | 54.4% |
@@ -53,35 +53,51 @@ Generated 2026-12-15 13:41 UTC from `manifest.csv` and `bucket-inventory.csv` in
 
 | Group | Originals | Original MB | Avg original | w800 MB | w800 cut | w1600 MB | w1600 cut |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| restaurant | 8 | 17.1 | 2.13 MB | 0.6 | 96.2% | 2.4 | 85.9% |
-| hotel | 7 | 11.6 | 1.66 MB | 0.6 | 95.2% | 1.2 | 89.6% |
-| outdoor | 9 | 8.3 | 0.92 MB | 1.0 | 88.0% | 1.8 | 78.1% |
-| cafe | 3 | 4.9 | 1.62 MB | 0.2 | 95.3% | 0.5 | 89.6% |
-| entertainment | 1 | 4.3 | 4.35 MB | 0.1 | 97.7% | 0.4 | 90.8% |
-| nightlife | 1 | 4.1 | 4.11 MB | 0.0 | 99.4% | 0.1 | 98.1% |
-| shopping | 1 | 2.8 | 2.79 MB | 0.1 | 97.8% | 0.2 | 92.7% |
+| hotel | 56 | 196.4 | 3.51 MB | 3.6 | 98.2% | 10.0 | 94.9% |
+| nightlife | 12 | 55.7 | 4.65 MB | 0.7 | 98.7% | 1.9 | 96.6% |
+| restaurant | 24 | 51.0 | 2.13 MB | 1.9 | 96.3% | 6.2 | 87.9% |
+| outdoor | 14 | 24.6 | 1.76 MB | 1.6 | 93.3% | 4.2 | 83.0% |
+| cafe | 14 | 24.6 | 1.76 MB | 0.9 | 96.3% | 2.7 | 89.0% |
+| sports | 3 | 16.8 | 5.59 MB | 0.3 | 98.4% | 0.9 | 94.6% |
+| entertainment | 5 | 13.2 | 2.64 MB | 0.6 | 95.5% | 1.9 | 85.8% |
+| shopping | 6 | 12.0 | 2.00 MB | 0.4 | 96.8% | 1.1 | 90.5% |
+| tourism | 3 | 5.9 | 1.96 MB | 0.2 | 96.6% | 0.8 | 86.6% |
+| wellness | 4 | 5.2 | 1.31 MB | 0.2 | 96.2% | 0.5 | 90.9% |
+| culture | 4 | 1.3 | 0.34 MB | 0.1 | 90.6% | 0.2 | 82.3% |
 | (none) | 3 | 0.4 | 0.13 MB | 0.1 | 86.1% | 0.1 | 84.1% |
-| wellness | 1 | 0.1 | 0.13 MB | 0.0 | 68.1% | 0.0 | 62.7% |
 
 ## Original dimensions
 
 | Width band | Originals | MB |
 |---|---:|---:|
-| ≥ 3000 px wide | 13 | 44.1 |
-| 1600-2999 px | 2 | 1.8 |
-| 800-1599 px | 10 | 5.1 |
-| < 800 px | 9 | 2.6 |
+| ≥ 3000 px wide | 82 | 360.2 |
+| 1600-2999 px | 9 | 12.4 |
+| 800-1599 px | 35 | 29.4 |
+| < 800 px | 22 | 5.3 |
 
-Not upscaled (original already at or below the target width, re-encoded at its own size): w800 9, w1600 19.
+Not upscaled (original already at or below the target width, re-encoded at its own size): w800 22, w1600 57.
 
 ## No worthwhile improvement
 
-A derivative is only used when it is at most 90% of the original's bytes. Otherwise that context keeps serving the original. **2** derivatives fell short:
+A derivative is only used when it is at most 90% of the original's bytes. Otherwise that context keeps serving the original. **15** derivatives fell short:
 
 | Source | Category | Variant | Original | Derivative |
 |---|---|---|---|---|
 | `listings/15c1a420-3380-4943-850c-eb20e7cd5e53.jpg` | event_cover | w800 | 640×1136, 120,370 B | 640×1136, 108,346 B |
 | `listings/15c1a420-3380-4943-850c-eb20e7cd5e53.jpg` | event_cover | w1600 | 640×1136, 120,370 B | 640×1136, 123,532 B |
+| `listings/google/0f1ca2d6-baa8-47f4-97a4-d6f9bd438768.jpg` | venue_gallery | w1600 | 720×540, 29,288 B | 720×540, 26,418 B |
+| `listings/google/326ef945-7744-4860-8674-fd00428403f4.jpg` | venue_gallery | w1600 | 1080×720, 52,577 B | 1080×720, 52,444 B |
+| `listings/google/47e74d3c-054b-402f-8be8-73bc7a938599.jpg` | venue_cover | w1600 | 1024×768, 124,481 B | 1024×768, 114,078 B |
+| `listings/google/686fd27c-dae3-4b93-9768-ca114a2ac0d5.jpg` | venue_gallery | w800 | 655×468, 43,275 B | 655×468, 39,258 B |
+| `listings/google/686fd27c-dae3-4b93-9768-ca114a2ac0d5.jpg` | venue_gallery | w1600 | 655×468, 43,275 B | 655×468, 45,842 B |
+| `listings/google/75c65d3e-3a0a-4cf6-a4fe-296fd9766c50.jpg` | venue_cover | w1600 | 1020×765, 104,968 B | 1020×765, 115,960 B |
+| `listings/google/aa7550bf-c584-4ede-8119-6b725ae8ce2c.jpg` | venue_gallery | w1600 | 658×466, 32,059 B | 658×466, 32,802 B |
+| `listings/google/b351a3de-1aa7-408d-92d0-5235d32d8073.jpg` | venue_gallery | w800 | 540×540, 40,826 B | 540×540, 37,890 B |
+| `listings/google/b351a3de-1aa7-408d-92d0-5235d32d8073.jpg` | venue_gallery | w1600 | 540×540, 40,826 B | 540×540, 42,984 B |
+| `listings/google/e04aa5b6-8c51-484e-a378-1d0f17f2231f.jpg` | venue_cover | w1600 | 1039×692, 61,270 B | 1039×692, 65,016 B |
+| `listings/google/e37456be-7720-4cbe-8c96-5dee555d4c29.jpg` | venue_cover | w1600 | 1125×844, 106,196 B | 1125×844, 103,576 B |
+| `listings/google/f0af9888-6dd0-4037-8920-985388fbfdbe.jpg` | venue_gallery | w800 | 810×1080, 113,655 B | 800×1067, 112,306 B |
+| `listings/google/f0af9888-6dd0-4037-8920-985388fbfdbe.jpg` | venue_gallery | w1600 | 810×1080, 113,655 B | 810×1080, 130,774 B |
 
 ## Failures and skips
 
@@ -141,7 +157,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0917bff8-5f9b-4b8f-b38b-62f15a3af18b.jpg`: not processed
 - `listings/google/094ff3cf-0c2e-4c4e-88c0-a38a64296b2c.jpg`: not processed
 - `listings/google/097fcd7c-412a-4a9a-8447-e35a267d30ad.png`: not processed
-- `listings/google/098c0e5b-f720-4502-a6ff-48c698934a0a.jpg`: not processed
 - `listings/google/09a9b3fa-6e56-4d57-9c3f-4d35a2a1eaa7.jpg`: not processed
 - `listings/google/09d02c1d-a9ca-4073-bf23-5fb2cda40b8a.jpg`: not processed
 - `listings/google/09e56002-fd33-45d1-9a68-f7e845b39274.jpg`: not processed
@@ -151,7 +166,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0a36d132-587e-44e2-8d68-92c436e3932d.jpg`: not processed
 - `listings/google/0a5b4459-e96a-4543-a108-23f34b3c229b.jpg`: not processed
 - `listings/google/0a6f1804-6673-4db6-970b-65a2bc807eb2.jpg`: not processed
-- `listings/google/0a70ee92-2a82-4488-94e4-8f8665854ee3.jpg`: not processed
 - `listings/google/0a85efa4-d617-4d07-89d7-54813b7ed001.jpg`: not processed
 - `listings/google/0acd151d-c774-4732-9d9a-6f024dff1ad3.jpg`: not processed
 - `listings/google/0ad6dd11-b5c9-4384-b576-5855bd9877db.jpg`: not processed
@@ -160,9 +174,7 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0b60c445-b783-4d4a-bb11-c7147032200c.jpg`: not processed
 - `listings/google/0bbf62b5-4722-492e-8411-5e8e80e67550.jpg`: not processed
 - `listings/google/0bc65a93-c916-44e6-8e3d-af6203cdd1f9.jpg`: not processed
-- `listings/google/0bd510d5-dd08-43ca-991d-8c9920812e87.jpg`: not processed
 - `listings/google/0bede49c-4969-4174-9aff-8233ec379822.jpg`: not processed
-- `listings/google/0bf7cc79-92be-4baa-9016-f6b40d287e7f.jpg`: not processed
 - `listings/google/0c0f1cd1-861f-4127-a934-232444353424.jpg`: not processed
 - `listings/google/0c1c05d6-292b-4cdf-a956-d5723a6545f4.jpg`: not processed
 - `listings/google/0c232c1a-106e-4bce-b5b8-3b919fffc92c.jpg`: not processed
@@ -172,9 +184,7 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0cc4da27-8660-4a5e-b311-8f2d7f9178dc.jpg`: not processed
 - `listings/google/0ccd88e3-c2cc-4cff-8006-34dbfba9c875.jpg`: not processed
 - `listings/google/0ced05eb-486b-45dc-b4d6-5199a5d01436.jpg`: not processed
-- `listings/google/0cf7b544-f845-4ea3-b3d3-743e0c44cc76.jpg`: not processed
 - `listings/google/0d228cba-9332-434e-b3de-c41d40003014.jpg`: not processed
-- `listings/google/0d22a6a0-2200-432b-89ff-8e9a1ab20a1f.jpg`: not processed
 - `listings/google/0d22fab9-a530-47a1-abff-1556aff7a093.jpg`: not processed
 - `listings/google/0d32fc92-1c26-4cb1-83e8-9f8fbc29b199.png`: not processed
 - `listings/google/0d3ff8c6-e614-412b-951f-9619254d2d0d.jpg`: not processed
@@ -190,7 +200,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0e9ee1aa-1cb2-45f8-b30b-542216d312eb.jpg`: not processed
 - `listings/google/0ea6d1dd-1ffa-45d8-bdc1-5a2169082563.jpg`: not processed
 - `listings/google/0ed99cdc-b96a-4ce3-9ac4-ef99dc97b90e.jpg`: not processed
-- `listings/google/0f1ca2d6-baa8-47f4-97a4-d6f9bd438768.jpg`: not processed
 - `listings/google/0f3d8989-4213-49db-a864-16137966ca67.jpg`: not processed
 - `listings/google/0f542655-dfec-4bd6-8709-21ec4176b3e8.png`: not processed
 - `listings/google/0f56c04f-edd4-4f17-abff-f8fb2dae4f76.jpg`: not processed
@@ -200,7 +209,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/0ff57141-36d4-4b3b-a2ab-64447cc439c7.jpg`: not processed
 - `listings/google/1015b88e-e50f-490a-937b-f1b84753757b.jpg`: not processed
 - `listings/google/104a348f-6d67-4cb1-87f7-904e41078086.png`: not processed
-- `listings/google/1050de89-0407-4e67-bc83-3a7a8fe288f3.jpg`: not processed
 - `listings/google/105833a8-e1b2-4293-a14a-7ce4a29721eb.jpg`: not processed
 - `listings/google/106c6da5-6bd0-4eb4-95e8-d325a0f8c306.jpg`: not processed
 - `listings/google/109c5452-35e3-42ac-b62e-48287d7d9bc5.jpg`: not processed
@@ -209,7 +217,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/111d1ebf-0602-4ece-8dbe-5ebb1865ae10.jpg`: not processed
 - `listings/google/111ec9d8-b972-4de8-8861-7c08199d951d.jpg`: not processed
 - `listings/google/112f3777-493a-4ae3-aec4-0bfb73a7b16f.jpg`: not processed
-- `listings/google/1130095b-08ae-479e-869e-2e4f88529652.jpg`: not processed
 - `listings/google/116c257b-e666-4b96-8ad1-2a2af3b7046a.jpg`: not processed
 - `listings/google/1201e92a-8b33-4ca6-8f7b-67a064aa9757.jpg`: not processed
 - `listings/google/122de49b-65ee-46be-bcd5-3e225bb9d5bc.jpg`: not processed
@@ -228,7 +235,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/14345573-d992-41f8-af58-6425bc558d25.jpg`: not processed
 - `listings/google/1491e94a-0a83-4c34-9442-00446a5e7dd9.jpg`: not processed
 - `listings/google/14b41997-89d7-446b-909f-b523680dbee5.jpg`: not processed
-- `listings/google/14c1f960-2cd1-43f2-bc3c-5e05b104d217.jpg`: not processed
 - `listings/google/14cb4e1c-2184-450d-ba09-c5670b577272.jpg`: not processed
 - `listings/google/15233f0e-83a4-4113-bb53-8d62ec24daa8.jpg`: not processed
 - `listings/google/1577f9a4-504d-4b8d-8654-3011a937f4f7.jpg`: not processed
@@ -241,7 +247,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/167243d9-9b92-40ee-8413-bf23a125d155.jpg`: not processed
 - `listings/google/16821028-7f88-4aff-87bc-1db46ba17d8b.jpg`: not processed
 - `listings/google/16b6748b-5903-4b96-8dd3-383cf0df2431.jpg`: not processed
-- `listings/google/1708eb2b-9dfa-42e4-ad7c-785245ed3ee8.jpg`: not processed
 - `listings/google/172ff4ac-5a5e-460a-ae6e-385b207dbb3b.jpg`: not processed
 - `listings/google/1766dfa4-392a-4029-ab30-ec786854601c.jpg`: not processed
 - `listings/google/176a703b-ff8f-4c97-8347-b596f7ef24c3.jpg`: not processed
@@ -283,7 +288,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/1b3d426d-f0da-4eee-88fc-accc67da8c02.jpg`: not processed
 - `listings/google/1b94952e-8227-43d1-a191-e2f4180788fb.jpg`: not processed
 - `listings/google/1bb5dab3-879b-4109-8a55-969f9a05e641.jpg`: not processed
-- `listings/google/1bd47a6c-070c-4cb3-9e31-055d6f3e493c.jpg`: not processed
 - `listings/google/1bfc90de-f57d-4ca8-844d-e1a457b466f2.jpg`: not processed
 - `listings/google/1bfef2a5-6625-4c6b-ab5e-fd208b95b060.jpg`: not processed
 - `listings/google/1c0056a2-98ab-4867-8447-45abced67e46.jpg`: not processed
@@ -297,17 +301,14 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/1ca05309-ba74-4453-980f-4fa6caef16fb.jpg`: not processed
 - `listings/google/1cc93dd9-cac8-4aab-a455-720e246e4a95.jpg`: not processed
 - `listings/google/1cda3ad0-4453-4514-b1cb-427295551813.jpg`: not processed
-- `listings/google/1ce26e99-4141-4cc1-a64f-2d8178f724b9.jpg`: not processed
 - `listings/google/1d20a451-220f-4c50-8686-7623f178c538.jpg`: not processed
 - `listings/google/1d431b0f-83d7-41fe-b63e-4bd512dfdb23.jpg`: not processed
 - `listings/google/1d4bfb8d-2fb1-46fe-a67a-37c7a4811fe8.jpg`: not processed
 - `listings/google/1d5cd83f-e702-415b-afe8-dd6ca5f20f52.jpg`: not processed
-- `listings/google/1d611c17-c987-430e-b8b4-75e095a5b346.jpg`: not processed
 - `listings/google/1d6e1424-f5a4-4aaf-ae3d-b6ac005e393c.jpg`: not processed
 - `listings/google/1d773240-8932-4309-a76f-1392aa990f74.jpg`: not processed
 - `listings/google/1d899d8e-6259-423f-bf77-e886b59cfc1f.jpg`: not processed
 - `listings/google/1d9b8dff-fab0-40f7-8510-52f7fb0bf666.jpg`: not processed
-- `listings/google/1dc45fa0-7156-4d6a-b01a-5f9b91334794.jpg`: not processed
 - `listings/google/1dd0366c-b053-420a-9769-fe6f96bf9b23.jpg`: not processed
 - `listings/google/1df356f4-089c-4923-b61b-23348d596c40.jpg`: not processed
 - `listings/google/1dfa67a7-3475-4bf1-9e27-1ccd88e9fb66.jpg`: not processed
@@ -353,7 +354,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/2351443c-ab08-4b6c-b7a7-8a6c2fc1e89f.jpg`: not processed
 - `listings/google/23968d5e-28fa-491b-ae8f-010377759cc2.jpg`: not processed
 - `listings/google/23ea8f95-c94c-4498-a807-99c7223cb519.jpg`: not processed
-- `listings/google/24054420-50e8-4ddc-884d-d285904705ad.jpg`: not processed
 - `listings/google/24113741-0a66-48d5-8278-09a5367a521a.jpg`: not processed
 - `listings/google/241a3fee-d3fe-4f2b-a106-94b378a3631e.jpg`: not processed
 - `listings/google/24311e79-c26d-450f-b8e2-5d81218c5713.jpg`: not processed
@@ -372,21 +372,17 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/25b9a233-1beb-4144-959c-d5b1ff48b0db.jpg`: not processed
 - `listings/google/25ea10cd-a205-45c8-aeeb-eea1fe4963ff.jpg`: not processed
 - `listings/google/2611df7a-7f1a-4552-bef6-6d5a13316441.jpg`: not processed
-- `listings/google/2672ffc2-3990-4f7f-9854-034609604082.jpg`: not processed
 - `listings/google/2699d207-960f-4438-8e43-5fdc03d6b240.jpg`: not processed
 - `listings/google/269e2f21-8804-4948-ac41-1442ff9a41ef.jpg`: not processed
 - `listings/google/26a30f31-b515-4ba5-b800-f0cfb6e8370c.jpg`: not processed
 - `listings/google/26a737e1-3496-4fbb-b1c2-b92a49e60756.jpg`: not processed
 - `listings/google/26e2edbf-f4d0-40fc-b92a-754ecf128350.jpg`: not processed
-- `listings/google/26ec1e31-c8f1-403b-b2ff-64fe77701ec4.jpg`: not processed
 - `listings/google/26fb4405-c73f-481b-ba8c-a9c27b66cc9a.jpg`: not processed
 - `listings/google/26fc351a-c38a-4879-950e-435d02ae8f2f.jpg`: not processed
 - `listings/google/26ff6928-8831-4b55-84ea-8d1cfc663c1c.jpg`: not processed
 - `listings/google/270655de-f778-4488-b0ff-16a51c290a03.jpg`: not processed
 - `listings/google/2709844a-7204-4113-9c03-abe63eacf2f4.jpg`: not processed
-- `listings/google/270a242b-e08e-48d9-a22f-cf9189d52b88.jpg`: not processed
 - `listings/google/2713f47c-b0ac-465f-b4f4-5096011d4fdc.jpg`: not processed
-- `listings/google/27308cad-ed43-4678-b26e-776ae789a785.jpg`: not processed
 - `listings/google/273a5482-89bb-4ee0-8427-f84025911df5.jpg`: not processed
 - `listings/google/274fcd59-33ee-46e5-baf0-a2234e4e6de6.jpg`: not processed
 - `listings/google/2765254f-0018-43c6-b0a2-ce7c7dea01dc.jpg`: not processed
@@ -400,7 +396,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/285d0921-c5cf-4818-9f38-4d5b4d33e55b.jpg`: not processed
 - `listings/google/286c99b0-af39-46e7-910d-0085cd64e097.jpg`: not processed
 - `listings/google/288382e0-ba81-48ab-a81c-7504b26f5a37.jpg`: not processed
-- `listings/google/28870ecc-d0c5-4832-ae1c-96b97b08844d.jpg`: not processed
 - `listings/google/288a3536-7002-4b1d-b400-8e43a5f8a1a9.jpg`: not processed
 - `listings/google/289aaa98-a73c-4af0-9575-5a1ce298f140.jpg`: not processed
 - `listings/google/28c0657d-3f06-4791-b020-fd5cd919c1d9.jpg`: not processed
@@ -416,13 +411,11 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/298e267a-d281-43bc-9145-bdeb815ea484.jpg`: not processed
 - `listings/google/29924d31-f429-4563-b4f3-75ee17aef8b5.jpg`: not processed
 - `listings/google/29987f5b-dad5-4da8-8992-fdef830699ad.jpg`: not processed
-- `listings/google/29d5a5fb-64ad-48e1-bdb8-d5f741b4d7dd.jpg`: not processed
 - `listings/google/29d7dfb6-6463-4461-9aed-345abe7736a8.jpg`: not processed
 - `listings/google/2a025099-fb1b-47c8-8803-2a35b27f7ca6.jpg`: not processed
 - `listings/google/2a1d7f82-e8c4-4a69-a4e3-d022b4f97e13.jpg`: not processed
 - `listings/google/2a69c068-9144-4a86-800f-2e4e64d2d0e1.jpg`: not processed
 - `listings/google/2a72f351-5ca0-4e3b-a6eb-edca8e8df511.jpg`: not processed
-- `listings/google/2aa4bb0a-f0af-4665-962b-a476f731eda3.jpg`: not processed
 - `listings/google/2ad923e6-7728-49b4-920b-f201d62d852d.jpg`: not processed
 - `listings/google/2b0264ae-7396-4142-adb4-916f359fade5.jpg`: not processed
 - `listings/google/2b37cbe8-43f5-4221-80ff-790577225981.jpg`: not processed
@@ -481,7 +474,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/3227f00e-d122-4a3a-a07a-2affb95f4c24.jpg`: not processed
 - `listings/google/322ae9ba-c0cc-47ac-a491-981e93bb5784.jpg`: not processed
 - `listings/google/32626bee-0c0e-4d06-bc21-513986439027.jpg`: not processed
-- `listings/google/326ef945-7744-4860-8674-fd00428403f4.jpg`: not processed
 - `listings/google/32719a97-bee1-4981-abb2-1687e368d01e.jpg`: not processed
 - `listings/google/32720b99-1871-4a3e-8829-4a4395226eb8.jpg`: not processed
 - `listings/google/328b0a2f-cfb9-40f4-b885-6e43bc8c7df0.jpg`: not processed
@@ -506,7 +498,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/34682a8e-e435-48c9-8616-1a85ae08a69b.jpg`: not processed
 - `listings/google/34c44412-92c1-410a-ad80-e42a33f5ffc5.jpg`: not processed
 - `listings/google/34d05b66-0102-4c6d-b7c8-c5bc38ed06c9.jpg`: not processed
-- `listings/google/34dcb23a-f7b0-4440-9151-294889d9776b.jpg`: not processed
 - `listings/google/34de03aa-31ae-4be1-ac63-2e355c4eaeba.jpg`: not processed
 - `listings/google/3510a361-2de8-42b9-8dda-ee0ba7f7a8c6.jpg`: not processed
 - `listings/google/35322e97-cae5-47e8-b986-619b8b5be6bc.jpg`: not processed
@@ -565,7 +556,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/3b3b941a-1223-4854-a8a6-f9129f110f7c.jpg`: not processed
 - `listings/google/3b60de60-f42d-4522-aa8c-5fe94bab5ad3.jpg`: not processed
 - `listings/google/3b74f924-816f-4180-92c9-4dedaf0ca497.jpg`: not processed
-- `listings/google/3b7a83dc-22d0-4e07-b5b8-fa4569319736.jpg`: not processed
 - `listings/google/3ba82aa9-06a0-4dfe-bfb3-114ca0f79e8d.jpg`: not processed
 - `listings/google/3bce7c5e-cb25-4d74-a9a8-6b8a9dbd3864.jpg`: not processed
 - `listings/google/3bd5acd3-87e2-41e5-a230-e3423969c56f.jpg`: not processed
@@ -602,7 +592,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/3e887034-614d-4724-8a5c-6bd9b3050416.jpg`: not processed
 - `listings/google/3e9149dd-a535-4528-8139-674dab2990c2.jpg`: not processed
 - `listings/google/3eae7997-6692-43c9-8948-3cf507ee38a7.jpg`: not processed
-- `listings/google/3eb3d6f7-f093-4bff-b817-b618090a4a6d.jpg`: not processed
 - `listings/google/3ec424a9-bca0-43ff-b3b5-8f99bbb00590.jpg`: not processed
 - `listings/google/3ed92ca8-d6c4-43fe-a1fa-61c613ed657d.jpg`: not processed
 - `listings/google/3edf1b42-77c1-415f-81ed-d828f1ba44aa.jpg`: not processed
@@ -653,13 +642,11 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4542c379-a57b-42b5-bfc5-c409fd06731d.jpg`: not processed
 - `listings/google/4552179b-d95a-48e5-a631-941c0d511ccc.jpg`: not processed
 - `listings/google/458cb131-de9f-46cb-8c31-a838121c84d9.jpg`: not processed
-- `listings/google/4592e638-8ea7-497d-83a8-685849276e66.jpg`: not processed
 - `listings/google/45dc33ad-2ab6-4bd1-b446-eb124be263de.jpg`: not processed
 - `listings/google/460ddba9-a8fa-4cb3-94eb-8494a32bbb13.jpg`: not processed
 - `listings/google/4625c78b-cfb0-49a6-9738-66d91ae76243.jpg`: not processed
 - `listings/google/463fdde2-22a1-4688-b3e3-080d0c111119.jpg`: not processed
 - `listings/google/469dea23-7de9-4703-84dd-0be4dc01c79f.jpg`: not processed
-- `listings/google/46cc3a66-4eea-4182-ae81-47560838eba8.jpg`: not processed
 - `listings/google/46d14941-e344-4c3f-871d-50c4f061492d.jpg`: not processed
 - `listings/google/46f4ae01-913a-4a16-86ff-9b26cbf9a285.jpg`: not processed
 - `listings/google/46febca4-eab3-4d53-ac64-ac3e96a4a541.jpg`: not processed
@@ -668,8 +655,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/47439fa1-3f1b-4030-9b1f-f4858fec75cb.jpg`: not processed
 - `listings/google/475356d1-d19d-4acb-b060-04d5776d93fc.jpg`: not processed
 - `listings/google/47c1f60b-6abd-455e-adf5-273135bb0f97.jpg`: not processed
-- `listings/google/47c93b8f-bf15-41cb-ab7f-9f1913b03040.jpg`: not processed
-- `listings/google/47e74d3c-054b-402f-8be8-73bc7a938599.jpg`: not processed
 - `listings/google/48135946-6bf9-4ec3-9ef2-b15bf071b4ce.jpg`: not processed
 - `listings/google/48273d82-1f7d-41d0-b25a-8d70b9b8fbe7.jpg`: not processed
 - `listings/google/483b86ab-eac9-4161-aded-96454476f345.png`: not processed
@@ -687,7 +672,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4a6f793e-1cc1-4cc7-9c6b-cca8e5a0d911.jpg`: not processed
 - `listings/google/4a848aeb-be35-4e83-ad8d-c451bc46408c.jpg`: not processed
 - `listings/google/4a85a272-d1cb-4f94-b102-81ec72ca705b.jpg`: not processed
-- `listings/google/4aad7036-4f60-4570-b8a6-1bdfdebaa6d1.jpg`: not processed
 - `listings/google/4aaeb680-93a7-4dad-9c4c-21ed8dfe59f5.jpg`: not processed
 - `listings/google/4abda227-7555-41a1-8c2f-6fb8fb915bb8.jpg`: not processed
 - `listings/google/4ad5ca61-299b-41d2-a6d3-4f2880b9679c.jpg`: not processed
@@ -696,7 +680,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4b37fcae-a1d2-4d78-bb2a-5194cc71145c.jpg`: not processed
 - `listings/google/4b443fa7-182a-46ab-9d15-fca7d2cf89f8.jpg`: not processed
 - `listings/google/4b62db0a-a9f5-410d-80aa-80a168c94b2e.jpg`: not processed
-- `listings/google/4b70e597-686c-4c24-ab17-5840f9d2598c.jpg`: not processed
 - `listings/google/4bde70df-17e8-4633-bc99-83a59633cb16.jpg`: not processed
 - `listings/google/4bdef8b9-9000-4afc-bc98-72aa90cef212.jpg`: not processed
 - `listings/google/4bec3b41-75bf-4355-9ef7-921fb302ed01.jpg`: not processed
@@ -712,11 +695,9 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4ccb5c7c-52ec-49aa-bbc7-22ecc171606b.jpg`: not processed
 - `listings/google/4d0530c9-1573-4fcd-91f2-2a103e5a36d1.jpg`: not processed
 - `listings/google/4d06298c-4988-4226-946e-e3c236c8ab64.jpg`: not processed
-- `listings/google/4d063352-0784-47d3-b232-866e298ad4e6.jpg`: not processed
 - `listings/google/4d1c484c-5987-4d83-b663-4e8ee49dd674.jpg`: not processed
 - `listings/google/4d2afbf6-49c2-482c-a897-281a5ffc4077.jpg`: not processed
 - `listings/google/4d38e0f2-ea17-4264-a583-15e7b12fc6be.jpg`: not processed
-- `listings/google/4d589058-37db-4854-b58b-696f35fbcb57.jpg`: not processed
 - `listings/google/4d669456-e82b-469d-b466-81985a1faf61.jpg`: not processed
 - `listings/google/4d69ab68-58ce-48b7-9097-3ad54fefeefe.jpg`: not processed
 - `listings/google/4d79d105-292b-4094-8e4a-95df0c7aaa00.jpg`: not processed
@@ -734,7 +715,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4e9f5577-4f20-44ac-8e45-7f87a566a951.jpg`: not processed
 - `listings/google/4eb4eb05-9791-4f7d-a795-da2587b03e52.jpg`: not processed
 - `listings/google/4ec34fa3-4150-4377-9455-b2a5bb1ba5b5.jpg`: not processed
-- `listings/google/4ed994d2-3083-4431-b49e-5731ffa93529.jpg`: not processed
 - `listings/google/4ee0fded-a724-49ed-983a-e997329a26da.jpg`: not processed
 - `listings/google/4f0df521-112e-4a1f-b8af-fd621dee2be0.jpg`: not processed
 - `listings/google/4f17f702-b5b7-447d-b68e-7fd5d9cf3dd3.jpg`: not processed
@@ -743,11 +723,9 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/4f438f29-7aba-4783-a5b9-0c82a570c4fe.jpg`: not processed
 - `listings/google/4fa4d26e-8176-4929-a575-998277b0a3cf.jpg`: not processed
 - `listings/google/4fb381fb-e602-4450-aa71-7ffe83282bb5.jpg`: not processed
-- `listings/google/4fb8426f-16e9-4d1d-978d-56833e2c86de.jpg`: not processed
 - `listings/google/4fd15ba9-b1bb-4894-bb5c-779d50001aaa.jpg`: not processed
 - `listings/google/4fe807fc-bcf7-4dae-84f5-623a31510b4a.jpg`: not processed
 - `listings/google/4ff8140d-d9eb-4a4c-aa3f-d11422224ee0.jpg`: not processed
-- `listings/google/50295a8a-bb8d-40be-a256-4d1514f7342b.jpg`: not processed
 - `listings/google/504dbdbd-406e-4bfb-9021-1a788e380066.jpg`: not processed
 - `listings/google/505fe4db-1d37-4dd9-9942-bd6375afa3ea.jpg`: not processed
 - `listings/google/508ec052-a9da-4af7-9efd-c20d21cc75d2.jpg`: not processed
@@ -803,7 +781,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/5570a3ca-51b4-4e4f-a926-a5952cd75f51.jpg`: not processed
 - `listings/google/5575b746-3e70-46f4-a6e6-61fffe096375.jpg`: not processed
 - `listings/google/558242c3-c725-4cd4-aef3-d01a1014493d.jpg`: not processed
-- `listings/google/5582b86b-4a89-47b3-8ebe-da91b4e7c497.jpg`: not processed
 - `listings/google/558924c6-1c69-4276-98f6-7285ed4e9893.jpg`: not processed
 - `listings/google/55a17a65-2fda-4cf9-82c3-ed52341c3959.jpg`: not processed
 - `listings/google/55b5f338-033a-4936-96e6-b0e466c7de10.jpg`: not processed
@@ -847,7 +824,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/5b24a062-cbd7-4c6a-8c3e-db3c80bf9d27.jpg`: not processed
 - `listings/google/5b2b3913-4787-4afa-b294-ae5f6d68e145.jpg`: not processed
 - `listings/google/5b45a231-efe1-43a1-992d-ce4fd7d61e1a.jpg`: not processed
-- `listings/google/5b4a0eed-363a-4ab2-83f5-0d79a28922ce.jpg`: not processed
 - `listings/google/5b4a7152-de19-49ff-bc01-80c006d2fb0a.jpg`: not processed
 - `listings/google/5b50810c-f449-436d-837a-d97c6585e140.jpg`: not processed
 - `listings/google/5b67f5d4-6b7c-4a09-bd06-c75f484d6c3d.jpg`: not processed
@@ -867,7 +843,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/5d321004-8de7-41d5-b6d7-327880582b32.jpg`: not processed
 - `listings/google/5d659a9c-3a21-4363-8415-8bdd4bb256e0.jpg`: not processed
 - `listings/google/5d90f852-3ba8-4d13-b6ee-050224c529b3.png`: not processed
-- `listings/google/5d98b0c1-f6b5-44d6-bd71-adc170383756.jpg`: not processed
 - `listings/google/5dc27b3d-b657-431d-8b85-04fb19f716a0.jpg`: not processed
 - `listings/google/5e379539-53cb-4b46-8cde-0863be376872.jpg`: not processed
 - `listings/google/5e8bf3e9-9271-4e0d-bde0-7af8ed53439e.jpg`: not processed
@@ -900,7 +875,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/618bb946-7283-432a-927b-79668bec292e.jpg`: not processed
 - `listings/google/6191e6c8-e74f-4118-95a1-bfdad68ea405.jpg`: not processed
 - `listings/google/61a6822d-3de4-434f-82ea-1a6868e1974c.jpg`: not processed
-- `listings/google/61bb879d-b977-41d3-ba14-805d3b7e33b6.jpg`: not processed
 - `listings/google/61c02549-bbe2-480e-9d42-3fa42a20b920.jpg`: not processed
 - `listings/google/61c1e2d6-d903-4371-8438-fa931b618f86.jpg`: not processed
 - `listings/google/61fac5be-aba4-4545-bf77-58176866656a.jpg`: not processed
@@ -918,7 +892,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/63295c93-63a9-439a-b685-f50fa4188c99.jpg`: not processed
 - `listings/google/63398028-7ddf-4322-b447-f8a68ad3fed1.jpg`: not processed
 - `listings/google/6360c8e3-e48e-43e7-9547-9502e5c304a8.jpg`: not processed
-- `listings/google/636e645f-ce79-45d9-bf6e-0770ce2cac27.jpg`: not processed
 - `listings/google/6374efe6-e4a6-4965-9fe7-b19cdac88c5c.jpg`: not processed
 - `listings/google/637852df-a81a-4b30-868a-64a59d921ff7.jpg`: not processed
 - `listings/google/63c06f4e-1c47-4875-82bd-37276ec82a4d.jpg`: not processed
@@ -928,7 +901,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/63f8cba3-26e9-400e-92aa-b4064cd41b2a.jpg`: not processed
 - `listings/google/640a3961-8866-43d9-b5eb-91e0af742876.jpg`: not processed
 - `listings/google/640ffb63-f8ae-41e8-8f99-21e16b36e785.jpg`: not processed
-- `listings/google/64172898-5a69-43e6-970b-887538bd0d5d.jpg`: not processed
 - `listings/google/6419ccd5-8bb8-46bd-a93e-329e0ff962b3.jpg`: not processed
 - `listings/google/641e917c-4681-4817-bd79-00f23df1d33c.jpg`: not processed
 - `listings/google/6436d1c1-c28b-4c2c-9f91-a6a892775366.jpg`: not processed
@@ -936,7 +908,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/64a24613-3e5d-4652-a4de-b8bcb37c17b9.jpg`: not processed
 - `listings/google/64ce93ae-d8d6-4e7d-b438-48f7aac207bb.jpg`: not processed
 - `listings/google/64ed58aa-8d05-4827-a8a1-9f97631614f8.jpg`: not processed
-- `listings/google/651f6c34-ed97-4d89-8eb3-42b2668439fa.jpg`: not processed
 - `listings/google/652a19ce-ec40-4b36-8805-972529038e39.jpg`: not processed
 - `listings/google/6536412b-b157-427e-938f-3ade77363ead.jpg`: not processed
 - `listings/google/655b9f0b-f31c-4165-bb92-db249bffaa35.jpg`: not processed
@@ -973,7 +944,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/6839b7de-f473-4c57-a8b9-1b05565f4e6b.jpg`: not processed
 - `listings/google/6854da6c-da5c-4d31-9db5-f795ae1369fa.jpg`: not processed
 - `listings/google/6869e93b-c536-4526-9dfd-d5f51e2d7229.jpg`: not processed
-- `listings/google/686fd27c-dae3-4b93-9768-ca114a2ac0d5.jpg`: not processed
 - `listings/google/687b67e5-0674-45e3-93a1-5b9c758a8e82.jpg`: not processed
 - `listings/google/68956b08-d58a-4ee5-9005-76c4906ca9b5.jpg`: not processed
 - `listings/google/689ff420-ad28-4fd7-b3b0-9dcb1623fb78.jpg`: not processed
@@ -1027,7 +997,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/6d1f23a1-cc19-4a7c-bd20-28944be7db4f.jpg`: not processed
 - `listings/google/6d5351a9-7c69-4c0d-9928-77cb4d8f72e4.jpg`: not processed
 - `listings/google/6d9a3250-caec-459a-801c-2ae42392c1ee.jpg`: not processed
-- `listings/google/6d9d954d-a420-412a-82da-3f9efb7415a8.jpg`: not processed
 - `listings/google/6da62c0c-ba0b-4e9a-87d9-89d395051890.jpg`: not processed
 - `listings/google/6dc0418e-204c-4887-93cd-490a8456119f.jpg`: not processed
 - `listings/google/6ddafbf2-392b-4e23-a742-451433acb99d.jpg`: not processed
@@ -1040,7 +1009,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/6ed49990-35bd-4b59-8c32-5072c9a3249c.jpg`: not processed
 - `listings/google/6ef4f12f-08f3-43c2-81d3-92bf3367c0d9.jpg`: not processed
 - `listings/google/6f5dee2a-850f-42b6-b520-09015904d732.jpg`: not processed
-- `listings/google/6f6533e3-86d6-4f14-85b5-7ffbbc311072.jpg`: not processed
 - `listings/google/6f7a511c-d537-4af3-b65f-c7cd87e81f9a.jpg`: not processed
 - `listings/google/6ff6cf9e-9b57-4108-88ad-8de5329aff12.jpg`: not processed
 - `listings/google/6ff7ed69-acf6-4ff6-80b0-8d199e4c45b2.jpg`: not processed
@@ -1048,7 +1016,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/7061c039-01ea-4029-bc32-0f06b962fa05.jpg`: not processed
 - `listings/google/70674734-676b-473d-980b-0aeebbd3a0d6.jpg`: not processed
 - `listings/google/706fa224-4888-4188-8cfe-c3462ec31b8b.jpg`: not processed
-- `listings/google/7091f872-6f3c-4a47-ab8d-efe4e7ca0d97.jpg`: not processed
 - `listings/google/7114400e-d05c-419e-88e8-b0e8c9636f0e.jpg`: not processed
 - `listings/google/7126b840-9c7f-4bce-b346-1b4396e4e80d.jpg`: not processed
 - `listings/google/715a323e-d7f7-44f9-bea0-4fd577473b9f.jpg`: not processed
@@ -1076,7 +1043,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/7421b305-02b1-407b-921d-092f4f42d15e.jpg`: not processed
 - `listings/google/7422e6ec-e6e4-405e-ae58-dd7bb5ee6ba9.jpg`: not processed
 - `listings/google/745ee43c-b26b-44d8-8eac-0c8d242d3003.jpg`: not processed
-- `listings/google/746630e1-6eb5-48f7-9301-b068a4477f28.jpg`: not processed
 - `listings/google/7483b0c6-8d71-40da-bba1-cba96d0cf42d.jpg`: not processed
 - `listings/google/74967428-e028-4bdc-92d3-fb35ae41467d.jpg`: not processed
 - `listings/google/749a9d40-9a8d-4fc2-abd8-54b3c506a032.jpg`: not processed
@@ -1089,7 +1055,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/74eaceee-a111-4bff-b08a-475a7bb01d24.jpg`: not processed
 - `listings/google/74fd16f7-75fa-49e6-b404-f4b8336238c8.jpg`: not processed
 - `listings/google/755faeb3-09b2-4b1c-9e2b-5524e7ab8242.jpg`: not processed
-- `listings/google/75c65d3e-3a0a-4cf6-a4fe-296fd9766c50.jpg`: not processed
 - `listings/google/760ccf13-3b6f-428b-a4f0-755b821b5ebf.jpg`: not processed
 - `listings/google/762f6b39-9911-42b8-a156-59a53eaad098.jpg`: not processed
 - `listings/google/7641baff-bb8a-42e6-8ef0-ea39a9aa76ee.jpg`: not processed
@@ -1104,19 +1069,15 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/77642855-cb98-42f4-9972-1e80d4b02379.jpg`: not processed
 - `listings/google/7792ca38-ffba-4aa0-8ff3-b866a8ae31af.jpg`: not processed
 - `listings/google/77972cb5-43e5-4f1c-9c36-4bd371ee9c82.jpg`: not processed
-- `listings/google/77a8cb5f-e82b-4a3c-9f68-9b08d558e85d.jpg`: not processed
 - `listings/google/77d3347c-3843-44d0-b3a7-d45bfb7b8fe9.jpg`: not processed
 - `listings/google/77d36be2-18e5-4e3a-9df7-168ecae19873.jpg`: not processed
 - `listings/google/77d41ad8-95ec-4e34-a5e8-ccc2c631064a.jpg`: not processed
 - `listings/google/784a988f-c8c4-4576-96a1-d0592830d009.jpg`: not processed
 - `listings/google/7882cf0c-d2b3-45bf-9502-0afec7593f93.jpg`: not processed
 - `listings/google/7895243e-ca1d-48e7-aee2-7246dbb02b4f.jpg`: not processed
-- `listings/google/78b7441a-4f85-4bb0-9478-ec60442ac742.jpg`: not processed
 - `listings/google/7912dc7a-2f43-4cc3-8155-d2ce15bbd4b1.jpg`: not processed
 - `listings/google/79142e37-4af6-48a9-8933-180617384a5c.jpg`: not processed
-- `listings/google/7941c5d1-556c-4f8a-b00e-ba1bff5c18f6.png`: not processed
 - `listings/google/795a1270-8deb-4b41-bc4b-8ae56115e5ce.jpg`: not processed
-- `listings/google/795cce02-9116-4576-879c-6121544c38c5.jpg`: not processed
 - `listings/google/797d62f8-440e-401b-bc55-51ad4243af20.jpg`: not processed
 - `listings/google/7985e342-f06d-45be-b7e8-8b38f5d60b42.jpg`: not processed
 - `listings/google/798dad01-d9d8-498f-a479-793187efb826.jpg`: not processed
@@ -1205,7 +1166,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/82c26fe6-d74f-4acf-a60c-71ed7c98fb19.jpg`: not processed
 - `listings/google/82d52c65-44d2-422e-8dfe-61c54326e5bb.jpg`: not processed
 - `listings/google/82d5ae7d-7aae-4a7d-8c22-97d7eb34a655.jpg`: not processed
-- `listings/google/82d867f6-32b6-4dbb-861e-4603f65677f3.jpg`: not processed
 - `listings/google/83042f0e-72c1-4bb7-9266-50f33eec3937.jpg`: not processed
 - `listings/google/833ddb41-747f-4505-80b4-b8c05e356551.jpg`: not processed
 - `listings/google/83400bf9-a28f-4370-be79-b3024491ac34.jpg`: not processed
@@ -1214,12 +1174,10 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/8376e77b-b89b-47c3-8f9b-0b78aed281e8.jpg`: not processed
 - `listings/google/838050f7-96a3-49a3-a1d4-d0914bf62e61.jpg`: not processed
 - `listings/google/838c5976-84a8-4f10-8897-8271a70376c2.jpg`: not processed
-- `listings/google/83a0a6bf-42d8-46ca-a8e9-d44c568363c1.jpg`: not processed
 - `listings/google/83b6da37-4420-448e-8e0e-50dfa813ecab.jpg`: not processed
 - `listings/google/83d4c6af-7c19-4975-836a-49a63bbdc8fa.jpg`: not processed
 - `listings/google/83f68d7b-2f73-4b7d-b57b-5045ce57a54c.jpg`: not processed
 - `listings/google/83fb50d8-83fb-492b-8037-3a9d7bbac587.jpg`: not processed
-- `listings/google/84031db8-aeb5-461f-a5d1-6ab7526c8ae4.jpg`: not processed
 - `listings/google/840f1036-826e-4c1c-bc86-6221cdc70f8b.jpg`: not processed
 - `listings/google/841178fc-c7b3-4b83-af5b-5046da56c04a.jpg`: not processed
 - `listings/google/8432de39-b3f7-498d-b35c-80261885d67e.jpg`: not processed
@@ -1231,7 +1189,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/854b19c2-981e-4dc9-a7b5-d9db2cff80d6.jpg`: not processed
 - `listings/google/854eec3b-2ebd-4d58-826e-15b71e0ce981.jpg`: not processed
 - `listings/google/8552111b-d0a3-480b-950d-73953ef30bb2.jpg`: not processed
-- `listings/google/855591c2-8355-4e89-b01b-4f06d06e1624.jpg`: not processed
 - `listings/google/85655e02-bd38-47fe-9f0a-bc0866e3a09b.jpg`: not processed
 - `listings/google/85a0488f-3db1-4189-89dc-98c694f0f91a.jpg`: not processed
 - `listings/google/85ddd898-7ee2-4cd6-bc81-da071af23713.jpg`: not processed
@@ -1239,7 +1196,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/85f254ac-3807-4ea2-88fa-08669fcb4cb7.jpg`: not processed
 - `listings/google/86102bdf-5c30-4d3e-85e2-b0ea6902a67c.jpg`: not processed
 - `listings/google/8618c777-645d-495c-81da-bdcc0c260adc.jpg`: not processed
-- `listings/google/8627bd84-703f-4fa7-8401-1b54881efe43.jpg`: not processed
 - `listings/google/863ff47a-adc0-4f8e-899a-16d2555089fc.jpg`: not processed
 - `listings/google/86819a12-4672-44d9-9bff-5f0c21fd7020.jpg`: not processed
 - `listings/google/86891199-fe4b-4467-ae77-83ff9d67ba53.jpg`: not processed
@@ -1279,7 +1235,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/8a8bbf70-b4b9-42f1-9baa-41ce755f4509.jpg`: not processed
 - `listings/google/8ab4f231-87b9-485d-aa87-2b0490f3810d.jpg`: not processed
 - `listings/google/8abb9f48-a663-4283-a0bf-2a4ae5f6f92c.jpg`: not processed
-- `listings/google/8abbe099-15e4-46fb-8f4c-c58fed5652c4.jpg`: not processed
 - `listings/google/8ad0a6ff-8caf-482e-9688-04e451aabd6d.jpg`: not processed
 - `listings/google/8ad4534d-0b58-49b3-8381-dd3c8a8a674f.jpg`: not processed
 - `listings/google/8ad85043-4a99-4a71-9d35-51bd9ab0ee03.jpg`: not processed
@@ -1377,8 +1332,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/95d0581b-7815-4f14-b0e2-0c26e10060f2.jpg`: not processed
 - `listings/google/95d122a3-7259-474f-8951-2351b25489f2.jpg`: not processed
 - `listings/google/95e98527-a733-4523-9749-e7cc67776c75.jpg`: not processed
-- `listings/google/95f75939-48cf-4fa7-a48c-d9f0f64a7559.jpg`: not processed
-- `listings/google/9656da37-7ed0-4210-b3a5-42fc4b2d429f.jpg`: not processed
 - `listings/google/967cb472-61f9-418f-a673-62941e37a958.jpg`: not processed
 - `listings/google/9685068f-5e19-4593-8d09-46f36b7140a4.jpg`: not processed
 - `listings/google/968650e4-5c58-4b2a-94b2-04692583f299.jpg`: not processed
@@ -1391,10 +1344,8 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/9758ec7c-8d2b-439c-821f-d20abf97581e.jpg`: not processed
 - `listings/google/977c3f2d-fb97-4ba1-a4a0-8a6ad2869879.jpg`: not processed
 - `listings/google/97c27975-fe56-4bb8-8642-afe3819f3e80.jpg`: not processed
-- `listings/google/97d39844-ae9f-4439-ac77-2581adbd9814.jpg`: not processed
 - `listings/google/97eafc47-db52-4e5c-9ff6-968682b444bb.jpg`: not processed
 - `listings/google/97f4666f-0796-45d2-a366-8893a6ef3ff7.jpg`: not processed
-- `listings/google/98025e12-e8f7-4f3a-b9a6-4bba32a707e7.jpg`: not processed
 - `listings/google/9822a479-8a49-42d4-8ad4-cdddfef55bd8.jpg`: not processed
 - `listings/google/982906de-885c-4cd9-bafb-59c17dfa6b57.jpg`: not processed
 - `listings/google/9836f65d-955f-49a6-b810-d5ca9621529e.png`: not processed
@@ -1413,11 +1364,9 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/996bff2e-1e91-417a-b1c9-aec78e9eeb85.jpg`: not processed
 - `listings/google/996f42be-0208-45b6-b28b-c15523d4928d.jpg`: not processed
 - `listings/google/99708d31-2c3a-4ee0-942f-bf8ada15dc7b.jpg`: not processed
-- `listings/google/9971e259-12bd-44f1-8265-4fce86000e03.jpg`: not processed
 - `listings/google/997288f1-4fde-4e61-8561-a3ae264448f0.jpg`: not processed
 - `listings/google/99997cdf-6c78-410e-8b48-5bdbc4571626.jpg`: not processed
 - `listings/google/99a9febf-6299-47f1-a758-f1f43beb12ae.jpg`: not processed
-- `listings/google/9a01d788-6928-4834-bf6d-a8bdc626ef44.jpg`: not processed
 - `listings/google/9a07cab2-ea16-4c8a-8a0d-c4eb15e998bf.jpg`: not processed
 - `listings/google/9a0c8997-dc24-4e1b-b69d-dbed213b353b.jpg`: not processed
 - `listings/google/9a6587ff-2b05-4c4e-ba6c-3615480cbc1d.jpg`: not processed
@@ -1431,20 +1380,17 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/9b083e8e-9c70-46bd-aab6-00d4bfabc9e8.jpg`: not processed
 - `listings/google/9b0c5bac-3412-4ba3-8a94-5c867f5e0fa5.jpg`: not processed
 - `listings/google/9b346ff1-9715-48d8-a810-99ff843880e2.jpg`: not processed
-- `listings/google/9b432997-6278-433f-9b63-9242e0a126ca.jpg`: not processed
 - `listings/google/9b79e7c6-7f47-41b0-937f-45c41b2f9a06.jpg`: not processed
 - `listings/google/9b82d177-4426-41a3-b5fe-492618f984d2.jpg`: not processed
 - `listings/google/9bbf5ef5-9f79-4759-8258-ffbab93fa00f.jpg`: not processed
 - `listings/google/9bca99fb-15a0-4ebb-817a-ec0586ef762d.jpg`: not processed
 - `listings/google/9c33a41e-2e02-407f-a1cd-250beaf70c97.jpg`: not processed
 - `listings/google/9c42326e-a593-4a5a-aa57-7a6e5686e116.jpg`: not processed
-- `listings/google/9cb5d0e7-3d6c-48c2-b1f1-e1043add9921.jpg`: not processed
 - `listings/google/9cdc0ee4-69f5-4bb2-b04d-dfb96ac2af96.jpg`: not processed
 - `listings/google/9cecc9c2-d92a-4624-a0b1-4016953d161c.jpg`: not processed
 - `listings/google/9d09b42e-0e88-4f30-a373-79e0bb621f5b.jpg`: not processed
 - `listings/google/9d0e5cee-fb41-46d8-b0c7-1e27d8d6b602.jpg`: not processed
 - `listings/google/9d12b37b-a48e-4ac7-95d6-ab91c67d4036.jpg`: not processed
-- `listings/google/9d15bf74-af7e-4cf5-beaa-a373b5c646ec.jpg`: not processed
 - `listings/google/9d276010-1e49-445b-a5d6-0f8841ea8b22.jpg`: not processed
 - `listings/google/9d4663b7-cb4d-42ab-8903-bf021c9c587a.jpg`: not processed
 - `listings/google/9d75dad7-6fc6-48d9-a236-81d76ec0bdc6.jpg`: not processed
@@ -1463,7 +1409,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/9f47cdd7-5088-4c6c-98f2-b5140e4589ac.jpg`: not processed
 - `listings/google/9f831cc8-e49b-41c3-a6d7-c158135c5177.jpg`: not processed
 - `listings/google/9f85dcdd-60f6-4d7d-8fef-a4e913ee3455.jpg`: not processed
-- `listings/google/9f91ebee-6e67-4958-9c03-c5aa79448377.jpg`: not processed
 - `listings/google/9f9cfa6a-e454-448f-b7d8-4520c5d27554.jpg`: not processed
 - `listings/google/9fa944a4-40a3-4bad-aaa5-c602027d4a29.jpg`: not processed
 - `listings/google/a02589b2-b1d9-452f-b659-f4ca5b899a61.jpg`: not processed
@@ -1484,11 +1429,9 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/a133615e-97bb-4117-8aaa-5107adb2bfb1.jpg`: not processed
 - `listings/google/a1427cdf-dabc-4d02-a1a1-8c790ad780a1.jpg`: not processed
 - `listings/google/a143e24e-efb1-4697-a332-891cc791151e.jpg`: not processed
-- `listings/google/a19bd10c-7148-42d1-b189-8e687499f36f.jpg`: not processed
 - `listings/google/a1baba72-deb8-4819-8c09-4424bd485e42.jpg`: not processed
 - `listings/google/a1ca0512-3848-49f5-b144-e36cdd03b13b.jpg`: not processed
 - `listings/google/a20a7973-7b28-4b1a-a6c0-7d4326323b7e.jpg`: not processed
-- `listings/google/a21eeaab-4e43-401a-95ec-c8b38c381e65.jpg`: not processed
 - `listings/google/a250c692-2921-4ea1-842c-90a26841a79b.jpg`: not processed
 - `listings/google/a25674e4-8cbb-413b-8ae9-e81848fd03ff.jpg`: not processed
 - `listings/google/a2837297-40f4-4e87-a94c-13c63a3cae58.jpg`: not processed
@@ -1532,7 +1475,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/a6a0fede-52ee-4a69-b85c-e09c9c219731.jpg`: not processed
 - `listings/google/a6b46676-0d51-43be-9fde-49486c7fc264.jpg`: not processed
 - `listings/google/a6c90a89-8f52-4231-b0e7-682fcdbd4760.jpg`: not processed
-- `listings/google/a6d1332f-9fae-4b4b-9e27-2645b28b4ff9.jpg`: not processed
 - `listings/google/a6ece369-a870-403a-ba06-81ca21498989.jpg`: not processed
 - `listings/google/a6f19a14-46e0-4887-8992-3d9c00861581.jpg`: not processed
 - `listings/google/a6f90a85-7aad-44a9-9d30-3d0d296b32e1.jpg`: not processed
@@ -1541,7 +1483,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/a751840f-a7c6-419c-8960-cf5677dc3771.jpg`: not processed
 - `listings/google/a756a321-9044-497e-97ef-34d857435cb7.jpg`: not processed
 - `listings/google/a7600c22-08c0-4a68-89e4-c18a3ec0e4b2.jpg`: not processed
-- `listings/google/a775a41e-b880-4004-a3cd-3a9a30b0c37a.jpg`: not processed
 - `listings/google/a78cc288-f634-44f7-97e6-9c389bf686ad.jpg`: not processed
 - `listings/google/a7968b05-e6d0-4947-9ed0-4f6f44994eaa.jpg`: not processed
 - `listings/google/a79d56d4-89fb-4808-80db-7b1555b92dd6.png`: not processed
@@ -1574,7 +1515,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/aa36a616-2dbb-47e8-86d2-c5ccf4ce1d3e.jpg`: not processed
 - `listings/google/aa6e6839-8862-4d64-8462-894e36c4b526.jpg`: not processed
 - `listings/google/aa7362f8-a72e-444b-8ac4-dde93fafb9e6.jpg`: not processed
-- `listings/google/aa7550bf-c584-4ede-8119-6b725ae8ce2c.jpg`: not processed
 - `listings/google/aa82fea9-2884-4558-91e7-ad985099afcd.jpg`: not processed
 - `listings/google/aa971e13-f097-4d2b-92bd-a6fadccec102.jpg`: not processed
 - `listings/google/aa9a6b28-4a69-4aa9-b1dd-fe84e2e54146.jpg`: not processed
@@ -1594,7 +1534,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/ad263282-257e-48c7-8ddf-ca3c55a3c5e6.jpg`: not processed
 - `listings/google/ad4b9d6f-3dfa-4d67-a877-60ac206cf674.jpg`: not processed
 - `listings/google/ad727a2a-cd7f-42d3-a483-ce57b8c82148.jpg`: not processed
-- `listings/google/ad760ef1-e740-4694-aae4-16c1126a5430.jpg`: not processed
 - `listings/google/ad7ee622-f30b-41cb-b193-a5045f29192e.jpg`: not processed
 - `listings/google/ad9c4e8e-6f72-4f2a-8d52-553ddb94d86e.jpg`: not processed
 - `listings/google/adb641b4-07d9-4a73-aebf-0c190e8d12b1.jpg`: not processed
@@ -1608,7 +1547,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/ae4fa681-093a-4073-bff7-2b1e8d328fd7.jpg`: not processed
 - `listings/google/ae510348-9a81-4536-b039-6cb2cf5242d4.jpg`: not processed
 - `listings/google/aea7eddc-ae6d-4ebb-9dfe-8c5117e4699f.jpg`: not processed
-- `listings/google/aea9d909-318e-4a3d-a380-ef6b68ce1550.jpg`: not processed
 - `listings/google/aecfa0f0-42ae-4da9-9255-d3a359e78b27.jpg`: not processed
 - `listings/google/af0b2bd7-9fb3-414d-b869-212b21f1a6cf.jpg`: not processed
 - `listings/google/af3700f6-e644-41f8-8116-7268a255b131.png`: not processed
@@ -1625,7 +1563,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/b106af70-b5bb-4aa1-8996-14a520edc59c.jpg`: not processed
 - `listings/google/b12e62d1-6a8a-4031-89c5-f278d72b1f22.jpg`: not processed
 - `listings/google/b131ed49-4272-4292-afd2-126b86f8a5a4.jpg`: not processed
-- `listings/google/b1561282-3711-4bd7-8a41-414e9edc51c9.jpg`: not processed
 - `listings/google/b173f23e-6c2a-4dac-911a-83aff67747df.jpg`: not processed
 - `listings/google/b1772ae8-3e80-475d-960a-7c75b29ee569.jpg`: not processed
 - `listings/google/b1be3000-25cf-4f90-ad77-70a509bc34ca.jpg`: not processed
@@ -1642,20 +1579,16 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/b31445ec-3652-4d60-8baa-656b2c33bbab.jpg`: not processed
 - `listings/google/b3251d24-eb4a-4c29-9bc4-e55493e7d5dc.jpg`: not processed
 - `listings/google/b34809d0-f05f-4847-8a53-21baf412a2a2.jpg`: not processed
-- `listings/google/b351a3de-1aa7-408d-92d0-5235d32d8073.jpg`: not processed
 - `listings/google/b38bff71-a048-4279-9fe1-7cf7a35cc7d9.jpg`: not processed
 - `listings/google/b395daf2-d99a-4ec0-8875-7ee06e625119.jpg`: not processed
 - `listings/google/b3987826-7533-47b1-9c90-1378e7de2042.jpg`: not processed
 - `listings/google/b3d787c9-3690-481b-9a01-431e9882a090.jpg`: not processed
 - `listings/google/b3f3f315-089c-4340-a448-5fa87ffa96ad.jpg`: not processed
 - `listings/google/b4020e63-d0d9-4731-8a9d-629188b11d6b.jpg`: not processed
-- `listings/google/b4134fbc-247a-41e8-8880-0f9de0e59f2e.jpg`: not processed
 - `listings/google/b4261013-9f59-4007-8269-0785bfa8924c.jpg`: not processed
 - `listings/google/b42bfa00-7cc3-4f8a-b044-5add47524651.jpg`: not processed
 - `listings/google/b438d2f3-46b4-4358-b74c-d1a172309671.jpg`: not processed
 - `listings/google/b457c25e-3e1a-4f64-aefc-fb22b47a7221.jpg`: not processed
-- `listings/google/b46827f5-bb77-4efa-a75c-2335589eb53e.png`: not processed
-- `listings/google/b479eea6-22a8-4eb8-a08b-790033af1cd2.jpg`: not processed
 - `listings/google/b4aaf444-f084-40dd-ac04-f631e4241fd2.jpg`: not processed
 - `listings/google/b4b1f139-e23b-42bc-bac2-350c8d2f4d92.jpg`: not processed
 - `listings/google/b4f3e973-f993-423a-a19f-3a298a96b4f0.jpg`: not processed
@@ -1676,7 +1609,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/b6fede81-eba5-4dad-9320-82da660b9a3c.jpg`: not processed
 - `listings/google/b71cca6d-544f-4abc-8f4c-3d62d6d60339.jpg`: not processed
 - `listings/google/b73eaea7-632a-40bb-a2c9-5d61ca37b44f.jpg`: not processed
-- `listings/google/b744b210-b6f5-4aec-ac63-29e7356a5eef.jpg`: not processed
 - `listings/google/b78d389e-b41a-4008-922b-500bad4d332c.jpg`: not processed
 - `listings/google/b7a8f187-0384-4ced-97bd-e8c0ecfa93cc.jpg`: not processed
 - `listings/google/b8035dd9-b91c-411a-844f-7fbef09c4e05.png`: not processed
@@ -1768,12 +1700,10 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/c1c6b30f-8686-43f8-87e1-e9463392c3c1.jpg`: not processed
 - `listings/google/c1d6aad3-6a00-4fe0-bcf8-418c88c8d07d.jpg`: not processed
 - `listings/google/c248a95a-0bbe-439b-85ab-fb722e56bb28.jpg`: not processed
-- `listings/google/c2526495-a1f5-4011-b299-a384ec41fee1.jpg`: not processed
 - `listings/google/c2671837-1dd2-45db-9ee8-e943794fa128.jpg`: not processed
 - `listings/google/c27745b3-1a93-4788-be9e-50473db2daba.jpg`: not processed
 - `listings/google/c28ee94d-539c-406e-96bd-f971fa26b431.jpg`: not processed
 - `listings/google/c29c03a9-f2dc-43dd-813e-d491d64aa264.jpg`: not processed
-- `listings/google/c2d67f4c-7863-4b8c-82dc-411f7a1cbf7f.jpg`: not processed
 - `listings/google/c31a80bc-72e5-49fa-a51d-75b79dd058bc.jpg`: not processed
 - `listings/google/c33078e5-53cd-4327-8676-cae134153818.jpg`: not processed
 - `listings/google/c33d7407-587a-4c41-8666-e2085aa6ff01.jpg`: not processed
@@ -1786,7 +1716,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/c47fcffb-3cdd-4415-87d9-1b63f92c41bd.jpg`: not processed
 - `listings/google/c488d4bc-0c59-4b58-bcc5-f2c074de1c5f.jpg`: not processed
 - `listings/google/c48f42ed-3964-481e-adbb-3701d3ec4e92.jpg`: not processed
-- `listings/google/c4f0be7c-6a09-4f0f-9ff2-44f6d6086c36.jpg`: not processed
 - `listings/google/c4f30272-8ce0-4432-8916-e6fa2598a631.jpg`: not processed
 - `listings/google/c4f8ca17-e1ca-4bad-b60f-1733d0250e97.jpg`: not processed
 - `listings/google/c5194179-f808-44d4-811f-97ffcf0c7e71.jpg`: not processed
@@ -1794,7 +1723,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/c5384da1-6937-4ea5-983e-9cdaa54cfefe.jpg`: not processed
 - `listings/google/c546dcdb-294b-48d8-b1c0-c5b7ce539f62.jpg`: not processed
 - `listings/google/c54e399f-fb83-427f-9a32-35c4c5a78bfd.jpg`: not processed
-- `listings/google/c56ebf69-2a1e-4db6-a284-8d4faaa236ce.jpg`: not processed
 - `listings/google/c57f161f-17ce-454f-8544-1a174d541b2a.jpg`: not processed
 - `listings/google/c58e713e-06cb-406a-899f-376046e9f319.jpg`: not processed
 - `listings/google/c59e496f-4512-433b-a716-80de0b33bdce.jpg`: not processed
@@ -1810,7 +1738,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/c685ee4d-4f43-49ed-b9fc-f89116b43abf.jpg`: not processed
 - `listings/google/c6898684-edaf-4615-9d3d-805778cfaad2.jpg`: not processed
 - `listings/google/c6918a63-3a57-407f-8fa5-0c4c9c05b568.jpg`: not processed
-- `listings/google/c692f8b2-25a6-416b-a2f9-4fb8fce58f50.jpg`: not processed
 - `listings/google/c6b26433-cd67-447d-ae40-bb1a627acc24.jpg`: not processed
 - `listings/google/c6b50c65-1dc7-459f-b099-4769e8054b35.jpg`: not processed
 - `listings/google/c6db5f87-580c-4110-8b8a-c708c0319e1a.jpg`: not processed
@@ -1833,7 +1760,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/c95b5c77-839d-4d9e-8646-409a19d0d86d.jpg`: not processed
 - `listings/google/c95c69e2-86dd-46d1-becd-80089d45f3d0.jpg`: not processed
 - `listings/google/c9617642-3392-4063-8cb4-37caacdd684a.jpg`: not processed
-- `listings/google/c961a9a4-21e7-4d45-8092-7823b5adf20e.jpg`: not processed
 - `listings/google/c96460b7-7fb5-4935-b96f-1d5de4d4d887.jpg`: not processed
 - `listings/google/c9a8ef3a-fc36-418e-8606-01b7d763351f.jpg`: not processed
 - `listings/google/c9bef9ef-c680-4f29-82e4-86fd792c09e1.jpg`: not processed
@@ -1853,22 +1779,16 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/cbd2fdd8-0087-49ce-805b-6b560ad8572a.jpg`: not processed
 - `listings/google/cbf40d5c-92b1-4915-a9dc-76b6ef2f6c0e.jpg`: not processed
 - `listings/google/cc09a5b4-a937-4b06-9413-97f0824d4c66.jpg`: not processed
-- `listings/google/cc42cf21-362d-4050-902a-42c07eefe0d2.jpg`: not processed
 - `listings/google/cc4c6e94-7fed-4fef-9638-a6b6bcd3a340.jpg`: not processed
 - `listings/google/cc620d69-a5fd-476b-bad8-dea7a9e01638.jpg`: not processed
 - `listings/google/cc65f1a4-5066-4e30-93b7-3e537b47e814.jpg`: not processed
 - `listings/google/ccb0ef86-7127-4e88-9700-854aafefb469.jpg`: not processed
-- `listings/google/ccbcf526-c164-4848-9df2-5c57cef2cf30.jpg`: not processed
 - `listings/google/ccbeb007-bf76-45f9-9a6e-ddf259120353.jpg`: not processed
 - `listings/google/cd2f378e-0102-4fae-98b3-c4bfcf826bc6.jpg`: not processed
-- `listings/google/cd5cddc1-d62f-49d4-bf64-4c43dd27cd2a.jpg`: not processed
 - `listings/google/cd860b38-3253-4cc8-8e13-b4833b382673.jpg`: not processed
-- `listings/google/cd90dc58-2707-4e79-ba2e-66b6d63b0c99.jpg`: not processed
 - `listings/google/cd9140b2-29b6-433b-8174-b5ea64b938d7.jpg`: not processed
-- `listings/google/cd950212-f3fa-4ae5-ad94-c2431cd969c8.jpg`: not processed
 - `listings/google/cd95e9c8-78d5-4def-bb95-e692ddefd322.jpg`: not processed
 - `listings/google/cd9ccff5-dce5-4bc8-8094-4babdfe5a7cf.jpg`: not processed
-- `listings/google/cdae2a45-20e7-4c30-b324-bdd73aed4fa3.jpg`: not processed
 - `listings/google/cdcc11c3-d2ea-4d62-b856-59dd3eca2ce9.jpg`: not processed
 - `listings/google/ce02ad3a-8717-424c-a9f4-11d613e564be.jpg`: not processed
 - `listings/google/ce2f7357-fb87-47e7-8087-249263de9ebb.jpg`: not processed
@@ -1886,7 +1806,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/cf38b344-43d1-4897-8337-48390503edfe.jpg`: not processed
 - `listings/google/cf5a7509-6d54-46e7-8177-c6bb05aa2416.jpg`: not processed
 - `listings/google/cf5df636-98ed-47b4-9d1d-936710183b5f.jpg`: not processed
-- `listings/google/cf6d32d3-ab2d-42db-8a6c-1972ef4d429e.png`: not processed
 - `listings/google/cf6f1f20-50fd-4fc7-833d-6c4a6cf51ee7.jpg`: not processed
 - `listings/google/cfa44fae-393c-4382-9b81-e7af2229714c.jpg`: not processed
 - `listings/google/cfa530a6-8edf-4f40-913c-464722372b22.jpg`: not processed
@@ -1905,7 +1824,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/d12c5892-abbf-45d7-840f-bde874c8de1a.jpg`: not processed
 - `listings/google/d13a64e1-e58d-4cb6-adde-d9c067588fee.jpg`: not processed
 - `listings/google/d1afdef9-fcef-49d1-8b2e-859b79fa65bf.jpg`: not processed
-- `listings/google/d1bd640d-758c-4d6f-8ed6-ceaa9dc9a77b.jpg`: not processed
 - `listings/google/d1f361da-0e2b-4f8f-935b-239e0f61f1fc.jpg`: not processed
 - `listings/google/d230f2cf-06a4-46ba-80e6-922da420920f.jpg`: not processed
 - `listings/google/d24273d2-3dbe-46f9-b6b9-770ba4e93c15.jpg`: not processed
@@ -1939,7 +1857,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/d5c89145-f7b2-44fe-ad86-c981469ea6c2.jpg`: not processed
 - `listings/google/d5e3204a-7c5e-432b-a0f1-7785c9a8653f.png`: not processed
 - `listings/google/d5e7dce2-4da0-4c2a-a31b-a1f0c336b6d0.jpg`: not processed
-- `listings/google/d5ffaf1c-cede-40d3-b60a-c3ab95d4ef5f.jpg`: not processed
 - `listings/google/d629c209-82bb-44dd-a09b-8e15959f5250.jpg`: not processed
 - `listings/google/d6431c84-50fb-4a98-bf5c-30d36ed76e2a.jpg`: not processed
 - `listings/google/d66a87ef-2db6-48d0-af70-066a23e4f344.jpg`: not processed
@@ -1949,7 +1866,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/d6edc5ea-d4d3-4ff5-8a48-bac2b3ebf042.jpg`: not processed
 - `listings/google/d700b62b-3b02-4c85-b8ef-7efa2eeb4446.jpg`: not processed
 - `listings/google/d7172c96-5929-43eb-8b67-6e48330b2c58.jpg`: not processed
-- `listings/google/d72539eb-0868-4f4d-bacf-432edf71f3f6.jpg`: not processed
 - `listings/google/d7337460-3665-4107-b77a-19ca2c5121ee.jpg`: not processed
 - `listings/google/d73bff5b-01b4-43f1-81ff-ceae2d8545e1.jpg`: not processed
 - `listings/google/d7564e87-bca0-44ad-83ab-9a1eed2465c4.jpg`: not processed
@@ -2015,12 +1931,10 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/dfb49277-d639-41cd-8cbb-7f8eaba297a2.jpg`: not processed
 - `listings/google/dfd45d4c-5358-46cb-9e43-d678c1377569.jpg`: not processed
 - `listings/google/e0342cad-3181-463b-94cf-ee50e6e75c20.jpg`: not processed
-- `listings/google/e04aa5b6-8c51-484e-a378-1d0f17f2231f.jpg`: not processed
 - `listings/google/e078b428-6ac0-4a78-a64f-c8bdc766a071.jpg`: not processed
 - `listings/google/e129779c-578e-4377-9c54-76e3027ff2ae.jpg`: not processed
 - `listings/google/e15f4852-17e3-4d01-b10f-bc4ab6d5a53c.jpg`: not processed
 - `listings/google/e169fbfd-7b37-4c2a-8cb5-75d3ff9624e0.jpg`: not processed
-- `listings/google/e191edfe-dbed-4b98-8170-58e4f845e249.jpg`: not processed
 - `listings/google/e196dfb1-233d-4548-b3b3-3ac2f8be861d.jpg`: not processed
 - `listings/google/e19d6b36-d052-4759-bd33-675ef155a93a.jpg`: not processed
 - `listings/google/e1bdb504-9755-4a75-b8ef-f2bbddde3b58.jpg`: not processed
@@ -2043,7 +1957,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/e336da30-4919-477f-9abb-691965e8c0ab.jpg`: not processed
 - `listings/google/e3415dad-7523-4c5b-97f7-7c529afc9de7.jpg`: not processed
 - `listings/google/e34fd5ff-90f4-4a21-906c-6483b242685a.jpg`: not processed
-- `listings/google/e37456be-7720-4cbe-8c96-5dee555d4c29.jpg`: not processed
 - `listings/google/e3bdb36a-8768-4788-8eb2-77cbf4384d29.jpg`: not processed
 - `listings/google/e3e93326-f990-4a54-b59a-432f8292692d.jpg`: not processed
 - `listings/google/e407581e-6976-438d-9dcc-d4070d769e56.jpg`: not processed
@@ -2071,13 +1984,11 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/e6d8666d-a2cd-4161-a128-87744c456ab2.jpg`: not processed
 - `listings/google/e6e116ab-9ee0-4728-b328-6d386d172c9b.jpg`: not processed
 - `listings/google/e70efe16-e235-4d83-a81d-c5dd559199e4.jpg`: not processed
-- `listings/google/e731708b-c10d-437a-b0ad-74094ea89359.jpg`: not processed
 - `listings/google/e75eae26-45ce-49c9-95cf-f9cdb7190227.jpg`: not processed
 - `listings/google/e77207c1-24de-4b54-baa6-81a6d6575554.jpg`: not processed
 - `listings/google/e782a858-2d35-4d90-a264-6b9ffbb7d72f.jpg`: not processed
 - `listings/google/e7c4d72c-d9fe-4b95-9790-037558376607.jpg`: not processed
 - `listings/google/e7d7b0c9-2bbd-48f4-82b1-9d023da70b8a.jpg`: not processed
-- `listings/google/e7e71a06-61e6-414a-b63b-1e4d96b2d2b7.jpg`: not processed
 - `listings/google/e80df863-19a5-4326-83d7-1175f9eb544b.jpg`: not processed
 - `listings/google/e8115154-1692-4f0e-88fd-31423e5851a9.jpg`: not processed
 - `listings/google/e8273fde-e3d8-496e-98af-878b9721a408.jpg`: not processed
@@ -2113,7 +2024,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/ea87ec37-f9a2-4d4c-97a2-2590fea02a0c.jpg`: not processed
 - `listings/google/ea9143cd-9821-44e2-9540-8ac6aff8dc00.jpg`: not processed
 - `listings/google/ea9a265c-605b-46b4-86a2-6e0ecaad9fab.jpg`: not processed
-- `listings/google/eaadbf78-0775-41b1-8c22-3e003876555f.jpg`: not processed
 - `listings/google/eac10877-4d41-4f0e-84e1-ddc6b9e09cc6.jpg`: not processed
 - `listings/google/eacdd1c4-e83f-4bc0-8ff7-1a6da2ec9f27.jpg`: not processed
 - `listings/google/eb1eb9ad-1bc1-4830-8126-0423462bd79e.jpg`: not processed
@@ -2156,7 +2066,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/efcc8984-1dad-48a3-b4b0-e0ef9787d890.jpg`: not processed
 - `listings/google/efd0e7b7-701d-414a-b0bf-5999c6d280d9.jpg`: not processed
 - `listings/google/f0129b81-8e5a-4a6c-b30c-55fdd471846f.jpg`: not processed
-- `listings/google/f0af9888-6dd0-4037-8920-985388fbfdbe.jpg`: not processed
 - `listings/google/f0ed68a6-fd27-4a20-9c9e-ec0cd103cca3.jpg`: not processed
 - `listings/google/f0eeb457-3901-4382-82bb-06184f7beee8.jpg`: not processed
 - `listings/google/f10579f3-ff47-4a71-aee7-5926a80e9e4d.jpg`: not processed
@@ -2181,7 +2090,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/f2e1cb9b-3d2d-4159-980b-f041cab623ae.jpg`: not processed
 - `listings/google/f2f945e9-4466-4dfa-8205-3300017cb3ec.jpg`: not processed
 - `listings/google/f30472ff-3c57-419a-95d2-6361302b7eae.jpg`: not processed
-- `listings/google/f38a9c1e-f86a-4fa3-84bf-86f00459e66f.jpg`: not processed
 - `listings/google/f39c4a5e-3711-4749-8df6-3919b398f66b.jpg`: not processed
 - `listings/google/f3a29911-4740-4a4f-94ac-49b00017a7cb.jpg`: not processed
 - `listings/google/f3a684ae-82cf-4be2-944f-3e9d7a37227f.jpg`: not processed
@@ -2211,11 +2119,9 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/f5bfa882-aa71-4c4d-a360-501525ddde00.jpg`: not processed
 - `listings/google/f5d8b203-f140-42df-832a-5bac08cfc151.jpg`: not processed
 - `listings/google/f5e2b26d-394e-4825-96fe-802b02cabbda.jpg`: not processed
-- `listings/google/f5f0fe99-7063-4dc9-bc83-244816c382ee.jpg`: not processed
 - `listings/google/f6aca5f5-a202-47dd-935c-d69af46b8e4a.jpg`: not processed
 - `listings/google/f6efdebe-6e70-46d8-97dd-5dd954d3bebf.jpg`: not processed
 - `listings/google/f70d524e-7e74-45f2-823f-23f2d10ad333.jpg`: not processed
-- `listings/google/f7394576-075b-43cb-8671-d8456c5914d4.jpg`: not processed
 - `listings/google/f7595bdc-db1c-4398-9470-bb28526d7253.jpg`: not processed
 - `listings/google/f777ff30-617c-441a-bccf-4be9d6373218.jpg`: not processed
 - `listings/google/f77f794b-dac2-44e2-ac0d-c8fb7d682b24.jpg`: not processed
@@ -2231,12 +2137,10 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/f8415ec8-cdd6-435a-a778-af238f869617.jpg`: not processed
 - `listings/google/f8544512-9260-44a1-9af4-ec172bd54e14.jpg`: not processed
 - `listings/google/f86dbd66-4832-42ee-bab3-cd6b8f9e3ff7.jpg`: not processed
-- `listings/google/f88216a5-cc18-42fc-a433-eee8f76150a7.jpg`: not processed
 - `listings/google/f89f585c-9a84-4dda-94c4-2e11a3b6792b.jpg`: not processed
 - `listings/google/f8b5b6ca-5722-46f5-80e9-59cc280645ed.jpg`: not processed
 - `listings/google/f8c0645c-51b9-4daf-b1c4-8a63eefc4563.jpg`: not processed
 - `listings/google/f8dd5b6c-0e80-4d83-9d52-ac386428839c.jpg`: not processed
-- `listings/google/f90e824a-80e0-4d15-a683-c5478957bfb8.jpg`: not processed
 - `listings/google/f9353462-813f-4d4d-b092-342f2f3ccebf.jpg`: not processed
 - `listings/google/f98113e2-20e0-45b7-8ba4-b04c0194535f.jpg`: not processed
 - `listings/google/f999d652-aa4a-4870-8d90-09427be6f15d.jpg`: not processed
@@ -2260,7 +2164,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/fbfba1a1-e5b0-49bb-8429-b40bab5ab8ac.jpg`: not processed
 - `listings/google/fc118869-574a-4e05-95c9-74f9e0f6f233.jpg`: not processed
 - `listings/google/fc5dd81a-e0bf-4bb7-8c45-b2000985dd2d.jpg`: not processed
-- `listings/google/fc65bd41-2f38-4eb8-8bfb-ce842eadfac2.jpg`: not processed
 - `listings/google/fcb2a237-4fef-46a7-8453-26832febdce0.jpg`: not processed
 - `listings/google/fcb7c66d-9dc4-4c90-9602-5ca65fc830b6.jpg`: not processed
 - `listings/google/fcbc6bdd-2f48-49a3-bc6b-c673577d7c82.jpg`: not processed
@@ -2281,7 +2184,6 @@ A derivative is only used when it is at most 90% of the original's bytes. Otherw
 - `listings/google/fe32a060-b0b8-4d70-aebe-05428c2d25d5.jpg`: not processed
 - `listings/google/fe49b662-2a48-439f-8a8d-0efe0fc28f54.jpg`: not processed
 - `listings/google/fe8fb9f9-fc44-45e0-852e-3fcd155c3c0f.jpg`: not processed
-- `listings/google/fe9b1af2-b662-4cbe-9cd5-a3b28e2338dc.jpg`: not processed
 - `listings/google/fea277ed-7a29-47e6-a01a-5622ad2f86e9.jpg`: not processed
 - `listings/google/fea3dc15-3983-4566-9095-5ec50e817ef7.jpg`: not processed
 - `listings/google/febaa844-a950-4479-a976-b9c5c2b5d811.jpg`: not processed

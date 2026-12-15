@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { View, FlatList, ScrollView, Pressable, Share, Alert, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, ScrollView, Pressable, Alert, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
@@ -36,6 +36,7 @@ import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { FeedSidebar } from '../components/feed/FeedSidebar';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
+import { shareContent, placeLink } from '../lib/share';
 
 // The pills. The first six are social/discovery modes; the rest map to catalogue
 // categories. "Live" is the happening-now edge of the feed (Stage 5A) and leads because
@@ -239,7 +240,10 @@ export default function BrowseScreen({ navigation, route }) {
 
   const onShare = useCallback((post) => {
     const where = post.place ? ` at ${post.place.name}` : '';
-    Share.share({ message: `${post.body ? `"${post.body}"` : 'A spot'}${where} — on 4forty4` }).catch(() => {});
+    shareContent({
+      text: `${post.body ? `"${post.body}"` : 'A spot'}${where}, on Purday`,
+      url: post.place ? placeLink(post.place.kind, post.place.id) : null,
+    });
   }, []);
 
   // "Ask about this experience" — the ONLY way a new conversation starts in Purday.

@@ -127,7 +127,7 @@ export default function CreatePlanScreen({ route, navigation }) {
 
         <Button label="✨ Auto-build my plan" loading={saving === 'auto'} disabled={!!saving} onPress={() => create('auto')} style={styles.autoButton} />
         <AppText variant="label" color={colors.textLo} style={styles.autoHint}>
-          Let 4forty4 fill the plan with a sensible set that fits your budget. You can tweak it after.
+          Let Purday fill the plan with a sensible set that fits your budget. You can tweak it after.
         </AppText>
 
         <Button label="Create empty plan" variant="secondary" loading={saving === 'manual'} disabled={!!saving} onPress={() => create('manual')} style={styles.createButton} />

@@ -1,12 +1,14 @@
 # Image optimisation (R2)
 
 **Status (2026-12-15): deferred to the data-population phase.** Only a sample has derivatives
-(34 originals, see `REPORT.md`); the full-library run was stopped on purpose. Database URLs were
+(148 originals: the 117-photo development sample plus 31 earlier; see `REPORT.md`); the full-library run was stopped on purpose. Database URLs were
 NOT changed. The app prefers a derivative where one exists (`lib/images/variants.js`) and
 otherwise serves the original. The development sample is listed in `dev-sample.md`.
 
 The temporary `image-derivatives` edge function and its `IMAGE_DERIVATIVES_TOKEN` secret were
-removed from the project after the sample run. Its source stays in
+removed from the project after the sample run (redeployed once more on 2026-12-15 with a fresh
+token for the 117-photo sample, then removed again; removal verified: not in the function list,
+not in secrets, endpoint 404). Its source stays in
 `supabase/functions/image-derivatives/` (not deployed) for the population phase; redeploying it
 needs a new random token set with `supabase secrets set`.
 

@@ -231,7 +231,7 @@ export default function SettingsScreen({ navigation }) {
             </TouchableOpacity>
             <View style={styles.divider} />
             <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('About')}>
-              <AppText variant="bodySemi">About 4Forty4</AppText>
+              <AppText variant="bodySemi">About Purday</AppText>
             </TouchableOpacity>
           </View>
 

@@ -162,7 +162,7 @@ export function DropHero({ state, onPressDetail, flush }) {
     <View style={styles.wrap}>
       <View style={[styles.kicker, flush && styles.flushX]}>
         <View style={styles.kickerDot} />
-        <Text style={styles.kickerText}>THE 4FORTY4 DROP</Text>
+        <Text style={styles.kickerText}>THE PURDAY DROP</Text>
       </View>
 
       <View style={[styles.card, { height }, flush && styles.flushX]}>

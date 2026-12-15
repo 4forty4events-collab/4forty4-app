@@ -90,12 +90,14 @@ export default function RadarScreen({ navigation }) {
     : null;
   const osmLine = (() => {
     switch (osm.status) {
-      case 'loading': return 'OpenStreetMap: fetching…';
+      case 'loading': return osm.progress?.total > 1
+        ? `OpenStreetMap: fetching… ${osm.progress.done} of ${osm.progress.total} areas`
+        : 'OpenStreetMap: fetching…';
       case 'live': return `OpenStreetMap: ${osm.items.length} more · fetched now`;
       case 'cached': return `OpenStreetMap: ${osm.items.length} more · saved on this device ${ageLabel(osm.fetchedAt)}`;
       case 'partial': return `OpenStreetMap: ${osm.items.length} more · part of the area only (saved ${ageLabel(osm.fetchedAt)})`;
       case 'rate_limited': return 'OpenStreetMap: wait a few seconds before rescanning';
-      case 'unavailable': return `OpenStreetMap: unavailable right now${osm.error ? ` (${osm.error})` : ''}`;
+      case 'unavailable': return 'OpenStreetMap: busy right now, so only Purday listings are shown. Try Scan again later.';
       default: return null;
     }
   })();

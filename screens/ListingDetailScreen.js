@@ -34,6 +34,8 @@ import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
+import { HeroGallery } from '../components/listing/HeroGallery';
+import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Scrim } from '../components/ui/Scrim';
@@ -144,9 +146,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   // native keeps the full, uncropped flyer at phone width.
   const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.55)) : Platform.OS === 'web' ? Math.round(height * 0.7) : undefined;
   const gallery = item.imageUrls?.length ? item.imageUrls : (item.imageUrl ? [item.imageUrl] : []);
-  const isCarousel = gallery.length > 1;
   const [ratio, setRatio] = React.useState(DEFAULT_RATIO);
-  const [page, setPage] = React.useState(0);
 
   // Hero ratio drives the header height. For a single image (flyers/events) we
   // honor the natural ratio with contain so nothing is cropped; a multi-photo
@@ -170,40 +170,15 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
         <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
           <AppText variant="title" color="#FFFFFF">{item.category ?? 'other'}</AppText>
         </View>
-      ) : !isCarousel ? (
-        <CoverImage
-          uri={gallery[0]}
-          style={[styles.headerImage, { aspectRatio: ratio, maxHeight: heroMaxHeight }]}
-          resizeMode="contain"
-          variant="w1600"
-          fallbackColor={color}
-          label={item.category ?? 'other'}
-        />
       ) : (
-        <View>
-          <ScrollView
-            horizontal
-            pagingEnabled
-            showsHorizontalScrollIndicator={false}
-            onMomentumScrollEnd={(e) => setPage(Math.round(e.nativeEvent.contentOffset.x / width))}
-          >
-            {gallery.map((uri, i) => (
-              <CoverImage
-                key={`${uri}-${i}`}
-                uri={uri}
-                style={{ width, aspectRatio: ratio, maxHeight: heroMaxHeight }}
-                variant="w1600"
-                fallbackColor={color}
-                label={i === 0 ? (item.category ?? 'other') : null}
-              />
-            ))}
-          </ScrollView>
-          <View style={styles.dotsRow} pointerEvents="none">
-            {gallery.map((_, i) => (
-              <View key={i} style={[styles.dot, i === page && styles.dotActive]} />
-            ))}
-          </View>
-        </View>
+        <HeroGallery
+          photos={gallery}
+          ratio={ratio}
+          maxHeight={heroMaxHeight}
+          color={color}
+          label={item.category ?? 'other'}
+          title={item.title}
+        />
       )}
 
       {/* Bottom fade blends the hero into the dark body so the magazine layout
@@ -250,6 +225,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const myOrganizer = myOrgs?.[0] ?? null;
   const claim = useClaimVenue(session?.user?.id ?? null);
   const [claimedLocal, setClaimedLocal] = useState(false);
+  const [shareNote, setShareNote] = useState(null); // 'Link copied' after a clipboard fallback
   const [reportOpen, setReportOpen] = useState(false);
   const passedItem = route.params?.item ?? null;
   const routeId = route.params?.id ?? null;
@@ -456,10 +432,14 @@ export default function ListingDetailScreen({ route, navigation }) {
       : item.city
         ? ` in ${item.city}`
         : '';
-    try {
-      await Share.share({ message: `${item.title}${where}${when} — found on 4forty4` });
-    } catch (e) {
-      /* user cancelled or error — no-op */
+    const r = await shareContent({
+      title: item.title,
+      text: `${item.title}${where}${when}, on Purday`,
+      url: placeLink(item.kind, item.id),
+    });
+    if (r === 'copied' || r === 'failed') {
+      setShareNote(r === 'copied' ? 'Link copied' : 'Could not share');
+      setTimeout(() => setShareNote(null), 2200);
     }
   };
 
@@ -627,7 +607,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           </View>
 
           <View style={styles.actionRow}>
-            <Button label="Share" variant="secondary" onPress={onShare} style={styles.actionButton} />
+            <Button label={shareNote ?? 'Share'} variant="secondary" onPress={onShare} style={styles.actionButton} />
             {hasLocation && <Button label="Get directions" variant="secondary" onPress={onDirections} style={styles.actionButton} />}
           </View>
 

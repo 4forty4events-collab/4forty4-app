@@ -10,7 +10,9 @@ import { Button } from '../components/ui/Button';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 
 // PLACEHOLDER inbox — repoint once the real support address is live.
-const SUPPORT_EMAIL = 'support@4forty4.app';
+// Set EXPO_PUBLIC_SUPPORT_EMAIL to a mailbox that is actually read. Until then the
+// form is not offered: a mailto to an address that bounces would lose the message.
+const SUPPORT_EMAIL = (process.env.EXPO_PUBLIC_SUPPORT_EMAIL || '').trim() || null;
 
 const FAQS = [
   {
@@ -62,7 +64,7 @@ export default function SupportScreen({ navigation }) {
       return;
     }
     const version = Constants.expoConfig?.version ?? 'unknown';
-    const body = `${message.trim()}\n\n—\n4Forty4 v${version}`;
+    const body = `${message.trim()}\n\n—\nPurday v${version}`;
     const url = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject.trim() || 'Support request')}&body=${encodeURIComponent(body)}`;
     try {
       await Linking.openURL(url);
@@ -100,32 +102,41 @@ export default function SupportScreen({ navigation }) {
           </View>
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>CONTACT SUPPORT</AppText>
-          <View style={[styles.card, styles.formCard]}>
-            <AppText variant="body" color={colors.textLo} style={styles.formIntro}>
-              Still stuck? Send us the details and we will get back to you.
-            </AppText>
-            <TextInput
-              style={styles.input}
-              value={subject}
-              onChangeText={setSubject}
-              placeholder="Subject (optional)"
-              placeholderTextColor={colors.textMute}
-              returnKeyType="next"
-            />
-            <TextInput
-              style={[styles.input, styles.textarea]}
-              value={message}
-              onChangeText={setMessage}
-              placeholder="What do you need help with?"
-              placeholderTextColor={colors.textMute}
-              multiline
-              textAlignVertical="top"
-            />
-            <Button label="Contact Support" onPress={send} style={styles.sendBtn} />
-            <AppText variant="caption" color={colors.textMute} style={styles.emailNote}>
-              Or email us at {SUPPORT_EMAIL}
-            </AppText>
-          </View>
+          {SUPPORT_EMAIL ? (
+            <View style={[styles.card, styles.formCard]}>
+              <AppText variant="body" color={colors.textLo} style={styles.formIntro}>
+                Still stuck? Send us the details and we will get back to you.
+              </AppText>
+              <TextInput
+                style={styles.input}
+                value={subject}
+                onChangeText={setSubject}
+                placeholder="Subject (optional)"
+                placeholderTextColor={colors.textMute}
+                returnKeyType="next"
+              />
+              <TextInput
+                style={[styles.input, styles.textarea]}
+                value={message}
+                onChangeText={setMessage}
+                placeholder="What do you need help with?"
+                placeholderTextColor={colors.textMute}
+                multiline
+                textAlignVertical="top"
+              />
+              <Button label="Contact Support" onPress={send} style={styles.sendBtn} />
+              <AppText variant="caption" color={colors.textMute} style={styles.emailNote}>
+                Or email us at {SUPPORT_EMAIL}
+              </AppText>
+            </View>
+          ) : (
+            <View style={[styles.card, styles.formCard]}>
+              <AppText variant="body" color={colors.textLo} style={styles.formIntro}>
+                Email support isn't open yet. Use the answers above for now; you can also report
+                a problem with a place from that place's page.
+              </AppText>
+            </View>
+          )}
 
           <View style={{ height: space.xxl }} />
         </ScrollView>
