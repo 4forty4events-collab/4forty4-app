@@ -12,7 +12,10 @@
 // CSS filter so the map sits in Purday's night palette without a custom style server.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
-import L from 'leaflet';
+// Leaflet is only needed once a map is on screen, so it loads as its own chunk
+// instead of riding in the main bundle every visitor downloads.
+let L = null;
+const loadLeaflet = () => (L ? Promise.resolve(L) : import('leaflet').then((m) => { L = m.default ?? m; return L; }));
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
@@ -65,6 +68,7 @@ export function ExploreMap({
   const [selected, setSelected] = useState(null);
   const [selectedExp, setSelectedExp] = useState(null);
   const userMoved = useRef(false);
+  const [ready, setReady] = useState(false);
   const viewportCb = useRef(onViewportChange);
   viewportCb.current = onViewportChange;
 
@@ -75,8 +79,11 @@ export function ExploreMap({
   // Create the map once.
   useEffect(() => {
     ensureCss();
+    let cancelled = false;
+    let cleanup = () => {};
+    loadLeaflet().then(() => {
     const el = hostRef.current;
-    if (!el || mapRef.current) return undefined;
+    if (cancelled || !el || mapRef.current) return;
     const map = L.map(el, {
       zoomControl: true,
       attributionControl: true,
@@ -96,7 +103,10 @@ export function ExploreMap({
     const t = setTimeout(() => map.invalidateSize(), 60);
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => map.invalidateSize()) : null;
     ro?.observe(el);
-    return () => { clearTimeout(t); ro?.disconnect(); map.remove(); mapRef.current = null; };
+    cleanup = () => { clearTimeout(t); ro?.disconnect(); map.remove(); mapRef.current = null; };
+    setReady(true);
+    }).catch(() => { /* chunk failed to load (offline): the list stays usable */ });
+    return () => { cancelled = true; cleanup(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -107,7 +117,7 @@ export function ExploreMap({
     const deg = radiusM / 111000;
     userMoved.current = false;
     map.fitBounds([[center.lat - deg, center.lng - deg], [center.lat + deg, center.lng + deg]], { animate: !reduced });
-  }, [center?.lat, center?.lng, radiusM, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, center?.lat, center?.lng, radiusM, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Redraw the layers whenever the data changes.
   useEffect(() => {
@@ -144,7 +154,7 @@ export function ExploreMap({
       if (center) pts.push([center.lat, center.lng]);
       map.fitBounds(L.latLngBounds(pts).pad(0.15), { animate: !reduced, maxZoom: 16 });
     }
-  }, [pins, expPins, center?.lat, center?.lng, radiusM, focusId]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM, focusId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const recenter = () => {
     const map = mapRef.current;

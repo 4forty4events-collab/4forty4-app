@@ -1,6 +1,6 @@
-import { useEffect } from 'react'
+import React, { useEffect } from 'react'
 import { useState } from 'react'
-import { Easing, View, Platform } from 'react-native'
+import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
@@ -43,19 +43,11 @@ import TripsScreen from './screens/TripsScreen'
 import CalendarScreen from './screens/CalendarScreen'
 import TripWorkspaceScreen from './screens/TripWorkspaceScreen'
 import BlueprintPreviewScreen from './screens/BlueprintPreviewScreen'
-import AdminIngestScreen from './screens/AdminIngestScreen'
 import PhoneEntryScreen from './screens/PhoneEntryScreen'
 import VerifyOtpScreen from './screens/VerifyOtpScreen'
-import ParseListingTestScreen from './screens/ParseListingTestScreen'
-import ReviewListingScreen from './screens/ReviewListingScreen'
 import CreatePlanScreen from './screens/CreatePlanScreen'
 import PlanDetailScreen from './screens/PlanDetailScreen'
 import AddToPlanScreen from './screens/AddToPlanScreen'
-import ImportPlacesScreen from './screens/ImportPlacesScreen'
-import InboxScreen from './screens/InboxScreen'
-import SeedVenuesScreen from './screens/SeedVenuesScreen'
-import HarvestScreen from './screens/HarvestScreen'
-import ManageScreen from './screens/ManageScreen'
 import CollectionDetailScreen from './screens/CollectionDetailScreen'
 import PublicProfileScreen from './screens/PublicProfileScreen'
 import ActivityScreen from './screens/ActivityScreen'
@@ -69,12 +61,33 @@ import DmThreadScreen from './screens/DmThreadScreen'
 import ConversationsScreen from './screens/ConversationsScreen'
 import BlueprintsScreen from './screens/BlueprintsScreen'
 import DailyPulseScreen from './screens/DailyPulseScreen'
-import CreateDropScreen from './screens/CreateDropScreen'
 import MerchScreen from './screens/MerchScreen'
-import MerchManagerScreen from './screens/MerchManagerScreen'
-import MerchOrdersScreen from './screens/MerchOrdersScreen'
 import AboutScreen from './screens/AboutScreen'
 import SupportScreen from './screens/SupportScreen'
+
+// Admin-only tools are split into their own chunks on the web: visitors never
+// download code for screens only curators can open.
+const lazyScreen = (load) => {
+  const Lazy = React.lazy(load)
+  return function LazyScreen(props) {
+    return (
+      <React.Suspense fallback={<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase }}><ActivityIndicator color={colors.accent} /></View>}>
+        <Lazy {...props} />
+      </React.Suspense>
+    )
+  }
+}
+const AdminIngestScreen = lazyScreen(() => import('./screens/AdminIngestScreen'))
+const ParseListingTestScreen = lazyScreen(() => import('./screens/ParseListingTestScreen'))
+const ReviewListingScreen = lazyScreen(() => import('./screens/ReviewListingScreen'))
+const ImportPlacesScreen = lazyScreen(() => import('./screens/ImportPlacesScreen'))
+const InboxScreen = lazyScreen(() => import('./screens/InboxScreen'))
+const SeedVenuesScreen = lazyScreen(() => import('./screens/SeedVenuesScreen'))
+const HarvestScreen = lazyScreen(() => import('./screens/HarvestScreen'))
+const ManageScreen = lazyScreen(() => import('./screens/ManageScreen'))
+const CreateDropScreen = lazyScreen(() => import('./screens/CreateDropScreen'))
+const MerchManagerScreen = lazyScreen(() => import('./screens/MerchManagerScreen'))
+const MerchOrdersScreen = lazyScreen(() => import('./screens/MerchOrdersScreen'))
 
 const Stack = createStackNavigator()
 const Tab = createBottomTabNavigator()
