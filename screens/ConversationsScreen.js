@@ -82,7 +82,7 @@ export default function ConversationsScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={conversations}

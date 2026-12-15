@@ -55,7 +55,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
         ) : !userId ? (
           <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('common.signInToContinue')}</AppText>
         ) : isLoading ? (
-          <ActivityIndicator color={colors.accent} style={{ marginVertical: 24 }} />
+          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginVertical: 24 }} />
         ) : editable.length === 0 ? (
           <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noEditableTrips')}</AppText>
         ) : (
@@ -69,7 +69,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
                   <AppText variant="bodySemi" numberOfLines={1}>{tr.title}</AppText>
                   {tr.startDate ? <AppText variant="label" color={colors.textLo} style={styles.tripDates}>{tr.startDate}{tr.endDate && tr.endDate !== tr.startDate ? ` → ${tr.endDate}` : ''}</AppText> : null}
                 </View>
-                {busyId === tr.id ? <ActivityIndicator color={colors.accent} /> : <AppText style={styles.plus} color={colors.accent}>＋</AppText>}
+                {busyId === tr.id ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText style={styles.plus} color={colors.accent}>＋</AppText>}
               </TouchableOpacity>
             )}
           />

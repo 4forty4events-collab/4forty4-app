@@ -85,7 +85,7 @@ export default function PublicProfileScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : isBlocked ? (
         <View style={styles.center}>
           <AppText variant="heading" style={styles.blockedTitle}>{t('safety.blockedEmpty')}</AppText>

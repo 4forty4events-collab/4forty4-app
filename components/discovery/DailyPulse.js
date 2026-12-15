@@ -224,7 +224,7 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
       ListHeaderComponent={header}
       ListEmptyComponent={
         loading
-          ? <ActivityIndicator color={colors.accent} style={styles.loader} />
+          ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.loader} />
           : !spotlight
             ? <Text style={styles.empty}>No upcoming events yet. Check back soon.</Text>
             : null

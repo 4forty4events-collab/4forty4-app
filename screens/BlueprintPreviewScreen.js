@@ -42,7 +42,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={{ padding: space.base, paddingBottom: 100 }}>
           <AppText variant="title" style={styles.title}>{title ?? itin?.trip?.title}</AppText>

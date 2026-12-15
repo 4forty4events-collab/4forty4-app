@@ -262,7 +262,7 @@ export default function MerchManagerScreen({ navigation }) {
               ))}
               <TouchableOpacity style={styles.addTile} onPress={pickImages} disabled={uploading} activeOpacity={0.7}>
                 {uploading
-                  ? <ActivityIndicator color={colors.accent} />
+                  ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} />
                   : <><Icon name="plus" size={22} color={colors.accent} /><AppText variant="caption" color={colors.textLo}>Add</AppText></>}
               </TouchableOpacity>
             </ScrollView>

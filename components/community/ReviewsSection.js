@@ -54,7 +54,7 @@ export function ReviewsSection({ item, navigation }) {
       />
 
       {isLoading ? (
-        <ActivityIndicator style={{ marginVertical: space.base }} color={colors.accent} />
+        <ActivityIndicator accessibilityLabel="Loading" style={{ marginVertical: space.base }} color={colors.accent} />
       ) : reviews.length === 0 ? (
         <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('community.noReviews')}</AppText>
       ) : (

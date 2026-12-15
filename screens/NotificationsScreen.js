@@ -97,7 +97,7 @@ export default function NotificationsScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={filtered}
@@ -105,7 +105,7 @@ export default function NotificationsScreen({ navigation }) {
           renderItem={renderItem}
           contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.md }]}
           ListEmptyComponent={<View style={styles.center}><AppText variant="body" color={colors.textLo}>{t('notifications.empty')}</AppText></View>}
-          ListFooterComponent={isFetchingNextPage ? <ActivityIndicator style={{ paddingVertical: 18 }} color={colors.textLo} /> : null}
+          ListFooterComponent={isFetchingNextPage ? <ActivityIndicator accessibilityLabel="Loading" style={{ paddingVertical: 18 }} color={colors.textLo} /> : null}
           onEndReached={onEndReached}
           onEndReachedThreshold={0.5}
           refreshing={isRefetching}

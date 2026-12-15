@@ -70,7 +70,7 @@ export default function TagRequestsScreen({ navigation }) {
             accessibilityRole="button"
             accessibilityLabel="Accept this tag"
           >
-            {busy ? <ActivityIndicator size="small" color={colors.onAccent} />
+            {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
                   : <AppText variant="bodySemi" color={colors.onAccent}>Accept</AppText>}
           </TouchableOpacity>
           <TouchableOpacity
@@ -98,7 +98,7 @@ export default function TagRequestsScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : isError ? (
         // Distinct from empty: telling someone they have no requests when the query failed
         // could hide a request they need to answer.

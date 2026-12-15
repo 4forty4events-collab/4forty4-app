@@ -60,7 +60,7 @@ export function QAPanel({ item, navigation }) {
       </View>
 
       {isLoading ? (
-        <ActivityIndicator style={{ marginVertical: space.md }} color={colors.accent} />
+        <ActivityIndicator accessibilityLabel="Loading" style={{ marginVertical: space.md }} color={colors.accent} />
       ) : questions.length === 0 ? (
         <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('community.noQuestions')}</AppText>
       ) : (

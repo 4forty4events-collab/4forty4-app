@@ -91,7 +91,7 @@ export default function PlanDetailScreen({ route, navigation }) {
   if (loading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator size="large" color={colors.accent} />
+        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }

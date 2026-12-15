@@ -284,7 +284,7 @@ export default function TripsScreen({ navigation }) {
               <Button label="Sign in" onPress={() => navigation.navigate('SignIn')} full={false} />
             </View>
           ) : isLoading ? (
-            <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+            <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
           ) : cards.length === 0 ? (
             <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('coordination.noTrips')}</AppText></View>
           ) : (

@@ -509,7 +509,7 @@ export default function BrowseScreen({ navigation, route }) {
   );
 
   const empty = loading ? (
-    <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+    <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
   ) : isFriends && !session ? (
     <EmptyState
       glyph="🧭"
@@ -558,7 +558,7 @@ export default function BrowseScreen({ navigation, route }) {
         renderItem={renderItem}
         ListHeaderComponent={header}
         ListEmptyComponent={empty}
-        ListFooterComponent={(isFetchingNextPage || activity.isFetchingNextPage) ? <ActivityIndicator style={styles.footer} color={colors.textLo} /> : <View style={{ height: space.xl }} />}
+        ListFooterComponent={(isFetchingNextPage || activity.isFetchingNextPage) ? <ActivityIndicator accessibilityLabel="Loading" style={styles.footer} color={colors.textLo} /> : <View style={{ height: space.xl }} />}
         onEndReached={onEndReached}
         onEndReachedThreshold={0.6}
         viewabilityConfigCallbackPairs={dwellPairs}

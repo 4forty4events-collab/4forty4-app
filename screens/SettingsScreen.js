@@ -9,6 +9,7 @@ import { useLocale } from '../providers/LocaleProvider';
 import { supabase } from '../lib/supabase';
 import { deleteAccount } from '../lib/profile/profileRepository';
 import { useSettings, useUpdateSettings } from '../lib/profile/hooks';
+import { AuthGateway } from '../components/auth/AuthGateway';
 import { SUPPORTED_LANGUAGES } from '../lib/i18n/strings';
 import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius } from '../lib/theme';
@@ -80,8 +81,11 @@ export default function SettingsScreen({ navigation }) {
         <View style={{ width: 48 }} />
       </View>
 
-      {isLoading || !s ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+      {!userId ? (
+        // Settings belong to an account; a guest (e.g. arriving at /settings) signs in here.
+        <AuthGateway onGuest={() => navigation.navigate('Main')} />
+      ) : isLoading || !s ? (
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           {/* Preferences: language + country */}

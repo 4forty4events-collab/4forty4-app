@@ -85,7 +85,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
               </View>
             ))}
             <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
-              {uploading ? <ActivityIndicator color={colors.accent} /> : <AppText style={styles.addPhotoText} color={colors.textLo}>＋</AppText>}
+              {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText style={styles.addPhotoText} color={colors.textLo}>＋</AppText>}
             </TouchableOpacity>
           </View>
           <AppText variant="caption" color={colors.textMute} style={styles.hint}>{t('community.addPhotos')}</AppText>

@@ -129,7 +129,7 @@ const GalleryPhoto = React.memo(function GalleryPhoto({
         )}
         <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onReadMenu(uri)} disabled={disabled}>
           {isReading
-            ? <ActivityIndicator size="small" color={colors.textHi} />
+            ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.textHi} />
             : <Text style={styles.galleryActionText}>Read menu</Text>}
         </TouchableOpacity>
         <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onRemove(index)}>
@@ -620,7 +620,7 @@ export default function ReviewListingScreen({ route, navigation }) {
   if (creatingDraft) {
     return (
       <View style={styles.center}>
-        <ActivityIndicator />
+        <ActivityIndicator accessibilityLabel="Loading" />
       </View>
     );
   }
@@ -718,7 +718,7 @@ export default function ReviewListingScreen({ route, navigation }) {
         <>
           <TouchableOpacity style={styles.imagePicker} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
             {uploadingImage ? (
-              <ActivityIndicator />
+              <ActivityIndicator accessibilityLabel="Loading" />
             ) : (
               <Text style={styles.imagePickerText}>+ Add cover image</Text>
             )}
@@ -908,7 +908,7 @@ export default function ReviewListingScreen({ route, navigation }) {
                 disabled={readingMenu}
               >
                 {readingMenu && readingUri === 'auto'
-                  ? <ActivityIndicator color="#fff" />
+                  ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" />
                   : <Text style={styles.ocrButtonText}>
                       {readingMenu ? 'Reading menu…' : 'Read menu from photo (auto-find)'}
                     </Text>}
@@ -1005,12 +1005,12 @@ export default function ReviewListingScreen({ route, navigation }) {
       />
 
       <TouchableOpacity style={styles.publishButton} onPress={() => submit()} disabled={saving || uploadingImage}>
-        {saving ? <ActivityIndicator color="#fff" /> : <Text style={styles.publishButtonText}>{isEdit ? 'Save changes' : 'Publish'}</Text>}
+        {saving ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" /> : <Text style={styles.publishButtonText}>{isEdit ? 'Save changes' : 'Publish'}</Text>}
       </TouchableOpacity>
 
       {isEdit && targetType === 'venue' && (
         <TouchableOpacity style={styles.skipReviewButton} onPress={markReviewedAndSkip} disabled={saving || marking || uploadingImage}>
-          {marking ? <ActivityIndicator color={colors.textHi} /> : <Text style={styles.skipReviewText}>Mark reviewed / Skip</Text>}
+          {marking ? <ActivityIndicator accessibilityLabel="Loading" color={colors.textHi} /> : <Text style={styles.skipReviewText}>Mark reviewed / Skip</Text>}
         </TouchableOpacity>
       )}
 

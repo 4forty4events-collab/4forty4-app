@@ -86,7 +86,7 @@ export default function MessageRequestsScreen({ navigation }) {
             accessibilityRole="button"
             accessibilityLabel="Accept and open the conversation"
           >
-            {busy ? <ActivityIndicator size="small" color={colors.onAccent} />
+            {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
                   : <AppText variant="bodySemi" color={colors.onAccent}>Accept</AppText>}
           </TouchableOpacity>
           <TouchableOpacity
@@ -114,7 +114,7 @@ export default function MessageRequestsScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : isError ? (
         <View style={styles.center}>
           <AppText variant="bodySemi" color={colors.danger}>Couldn’t load your requests.</AppText>

@@ -262,7 +262,7 @@ export default function ManageScreen({ navigation }) {
       </View>
 
       {loading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : error ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error}</AppText>

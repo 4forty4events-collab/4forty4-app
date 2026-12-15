@@ -36,7 +36,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
         </View>
 
         {isLoading ? (
-          <ActivityIndicator color={colors.accent} style={{ marginTop: 30 }} />
+          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginTop: 30 }} />
         ) : (
           <FlatList
             data={results}

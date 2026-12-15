@@ -47,7 +47,7 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
             keyboardShouldPersistTaps="handled"
             ListEmptyComponent={
               isLoading
-                ? <View style={styles.empty}><ActivityIndicator color={colors.accent} /></View>
+                ? <View style={styles.empty}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
                 : <View style={styles.empty}><AppText variant="body" color={colors.textLo}>No comments yet — be the first.</AppText></View>
             }
             renderItem={({ item: c }) => (
@@ -77,7 +77,7 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
               multiline
             />
             <Pressable style={[styles.send, (!text.trim() || add.isPending) && styles.sendOff]} onPress={submit} disabled={!text.trim() || add.isPending}>
-              {add.isPending ? <ActivityIndicator size="small" color={colors.onAccent} /> : <Icon name="send" size={18} color={colors.onAccent} />}
+              {add.isPending ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} /> : <Icon name="send" size={18} color={colors.onAccent} />}
             </Pressable>
           </View>
         </View>

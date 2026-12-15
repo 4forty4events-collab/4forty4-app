@@ -125,7 +125,7 @@ export default function CollectionDetailScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : items.length === 0 ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>Nothing here yet. Add places from any listing’s “Save to collection”.</AppText>

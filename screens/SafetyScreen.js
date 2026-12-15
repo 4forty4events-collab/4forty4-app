@@ -27,7 +27,7 @@ export default function SafetyScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('safety.directory')} · {market}</AppText>

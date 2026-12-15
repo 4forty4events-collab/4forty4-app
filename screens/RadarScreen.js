@@ -121,7 +121,7 @@ export default function RadarScreen({ navigation }) {
         accessibilityRole="button"
         accessibilityLabel="Scan again"
       >
-        {busy ? <ActivityIndicator size="small" color={colors.onAccent} /> : <Icon name="search" size={16} color={colors.onAccent} />}
+        {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} /> : <Icon name="search" size={16} color={colors.onAccent} />}
         <AppText variant="label" color={colors.onAccent}>{busy ? 'Scanning' : 'Scan again'}</AppText>
       </Pressable>
     </View>

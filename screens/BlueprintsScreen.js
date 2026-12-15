@@ -108,7 +108,7 @@ export default function BlueprintsScreen({ navigation }) {
             <StarRow value={myStars} onRate={(n) => onRate(bp.id, n)} />
             <TouchableOpacity style={styles.cloneBtn} onPress={() => onClone(bp)} disabled={cloningId === bp.id} activeOpacity={0.85}>
               {cloningId === bp.id
-                ? <ActivityIndicator size="small" color={colors.onAccent} />
+                ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
                 : <><Icon name="plus" size={15} color={colors.onAccent} /><AppText variant="label" color={colors.onAccent}>Clone</AppText></>}
             </TouchableOpacity>
           </View>
@@ -129,7 +129,7 @@ export default function BlueprintsScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={blueprints}

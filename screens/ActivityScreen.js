@@ -86,7 +86,7 @@ export default function ActivityScreen({ navigation }) {
         onRefresh={refetch}
         ListEmptyComponent={
           isLoading ? (
-            <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+            <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
           ) : isError ? (
             <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>Couldn’t load activity.</AppText></View>
           ) : (
@@ -95,7 +95,7 @@ export default function ActivityScreen({ navigation }) {
             </View>
           )
         }
-        ListFooterComponent={isFetchingNextPage ? <ActivityIndicator style={{ paddingVertical: space.lg }} color={colors.textLo} /> : null}
+        ListFooterComponent={isFetchingNextPage ? <ActivityIndicator accessibilityLabel="Loading" style={{ paddingVertical: space.lg }} color={colors.textLo} /> : null}
         renderItem={({ item: a }) => {
           const p = phrase(a);
           return (

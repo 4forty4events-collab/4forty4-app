@@ -177,7 +177,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
             ))}
             {photoUrls.length < MAX_PHOTOS && (
               <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
-                {uploading ? <ActivityIndicator color={colors.accent} /> : <Icon name="plus" size={26} color={colors.textLo} />}
+                {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <Icon name="plus" size={26} color={colors.textLo} />}
               </TouchableOpacity>
             )}
           </View>

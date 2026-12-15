@@ -21,7 +21,7 @@ const load = (rel) => require(path.join(ROOT, rel));
 
 const { orderStops, currentStop, nextStop, outingProgress, plannedRouteMeters, distanceToStop } =
   load('lib/live/progress.js');
-const { parseDayRange, hoursStatus, todayHoursText } = load('lib/live/venueHours.js');
+const { parseDayRange, hoursStatus, todayHoursText, marketNow, weekRows } = load('lib/live/venueHours.js');
 const { companionMessage, outingSummaryLine } = load('lib/live/companion.js');
 const { filterHidden, filterHiddenStories, filterHiddenConversations, filterHiddenActivity } =
   load('lib/safety/visibility.js');
@@ -239,6 +239,27 @@ t('filterHiddenActivity drops on actor OR subject', () => {
   ];
   assert.equal(filterHiddenActivity(rows, hidden).length, 1);
 });
+
+
+// opening hours on the place page: venue-city clock + week from today
+t('marketNow reads Algiers wall-clock time (UTC+1, no DST)', () => {
+  const d = marketNow('DZ', new Date('2026-12-15T22:30:00Z'));
+  assert.equal(d.getHours(), 23); assert.equal(d.getMinutes(), 30);
+});
+t('marketNow crosses midnight into the next Algiers day', () => {
+  const d = marketNow('DZ', new Date('2026-12-15T23:30:00Z')); // Tue 23:30Z = Wed 00:30 Algiers
+  assert.equal(d.getDay(), 3); assert.equal(d.getHours(), 0);
+});
+t('marketNow: unknown market keeps the device clock', () => {
+  const n = new Date('2026-12-15T10:00:00Z');
+  assert.equal(marketNow('XX', n), n);
+});
+t('weekRows starts today and skips missing days', () => {
+  const rows = weekRows({ Monday: 'Closed', Tuesday: '9 AM–5 PM', Thursday: '9 AM–5 PM' }, new Date(2026, 11, 15)); // a Tuesday
+  assert.deepEqual(rows.map((r) => r.day), ['Tuesday', 'Thursday', 'Monday']);
+  assert.equal(rows[0].today, true); assert.equal(rows[1].today, false);
+});
+t('weekRows: no hours -> nothing to show', () => { assert.deepEqual(weekRows(null), []); });
 
 // ------------------------------------------------------------------ report
 const w = Math.max(...results.map((r) => r[1].length));

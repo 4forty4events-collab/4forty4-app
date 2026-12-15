@@ -41,7 +41,7 @@ export default function OrganizerHubScreen({ navigation }) {
     return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}><AppText variant="body" color={colors.textLo}>{t('common.signInToContinue')}</AppText></SafeAreaView>;
   }
   if (isLoading) {
-    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>{TopBar}<ActivityIndicator size="large" color={colors.accent} /></SafeAreaView>;
+    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>{TopBar}<ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></SafeAreaView>;
   }
 
   // Onboarding — no organizer yet.

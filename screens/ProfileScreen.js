@@ -126,7 +126,7 @@ export default function ProfileScreen({ navigation }) {
   if (isLoading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator size="large" color={colors.accent} />
+        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }
@@ -142,7 +142,7 @@ export default function ProfileScreen({ navigation }) {
               ? <Image source={{ uri: profile.avatarUrl }} style={styles.avatar} />
               : <View style={[styles.avatar, styles.avatarFallback]}><AppText color={colors.onAccent} style={styles.avatarInitial}>{initial}</AppText></View>}
             {avatarUploading
-              ? <View style={styles.avatarOverlay}><ActivityIndicator color="#fff" /></View>
+              ? <View style={styles.avatarOverlay}><ActivityIndicator accessibilityLabel="Loading" color="#fff" /></View>
               : <View style={styles.avatarBadge}><Icon name="edit" size={12} color={colors.onAccent} /></View>}
           </TouchableOpacity>
           <View style={styles.identity}>

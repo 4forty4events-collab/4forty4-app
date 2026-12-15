@@ -42,7 +42,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
         {!userId ? (
           <AppText variant="body" color={colors.textLo} style={styles.empty}>Sign in to build collections.</AppText>
         ) : isLoading ? (
-          <ActivityIndicator color={colors.accent} style={{ marginVertical: 24 }} />
+          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginVertical: 24 }} />
         ) : (
           <FlatList
             data={collections}

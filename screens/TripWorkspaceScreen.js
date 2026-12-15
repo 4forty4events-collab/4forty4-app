@@ -719,7 +719,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           {isAdmin ? (
             <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
               {adminDelete.isPending
-                ? <ActivityIndicator color={colors.danger} />
+                ? <ActivityIndicator accessibilityLabel="Loading" color={colors.danger} />
                 : <AppText variant="label" color={colors.danger}>🗑  {t('coordination.deletePlan')}</AppText>}
             </TouchableOpacity>
           ) : null}
@@ -795,7 +795,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               disabled={!draft.trim()}
               accessibilityLabel={t('coordination.askAi')}
             >
-              {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
+              {send.isPending ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
             <TouchableOpacity accessibilityRole="button"
               style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}

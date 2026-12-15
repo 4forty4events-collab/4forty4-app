@@ -23,7 +23,7 @@ export function AuthGateway({ onGuest }) {
       <View style={styles.actions}>
         <TouchableOpacity style={styles.googleBtn} onPress={signIn} disabled={loading} activeOpacity={0.85}>
           {loading ? (
-            <ActivityIndicator color={colors.textHi} />
+            <ActivityIndicator accessibilityLabel="Loading" color={colors.textHi} />
           ) : (
             <>
               <AppText style={styles.googleG} color="#6AA9FF">G</AppText>

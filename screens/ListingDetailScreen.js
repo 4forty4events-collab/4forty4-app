@@ -35,6 +35,7 @@ import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
+import { OpeningHours } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
@@ -188,14 +189,14 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
       {/* Overlay sits inside the screen's top safe area (handled at root), so it
           renders below the status bar, not under it. */}
       <View style={styles.overlayRow} pointerEvents="box-none">
-        <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8}>
+        <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8} accessibilityRole="button" accessibilityLabel="Back">
           <Icon name="chevronLeft" size={22} color={colors.textHi} />
         </Pressable>
 
         <View style={styles.overlayRight}>
           {/* Save: shown to everyone — a guest tap routes through sign-in. Edit
               sits alongside it for admins. */}
-          <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8}>
+          <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8} accessibilityRole="button" accessibilityLabel={saved ? 'Saved. Remove from saved' : 'Save'} aria-pressed={!!saved}>
             <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.accent : colors.textHi} />
           </Pressable>
           {canEdit && (
@@ -310,7 +311,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   if (loading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator size="large" color={colors.accent} />
+        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }
@@ -679,7 +680,12 @@ export default function ListingDetailScreen({ route, navigation }) {
               <View style={styles.rating}>
                 <Icon name="star" size={15} fill color={colors.star} strokeWidth={1.4} />
                 <AppText variant="num" color={colors.textHi}>{Number(item.rating).toFixed(1)}</AppText>
-                {item.reviewCount ? <AppText variant="caption" color={colors.textLo}>{`  (${item.reviewCount})`}</AppText> : null}
+                {item.reviewCount || item.source?.startsWith('google') ? (
+                  // Say whose rating this is: it sits above Purday's own (often empty) reviews.
+                  <AppText variant="caption" color={colors.textLo}>
+                    {`  ${item.reviewCount ? `${item.reviewCount} ` : ''}${item.source?.startsWith('google') ? 'Google ' : ''}${item.reviewCount === 1 ? 'rating' : 'ratings'}`}
+                  </AppText>
+                ) : null}
               </View>
             )}
             {isEvent && price && <AppText variant="num" color={colors.accent} style={styles.priceNum}>{price}</AppText>}
@@ -761,6 +767,8 @@ export default function ListingDetailScreen({ route, navigation }) {
               <AppText variant="body" color={colors.textLo}>{item.address}</AppText>
             </View>
           ) : null}
+
+          {!isEvent ? <OpeningHours hours={item.hours} market={item.market} /> : null}
 
           {!isDesktop ? actionsEl : null}
 

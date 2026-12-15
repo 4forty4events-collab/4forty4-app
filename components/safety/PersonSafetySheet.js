@@ -37,7 +37,7 @@ function Row({ icon, label, hint, tone = 'default', active, onPress, busy }) {
         <AppText variant="bodySemi" color={active ? colors.accent : tint}>{label}</AppText>
         <AppText variant="label" color={colors.textLo} style={styles.hint}>{hint}</AppText>
       </View>
-      {busy ? <ActivityIndicator size="small" color={colors.textLo} />
+      {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.textLo} />
             : active ? <Icon name="check" size={16} color={colors.accent} /> : null}
     </TouchableOpacity>
   );
@@ -108,7 +108,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
   return (
     <Sheet visible={visible} onClose={close} title={title}>
       {isLoading && mode === 'menu' ? (
-        <View style={styles.center}><ActivityIndicator color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
       ) : mode === 'report' ? (
         <View>
           <AppText variant="label" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>

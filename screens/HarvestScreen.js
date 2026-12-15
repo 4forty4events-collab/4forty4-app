@@ -371,7 +371,7 @@ export default function HarvestScreen({ navigation }) {
               {!ticking && (
                 <TouchableOpacity style={[styles.smallBtn, styles.resetBtn]} onPress={reset} disabled={busy}><AppText variant="label" color={colors.textHi}>{isTerminal ? 'New run' : 'Close'}</AppText></TouchableOpacity>
               )}
-              {busy && <ActivityIndicator color={colors.accent} style={{ marginLeft: 8 }} />}
+              {busy && <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginLeft: 8 }} />}
             </View>
           </View>
         )}

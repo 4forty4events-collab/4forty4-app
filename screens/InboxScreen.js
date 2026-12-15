@@ -156,7 +156,7 @@ export default function InboxScreen({ navigation }) {
         </View>
 
         {loading ? (
-          <ActivityIndicator style={{ marginTop: 24 }} color={colors.accent} />
+          <ActivityIndicator accessibilityLabel="Loading" style={{ marginTop: 24 }} color={colors.accent} />
         ) : drafts.length === 0 ? (
           <AppText variant="body" color={colors.textLo} style={styles.emptyText}>Nothing to review. Pull some posts above.</AppText>
         ) : (
@@ -177,7 +177,7 @@ export default function InboxScreen({ navigation }) {
                 <AppText variant="label" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
                 <View style={styles.draftActions}>
                   {busyId === d.id ? (
-                    <ActivityIndicator color={colors.accent} />
+                    <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} />
                   ) : (
                     <>
                       <TouchableOpacity style={styles.approveBtn} onPress={() => approve(d)}>

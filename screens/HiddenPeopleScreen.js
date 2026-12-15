@@ -62,7 +62,7 @@ export default function HiddenPeopleScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : isError ? (
         // Distinct from the empty state on purpose. Rendering "you haven't hidden anyone"
         // when the query actually FAILED would tell someone their blocks are gone, which

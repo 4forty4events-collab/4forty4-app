@@ -278,7 +278,7 @@ export function StopSheet({
         {!search.data?.hasLocation && search.data ? (
           <AppText variant="caption" color={colors.textMute} style={styles.lead}>This stop has no map location, so results aren’t sorted by distance.</AppText>
         ) : null}
-        {search.isLoading ? <ActivityIndicator color={colors.accent} style={styles.empty} />
+        {search.isLoading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.empty} />
           : search.isError ? <AppText variant="body" color={colors.danger} style={styles.empty}>Couldn’t search right now. Check your connection.</AppText>
           : search.data?.needsPrice ? <AppText variant="body" color={colors.textMute} style={styles.empty}>This stop has no price on record, so “cheaper” can’t be worked out. Add your estimate under Time & cost.</AppText>
           : results.length === 0 ? <AppText variant="body" color={colors.textMute} style={styles.empty}>No matching places in Purday near this stop.</AppText>

@@ -14,7 +14,7 @@ export function FollowButton({ isFollowing, loading, onPress, style }) {
       aria-pressed={!!isFollowing}
     >
       {loading ? (
-        <ActivityIndicator size="small" color={isFollowing ? colors.textHi : colors.onAccent} />
+        <ActivityIndicator accessibilityLabel="Loading" size="small" color={isFollowing ? colors.textHi : colors.onAccent} />
       ) : (
         <AppText variant="label" color={isFollowing ? colors.textHi : colors.onAccent}>
           {isFollowing ? 'Following' : 'Follow'}

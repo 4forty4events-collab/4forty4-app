@@ -201,7 +201,7 @@ export function DropHero({ state, onPressDetail, flush }) {
                 <Pressable onPress={claim} disabled={claiming} style={({ pressed }) => [styles.claimBtn, pressed && styles.pressed]}>
                   <LinearGradient colors={[colors.accent2, colors.accent]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.claimGrad}>
                     {claiming
-                      ? <ActivityIndicator color={colors.onAccent} />
+                      ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} />
                       : <Text style={styles.claimText}>CLAIM EXCLUSIVE ACCESS</Text>}
                   </LinearGradient>
                 </Pressable>

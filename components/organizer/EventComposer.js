@@ -107,7 +107,7 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
           <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={500} placeholderTextColor={colors.textMute} />
 
           <TouchableOpacity style={styles.coverBtn} onPress={addCover} disabled={uploading}>
-            {uploading ? <ActivityIndicator color={colors.accent} /> : coverUrl ? <Image source={{ uri: coverUrl }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
+            {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : coverUrl ? <Image source={{ uri: coverUrl }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
           </TouchableOpacity>
           <View style={{ height: space.lg }} />
         </ScrollView>

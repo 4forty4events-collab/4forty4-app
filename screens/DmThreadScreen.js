@@ -154,7 +154,7 @@ export default function DmThreadScreen({ navigation, route }) {
         ) : null}
 
         {isLoading ? (
-          <View style={styles.center}><ActivityIndicator color={colors.accent} /></View>
+          <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
         ) : messages.length === 0 ? (
           <View style={styles.center}>
             <AppText variant="body" color={colors.textLo} style={styles.emptyText}>No messages yet.</AppText>
@@ -231,7 +231,7 @@ export default function DmThreadScreen({ navigation, route }) {
             accessibilityLabel="Send message"
           >
             {(send.isPending || sendRequest.isPending)
-              ? <ActivityIndicator color={colors.onAccent} size="small" />
+              ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} size="small" />
               : <Icon name="send" size={18} color={colors.onAccent} />}
           </Pressable>
         </View>

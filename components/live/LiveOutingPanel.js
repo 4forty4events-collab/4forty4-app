@@ -138,7 +138,7 @@ export function LiveOutingPanel({
             {canEdit && !arrived ? (
               <TouchableOpacity style={[styles.action, styles.actionPrimary]} onPress={() => onCheckIn?.(stop)} disabled={busy}
                 accessibilityRole="button" accessibilityLabel={`Check in at ${stop.title ?? 'this stop'}`}>
-                {busy ? <ActivityIndicator size="small" color={colors.onAccent} />
+                {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
                       : <AppText variant="bodySemi" color={colors.onAccent}>Check in</AppText>}
               </TouchableOpacity>
             ) : canEdit ? (

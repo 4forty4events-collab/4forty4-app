@@ -75,7 +75,7 @@ export default function ComposeStoryScreen({ navigation }) {
             <>
               <Image source={{ uri }} style={StyleSheet.absoluteFill} blurRadius={24} resizeMode="cover" />
               <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="contain" />
-              {uploading ? <View style={styles.stageOverlay}><ActivityIndicator color="#fff" /></View> : null}
+              {uploading ? <View style={styles.stageOverlay}><ActivityIndicator accessibilityLabel="Loading" color="#fff" /></View> : null}
               {caption ? (
                 <View style={styles.captionPreview} pointerEvents="none">
                   <AppText variant="body" color="#fff" style={styles.captionPreviewText}>{caption}</AppText>
@@ -84,7 +84,7 @@ export default function ComposeStoryScreen({ navigation }) {
             </>
           ) : (
             <Pressable style={styles.pickArea} onPress={pick} disabled={uploading}>
-              {uploading ? <ActivityIndicator color={colors.accent} /> : (
+              {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : (
                 <>
                   <Icon name="image" size={40} color={colors.textLo} />
                   <AppText variant="body" color={colors.textLo} style={styles.pickHint}>Tap to pick a photo</AppText>

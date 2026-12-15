@@ -122,7 +122,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                   returnKeyType="done"
                 />
                 <Pressable onPress={fetchFromUrl} disabled={busy} style={({ pressed }) => [styles.confirm, busy && styles.confirmOff, pressed && !busy && styles.confirmPressed]}>
-                  {busy ? <ActivityIndicator color={colors.onAccent} /> : (
+                  {busy ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} /> : (
                     <>
                       <Icon name="check" size={18} color={colors.onAccent} />
                       <AppText variant="label" color={colors.onAccent}>Fetch & add to gallery</AppText>
@@ -139,7 +139,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             ) : null}
 
             {busy && mode === 'choose' ? (
-              <View style={styles.busyRow}><ActivityIndicator color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
+              <View style={styles.busyRow}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
             ) : null}
 
             <View style={{ height: space.sm }} />

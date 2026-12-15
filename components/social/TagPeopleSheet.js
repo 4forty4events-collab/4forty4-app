@@ -50,7 +50,7 @@ export function TagPeopleSheet({ visible, onClose, postId }) {
           ) : null}
         </View>
 
-        {busy ? <ActivityIndicator size="small" color={colors.textLo} />
+        {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.textLo} />
           : st ? (
             st.action ? (
               <TouchableOpacity
@@ -87,7 +87,7 @@ export function TagPeopleSheet({ visible, onClose, postId }) {
       </AppText>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
       ) : isError ? (
         <AppText variant="body" color={colors.danger} style={styles.center}>
           Couldn’t load the people on this outing.

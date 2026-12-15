@@ -104,7 +104,7 @@ export default function OutingResultScreen({ route, navigation }) {
 
       {loading ? (
         <View style={styles.center}>
-          <ActivityIndicator size="large" color={colors.accent} />
+          <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
           <AppText variant="body" color={colors.textLo}>Designing your outing…</AppText>
         </View>
       ) : error ? (

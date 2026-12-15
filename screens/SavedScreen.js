@@ -136,7 +136,7 @@ export default function SavedScreen({ navigation }) {
 
       {tab === 'collections' ? (
         colLoading ? (
-          <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+          <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
         ) : (
           <FlatList
             key="collections"
@@ -159,7 +159,7 @@ export default function SavedScreen({ navigation }) {
           />
         )
       ) : loading ? (
-        <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
       ) : error ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error}</AppText>

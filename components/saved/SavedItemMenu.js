@@ -45,7 +45,7 @@ export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged,
       <View style={styles.sheet}>
         <View style={styles.handle} />
         <AppText variant="bodySemi" numberOfLines={1} style={styles.title}>{item.title}</AppText>
-        {busy && <ActivityIndicator color={colors.accent} style={styles.busy} />}
+        {busy && <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.busy} />}
 
         <Row icon="bookmark" label={pinned ? 'Unpin' : 'Pin to top'} onPress={() => run(() => setSavePinned(userId, item.kind, item.id, !pinned))} />
         <Row icon="heart" label={otherLabel} onPress={() => run(() => setSaveList(userId, item.kind, item.id, otherList))} />

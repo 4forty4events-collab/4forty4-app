@@ -50,7 +50,7 @@ export default function MerchOrdersScreen({ navigation }) {
 
       <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.list}>
         {loading ? (
-          <ActivityIndicator color={colors.accent} style={{ marginTop: space.xxl }} />
+          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginTop: space.xxl }} />
         ) : error ? (
           <AppText variant="body" color={colors.danger} style={styles.empty}>{error}</AppText>
         ) : orders.length === 0 ? (

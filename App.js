@@ -72,7 +72,7 @@ const lazyScreen = (load) => {
   const Lazy = React.lazy(load)
   return function LazyScreen(props) {
     return (
-      <React.Suspense fallback={<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase }}><ActivityIndicator color={colors.accent} /></View>}>
+      <React.Suspense fallback={<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase }}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>}>
         <Lazy {...props} />
       </React.Suspense>
     )
@@ -298,6 +298,13 @@ function RootNavigator() {
       ref={navigationRef}
       linking={linking}
       documentTitle={documentTitle}
+      // A page opened straight from a link/refresh has no history, so its Back button
+      // would do nothing (and phone stack screens have no tab bar): go to Discover.
+      onUnhandledAction={(action) => {
+        if (action?.type === 'GO_BACK' || action?.type === 'POP') {
+          navigationRef.reset({ index: 0, routes: [{ name: 'Main' }] })
+        }
+      }}
       onReady={() => setCurrent(leafRoute(navigationRef.getRootState()))}
       onStateChange={(st) => setCurrent(leafRoute(st))}
     >

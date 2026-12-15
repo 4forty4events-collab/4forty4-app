@@ -25,7 +25,7 @@ export function Button({
       ]}
     >
       {loading ? (
-        <ActivityIndicator color={v.fg} />
+        <ActivityIndicator accessibilityLabel="Loading" color={v.fg} />
       ) : (
         <View style={styles.row}>
           {icon ? <AppText variant="bodySemi" color={textColor ?? v.fg} style={styles.icon}>{icon}</AppText> : null}

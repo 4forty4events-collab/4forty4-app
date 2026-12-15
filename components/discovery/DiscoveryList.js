@@ -79,11 +79,11 @@ export function DiscoveryList({
   );
 
   const footer = isFetchingNextPage ? (
-    <ActivityIndicator style={styles.footer} color={colors.textLo} />
+    <ActivityIndicator accessibilityLabel="Loading" style={styles.footer} color={colors.textLo} />
   ) : null;
 
   const empty = isLoading ? (
-    <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
+    <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
   ) : isError ? (
     <View style={styles.center}>
       <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error?.message ?? 'Could not load experiences.'}</AppText>
