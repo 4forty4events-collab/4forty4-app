@@ -846,7 +846,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <AppText variant="bodySemi">{t('coordination.publicBlueprint')}</AppText>
             <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{isPublic ? 'Public · anyone can clone this' : t('coordination.publicHint')}</AppText>
           </View>
-          <Switch value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
+          <Switch accessibilityLabel={t('coordination.publicBlueprint')} value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
         </View>
       ) : isPublic ? (
         <View style={styles.blueprintCard}>

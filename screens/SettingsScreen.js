@@ -25,7 +25,7 @@ function SettingRow({ label, description, value, onValueChange }) {
         <AppText variant="bodySemi">{label}</AppText>
         {description ? <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{description}</AppText> : null}
       </View>
-      <Switch value={!!value} onValueChange={onValueChange} trackColor={{ true: colors.accent, false: colors.bgElevated2 }} thumbColor="#fff" />
+      <Switch accessibilityLabel={label} value={!!value} onValueChange={onValueChange} trackColor={{ true: colors.accent, false: colors.bgElevated2 }} thumbColor="#fff" />
     </View>
   );
 }

@@ -172,7 +172,7 @@ const navTheme = {
 // host serves apple-app-site-association / assetlinks.json (universal links). Shared
 // collections resolve by slug; a profile link opens the public profile.
 const linking = {
-  prefixes: ['fourty4://', 'https://4forty4.app'],
+  prefixes: ['fourty4://', 'https://purday.app'],
   // Clean web addresses, so a refresh, a bookmark, the installed PWA and the sign-in
   // return all land on the same page. Screens not listed keep working; they just
   // don't get an address of their own.

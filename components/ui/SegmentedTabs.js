@@ -6,7 +6,7 @@ import { AppText, colors, radius, space } from '../../lib/theme';
 // elevated fill + accent underline; inactive stays quiet. LTR-stable (no RTL flip).
 export function SegmentedTabs({ tabs, value, onChange, style }) {
   return (
-    <View style={[styles.wrap, style]}>
+    <View style={[styles.wrap, style]} role="tablist">
       {tabs.map((t) => {
         const on = t.id === value;
         return (

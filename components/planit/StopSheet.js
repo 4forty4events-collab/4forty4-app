@@ -318,7 +318,7 @@ export function StopSheet({
         </View>
         <View style={styles.keepRow}>
           <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>Keep {stop.title ?? 'the current place'} as a backup</AppText>
-          <Switch value={keepOriginal} onValueChange={setKeepOriginal} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
+          <Switch accessibilityLabel={`Keep ${stop.title ?? 'the current place'} as a backup`} value={keepOriginal} onValueChange={setKeepOriginal} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
         </View>
         <Button label={doSwitch.isPending || addAlt.isPending ? 'Switching…' : `Switch to ${target?.title ?? 'this'}`} onPress={confirmSwitch} loading={busy} />
         <Button label="Keep current plan" variant="ghost" textColor={colors.textLo} onPress={() => { setPending(null); setPage('main'); }} style={{ marginTop: space.sm }} />

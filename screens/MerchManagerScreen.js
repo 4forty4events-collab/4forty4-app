@@ -286,21 +286,21 @@ export default function MerchManagerScreen({ navigation }) {
               <AppText variant="bodySemi">Featured drop</AppText>
               <AppText variant="label" color={colors.textLo}>Taller card + strong glow. Use on one item.</AppText>
             </View>
-            <Switch value={form.featured} onValueChange={set('featured')} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
+            <Switch accessibilityLabel="Featured drop" value={form.featured} onValueChange={set('featured')} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
           </View>
           <View style={styles.toggleRow}>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Active</AppText>
               <AppText variant="label" color={colors.textLo}>Off = hidden from the store, not deleted.</AppText>
             </View>
-            <Switch value={form.active} onValueChange={set('active')} trackColor={{ true: colors.success, false: colors.line }} thumbColor="#fff" />
+            <Switch accessibilityLabel="Active" value={form.active} onValueChange={set('active')} trackColor={{ true: colors.success, false: colors.line }} thumbColor="#fff" />
           </View>
           <View style={styles.toggleRow}>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Feature on Discover</AppText>
               <AppText variant="label" color={colors.textLo}>Show this as an ad card on the Discover page — everyone sees it.</AppText>
             </View>
-            <Switch value={form.promoted} onValueChange={set('promoted')} trackColor={{ true: colors.accent2, false: colors.line }} thumbColor="#fff" />
+            <Switch accessibilityLabel="Feature on Discover" value={form.promoted} onValueChange={set('promoted')} trackColor={{ true: colors.accent2, false: colors.line }} thumbColor="#fff" />
           </View>
 
           <Field label="SORT ORDER (lower shows first)" value={form.sortOrder} onChangeText={set('sortOrder')} placeholder="0" kind="num" />

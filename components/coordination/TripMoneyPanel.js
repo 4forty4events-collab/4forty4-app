@@ -53,7 +53,8 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
     <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
       <View style={styles.summary}>
         <AppText variant="caption" color={colors.textMute}>SPENT TOGETHER</AppText>
-        <AppText variant="title" color={colors.textHi}>{money(total, currency)}</AppText>
+        {/* While loading the total is unknown: show a dash, never a made-up 0. */}
+        <AppText variant="title" color={colors.textHi}>{isLoading ? '—' : money(total, currency)}</AppText>
         {me ? (
           <AppText variant="bodyMed" color={me.netMinor > 0 ? colors.success : me.netMinor < 0 ? colors.accent : colors.textLo}>
             {me.netMinor > 0 ? `You're owed ${money(me.netMinor, currency)}`
@@ -77,7 +78,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
           {transfers.map((t) => (
             <View key={`${t.from}>${t.to}`} style={styles.transfer}>
               <AppText variant="bodySemi" color={colors.textHi} style={{ flex: 1 }}>
-                {nameOf(t.from)} <AppText variant="body" color={colors.textLo}>pays</AppText> {nameOf(t.to)}
+                {nameOf(t.from)} <AppText variant="body" color={colors.textLo}>{t.from === userId ? 'pay' : 'pays'}</AppText> {nameOf(t.to)}
               </AppText>
               <AppText variant="num" color={colors.textHi}>{money(t.amountMinor, currency)}</AppText>
             </View>
