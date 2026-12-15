@@ -15,6 +15,7 @@ import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
+import { imageVariant } from '../lib/images/variants';
 
 // Cover fallback (no stop photo yet) + the AI planner card use the brand gradient.
 const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
@@ -100,7 +101,7 @@ function OutingCard({ card, onPress }) {
   return (
     <TouchableOpacity style={[styles.card, card.cancelled && styles.cardCancelled]} onPress={onPress} activeOpacity={0.92}>
       {card.cover
-        ? <ExpoImage source={{ uri: card.cover }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} />
+        ? <ExpoImage source={{ uri: imageVariant(card.cover, 'w800') }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} />
         : <LinearGradient colors={COVER_FALLBACK} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
       <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
 

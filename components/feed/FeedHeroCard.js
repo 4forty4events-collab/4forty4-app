@@ -6,6 +6,7 @@ import { Avatar, timeAgo, VerifiedBadge, ExperiencePill } from '../social/PostCa
 import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 // Tags cycle through a small palette so the row reads colourful (like the design), not a
 // wall of grey chips.
@@ -37,7 +38,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
   return (
     <View style={styles.wrap}>
       <Pressable style={styles.card} onPress={() => onOpenPlace?.(place)} accessibilityRole="button">
-        {uri ? <Image source={{ uri }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
+        {uri ? <Image source={{ uri: imageVariant(uri, 'w1600') }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
 
         {/* Author, top */}
         <View style={styles.top}>

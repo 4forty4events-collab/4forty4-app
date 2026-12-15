@@ -45,6 +45,7 @@ import { useAlternativesByItem, usePlanVersion, useApplyPlanChanges, useAddAlter
 import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps, applyOps } from '../lib/planit/scenario';
 import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
 import { formatMoney } from '../lib/money';
+import { imageVariant } from '../lib/images/variants';
 
 // A stop's place in the run of the day, in words. Returns null on an outing that hasn't
 // started, so a plan's timeline stays clean.
@@ -517,7 +518,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
           accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
           {it.coverImageUrl ? (
-            <Image source={{ uri: it.coverImageUrl }} style={styles.stopThumb} />
+            <Image source={{ uri: imageVariant(it.coverImageUrl, 'w800') }} style={styles.stopThumb} />
           ) : (
             <View style={[styles.stopThumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{isEvent ? '🎫' : '📍'}</AppText></View>
           )}
@@ -810,7 +811,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       {/* Cinematic hero — the outing's identity: first-stop photo, title, date, friends. */}
       <View style={styles.hero}>
         {heroCover
-          ? <Image source={{ uri: heroCover }} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          ? <Image source={{ uri: imageVariant(heroCover, 'w1600') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
           : <LinearGradient colors={['#3A2350', '#7A2A57', '#B8532E']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={['rgba(8,12,20,0.4)', 'rgba(8,12,20,0.1)', 'rgba(8,12,20,0.96)']} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>

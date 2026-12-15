@@ -9,6 +9,7 @@ import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
+import { imageVariant } from '../lib/images/variants';
 
 function StopRow({ index, item, currency, onPress }) {
   const slot = slotFor(item.category);
@@ -21,7 +22,7 @@ function StopRow({ index, item, currency, onPress }) {
         <View style={styles.stopLine} />
       </View>
       {item.imageUrl
-        ? <Image source={{ uri: item.imageUrl }} style={styles.stopImg} />
+        ? <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.stopImg} />
         : <View style={[styles.stopImg, { backgroundColor: catColor }]} />}
       <View style={styles.stopBody}>
         <AppText variant="caption" color={colors.accent2}>{slot.emoji} {slot.label.toUpperCase()}</AppText>

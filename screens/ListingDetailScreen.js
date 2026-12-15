@@ -33,6 +33,7 @@ import { supabase } from '../lib/supabase';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
+import { imageVariant } from '../lib/images/variants';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Scrim } from '../components/ui/Scrim';
@@ -155,7 +156,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
     const hero = gallery[0];
     if (hero) {
       Image.getSize(
-        hero,
+        imageVariant(hero, 'w1600'),
         (w, h) => { if (active && w > 0 && h > 0) setRatio(w / h); },
         () => { /* leave the default ratio on error */ },
       );
@@ -174,6 +175,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           uri={gallery[0]}
           style={[styles.headerImage, { aspectRatio: ratio, maxHeight: heroMaxHeight }]}
           resizeMode="contain"
+          variant="w1600"
           fallbackColor={color}
           label={item.category ?? 'other'}
         />
@@ -190,6 +192,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
                 key={`${uri}-${i}`}
                 uri={uri}
                 style={{ width, aspectRatio: ratio, maxHeight: heroMaxHeight }}
+                variant="w1600"
                 fallbackColor={color}
                 label={i === 0 ? (item.category ?? 'other') : null}
               />

@@ -1,0 +1,35 @@
+{
+ "objects": 2745,
+ "bytes": 6238908973,
+ "groups": [
+  {
+   "prefix": "listings",
+   "ext": "jpg",
+   "referenced": false,
+   "objects": 483,
+   "bytes": 1062956811
+  },
+  {
+   "prefix": "listings",
+   "ext": "jpg",
+   "referenced": true,
+   "objects": 2204,
+   "bytes": 5056041853
+  },
+  {
+   "prefix": "listings",
+   "ext": "png",
+   "referenced": false,
+   "objects": 17,
+   "bytes": 30280614
+  },
+  {
+   "prefix": "listings",
+   "ext": "png",
+   "referenced": true,
+   "objects": 41,
+   "bytes": 89629695
+  }
+ ],
+ "referenced_missing_from_bucket": []
+}

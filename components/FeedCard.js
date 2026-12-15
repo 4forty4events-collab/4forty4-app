@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { AppText, colors, space, radius } from '../lib/theme';
+import { imageVariant } from '../lib/images/variants';
 
 // Shared feed card (dark) — used by Saved. Time logic mirrors the feed:
 // place-anchored wall clock via fixed market offsets, never device tz.
@@ -28,7 +29,7 @@ function priceLine(item) {
 
 function ImageBlock({ item, height }) {
   if (item.imageUrl) {
-    return <Image source={{ uri: item.imageUrl }} style={[styles.image, { height }]} />;
+    return <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={[styles.image, { height }]} />;
   }
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (

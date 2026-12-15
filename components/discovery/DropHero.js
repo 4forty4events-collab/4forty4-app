@@ -8,6 +8,7 @@ import { BlurView } from 'expo-blur';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
 import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 // ── The 4Forty4 Drop hero ────────────────────────────────────────────────────────────
 // The most-anticipated slot of The Daily Pulse. Three lifecycles over ONE mounted card:
@@ -38,7 +39,7 @@ function Poster({ uri, muted }) {
   if (!uri) return <View style={[StyleSheet.absoluteFill, styles.posterFallback]} />;
   return (
     <>
-      <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
+      <Image source={{ uri: imageVariant(uri, 'w1600') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
       {muted && <View style={[StyleSheet.absoluteFill, styles.grayVeil]} pointerEvents="none" />}
     </>
   );

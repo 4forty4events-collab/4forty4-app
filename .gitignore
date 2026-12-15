@@ -47,3 +47,8 @@ yarn-error.*
 # Firebase (owner-specific; see app.config.js)
 google-services.json
 GoogleService-Info.plist
+
+# Image optimisation: per-row backup/apply/rollback carry user/row ids; kept local only
+docs/image-optimisation/db-backup-before.json
+docs/image-optimisation/apply.sql
+docs/image-optimisation/rollback.sql

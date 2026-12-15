@@ -8,6 +8,7 @@ import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
 import { colors, space, radius, fonts, useReducedMotion, useLayout, columnsFor } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 // ── "The Daily Pulse" ────────────────────────────────────────────────────────────
 // A luxury, living heartbeat of upcoming local culture. Two tiers: a full-bleed
@@ -52,7 +53,7 @@ function eventStatus(startIso, endIso, market) {
 // contentFit="cover", recyclingKey) once installed — see PERF NOTES.
 function PosterImage({ uri, style }) {
   if (!uri) return <View style={[style, styles.posterFallback]} />;
-  return <Image source={{ uri }} style={style} resizeMode="cover" progressiveRenderingEnabled />;
+  return <Image source={{ uri: imageVariant(uri, 'w1600') }} style={style} resizeMode="cover" progressiveRenderingEnabled />;
 }
 
 // Subtle scale-down on press — the premium tactile micro-interaction.

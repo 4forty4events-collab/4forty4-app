@@ -12,13 +12,14 @@ import {
   useSetCollectionPublic,
 } from '../lib/collections/hooks';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
+import { imageVariant } from '../lib/images/variants';
 
 function Tile({ item, onOpen, onRemove }) {
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
     <Pressable style={styles.tile} onPress={onOpen}>
       {item.imageUrl ? (
-        <Image source={{ uri: item.imageUrl }} style={styles.tileImage} />
+        <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
           <AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText>

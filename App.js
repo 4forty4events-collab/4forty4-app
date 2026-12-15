@@ -177,6 +177,8 @@ const linking = {
       PublicCollection: 'c/:slug',
       PublicProfile: 'u/:userId',
       Radar: 'radar',
+      // Shareable place / event pages on the web: /p/venue/<id>, /p/event/<id>
+      ListingDetail: 'p/:kind/:id',
     },
   },
 }

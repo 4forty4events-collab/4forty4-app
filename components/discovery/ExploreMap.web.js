@@ -20,6 +20,7 @@ import { AppText, colors, space, radius, useReducedMotion } from '../../lib/them
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
 import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
+import { imageVariant } from '../../lib/images/variants';
 
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -187,7 +188,7 @@ export function ExploreMap({
       {selected && !selectedExp ? (
         <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={`Open ${selected.title}`}>
           {selected.imageUrl ? (
-            <Image source={{ uri: selected.imageUrl }} style={styles.cardImg} />
+            <Image source={{ uri: imageVariant(selected.imageUrl, 'w800') }} style={styles.cardImg} />
           ) : (
             <View style={[styles.cardImg, { backgroundColor: CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other }]} />
           )}
