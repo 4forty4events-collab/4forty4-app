@@ -11,7 +11,8 @@ import { DiscoveryList } from '../components/discovery/DiscoveryList';
 import { ExploreMap } from '../components/discovery/ExploreMap';
 import { useMapExperiences } from '../lib/discovery/hooks/useMapExperiences';
 import { regionToBounds } from '../lib/discovery/repositories/mapRepository';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { MARKET_CENTRES } from '../lib/radar/useRadarScan';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 
@@ -22,7 +23,14 @@ const RADII = [['1 km', 1000], ['5 km', 5000], ['10 km', 10000], ['25 km', 25000
 // category are just more DiscoveryQuery fields on the same pipeline.
 export default function NearbyScreen({ navigation, route }) {
   const { market } = useMarket();
-  const { coords, status, request, error } = useLocation();
+  const { coords: deviceCoords, status, request, error } = useLocation();
+  const { isDesktop } = useLayout();
+  // Without location, the user can still explore the market's city centre. It is
+  // labelled as such everywhere it's used, never presented as their position.
+  const [useCentre, setUseCentre] = useState(false);
+  const centre = MARKET_CENTRES[market] ?? null;
+  const coords = deviceCoords ?? (useCentre && centre ? { lat: centre.lat, lng: centre.lng } : null);
+  const onCentre = !deviceCoords && !!coords;
   const { data: facets = [] } = useCategoryFacets(market);
   const [category, setCategory] = useState('all');
   const [radiusM, setRadiusM] = useState(5000);
@@ -51,7 +59,8 @@ export default function NearbyScreen({ navigation, route }) {
     }),
     [market, coords, radiusM, category],
   );
-  const { items: mapItems } = useDiscovery(mapQuery, { enabled: !!coords && view === 'map' });
+  const showMap = isDesktop || view === 'map';
+  const { items: mapItems } = useDiscovery(mapQuery, { enabled: !!coords && showMap });
 
   // ---- Experiences layer ---------------------------------------------------
   // The viewport, debounced. The map reports its region on every settle; asking the
@@ -81,7 +90,7 @@ export default function NearbyScreen({ navigation, route }) {
   const { data: experiences = [] } = useMapExperiences(bounds, {
     market,
     category,   // the same chip that filters the venue layer
-    enabled: !!coords && view === 'map',
+    enabled: !!coords && showMap,
   });
 
   const onPressItem = (item) => navigation.navigate('ListingDetail', { item });
@@ -108,7 +117,10 @@ export default function NearbyScreen({ navigation, route }) {
           <AppText variant="label" color={colors.textHi}>‹ Back</AppText>
         </TouchableOpacity>
       ) : <View style={{ width: 48 }} />}
-      <AppText variant="heading">{canBack ? 'Nearby' : 'Map'}</AppText>
+      <View style={{ alignItems: 'center' }}>
+        <AppText variant="heading">{canBack ? 'Nearby' : 'Map'}</AppText>
+        {onCentre && centre ? <AppText variant="caption" color={colors.textMute}>Around {centre.label} · location off</AppText> : null}
+      </View>
       <View style={{ width: 48 }} />
     </View>
   );
@@ -137,6 +149,15 @@ export default function NearbyScreen({ navigation, route }) {
             full={false}
             style={styles.gateButton}
           />
+          {centre ? (
+            <Button
+              label={`Explore ${centre.label} instead`}
+              variant="secondary"
+              onPress={() => setUseCentre(true)}
+              full={false}
+              style={styles.gateButton}
+            />
+          ) : null}
         </View>
       </SafeAreaView>
     );
@@ -157,6 +178,40 @@ export default function NearbyScreen({ navigation, route }) {
         })}
       </View>
 
+      {isDesktop ? (
+        // Desktop: the map is the stage and the list is a side panel that stays in sync.
+        // Both show the same query, so whatever is pinned is also listed (keyboard and
+        // screen-reader users get the full content from the list).
+        <View style={styles.split}>
+          <View style={styles.splitMap}>
+        <ExploreMap
+            items={mapItems}
+            experiences={experiences}
+            center={coords}
+            radiusM={radiusM}
+            onOpenItem={onPressItem}
+            onOpenExperience={onOpenExperience}
+            onViewportChange={onViewportChange}
+          />
+          </View>
+          <View style={styles.splitList}>
+            <View style={styles.panelChips}>
+              <Chip label="All" selected={category === 'all'} onPress={() => setCategory('all')} />
+              {facets.map(({ category: c }) => (
+                <Chip key={c} label={categoryLabel(c)} tint={CATEGORY_COLORS[c]} selected={category === c} onPress={() => setCategory(c)} />
+              ))}
+            </View>
+        <DiscoveryList
+            query={query}
+            onPressItem={onPressItem}
+            enableAddToTrip
+            maxColumns={isDesktop ? 1 : undefined}
+            emptyText={`Nothing within ${radiusM / 1000} km${category !== 'all' ? ` in ${categoryLabel(category)}` : ''} yet`}
+          />
+          </View>
+        </View>
+      ) : (
+        <>
       <View style={styles.controlsRow}>
         <View style={styles.railWrap}>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipScroll} contentContainerStyle={styles.chipScrollContent}>
@@ -194,12 +249,18 @@ export default function NearbyScreen({ navigation, route }) {
           emptyText={`Nothing within ${radiusM / 1000} km${category !== 'all' ? ` in ${categoryLabel(category)}` : ''} yet`}
         />
       )}
+        </>
+      )}
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
+  split: { flex: 1, flexDirection: 'row', borderTopWidth: 1, borderTopColor: colors.line },
+  splitMap: { flex: 1, minWidth: 0 },
+  splitList: { width: 440, borderLeftWidth: 1, borderLeftColor: colors.line, backgroundColor: colors.bgBase },
+  panelChips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, padding: space.base, borderBottomWidth: 1, borderBottomColor: colors.line },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm },
   gate: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xxl, gap: space.sm },
   gateEmoji: { fontSize: 44, marginBottom: 4 },

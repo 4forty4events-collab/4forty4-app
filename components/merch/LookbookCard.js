@@ -3,7 +3,7 @@ import { View, Pressable, Image, ScrollView, StyleSheet, useWindowDimensions } f
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
 import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './catalog';
 
 // A full-width editorial "plate" for one apparel item — lookbook, not e-commerce grid.
@@ -12,7 +12,7 @@ import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './c
 // image dependency; drop a real `product.image` uri in later and it layers on top.
 // Featured items carry an ambient colored halo (iOS shadow / Android elevation).
 export function LookbookCard({ product, market, onPress }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   const cardW = width - space.lg * 2;
   const height = Math.round(cardW * (product.featured ? 1.22 : 1.0));
   const priceLabel = formatPrice(product.price, market);

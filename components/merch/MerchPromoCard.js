@@ -3,7 +3,7 @@ import { View, Pressable, Image, StyleSheet, useWindowDimensions } from 'react-n
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
 import { BRAND, formatPrice } from './catalog';
 import { usePromotedMerch } from '../../lib/merch/hooks';
 
@@ -11,8 +11,9 @@ import { usePromotedMerch } from '../../lib/merch/hooks';
 // flagged `promoted` in the Merch Manager. Renders NOTHING when nothing is promoted, so
 // it's safe to always mount on Discover. Everyone sees it; only the admin can enable it.
 export function MerchPromoCard({ market, onPress }) {
+  const { gutter } = useLayout();
   const { data: promoted } = usePromotedMerch();
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   if (!promoted || !promoted.length) return null;
 
   const p = promoted[0]; // featured-first; a single anchor reads as one clean ad
@@ -23,7 +24,7 @@ export function MerchPromoCard({ market, onPress }) {
       onPress={onPress}
       accessibilityRole="button"
       accessibilityLabel={`${p.name} — official merch, support the platform`}
-      style={({ pressed }) => [styles.wrap, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.wrap, { marginHorizontal: gutter }, pressed && styles.pressed]}
     >
       <View style={[styles.card, { height, shadowColor: p.glow }]}>
         <LinearGradient colors={p.tint} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />

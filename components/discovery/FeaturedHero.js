@@ -1,10 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { View, FlatList, Image, Pressable, useWindowDimensions, Animated, StyleSheet } from 'react-native';
+import { CoverImage } from '../ui/CoverImage';
+import { CATEGORY_COLORS } from '../../lib/categories';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { hasCoverImage } from '../../lib/feed';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 
 // Featured Today — the one deliberately-moving element on Discover. A full-width snap
 // carousel of a handful of standout spots that auto-advances slowly, pauses the instant a
@@ -22,9 +24,7 @@ function FeaturedCard({ item, width, height, onPress }) {
   const where = item.city || item.venueName || item.address || null;
   return (
     <Pressable style={[styles.card, { width, height }]} onPress={onPress} accessibilityRole="button" accessibilityLabel={item.title}>
-      {uri
-        ? <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
-        : <View style={[StyleSheet.absoluteFill, { backgroundColor: colors.bgElevated2 }]} />}
+      <CoverImage uri={uri} style={StyleSheet.absoluteFill} fallbackColor={CATEGORY_COLORS[item.category] ?? colors.bgElevated2} />
       {/* Bottom-up scrim so the title stays legible over any photo. */}
       <LinearGradient
         colors={['rgba(11,18,32,0)', 'rgba(11,18,32,0.2)', 'rgba(11,18,32,0.92)']}
@@ -58,8 +58,11 @@ function FeaturedCard({ item, width, height, onPress }) {
   );
 }
 
-export function FeaturedHero({ query, fallbackQuery, onPressItem }) {
-  const { width } = useWindowDimensions();
+export function FeaturedHero({ query, fallbackQuery, onPressItem, containerWidth, maxHeight }) {
+  const { contentW } = useLayout();
+  // A parent column (desktop masthead) can hand the hero its own width; otherwise the
+  // hero spans the screen as on phones.
+  const width = containerWidth ?? contentW;
   const reduced = useReducedMotion();
 
   // Same query + graceful fallback pattern as Shelf, so the hero is never empty when the
@@ -72,7 +75,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem }) {
   const slides = useMemo(() => (source ?? []).filter(hasCoverImage).slice(0, MAX), [source]);
 
   const CARD_W = width - space.base * 2;
-  const CARD_H = Math.round(CARD_W * 0.62);
+  const CARD_H = Math.min(Math.round(CARD_W * 0.62), maxHeight ?? Infinity);
   const STRIDE = CARD_W + GAP;
 
   const listRef = useRef(null);

@@ -7,7 +7,7 @@ import { Scrim } from '../ui/Scrim';
 import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
-import { colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
+import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 
 // ── "The Daily Pulse" ────────────────────────────────────────────────────────────
 // A luxury, living heartbeat of upcoming local culture. Two tiers: a full-bleed
@@ -185,7 +185,7 @@ function PulseCard({ event, onPress }) {
 }
 
 export function DailyPulse({ market, cityLabel, onPressEvent }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   const { spotlight, stream, loading } = useDailyPulse(market);
   const { drops } = useDrops(market);
   const hasDrop = drops.length > 0;

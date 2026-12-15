@@ -3,11 +3,12 @@ import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
 import { usePublicTrips } from '../../lib/coordination/hooks';
 import { useAutoScroll } from '../discovery/useAutoScroll';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
 
 // Discovery shelf of published trip blueprints. Tapping opens a read-only preview
 // with a Clone action. Renders nothing until at least one public trip exists.
 export function BlueprintShelf({ navigation }) {
+  const { gutter } = useLayout();
   const { t } = useLocale();
   const { data: trips = [] } = usePublicTrips({ limit: 12 });
   // Passive glide (pauses on touch); hooks run before the early return.
@@ -17,11 +18,11 @@ export function BlueprintShelf({ navigation }) {
 
   return (
     <View style={styles.wrap}>
-      <View style={styles.headingBlock}>
+      <View style={[styles.headingBlock, { marginHorizontal: gutter }]}>
         <AppText variant="title">{t('coordination.communityBlueprints')}</AppText>
         <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{t('coordination.communityBlueprintsHint')}</AppText>
       </View>
-      <ScrollView ref={listRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.row} {...auto}>
+      <ScrollView ref={listRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]} {...auto}>
         {trips.map((tr) => (
           <TouchableOpacity key={tr.id} style={styles.card} activeOpacity={0.85}
             onPress={() => navigation.navigate('BlueprintPreview', { tripId: tr.id, title: tr.title })}>

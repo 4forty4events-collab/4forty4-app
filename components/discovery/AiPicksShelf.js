@@ -4,7 +4,7 @@ import { useForYou } from '../../lib/discovery/hooks/useForYou';
 import { categoryLabel } from '../../lib/categories';
 import { ExperienceCard } from './ExperienceCard';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
 
 const CARD_W = 168;
 
@@ -21,6 +21,7 @@ function topCategory(items) {
 }
 
 export function AiPicksShelf({ userId, market, coords, onPressItem }) {
+  const { gutter } = useLayout();
   const { items = [], isLoading } = useForYou({ userId, market, near: coords });
   const data = useMemo(() => items.slice(0, 10), [items]);
   const topCat = useMemo(() => topCategory(data), [data]);
@@ -29,10 +30,10 @@ export function AiPicksShelf({ userId, market, coords, onPressItem }) {
 
   return (
     <View style={styles.wrap}>
-      <View style={styles.header}>
+      <View style={[styles.header, { paddingHorizontal: gutter }]}>
         <AppText variant="title" style={styles.title}>Recommended for you</AppText>
       </View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.row}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]}>
         <View style={styles.rationale}>
           <Icon name="spark" size={20} color={colors.accent2} fill />
           <AppText variant="caption" color={colors.textLo} style={styles.because}>BECAUSE YOU LIKED</AppText>

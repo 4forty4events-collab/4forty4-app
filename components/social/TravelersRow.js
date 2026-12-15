@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View, ScrollView, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { useToggleFollow } from '../../lib/social/hooks';
 import { FollowButton } from './FollowButton';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
 
 // Discover's explorer row: people you may want to explore WITH, as a horizontal card row.
 // Parent supplies the list; follow state is optimistic and per-card. Hidden entirely when
@@ -18,6 +18,7 @@ function initialOf(name) {
 }
 
 export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth, subtitle, title = 'Travelers Nearby' }) {
+  const { gutter } = useLayout();
   const [override, setOverride] = useState({}); // id -> bool (optimistic)
   const toggle = useToggleFollow(viewerId);
 
@@ -35,11 +36,11 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
 
   return (
     <View style={styles.wrap}>
-      <View style={styles.header}>
+      <View style={[styles.header, { paddingHorizontal: gutter }]}>
         <AppText variant="title" style={styles.title}>{title}</AppText>
         {subtitle ? <AppText variant="label" color={colors.textLo}>{subtitle}</AppText> : null}
       </View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.row}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]}>
         {travelers.map((t) => (
           <View key={t.id} style={styles.card}>
             <TouchableOpacity style={styles.top} onPress={() => onOpenProfile?.(t.id)} activeOpacity={0.85}>

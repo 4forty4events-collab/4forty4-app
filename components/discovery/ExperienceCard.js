@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Image, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
+import { CoverImage } from '../ui/CoverImage';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
@@ -52,15 +53,8 @@ function priceLine(item) {
 
 function ImageBlock({ item, height }) {
   const uri = item.imageUrl || item.imageUrls?.[0];
-  if (uri) {
-    return <Image source={{ uri }} style={[styles.image, { height }]} />;
-  }
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  return (
-    <View style={[styles.image, styles.imagePlaceholder, { height, backgroundColor: color }]}>
-      <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'other'}</AppText>
-    </View>
-  );
+  return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={item.category ?? 'other'} />;
 }
 
 export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge }) {

@@ -17,6 +17,7 @@ import { LocaleProvider } from './providers/LocaleProvider'
 import OnboardingScreen from './screens/OnboardingScreen'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { DesktopRail } from './components/ui/DesktopRail'
+import { DesktopFrame } from './components/ui/DesktopFrame'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseScreen from './screens/BrowseScreen'
@@ -228,7 +229,11 @@ function RootNavigator() {
         />
       ) : null}
       <View style={{ flex: 1 }}>
-      <Stack.Navigator initialRouteName="Main" screenOptions={{ headerShown: false, ...motionOptions }}>
+      <Stack.Navigator
+        initialRouteName="Main"
+        screenOptions={{ headerShown: false, ...motionOptions }}
+        screenLayout={({ route, children }) => <DesktopFrame routeName={route.name}>{children}</DesktopFrame>}
+      >
         <Stack.Screen name="Main" component={MainTabs} />
         <Stack.Screen name="Feed" component={BrowseScreen} />
         <Stack.Screen name="ComposeMoment" component={ComposeMomentScreen} />

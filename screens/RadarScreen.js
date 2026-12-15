@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, Switch, Linking, Platform, useWindowDimensions, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
 import { useMarket } from '../providers/MarketProvider';
@@ -26,7 +26,7 @@ function catLabel(id) {
 }
 
 export default function RadarScreen({ navigation }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   const wide = width >= WIDE;
   const { market } = useMarket();
   const { session } = useSession();

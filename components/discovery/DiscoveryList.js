@@ -5,7 +5,7 @@ import { ShelfRevealContext } from './LazyShelf';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { useSession } from '../../providers/SessionProvider';
 import { AddToTripSheet } from '../coordination/AddToTripSheet';
-import { AppText, colors, space } from '../../lib/theme';
+import { AppText, colors, space, useLayout, columnsFor, CONTENT_MAX } from '../../lib/theme';
 import { Button } from '../ui/Button';
 
 // How far below the fold a shelf is mounted (px). Big enough that covers finish loading
@@ -26,10 +26,18 @@ export function DiscoveryList({
   contentContainerStyle,
   enableAddToTrip = false,
   lazyShelves = false,
+  maxColumns,
 }) {
   const { session } = useSession();
   const userId = session?.user?.id ?? null;
   const { height: winH } = useWindowDimensions();
+  // Desktop: the list becomes a grid of cards inside a centred content measure.
+  // Phones keep one full-width card per row.
+  const { isDesktop, contentW, gutter } = useLayout();
+  const side = isDesktop && maxColumns !== 1 ? gutter + Math.max(0, (contentW - CONTENT_MAX) / 2) : 0;
+  const GRID_GAP = 20;
+  const cols = isDesktop ? Math.min(maxColumns ?? 5, columnsFor(contentW - side * 2, 280, GRID_GAP, 5)) : 1;
+  const colW = cols > 1 ? Math.floor((contentW - side * 2 - GRID_GAP * (cols - 1)) / cols) : null;
   const [tripTarget, setTripTarget] = useState(null); // venue/event to add via the sheet
   // Reveal lines for lazy header shelves (both monotonic): mountY leads by a buffer so covers
   // preload off-screen; showY is the true viewport bottom so entrance fades play on real entry.
@@ -55,14 +63,19 @@ export function DiscoveryList({
   }, [hasNextPage, isFetchingNextPage, fetchNextPage]);
 
   const renderItem = useCallback(
-    ({ item }) => (
-      <ExperienceCard
-        item={item}
-        onPress={() => onPressItem?.(item)}
-        onAddToTrip={enableAddToTrip ? setTripTarget : undefined}
-      />
-    ),
-    [onPressItem, enableAddToTrip],
+    ({ item }) => {
+      const card = (
+        <ExperienceCard
+          item={item}
+          width={colW ?? undefined}
+          imageHeight={colW ? Math.round(colW * 0.62) : undefined}
+          onPress={() => onPressItem?.(item)}
+          onAddToTrip={enableAddToTrip ? setTripTarget : undefined}
+        />
+      );
+      return colW ? <View style={{ width: colW, marginBottom: GRID_GAP }}>{card}</View> : card;
+    },
+    [onPressItem, enableAddToTrip, colW],
   );
 
   const footer = isFetchingNextPage ? (
@@ -83,6 +96,9 @@ export function DiscoveryList({
   return (
     <ShelfRevealContext.Provider value={lazyShelves ? reveal : { mountY: Infinity, showY: Infinity }}>
       <FlatList
+        key={`cols-${cols}`}
+        numColumns={cols}
+        columnWrapperStyle={cols > 1 ? { gap: GRID_GAP, paddingHorizontal: side } : undefined}
         data={items}
         keyExtractor={(it) => `${it.kind}-${it.id}`}
         renderItem={renderItem}
