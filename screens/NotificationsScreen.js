@@ -9,11 +9,11 @@ import { AppText, colors, space } from '../lib/theme';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
-const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower']);
+const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite']);
 const TYPE_ICON = {
   event_reminder: '⏰', nearby_alert: '📍', recommendation: '✨', organizer_update: '📢',
   radar_alert: '📡', registration_closing: '📅', date_approaching: '📅', feedback_prompt: '📝',
-  message: '💬', story_like: '❤️', new_follower: '👤',
+  message: '💬', story_like: '❤️', new_follower: '👤', trip_invite: '🧭',
 };
 const TABS = [['all', 'All'], ['activity', 'Activity'], ['system', 'System']];
 

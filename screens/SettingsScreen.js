@@ -203,6 +203,12 @@ export default function SettingsScreen({ navigation }) {
             <SettingRow label={t('settings.recommendations')} description={t('settings.recommendationsDesc')} value={s.notifyRecommendations} onValueChange={set('notifyRecommendations')} />
             <View style={styles.divider} />
             <SettingRow label={t('settings.organizerUpdates')} description={t('settings.organizerUpdatesDesc')} value={s.notifyOrganizerUpdates} onValueChange={set('notifyOrganizerUpdates')} />
+            {s.notifyOutings !== null ? (
+              <>
+                <View style={styles.divider} />
+                <SettingRow label={t('settings.outingInvites')} description={t('settings.outingInvitesDesc')} value={s.notifyOutings} onValueChange={set('notifyOutings')} />
+              </>
+            ) : null}
           </View>
 
           {/* Safety & Support */}

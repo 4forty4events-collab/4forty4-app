@@ -34,6 +34,7 @@ import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
 import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { AuthGateway } from '../components/auth/AuthGateway';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -118,7 +119,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [replyTo, setReplyTo] = useState(null);           // message being replied to
   const composerRef = useRef(null);
   const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
-  const { data: itin } = useTripItinerary(tripId);
+  const { data: itin, isFetched: itinFetched, isError: itinError } = useTripItinerary(tripId);
   const trip = itin?.trip;
   const title = trip?.title ?? titleParam ?? '';
 
@@ -809,6 +810,27 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </KeyboardAvoidingView>
   );
 
+  // Opened from a link or a notification: a guest signs in first; an outing that was
+  // deleted, or that you were removed from, says so instead of rendering an empty shell.
+  if (!session) {
+    return (
+      <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+        <AuthGateway onGuest={() => navigation.navigate('Main')} />
+      </SafeAreaView>
+    );
+  }
+  if ((itinFetched && !trip) || itinError) {
+    return (
+      <SafeAreaView style={[styles.container, styles.unavailable]} edges={['top', 'left', 'right']}>
+        <AppText variant="title" style={{ textAlign: 'center' }}>This outing isn't available</AppText>
+        <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
+          {itinError ? "It couldn't be loaded. Check your connection and try again." : "It may have been cancelled, or you're no longer part of it."}
+        </AppText>
+        <Button label="Go to Outings" full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
+      </SafeAreaView>
+    );
+  }
+
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       {/* Cinematic hero — the outing's identity: first-stop photo, title, date, friends. */}
@@ -1074,6 +1096,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  unavailable: { alignItems: 'center', justifyContent: 'center', gap: 14, padding: 24 },
   deskRow: { flex: 1, flexDirection: 'row', minHeight: 0 },
   deskMain: { flex: 1, minWidth: 0 },
   deskChat: { width: 400, borderLeftWidth: 1, borderLeftColor: colors.line, backgroundColor: colors.bgBase },
