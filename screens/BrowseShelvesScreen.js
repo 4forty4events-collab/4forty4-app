@@ -204,7 +204,7 @@ export default function BrowseShelvesScreen({ navigation }) {
       {/* Greeting + the AI shortcut. */}
       <View style={styles.greetRow}>
         <View style={styles.greetText}>
-          <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''} 👋</AppText>
+          <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
           <AppText variant="body" color={colors.textLo}>{part.subtitle}</AppText>
         </View>
         <TouchableOpacity style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">

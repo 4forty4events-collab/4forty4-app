@@ -30,7 +30,9 @@ import { useLocale } from '../providers/LocaleProvider';
 import { useMyOrganizers, useClaimVenue } from '../lib/organizer/hooks';
 import { ReportModal } from '../components/safety/ReportModal';
 import { supabase } from '../lib/supabase';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { GettingThere } from '../components/listing/GettingThere';
+import { CoverImage } from '../components/ui/CoverImage';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Scrim } from '../components/ui/Scrim';
@@ -133,12 +135,13 @@ const DEFAULT_RATIO = 4 / 3; // sane placeholder until getSize resolves (avoids 
 function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleSave }) {
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   const isEvent = item.kind === 'event';
-  const { width, height } = useWindowDimensions();
+  const { height } = useWindowDimensions();
+  const { contentW: width, isDesktop } = useLayout();
   // On web the app runs at full browser width, so a portrait flyer's natural
   // aspect ratio makes the hero taller than the viewport and buries the rest of
   // the page (you can't reach the details/scroll). Cap the hero on web only —
   // native keeps the full, uncropped flyer at phone width.
-  const heroMaxHeight = Platform.OS === 'web' ? Math.round(height * 0.7) : undefined;
+  const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.55)) : Platform.OS === 'web' ? Math.round(height * 0.7) : undefined;
   const gallery = item.imageUrls?.length ? item.imageUrls : (item.imageUrl ? [item.imageUrl] : []);
   const isCarousel = gallery.length > 1;
   const [ratio, setRatio] = React.useState(DEFAULT_RATIO);
@@ -167,10 +170,12 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           <AppText variant="title" color="rgba(255,255,255,0.92)">{item.category ?? 'other'}</AppText>
         </View>
       ) : !isCarousel ? (
-        <Image
-          source={{ uri: gallery[0] }}
+        <CoverImage
+          uri={gallery[0]}
           style={[styles.headerImage, { aspectRatio: ratio, maxHeight: heroMaxHeight }]}
           resizeMode="contain"
+          fallbackColor={color}
+          label={item.category ?? 'other'}
         />
       ) : (
         <View>
@@ -181,11 +186,12 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
             onMomentumScrollEnd={(e) => setPage(Math.round(e.nativeEvent.contentOffset.x / width))}
           >
             {gallery.map((uri, i) => (
-              <Image
+              <CoverImage
                 key={`${uri}-${i}`}
-                source={{ uri }}
+                uri={uri}
                 style={{ width, aspectRatio: ratio, maxHeight: heroMaxHeight }}
-                resizeMode="cover"
+                fallbackColor={color}
+                label={i === 0 ? (item.category ?? 'other') : null}
               />
             ))}
           </ScrollView>
@@ -236,6 +242,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
 export default function ListingDetailScreen({ route, navigation }) {
   const { session, profile } = useSession();
   const { t } = useLocale();
+  const { isDesktop, gutter } = useLayout();
   const { data: myOrgs } = useMyOrganizers(session?.user?.id ?? null);
   const myOrganizer = myOrgs?.[0] ?? null;
   const claim = useClaimVenue(session?.user?.id ?? null);
@@ -571,6 +578,78 @@ export default function ListingDetailScreen({ route, navigation }) {
     ? `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD')}`
     : null;
 
+  // The things you DO with a place. Phones keep them in the reading flow; desktop
+  // pins them in a side panel that stays in view while you read.
+  const actionsEl = (
+    <>
+          {hasContact && (
+            <View style={styles.contactSection}>
+              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>CONTACT</AppText>
+              <View style={styles.contactRow}>
+                {item.contactWhatsapp && (
+                  <TouchableOpacity style={[styles.contactButton, styles.whatsappButton]} onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)}>
+                    <AppText variant="label" color="#fff">WhatsApp</AppText>
+                  </TouchableOpacity>
+                )}
+                {item.contactPhone && (
+                  <TouchableOpacity style={[styles.contactButton, styles.callButton]} onPress={() => openLink(`tel:${item.contactPhone}`)}>
+                    <AppText variant="label" color="#fff">Call</AppText>
+                  </TouchableOpacity>
+                )}
+                {item.contactInstagram && (
+                  <TouchableOpacity style={[styles.contactButton, styles.instagramButton]} onPress={() => openLink(`https://instagram.com/${item.contactInstagram}`)}>
+                    <AppText variant="label" color="#fff">Instagram</AppText>
+                  </TouchableOpacity>
+                )}
+              </View>
+            </View>
+          )}
+
+          {/* Add to trip is the one accent moment; the rest stay quiet. */}
+          <Button label={t('coordination.addToTrip')} icon="＋" variant="primary" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
+          <Button label="Add to plan" variant="secondary" onPress={onAddToPlan} style={styles.blockBtn} />
+          <Button
+            label="Share a moment"
+            icon="📸"
+            variant="secondary"
+            onPress={() => (session
+              ? navigation.navigate('ComposeMoment', { place: { kind: item.kind, id: item.id, name: item.title ?? item.name } })
+              : navigation.navigate('SignIn'))}
+            style={styles.blockBtn}
+          />
+
+          <View style={styles.actionRow}>
+            <Button label={isWishlist ? '✓ Wishlist' : 'Wishlist'} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
+            <Button label="Save to collection" variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
+          </View>
+
+          <View style={styles.actionRow}>
+            <Button label="Share" variant="secondary" onPress={onShare} style={styles.actionButton} />
+            {hasLocation && <Button label="Get directions" variant="secondary" onPress={onDirections} style={styles.actionButton} />}
+          </View>
+
+          {/* Organizer: claim an unmanaged venue for your organizer profile. */}
+          {!isEvent && myOrganizer && !item.organizerId && !claimedLocal && (
+            <Button
+              label={t('organizer.claim')}
+              variant="secondary"
+              textColor={colors.accent2}
+              loading={claim.isPending}
+              onPress={() => claim.mutate(
+                { organizerId: myOrganizer.id, venueId: item.id },
+                { onSuccess: () => { setClaimedLocal(true); Alert.alert(t('organizer.claimSuccess')); }, onError: (e) => Alert.alert('Error', String(e.message ?? e)) },
+              )}
+              style={styles.claimButton}
+            />
+          )}
+          {!isEvent && (item.organizerId || claimedLocal) && myOrganizer && (item.organizerId === myOrganizer.id || claimedLocal) && (
+            <AppText variant="label" color={colors.success} style={styles.claimedNote}>✓ {t('organizer.claimed')}</AppText>
+          )}
+
+      <GettingThere item={item} style={isDesktop ? null : styles.blockBtn} />
+    </>
+  );
+
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <ScrollView
@@ -590,7 +669,8 @@ export default function ListingDetailScreen({ route, navigation }) {
           onToggleSave={onToggleSave}
         />
 
-        <View style={styles.body}>
+        <View style={isDesktop ? [styles.deskRow, { paddingHorizontal: gutter - space.base }] : null}>
+        <View style={[styles.body, isDesktop && styles.deskMain]}>
           <AppText variant="display" style={styles.title}>{item.title}</AppText>
 
           {isEvent ? (
@@ -697,69 +777,7 @@ export default function ListingDetailScreen({ route, navigation }) {
             </View>
           ) : null}
 
-          {hasContact && (
-            <View style={styles.contactSection}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>CONTACT</AppText>
-              <View style={styles.contactRow}>
-                {item.contactWhatsapp && (
-                  <TouchableOpacity style={[styles.contactButton, styles.whatsappButton]} onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)}>
-                    <AppText variant="label" color="#fff">WhatsApp</AppText>
-                  </TouchableOpacity>
-                )}
-                {item.contactPhone && (
-                  <TouchableOpacity style={[styles.contactButton, styles.callButton]} onPress={() => openLink(`tel:${item.contactPhone}`)}>
-                    <AppText variant="label" color="#fff">Call</AppText>
-                  </TouchableOpacity>
-                )}
-                {item.contactInstagram && (
-                  <TouchableOpacity style={[styles.contactButton, styles.instagramButton]} onPress={() => openLink(`https://instagram.com/${item.contactInstagram}`)}>
-                    <AppText variant="label" color="#fff">Instagram</AppText>
-                  </TouchableOpacity>
-                )}
-              </View>
-            </View>
-          )}
-
-          {/* Add to trip is the one accent moment; the rest stay quiet. */}
-          <Button label={t('coordination.addToTrip')} icon="＋" variant="primary" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
-          <Button label="Add to plan" variant="secondary" onPress={onAddToPlan} style={styles.blockBtn} />
-          <Button
-            label="Share a moment"
-            icon="📸"
-            variant="secondary"
-            onPress={() => (session
-              ? navigation.navigate('ComposeMoment', { place: { kind: item.kind, id: item.id, name: item.title ?? item.name } })
-              : navigation.navigate('SignIn'))}
-            style={styles.blockBtn}
-          />
-
-          <View style={styles.actionRow}>
-            <Button label={isWishlist ? '✓ Wishlist' : 'Wishlist'} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
-            <Button label="Save to collection" variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
-          </View>
-
-          <View style={styles.actionRow}>
-            <Button label="Share" variant="secondary" onPress={onShare} style={styles.actionButton} />
-            {hasLocation && <Button label="Get directions" variant="secondary" onPress={onDirections} style={styles.actionButton} />}
-          </View>
-
-          {/* Organizer: claim an unmanaged venue for your organizer profile. */}
-          {!isEvent && myOrganizer && !item.organizerId && !claimedLocal && (
-            <Button
-              label={t('organizer.claim')}
-              variant="secondary"
-              textColor={colors.accent2}
-              loading={claim.isPending}
-              onPress={() => claim.mutate(
-                { organizerId: myOrganizer.id, venueId: item.id },
-                { onSuccess: () => { setClaimedLocal(true); Alert.alert(t('organizer.claimSuccess')); }, onError: (e) => Alert.alert('Error', String(e.message ?? e)) },
-              )}
-              style={styles.claimButton}
-            />
-          )}
-          {!isEvent && (item.organizerId || claimedLocal) && myOrganizer && (item.organizerId === myOrganizer.id || claimedLocal) && (
-            <AppText variant="label" color={colors.success} style={styles.claimedNote}>✓ {t('organizer.claimed')}</AppText>
-          )}
+          {!isDesktop ? actionsEl : null}
 
           {/* Contextual cross-sell: what's a short walk from here. Renders nothing
               for coordinate-less items, so it never leaves a dead heading. */}
@@ -784,6 +802,12 @@ export default function ListingDetailScreen({ route, navigation }) {
           {item.source?.startsWith('google') && (
             <AppText variant="caption" color={colors.textMute} style={styles.attribution}>Data from Google</AppText>
           )}
+        </View>
+        {isDesktop ? (
+          <View style={styles.deskSide}>
+            <View style={styles.deskSideInner}>{actionsEl}</View>
+          </View>
+        ) : null}
         </View>
       </ScrollView>
 
@@ -813,6 +837,10 @@ export default function ListingDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  deskRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl, maxWidth: 1320, width: '100%', alignSelf: 'center' },
+  deskMain: { flex: 1, minWidth: 0 },
+  deskSide: { width: 360, paddingTop: space.lg, ...(Platform.OS === 'web' ? { position: 'sticky', top: space.base } : null) },
+  deskSideInner: { gap: space.sm },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   center: { justifyContent: 'center', alignItems: 'center', paddingHorizontal: space.xl, gap: space.base },
   centerText: { textAlign: 'center' },

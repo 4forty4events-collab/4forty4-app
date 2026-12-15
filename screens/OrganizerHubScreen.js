@@ -38,7 +38,7 @@ export default function OrganizerHubScreen({ navigation }) {
   );
 
   if (!userId) {
-    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}><AppText variant="body" color={colors.textLo}>{t('community.signInToReview')}</AppText></SafeAreaView>;
+    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}><AppText variant="body" color={colors.textLo}>{t('common.signInToContinue')}</AppText></SafeAreaView>;
   }
   if (isLoading) {
     return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>{TopBar}<ActivityIndicator size="large" color={colors.accent} /></SafeAreaView>;

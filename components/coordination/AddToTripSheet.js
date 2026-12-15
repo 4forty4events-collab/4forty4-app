@@ -53,7 +53,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
             <AppText variant="bodySemi" color={colors.success} style={styles.doneText}>✓ {t('coordination.addedToTrip').replace('{trip}', doneTitle)}</AppText>
           </View>
         ) : !userId ? (
-          <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('community.signInToReview')}</AppText>
+          <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('common.signInToContinue')}</AppText>
         ) : isLoading ? (
           <ActivityIndicator color={colors.accent} style={{ marginVertical: 24 }} />
         ) : editable.length === 0 ? (

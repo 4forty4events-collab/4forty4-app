@@ -13,6 +13,7 @@ import Module from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 
+const WIN = { w: 390, h: 844 };
 const OUT = process.argv[2];
 const require = createRequire(path.join(process.cwd(), 'noop.js'));
 const babel = require('@babel/core');
@@ -109,7 +110,7 @@ const RN = {
   Easing: new Proxy({}, { get: () => (x) => x }),
   LayoutAnimation: { configureNext() {}, Presets: {}, create: () => ({}) },
   UIManager: { setLayoutAnimationEnabledExperimental() {} },
-  useWindowDimensions: () => ({ width: 390, height: 844, scale: 3, fontScale: 1 }),
+  useWindowDimensions: () => ({ width: WIN.w, height: WIN.h, scale: 3, fontScale: 1 }),
   useColorScheme: () => 'dark',
   Animated, FlatList, SectionList, Modal,
 };
@@ -122,7 +123,14 @@ const firstLoad = () => ({
   refetch: async () => ({}), fetchNextPage: () => {}, hasNextPage: false, isFetchingNextPage: false,
   items: [], byItem: new Map(),
 });
+// Real layout maths for the current pass (phone first, then desktop), mirroring
+// lib/theme/layout.js, so each screen's desktop branch is rendered too.
+const layoutNow = () => {
+  const railW = WIN.w < 1024 ? 0 : WIN.w >= 1280 ? 236 : 76;
+  return { width: WIN.w, height: WIN.h, railW, contentW: WIN.w - railW, isDesktop: railW > 0, isWide: WIN.w >= 1280, isTablet: false, gutter: railW ? 40 : 16 };
+};
 const HOOKS = {
+  useLayout: () => layoutNow(),
   useSession: () => ({ session: null, profile: null, loading: false }),
   useLocale: () => ({ t: (k) => k, locale: 'en', language: 'en', setLanguage: () => {}, isRTL: false }),
   useMarket: () => ({ market: 'DZ', setMarket: () => {}, ready: true }),
@@ -213,18 +221,23 @@ let pass = 0, fail = 0;
 const results = [];
 const origError = console.error; const origWarn = console.warn;
 console.error = () => {}; console.warn = () => {};
+for (const [pw, ph, tag] of [[390, 844, ''], [1440, 900, ' @desktop']]) {
+WIN.w = pw; WIN.h = ph;
 for (const file of screens) {
-  const name = file.replace(/\.js$/, '');
+  const name = file.replace(/\.js$/, '') + tag;
   try {
     const mod = origLoad(compiled.get(file), null, false);
     const Screen = mod.default ?? Object.values(mod).find((v) => typeof v === 'function');
     assert.equal(typeof Screen, 'function', 'no screen component exported');
-    renderToString(React.createElement(Screen, { navigation: nav, route: { name, params: PARAMS[name] ?? {} } }));
+    const base = file.replace(/\.js$/, '');
+    renderToString(React.createElement(Screen, { navigation: nav, route: { name: base, params: PARAMS[base] ?? {} } }));
     pass++; results.push(['PASS', name, '']);
   } catch (e) {
     fail++; results.push(['FAIL', name, String(e?.message ?? e).split('\n')[0].slice(0, 160)]);
   }
 }
+}
+WIN.w = 390; WIN.h = 844;
 for (const [file, label, props] of COMPONENTS) {
   try {
     const mod = origLoad(compiledComponents.get(file), null, false);
@@ -240,5 +253,5 @@ console.error = origError; console.warn = origWarn;
 Module._load = origLoad;
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) if (s === 'FAIL' || process.env.SMOKE_VERBOSE) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
-console.log(`\n${pass} passed, ${fail} failed (of ${screens.length} screens + ${COMPONENTS.length} components)`);
+console.log(`\n${pass} passed, ${fail} failed (${screens.length} screens x phone+desktop + ${COMPONENTS.length} components)`);
 process.exit(fail ? 1 : 0);

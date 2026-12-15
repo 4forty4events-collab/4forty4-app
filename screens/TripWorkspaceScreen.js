@@ -32,7 +32,7 @@ import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
@@ -94,6 +94,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const userId = session?.user?.id ?? null;
   const isAdmin = !!profile?.is_admin;
   const [tab, setTab] = useState('itinerary');
+  // Desktop keeps the chat open beside the plan, so it is always "visible" there.
+  const { isDesktop } = useLayout();
+  const chatVisible = isDesktop || tab === 'chat';
   const [draft, setDraft] = useState('');
   const [pickerOpen, setPickerOpen] = useState(false);
   const [editItem, setEditItem] = useState(null); // stop being edited (slot/day/time)
@@ -170,7 +173,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // chat is read-only — it is the memory of the day. The composer follows the server's
   // rule instead of offering a Send that would be refused.
   const canChat = !!myParticipant && !isCompleted;
-  const { data: chatReads = [] } = useTripChatReads(tripId, tab === 'chat' && !!myParticipant);
+  const { data: chatReads = [] } = useTripChatReads(tripId, chatVisible && !!myParticipant);
   const msgById = useMemo(() => new Map(messages.map((m) => [m.id, m])), [messages]);
   const pinned = useMemo(
     () => messages.filter((m) => m.pinnedAt).sort((a, b) => String(b.pinnedAt).localeCompare(String(a.pinnedAt)))[0] ?? null,
@@ -192,9 +195,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   }, [chatReads, lastMine, userId, participantNames]);
   const newestMsgId = messages[messages.length - 1]?.id ?? null;
   useEffect(() => {
-    if (tab === 'chat' && myParticipant && userId && newestMsgId) markRead.mutate();
+    if (chatVisible && myParticipant && userId && newestMsgId) markRead.mutate();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [tab, newestMsgId, !!myParticipant, userId]);
+  }, [chatVisible, newestMsgId, !!myParticipant, userId]);
 
   const myPresence = presence.find((p) => p.userId === userId)?.state ?? null;
   const liveBusy = checkIn.isPending || completeStop.isPending || skipStop.isPending || endOuting.isPending;
@@ -662,6 +665,146 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     );
   };
 
+  const itinEl = (
+        <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.itinContent}>
+          {canEdit ? (
+            <View style={styles.planActions}>
+              <TouchableOpacity style={[styles.addExpBtn, { flex: 1 }]} onPress={() => setAddOpen(true)} accessibilityRole="button">
+                <Icon name="plus" size={16} color={colors.accent} />
+                <AppText variant="bodySemi" color={colors.accent}>Add a place</AppText>
+              </TouchableOpacity>
+              {(itin?.items?.length ?? 0) > 0 && !isCompleted ? (
+                <TouchableOpacity style={[styles.addExpBtn, styles.whatIfBtn]} onPress={() => setWhatIfOpen(true)} accessibilityRole="button" accessibilityLabel="What if: explore changes">
+                  <Icon name="spark" size={16} color={colors.accent2} />
+                  <AppText variant="bodySemi" color={colors.accent2}>What if…?</AppText>
+                </TouchableOpacity>
+              ) : null}
+            </View>
+          ) : null}
+
+          {(itin?.items?.length ?? 0) > 0 ? (
+            <View style={styles.planSummary}>
+              <AppText variant="caption" color={colors.textLo}>
+                {[
+                  `${totals.stops} stop${totals.stops === 1 ? '' : 's'}`,
+                  totals.completed ? `${totals.completed} done` : null,
+                  totals.total > 0 ? `${totals.isEstimate ? '~' : ''}${formatMoney(totals.total, trip?.currency)} pp` : null,
+                  totals.unpriced ? `${totals.unpriced} unpriced` : null,
+                  totals.finish ? `ends ~${totals.finish}` : null,
+                  totals.mustVisit ? `${totals.mustVisit} must-visit` : null,
+                ].filter(Boolean).join('  ·  ')}
+              </AppText>
+              {conflicts.slice(0, 2).map((c) => (
+                <AppText key={`${c.prevId}:${c.itemId}`} variant="caption" color={colors.danger}>{c.text}</AppText>
+              ))}
+            </View>
+          ) : null}
+
+          {days.length === 0 ? (
+            <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noItems')}</AppText>
+          ) : days.map(([day, items]) => {
+            const showTimes = items.some((it) => it.startTime);
+            return (
+              <View key={day} style={styles.daySection}>
+                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{day}</AppText> : null}
+                {items.map((it, idx) => renderStop(it, items, idx, showTimes))}
+              </View>
+            );
+          })}
+
+          {isAdmin ? (
+            <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
+              {adminDelete.isPending
+                ? <ActivityIndicator color={colors.danger} />
+                : <AppText variant="label" color={colors.danger}>🗑  {t('coordination.deletePlan')}</AppText>}
+            </TouchableOpacity>
+          ) : null}
+        </ScrollView>
+  );
+
+  const moneyEl = (
+        <TripMoneyPanel
+          tripId={tripId}
+          participants={itin?.participants ?? []}
+          currency={trip?.currency ?? 'DZD'}
+          userId={userId}
+          canEdit={canEdit}
+          isParticipant={!!myParticipant}
+        />
+  );
+
+  const chatEl = (
+        <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
+          {pinned ? (
+            <View style={styles.pinnedBar}>
+              <AppText variant="caption" color={colors.accent2}>📌 PINNED</AppText>
+              <AppText variant="body" color={colors.textHi} numberOfLines={2}>{pinned.body ?? '…'}</AppText>
+            </View>
+          ) : null}
+          <FlatList
+            data={messages}
+            keyExtractor={(m) => m.id}
+            renderItem={renderMessage}
+            contentContainerStyle={styles.chatContent}
+            keyboardShouldPersistTaps="handled"
+            ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noMessages')}</AppText>}
+          />
+          {!canChat ? (
+            <AppText variant="caption" color={colors.textMute} style={styles.chatClosed}>
+              {isCompleted
+                ? 'This outing has ended. The chat is kept as a record and is read-only.'
+                : 'Only people on this outing can post in its chat.'}
+            </AppText>
+          ) : null}
+          {canChat && replyTo ? (
+            <View style={styles.replyBar}>
+              <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={{ flex: 1 }}>
+                Replying to {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
+              </AppText>
+              <TouchableOpacity onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
+                <Icon name="close" size={16} color={colors.textLo} />
+              </TouchableOpacity>
+            </View>
+          ) : null}
+          <View style={[styles.composer, !canChat && styles.hiddenComposer]}>
+            {canEdit ? (
+              <TouchableOpacity style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
+                <Icon name="plus" size={20} color={colors.textLo} />
+              </TouchableOpacity>
+            ) : null}
+            <TextInput
+              ref={composerRef}
+              style={styles.composerInput}
+              value={draft} onChangeText={setDraft}
+              placeholder="Ask AI anything…" placeholderTextColor={colors.textMute}
+              onSubmitEditing={onSend} returnKeyType="send"
+              // Keep the keyboard up and the cursor in the box between messages.
+              // Native RN 0.81 reads submitBehavior; react-native-web 0.21 only blurOnSubmit.
+              submitBehavior="submit"
+              blurOnSubmit={false}
+            />
+            {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
+                posts a plain group message (free). Return defaults to the free Send. */}
+            <TouchableOpacity
+              style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
+              onPress={onAskAi}
+              disabled={!draft.trim()}
+              accessibilityLabel={t('coordination.askAi')}
+            >
+              {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
+              onPress={onSend}
+              disabled={!draft.trim()}
+              accessibilityLabel="Send"
+            >
+              <Icon name="send" size={18} color={colors.onAccent} />
+            </TouchableOpacity>
+          </View>
+        </KeyboardAvoidingView>
+  );
+
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       {/* Cinematic hero — the outing's identity: first-stop photo, title, date, friends. */}
@@ -789,7 +932,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <SegmentedTabs
           tabs={[
             { id: 'itinerary', label: t('coordination.itinerary') },
-            { id: 'chat', label: t('coordination.chat') },
+            ...(isDesktop ? [] : [{ id: 'chat', label: t('coordination.chat') }]),
             ...(myParticipant ? [{ id: 'money', label: 'Money' }] : []),
           ]}
           value={tab}
@@ -797,141 +940,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         />
       </View>
 
-      {tab === 'itinerary' ? (
-        <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.itinContent}>
-          {canEdit ? (
-            <View style={styles.planActions}>
-              <TouchableOpacity style={[styles.addExpBtn, { flex: 1 }]} onPress={() => setAddOpen(true)} accessibilityRole="button">
-                <Icon name="plus" size={16} color={colors.accent} />
-                <AppText variant="bodySemi" color={colors.accent}>Add a place</AppText>
-              </TouchableOpacity>
-              {(itin?.items?.length ?? 0) > 0 && !isCompleted ? (
-                <TouchableOpacity style={[styles.addExpBtn, styles.whatIfBtn]} onPress={() => setWhatIfOpen(true)} accessibilityRole="button" accessibilityLabel="What if: explore changes">
-                  <Icon name="spark" size={16} color={colors.accent2} />
-                  <AppText variant="bodySemi" color={colors.accent2}>What if…?</AppText>
-                </TouchableOpacity>
-              ) : null}
-            </View>
-          ) : null}
-
-          {(itin?.items?.length ?? 0) > 0 ? (
-            <View style={styles.planSummary}>
-              <AppText variant="caption" color={colors.textLo}>
-                {[
-                  `${totals.stops} stop${totals.stops === 1 ? '' : 's'}`,
-                  totals.completed ? `${totals.completed} done` : null,
-                  totals.total > 0 ? `${totals.isEstimate ? '~' : ''}${formatMoney(totals.total, trip?.currency)} pp` : null,
-                  totals.unpriced ? `${totals.unpriced} unpriced` : null,
-                  totals.finish ? `ends ~${totals.finish}` : null,
-                  totals.mustVisit ? `${totals.mustVisit} must-visit` : null,
-                ].filter(Boolean).join('  ·  ')}
-              </AppText>
-              {conflicts.slice(0, 2).map((c) => (
-                <AppText key={`${c.prevId}:${c.itemId}`} variant="caption" color={colors.danger}>{c.text}</AppText>
-              ))}
-            </View>
-          ) : null}
-
-          {days.length === 0 ? (
-            <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noItems')}</AppText>
-          ) : days.map(([day, items]) => {
-            const showTimes = items.some((it) => it.startTime);
-            return (
-              <View key={day} style={styles.daySection}>
-                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{day}</AppText> : null}
-                {items.map((it, idx) => renderStop(it, items, idx, showTimes))}
-              </View>
-            );
-          })}
-
-          {isAdmin ? (
-            <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
-              {adminDelete.isPending
-                ? <ActivityIndicator color={colors.danger} />
-                : <AppText variant="label" color={colors.danger}>🗑  {t('coordination.deletePlan')}</AppText>}
-            </TouchableOpacity>
-          ) : null}
-        </ScrollView>
-      ) : tab === 'money' ? (
-        <TripMoneyPanel
-          tripId={tripId}
-          participants={itin?.participants ?? []}
-          currency={trip?.currency ?? 'DZD'}
-          userId={userId}
-          canEdit={canEdit}
-          isParticipant={!!myParticipant}
-        />
-      ) : (
-        <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
-          {pinned ? (
-            <View style={styles.pinnedBar}>
-              <AppText variant="caption" color={colors.accent2}>📌 PINNED</AppText>
-              <AppText variant="body" color={colors.textHi} numberOfLines={2}>{pinned.body ?? '…'}</AppText>
-            </View>
-          ) : null}
-          <FlatList
-            data={messages}
-            keyExtractor={(m) => m.id}
-            renderItem={renderMessage}
-            contentContainerStyle={styles.chatContent}
-            keyboardShouldPersistTaps="handled"
-            ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noMessages')}</AppText>}
-          />
-          {!canChat ? (
-            <AppText variant="caption" color={colors.textMute} style={styles.chatClosed}>
-              {isCompleted
-                ? 'This outing has ended. The chat is kept as a record and is read-only.'
-                : 'Only people on this outing can post in its chat.'}
-            </AppText>
-          ) : null}
-          {canChat && replyTo ? (
-            <View style={styles.replyBar}>
-              <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={{ flex: 1 }}>
-                Replying to {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
-              </AppText>
-              <TouchableOpacity onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
-                <Icon name="close" size={16} color={colors.textLo} />
-              </TouchableOpacity>
-            </View>
-          ) : null}
-          <View style={[styles.composer, !canChat && styles.hiddenComposer]}>
-            {canEdit ? (
-              <TouchableOpacity style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
-                <Icon name="plus" size={20} color={colors.textLo} />
-              </TouchableOpacity>
-            ) : null}
-            <TextInput
-              ref={composerRef}
-              style={styles.composerInput}
-              value={draft} onChangeText={setDraft}
-              placeholder="Ask AI anything…" placeholderTextColor={colors.textMute}
-              onSubmitEditing={onSend} returnKeyType="send"
-              // Keep the keyboard up and the cursor in the box between messages.
-              // Native RN 0.81 reads submitBehavior; react-native-web 0.21 only blurOnSubmit.
-              submitBehavior="submit"
-              blurOnSubmit={false}
-            />
-            {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
-                posts a plain group message (free). Return defaults to the free Send. */}
-            <TouchableOpacity
-              style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
-              onPress={onAskAi}
-              disabled={!draft.trim()}
-              accessibilityLabel={t('coordination.askAi')}
-            >
-              {send.isPending ? <ActivityIndicator color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
-            </TouchableOpacity>
-            <TouchableOpacity
-              style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
-              onPress={onSend}
-              disabled={!draft.trim()}
-              accessibilityLabel="Send"
-            >
-              <Icon name="send" size={18} color={colors.onAccent} />
-            </TouchableOpacity>
-          </View>
-        </KeyboardAvoidingView>
-      )}
+      {isDesktop ? (
+        <View style={styles.deskRow}>
+          <View style={styles.deskMain}>{tab === 'money' ? moneyEl : itinEl}</View>
+          {myParticipant ? <View style={styles.deskChat}>{chatEl}</View> : null}
+        </View>
+      ) : tab === 'itinerary' ? itinEl : tab === 'money' ? moneyEl : chatEl}
 
       {isVisitor ? (
         <View style={styles.subscribeBar}>
@@ -1056,6 +1070,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  deskRow: { flex: 1, flexDirection: 'row', minHeight: 0 },
+  deskMain: { flex: 1, minWidth: 0 },
+  deskChat: { width: 400, borderLeftWidth: 1, borderLeftColor: colors.line, backgroundColor: colors.bgBase },
   planActions: { flexDirection: 'row', gap: space.sm },
   whatIfBtn: { paddingHorizontal: space.md, borderColor: colors.accent2 },
   planSummary: { gap: 4, marginBottom: space.md, paddingHorizontal: 2 },

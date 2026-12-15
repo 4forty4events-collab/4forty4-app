@@ -9,7 +9,8 @@ import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { fetchSavedItems } from '../lib/saves';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollections, useCreateCollection } from '../lib/collections/hooks';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
+import { CoverImage } from '../components/ui/CoverImage';
 import { Button } from '../components/ui/Button';
 import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
@@ -23,12 +24,12 @@ const TABS = [
   { key: 'collections', label: 'Collections' },
 ];
 
-function SavedTile({ item, onOpen, onMenu }) {
+function SavedTile({ item, onOpen, onMenu, width }) {
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
-    <Pressable style={styles.tile} onPress={onOpen}>
+    <Pressable style={[styles.tile, width ? { width, flex: 0 } : null]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
-        <Image source={{ uri: item.imageUrl }} style={styles.tileImage} />
+        <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={item.category ?? 'place'} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
           <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'place'}</AppText>
@@ -64,6 +65,11 @@ function CollectionCard({ collection, onPress }) {
 }
 
 export default function SavedScreen({ navigation }) {
+  // Phones: two columns. Desktop: as many ~230 px tiles as the measure holds.
+  const { isDesktop, contentW, gutter } = useLayout();
+  const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
+  const cols = isDesktop ? columnsFor(measure, 230, space.md, 6) : 2;
+  const tileW = isDesktop ? Math.floor((measure - space.md * (cols - 1)) / cols) : null;
   const { session, loading: sessionLoading } = useSession();
   const userId = session?.user?.id ?? null;
 
@@ -165,16 +171,17 @@ export default function SavedScreen({ navigation }) {
         </View>
       ) : (
         <FlatList
-          key="saved-grid"
+          key={`saved-grid-${cols}`}
           style={styles.list}
           data={items}
           keyExtractor={(item) => `${item.kind}-${item.id}`}
-          numColumns={2}
+          numColumns={cols}
           columnWrapperStyle={styles.column}
-          contentContainerStyle={styles.listContent}
+          contentContainerStyle={[styles.listContent, isDesktop && { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]}
           renderItem={({ item }) => (
             <SavedTile
               item={item}
+              width={tileW}
               onOpen={() => navigation.navigate('ListingDetail', { item })}
               onMenu={() => setMenuItem(item)}
             />
