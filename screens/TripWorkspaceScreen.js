@@ -35,6 +35,7 @@ import { appendSortOrder } from '../components/coordination/AddToTripSheet';
 import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { AuthGateway } from '../components/auth/AuthGateway';
+import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -119,7 +120,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [replyTo, setReplyTo] = useState(null);           // message being replied to
   const composerRef = useRef(null);
   const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
-  const { data: itin, isFetched: itinFetched, isError: itinError } = useTripItinerary(tripId);
+  const { data: itin, isFetched: itinFetched, isError: itinError, offlineSavedAt } = useTripItinerary(tripId, session?.user?.id ?? null);
   const trip = itin?.trip;
   const title = trip?.title ?? titleParam ?? '';
 
@@ -833,6 +834,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+      <OfflineBanner savedAt={offlineSavedAt} />
       {/* Cinematic hero — the outing's identity: first-stop photo, title, date, friends. */}
       <View style={styles.hero}>
         {heroCover

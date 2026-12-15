@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { supabase } from '../lib/supabase';
+import { clearAllSnapshots } from '../lib/offline/offlinePack';
 
 const SessionContext = createContext(undefined);
 
@@ -27,7 +28,7 @@ export function SessionProvider({ children }) {
     const { data: listener } = supabase.auth.onAuthStateChange((_event, newSession) => {
       setSession(newSession);
       if (newSession) loadProfile(newSession.user.id);
-      else setProfile(null);
+      else { setProfile(null); clearAllSnapshots(); } // signed out: no saved outings stay behind
     });
 
     return () => listener.subscription.unsubscribe();

@@ -16,6 +16,7 @@ import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } fr
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { imageVariant } from '../lib/images/variants';
+import { OfflineBanner } from '../components/offline/OfflineBanner';
 
 // Cover fallback (no stop photo yet) + the AI planner card use the brand gradient.
 const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
@@ -147,7 +148,7 @@ export default function TripsScreen({ navigation }) {
   const { t } = useLocale();
   const insets = useSafeAreaInsets();
   const userId = session?.user?.id ?? null;
-  const { data: trips = [], isLoading: tripsLoading } = useMyTrips(userId);
+  const { data: trips = [], isLoading: tripsLoading, offlineSavedAt: tripsOfflineAt } = useMyTrips(userId);
   const { data: plans = [], isLoading: plansLoading, refetch: refetchPlans } = useQuery({
     queryKey: ['plans', userId ?? null],
     queryFn: () => fetchPlans(userId),
@@ -251,6 +252,7 @@ export default function TripsScreen({ navigation }) {
       </View>
 
         <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }, isDesktop && { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]} showsVerticalScrollIndicator={false}>
+          <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
           <View style={isDesktop ? styles.deskPair : null}>
           {/* Outing planner: composes a day from real places (deterministic, no AI). */}
           <TouchableOpacity style={[styles.aiCard, isDesktop && { flex: 1 }]} onPress={() => navigation.navigate('Architect')} activeOpacity={0.9}>

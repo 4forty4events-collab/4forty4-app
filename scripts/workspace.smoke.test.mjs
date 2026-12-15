@@ -73,7 +73,7 @@ const HOOKS = {
   useSession: () => ({ session: fixture.userId ? { user: { id: fixture.userId } } : null, profile: { is_admin: false } }),
   useLocale: () => ({ t: (k) => k, locale: 'en' }),
   useQueryClient: () => ({ invalidateQueries: () => {}, setQueryData: () => {}, cancelQueries: async () => {}, getQueryData: () => undefined }),
-  useTripItinerary: () => ({ data: fixture.itin }),
+  useTripItinerary: () => ({ data: fixture.itin, isFetched: fixture.itinFetched ?? true, isError: !!fixture.itinError, offlineSavedAt: fixture.offlineAt ?? null }),
   useTripMessages: () => ({ data: fixture.messages }),
   useTripChatReads: () => ({ data: fixture.reads ?? [] }),
   useTripPresence: () => ({ data: fixture.presence ?? [] }),
@@ -83,9 +83,14 @@ const HOOKS = {
 };
 const hookFor = (name) => HOOKS[name] ?? (() => ({ ...mutation(), data: undefined, refetch: async () => ({}) }));
 
+// Stand-ins that keep a real component's contract where a test depends on it.
+const COMPONENTS = {
+  OfflineBanner: ({ savedAt }) => (savedAt ? React.createElement('div', null, `Offline copy saved ${savedAt}`) : null),
+};
 const genericModule = (spec) => new Proxy({ __esModule: true }, {
   get: (t, k) => {
     if (k in t) return t[k];
+    if (typeof k === 'string' && k in COMPONENTS) return COMPONENTS[k];
     if (typeof k !== 'string') return undefined;
     if (k === 'default') return host(spec);
     if (k.startsWith('use')) return hookFor(k);
@@ -211,6 +216,34 @@ t('signed-out viewer renders without crashing', () => {
 console.error = origError;
 Module._load = origLoad;
 const w = Math.max(...results.map((r) => r[1].length));
+
+t('offline pack: a saved copy renders the plan and hands the banner its saved time', () => {
+  setFixture(); const at = new Date(Date.now() - 2 * 3600e3).toISOString(); fixture.offlineAt = at;
+  const html = render('itinerary');
+  assert.ok(html.includes(at), 'OfflineBanner did not receive savedAt');
+  assert.match(text(html), /Stop a/);
+  fixture.offlineAt = null;
+});
+t('live data: the banner gets no saved time', () => {
+  setFixture();
+  assert.doesNotMatch(text(render('itinerary')), /Offline copy/);
+});
+t('an outing you can no longer open says so (no empty shell)', () => {
+  setFixture(); fixture.itin = { trip: null, participants: [], items: [] };
+  const out = text(render('itinerary'));
+  assert.match(out, /This outing isn't available/);
+  assert.match(out, /no longer part of it/);
+});
+t('a failed load with no saved copy says it could not be loaded', () => {
+  setFixture(); fixture.itin = undefined; fixture.itinError = true;
+  assert.match(text(render('itinerary')), /couldn't be loaded/);
+  fixture.itinError = false;
+});
+t('a guest opening an outing link gets the sign-in gateway, not the outing', () => {
+  setFixture({ userId: null });
+  assert.doesNotMatch(text(render('itinerary')), /Stop a/);
+});
+
 for (const [s, n, m] of results) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
