@@ -4,7 +4,8 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { LinearGradient } from 'expo-linear-gradient';
-import { Swipeable } from 'react-native-gesture-handler';
+// ReanimatedSwipeable: the legacy `Swipeable` is gone in gesture-handler 3 (SDK 58).
+import ReanimatedSwipeable from 'react-native-gesture-handler/ReanimatedSwipeable';
 import { useQueryClient } from '@tanstack/react-query';
 import { supabase } from '../lib/supabase';
 import { addSave, removeSave } from '../lib/saves';
@@ -563,9 +564,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
         {canEdit && !inert ? (
           <View style={styles.stopFlex}>
-            <Swipeable renderRightActions={() => (
+            <ReanimatedSwipeable friction={2} rightThreshold={40} renderRightActions={() => (
               <TouchableOpacity style={styles.swipeDelete} onPress={() => removeItem.mutate(it.id)}><Icon name="trash" size={22} color="#fff" /></TouchableOpacity>
-            )}>{card}</Swipeable>
+            )}>{card}</ReanimatedSwipeable>
           </View>
         ) : (
           <View style={styles.stopFlex}>{card}</View>
