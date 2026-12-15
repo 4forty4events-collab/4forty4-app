@@ -4,6 +4,7 @@ import { CoverImage } from '../ui/CoverImage';
 import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // The canonical discovery card (dark). Renders any FeedItem (venue or event) and
 // adds the discovery-era signals: distance (from PostGIS) and rating (from Google).
@@ -57,7 +58,8 @@ function ImageBlock({ item, height }) {
   return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={item.category ?? 'other'} />;
 }
 
-export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge }) {
+export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge, saved, onToggleSave }) {
+  const { t: tr } = useLocale();
   const isEvent = item.kind === 'event';
   const accent = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   const imgH = imageHeight ?? (width ? 120 : 170);
@@ -67,11 +69,12 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
     ? (item.venueName ? `at ${item.venueName}` : null)
     : [item.city, item.address].filter(Boolean).join(' · ') || null;
 
-  return (
+  const card = (
     <TouchableOpacity
       style={[styles.card, width ? { width } : styles.cardFull]}
       onPress={onPress}
       activeOpacity={0.85}
+      accessibilityRole="button"
     >
       <View style={[styles.imageArea, { height: imgH }]}>
         <ImageBlock item={item} height={imgH} />
@@ -85,7 +88,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
             <AppText variant="caption" color={colors.textHi}>{distance}</AppText>
           </View>
         )}
-        <View style={styles.kindPill}>
+        <View style={[styles.kindPill, onToggleSave && styles.kindPillShift]}>
           <AppText variant="caption" color={colors.textHi}>{isEvent ? 'EVENT' : 'PLACE'}</AppText>
         </View>
         {badge && !onAddToTrip && (
@@ -121,6 +124,23 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
       </View>
     </TouchableOpacity>
   );
+  if (!onToggleSave) return card;
+  return (
+    <View style={width ? { width } : null}>
+      {card}
+      <Pressable
+        accessibilityRole="button"
+        aria-pressed={!!saved}
+        accessibilityState={{ selected: !!saved }}
+        accessibilityLabel={`${saved ? tr('ui.saved') : tr('ui.save')}: ${item.title}`}
+        onPress={() => onToggleSave(item, !saved)}
+        hitSlop={6}
+        style={({ hovered, pressed }) => [styles.saveBtn, (hovered || pressed) && styles.saveBtnOn]}
+      >
+        <Icon name="bookmark" size={17} fill={!!saved} color={saved ? colors.accent : colors.textHi} />
+      </Pressable>
+    </View>
+  );
 }
 
 const styles = StyleSheet.create({
@@ -133,6 +153,9 @@ const styles = StyleSheet.create({
   distanceBadge: { position: 'absolute', bottom: 8, right: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
   addTripBtn: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
   newBadge: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
+  kindPillShift: { right: 52 },
+  saveBtn: { position: 'absolute', top: 6, right: 6, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder },
+  saveBtnOn: { backgroundColor: colors.bgElevated2 },
   kindPill: { position: 'absolute', top: 8, right: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
   cardBody: { padding: space.md },
   subtitle: { marginTop: 2, marginBottom: space.sm },

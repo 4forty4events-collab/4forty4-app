@@ -2,31 +2,33 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { RadarPulse } from './RadarPulse';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // The Radar entry on Discover — a full-width editorial card between shelf sections.
 // Taps open the Radar screen (a live scan of what's around you).
 export function RadarTeaserCard({ onPress, style }) {
+  const { t: tr } = useLocale();
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel="Open Radar: what’s around you right now"
+      accessibilityLabel={tr('ui.radarA11y')}
       style={({ pressed }) => [styles.card, pressed && styles.pressed, style]}
     >
-      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>RADAR · LIVE SCAN</AppText>
+      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>{tr('ui.radarEyebrow')}</AppText>
 
       <View style={styles.row}>
         <RadarPulse size={50} />
 
         <View style={styles.body}>
-          <AppText variant="bodySemi" style={styles.title}>Purday Radar</AppText>
+          <AppText variant="bodySemi" style={styles.title}>{tr('ui.radarTitle')}</AppText>
           <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.subtitle}>
-            See what’s open, on and worth it around you — with where every result comes from.
+            {tr('ui.radarBody')}
           </AppText>
         </View>
 
         <View style={styles.toggleWrap}>
-          <AppText variant="label" color={colors.accent}>Scan ›</AppText>
+          <AppText variant="label" color={colors.accent}>{`${tr('ui.scan')} ›`}</AppText>
         </View>
       </View>
     </Pressable>

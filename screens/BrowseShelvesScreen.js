@@ -21,7 +21,7 @@ import { BrandLogo } from '../components/common/BrandLogo';
 import { getSeason } from '../lib/discovery/seasons';
 import { useUnreadCount } from '../lib/notifications/hooks';
 import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
-import { MARKETS } from '../lib/markets';
+import { MARKETS, marketLabel as localMarketLabel } from '../lib/markets';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
@@ -59,20 +59,20 @@ const COUNTRY_L10N = {
 // a separate page). `null` key = All (shows the full curated experience); every other
 // key swaps the main list to a single filtered query and hides the curated shelves.
 const FILTERS = [
-  { key: 'all', label: 'All' },
-  { key: 'trending', label: '🔥 Trending' },
-  { key: 'nightlife', label: '🌙 Nightlife' },
-  { key: 'restaurant', label: '🍽️ Food' },
-  { key: 'tonight', label: '📅 Tonight' },
+  { key: 'all', label: 'discover.chipAll' },
+  { key: 'trending', label: 'discover.chipTrending' },
+  { key: 'nightlife', label: 'discover.chipNightlife' },
+  { key: 'restaurant', label: 'discover.chipFood' },
+  { key: 'tonight', label: 'discover.chipTonight' },
 ];
 
 // Time-of-day copy, from the DEVICE's local clock. Morning 05:00-11:59, afternoon
 // 12:00-16:59, evening/night 17:00-04:59 (so the small hours still read "tonight").
 function dayPart(now = new Date()) {
   const hour = now.getHours();
-  if (hour >= 5 && hour < 12) return { key: 'morning', greeting: 'Good Morning', subtitle: "What's the plan for today?" };
-  if (hour >= 12 && hour < 17) return { key: 'afternoon', greeting: 'Good Afternoon', subtitle: "What's the plan for this afternoon?" };
-  return { key: 'evening', greeting: 'Good Evening', subtitle: "What's the plan for tonight?" };
+  if (hour >= 5 && hour < 12) return { key: 'morning', greeting: 'discover.morning', subtitle: 'discover.morningSub' };
+  if (hour >= 12 && hour < 17) return { key: 'afternoon', greeting: 'discover.afternoon', subtitle: 'discover.afternoonSub' };
+  return { key: 'evening', greeting: 'discover.evening', subtitle: 'discover.eveningSub' };
 }
 
 function firstNameOf(session) {
@@ -110,7 +110,7 @@ export default function BrowseShelvesScreen({ navigation }) {
   const firstName = firstNameOf(session);
 
   const isAdmin = !!(session && profile?.is_admin);
-  const { language } = useLocale();
+  const { language, t } = useLocale();
   const basePlace = COUNTRY[market] ?? COUNTRY.DZ;
   const place = { ...basePlace, ...(COUNTRY_L10N[language]?.[market] ?? {}) };
   const marketLabel = place.country;
@@ -177,10 +177,10 @@ export default function BrowseShelvesScreen({ navigation }) {
   const quickActions = [
     isAdmin
       ? { icon: 'plus', label: 'Add Place', onPress: () => navigation.navigate('ParseListingTest') }
-      : { icon: 'bookmark', label: 'Saved', onPress: () => navigation.navigate('SavedTab') },
-    { icon: 'directions', label: 'Outings', onPress: () => navigation.navigate('TripsTab') },
-    { icon: 'calendar', label: 'Events', onPress: () => navigation.navigate('DailyPulse') },
-    { icon: 'pin', label: 'Map', onPress: () => navigation.navigate('Nearby', { initialView: 'map' }) },
+      : { icon: 'bookmark', label: t('discover.quickSaved'), onPress: () => navigation.navigate('SavedTab') },
+    { icon: 'directions', label: t('discover.quickOutings'), onPress: () => navigation.navigate('TripsTab') },
+    { icon: 'calendar', label: t('discover.quickEvents'), onPress: () => navigation.navigate('DailyPulse') },
+    { icon: 'pin', label: t('discover.quickMap'), onPress: () => navigation.navigate('Nearby', { initialView: 'map' }) },
   ];
 
   // Header pieces, composed differently per form factor: phones stack them in one
@@ -195,7 +195,7 @@ export default function BrowseShelvesScreen({ navigation }) {
             space-between; the mark is the fixed anchor, the country label shrinks. */}
         <View style={styles.topBarLeft}>
           <BrandLogo variant="symbol" size="md" />
-          <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={`Exploring ${place.country}. Tap to change country.`}>
+          <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={t('discover.exploringA11y', { country: place.country })}>
             <AppText variant="label" style={styles.flag}>{place.flag}</AppText>
             <AppText variant="label" color={colors.textHi}>{place.country}</AppText>
             <AppText variant="caption" color={colors.textLo}>· {place.city}</AppText>
@@ -203,7 +203,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           </TouchableOpacity>
         </View>
         {session && (
-          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel="Notifications">
+          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel={t('discover.notifications')}>
             <Icon name="bell" size={20} color={colors.textHi} />
             {unread > 0 && (
               <View style={styles.badge}><AppText variant="caption" color="#fff">{unread > 99 ? '99+' : unread}</AppText></View>
@@ -219,12 +219,12 @@ export default function BrowseShelvesScreen({ navigation }) {
       {/* Greeting + the AI shortcut. */}
       <View style={styles.greetRow}>
         <View style={styles.greetText}>
-          <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
-          <AppText variant="body" color={colors.textLo}>{part.subtitle}</AppText>
+          <AppText variant="display" style={styles.greeting}>{t(part.greeting)}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
+          <AppText variant="body" color={colors.textLo}>{t(part.subtitle)}</AppText>
         </View>
-        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing">
+        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel={t('discover.planA11y')}>
           <Icon name="spark" size={15} color={colors.accent} fill />
-          <AppText variant="label" color={colors.accent}>Plan</AppText>
+          <AppText variant="label" color={colors.accent}>{t('discover.plan')}</AppText>
         </TouchableOpacity>
       </View>
 
@@ -236,9 +236,9 @@ export default function BrowseShelvesScreen({ navigation }) {
       <View style={styles.searchRow}>
         <TouchableOpacity style={styles.searchBox} onPress={() => navigation.navigate('Search')} activeOpacity={0.7}>
           <Icon name="search" size={17} color={colors.textMute} />
-          <AppText variant="body" color={colors.textMute}>Search places, events, cafés…</AppText>
+          <AppText variant="body" color={colors.textMute}>{t('discover.searchPh')}</AppText>
         </TouchableOpacity>
-        <TouchableOpacity accessibilityRole="button" style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel="Filters">
+        <TouchableOpacity accessibilityRole="button" style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel={t('discover.filters')}>
           <Icon name="settings" size={19} color={colors.textHi} />
         </TouchableOpacity>
       </View>
@@ -251,7 +251,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           restores the full curated experience; the rest swap in a single filtered list. */}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipScroll} contentContainerStyle={styles.chipScrollContent}>
         {FILTERS.map((f) => (
-          <Chip key={f.key} label={f.label} selected={filter === f.key} onPress={() => setFilter(f.key)} />
+          <Chip key={f.key} label={t(f.label)} selected={filter === f.key} onPress={() => setFilter(f.key)} />
         ))}
       </ScrollView>
 
@@ -300,9 +300,9 @@ export default function BrowseShelvesScreen({ navigation }) {
     <>
           {/* Featured Today — today's live events (falls back to featured venues). */}
           <View style={styles.sectionHead}>
-            <AppText variant="title" style={styles.sectionTitle}>Featured Today</AppText>
+            <AppText variant="title" style={styles.sectionTitle}>{t('discover.featuredToday')}</AppText>
             <TouchableOpacity onPress={() => navigation.navigate('DailyPulse')} hitSlop={8}>
-              <AppText variant="label" color={colors.accent2}>See all</AppText>
+              <AppText variant="label" color={colors.accent2}>{t('discover.seeAll')}</AppText>
             </TouchableOpacity>
           </View>
           <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} containerWidth={isDesktop ? heroW : undefined} maxHeight={isDesktop ? 400 : undefined} />
@@ -350,8 +350,8 @@ export default function BrowseShelvesScreen({ navigation }) {
           <TravelersRow
             travelers={explorers}
             viewerId={userId}
-            title={explorersAreReasoned ? 'Explore with' : 'Travelers Nearby'}
-            subtitle={explorersAreReasoned ? 'People you share something with' : `Active in ${place.country}`}
+            title={explorersAreReasoned ? t('discover.exploreWith') : t('discover.travelersNearby')}
+            subtitle={explorersAreReasoned ? t('discover.shareSomething') : t('discover.activeIn', { country: place.country })}
             onOpenProfile={(id) => navigation.navigate('PublicProfile', { userId: id })}
             onRequireAuth={() => navigation.navigate('SignIn')}
           />
@@ -359,15 +359,15 @@ export default function BrowseShelvesScreen({ navigation }) {
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
         <Shelf
-          title="The Daily Pulse"
-          subtitle="Happening tonight"
+          title={t('discover.dailyPulse')}
+          subtitle={t('discover.happeningTonight')}
           query={weekendQuery}
           onPressItem={onPressItem}
           onSeeAll={() => navigation.navigate('DailyPulse')}
         />
 
         <LazyShelf estHeight={260}><InlineDrop market={market} /></LazyShelf>
-        <LazyShelf><Shelf title="Premium Curated Spaces" subtitle="Elite lounges & venues" query={topRatedQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf title={t('discover.premium')} subtitle={t('discover.premiumSub')} query={topRatedQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf estHeight={220}><MerchPromoCard market={market} onPress={() => navigation.navigate('Merch')} /></LazyShelf>
 
         {session && (
@@ -375,33 +375,33 @@ export default function BrowseShelvesScreen({ navigation }) {
         )}
         {coords && (
           <LazyShelf>
-            <Shelf title="Around You" subtitle="A short walk away" query={nearbyQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Nearby')} />
+            <Shelf title={t('discover.aroundYou')} subtitle={t('discover.shortWalk')} query={nearbyQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Nearby')} />
           </LazyShelf>
         )}
 
         {/* Trending — tall Netflix-style posters. */}
-        <LazyShelf estHeight={320}><Shelf title="Trending This Weekend" subtitle="Popular right now" query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf estHeight={320}><Shelf title={t('discover.trendingWeekend')} subtitle={t('discover.popularNow')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
         {!isDesktop ? <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf> : null}
 
-        <LazyShelf><Shelf title="Hidden gems" subtitle="Underrated, highly rated" query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf title={season.label} subtitle={season.subtitle} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
 
         {/* Recently Added — compact cards with a NEW badge. */}
-        <LazyShelf estHeight={240}><Shelf title="Recently Added" subtitle="Just added" query={newestQuery} variant="new" onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf estHeight={240}><Shelf title={t('discover.recentlyAdded')} subtitle={t('discover.justAdded')} query={newestQuery} variant="new" onPressItem={onPressItem} /></LazyShelf>
 
         {/* Explore by Vibe — mood collections replacing the old category rail. */}
         <LazyShelf estHeight={150}>
           <View style={styles.vibeWrap}>
             <View style={styles.sectionHead}>
-              <AppText variant="title" style={styles.sectionTitle}>Explore by Vibe</AppText>
+              <AppText variant="title" style={styles.sectionTitle}>{t('discover.byVibe')}</AppText>
             </View>
             <VibeCollections onPick={(category) => navigation.navigate('Feed', { category })} />
           </View>
         </LazyShelf>
 
         <LazyShelf estHeight={220}><BlueprintShelf navigation={navigation} /></LazyShelf>
-        <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>ALL EXPERIENCES</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('discover.allExperiences')}</AppText>
       </View>
         </>
       )}
@@ -416,11 +416,11 @@ export default function BrowseShelvesScreen({ navigation }) {
         ListHeaderComponent={listHeader}
         enableAddToTrip
         lazyShelves
-        emptyText={isAll ? `No experiences yet in ${marketLabel}` : 'Nothing in this filter yet — try another.'}
+        emptyText={isAll ? t('discover.emptyAll', { place: marketLabel }) : t('discover.emptyFilter')}
       />
 
       {/* Lightweight country switch — swap the whole catalog without leaving Discover. */}
-      <Sheet visible={countryOpen} onClose={() => setCountryOpen(false)} title="Choose your country" avoidKeyboard={false}>
+      <Sheet visible={countryOpen} onClose={() => setCountryOpen(false)} title={t('discover.chooseCountry')} avoidKeyboard={false}>
         {MARKETS.map((m) => {
           const selected = market === m.code;
           return (
@@ -430,12 +430,12 @@ export default function BrowseShelvesScreen({ navigation }) {
               disabled={!m.live}
               activeOpacity={0.7}
               onPress={() => { setMarket(m.code); setCountryOpen(false); }}
-              accessibilityLabel={m.live ? `Switch to ${m.label}` : `${m.label}, coming soon`}
+              accessibilityLabel={m.live ? t('discover.switchTo', { country: localMarketLabel(m.code, language) }) : t('discover.soonA11y', { country: localMarketLabel(m.code, language) })}
             >
               <AppText style={styles.countryFlag}>{m.flag}</AppText>
-              <AppText variant="bodyMed" color={m.live ? colors.textHi : colors.textMute} style={styles.countryLabel}>{m.label}</AppText>
+              <AppText variant="bodyMed" color={m.live ? colors.textHi : colors.textMute} style={styles.countryLabel}>{localMarketLabel(m.code, language)}</AppText>
               {!m.live ? (
-                <AppText variant="caption" color={colors.textMute}>Coming soon</AppText>
+                <AppText variant="caption" color={colors.textMute}>{t('discover.comingSoon')}</AppText>
               ) : selected ? (
                 <Icon name="check" size={20} color={colors.accent} />
               ) : null}

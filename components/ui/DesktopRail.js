@@ -18,6 +18,7 @@ import { useSession } from '../../providers/SessionProvider';
 import { useMarket } from '../../providers/MarketProvider';
 import { marketLabel } from '../../lib/markets';
 import { useUnreadCount } from '../../lib/notifications/hooks';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Where each rail entry goes. `tab` entries live in the bottom-tab navigator.
 const SPACES = [
@@ -50,6 +51,8 @@ const ADMIN = [
 
 export function DesktopRail({ width, current, onNavigate }) {
   const compact = width < RAIL.full;
+  const { t, language } = useLocale();
+  const navLabel = (s) => { const v = t(`nav.${s}`); return v === `nav.${s}` ? s : v; };
   const { session, profile } = useSession();
   const { market } = useMarket();
   const userId = session?.user?.id ?? null;
@@ -60,7 +63,8 @@ export function DesktopRail({ width, current, onNavigate }) {
     const active = current === e.key;
     const TabIcon = e.tab ? NAV_ICONS[e.key] : null;
     const badge = e.badge === 'notif' && unread > 0 ? (unread > 99 ? '99+' : String(unread)) : null;
-    const name = badge ? `${e.label}, ${badge} unread` : e.label;
+    const label = navLabel(e.label);
+    const name = badge ? `${label}, ${t('nav.unread', { n: badge })}` : label;
     return (
       <Pressable
         key={`${group}:${e.key}`}
@@ -82,11 +86,11 @@ export function DesktopRail({ width, current, onNavigate }) {
         </View>
         {compact ? (
           <AppText variant="caption" color={active ? colors.accent : colors.textMute} numberOfLines={1} style={styles.compactLabel}>
-            {e.label.split(' ')[0]}
+            {label.split(' ')[0]}
           </AppText>
         ) : (
           <>
-            <AppText variant="bodyMed" color={active ? colors.textHi : colors.textLo} numberOfLines={1} style={{ flex: 1 }}>{e.label}</AppText>
+            <AppText variant="bodyMed" color={active ? colors.textHi : colors.textLo} numberOfLines={1} style={{ flex: 1 }}>{label}</AppText>
             {badge ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{badge}</AppText></View> : null}
           </>
         )}
@@ -106,19 +110,19 @@ export function DesktopRail({ width, current, onNavigate }) {
     <View
       style={[styles.rail, { width }]}
       accessibilityRole={Platform.OS === 'web' ? 'navigation' : undefined}
-      aria-label="Main navigation"
+      aria-label={navLabel('Main navigation')}
     >
       <View style={[styles.brand, compact && styles.brandCompact]}>
         <AppText style={[styles.wordmark, compact && styles.wordmarkCompact]} accessibilityRole="header">
           {compact ? 'P' : 'Purday'}
         </AppText>
-        {!compact && market ? <AppText variant="caption" color={colors.textMute}>{marketLabel(market).toUpperCase()}</AppText> : null}
+        {!compact && market ? <AppText variant="caption" color={colors.textMute}>{language === 'en' ? marketLabel(market).toUpperCase() : marketLabel(market, language)}</AppText> : null}
       </View>
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         {section(null, SPACES, 'spaces')}
-        {section('Explore', EXPLORE, 'explore')}
-        {userId ? section('Yours', MINE, 'mine') : null}
-        {section('Store', STORE, 'store')}
+        {section(navLabel('Explore'), EXPLORE, 'explore')}
+        {userId ? section(navLabel('Yours'), MINE, 'mine') : null}
+        {section(navLabel('Store'), STORE, 'store')}
         {isAdmin ? section('Admin', ADMIN, 'admin') : null}
         {!userId ? (
           <View style={styles.section}>

@@ -113,8 +113,8 @@ export default function SavedScreen({ navigation }) {
 
 
   const emptyText = tab === 'wishlist'
-    ? 'Nothing on your wishlist yet — tap the bookmark on a place you want to visit.'
-    : 'You haven’t saved anything yet — browse and tap the heart.';
+    ? t('travel.emptyWishlist')
+    : t('travel.emptySaved');
 
   // One line under the header: device saves for guests, or the result of the merge.
   const savedBanner = !session ? (

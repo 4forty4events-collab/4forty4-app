@@ -3,6 +3,7 @@ import { View, Text, Pressable, Animated, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
 import { NAV_ICONS, ExploreIcon } from './NavIcons';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Distinctive but self-explanatory names — a step up from the generic
 // Explore/Saved/Trips set (which reads like every travel app) while staying
@@ -23,6 +24,8 @@ const POD_PAD = 6; // pod inner padding; the capsule insets to this on all sides
 // are bespoke. Motion (capsule slide + icon glow) respects reduce-motion.
 export function FloatingTabBar({ state, navigation }) {
   const insets = useSafeAreaInsets();
+  const { t, language } = useLocale();
+  const navLabel = (s) => { const v = t(`nav.${s}`); return v === `nav.${s}` ? s : v; };
   const reduced = useReducedMotion();
   const [podWidth, setPodWidth] = useState(0);
 
@@ -47,7 +50,7 @@ export function FloatingTabBar({ state, navigation }) {
         {state.routes.map((route, index) => {
           const focused = state.index === index;
           const Icon = NAV_ICONS[route.name] ?? ExploreIcon;
-          const label = LABELS[route.name] ?? route.name;
+          const label = navLabel(LABELS[route.name] ?? route.name);
           const onPress = () => {
             const event = navigation.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
             if (!focused && !event.defaultPrevented) navigation.navigate(route.name);
@@ -64,7 +67,7 @@ export function FloatingTabBar({ state, navigation }) {
               <View style={[styles.iconWrap, focused && styles.iconGlow]}>
                 <Icon active={focused} size={22} />
               </View>
-              <Text numberOfLines={1} style={[styles.label, focused ? styles.labelOn : styles.labelOff]}>{label}</Text>
+              <Text numberOfLines={1} style={[styles.label, language === 'ar' && { fontFamily: fonts.arabicSemi, letterSpacing: 0 }, focused ? styles.labelOn : styles.labelOff]}>{label}</Text>
             </Pressable>
           );
         })}

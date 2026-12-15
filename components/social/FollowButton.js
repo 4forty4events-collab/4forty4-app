@@ -1,10 +1,12 @@
 import React from 'react';
 import { TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { AppText, colors, radius, space } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Presentational follow toggle. Filled accent = "Follow", quiet outline =
 // "Following" (so unfollowing reads as the reversible action). Parent owns state.
 export function FollowButton({ isFollowing, loading, onPress, style }) {
+  const { t: tr } = useLocale();
   return (
     <TouchableOpacity
       style={[styles.btn, isFollowing ? styles.following : styles.follow, style]}
@@ -17,7 +19,7 @@ export function FollowButton({ isFollowing, loading, onPress, style }) {
         <ActivityIndicator accessibilityLabel="Loading" size="small" color={isFollowing ? colors.textHi : colors.onAccent} />
       ) : (
         <AppText variant="label" color={isFollowing ? colors.textHi : colors.onAccent}>
-          {isFollowing ? 'Following' : 'Follow'}
+          {isFollowing ? tr('ui.following') : tr('ui.follow')}
         </AppText>
       )}
     </TouchableOpacity>

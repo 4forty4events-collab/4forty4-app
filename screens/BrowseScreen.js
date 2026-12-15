@@ -16,7 +16,8 @@ import { sendMessage } from '../lib/social/messagesRepository';
 import { rankFeed, liveNow } from '../lib/social/feedRanking';
 import { useDwellTracker } from '../lib/social/useDwellTracker';
 import { useProfile } from '../lib/profile/hooks';
-import { addSave, removeSave } from '../lib/saves';
+import { useSaveToggle } from '../lib/useSaveToggle';
+import { GuestSaveToast } from '../components/ui/GuestSaveToast';
 import { PostCard } from '../components/social/PostCard';
 import { PostCommentsSheet } from '../components/social/PostCommentsSheet';
 import { ActivityRow } from '../components/social/ActivityRow';
@@ -62,10 +63,10 @@ export default function BrowseScreen({ navigation, route }) {
   const { session } = useSession();
   const { coords } = useLocation();
   const userId = session?.user?.id ?? null;
+  const { savedMap, toggle: onToggleSave, guestNote, dismissNote } = useSaveToggle();
 
   const initialPill = route?.params?.category && route.params.category !== 'all' ? route.params.category : 'foryou';
   const [pill, setPill] = useState(initialPill);
-  const [savedMap, setSavedMap] = useState({}); // `${kind}-${id}` -> bool
   const [likedMap, setLikedMap] = useState({}); // `${source}-${id}` -> bool
   const [commentPost, setCommentPost] = useState(null); // open comments sheet for this post
   const [reportPost, setReportPost] = useState(null);   // open report sheet for this post
@@ -203,14 +204,6 @@ export default function BrowseScreen({ navigation, route }) {
     navigation.navigate('ListingDetail', place.title ? { item: place } : { id: place.id, kind: place.kind });
   }, [navigation]);
 
-  const onToggleSave = useCallback((target, next) => {
-    if (!target) return;
-    const key = `${target.kind}-${target.id}`;
-    if (!requireAuth()) return;
-    setSavedMap((m) => ({ ...m, [key]: next }));
-    const op = next ? addSave(userId, target.kind, target.id) : removeSave(userId, target.kind, target.id);
-    op.catch(() => setSavedMap((m) => ({ ...m, [key]: !next })));
-  }, [userId, requireAuth]);
 
   const onToggleLike = useCallback((post, next) => {
     const key = `${post.source}-${post.id}`;
@@ -369,6 +362,8 @@ export default function BrowseScreen({ navigation, route }) {
         item={item}
         onPress={() => openPlace(item)}
         onAddToTrip={undefined}
+        saved={!!savedMap[`${item.kind === 'event' ? 'event' : 'venue'}-${item.id}`]}
+        onToggleSave={onToggleSave}
       />
     );
   }, [renderKind, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
@@ -598,6 +593,8 @@ export default function BrowseScreen({ navigation, route }) {
       >
         <Icon name="plus" size={26} color={colors.onAccent} />
       </Pressable>}
+
+      <GuestSaveToast visible={guestNote} onSignIn={() => { dismissNote(); navigation.navigate('SignIn'); }} />
 
       <CreateMenuSheet visible={createOpen} onClose={() => setCreateOpen(false)} onSelect={onCreateSelect} />
       <StoryViewer

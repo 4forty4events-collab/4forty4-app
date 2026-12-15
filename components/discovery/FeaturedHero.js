@@ -7,6 +7,7 @@ import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { hasCoverImage } from '../../lib/feed';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Featured Today — the one deliberately-moving element on Discover. A full-width snap
 // carousel of a handful of standout spots that auto-advances slowly, pauses the instant a
@@ -19,6 +20,7 @@ const GAP = 12;
 const MAX = 5;           // at most a handful of hero slides
 
 function FeaturedCard({ item, width, height, onPress }) {
+  const { t: tr } = useLocale();
   const uri = item.imageUrl || item.imageUrls?.[0];
   const rating = item.rating != null ? Number(item.rating).toFixed(1) : null;
   const where = item.city || item.venueName || item.address || null;
@@ -31,7 +33,7 @@ function FeaturedCard({ item, width, height, onPress }) {
         locations={[0, 0.45, 1]}
         style={StyleSheet.absoluteFill}
       />
-      <View style={styles.tag}><AppText variant="caption" color={colors.textHi}>🔥 Popular</AppText></View>
+      <View style={styles.tag}><AppText variant="caption" color={colors.textHi}>{tr('ui.popular')}</AppText></View>
       <View style={styles.body}>
         <AppText style={styles.title} numberOfLines={1}>{item.title}</AppText>
         {where ? (
@@ -49,7 +51,7 @@ function FeaturedCard({ item, width, height, onPress }) {
             </View>
           ) : <View />}
           <View style={styles.seeMore}>
-            <AppText variant="label" color={colors.onAccent}>See More</AppText>
+            <AppText variant="label" color={colors.onAccent}>{tr('ui.seeMore')}</AppText>
             <Icon name="chevronRight" size={15} color={colors.onAccent} />
           </View>
         </View>

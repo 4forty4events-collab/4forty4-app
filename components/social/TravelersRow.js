@@ -3,6 +3,7 @@ import { View, ScrollView, Image, TouchableOpacity, StyleSheet } from 'react-nat
 import { useToggleFollow } from '../../lib/social/hooks';
 import { FollowButton } from './FollowButton';
 import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Discover's explorer row: people you may want to explore WITH, as a horizontal card row.
 // Parent supplies the list; follow state is optimistic and per-card. Hidden entirely when
@@ -18,6 +19,7 @@ function initialOf(name) {
 }
 
 export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth, subtitle, title = 'Travelers Nearby' }) {
+  const { t: tr } = useLocale();
   const { gutter } = useLayout();
   const [override, setOverride] = useState({}); // id -> bool (optimistic)
   const toggle = useToggleFollow(viewerId);
@@ -51,7 +53,7 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
                   <AppText variant="title" color={colors.textHi}>{initialOf(t.full_name)}</AppText>
                 </View>
               )}
-              <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{t.full_name || 'Traveler'}</AppText>
+              <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{t.full_name || tr('ui.traveler')}</AppText>
               {t.reason ? (
                 <AppText variant="caption" color={colors.textLo} numberOfLines={2} style={styles.reason}>
                   {t.reason}

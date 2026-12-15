@@ -230,7 +230,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         <Pressable style={styles.action} onPress={() => onShare(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Share">
           <Icon name="share" size={18} color={colors.textLo} />
         </Pressable>
-        <Pressable style={styles.action} onPress={() => onToggleSave(place, !saved)} hitSlop={10} accessibilityRole="button" accessibilityLabel={saved ? 'Remove from saved' : 'Save this place'}>
+        <Pressable style={styles.action} onPress={() => onToggleSave(place, !saved)} hitSlop={10} accessibilityRole="button" accessibilityState={{ selected: !!saved }} aria-pressed={!!saved} accessibilityLabel={saved ? 'Remove from saved' : 'Save this place'}>
           <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.accent : colors.textLo} />
         </Pressable>
         <View style={styles.spacer} />

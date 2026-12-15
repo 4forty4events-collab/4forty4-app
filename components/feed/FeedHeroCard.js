@@ -7,6 +7,7 @@ import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Tags cycle through a small palette so the row reads colourful (like the design), not a
 // wall of grey chips.
@@ -25,6 +26,7 @@ function tagsFor(post) {
 // overlaid location + caption over a dark scrim, engagement metrics, and a Save action.
 // Reads straight from the real post shape (see fetchMomentPosts). Presentation only.
 export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, onShare, onOpenPlace, onOpenComments }) {
+  const { t: tr } = useLocale();
   if (!post) return null;
   const { author, place, body, photoUrls = [] } = post;
   const uri = photoUrls[0];
@@ -82,10 +84,11 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
           <Icon name="share" size={18} color={colors.textLo} />
         </Pressable>
         <View style={styles.spacer} />
-        <Pressable accessibilityRole="button" style={styles.saveBtn} onPress={() => onToggleSave?.(place, !saved)} hitSlop={6} accessibilityLabel="Save">
+        {/* Save keeps a PLACE; a post with no place has nothing to save. */}
+        {place?.id ? <Pressable accessibilityRole="button" style={styles.saveBtn} onPress={() => onToggleSave?.(place, !saved)} hitSlop={6} accessibilityState={{ selected: !!saved }} aria-pressed={!!saved} accessibilityLabel={saved ? tr('ui.saved') : tr('ui.save')}>
           <Icon name="bookmark" size={15} fill={saved} color={saved ? colors.accent : colors.textHi} />
-          <AppText variant="label" color={saved ? colors.accent : colors.textHi}>{saved ? 'Saved' : 'Save'}</AppText>
-        </Pressable>
+          <AppText variant="label" color={saved ? colors.accent : colors.textHi}>{saved ? tr('ui.saved') : tr('ui.save')}</AppText>
+        </Pressable> : null}
       </View>
 
       {/* Tags */}

@@ -7,6 +7,9 @@ import { useSession } from '../../providers/SessionProvider';
 import { AddToTripSheet } from '../coordination/AddToTripSheet';
 import { AppText, colors, space, useLayout, columnsFor, CONTENT_MAX } from '../../lib/theme';
 import { Button } from '../ui/Button';
+import { useSaveToggle } from '../../lib/useSaveToggle';
+import { useNavigation } from '@react-navigation/native';
+import { GuestSaveToast } from '../ui/GuestSaveToast';
 
 // How far below the fold a shelf is mounted (px). Big enough that covers finish loading
 // before the shelf slides into view; quantized so scrolling only bumps the reveal line in
@@ -60,6 +63,8 @@ export function DiscoveryList({
         : prev
     ));
   }, []);
+  const { isSaved, toggle, guestNote, dismissNote } = useSaveToggle();
+  const navigation = useNavigation();
   const {
     items, isLoading, isError, error, refetch, isRefetching,
     fetchNextPage, hasNextPage, isFetchingNextPage,
@@ -78,11 +83,13 @@ export function DiscoveryList({
           imageHeight={colW ? Math.round(colW * 0.62) : undefined}
           onPress={() => onPressItem?.(item)}
           onAddToTrip={enableAddToTrip ? setTripTarget : undefined}
+          saved={isSaved(item)}
+          onToggleSave={toggle}
         />
       );
       return colW ? <View style={{ width: colW, marginBottom: GRID_GAP }}>{card}</View> : card;
     },
-    [onPressItem, enableAddToTrip, colW],
+    [onPressItem, enableAddToTrip, colW, isSaved, toggle],
   );
 
   const footer = isFetchingNextPage ? (
@@ -121,6 +128,7 @@ export function DiscoveryList({
         contentContainerStyle={[styles.content, contentContainerStyle]}
         style={styles.list}
       />
+      <GuestSaveToast visible={guestNote} onSignIn={() => { dismissNote(); navigation.navigate('SignIn'); }} />
       {enableAddToTrip && (
         <AddToTripSheet
           visible={!!tripTarget}

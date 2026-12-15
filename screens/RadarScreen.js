@@ -12,6 +12,8 @@ import { RADIUS_OPTIONS, laneResults, categoriesIn, ageLabel } from '../lib/rada
 import { CATEGORY_COLORS } from '../lib/categories';
 import { formatDistance } from '../lib/geo';
 import { useUpdateSettings } from '../lib/profile/hooks';
+import * as Location from 'expo-location';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Radar: what's around you right now, from sources we can name. The scope plots real
 // results by bearing + distance; the lanes rank them by what matters when you're
@@ -45,8 +47,22 @@ export default function RadarScreen({ navigation }) {
   const scanning = busy || osm.status === 'loading';
   const twoCol = width >= 1280;
 
-  // First scan on open.
-  useEffect(() => { scan({ radiusM }); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const { t } = useLocale();
+  // Ask for location only when it's needed and the reason is on screen. If it's already
+  // allowed (or permanently refused, which shows its own notice) scan straight away;
+  // otherwise show the primer and let the person choose.
+  const [needsAsk, setNeedsAsk] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    Location.getForegroundPermissionsAsync()
+      .then((p) => {
+        if (cancelled) return;
+        if (p.status === 'granted' || (p.status === 'denied' && p.canAskAgain === false)) scan({ radiusM });
+        else setNeedsAsk(true);
+      })
+      .catch(() => { if (!cancelled) setNeedsAsk(true); });
+    return () => { cancelled = true; };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const rescan = useCallback((opts = {}) => {
     scan({ radiusM: opts.radiusM ?? radiusM, from: opts.from ?? (origin && !origin.isDevice ? origin : null), forceOsm: !!opts.forceOsm });
@@ -127,7 +143,24 @@ export default function RadarScreen({ navigation }) {
     </View>
   );
 
-  const locationNotice = (locationState === 'denied' || locationState === 'unavailable') && !origin ? (
+  const centreName = t(`radar.centre${market === 'ZW' ? 'ZW' : 'DZ'}`);
+  const primer = needsAsk && !origin && locationState === 'idle' ? (
+    <View style={styles.primer} accessibilityRole="region" aria-label={t('radar.primerTitle')}>
+      <AppText variant="heading">{t('radar.primerTitle')}</AppText>
+      <AppText variant="body" color={colors.textLo}>{t('radar.primerBody')}</AppText>
+      <View style={styles.row}>
+        <Pressable onPress={() => { setNeedsAsk(false); scan({ radiusM }); }} accessibilityRole="button" style={({ hovered, pressed }) => [styles.primerBtn, (hovered || pressed) && { backgroundColor: colors.accentPress }]}>
+          <Icon name="radar" size={16} color={colors.onAccent} />
+          <AppText variant="bodySemi" color={colors.onAccent}>{t('radar.useMyLocation')}</AppText>
+        </Pressable>
+        <Pressable onPress={() => { setNeedsAsk(false); useCentre(); }} accessibilityRole="button" style={styles.ghostBtn}>
+          <AppText variant="label" color={colors.accent2}>{t('radar.scanCentre', { place: centreName })}</AppText>
+        </Pressable>
+      </View>
+    </View>
+  ) : null;
+
+  const locationNotice = primer ?? ((locationState === 'denied' || locationState === 'unavailable') && !origin ? (
     <View style={styles.notice}>
       <AppText variant="bodySemi">{locationState === 'denied' ? 'Location is off for Purday' : 'Couldn’t get your location'}</AppText>
       <AppText variant="label" color={colors.textLo}>
@@ -140,7 +173,7 @@ export default function RadarScreen({ navigation }) {
         </Pressable>
       </View>
     </View>
-  ) : null;
+  ) : null);
 
   const controls = (
     <View style={{ gap: space.sm }}>
@@ -303,6 +336,8 @@ export default function RadarScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
+  primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },
   header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: colors.line },
   back: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
