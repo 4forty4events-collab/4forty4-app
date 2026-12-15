@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, Switch, Linking, Platform, useWindowDimensions, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
 import { useMarket } from '../providers/MarketProvider';
@@ -26,7 +26,7 @@ function catLabel(id) {
 }
 
 export default function RadarScreen({ navigation }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   const wide = width >= WIDE;
   const { market } = useMarket();
   const { session } = useSession();
@@ -144,7 +144,7 @@ export default function RadarScreen({ navigation }) {
     <View style={{ gap: space.sm }}>
       <View style={styles.chips} accessibilityRole="radiogroup" accessibilityLabel="Scan radius">
         {RADIUS_OPTIONS.map((r) => (
-          <Pressable key={r} onPress={() => pickRadius(r)} style={[styles.chip, r === radiusM && styles.chipOn]} accessibilityRole="radio" accessibilityState={{ checked: r === radiusM }}>
+          <Pressable key={r} onPress={() => pickRadius(r)} style={[styles.chip, r === radiusM && styles.chipOn]} accessibilityRole="radio" aria-checked={r === radiusM}>
             <AppText variant="label" color={r === radiusM ? colors.onAccent : colors.textHi}>{formatDistance(r)}</AppText>
           </Pressable>
         ))}
@@ -152,7 +152,7 @@ export default function RadarScreen({ navigation }) {
       {cats.length > 1 ? (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
           {[{ id: 'all', n: results.length }, ...cats].map((c) => (
-            <Pressable key={c.id} onPress={() => setCategory(c.id)} style={[styles.chip, c.id === category && styles.chipOn]} accessibilityRole="button" accessibilityState={{ selected: c.id === category }}>
+            <Pressable key={c.id} onPress={() => setCategory(c.id)} style={[styles.chip, c.id === category && styles.chipOn]} accessibilityRole="button" aria-pressed={c.id === category}>
               <AppText variant="label" color={c.id === category ? colors.onAccent : colors.textHi}>{c.id === 'all' ? 'Everything' : catLabel(c.id)} · {c.n}</AppText>
             </Pressable>
           ))}

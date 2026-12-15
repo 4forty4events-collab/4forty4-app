@@ -231,7 +231,7 @@ function Chip({ on, label, onPress, role }) {
     <Pressable
       onPress={onPress}
       accessibilityRole={role}
-      accessibilityState={role === 'radio' ? { selected: on } : { checked: on }}
+      aria-checked={on}
       style={[styles.chip, on && styles.chipOn]}
     >
       <AppText variant="label" color={on ? colors.onAccent : colors.textHi}>{label}</AppText>

@@ -127,7 +127,7 @@ export default function DmThreadScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={12}><AppText variant="label" color={colors.textHi}>‹ Back</AppText></Pressable>
+          {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel="Back"><AppText variant="label" color={colors.textHi}>‹ Back</AppText></Pressable>}
           <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
           {otherUserId && otherUserId !== meId ? (
             <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
@@ -224,7 +224,7 @@ export default function DmThreadScreen({ navigation, route }) {
             maxLength={1000}
             onSubmitEditing={submit}
           />
-          <Pressable
+          <Pressable accessibilityRole="button"
             style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendBtnOff]}
             onPress={submit}
             disabled={!draft.trim() || send.isPending}

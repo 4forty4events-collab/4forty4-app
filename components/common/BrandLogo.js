@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import React from 'react';
 import { Image } from 'expo-image';
 
@@ -43,8 +44,10 @@ export function BrandLogo({ variant = 'symbol', size = 'md', style, accessibilit
       source={source}
       style={[box, style]}
       contentFit="contain"
+      // Web: expo-image puts the role on a wrapper but the label on the <img> as alt,
+      // so the role is left off there and the <img> announces itself.
       accessible
-      accessibilityRole="image"
+      accessibilityRole={Platform.OS === 'web' ? undefined : 'image'}
       accessibilityLabel={accessibilityLabel}
     />
   );

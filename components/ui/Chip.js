@@ -11,7 +11,7 @@ export function Chip({ label, selected, onPress, tint, floating, style }) {
     <Pressable
       onPress={onPress}
       accessibilityRole={onPress ? 'button' : undefined}
-      accessibilityState={{ selected: !!selected }}
+      aria-pressed={onPress ? !!selected : undefined}
       style={({ pressed }) => [
         styles.chip,
         floating ? styles.floating : styles.solid,
@@ -20,7 +20,7 @@ export function Chip({ label, selected, onPress, tint, floating, style }) {
         style,
       ]}
     >
-      <AppText variant="caption" color={selected ? colors.onAccent : (floating ? colors.textHi : colors.textLo)}>
+      <AppText variant="caption" color={selected ? (tint ? '#FFFFFF' : colors.onAccent) : (floating ? colors.textHi : colors.textLo)}>
         {label}
       </AppText>
     </Pressable>

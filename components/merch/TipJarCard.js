@@ -43,7 +43,7 @@ export function TipJarCard({ market, onContribute }) {
                 onPress={() => setSelected(amount)}
                 style={[styles.tier, on && styles.tierOn]}
                 accessibilityRole="button"
-                accessibilityState={{ selected: on }}
+                aria-pressed={on}
               >
                 <AppText style={[styles.tierText, on && styles.tierTextOn]}>{formatAmount(amount, market)}</AppText>
               </Pressable>

@@ -11,7 +11,7 @@ export function FollowButton({ isFollowing, loading, onPress, style }) {
       onPress={onPress}
       disabled={loading}
       accessibilityRole="button"
-      accessibilityState={{ selected: !!isFollowing }}
+      aria-pressed={!!isFollowing}
     >
       {loading ? (
         <ActivityIndicator size="small" color={isFollowing ? colors.textHi : colors.onAccent} />

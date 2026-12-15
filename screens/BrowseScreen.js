@@ -32,7 +32,8 @@ import { FriendsActivityCard } from '../components/feed/FriendsActivityCard';
 import { CreateMenuSheet } from '../components/feed/CreateMenuSheet';
 import { LivePulse } from '../components/feed/LivePulse';
 import { StoryViewer } from '../components/feed/StoryViewer';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { FeedSidebar } from '../components/feed/FeedSidebar';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 
@@ -56,6 +57,7 @@ const PILLS = [
 // Friends activity, and listing cards fill in when a query has no user moments yet.
 export default function BrowseScreen({ navigation, route }) {
   const { market } = useMarket();
+  const { isDesktop } = useLayout();
   const { session } = useSession();
   const { coords } = useLocation();
   const userId = session?.user?.id ?? null;
@@ -374,8 +376,8 @@ export default function BrowseScreen({ navigation, route }) {
     <View>
       <View style={styles.titleRow}>
         <View style={styles.titleLeft}>
-          {navigation.canGoBack() ? (
-            <Pressable onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel="Back">
+          {navigation.canGoBack() && !isDesktop ? (
+            <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel="Back">
               <Icon name="chevronLeft" size={24} color={colors.textHi} />
             </Pressable>
           ) : null}
@@ -387,10 +389,10 @@ export default function BrowseScreen({ navigation, route }) {
         <View style={styles.headerIcons}>
           {session ? (
             <>
-              <Pressable style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel="Notifications">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel="Notifications">
                 <Icon name="bell" size={19} color={colors.textHi} />
               </Pressable>
-              <Pressable style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel="Messages">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel="Messages">
                 <Icon name="comment" size={19} color={colors.textHi} />
               </Pressable>
             </>
@@ -407,7 +409,7 @@ export default function BrowseScreen({ navigation, route }) {
           <Icon name="search" size={17} color={colors.textMute} />
           <AppText variant="body" color={colors.textMute}>Search posts, places, people…</AppText>
         </Pressable>
-        <Pressable style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel="Filters">
+        <Pressable accessibilityRole="button" style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel="Filters">
           <Icon name="settings" size={19} color={colors.textHi} />
         </Pressable>
       </View>
@@ -538,8 +540,7 @@ export default function BrowseScreen({ navigation, route }) {
     />
   );
 
-  return (
-    <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+  const listEl = (
       <FlatList
         data={mainData}
         // Identity, not position. The old key folded in the array index, so re-ranking
@@ -567,15 +568,32 @@ export default function BrowseScreen({ navigation, route }) {
         windowSize={7}
         removeClippedSubviews
       />
+  );
+
+  return (
+    <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+      {isDesktop ? (
+        // Desktop: a readable post column with the context sidebar beside it.
+        <View style={styles.deskRow}>
+          <View style={styles.deskFeed}>{listEl}</View>
+          <FeedSidebar
+            navigation={navigation}
+            userId={userId}
+            market={market}
+            onCreate={() => (userId ? setCreateOpen(true) : navigation.navigate('SignIn'))}
+          />
+        </View>
+      ) : listEl}
 
       {/* Create — the floating action button opens the create menu. */}
-      <Pressable
+      {isDesktop ? null : <Pressable
         style={styles.fab}
         onPress={() => (userId ? setCreateOpen(true) : navigation.navigate('SignIn'))}
+        accessibilityRole="button"
         accessibilityLabel="Create"
       >
         <Icon name="plus" size={26} color={colors.onAccent} />
-      </Pressable>
+      </Pressable>}
 
       <CreateMenuSheet visible={createOpen} onClose={() => setCreateOpen(false)} onSelect={onCreateSelect} />
       <StoryViewer
@@ -618,6 +636,8 @@ export default function BrowseScreen({ navigation, route }) {
 }
 
 const styles = StyleSheet.create({
+  deskRow: { flex: 1, flexDirection: 'row', justifyContent: 'center' },
+  deskFeed: { flex: 1, maxWidth: 720, minWidth: 0 },
   container: { flex: 1, backgroundColor: colors.bgBase },
   listContent: { paddingTop: space.sm },
 

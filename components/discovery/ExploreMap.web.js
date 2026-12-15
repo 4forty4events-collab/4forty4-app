@@ -1,36 +1,216 @@
-import React, { useMemo } from 'react';
-import { View, StyleSheet } from 'react-native';
-import { AppText, colors, space } from '../../lib/theme';
+// WEB build of ExploreMap: a real interactive map in the browser.
+//
+// `react-native-maps` can't be bundled for web, so Metro resolves this file instead.
+// It renders the same layers as the native map with Leaflet over OpenStreetMap tiles:
+// venue pins coloured by category, live experiences above them, your position and the
+// search radius. Same props and callbacks as the native component, so NearbyScreen
+// doesn't branch.
+//
+// Tiles: the OpenStreetMap Foundation's standard tile server, attributed as its
+// licence requires. Its usage policy allows light use like ours; at real scale this
+// should move to a paid tile provider (one URL change below). Tiles are darkened with a
+// CSS filter so the map sits in Purday's night palette without a custom style server.
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { View, Image, Pressable, StyleSheet } from 'react-native';
+// Leaflet is only needed once a map is on screen, so it loads as its own chunk
+// instead of riding in the main bundle every visitor downloads.
+let L = null;
+const loadLeaflet = () => (L ? Promise.resolve(L) : import('leaflet').then((m) => { L = m.default ?? m; return L; }));
+import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
+import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
 
-// WEB build of ExploreMap. `react-native-maps` imports native-only RN internals
-// (codegenNativeCommands) that Metro cannot bundle for web, so even a guarded
-// require() would break the web bundle at build time. Metro resolves this
-// `.web.js` file on web and the native `ExploreMap.js` everywhere else, so the
-// maps module is never referenced on web. We show the same friendly fallback the
-// native file uses inside Expo Go, pointing users back to the working List view.
-// Signature mirrors the native component so the parent can pass the experiences layer
-// and viewport callback unconditionally; on web they are simply unused.
-export function ExploreMap({ items, experiences }) {
-  const count = useMemo(
-    () => (items ?? []).filter((it) => it.latitude != null && it.longitude != null).length,
-    [items],
-  );
+const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+
+// Leaflet's own stylesheet (served from /public/vendor/leaflet) plus the night tint,
+// added once, the first time a map mounts.
+function ensureCss() {
+  if (typeof document === 'undefined' || document.getElementById('purday-leaflet')) return;
+  const link = document.createElement('link');
+  link.id = 'purday-leaflet';
+  link.rel = 'stylesheet';
+  link.href = '/vendor/leaflet/leaflet.css';
+  document.head.appendChild(link);
+  const st = document.createElement('style');
+  st.textContent = [
+    '.purday-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.82) contrast(0.92) saturate(0.6); }',
+    '.purday-map { background: #0B1220; font-family: Inter_500Medium, system-ui, sans-serif; }',
+    '.purday-map .leaflet-control-attribution { background: rgba(11,18,32,0.75); color: #9AA6B8; }',
+    '.purday-map .leaflet-control-attribution a { color: #4FA3C7; }',
+    '.purday-map .leaflet-bar a { background: #131C2E; color: #F2F4F8; border-color: #1F2A3C; }',
+    '.purday-map .leaflet-bar a:hover { background: #1B2740; }',
+    '.purday-map .leaflet-interactive:focus { outline: none; }',
+  ].join('\n');
+  document.head.appendChild(st);
+}
+
+function viewportOf(map) {
+  const b = map.getBounds();
+  const c = map.getCenter();
+  return {
+    latitude: c.lat,
+    longitude: c.lng,
+    latitudeDelta: Math.abs(b.getNorth() - b.getSouth()),
+    longitudeDelta: Math.abs(b.getEast() - b.getWest()),
+  };
+}
+
+export function ExploreMap({
+  items, experiences, center, radiusM = 5000,
+  onOpenItem, onOpenExperience, onViewportChange, focusId,
+}) {
+  const hostRef = useRef(null);
+  const mapRef = useRef(null);
+  const layersRef = useRef(null);
+  const reduced = useReducedMotion();
+  const [selected, setSelected] = useState(null);
+  const [selectedExp, setSelectedExp] = useState(null);
+  const userMoved = useRef(false);
+  const [ready, setReady] = useState(false);
+  const viewportCb = useRef(onViewportChange);
+  viewportCb.current = onViewportChange;
+
+  const pins = useMemo(() => (items ?? []).filter((it) => it.latitude != null && it.longitude != null), [items]);
+  const expPins = useMemo(() => (experiences ?? []).filter((e) => e.latitude != null && e.longitude != null), [experiences]);
+  const liveNow = useMemo(() => expPins.filter((e) => e.isLive).length, [expPins]);
+
+  // Create the map once.
+  useEffect(() => {
+    ensureCss();
+    let cancelled = false;
+    let cleanup = () => {};
+    loadLeaflet().then(() => {
+    const el = hostRef.current;
+    if (cancelled || !el || mapRef.current) return;
+    const map = L.map(el, {
+      zoomControl: true,
+      attributionControl: true,
+      zoomAnimation: !reduced,
+      fadeAnimation: !reduced,
+      markerZoomAnimation: !reduced,
+      keyboard: true,
+    }).setView([center?.lat ?? 36.7538, center?.lng ?? 3.0588], 14);
+    el.classList?.add('purday-map');
+    L.tileLayer(TILE_URL, { maxZoom: 19, attribution: ATTRIBUTION }).addTo(map);
+    layersRef.current = L.layerGroup().addTo(map);
+    map.on('click', () => { setSelected(null); setSelectedExp(null); });
+    map.on('dragstart zoomstart', (e) => { if (e?.originalEvent || e?.type === 'dragstart') userMoved.current = true; });
+    map.on('moveend', () => viewportCb.current?.(viewportOf(map)));
+    mapRef.current = map;
+    // The host is laid out by React Native Web after mount; let Leaflet re-measure.
+    const t = setTimeout(() => map.invalidateSize(), 60);
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => map.invalidateSize()) : null;
+    ro?.observe(el);
+    cleanup = () => { clearTimeout(t); ro?.disconnect(); map.remove(); mapRef.current = null; };
+    setReady(true);
+    }).catch(() => { /* chunk failed to load (offline): the list stays usable */ });
+    return () => { cancelled = true; cleanup(); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Re-centre when the search centre or radius changes.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !center) return;
+    const deg = radiusM / 111000;
+    userMoved.current = false;
+    map.fitBounds([[center.lat - deg, center.lng - deg], [center.lat + deg, center.lng + deg]], { animate: !reduced });
+  }, [ready, center?.lat, center?.lng, radiusM, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Redraw the layers whenever the data changes.
+  useEffect(() => {
+    const map = mapRef.current;
+    const group = layersRef.current;
+    if (!map || !group) return;
+    group.clearLayers();
+    if (center) {
+      L.circle([center.lat, center.lng], { radius: radiusM, color: '#4FA3C7', weight: 1, opacity: 0.5, fillOpacity: 0.04, interactive: false }).addTo(group);
+      L.circleMarker([center.lat, center.lng], { radius: 7, color: '#F2F4F8', weight: 3, fillColor: '#E8894A', fillOpacity: 1, interactive: false }).addTo(group);
+    }
+    for (const it of pins) {
+      const c = CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other;
+      const focused = focusId && focusId === `${it.kind}-${it.id}`;
+      L.circleMarker([it.latitude, it.longitude], {
+        radius: focused ? 10 : 7, color: focused ? '#F2F4F8' : '#0B1220', weight: 2, fillColor: c, fillOpacity: 0.95,
+      })
+        .bindTooltip(it.title, { direction: 'top', offset: [0, -6] })
+        .on('click', (e) => { L.DomEvent.stopPropagation(e); setSelected(it); setSelectedExp(null); })
+        .addTo(group);
+    }
+    for (const e of expPins) {
+      const st = experienceStyle(e.kind);
+      L.circleMarker([e.latitude, e.longitude], {
+        radius: e.isLive ? 11 : 9, color: st.color, weight: 3, fillColor: '#0B1220', fillOpacity: 1,
+      })
+        .bindTooltip(`${st.label}: ${e.title}`, { direction: 'top', offset: [0, -8] })
+        .on('click', (ev) => { L.DomEvent.stopPropagation(ev); setSelectedExp(e); setSelected(null); })
+        .addTo(group);
+    }
+    // Frame what was found (plus the centre), until the user takes over the camera.
+    if (!userMoved.current && pins.length) {
+      const pts = pins.map((p) => [p.latitude, p.longitude]);
+      if (center) pts.push([center.lat, center.lng]);
+      map.fitBounds(L.latLngBounds(pts).pad(0.15), { animate: !reduced, maxZoom: 16 });
+    }
+  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM, focusId]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const recenter = () => {
+    const map = mapRef.current;
+    if (map && center) map.setView([center.lat, center.lng], 15, { animate: !reduced });
+  };
 
   return (
-    <View style={styles.fallback}>
-      <Icon name="pin" size={30} color={colors.textLo} />
-      <AppText variant="title" style={styles.fallbackTitle}>Map view isn’t available on web</AppText>
-      <AppText variant="body" color={colors.textLo} style={styles.fallbackBody}>
-        The interactive map runs in the mobile app build.
-        {count ? ` There ${count === 1 ? 'is' : 'are'} ${count} place${count === 1 ? '' : 's'} nearby — switch to List to explore them.` : ' Switch to List to explore what’s nearby.'}
-      </AppText>
+    <View style={styles.wrap}>
+      <View
+        ref={hostRef}
+        style={StyleSheet.absoluteFill}
+        accessibilityLabel={`Map with ${pins.length} place${pins.length === 1 ? '' : 's'}. The same places are listed alongside.`}
+      />
+
+      {liveNow > 0 ? (
+        <View style={styles.livePill} pointerEvents="none">
+          <View style={styles.liveDot} />
+          <AppText variant="caption" color={colors.textHi}>{liveNow} live nearby</AppText>
+        </View>
+      ) : null}
+
+      {center ? (
+        <Pressable style={styles.recenter} onPress={recenter} accessibilityRole="button" accessibilityLabel="Recenter on your search area">
+          <Icon name="pin" size={20} color={colors.textHi} />
+        </Pressable>
+      ) : null}
+
+      {selectedExp ? <ExperienceMarkerCard item={selectedExp} onOpen={onOpenExperience} /> : null}
+
+      {selected && !selectedExp ? (
+        <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={`Open ${selected.title}`}>
+          {selected.imageUrl ? (
+            <Image source={{ uri: selected.imageUrl }} style={styles.cardImg} />
+          ) : (
+            <View style={[styles.cardImg, { backgroundColor: CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other }]} />
+          )}
+          <View style={styles.cardBody}>
+            <AppText variant="bodySemi" numberOfLines={1}>{selected.title}</AppText>
+            <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+              {categoryLabel(selected.category) ?? ''}
+              {selected.distanceM != null ? ` · ${(selected.distanceM / 1000).toFixed(1)} km` : ''}
+            </AppText>
+          </View>
+          <Icon name="chevronRight" size={18} color={colors.textMute} />
+        </Pressable>
+      ) : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  fallback: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xxl, gap: space.sm },
-  fallbackTitle: { textAlign: 'center', marginTop: space.xs },
-  fallbackBody: { textAlign: 'center', lineHeight: 21 },
+  wrap: { flex: 1, overflow: 'hidden', backgroundColor: colors.bgBase },
+  recenter: { position: 'absolute', right: space.base, bottom: space.base + 92, zIndex: 500, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  card: { position: 'absolute', zIndex: 600, left: space.base, right: space.base, bottom: space.base, maxWidth: 460, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingRight: space.md },
+  cardImg: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
+  cardBody: { flex: 1, gap: 2 },
+  livePill: { position: 'absolute', zIndex: 500, top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.success },
 });

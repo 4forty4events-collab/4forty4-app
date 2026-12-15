@@ -43,7 +43,7 @@ export function AuthGateway({ onGuest }) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { flex: 1, justifyContent: 'center', paddingHorizontal: 28, backgroundColor: colors.bgBase },
+  wrap: { flex: 1, justifyContent: 'center', paddingHorizontal: 28, backgroundColor: colors.bgBase, width: '100%', maxWidth: 520, alignSelf: 'center' },
   brandBlock: { alignItems: 'center', marginBottom: 40 },
   // Size comes from BrandLogo's `lg` preset; only spacing is set here.
   logo: { marginBottom: 22 },

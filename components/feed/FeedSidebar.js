@@ -1,0 +1,104 @@
+// Desktop Feed context column. On a phone these live behind taps (the + button,
+// Discover's rows); a desktop has room to keep them beside the posts. Everything here
+// is a real query: people recently active in your market, events listed for the next
+// days. Sections with no rows are left out rather than shown empty.
+import React, { useMemo } from 'react';
+import { View, Pressable, Image, ScrollView, StyleSheet } from 'react-native';
+import { AppText, colors, space, radius } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
+import { Button } from '../ui/Button';
+import { useActiveTravelers } from '../../lib/social/hooks';
+import { discoveryService } from '../../lib/discovery/services/discoveryService';
+import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
+import { formatEventDate } from '../discovery/ExperienceCard';
+
+function Card({ title, children, action }) {
+  return (
+    <View style={styles.card}>
+      <View style={styles.cardHead}>
+        <AppText variant="heading">{title}</AppText>
+        {action}
+      </View>
+      {children}
+    </View>
+  );
+}
+
+export function FeedSidebar({ navigation, userId, market, onCreate }) {
+  const { data: people = [] } = useActiveTravelers(market, userId);
+  const tonightQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
+  const { items: events = [] } = useDiscovery(tonightQuery, { staleTime: 120_000 });
+
+  return (
+    <ScrollView style={styles.col} contentContainerStyle={styles.colContent} showsVerticalScrollIndicator={false}>
+      <Card title="Share where you are">
+        <AppText variant="body" color={colors.textLo}>A photo and a line about a place helps the next person decide.</AppText>
+        <Button label={userId ? 'Post a moment' : 'Sign in to post'} onPress={onCreate} />
+      </Card>
+
+      {events.length ? (
+        <Card
+          title="Coming up"
+          action={<Pressable onPress={() => navigation.navigate('DailyPulse')} hitSlop={8} accessibilityRole="link"><AppText variant="label" color={colors.accent2}>All events</AppText></Pressable>}
+        >
+          {events.slice(0, 4).map((e) => (
+            <Pressable
+              key={`${e.kind}-${e.id}`}
+              onPress={() => navigation.navigate('ListingDetail', { item: e })}
+              accessibilityRole="link"
+              style={({ hovered }) => [styles.row, hovered && styles.rowHover]}
+            >
+              <Icon name="calendar" size={16} color={colors.accent} />
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <AppText variant="bodySemi" numberOfLines={1}>{e.title}</AppText>
+                <AppText variant="caption" color={colors.textMute} numberOfLines={1}>
+                  {[e.startTime ? formatEventDate(e.startTime, e.market) : null, e.venueName].filter(Boolean).join(' · ')}
+                </AppText>
+              </View>
+            </Pressable>
+          ))}
+        </Card>
+      ) : null}
+
+      {people.length ? (
+        <Card title="Active in your city">
+          {people.slice(0, 6).map((p) => (
+            <Pressable
+              key={p.id}
+              onPress={() => navigation.navigate('PublicProfile', { userId: p.id })}
+              accessibilityRole="link"
+              accessibilityLabel={`${p.full_name || 'Traveler'} profile`}
+              style={({ hovered }) => [styles.row, hovered && styles.rowHover]}
+            >
+              {p.avatar_url
+                ? <Image source={{ uri: p.avatar_url }} style={styles.avatar} />
+                : <View style={[styles.avatar, styles.avatarFallback]}><AppText variant="label">{(p.full_name || 'T').slice(0, 1).toUpperCase()}</AppText></View>}
+              <AppText variant="bodyMed" numberOfLines={1} style={{ flex: 1 }}>{p.full_name || 'Traveler'}</AppText>
+              <Icon name="chevronRight" size={16} color={colors.textMute} />
+            </Pressable>
+          ))}
+        </Card>
+      ) : null}
+
+      <View style={styles.links}>
+        {[['Community safety', 'Safety'], ['Help & support', 'Support'], ['About Purday', 'About']].map(([label, route]) => (
+          <Pressable key={route} onPress={() => navigation.navigate(route)} accessibilityRole="link" hitSlop={6}>
+            <AppText variant="label" color={colors.textMute}>{label}</AppText>
+          </Pressable>
+        ))}
+      </View>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  col: { width: 340, flexGrow: 0, borderLeftWidth: 1, borderLeftColor: colors.line },
+  colContent: { padding: space.lg, gap: space.base },
+  card: { gap: space.sm, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  cardHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: 8, paddingHorizontal: 6, borderRadius: radius.md },
+  rowHover: { backgroundColor: colors.bgElevated2 },
+  avatar: { width: 32, height: 32, borderRadius: 16, backgroundColor: colors.bgElevated2 },
+  avatarFallback: { alignItems: 'center', justifyContent: 'center' },
+  links: { flexDirection: 'row', flexWrap: 'wrap', gap: space.base, paddingHorizontal: 4 },
+});

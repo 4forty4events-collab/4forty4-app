@@ -118,7 +118,7 @@ export default function SettingsScreen({ navigation }) {
                       style={[styles.seg, on && styles.segOn]}
                       onPress={() => updateSettings.mutate({ allowRequestsFrom: k })}
                       accessibilityRole="button"
-                      accessibilityState={{ selected: on }}
+                      aria-pressed={on}
                     >
                       <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
                     </TouchableOpacity>
@@ -177,7 +177,7 @@ export default function SettingsScreen({ navigation }) {
                       style={[styles.seg, on && styles.segOn]}
                       onPress={() => updateSettings.mutate({ allowTagsFrom: k })}
                       accessibilityRole="button"
-                      accessibilityState={{ selected: on }}
+                      aria-pressed={on}
                     >
                       <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.tags_${k}`)}</AppText>
                     </TouchableOpacity>

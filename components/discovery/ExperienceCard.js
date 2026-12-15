@@ -1,6 +1,7 @@
 import React from 'react';
 import { View, Image, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
-import { CATEGORY_COLORS } from '../../lib/categories';
+import { CoverImage } from '../ui/CoverImage';
+import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 
@@ -12,7 +13,7 @@ const MARKET_UTC_OFFSET_HOURS = { DZ: 1, ZW: 2 };
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-function formatEventDate(iso, market) {
+export function formatEventDate(iso, market) {
   const offset = MARKET_UTC_OFFSET_HOURS[market] ?? 0;
   const d = new Date(new Date(iso).getTime() + offset * 3600 * 1000);
   const hh = String(d.getUTCHours()).padStart(2, '0');
@@ -52,15 +53,8 @@ function priceLine(item) {
 
 function ImageBlock({ item, height }) {
   const uri = item.imageUrl || item.imageUrls?.[0];
-  if (uri) {
-    return <Image source={{ uri }} style={[styles.image, { height }]} />;
-  }
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  return (
-    <View style={[styles.image, styles.imagePlaceholder, { height, backgroundColor: color }]}>
-      <AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'other'}</AppText>
-    </View>
-  );
+  return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={item.category ?? 'other'} />;
 }
 
 export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge }) {
@@ -111,7 +105,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         <View style={styles.metaRow}>
           {item.category && (
             <View style={[styles.smallChip, { borderColor: accent }]}>
-              <AppText variant="caption" color={accent}>{item.category}</AppText>
+              <AppText variant="caption" color={categoryInk(item.category)}>{item.category}</AppText>
             </View>
           )}
           {item.rating != null && (

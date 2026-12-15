@@ -22,7 +22,7 @@ import { getSeason } from '../lib/discovery/seasons';
 import { useUnreadCount } from '../lib/notifications/hooks';
 import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
 import { MARKETS } from '../lib/markets';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
@@ -152,6 +152,9 @@ export default function BrowseShelvesScreen({ navigation }) {
     }
   }, [filter, market, trendingQuery, weekendQuery, mainQuery]);
   const isAll = filter === 'all';
+  const { isDesktop, gutter, contentW } = useLayout();
+  // Desktop masthead: the spotlight takes ~56% of the width, the controls the rest.
+  const heroW = Math.round(Math.min(contentW, 1500) * 0.56);
 
   // User-facing shortcuts. Admin gets Add Place; everyone else gets Saved in that slot.
   // The AI planner has its own prominent pill in the greeting row, so it's not repeated
@@ -165,8 +168,11 @@ export default function BrowseShelvesScreen({ navigation }) {
     { icon: 'pin', label: 'Map', onPress: () => navigation.navigate('Nearby', { initialView: 'map' }) },
   ];
 
-  const listHeader = (
-    <View style={styles.hero}>
+  // Header pieces, composed differently per form factor: phones stack them in one
+  // thumb-friendly column; desktop sets them as a two-column masthead with the
+  // featured spotlight beside the controls instead of below them.
+  const topBarEl = (
+    <>
       {/* Top bar — country context (tap → Settings to switch market) + notifications.
           Country is shown first so users always know which country they're exploring. */}
       <View style={styles.topBar}>
@@ -174,7 +180,7 @@ export default function BrowseShelvesScreen({ navigation }) {
             space-between; the mark is the fixed anchor, the country label shrinks. */}
         <View style={styles.topBarLeft}>
           <BrandLogo variant="symbol" size="md" />
-          <TouchableOpacity style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={`Exploring ${place.country}. Tap to change country.`}>
+          <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={`Exploring ${place.country}. Tap to change country.`}>
             <AppText variant="label" style={styles.flag}>{place.flag}</AppText>
             <AppText variant="label" color={colors.textHi}>{place.country}</AppText>
             <AppText variant="caption" color={colors.textLo}>· {place.city}</AppText>
@@ -182,7 +188,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           </TouchableOpacity>
         </View>
         {session && (
-          <TouchableOpacity style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel="Notifications">
+          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel="Notifications">
             <Icon name="bell" size={20} color={colors.textHi} />
             {unread > 0 && (
               <View style={styles.badge}><AppText variant="caption" color="#fff">{unread > 99 ? '99+' : unread}</AppText></View>
@@ -191,29 +197,41 @@ export default function BrowseShelvesScreen({ navigation }) {
         )}
       </View>
 
+    </>
+  );
+  const greetEl = (
+    <>
       {/* Greeting + the AI shortcut. */}
       <View style={styles.greetRow}>
         <View style={styles.greetText}>
-          <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''} 👋</AppText>
+          <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
           <AppText variant="body" color={colors.textLo}>{part.subtitle}</AppText>
         </View>
-        <TouchableOpacity style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">
+        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">
           <Icon name="spark" size={15} color={colors.accent} fill />
           <AppText variant="label" color={colors.accent}>AI Plan</AppText>
         </TouchableOpacity>
       </View>
 
+    </>
+  );
+  const searchEl = (
+    <>
       {/* Search. */}
       <View style={styles.searchRow}>
         <TouchableOpacity style={styles.searchBox} onPress={() => navigation.navigate('Search')} activeOpacity={0.7}>
           <Icon name="search" size={17} color={colors.textMute} />
           <AppText variant="body" color={colors.textMute}>Search places, events, cafés…</AppText>
         </TouchableOpacity>
-        <TouchableOpacity style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel="Filters">
+        <TouchableOpacity accessibilityRole="button" style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel="Filters">
           <Icon name="settings" size={19} color={colors.textHi} />
         </TouchableOpacity>
       </View>
 
+    </>
+  );
+  const chipsEl = (
+    <>
       {/* Live filters — tap to filter the feed below in place (no page change). "All"
           restores the full curated experience; the rest swap in a single filtered list. */}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipScroll} contentContainerStyle={styles.chipScrollContent}>
@@ -222,6 +240,10 @@ export default function BrowseShelvesScreen({ navigation }) {
         ))}
       </ScrollView>
 
+    </>
+  );
+  const quickEl = (
+    <>
       {/* Quick actions. */}
       <View style={styles.quickRow}>
         {quickActions.map((qa) => (
@@ -232,6 +254,10 @@ export default function BrowseShelvesScreen({ navigation }) {
         ))}
       </View>
 
+    </>
+  );
+  const adminEl = (
+    <>
       {/* Admin tools (admins only) — collapsed behind one chip so they don't clutter
           the home screen; tap Admin to reveal the full tool row. */}
       {isAdmin && (
@@ -253,10 +279,10 @@ export default function BrowseShelvesScreen({ navigation }) {
         </View>
       )}
 
-      {/* Curated experience — shown ONLY in the "All" view. Any active filter collapses
-          the header to the chrome above and lets the filtered list below do the talking. */}
-      {isAll && (
-        <>
+    </>
+  );
+  const featuredEl = isAll ? (
+    <>
           {/* Featured Today — today's live events (falls back to featured venues). */}
           <View style={styles.sectionHead}>
             <AppText variant="title" style={styles.sectionTitle}>Featured Today</AppText>
@@ -264,8 +290,31 @@ export default function BrowseShelvesScreen({ navigation }) {
               <AppText variant="label" color={colors.accent2}>See all</AppText>
             </TouchableOpacity>
           </View>
-          <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} />
+          <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} containerWidth={isDesktop ? heroW : undefined} maxHeight={isDesktop ? 400 : undefined} />
 
+    </>
+  ) : null;
+
+  const listHeader = (
+    <View style={styles.hero}>
+      {isDesktop ? (
+        <View style={[styles.masthead, { paddingHorizontal: gutter - space.base }]}>
+          <View style={styles.mastLeft}>
+            {topBarEl}{greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
+            {isAll ? <RadarTeaserCard onPress={() => navigation.navigate('Radar')} style={{ marginTop: space.sm }} /> : null}
+          </View>
+          {featuredEl ? <View style={{ width: heroW }}>{featuredEl}</View> : null}
+        </View>
+      ) : (
+        <>
+          {topBarEl}{greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
+          {featuredEl}
+        </>
+      )}
+      {/* Curated experience — shown ONLY in the "All" view. Any active filter collapses
+          the header to the chrome above and lets the filtered list below do the talking. */}
+      {isAll && (
+        <>
           {/* People you may want to explore WITH — each card states why, when we know.
               Falls back to recently-active members when the graph has nothing to go on. */}
           <TravelersRow
@@ -303,7 +352,7 @@ export default function BrowseShelvesScreen({ navigation }) {
         {/* Trending — tall Netflix-style posters. */}
         <LazyShelf estHeight={320}><Shelf title="Trending This Weekend" subtitle="Popular right now" query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
-        <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
+        {!isDesktop ? <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf> : null}
 
         <LazyShelf><Shelf title="Hidden gems" subtitle="Underrated, highly rated" query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf title={season.label} subtitle={season.subtitle} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
@@ -345,7 +394,7 @@ export default function BrowseShelvesScreen({ navigation }) {
         {MARKETS.map((m) => {
           const selected = market === m.code;
           return (
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               key={m.code}
               style={styles.countryRow}
               disabled={!m.live}
@@ -371,6 +420,8 @@ export default function BrowseShelvesScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   hero: { paddingTop: space.sm },
+  masthead: { flexDirection: 'row', alignItems: 'flex-start', gap: space.lg, paddingTop: space.lg, marginBottom: space.xl },
+  mastLeft: { flex: 1, minWidth: 0, paddingTop: space.sm },
 
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, marginBottom: space.md },
   topBarLeft: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexShrink: 1 },

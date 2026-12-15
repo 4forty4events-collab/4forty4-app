@@ -149,7 +149,7 @@ export function ExploreMap({
         </View>
       ) : null}
 
-      <Pressable style={styles.recenter} onPress={recenter} hitSlop={8} accessibilityLabel="Recenter">
+      <Pressable accessibilityRole="button" style={styles.recenter} onPress={recenter} hitSlop={8} accessibilityLabel="Recenter">
         <Icon name="pin" size={20} color={colors.textHi} />
       </Pressable>
 

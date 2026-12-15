@@ -1,7 +1,7 @@
 import React from 'react';
 import { ScrollView, Pressable, Image, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
 
 // "Explore by Vibe" — mood-first browsing that replaces the raw category rail. Each tile is a
 // relatable photo for the category under a soft dark gradient, with an emoji + evocative label;
@@ -19,8 +19,9 @@ const VIBES = [
 ];
 
 export function VibeCollections({ onPick }) {
+  const { gutter } = useLayout();
   return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.content}>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.content, { paddingHorizontal: gutter }]}>
       {VIBES.map((v) => (
         <Pressable key={v.category} style={styles.card} onPress={() => onPick(v.category)} accessibilityRole="button" accessibilityLabel={v.label}>
           <Image source={{ uri: v.img }} style={StyleSheet.absoluteFill} resizeMode="cover" />

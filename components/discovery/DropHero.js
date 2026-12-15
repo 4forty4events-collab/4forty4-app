@@ -7,7 +7,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
-import { colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
+import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 
 // ── The 4Forty4 Drop hero ────────────────────────────────────────────────────────────
 // The most-anticipated slot of The Daily Pulse. Three lifecycles over ONE mounted card:
@@ -127,7 +127,7 @@ function AllocationMeter({ remaining, allocation }) {
 }
 
 export function DropHero({ state, onPressDetail, flush }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width, isDesktop } = useLayout();
   const reduced = useReducedMotion();
   const { drop, phase, msRemaining, remaining, claiming, claimResult, actionError, claim, remind, waitlist } = state;
 
@@ -146,7 +146,7 @@ export function DropHero({ state, onPressDetail, flush }) {
 
   if (!drop || !phase) return null;
 
-  const height = Math.round(width * 1.12);
+  const height = isDesktop ? Math.min(520, Math.round(width * 0.42)) : Math.round(width * 1.12);
   const veilOpacity = reveal.interpolate({ inputRange: [0, 1], outputRange: [1, 0] });
   const cd = splitCountdown(msRemaining);
   const soldOut = phase === 'aftermath';

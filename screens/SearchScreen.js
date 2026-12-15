@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { View, TextInput, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, TextInput, ScrollView, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocation } from '../providers/LocationProvider';
@@ -14,7 +14,7 @@ import { getRecentSearches, addRecentSearch, clearRecentSearches } from '../lib/
 import { getSavedSearches, saveSearch, removeSavedSearch } from '../lib/discovery/savedSearches';
 import { useVoiceSearch } from '../lib/voice/useVoiceSearch';
 import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 
@@ -24,6 +24,7 @@ const SORT_LABEL = { relevance: 'Best match', rating: 'Top rated', distance: 'Ne
 // autocomplete, saved + recent searches, advanced filters (kind / sort / category),
 // and a voice-ready seam. All filters ride the same DiscoveryQuery pipeline.
 export default function SearchScreen({ navigation }) {
+  const { isDesktop } = useLayout();
   const { market } = useMarket();
   const { coords } = useLocation();
   const { data: facets = [] } = useCategoryFacets(market);
@@ -106,7 +107,7 @@ export default function SearchScreen({ navigation }) {
               <Icon name="close" size={18} color={colors.textLo} />
             </TouchableOpacity>
           ) : (
-            <TouchableOpacity onPress={voice.start} hitSlop={10} accessibilityLabel="Voice search">
+            <TouchableOpacity accessibilityRole="button" onPress={voice.start} hitSlop={10} accessibilityLabel="Voice search">
               <Icon name="mic" size={19} color={colors.textLo} />
             </TouchableOpacity>
           )}
@@ -121,7 +122,7 @@ export default function SearchScreen({ navigation }) {
           </AppText>
         </TouchableOpacity>
         {active ? (
-          <TouchableOpacity style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel="Save search">
+          <TouchableOpacity accessibilityRole="button" style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel="Save search">
             <Icon name="bookmark" size={16} color={colors.textLo} />
             <AppText variant="label" color={colors.textLo}>Save</AppText>
           </TouchableOpacity>
@@ -218,11 +219,29 @@ export default function SearchScreen({ navigation }) {
           {facets.length > 0 && (
             <>
               <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>BROWSE BY CATEGORY</AppText>
-              <View style={styles.catWrap}>
-                {facets.map(({ category: c }) => (
-                  <Chip key={c} label={categoryLabel(c)} tint={CATEGORY_COLORS[c]} onPress={() => { setFilters((f) => ({ ...f, category: c })); runTerm(categoryLabel(c)); }} />
-                ))}
-              </View>
+              {isDesktop ? (
+                // Desktop has room for tiles: each shows how many live listings it holds.
+                <View style={styles.catGrid}>
+                  {facets.map(({ category: c, count }) => (
+                    <Pressable
+                      key={c}
+                      onPress={() => { setFilters((f) => ({ ...f, category: c })); runTerm(categoryLabel(c)); }}
+                      accessibilityRole="button"
+                      accessibilityLabel={`${categoryLabel(c)}, ${count} listings`}
+                      style={({ hovered }) => [styles.catTile, { borderLeftColor: CATEGORY_COLORS[c] ?? CATEGORY_COLORS.other }, hovered && styles.catTileOn]}
+                    >
+                      <AppText variant="bodySemi">{categoryLabel(c)}</AppText>
+                      <AppText variant="caption" color={colors.textMute}>{count} {count === 1 ? 'listing' : 'listings'}</AppText>
+                    </Pressable>
+                  ))}
+                </View>
+              ) : (
+                <View style={styles.catWrap}>
+                  {facets.map(({ category: c }) => (
+                    <Chip key={c} label={categoryLabel(c)} tint={CATEGORY_COLORS[c]} onPress={() => { setFilters((f) => ({ ...f, category: c })); runTerm(categoryLabel(c)); }} />
+                  ))}
+                </View>
+              )}
             </>
           )}
 
@@ -245,6 +264,9 @@ export default function SearchScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  catGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
+  catTile: { width: 210, gap: 2, paddingVertical: space.md, paddingHorizontal: space.base, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderLeftWidth: 4 },
+  catTileOn: { backgroundColor: colors.bgElevated2 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   peopleWrap: { paddingHorizontal: space.base, paddingTop: space.sm },
   personRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 10 },

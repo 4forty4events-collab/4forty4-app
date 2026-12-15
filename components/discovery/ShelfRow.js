@@ -1,9 +1,10 @@
-import React, { useRef } from 'react';
-import { View, Animated, StyleSheet } from 'react-native';
+import React, { useRef, useState } from 'react';
+import { View, Animated, StyleSheet, Pressable } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { ExperienceCard } from './ExperienceCard';
 import { PosterCard } from './PosterCard';
-import { useReducedMotion, colors, space } from '../../lib/theme';
+import { useReducedMotion, colors, space, useLayout } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
 
 // A static, Netflix-style horizontal row: manual swipe only, native momentum + snap, and a
 // subtle scroll-linked scale so the leading card sits a hair larger than its neighbours
@@ -24,25 +25,47 @@ const FADE_CLEAR = 'rgba(11,18,32,0)';
 const FADE_STOPS = [0, 0.5, 1];
 
 const VARIANTS = {
-  default: { width: 230, render: (item, onPress) => <ExperienceCard item={item} width={230} onPress={onPress} /> },
-  poster: { width: 158, render: (item, onPress) => <PosterCard item={item} width={158} onPress={onPress} /> },
-  new: { width: 190, render: (item, onPress) => <ExperienceCard item={item} width={190} onPress={onPress} badge="NEW" /> },
+  default: { width: 230, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={w > 260 ? 170 : undefined} onPress={onPress} /> },
+  poster: { width: 158, render: (item, onPress, w) => <PosterCard item={item} width={w} onPress={onPress} /> },
+  new: { width: 190, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={w > 220 ? 150 : undefined} onPress={onPress} badge="NEW" /> },
 };
+// Desktop: bigger cards (the screen can afford them) and the page gutter as the lead.
+const DESKTOP_W = { default: 300, poster: 210, new: 250 };
 
 export function ShelfRow({ data, onPressItem, variant = 'default' }) {
   const reduced = useReducedMotion();
+  const { isDesktop, gutter, contentW } = useLayout();
   const scrollX = useRef(new Animated.Value(0)).current;
+  const listRef = useRef(null);
+  const offset = useRef(0);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
 
   if (!data?.length) return null;
 
   const spec = VARIANTS[variant] ?? VARIANTS.default;
-  const CARD_W = spec.width;
+  const CARD_W = isDesktop ? (DESKTOP_W[variant] ?? DESKTOP_W.default) : spec.width;
+  const lead = isDesktop ? gutter : LEAD;
   const STEP = CARD_W + GAP;
 
   const onScroll = Animated.event(
     [{ nativeEvent: { contentOffset: { x: scrollX } } }],
-    { useNativeDriver: true },
+    {
+      useNativeDriver: true,
+      listener: isDesktop ? (e) => {
+        const { contentOffset, contentSize, layoutMeasurement } = e.nativeEvent;
+        offset.current = contentOffset.x;
+        setAtStart(contentOffset.x < 8);
+        setAtEnd(contentOffset.x + layoutMeasurement.width >= contentSize.width - 8);
+      } : undefined,
+    },
   );
+  // Desktop paging: one viewport of whole cards per click.
+  const page = (dir) => {
+    const perPage = Math.max(1, Math.floor((contentW - lead * 2) / STEP));
+    const next = Math.max(0, Math.round(offset.current / STEP) + dir * perPage) * STEP;
+    listRef.current?.scrollToOffset({ offset: next, animated: !reduced });
+  };
 
   const renderItem = ({ item, index }) => {
     // Card `index` settles at scrollX = index*STEP (its left at the app margin); it reads full
@@ -56,7 +79,7 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
         });
     return (
       <Animated.View style={[{ width: CARD_W, marginRight: GAP }, { transform: [{ scale }] }]}>
-        {spec.render(item, () => onPressItem?.(item))}
+        {spec.render(item, () => onPressItem?.(item), CARD_W)}
       </Animated.View>
     );
   };
@@ -64,6 +87,7 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
   return (
     <View style={styles.stage}>
       <Animated.FlatList
+        ref={listRef}
         data={data}
         keyExtractor={(it, i) => `${it.kind}-${it.id}-${i}`}
         renderItem={renderItem}
@@ -73,7 +97,7 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
         decelerationRate="normal"
         snapToInterval={STEP}
         snapToAlignment="start"
-        contentContainerStyle={styles.content}
+        contentContainerStyle={{ paddingHorizontal: lead }}
         onScroll={onScroll}
         scrollEventThrottle={16}
         initialNumToRender={3}
@@ -96,11 +120,37 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
         end={{ x: 1, y: 0 }}
         style={[styles.fade, styles.fadeRight]}
       />
+      {isDesktop && data.length > 2 ? (
+        <>
+          <PageButton dir={-1} disabled={atStart} onPress={() => page(-1)} />
+          <PageButton dir={1} disabled={atEnd} onPress={() => page(1)} />
+        </>
+      ) : null}
     </View>
   );
 }
 
+function PageButton({ dir, disabled, onPress }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      disabled={disabled}
+      accessibilityRole="button"
+      accessibilityLabel={dir < 0 ? 'Previous' : 'Next'}
+      aria-disabled={disabled}
+      style={({ hovered }) => [styles.pageBtn, dir < 0 ? { left: 8 } : { right: 8 }, disabled && { opacity: 0 }, hovered && styles.pageBtnHover]}
+    >
+      <Icon name={dir < 0 ? 'chevronLeft' : 'chevronRight'} size={20} color={colors.textHi} />
+    </Pressable>
+  );
+}
+
 const styles = StyleSheet.create({
+  pageBtn: {
+    position: 'absolute', top: '40%', width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: 'rgba(19,28,46,0.92)', borderWidth: 1, borderColor: colors.glassBorder,
+  },
+  pageBtnHover: { backgroundColor: colors.bgElevated2 },
   stage: { position: 'relative', paddingVertical: space.sm },
   content: { paddingHorizontal: LEAD },
   fade: { position: 'absolute', top: 0, bottom: 0, width: EDGE_FADE },

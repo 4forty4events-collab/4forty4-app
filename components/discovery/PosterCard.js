@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
+import { CoverImage } from '../ui/CoverImage';
 import { LinearGradient } from 'expo-linear-gradient';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
@@ -29,9 +30,7 @@ export function PosterCard({ item, width, onPress }) {
 
   return (
     <Pressable style={[styles.poster, { width, height }]} onPress={onPress} accessibilityRole="button" accessibilityLabel={item.title}>
-      {uri
-        ? <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="cover" />
-        : <View style={[StyleSheet.absoluteFill, { backgroundColor: accent }]} />}
+      <CoverImage uri={uri} style={StyleSheet.absoluteFill} fallbackColor={accent} />
       <LinearGradient
         colors={['rgba(11,18,32,0)', 'rgba(11,18,32,0.15)', 'rgba(11,18,32,0.92)']}
         locations={[0, 0.5, 1]}

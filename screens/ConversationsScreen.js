@@ -1,11 +1,13 @@
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useConversations } from '../lib/social/hooks';
 import { useMessageRequestCount } from '../lib/social/tagHooks';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space } from '../lib/theme';
+import { AppText, colors, space, useLayout } from '../lib/theme';
+import { Icon } from '../components/ui/Icon';
+import DmThreadScreen from './DmThreadScreen';
 
 // Compact relative time: 2m, 1h, 3d, else a short date.
 function ago(iso) {
@@ -23,6 +25,9 @@ function ago(iso) {
 // The user's 1:1 DM conversations — reached from the Feed chat icon. Tapping a row
 // opens the thread. (Story replies create these; there's no separate inbox concept.)
 export default function ConversationsScreen({ navigation }) {
+  // Desktop is master-detail: the inbox stays put and the thread opens beside it.
+  const { isDesktop } = useLayout();
+  const [active, setActive] = useState(null); // { otherUserId, otherName }
   const { session } = useSession();
   const meId = session?.user?.id ?? null;
   const insets = useSafeAreaInsets();
@@ -31,10 +36,22 @@ export default function ConversationsScreen({ navigation }) {
   // disagree with what the screen actually shows.
   const { data: requestCount = 0 } = useMessageRequestCount(!!meId);
 
-  const open = (c) => navigation.navigate('DmThread', { otherUserId: c.otherId, otherName: c.name ?? 'Chat' });
+  const open = (c) => {
+    const params = { otherUserId: c.otherId, otherName: c.name ?? 'Chat' };
+    if (isDesktop) setActive(params); else navigation.navigate('DmThread', params);
+  };
+  // The embedded thread's "back"/blocked exits close the pane instead of popping the stack.
+  const paneNav = useMemo(() => ({ ...navigation, goBack: () => setActive(null), canGoBack: () => false }), [navigation]);
 
   const renderItem = ({ item: c }) => (
-    <TouchableOpacity style={styles.row} onPress={() => open(c)} activeOpacity={0.7}>
+    <TouchableOpacity
+      style={[styles.row, isDesktop && active?.otherUserId === c.otherId && styles.rowActive]}
+      onPress={() => open(c)}
+      activeOpacity={0.7}
+      accessibilityRole="button"
+      aria-pressed={isDesktop && active?.otherUserId === c.otherId}
+      accessibilityLabel={`${c.name ?? 'Traveler'}${c.unread > 0 ? `, ${c.unread} unread` : ''}`}
+    >
       <Avatar url={c.avatarUrl} name={c.name} size={48} />
       <View style={styles.rowBody}>
         <View style={styles.rowTop}>
@@ -54,8 +71,8 @@ export default function ConversationsScreen({ navigation }) {
     </TouchableOpacity>
   );
 
-  return (
-    <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
+  const inbox = (
+    <>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
           <AppText style={styles.back}>‹</AppText>
@@ -99,6 +116,26 @@ export default function ConversationsScreen({ navigation }) {
           )}
         />
       )}
+    </>
+  );
+
+  if (!isDesktop) {
+    return <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>{inbox}</SafeAreaView>;
+  }
+  return (
+    <SafeAreaView style={[styles.container, styles.deskRow]} edges={['top', 'left', 'right']}>
+      <View style={styles.deskList}>{inbox}</View>
+      <View style={styles.deskPane}>
+        {active ? (
+          <DmThreadScreen key={active.otherUserId} navigation={paneNav} route={{ name: 'DmThread', params: { ...active, embedded: true } }} />
+        ) : (
+          <View style={styles.center}>
+            <Icon name="comment" size={36} color={colors.textMute} />
+            <AppText variant="heading" style={styles.emptyText}>Your messages</AppText>
+            <AppText variant="label" color={colors.textLo} style={styles.emptyText}>Pick a conversation to read it here.</AppText>
+          </View>
+        )}
+      </View>
     </SafeAreaView>
   );
 }
@@ -112,6 +149,10 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   back: { fontSize: 26, color: colors.textHi },
   content: { paddingVertical: space.xs },
+  rowActive: { backgroundColor: colors.bgElevated },
+  deskRow: { flexDirection: 'row' },
+  deskList: { width: 380, borderRightWidth: 1, borderRightColor: colors.line },
+  deskPane: { flex: 1, minWidth: 0 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, paddingHorizontal: space.base },
   rowBody: { flex: 1 },
   rowTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.sm },

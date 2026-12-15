@@ -12,8 +12,9 @@ import { useMyTrips, useOutingEnrichment } from '../lib/coordination/hooks';
 import { fetchPlans } from '../lib/plans';
 import { CreateTripModal } from '../components/coordination/CreateTripModal';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Button } from '../components/ui/Button';
 
 // Cover fallback (no stop photo yet) + the AI planner card use the brand gradient.
 const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
@@ -226,10 +227,16 @@ export default function TripsScreen({ navigation }) {
   const activeCards = cards.filter((c) => !c.past);
   const pastCards = cards.filter((c) => c.past);
   const isLoading = tripsLoading || plansLoading;
+  // Desktop: entry points side by side, outings as a grid inside a centred measure.
+  const { isDesktop, contentW, gutter } = useLayout();
+  const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
+  const cols = isDesktop ? columnsFor(measure, 340, space.base, 3) : 1;
+  const colW = cols > 1 ? Math.floor((measure - space.base * (cols - 1)) / cols) : null;
+  const cell = (key, node, dim) => (colW ? <View key={key} style={[{ width: colW }, dim && styles.pastWrap]}>{node}</View> : (dim ? <View key={key} style={styles.pastWrap}>{node}</View> : node));
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <View style={styles.header}>
+      <View style={[styles.header, isDesktop && { paddingHorizontal: gutter, paddingTop: space.xl, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]}>
         <View style={{ flex: 1 }}>
           <AppText variant="display" style={styles.hTitle}>Outings</AppText>
           <AppText variant="label" color={colors.textLo}>Every plan. Every memory.</AppText>
@@ -242,12 +249,10 @@ export default function TripsScreen({ navigation }) {
         ) : null}
       </View>
 
-      {!userId ? (
-        <View style={styles.center}><AppText variant="body" color={colors.textLo}>{t('community.signInToReview')}</AppText></View>
-      ) : (
-        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }]} showsVerticalScrollIndicator={false}>
+        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }, isDesktop && { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]} showsVerticalScrollIndicator={false}>
+          <View style={isDesktop ? styles.deskPair : null}>
           {/* AI Planner — the magical entry into the outing architect. */}
-          <TouchableOpacity style={styles.aiCard} onPress={() => navigation.navigate('Architect')} activeOpacity={0.9}>
+          <TouchableOpacity style={[styles.aiCard, isDesktop && { flex: 1 }]} onPress={() => navigation.navigate('Architect')} activeOpacity={0.9}>
             <LinearGradient colors={AI_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
             <View style={styles.aiGlow} pointerEvents="none" />
             <View style={styles.aiSpark}><Icon name="spark" size={22} color="#fff" fill /></View>
@@ -259,7 +264,7 @@ export default function TripsScreen({ navigation }) {
           </TouchableOpacity>
 
           {/* Blueprints — browse & clone perfect days others have shared. */}
-          <TouchableOpacity style={styles.blueprintRow} onPress={() => navigation.navigate('Blueprints')} activeOpacity={0.85}>
+          <TouchableOpacity style={[styles.blueprintRow, isDesktop && { flex: 1, marginTop: 0 }]} onPress={() => navigation.navigate('Blueprints')} activeOpacity={0.85}>
             <AppText style={styles.blueprintIcon}>◎</AppText>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi" color={colors.textHi}>Browse Blueprints</AppText>
@@ -267,26 +272,34 @@ export default function TripsScreen({ navigation }) {
             </View>
             <Icon name="chevronRight" size={18} color={colors.textMute} />
           </TouchableOpacity>
+          </View>
 
-          {isLoading ? (
+          {!userId ? (
+            // Guests can plan with the AI and browse Blueprints (both above); saving an
+            // outing, inviting people and splitting costs need an account.
+            <View style={styles.guestCard}>
+              <AppText variant="heading">Your outings live here</AppText>
+              <AppText variant="body" color={colors.textLo}>Sign in to save plans, invite friends, chat about the day and split the costs.</AppText>
+              <Button label="Sign in" onPress={() => navigation.navigate('SignIn')} full={false} />
+            </View>
+          ) : isLoading ? (
             <View style={styles.center}><ActivityIndicator size="large" color={colors.accent} /></View>
           ) : cards.length === 0 ? (
             <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('coordination.noTrips')}</AppText></View>
           ) : (
             <>
               <AppText variant="caption" color={colors.textMute} style={styles.sectionHeader}>YOUR OUTINGS</AppText>
-              {activeCards.map((c) => <OutingCard key={c.key} card={c} onPress={c.onPress} />)}
+              <View style={colW ? styles.grid : null}>{activeCards.map((c) => cell(c.key, <OutingCard card={c} onPress={c.onPress} />, false))}</View>
 
               {pastCards.length > 0 ? (
                 <>
                   <AppText variant="caption" color={colors.textMute} style={styles.sectionHeader}>MEMORIES</AppText>
-                  {pastCards.map((c) => <View key={c.key} style={styles.pastWrap}><OutingCard card={c} onPress={c.onPress} /></View>)}
+                  <View style={colW ? styles.grid : null}>{pastCards.map((c) => cell(c.key, <OutingCard card={c} onPress={c.onPress} />, true))}</View>
                 </>
               ) : null}
             </>
           )}
         </ScrollView>
-      )}
 
       <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={openTrip} />
     </SafeAreaView>
@@ -301,6 +314,9 @@ const styles = StyleSheet.create({
   hTitle: { marginBottom: 2 },
   newBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 9, paddingHorizontal: 14 },
   content: { paddingHorizontal: space.base },
+  guestCard: { gap: space.sm, marginTop: space.lg, padding: space.lg, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'flex-start' },
+  deskPair: { flexDirection: 'row', gap: space.base, alignItems: 'stretch' },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.base },
 
   aiCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, borderRadius: radius.xl, overflow: 'hidden', padding: space.base, minHeight: 96, borderWidth: 1, borderColor: 'rgba(180,120,255,0.35)' },
   aiGlow: { position: 'absolute', right: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'rgba(180,80,220,0.35)' },

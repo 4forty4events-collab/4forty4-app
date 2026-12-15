@@ -26,7 +26,7 @@ export function CreateMenuSheet({ visible, onClose, onSelect }) {
     <Sheet visible={visible} onClose={onClose} title="Create" avoidKeyboard={false}>
       <View style={styles.grid}>
         {OPTIONS.map((o) => (
-          <Pressable
+          <Pressable accessibilityRole="button"
             key={o.key}
             style={styles.tile}
             onPress={() => { onClose?.(); onSelect?.(o.key); }}

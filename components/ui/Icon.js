@@ -150,6 +150,12 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
     </G>);
     case 'close': return svg(<G><Line x1={6.5} y1={6.5} x2={17.5} y2={17.5} {...S} /><Line x1={17.5} y1={6.5} x2={6.5} y2={17.5} {...S} /></G>);
     case 'plus': return svg(<G><Line x1={12} y1={5.5} x2={12} y2={18.5} {...S} /><Line x1={5.5} y1={12} x2={18.5} y2={12} {...S} /></G>);
+    case 'radar': return svg(<G><Circle cx={12} cy={12} r={8} {...S} /><Circle cx={12} cy={12} r={4.2} {...S} /><Line x1={12} y1={12} x2={17.6} y2={6.4} {...S} /><Circle cx={12} cy={12} r={1.3} fill={color} stroke="none" /></G>);
+    case 'map': return svg(<G><Path d="M4 6.5 L9 4.5 L15 6.5 L20 4.5 L20 17.5 L15 19.5 L9 17.5 L4 19.5 Z" {...S} /><Line x1={9} y1={4.5} x2={9} y2={17.5} {...S} /><Line x1={15} y1={6.5} x2={15} y2={19.5} {...S} /></G>);
+    case 'bag': return svg(<G><Path d="M5.5 8 L18.5 8 L17.5 20 L6.5 20 Z" {...S} /><Path d="M9 10.5 L9 7 A3 3 0 0 1 15 7 L15 10.5" {...S} /></G>);
+    case 'shield': return svg(<G><Path d="M12 3.5 L19 6.5 L19 11.5 C19 15.8 16 18.8 12 20.5 C8 18.8 5 15.8 5 11.5 L5 6.5 Z" {...S} /><Path d="M9 12 L11.2 14.2 L15.2 9.8" {...S} /></G>);
+    case 'compass': return svg(<G><Circle cx={12} cy={12} r={8.5} {...S} /><Path d="M15.5 8.5 L13.3 13.3 L8.5 15.5 L10.7 10.7 Z" {...S} /></G>);
+    case 'help': return svg(<G><Circle cx={12} cy={12} r={8.5} {...S} /><Path d="M9.6 9.6 A2.5 2.5 0 1 1 12 12.6 L12 13.8" {...S} /><Circle cx={12} cy={16.6} r={0.9} fill={color} stroke="none" /></G>);
 
     default:
       return svg(<Circle cx={12} cy={12} r={7} {...S} />);

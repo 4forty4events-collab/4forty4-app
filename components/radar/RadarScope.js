@@ -79,8 +79,11 @@ export function RadarScope({ size = 300, radiusM, results = [], scanning = false
             key={r.key}
             onPress={() => onSelect?.(r)}
             hitSlop={10}
-            accessibilityRole="button"
-            accessibilityLabel={`${r.name}, ${r.distanceText ?? ''}`}
+            // A pointer shortcut only: every plotted place is also a full-size, labelled
+            // row in the Radar list beside the scope, which is the accessible path.
+            focusable={false}
+            tabIndex={-1}
+            aria-hidden
             style={[styles.blip, {
               left: p.x - s / 2, top: p.y - s / 2, width: s, height: s, borderRadius: s / 2,
               backgroundColor: c,

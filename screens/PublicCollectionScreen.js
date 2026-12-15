@@ -57,7 +57,7 @@ export default function PublicCollectionScreen({ route, navigation }) {
               <Pressable style={styles.tile} onPress={() => navigation.navigate('ListingDetail', { item })}>
                 {item.imageUrl
                   ? <Image source={{ uri: item.imageUrl }} style={styles.tileImage} />
-                  : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="rgba(255,255,255,0.92)">{item.category ?? 'place'}</AppText></View>}
+                  : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText></View>}
                 <Scrim style={{ top: '40%' }} />
                 <View style={styles.tileCaption}><AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText></View>
               </Pressable>

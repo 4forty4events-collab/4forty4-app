@@ -3,7 +3,7 @@ import { View, Pressable, Image, ScrollView, StyleSheet, useWindowDimensions } f
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
 import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './catalog';
 
 // A full-width editorial "plate" for one apparel item — lookbook, not e-commerce grid.
@@ -11,10 +11,11 @@ import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './c
 // large and faint beneath a legibility scrim, so it always renders premium with zero
 // image dependency; drop a real `product.image` uri in later and it layers on top.
 // Featured items carry an ambient colored halo (iOS shadow / Android elevation).
-export function LookbookCard({ product, market, onPress }) {
-  const { width } = useWindowDimensions();
-  const cardW = width - space.lg * 2;
-  const height = Math.round(cardW * (product.featured ? 1.22 : 1.0));
+export function LookbookCard({ product, market, onPress, width: fixedW }) {
+  const { contentW: width } = useLayout();
+  // A grid cell passes its width (desktop); a phone plate spans the screen.
+  const cardW = fixedW ?? width - space.lg * 2;
+  const height = Math.round(cardW * (fixedW ? 1.15 : product.featured ? 1.22 : 1.0));
   const priceLabel = formatPrice(product.price, market);
   const images = product.images?.length ? product.images : (product.image ? [product.image] : []);
   const [active, setActive] = useState(0);
@@ -27,7 +28,7 @@ export function LookbookCard({ product, market, onPress }) {
       disabled={soldOut}
       accessibilityRole="button"
       accessibilityLabel={`${product.name}, ${priceLabel}${soldOut ? ', sold out' : ''}`}
-      style={({ pressed }) => [styles.wrap, pressed && !soldOut && styles.pressed]}
+      style={({ pressed }) => [styles.wrap, fixedW ? { width: fixedW, marginBottom: 0 } : null, pressed && !soldOut && styles.pressed]}
     >
       {/* Ambient halo — a tinted glow that reads as a lit product, strongest on the drop. */}
       <View

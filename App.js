@@ -1,10 +1,11 @@
-import { useEffect } from 'react'
-import { Easing } from 'react-native'
+import React, { useEffect } from 'react'
+import { useState } from 'react'
+import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
-import { NavigationContainer, DarkTheme, useNavigationContainerRef } from '@react-navigation/native'
-import { fontAssets, colors, useReducedMotion } from './lib/theme'
+import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
+import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
@@ -15,6 +16,8 @@ import { LocationProvider } from './providers/LocationProvider'
 import { LocaleProvider } from './providers/LocaleProvider'
 import OnboardingScreen from './screens/OnboardingScreen'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
+import { DesktopRail } from './components/ui/DesktopRail'
+import { DesktopFrame } from './components/ui/DesktopFrame'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseScreen from './screens/BrowseScreen'
@@ -40,19 +43,11 @@ import TripsScreen from './screens/TripsScreen'
 import CalendarScreen from './screens/CalendarScreen'
 import TripWorkspaceScreen from './screens/TripWorkspaceScreen'
 import BlueprintPreviewScreen from './screens/BlueprintPreviewScreen'
-import AdminIngestScreen from './screens/AdminIngestScreen'
 import PhoneEntryScreen from './screens/PhoneEntryScreen'
 import VerifyOtpScreen from './screens/VerifyOtpScreen'
-import ParseListingTestScreen from './screens/ParseListingTestScreen'
-import ReviewListingScreen from './screens/ReviewListingScreen'
 import CreatePlanScreen from './screens/CreatePlanScreen'
 import PlanDetailScreen from './screens/PlanDetailScreen'
 import AddToPlanScreen from './screens/AddToPlanScreen'
-import ImportPlacesScreen from './screens/ImportPlacesScreen'
-import InboxScreen from './screens/InboxScreen'
-import SeedVenuesScreen from './screens/SeedVenuesScreen'
-import HarvestScreen from './screens/HarvestScreen'
-import ManageScreen from './screens/ManageScreen'
 import CollectionDetailScreen from './screens/CollectionDetailScreen'
 import PublicProfileScreen from './screens/PublicProfileScreen'
 import ActivityScreen from './screens/ActivityScreen'
@@ -66,12 +61,33 @@ import DmThreadScreen from './screens/DmThreadScreen'
 import ConversationsScreen from './screens/ConversationsScreen'
 import BlueprintsScreen from './screens/BlueprintsScreen'
 import DailyPulseScreen from './screens/DailyPulseScreen'
-import CreateDropScreen from './screens/CreateDropScreen'
 import MerchScreen from './screens/MerchScreen'
-import MerchManagerScreen from './screens/MerchManagerScreen'
-import MerchOrdersScreen from './screens/MerchOrdersScreen'
 import AboutScreen from './screens/AboutScreen'
 import SupportScreen from './screens/SupportScreen'
+
+// Admin-only tools are split into their own chunks on the web: visitors never
+// download code for screens only curators can open.
+const lazyScreen = (load) => {
+  const Lazy = React.lazy(load)
+  return function LazyScreen(props) {
+    return (
+      <React.Suspense fallback={<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase }}><ActivityIndicator color={colors.accent} /></View>}>
+        <Lazy {...props} />
+      </React.Suspense>
+    )
+  }
+}
+const AdminIngestScreen = lazyScreen(() => import('./screens/AdminIngestScreen'))
+const ParseListingTestScreen = lazyScreen(() => import('./screens/ParseListingTestScreen'))
+const ReviewListingScreen = lazyScreen(() => import('./screens/ReviewListingScreen'))
+const ImportPlacesScreen = lazyScreen(() => import('./screens/ImportPlacesScreen'))
+const InboxScreen = lazyScreen(() => import('./screens/InboxScreen'))
+const SeedVenuesScreen = lazyScreen(() => import('./screens/SeedVenuesScreen'))
+const HarvestScreen = lazyScreen(() => import('./screens/HarvestScreen'))
+const ManageScreen = lazyScreen(() => import('./screens/ManageScreen'))
+const CreateDropScreen = lazyScreen(() => import('./screens/CreateDropScreen'))
+const MerchManagerScreen = lazyScreen(() => import('./screens/MerchManagerScreen'))
+const MerchOrdersScreen = lazyScreen(() => import('./screens/MerchOrdersScreen'))
 
 const Stack = createStackNavigator()
 const Tab = createBottomTabNavigator()
@@ -94,13 +110,18 @@ const queryClient = new QueryClient({
 // whole frame — and Browse -> Detail -> Review still flows unchanged.
 function MainTabs() {
   const reduced = useReducedMotion()
+  const { isDesktop } = useLayout()
   return (
     <Tab.Navigator
-      tabBar={(props) => <FloatingTabBar {...props} />}
+      // Desktop navigates from the persistent rail (RootNavigator); the floating pod is
+      // the phone pattern.
+      tabBar={(props) => (isDesktop ? null : <FloatingTabBar {...props} />)}
       screenOptions={{
         headerShown: false,
-        // Subtle cross-fade between tab scenes (disabled under reduce-motion).
-        animation: reduced ? 'none' : 'fade',
+        // Subtle cross-fade between tab scenes on native (off under reduce-motion).
+        // Not on web: the fade leaves inactive tabs mounted at opacity 0 and still
+        // keyboard-focusable; without it they're detached from the page.
+        animation: reduced || Platform.OS === 'web' ? 'none' : 'fade',
       }}
     >
       <Tab.Screen name="BrowseTab" component={BrowseShelvesScreen} options={{ title: 'Discover' }} />
@@ -160,8 +181,52 @@ const linking = {
   },
 }
 
+// The focused leaf route ("BrowseTab", "Radar", …) for the desktop rail's highlight.
+function leafRoute(state) {
+  let s = state
+  while (s?.routes?.[s.index ?? 0]?.state) s = s.routes[s.index ?? 0].state
+  return s?.routes?.[s.index ?? 0]?.name ?? null
+}
+
+// Keyboard users must always see where focus is. React Native Web leaves focus rings to
+// the browser, and several of our custom surfaces suppress them, so one global rule
+// restores a visible ring for keyboard focus only (not mouse clicks).
+if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getElementById('purday-a11y')) {
+  const el = document.createElement('style')
+  el.id = 'purday-a11y'
+  el.textContent = [
+    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 6px; }`,
+    '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }',
+  ].join('\n')
+  document.head.appendChild(el)
+}
+
+// Web: screens that navigation hides (an inactive tab, the screen under the one on top)
+// get aria-hidden but stay in the DOM, so a keyboard user could Tab into invisible
+// content. Mirror aria-hidden onto `inert`, which removes it from focus and pointer
+// interaction too. Decorative aria-hidden elements aren't interactive anyway.
+function useInertHiddenScreens() {
+  useEffect(() => {
+    if (Platform.OS !== 'web' || typeof MutationObserver === 'undefined' || typeof document === 'undefined') return undefined;
+    const sync = (el) => {
+      const hide = el.getAttribute('aria-hidden') === 'true' && el.querySelector('[tabindex],a,button,input,textarea,select');
+      if (hide && !el.inert) el.inert = true;
+      else if (!hide && el.inert && el.dataset.purdayInert !== 'keep') el.inert = false;
+    };
+    document.querySelectorAll('[aria-hidden]').forEach(sync);
+    const mo = new MutationObserver((records) => {
+      for (const r of records) if (r.target.nodeType === 1) sync(r.target);
+    });
+    mo.observe(document.body, { attributes: true, attributeFilter: ['aria-hidden'], subtree: true });
+    return () => mo.disconnect();
+  }, []);
+}
+
 function RootNavigator() {
+  useInertHiddenScreens()
   const { needsOnboarding } = useMarket()
+  const { isDesktop, railW } = useLayout()
+  const [current, setCurrent] = useState('BrowseTab')
   const reduced = useReducedMotion()
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
@@ -179,8 +244,33 @@ function RootNavigator() {
       }
   if (needsOnboarding) return <OnboardingScreen />
   return (
-    <NavigationContainer theme={navTheme} ref={navigationRef} linking={linking}>
-      <Stack.Navigator initialRouteName="Main" screenOptions={{ headerShown: false, ...motionOptions }}>
+    <NavigationContainer
+      theme={navTheme}
+      ref={navigationRef}
+      linking={linking}
+      onReady={() => setCurrent(leafRoute(navigationRef.getRootState()))}
+      onStateChange={(st) => setCurrent(leafRoute(st))}
+    >
+      <View style={{ flex: 1, flexDirection: 'row', backgroundColor: colors.bgBase }}>
+      {isDesktop ? (
+        <DesktopRail
+          width={railW}
+          current={current}
+          onNavigate={(e) => {
+            // A rail entry switches section: unwind to the frame, then go there, so
+            // Back never walks through a trail of unrelated sections.
+            if (navigationRef.canGoBack()) navigationRef.dispatch(StackActions.popToTop())
+            if (e.tab) navigationRef.navigate('Main', { screen: e.key })
+            else navigationRef.navigate(e.key)
+          }}
+        />
+      ) : null}
+      <View style={{ flex: 1 }}>
+      <Stack.Navigator
+        initialRouteName="Main"
+        screenOptions={{ headerShown: false, ...motionOptions }}
+        screenLayout={({ route, children }) => <DesktopFrame routeName={route.name}>{children}</DesktopFrame>}
+      >
         <Stack.Screen name="Main" component={MainTabs} />
         <Stack.Screen name="Feed" component={BrowseScreen} />
         <Stack.Screen name="ComposeMoment" component={ComposeMomentScreen} />
@@ -234,6 +324,8 @@ function RootNavigator() {
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Support" component={SupportScreen} />
       </Stack.Navigator>
+      </View>
+      </View>
     </NavigationContainer>
   )
 }

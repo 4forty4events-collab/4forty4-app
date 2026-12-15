@@ -166,7 +166,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                               disabled={soldOut}
                               style={[styles.sizeChip, on && styles.sizeChipOn, soldOut && styles.sizeChipGone]}
                               accessibilityRole="button"
-                              accessibilityState={{ selected: on, disabled: soldOut }}
+                              aria-pressed={on} aria-disabled={soldOut}
                             >
                               <AppText variant="label" color={on ? colors.onAccent : (soldOut ? colors.textMute : colors.textHi)} style={soldOut ? styles.sizeStrike : null}>{code}</AppText>
                             </Pressable>

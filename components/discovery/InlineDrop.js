@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { View, FlatList, useWindowDimensions, StyleSheet } from 'react-native';
 import { useDrops, useDrop } from '../../lib/discovery/hooks/useDrops';
 import { DropHero } from './DropHero';
-import { colors, space, useReducedMotion } from '../../lib/theme';
+import { colors, space, useReducedMotion, useLayout } from '../../lib/theme';
 
 const AUTO_MS = 5000;   // dwell per drop before auto-advancing
 const RESUME_MS = 8000; // idle time after a manual swipe before auto-advance resumes
@@ -24,7 +24,7 @@ function DropCard({ drop, cardWidth, flush, marginRight }) {
 // carousel when there are several — the next card's edge always shows, so it reads as
 // swipeable at a glance. Auto-advance pauses under touch and resumes after idle.
 export function InlineDrop({ market }) {
-  const { width } = useWindowDimensions();
+  const { contentW: width } = useLayout();
   const reduced = useReducedMotion();
   const { drops, loading } = useDrops(market);
   const [index, setIndex] = useState(0);

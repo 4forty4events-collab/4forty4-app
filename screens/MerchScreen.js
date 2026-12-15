@@ -3,7 +3,7 @@ import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, columnsFor } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { LookbookCard } from '../components/merch/LookbookCard';
 import { TipJarCard } from '../components/merch/TipJarCard';
@@ -14,8 +14,15 @@ import { BRAND, PROCEEDS_TAG, MARKETS, formatPrice } from '../components/merch/c
 // The Merch & Support lookbook — an ultra-premium storefront for the TOZVINZWISISA
 // capsule that funds the platform. Editorial, spacious, image-forward. Checkout is
 // strictly local manual payment (CCP / EcoCash) + courier delivery; see catalog.js.
+const MEASURE = 1120;
+
 export default function MerchScreen({ navigation }) {
   const { market } = useMarket();
+  // Desktop: a centred measure with the lookbook as a grid of plates.
+  const { isDesktop, contentW } = useLayout();
+  const inner = Math.min(contentW, MEASURE + space.lg * 2) - space.lg * 2;
+  const cols = isDesktop ? columnsFor(inner, 320, space.lg, 3) : 1;
+  const cellW = cols > 1 ? Math.floor((inner - space.lg * (cols - 1)) / cols) : undefined;
   const { profile } = useSession();
   const m = MARKETS[market] ?? MARKETS.DZ;
   const [order, setOrder] = useState(null); // { title, subtitle, priceLabel } | null
@@ -51,7 +58,7 @@ export default function MerchScreen({ navigation }) {
         )}
       </View>
 
-      <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={[styles.content, isDesktop && { width: '100%', maxWidth: MEASURE + space.lg * 2, alignSelf: 'center' }]} showsVerticalScrollIndicator={false}>
         {/* Editorial masthead */}
         <AppText variant="caption" color={colors.accent} style={styles.brandKicker}>{BRAND} · OFFICIAL CAPSULE</AppText>
         <AppText style={styles.h1}>Support the Vision</AppText>
@@ -69,9 +76,11 @@ export default function MerchScreen({ navigation }) {
 
         {/* The lookbook */}
         <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>THE COLLECTION</AppText>
-        {products.map((p) => (
-          <LookbookCard key={p.id} product={p} market={market} onPress={() => openProduct(p)} />
-        ))}
+        <View style={cols > 1 ? styles.grid : null}>
+          {products.map((p) => (
+            <LookbookCard key={p.id} product={p} market={market} onPress={() => openProduct(p)} width={cellW} />
+          ))}
+        </View>
         {!products.length ? (
           <View style={styles.collectionEmpty}>
             <AppText variant="body" color={colors.textLo}>
@@ -110,6 +119,7 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.bgBase },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.sm },
   content: { paddingHorizontal: space.lg, paddingTop: space.md },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.lg },
 
   brandKicker: { letterSpacing: 2.4, marginBottom: space.sm },
   h1: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.textHi },
