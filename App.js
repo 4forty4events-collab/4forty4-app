@@ -1,10 +1,11 @@
 import { useEffect } from 'react'
-import { Easing } from 'react-native'
+import { useState } from 'react'
+import { Easing, View, Platform } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
-import { NavigationContainer, DarkTheme, useNavigationContainerRef } from '@react-navigation/native'
-import { fontAssets, colors, useReducedMotion } from './lib/theme'
+import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
+import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
@@ -15,6 +16,7 @@ import { LocationProvider } from './providers/LocationProvider'
 import { LocaleProvider } from './providers/LocaleProvider'
 import OnboardingScreen from './screens/OnboardingScreen'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
+import { DesktopRail } from './components/ui/DesktopRail'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseScreen from './screens/BrowseScreen'
@@ -94,9 +96,12 @@ const queryClient = new QueryClient({
 // whole frame — and Browse -> Detail -> Review still flows unchanged.
 function MainTabs() {
   const reduced = useReducedMotion()
+  const { isDesktop } = useLayout()
   return (
     <Tab.Navigator
-      tabBar={(props) => <FloatingTabBar {...props} />}
+      // Desktop navigates from the persistent rail (RootNavigator); the floating pod is
+      // the phone pattern.
+      tabBar={(props) => (isDesktop ? null : <FloatingTabBar {...props} />)}
       screenOptions={{
         headerShown: false,
         // Subtle cross-fade between tab scenes (disabled under reduce-motion).
@@ -160,8 +165,30 @@ const linking = {
   },
 }
 
+// The focused leaf route ("BrowseTab", "Radar", …) for the desktop rail's highlight.
+function leafRoute(state) {
+  let s = state
+  while (s?.routes?.[s.index ?? 0]?.state) s = s.routes[s.index ?? 0].state
+  return s?.routes?.[s.index ?? 0]?.name ?? null
+}
+
+// Keyboard users must always see where focus is. React Native Web leaves focus rings to
+// the browser, and several of our custom surfaces suppress them, so one global rule
+// restores a visible ring for keyboard focus only (not mouse clicks).
+if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getElementById('purday-a11y')) {
+  const el = document.createElement('style')
+  el.id = 'purday-a11y'
+  el.textContent = [
+    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 6px; }`,
+    '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }',
+  ].join('\n')
+  document.head.appendChild(el)
+}
+
 function RootNavigator() {
   const { needsOnboarding } = useMarket()
+  const { isDesktop, railW } = useLayout()
+  const [current, setCurrent] = useState('BrowseTab')
   const reduced = useReducedMotion()
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
@@ -179,7 +206,28 @@ function RootNavigator() {
       }
   if (needsOnboarding) return <OnboardingScreen />
   return (
-    <NavigationContainer theme={navTheme} ref={navigationRef} linking={linking}>
+    <NavigationContainer
+      theme={navTheme}
+      ref={navigationRef}
+      linking={linking}
+      onReady={() => setCurrent(leafRoute(navigationRef.getRootState()))}
+      onStateChange={(st) => setCurrent(leafRoute(st))}
+    >
+      <View style={{ flex: 1, flexDirection: 'row', backgroundColor: colors.bgBase }}>
+      {isDesktop ? (
+        <DesktopRail
+          width={railW}
+          current={current}
+          onNavigate={(e) => {
+            // A rail entry switches section: unwind to the frame, then go there, so
+            // Back never walks through a trail of unrelated sections.
+            if (navigationRef.canGoBack()) navigationRef.dispatch(StackActions.popToTop())
+            if (e.tab) navigationRef.navigate('Main', { screen: e.key })
+            else navigationRef.navigate(e.key)
+          }}
+        />
+      ) : null}
+      <View style={{ flex: 1 }}>
       <Stack.Navigator initialRouteName="Main" screenOptions={{ headerShown: false, ...motionOptions }}>
         <Stack.Screen name="Main" component={MainTabs} />
         <Stack.Screen name="Feed" component={BrowseScreen} />
@@ -234,6 +282,8 @@ function RootNavigator() {
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Support" component={SupportScreen} />
       </Stack.Navigator>
+      </View>
+      </View>
     </NavigationContainer>
   )
 }
