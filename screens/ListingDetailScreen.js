@@ -26,6 +26,7 @@ import { recordInteraction } from '../lib/discovery/interactions';
 import { ReviewsSection } from '../components/community/ReviewsSection';
 import { QAPanel } from '../components/community/QAPanel';
 import { NearThisShelf } from '../components/discovery/NearThisShelf';
+import { EveningFromHere } from '../components/moment/EveningFromHere';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyOrganizers, useClaimVenue } from '../lib/organizer/hooks';
 import { ReportModal } from '../components/safety/ReportModal';
@@ -792,6 +793,13 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {/* Contextual cross-sell: what's a short walk from here. Renders nothing
               for coordinate-less items, so it never leaves a dead heading. */}
+          {/* From this place, the next stops that will be open when you'd get there. */}
+          <EveningFromHere
+            item={item}
+            onPressItem={(it) => navigation.push('ListingDetail', { item: it })}
+            onPlanMore={() => navigation.navigate('Now', { anchorId: item.id, lat: item.latitude, lng: item.longitude, label: item.title })}
+          />
+
           <NearThisShelf
             item={item}
             market={item.market}

@@ -15,6 +15,7 @@ import { VibeCollections } from '../components/discovery/VibeCollections';
 import { InlineDrop } from '../components/discovery/InlineDrop';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
 import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
+import { RightNowPanel } from '../components/moment/RightNowPanel';
 import { MerchPromoCard } from '../components/merch/MerchPromoCard';
 import { TravelersRow } from '../components/social/TravelersRow';
 import { BrandLogo } from '../components/common/BrandLogo';
@@ -358,6 +359,7 @@ export default function BrowseShelvesScreen({ navigation }) {
 
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
+        <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} />
         <Shelf
           title={t('discover.dailyPulse')}
           subtitle={t('discover.happeningTonight')}

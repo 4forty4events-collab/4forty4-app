@@ -20,6 +20,7 @@ const FILES = [
   'lib/money.js',
   'components/merch/paymentConfig.js',
   'lib/radar/radarModel.js',
+  'lib/moment/moment.js',
   'lib/coordination/expenses.js',
   'lib/images/variants.js',
   'lib/images/derivativeIndex.js',

@@ -77,6 +77,7 @@ const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
 const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
 const BlueprintsScreen = lazyScreen(() => import('./screens/BlueprintsScreen'))
 const DailyPulseScreen = lazyScreen(() => import('./screens/DailyPulseScreen'))
+const NowScreen = lazyScreen(() => import('./screens/NowScreen'))
 const MerchScreen = lazyScreen(() => import('./screens/MerchScreen'))
 const AboutScreen = lazyScreen(() => import('./screens/AboutScreen'))
 const SupportScreen = lazyScreen(() => import('./screens/SupportScreen'))
@@ -201,6 +202,7 @@ const linking = {
       Search: 'search',
       Nearby: 'nearby',
       DailyPulse: 'tonight',
+      Now: 'now',
       Notifications: 'notifications',
       Conversations: 'messages',
       Calendar: 'calendar',
@@ -219,7 +221,7 @@ const linking = {
 // navigation.setOptions({ title }) (place pages use the place's name).
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
-  Architect: 'Plan an outing', DailyPulse: 'Tonight', Merch: 'Store', SignIn: 'Sign in',
+  Architect: 'Plan an outing', DailyPulse: 'Tonight', Now: 'Right now', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', DmThread: 'Messages', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
@@ -374,6 +376,7 @@ function RootNavigator() {
         <Stack.Screen name="Architect" component={ArchitectScreen} />
         <Stack.Screen name="OutingResult" component={OutingResultScreen} />
         <Stack.Screen name="DailyPulse" component={DailyPulseScreen} />
+        <Stack.Screen name="Now" component={NowScreen} />
         <Stack.Screen name="CreateDrop" component={CreateDropScreen} />
         <Stack.Screen name="Merch" component={MerchScreen} />
         <Stack.Screen name="MerchManager" component={MerchManagerScreen} />

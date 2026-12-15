@@ -30,9 +30,10 @@ const SPACES = [
 ];
 const EXPLORE = [
   { key: 'Search', label: 'Search', icon: 'search' },
+  { key: 'Now', label: 'Right now', icon: 'clock' },
   { key: 'Nearby', label: 'Map', icon: 'map' },
   { key: 'Radar', label: 'Radar', icon: 'radar' },
-  { key: 'DailyPulse', label: 'Tonight', icon: 'clock' },
+  { key: 'DailyPulse', label: 'Tonight', icon: 'calendar' },
   { key: 'Architect', label: 'Plan an outing', icon: 'spark' },
   { key: 'Blueprints', label: 'Blueprints', icon: 'compass' },
 ];

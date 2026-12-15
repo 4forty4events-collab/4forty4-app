@@ -263,6 +263,20 @@ export default function RadarScreen({ navigation }) {
 
   const list = (
     <View style={{ gap: space.lg }}>
+      {origin && catalog.status === 'ok' ? (
+        <Pressable
+          onPress={() => navigation.navigate('Now', { lat: origin.lat, lng: origin.lng, label: origin.label, ...(origin.isDevice ? { you: 1 } : {}) })}
+          accessibilityRole="button"
+          style={({ pressed, hovered }) => [styles.planCard, (pressed || hovered) && styles.resultOn]}
+        >
+          <Icon name="clock" size={20} color={colors.accent} />
+          <View style={{ flex: 1 }}>
+            <AppText variant="bodySemi">{t('now.radarPlan')}</AppText>
+            <AppText variant="label" color={colors.textLo}>{t('now.radarPlanSub')}</AppText>
+          </View>
+          <AppText variant="bodySemi" color={colors.accent}>→</AppText>
+        </Pressable>
+      ) : null}
       {noResults ? (
         <View style={styles.notice}>
           <AppText variant="bodySemi">Nothing found within {formatDistance(radiusM)}</AppText>
@@ -336,6 +350,7 @@ export default function RadarScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(232,137,74,0.45)', backgroundColor: 'rgba(232,137,74,0.07)' },
   primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
   primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },

@@ -61,6 +61,8 @@ function viewportOf(map) {
 export function ExploreMap({
   items, experiences, center, radiusM = 5000,
   onOpenItem, onOpenExperience, onViewportChange, focusId, onSelectItem,
+  // route: ordered stops [{ lat, lng }] drawn as a dashed walking line with numbers.
+  route = null,
 }) {
   const markersRef = useRef(new Map()); // `${kind}-${id}` -> circleMarker
   const focusRef = useRef(focusId);
@@ -83,6 +85,7 @@ export function ExploreMap({
   // otherwise clear and redraw every marker on each render.
   const expKey = (experiences ?? []).map((e) => `${e.id}:${e.isLive ? 1 : 0}`).join(',');
   const expPins = useMemo(() => (experiences ?? []).filter((e) => e.latitude != null && e.longitude != null), [expKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  const routeKey = (route ?? []).map((p) => `${p.lat},${p.lng}`).join('|');
   const liveNow = useMemo(() => expPins.filter((e) => e.isLive).length, [expPins]);
 
   // Create the map once.
@@ -134,9 +137,21 @@ export function ExploreMap({
     const group = layersRef.current;
     if (!map || !group) return;
     group.clearLayers();
-    if (center) {
+    if (center && !routeKey) {
       L.circle([center.lat, center.lng], { radius: radiusM, color: '#4FA3C7', weight: 1, opacity: 0.5, fillOpacity: 0.04, interactive: false }).addTo(group);
-      L.circleMarker([center.lat, center.lng], { radius: 7, color: '#F2F4F8', weight: 3, fillColor: '#E8894A', fillOpacity: 1, interactive: false }).addTo(group);
+    }
+    if (center) L.circleMarker([center.lat, center.lng], { radius: 7, color: '#F2F4F8', weight: 3, fillColor: '#E8894A', fillOpacity: 1, interactive: false }).addTo(group);
+    if (routeKey) {
+      const pts = (route ?? []).map((p) => [p.lat, p.lng]);
+      if (center) pts.unshift([center.lat, center.lng]);
+      L.polyline(pts, { color: '#E8894A', weight: 3, opacity: 0.9, dashArray: '2 8', lineCap: 'round', interactive: false }).addTo(group);
+      (route ?? []).forEach((p, i) => {
+        L.marker([p.lat, p.lng], {
+          interactive: false, keyboard: false,
+          icon: L.divIcon({ className: '', iconSize: [24, 24], iconAnchor: [12, 30],
+            html: `<span style="display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:12px;background:#F2F4F8;color:#0B1220;font:700 12px Inter_700Bold,system-ui,sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.5)">${i + 1}</span>` }),
+        }).addTo(group);
+      });
     }
     markersRef.current = new Map();
     for (const it of pins) {
@@ -165,7 +180,7 @@ export function ExploreMap({
       if (center) pts.push([center.lat, center.lng]);
       map.fitBounds(L.latLngBounds(pts).pad(0.15), { animate: !reduced, maxZoom: 16 });
     }
-  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM, routeKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Highlight the place the list is pointing at, without redrawing or moving the map.
   useEffect(() => {
