@@ -60,8 +60,13 @@ function viewportOf(map) {
 
 export function ExploreMap({
   items, experiences, center, radiusM = 5000,
-  onOpenItem, onOpenExperience, onViewportChange, focusId,
+  onOpenItem, onOpenExperience, onViewportChange, focusId, onSelectItem,
 }) {
+  const markersRef = useRef(new Map()); // `${kind}-${id}` -> circleMarker
+  const focusRef = useRef(focusId);
+  focusRef.current = focusId;
+  const selectCb = useRef(onSelectItem);
+  selectCb.current = onSelectItem;
   const hostRef = useRef(null);
   const mapRef = useRef(null);
   const layersRef = useRef(null);
@@ -74,7 +79,10 @@ export function ExploreMap({
   viewportCb.current = onViewportChange;
 
   const pins = useMemo(() => (items ?? []).filter((it) => it.latitude != null && it.longitude != null), [items]);
-  const expPins = useMemo(() => (experiences ?? []).filter((e) => e.latitude != null && e.longitude != null), [experiences]);
+  // Keyed on content, not array identity: callers often pass a fresh `[]`, which would
+  // otherwise clear and redraw every marker on each render.
+  const expKey = (experiences ?? []).map((e) => `${e.id}:${e.isLive ? 1 : 0}`).join(',');
+  const expPins = useMemo(() => (experiences ?? []).filter((e) => e.latitude != null && e.longitude != null), [expKey]); // eslint-disable-line react-hooks/exhaustive-deps
   const liveNow = useMemo(() => expPins.filter((e) => e.isLive).length, [expPins]);
 
   // Create the map once.
@@ -130,15 +138,17 @@ export function ExploreMap({
       L.circle([center.lat, center.lng], { radius: radiusM, color: '#4FA3C7', weight: 1, opacity: 0.5, fillOpacity: 0.04, interactive: false }).addTo(group);
       L.circleMarker([center.lat, center.lng], { radius: 7, color: '#F2F4F8', weight: 3, fillColor: '#E8894A', fillOpacity: 1, interactive: false }).addTo(group);
     }
+    markersRef.current = new Map();
     for (const it of pins) {
       const c = CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other;
-      const focused = focusId && focusId === `${it.kind}-${it.id}`;
-      L.circleMarker([it.latitude, it.longitude], {
-        radius: focused ? 10 : 7, color: focused ? '#F2F4F8' : '#0B1220', weight: 2, fillColor: c, fillOpacity: 0.95,
+      const isFocus = focusRef.current === `${it.kind}-${it.id}`;
+      const m = L.circleMarker([it.latitude, it.longitude], {
+        radius: isFocus ? 11 : 7, color: isFocus ? '#F2F4F8' : '#0B1220', weight: isFocus ? 3 : 2, fillColor: c, fillOpacity: 0.95,
       })
         .bindTooltip(it.title, { direction: 'top', offset: [0, -6] })
-        .on('click', (e) => { L.DomEvent.stopPropagation(e); setSelected(it); setSelectedExp(null); })
+        .on('click', (e) => { L.DomEvent.stopPropagation(e); setSelected(it); setSelectedExp(null); selectCb.current?.(it); })
         .addTo(group);
+      markersRef.current.set(`${it.kind}-${it.id}`, m);
     }
     for (const e of expPins) {
       const st = experienceStyle(e.kind);
@@ -155,7 +165,17 @@ export function ExploreMap({
       if (center) pts.push([center.lat, center.lng]);
       map.fitBounds(L.latLngBounds(pts).pad(0.15), { animate: !reduced, maxZoom: 16 });
     }
-  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM, focusId]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, pins, expPins, center?.lat, center?.lng, radiusM]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Highlight the place the list is pointing at, without redrawing or moving the map.
+  useEffect(() => {
+    const m = focusId ? markersRef.current.get(focusId) : null;
+    if (!m) return undefined;
+    m.setStyle({ radius: 11, color: '#F2F4F8', weight: 3 });
+    m.setRadius?.(11);
+    m.bringToFront();
+    return () => { m.setStyle({ color: '#0B1220', weight: 2 }); m.setRadius?.(7); };
+  }, [focusId, pins]);
 
   const recenter = () => {
     const map = mapRef.current;

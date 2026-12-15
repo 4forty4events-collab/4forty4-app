@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View, FlatList, ActivityIndicator, useWindowDimensions, StyleSheet } from 'react-native';
 import { ExperienceCard } from './ExperienceCard';
 import { ShelfRevealContext } from './LazyShelf';
@@ -37,7 +37,11 @@ export function DiscoveryList({
   enableAddToTrip = false,
   lazyShelves = false,
   maxColumns,
+  highlightKey = null,   // card to outline (map pin hovered or selected)
+  scrollToKey = null,    // card to bring into view (map pin clicked)
+  onHoverItem,           // card hovered/focused -> the map highlights its pin
 }) {
+  const listRef = useRef(null);
   const { session } = useSession();
   const userId = session?.user?.id ?? null;
   const { height: winH } = useWindowDimensions();
@@ -70,6 +74,13 @@ export function DiscoveryList({
     fetchNextPage, hasNextPage, isFetchingNextPage,
   } = useDiscovery(query);
 
+  // A pin was clicked on the map: bring its card into view.
+  useEffect(() => {
+    if (!scrollToKey || cols !== 1) return;
+    const index = items.findIndex((it) => `${it.kind}-${it.id}` === scrollToKey);
+    if (index >= 0) listRef.current?.scrollToIndex({ index, viewPosition: 0.3, animated: true });
+  }, [scrollToKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const onEndReached = useCallback(() => {
     if (hasNextPage && !isFetchingNextPage) fetchNextPage();
   }, [hasNextPage, isFetchingNextPage, fetchNextPage]);
@@ -85,11 +96,13 @@ export function DiscoveryList({
           onAddToTrip={enableAddToTrip ? setTripTarget : undefined}
           saved={isSaved(item)}
           onToggleSave={toggle}
+          highlighted={highlightKey === `${item.kind}-${item.id}`}
+          onHover={onHoverItem}
         />
       );
       return colW ? <View style={{ width: colW, marginBottom: GRID_GAP }}>{card}</View> : card;
     },
-    [onPressItem, enableAddToTrip, colW, isSaved, toggle],
+    [onPressItem, enableAddToTrip, colW, isSaved, toggle, highlightKey, onHoverItem],
   );
 
   const footer = isFetchingNextPage ? (
@@ -111,6 +124,8 @@ export function DiscoveryList({
   return (
     <ShelfRevealContext.Provider value={lazyShelves ? reveal : { mountY: Infinity, showY: Infinity }}>
       <FlatList
+        ref={listRef}
+        onScrollToIndexFailed={({ index }) => setTimeout(() => listRef.current?.scrollToIndex({ index, viewPosition: 0.3, animated: false }), 120)}
         key={`cols-${cols}`}
         numColumns={cols}
         columnWrapperStyle={cols > 1 ? { gap: GRID_GAP, paddingHorizontal: side } : undefined}

@@ -60,6 +60,9 @@ export default function NearbyScreen({ navigation, route }) {
     [market, coords, radiusM, category],
   );
   const showMap = isDesktop || view === 'map';
+  // Desktop map <-> list link: hovering a card lights its pin; clicking a pin scrolls to its card.
+  const [hoverKey, setHoverKey] = useState(null);
+  const [pickedKey, setPickedKey] = useState(null);
   const { items: mapItems } = useDiscovery(mapQuery, { enabled: !!coords && showMap });
 
   // ---- Experiences layer ---------------------------------------------------
@@ -192,6 +195,8 @@ export default function NearbyScreen({ navigation, route }) {
             onOpenItem={onPressItem}
             onOpenExperience={onOpenExperience}
             onViewportChange={onViewportChange}
+            focusId={hoverKey ?? pickedKey}
+            onSelectItem={(it) => setPickedKey(`${it.kind}-${it.id}`)}
           />
           </View>
           <View style={styles.splitList}>
@@ -206,6 +211,9 @@ export default function NearbyScreen({ navigation, route }) {
             onPressItem={onPressItem}
             enableAddToTrip
             maxColumns={isDesktop ? 1 : undefined}
+            highlightKey={hoverKey ?? pickedKey}
+            scrollToKey={pickedKey}
+            onHoverItem={(it) => setHoverKey(it ? `${it.kind}-${it.id}` : null)}
             emptyText={`Nothing within ${radiusM / 1000} km${category !== 'all' ? ` in ${categoryLabel(category)}` : ''} yet`}
           />
           </View>

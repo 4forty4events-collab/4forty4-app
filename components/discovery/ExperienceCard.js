@@ -58,7 +58,7 @@ function ImageBlock({ item, height }) {
   return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={item.category ?? 'other'} />;
 }
 
-export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge, saved, onToggleSave }) {
+export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge, saved, onToggleSave, highlighted, onHover }) {
   const { t: tr } = useLocale();
   const isEvent = item.kind === 'event';
   const accent = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
@@ -70,11 +70,14 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
     : [item.city, item.address].filter(Boolean).join(' · ') || null;
 
   const card = (
-    <TouchableOpacity
-      style={[styles.card, width ? { width } : styles.cardFull]}
+    <Pressable
+      style={({ pressed }) => [styles.card, width ? { width } : styles.cardFull, highlighted && styles.cardHighlighted, pressed && { opacity: 0.85 }]}
       onPress={onPress}
-      activeOpacity={0.85}
       accessibilityRole="button"
+      onHoverIn={onHover ? () => onHover(item) : undefined}
+      onHoverOut={onHover ? () => onHover(null) : undefined}
+      onFocus={onHover ? () => onHover(item) : undefined}
+      onBlur={onHover ? () => onHover(null) : undefined}
     >
       <View style={[styles.imageArea, { height: imgH }]}>
         <ImageBlock item={item} height={imgH} />
@@ -122,7 +125,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
 
         {price && <AppText variant="num" color={colors.accent} style={styles.priceLine}>{price}</AppText>}
       </View>
-    </TouchableOpacity>
+    </Pressable>
   );
   if (!onToggleSave) return card;
   return (
@@ -154,6 +157,7 @@ const styles = StyleSheet.create({
   addTripBtn: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
   newBadge: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
   kindPillShift: { right: 52 },
+  cardHighlighted: { borderColor: colors.accent },
   saveBtn: { position: 'absolute', top: 6, right: 6, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder },
   saveBtnOn: { backgroundColor: colors.bgElevated2 },
   kindPill: { position: 'absolute', top: 8, right: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
