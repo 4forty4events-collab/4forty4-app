@@ -145,6 +145,23 @@ who owes whom. No money moves.
 | 14.2 | Switch to another app for a few minutes, then come back | Purday resumes where you were | | |
 | 14.3 | Turn on aeroplane mode and open a few screens | Clear "offline" or empty messages, no crash. Works again when back online | | |
 
+## 15. Web app and PWA (phone browser and desktop)
+
+Preview web build: https://4forty4-events-temp-app--6r51h4wta5.expo.app
+
+Signing in with Google will not work on this address until it is added to the Supabase
+redirect allow-list. Test everything else as a guest.
+
+| # | Do this | Expected | Result | Notes |
+|---|---|---|---|---|
+| 15.1 | Phone (Chrome on Android): open the link, then use the browser menu and choose Install app / Add to Home screen | A Purday icon appears and opens full screen, with no browser bar | | |
+| 15.2 | iPhone (Safari): Share, then Add to Home Screen | Purday icon; it opens full screen | | |
+| 15.3 | Desktop (Chrome or Edge): click the install icon in the address bar | Purday opens in its own window, with the left navigation rail | | |
+| 15.4 | Desktop: open Map | An interactive street map with pins, and the list beside it | | |
+| 15.5 | Desktop: open a place | Details on the left. Add to outing, Share and Getting there on the right | | |
+| 15.6 | Desktop: navigate using only the Tab and Enter keys | A visible focus ring on every control; nothing invisible receives focus | | |
+| 15.7 | Reload the page while on Radar | Radar reloads (not an error page) | | |
+
 ## Not in this round
 
 **Push notifications** are excluded until push is confirmed configured (Firebase and FCM V1
