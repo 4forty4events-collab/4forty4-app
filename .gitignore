@@ -52,3 +52,6 @@ GoogleService-Info.plist
 docs/image-optimisation/db-backup-before.json
 docs/image-optimisation/apply.sql
 docs/image-optimisation/rollback.sql
+
+# Local Cloudflare tooling state
+.wrangler/
