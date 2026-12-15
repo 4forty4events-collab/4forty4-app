@@ -207,9 +207,9 @@ export default function BrowseShelvesScreen({ navigation }) {
           <AppText variant="display" style={styles.greeting}>{part.greeting}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
           <AppText variant="body" color={colors.textLo}>{part.subtitle}</AppText>
         </View>
-        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing with AI">
+        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel="Plan my outing">
           <Icon name="spark" size={15} color={colors.accent} fill />
-          <AppText variant="label" color={colors.accent}>AI Plan</AppText>
+          <AppText variant="label" color={colors.accent}>Plan</AppText>
         </TouchableOpacity>
       </View>
 

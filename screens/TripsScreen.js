@@ -252,14 +252,14 @@ export default function TripsScreen({ navigation }) {
 
         <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }, isDesktop && { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]} showsVerticalScrollIndicator={false}>
           <View style={isDesktop ? styles.deskPair : null}>
-          {/* AI Planner — the magical entry into the outing architect. */}
+          {/* Outing planner: composes a day from real places (deterministic, no AI). */}
           <TouchableOpacity style={[styles.aiCard, isDesktop && { flex: 1 }]} onPress={() => navigation.navigate('Architect')} activeOpacity={0.9}>
             <LinearGradient colors={AI_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
             <View style={styles.aiGlow} pointerEvents="none" />
             <View style={styles.aiSpark}><Icon name="spark" size={22} color="#fff" fill /></View>
             <View style={{ flex: 1 }}>
-              <AppText variant="heading" color="#fff">AI Planner</AppText>
-              <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>Tell me your vibe. I’ll build the perfect day.</AppText>
+              <AppText variant="heading" color="#fff">Plan an outing</AppText>
+              <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>Pick a vibe and a budget. Purday builds a day from real places.</AppText>
             </View>
             <Icon name="chevronRight" size={20} color="rgba(255,255,255,0.85)" />
           </TouchableOpacity>

@@ -89,7 +89,9 @@ function normalizeTime(raw) {
 }
 
 export default function TripWorkspaceScreen({ route, navigation }) {
-  const { tripId, title, myRole } = route.params;
+  // title/myRole are a head start from the list; opened from a link or a reload only
+  // tripId is present, and the loaded trip supplies the title.
+  const { tripId, title: titleParam, myRole } = route.params ?? {};
   const { session, profile } = useSession();
   const { t } = useLocale();
   const userId = session?.user?.id ?? null;
@@ -118,6 +120,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
   const { data: itin } = useTripItinerary(tripId);
   const trip = itin?.trip;
+  const title = trip?.title ?? titleParam ?? '';
 
   // Effective role is what the roster says (falls back to the nav param). A
   // signed-in user who isn't on the roster of a public trip is a "visitor".

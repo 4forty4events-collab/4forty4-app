@@ -252,6 +252,8 @@ export default function ListingDetailScreen({ route, navigation }) {
   // here right after publish, or a future deep-link). Refetch on focus so a
   // return from the edit flow shows the latest.
   const [item, setItem] = useState(passedItem);
+  // Browser tab title = the place's name (web history and bookmarks read well).
+  useEffect(() => { if (item?.title) navigation.setOptions({ title: item.title }); }, [item?.title, navigation]);
   const [loading, setLoading] = useState(!passedItem);
   const [error, setError] = useState(null);
 

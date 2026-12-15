@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: 'How do I save places and plan an outing?',
-    a: 'Tap the bookmark on any listing to add it to Saved, then split it between Favorites, Wishlist and named collections. From there use Plan my outing, or the AI Plan pill on Discover, to turn what you have saved into a real itinerary with timings and a budget.',
+    a: 'Tap the bookmark on any listing to add it to Saved, then split it between Favorites, Wishlist and named collections. From there use Plan my outing, or the Plan pill on Discover, to turn what you have saved into a real itinerary with timings and a budget.',
   },
 ];
 

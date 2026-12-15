@@ -16,7 +16,7 @@ function groupByDay(items) {
 // Read-only preview of a public trip blueprint + a Clone action that copies its
 // itinerary into a fresh personal trip.
 export default function BlueprintPreviewScreen({ route, navigation }) {
-  const { tripId, title } = route.params;
+  const { tripId, title } = route.params ?? {};
   const { session } = useSession();
   const { t } = useLocale();
   const userId = session?.user?.id ?? null;

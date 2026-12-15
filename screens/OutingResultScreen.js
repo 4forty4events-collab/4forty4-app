@@ -29,7 +29,7 @@ function StopRow({ index, item, currency, onPress }) {
         <AppText variant="caption" color={colors.accent2}>{slot.emoji} {slot.label.toUpperCase()}</AppText>
         <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
         <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-          {categoryLabel(item.category)}{km ? ` · ${km}` : ''} · ~{item.plannerCost} {currency}
+          {categoryLabel(item.category)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? 'price not listed' : item.plannerCost === 0 ? 'free' : `~${item.plannerCost} ${currency}`}
         </AppText>
       </View>
       <Icon name="chevronRight" size={18} color={colors.textMute} />
@@ -87,7 +87,9 @@ export default function OutingResultScreen({ route, navigation }) {
   const onShare = () => {
     if (!picks.length) return;
     const lines = picks.map((p, i) => `${i + 1}. ${p.title}`).join('\n');
-    shareContent({ title: spec.title, text: `${spec.title}, planned on Purday:\n${lines}\n~${result.spent} ${spec.currency}` });
+    const unpriced = picks.filter((p) => p.priceKnown === false).length;
+    const cost = `~${result.spent} ${spec.currency}${unpriced ? ` (+${unpriced} without a listed price)` : ''}`;
+    shareContent({ title: spec.title, text: `${spec.title}, planned on Purday:\n${lines}\n${cost}` });
   };
 
   return (
@@ -125,6 +127,11 @@ export default function OutingResultScreen({ route, navigation }) {
               <AppText variant="bodySemi" color={colors.textHi}>
                 {picks.length} stop{picks.length === 1 ? '' : 's'} · ~{result.spent} of {overBudget} {spec.currency}
               </AppText>
+              {picks.some((p) => p.priceKnown === false) ? (
+                <AppText variant="label" color={colors.textLo}>
+                  {`Total covers priced stops only; ${picks.filter((p) => p.priceKnown === false).length} without a listed price.`}
+                </AppText>
+              ) : null}
               <AppText variant="label" color={colors.textLo}>
                 {result.typeCount >= 2 ? 'A varied day — a bite, something to do, and more.' : 'A focused pick for now — more variety fills in as the catalog grows.'}
               </AppText>

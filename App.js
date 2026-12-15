@@ -173,14 +173,60 @@ const navTheme = {
 // collections resolve by slug; a profile link opens the public profile.
 const linking = {
   prefixes: ['fourty4://', 'https://4forty4.app'],
+  // Clean web addresses, so a refresh, a bookmark, the installed PWA and the sign-in
+  // return all land on the same page. Screens not listed keep working; they just
+  // don't get an address of their own.
   config: {
     screens: {
+      Main: {
+        path: '',
+        screens: {
+          BrowseTab: '',
+          FeedTab: 'feed',
+          TripsTab: 'outings',
+          SavedTab: 'saved',
+          ProfileTab: 'you',
+        },
+      },
       PublicCollection: 'c/:slug',
       PublicProfile: 'u/:userId',
-      Radar: 'radar',
-      // Shareable place / event pages on the web: /p/venue/<id>, /p/event/<id>
       ListingDetail: 'p/:kind/:id',
+      TripWorkspace: 'outings/:tripId',
+      BlueprintPreview: 'blueprints/:tripId',
+      Blueprints: 'blueprints',
+      Architect: 'plan',
+      Radar: 'radar',
+      Search: 'search',
+      Nearby: 'nearby',
+      DailyPulse: 'tonight',
+      Notifications: 'notifications',
+      Conversations: 'messages',
+      Calendar: 'calendar',
+      Settings: 'settings',
+      HiddenPeople: 'settings/hidden',
+      Safety: 'safety',
+      Merch: 'store',
+      About: 'about',
+      Support: 'help',
+      SignIn: 'sign-in',
     },
+  },
+}
+
+// Browser tab / history / bookmark titles. A screen can override with
+// navigation.setOptions({ title }) (place pages use the place's name).
+const PAGE_TITLES = {
+  BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
+  Architect: 'Plan an outing', DailyPulse: 'Tonight', Merch: 'Store', SignIn: 'Sign in',
+  Support: 'Help & support', Conversations: 'Messages', DmThread: 'Messages', HiddenPeople: 'Hidden people',
+  TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
+  PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
+  ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',
+}
+const documentTitle = {
+  formatter: (options, route) => {
+    const page = options?.title || PAGE_TITLES[route?.name] || route?.name
+    return page && page !== 'Discover' ? `${page} · Purday` : 'Purday'
   },
 }
 
@@ -251,6 +297,7 @@ function RootNavigator() {
       theme={navTheme}
       ref={navigationRef}
       linking={linking}
+      documentTitle={documentTitle}
       onReady={() => setCurrent(leafRoute(navigationRef.getRootState()))}
       onStateChange={(st) => setCurrent(leafRoute(st))}
     >
