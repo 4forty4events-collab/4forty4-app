@@ -13,6 +13,7 @@ import { SUPPORTED_LANGUAGES } from '../lib/i18n/strings';
 import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { unregisterPushToken } from '../lib/notifications/push';
 
 // Hoisted (not defined inside render) so toggling one Switch doesn't remount all
 // the others.
@@ -54,7 +55,8 @@ export default function SettingsScreen({ navigation }) {
     if (userId) updateSettings.mutate({ appLanguage: lang });
   };
 
-  const signOut = async () => { await supabase.auth.signOut(); navigation.navigate('Main'); };
+  // Detach this device's push token first, while the session can still authorise it.
+  const signOut = async () => { await unregisterPushToken(); await supabase.auth.signOut(); navigation.navigate('Main'); };
 
   const doDelete = async () => {
     setDeleting(true); setError(null);

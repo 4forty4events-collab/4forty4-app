@@ -13,7 +13,6 @@ import { CATEGORIES, CATEGORY_COLORS } from '../lib/categories';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { CreatorStats } from '../components/community/CreatorStats';
 import { RequestPlaceModal } from '../components/coordination/RequestPlaceModal';
-import { RadarUpsellModal } from '../components/radar/RadarUpsellModal';
 import { RadarShowcaseCard } from '../components/radar/RadarShowcaseCard';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '../lib/profile/hooks';
@@ -83,7 +82,6 @@ export default function ProfileScreen({ navigation }) {
   const [languages, setLanguages] = useState([]);
   const [interestDraft, setInterestDraft] = useState('');
   const [suggestOpen, setSuggestOpen] = useState(false);
-  const [radarOpen, setRadarOpen] = useState(false);
 
   useEffect(() => {
     if (!profile) return;
@@ -195,7 +193,7 @@ export default function ProfileScreen({ navigation }) {
 
         {/* Flagship showcase — standalone asset card with breathing room above & below. */}
         <View style={styles.radarSlot}>
-          <RadarShowcaseCard onPress={() => setRadarOpen(true)} />
+          <RadarShowcaseCard onPress={() => navigation.navigate('Radar')} />
         </View>
 
         {/* Operational actions — one grouped list with inset hairline separators. */}
@@ -278,7 +276,6 @@ export default function ProfileScreen({ navigation }) {
       )}
 
       <RequestPlaceModal visible={suggestOpen} onClose={() => setSuggestOpen(false)} userId={userId} market={market} />
-      <RadarUpsellModal visible={radarOpen} onClose={() => setRadarOpen(false)} />
     </SafeAreaView>
   );
 }

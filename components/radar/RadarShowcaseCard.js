@@ -4,33 +4,31 @@ import { RadarPulse } from './RadarPulse';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 
-// The premium, standalone Radar showcase for the You tab — a portrait "asset card",
-// deliberately NOT a list row. Generous padding, a warm ambient glow (the pulse plus
-// a colored shadow) and a whisper-thin gold border give it its own presence, set
-// apart from the grids above and the action list below. Taps open the reveal modal.
+// The Radar card on the You tab — a portrait card set apart from the lists around it.
+// Taps open the Radar screen, where alerts are switched on.
 export function RadarShowcaseCard({ onPress }) {
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel="4Forty4 Radar — flagship, coming soon"
+      accessibilityLabel="Open Radar and alert settings"
       style={({ pressed }) => [styles.card, pressed && styles.pressed]}
     >
       <View style={styles.topRow}>
         <RadarPulse size={58} />
         <View style={styles.flagship}>
-          <AppText variant="caption" color={colors.bgBase}>👑 FLAGSHIP</AppText>
+          <AppText variant="caption" color={colors.bgBase}>LIVE</AppText>
         </View>
       </View>
 
-      <AppText variant="title" style={styles.title}>4Forty4 Radar</AppText>
+      <AppText variant="title" style={styles.title}>Purday Radar</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>
-        Real-time alerts the split-second you’re near premium venues & major events.
+        Scan what’s around you, and get a heads-up when you pass a standout place while Purday is open.
       </AppText>
 
       <View style={styles.footer}>
-        <AppText variant="label" color={colors.accent}>Preview the flagship</AppText>
-        <Icon name="chevronRight" size={16} color={colors.accent} />
+        <AppText variant="label" color={colors.accent}>Open Radar</AppText>
+        
       </View>
     </Pressable>
   );

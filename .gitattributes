@@ -1,0 +1,10 @@
+# Keep line endings LF in the repo regardless of the editor or OS that wrote the file.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.webp binary

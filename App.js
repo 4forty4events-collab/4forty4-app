@@ -16,7 +16,7 @@ import { LocaleProvider } from './providers/LocaleProvider'
 import OnboardingScreen from './screens/OnboardingScreen'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
-import { useRadarSimulator } from './lib/radar/useRadarSimulator'
+import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseScreen from './screens/BrowseScreen'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
 import SavedScreen from './screens/SavedScreen'
@@ -27,6 +27,7 @@ import ListingDetailScreen from './screens/ListingDetailScreen'
 import SignInScreen from './screens/SignInScreen'
 import SearchScreen from './screens/SearchScreen'
 import NearbyScreen from './screens/NearbyScreen'
+import RadarScreen from './screens/RadarScreen'
 import NotificationsScreen from './screens/NotificationsScreen'
 import OrganizerHubScreen from './screens/OrganizerHubScreen'
 import OrganizerProfileEditor from './screens/OrganizerProfileEditor'
@@ -154,6 +155,7 @@ const linking = {
     screens: {
       PublicCollection: 'c/:slug',
       PublicProfile: 'u/:userId',
+      Radar: 'radar',
     },
   },
 }
@@ -164,8 +166,8 @@ function RootNavigator() {
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
   usePushNotifications(navigationRef)
-  // Radar proximity engine — foreground test harness (no-op unless RADAR_SIM_ENABLED).
-  useRadarSimulator()
+  // Radar alerts: foreground proximity checks for signed-in users who opted in on this device.
+  useRadarAlerts()
   // Reduce-motion: no card animation at all. Otherwise the cinematic fade+rise.
   const motionOptions = reduced
     ? { animationEnabled: false }
@@ -189,6 +191,7 @@ function RootNavigator() {
         <Stack.Screen name="SignIn" component={SignInScreen} />
         <Stack.Screen name="Search" component={SearchScreen} />
         <Stack.Screen name="Nearby" component={NearbyScreen} />
+        <Stack.Screen name="Radar" component={RadarScreen} />
         <Stack.Screen name="Notifications" component={NotificationsScreen} />
         <Stack.Screen name="OrganizerHub" component={OrganizerHubScreen} />
         <Stack.Screen name="OrganizerProfileEditor" component={OrganizerProfileEditor} />
