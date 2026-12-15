@@ -48,6 +48,7 @@ import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps, appl
 import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
 import { formatMoney } from '../lib/money';
 import { imageVariant } from '../lib/images/variants';
+import { TripShortlistPanel } from '../components/coordination/TripShortlistPanel';
 
 // A stop's place in the run of the day, in words. Returns null on an outing that hasn't
 // started, so a plan's timeline stays clean.
@@ -435,6 +436,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     on(channel, 'trip_items', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId], ['planVersion', tripId]));
     on(channel, 'trip_participants', '*', `trip_id=eq.${tripId}`, () => refresh(['tripItinerary', tripId]));
     on(channel, 'trip_expenses', '*', `trip_id=eq.${tripId}`, () => refresh(['tripExpenses', tripId]));
+    on(channel, 'trip_candidates', '*', `trip_id=eq.${tripId}`, () => refresh(['tripShortlist', tripId]));
+    on(channel, 'trip_candidate_votes', '*', `trip_id=eq.${tripId}`, () => refresh(['tripShortlist', tripId]));
     // Live Outing Mode rides the SAME channel rather than opening its own. `collaborative_trips`
     // is filtered on id, not trip_id: starting or ending an outing updates the trip row
     // itself, and without this the person who did not press the button would keep seeing
@@ -728,6 +731,20 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </ScrollView>
   );
 
+  const decideEl = (
+    <ScrollView contentContainerStyle={{ paddingBottom: 48 }}>
+      <TripShortlistPanel
+        tripId={tripId}
+        userId={userId}
+        participants={itin?.participants ?? []}
+        canEdit={canEdit}
+        isMember={!!myParticipant}
+        onOpen={(it) => navigation.navigate('ListingDetail', { item: it })}
+        onFindPlace={() => navigation.navigate('Search')}
+      />
+    </ScrollView>
+  );
+
   const moneyEl = (
         <TripMoneyPanel
           tripId={tripId}
@@ -961,7 +978,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           tabs={[
             { id: 'itinerary', label: t('coordination.itinerary') },
             ...(isDesktop ? [] : [{ id: 'chat', label: t('coordination.chat') }]),
-            ...(myParticipant ? [{ id: 'money', label: 'Money' }] : []),
+            ...(myParticipant ? [{ id: 'decide', label: 'Decide' }, { id: 'money', label: 'Money' }] : []),
           ]}
           value={tab}
           onChange={setTab}
@@ -970,10 +987,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
       {isDesktop ? (
         <View style={styles.deskRow}>
-          <View style={styles.deskMain}>{tab === 'money' ? moneyEl : itinEl}</View>
+          <View style={styles.deskMain}>{tab === 'money' ? moneyEl : tab === 'decide' ? decideEl : itinEl}</View>
           {myParticipant ? <View style={styles.deskChat}>{chatEl}</View> : null}
         </View>
-      ) : tab === 'itinerary' ? itinEl : tab === 'money' ? moneyEl : chatEl}
+      ) : tab === 'itinerary' ? itinEl : tab === 'money' ? moneyEl : tab === 'decide' ? decideEl : chatEl}
 
       {isVisitor ? (
         <View style={styles.subscribeBar}>

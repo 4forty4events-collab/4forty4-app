@@ -11,6 +11,7 @@ const OUT = process.argv[2];
 const FILES = [
   'lib/geo.js',
   'lib/notifications/links.js',
+  'lib/coordination/shortlistRank.js',
   'lib/live/progress.js',
   'lib/live/venueHours.js',
   'lib/live/companion.js',

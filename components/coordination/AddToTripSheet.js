@@ -4,6 +4,7 @@ import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useMyTrips } from '../../lib/coordination/hooks';
 import { addTripItem } from '../../lib/coordination/coordinationRepository';
+import { proposeCandidate } from '../../lib/coordination/shortlist';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
 // Append order that stays small + monotonically increasing, so a stop added later
@@ -20,10 +21,13 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
   const [busyId, setBusyId] = useState(null);
   const [doneTitle, setDoneTitle] = useState(null);
   const [error, setError] = useState(null);
+  const [suggested, setSuggested] = useState(null);
 
-  const editable = trips.filter((tr) => tr.myRole === 'owner' || tr.myRole === 'editor');
+  // Editors can add straight to the plan; anyone on an outing can suggest it for a vote.
+  const isEditor = (tr) => tr.myRole === 'owner' || tr.myRole === 'editor';
+  const editable = trips;
 
-  const close = () => { setDoneTitle(null); setError(null); setBusyId(null); onClose?.(); };
+  const close = () => { setDoneTitle(null); setSuggested(null); setError(null); setBusyId(null); onClose?.(); };
 
   const pick = async (tr) => {
     if (!venue?.id || busyId) return;
@@ -40,6 +44,23 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
     }
   };
 
+  const suggest = async (tr) => {
+    if (!venue?.id || busyId) return;
+    setError(null);
+    setBusyId(`s-${tr.id}`);
+    try {
+      const r = await proposeCandidate(tr.id, { kind: venue.kind === 'event' ? 'event' : 'venue', id: venue.id });
+      qc.invalidateQueries({ queryKey: ['tripShortlist', tr.id] });
+      setDoneTitle(null);
+      setError(null);
+      setSuggested(r.alreadyThere ? `Already on the shortlist for ${tr.title}.` : `Suggested to ${tr.title}. Everyone on it can vote in Decide.`);
+      setTimeout(close, 1400);
+    } catch (e) {
+      setError(e?.message ?? 'Could not suggest.');
+      setBusyId(null);
+    }
+  };
+
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={close}>
       <TouchableOpacity style={styles.backdrop} activeOpacity={1} onPress={close} />
@@ -48,7 +69,11 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
         <AppText variant="title">{t('coordination.addToTrip')}</AppText>
         {venue?.name ? <AppText variant="body" color={colors.textLo} numberOfLines={1} style={styles.venueName}>{venue.name}</AppText> : null}
 
-        {doneTitle ? (
+        {suggested ? (
+          <View style={styles.doneBox} role="status" aria-live="polite">
+            <AppText variant="bodySemi" color={colors.success} style={styles.doneText}>{suggested}</AppText>
+          </View>
+        ) : doneTitle ? (
           <View style={styles.doneBox}>
             <AppText variant="bodySemi" color={colors.success} style={styles.doneText}>✓ {t('coordination.addedToTrip').replace('{trip}', doneTitle)}</AppText>
           </View>
@@ -64,13 +89,20 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
             keyExtractor={(tr) => tr.id}
             style={{ maxHeight: 320 }}
             renderItem={({ item: tr }) => (
-              <TouchableOpacity style={styles.tripRow} onPress={() => pick(tr)} disabled={!!busyId}>
-                <View style={{ flex: 1 }}>
+              <View style={styles.tripRow}>
+                <View style={{ flex: 1, minWidth: 0 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{tr.title}</AppText>
                   {tr.startDate ? <AppText variant="label" color={colors.textLo} style={styles.tripDates}>{tr.startDate}{tr.endDate && tr.endDate !== tr.startDate ? ` → ${tr.endDate}` : ''}</AppText> : null}
                 </View>
-                {busyId === tr.id ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText style={styles.plus} color={colors.accent}>＋</AppText>}
-              </TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Suggest for a vote in ${tr.title}`} style={styles.rowBtn} onPress={() => suggest(tr)} disabled={!!busyId}>
+                  {busyId === `s-${tr.id}` ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText variant="label" color={colors.accent2}>Suggest for a vote</AppText>}
+                </TouchableOpacity>
+                {isEditor(tr) ? (
+                  <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Add to ${tr.title}`} style={[styles.rowBtn, styles.rowAdd]} onPress={() => pick(tr)} disabled={!!busyId}>
+                    {busyId === tr.id ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} /> : <AppText variant="label" color={colors.onAccent}>Add</AppText>}
+                  </TouchableOpacity>
+                ) : null}
+              </View>
             )}
           />
         )}
@@ -93,7 +125,8 @@ const styles = StyleSheet.create({
   empty: { textAlign: 'center', marginVertical: 24 },
   tripRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   tripDates: { marginTop: 2 },
-  plus: { fontSize: 22 },
+  rowBtn: { minHeight: 40, paddingHorizontal: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, justifyContent: 'center' },
+  rowAdd: { backgroundColor: colors.accent, borderColor: colors.accent },
   doneBox: { backgroundColor: 'rgba(79,190,143,0.14)', borderRadius: radius.md, padding: space.base, marginVertical: space.base },
   doneText: { textAlign: 'center' },
   error: { marginTop: space.sm, textAlign: 'center' },

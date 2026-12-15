@@ -277,6 +277,37 @@ t('weekRows: no hours -> nothing to show', () => { assert.deepEqual(weekRows(nul
   });
 }
 
+// Outing shortlist ranking.
+{
+  const R = load('lib/coordination/shortlistRank.js');
+  const c = (id, createdAt) => ({ id, createdAt });
+  t('shortlist ranks by net votes, then yes count, then earliest proposal', () => {
+    const cands = [c('a', '2026-12-01'), c('b', '2026-12-02'), c('d', '2026-12-03'), c('e', '2026-12-00')];
+    const votes = [
+      { candidateId: 'b', userId: 'u1', value: 1 }, { candidateId: 'b', userId: 'u2', value: 1 },
+      { candidateId: 'd', userId: 'u1', value: 1 }, { candidateId: 'd', userId: 'u2', value: 1 }, { candidateId: 'd', userId: 'u3', value: 1 }, { candidateId: 'd', userId: 'u4', value: -1 },
+      { candidateId: 'a', userId: 'u1', value: -1 },
+    ];
+    const r = R.rankShortlist(cands, votes, 'u1');
+    assert.deepEqual(r.map((x) => x.id), ['d', 'b', 'e', 'a']);
+    assert.equal(r[0].yes, 3); assert.equal(r[0].no, 1); assert.equal(r[0].myVote, 1);
+    assert.equal(r[3].myVote, -1);
+    assert.equal(r[2].myVote, 0);
+  });
+  t('shortlist ignores invalid vote values and keeps who voted', () => {
+    const r = R.rankShortlist([c('a', '1')], [{ candidateId: 'a', userId: 'u1', value: 5 }, { candidateId: 'a', userId: 'u2', value: 1 }], null);
+    assert.equal(r[0].score, 1); assert.deepEqual(r[0].yesBy, ['u2']); assert.equal(r[0].myVote, 0);
+  });
+  t('"Everyone\'s in" only when every person on the outing said yes', () => {
+    assert.equal(R.isUnanimous({ yes: 3 }, 3), true);
+    assert.equal(R.isUnanimous({ yes: 2 }, 3), false);
+    assert.equal(R.isUnanimous({ yes: 1 }, 1), false, 'a solo outing is not a group decision');
+  });
+  t('tapping your current vote clears it; tapping the other switches', () => {
+    assert.equal(R.nextVote(1, 1), 0); assert.equal(R.nextVote(0, 1), 1); assert.equal(R.nextVote(1, -1), -1);
+  });
+}
+
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
 console.log(`\n${pass} passed, ${fail} failed`);
