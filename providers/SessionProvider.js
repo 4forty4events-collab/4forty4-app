@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { supabase } from '../lib/supabase';
 import { clearAllSnapshots } from '../lib/offline/offlinePack';
+import { mergeGuestSaves } from '../lib/guestSaves';
 
 const SessionContext = createContext(undefined);
 
@@ -8,6 +9,12 @@ export function SessionProvider({ children }) {
   const [session, setSession] = useState(null);
   const [profile, setProfile] = useState(null);
   const [loading, setLoading] = useState(true);
+  // How many device (guest) saves were just copied into the account; the Saved tab
+  // says so once, then clears it.
+  const [mergedSaves, setMergedSaves] = useState(0);
+  const mergeDeviceSaves = (userId) => {
+    mergeGuestSaves(userId).then((n) => { if (n) setMergedSaves(n); }).catch(() => {});
+  };
 
   const loadProfile = async (userId) => {
     const { data, error } = await supabase
@@ -27,7 +34,7 @@ export function SessionProvider({ children }) {
 
     const { data: listener } = supabase.auth.onAuthStateChange((_event, newSession) => {
       setSession(newSession);
-      if (newSession) loadProfile(newSession.user.id);
+      if (newSession) { loadProfile(newSession.user.id); mergeDeviceSaves(newSession.user.id); }
       else { setProfile(null); clearAllSnapshots(); } // signed out: no saved outings stay behind
     });
 
@@ -44,7 +51,7 @@ export function SessionProvider({ children }) {
   };
 
   return (
-    <SessionContext.Provider value={{ session, profile, loading, setProfileMarket }}>
+    <SessionContext.Provider value={{ session, profile, loading, setProfileMarket, mergedSaves, clearMergedSaves: () => setMergedSaves(0) }}>
       {children}
     </SessionContext.Provider>
   );

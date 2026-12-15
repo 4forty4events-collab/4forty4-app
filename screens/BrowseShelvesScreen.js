@@ -27,6 +27,7 @@ import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
+import { WelcomeIntro } from '../components/discovery/WelcomeIntro';
 
 const ADMIN_LINKS = [
   ['Add listing', 'ParseListingTest'],
@@ -77,7 +78,7 @@ function firstNameOf(session) {
 // filters, quick actions, Featured Today) over the curated shelf stack. Motion is used
 // sparingly: only Featured Today auto-advances; every row below is a static swipe row.
 export default function BrowseShelvesScreen({ navigation }) {
-  const { market, setMarket } = useMarket();
+  const { market, setMarket, needsOnboarding } = useMarket();
   const { session, profile } = useSession();
   const { coords } = useLocation();
   const { data: unread = 0 } = useUnreadCount(session?.user?.id ?? null);
@@ -301,19 +302,33 @@ export default function BrowseShelvesScreen({ navigation }) {
     </>
   ) : null;
 
+  // First visit (guest, nothing chosen yet): a welcome with three real entry points
+  // instead of the old country gate. Any choice, or "Got it", remembers the visit.
+  const showWelcome = needsOnboarding && !session;
+  const rememberVisit = () => setMarket(market);
+  const welcomeEl = showWelcome ? (
+    <WelcomeIntro
+      marketLabel={place.city ?? marketLabel}
+      countryLabel={marketLabel}
+      onAction={(route) => { rememberVisit(); navigation.navigate(route); }}
+      onChangeCountry={() => setCountryOpen(true)}
+      onDismiss={rememberVisit}
+    />
+  ) : null;
+
   const listHeader = (
     <View style={styles.hero}>
       {isDesktop ? (
         <View style={[styles.masthead, { paddingHorizontal: gutter - space.base }]}>
           <View style={styles.mastLeft}>
-            {topBarEl}{greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
+            {topBarEl}{welcomeEl ?? greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
             {isAll ? <RadarTeaserCard onPress={() => navigation.navigate('Radar')} style={{ marginTop: space.sm }} /> : null}
           </View>
           {featuredEl ? <View style={{ width: heroW }}>{featuredEl}</View> : null}
         </View>
       ) : (
         <>
-          {topBarEl}{greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
+          {topBarEl}{welcomeEl ?? greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
           {featuredEl}
         </>
       )}

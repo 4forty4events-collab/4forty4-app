@@ -41,6 +41,7 @@ import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
+import { getGuestSaveList, setGuestSave } from '../lib/guestSaves';
 
 // Timeout wrapper for Enrich's Edge Function calls. Deliberately NEVER retries:
 // each enrich kicks off a *paid* Bright Data snapshot, so a blind retry could
@@ -237,6 +238,9 @@ export default function ListingDetailScreen({ route, navigation }) {
   // appears on return.
   const [saveList, setSaveListState] = useState(null); // null | 'favorite' | 'wishlist'
   const [pendingSave, setPendingSave] = useState(false);
+  // Guest saves live on the device until sign-in (lib/guestSaves); this note says so
+  // right where the tap happened, with a way to keep them on every device.
+  const [guestSaveNote, setGuestSaveNote] = useState(false);
   const [addToTripOpen, setAddToTripOpen] = useState(false);
   const [collectOpen, setCollectOpen] = useState(false);
 
@@ -282,7 +286,12 @@ export default function ListingDetailScreen({ route, navigation }) {
   // resume write below.
   useEffect(() => {
     let active = true;
-    if (!session || !item || pendingSave) { if (!session) setSaveListState(null); return; }
+    if (!item) return;
+    if (!session) {
+      getGuestSaveList(item.kind, item.id).then((l) => { if (active) setSaveListState(l); });
+      return () => { active = false; };
+    }
+    if (pendingSave) return;
     getSaveState(session.user.id, item.kind, item.id)
       .then((s) => { if (active) setSaveListState(s.saved ? s.list : null); })
       .catch(() => { /* leave as not-saved on a read error */ });
@@ -378,10 +387,10 @@ export default function ListingDetailScreen({ route, navigation }) {
     // Guest: invite, don't block. On "Sign in", flag the pending save so it
     // completes automatically when they return authenticated.
     if (!session) {
-      Alert.alert('Sign in to save', 'Create a free account to save this and find it later.', [
-        { text: 'Not now', style: 'cancel' },
-        { text: 'Sign in', onPress: () => { setPendingSave(true); navigation.navigate('SignIn'); } },
-      ]);
+      const next = isFavorite ? null : 'favorite';
+      setSaveListState(next);
+      setGuestSave(item.kind, item.id, next);
+      setGuestSaveNote(!!next);
       return;
     }
     // Logged in: optimistic toggle, write in the background, revert on error. The
@@ -400,7 +409,13 @@ export default function ListingDetailScreen({ route, navigation }) {
   // Wishlist = "want to go". Mutually exclusive with Favorite (one saved row), so
   // tapping it moves the item onto the wishlist; tapping again un-saves entirely.
   const onToggleWishlist = () => {
-    if (!session) { navigation.navigate('SignIn'); return; }
+    if (!session) {
+      const next = isWishlist ? null : 'wishlist';
+      setSaveListState(next);
+      setGuestSave(item.kind, item.id, next);
+      setGuestSaveNote(!!next);
+      return;
+    }
     const prev = saveList;
     if (isWishlist) {
       setSaveListState(null);
@@ -414,13 +429,8 @@ export default function ListingDetailScreen({ route, navigation }) {
   const onAddToPlan = () => {
     // Guest: invite to sign in (the picker is owner-gated). No pending-resume
     // here — which plan to add to is a choice they make after returning.
-    if (!session) {
-      Alert.alert('Sign in to plan', 'Create a free account to budget an outing with this.', [
-        { text: 'Not now', style: 'cancel' },
-        { text: 'Sign in', onPress: () => navigation.navigate('SignIn') },
-      ]);
-      return;
-    }
+    // (Alert.alert is a no-op on web, so the old 'Sign in to plan' prompt did nothing there.)
+    if (!session) { navigation.navigate('SignIn'); return; }
     navigation.navigate('AddToPlan', { item });
   };
 
@@ -608,6 +618,14 @@ export default function ListingDetailScreen({ route, navigation }) {
             <Button label={isWishlist ? '✓ Wishlist' : 'Wishlist'} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
             <Button label="Save to collection" variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
           </View>
+          {!session && guestSaveNote ? (
+            <View style={styles.guestNote} role="status" aria-live="polite">
+              <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>Saved on this device. Sign in to keep your saves on every device; nothing you saved is lost.</AppText>
+              <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
+                <AppText variant="bodySemi" color={colors.accent2}>Sign in</AppText>
+              </TouchableOpacity>
+            </View>
+          ) : null}
 
           <View style={styles.actionRow}>
             <Button label={shareNote ?? 'Share'} variant="secondary" onPress={onShare} style={styles.actionButton} />
@@ -830,6 +848,7 @@ export default function ListingDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  guestNote: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.sm, padding: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   deskRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl, maxWidth: 1320, width: '100%', alignSelf: 'center' },
   deskMain: { flex: 1, minWidth: 0 },
   deskSide: { width: 360, paddingTop: space.lg, ...(Platform.OS === 'web' ? { position: 'sticky', top: space.base } : null) },

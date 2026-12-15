@@ -7,6 +7,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { fetchSavedItems } from '../lib/saves';
+import { fetchGuestSavedItems } from '../lib/guestSaves';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollections, useCreateCollection } from '../lib/collections/hooks';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
@@ -40,9 +41,11 @@ function SavedTile({ item, onOpen, onMenu, width }) {
         <View style={styles.kindPill}>
           <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? 'EVENT' : 'PLACE'}</AppText>
         </View>
-        <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel="Item actions">
-          <Icon name="more" size={18} color={colors.textHi} />
-        </Pressable>
+        {onMenu ? (
+          <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={`Actions for ${item.title}`}>
+            <Icon name="more" size={18} color={colors.textHi} />
+          </Pressable>
+        ) : null}
       </View>
       <View style={styles.tileCaption}>
         <AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText>
@@ -70,7 +73,7 @@ export default function SavedScreen({ navigation }) {
   const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
   const cols = isDesktop ? columnsFor(measure, 230, space.md, 6) : 2;
   const tileW = isDesktop ? Math.floor((measure - space.md * (cols - 1)) / cols) : null;
-  const { session, loading: sessionLoading } = useSession();
+  const { session, loading: sessionLoading, mergedSaves, clearMergedSaves } = useSession();
   const userId = session?.user?.id ?? null;
 
   const [tab, setTab] = useState('favorite');
@@ -88,34 +91,45 @@ export default function SavedScreen({ navigation }) {
   const isListTab = tab === 'favorite' || tab === 'wishlist';
 
   const load = useCallback(async () => {
-    if (!session || !isListTab) { setLoading(false); return; }
+    if (!isListTab || sessionLoading) { setLoading(false); return; }
     setLoading(true);
     setError(null);
     try {
-      const data = await fetchSavedItems(session.user.id, normalizeVenue, normalizeEvent, { list: tab });
+      // Guests see what they saved on this device (moved into the account on sign-in).
+      const data = session
+        ? await fetchSavedItems(session.user.id, normalizeVenue, normalizeEvent, { list: tab })
+        : await fetchGuestSavedItems(normalizeVenue, normalizeEvent, { list: tab });
       setItems(data);
     } catch (e) {
       setError(e.message ?? 'Could not load your saves');
     } finally {
       setLoading(false);
     }
-  }, [session, tab, isListTab]);
+  }, [session, sessionLoading, tab, isListTab]);
 
   useFocusEffect(useCallback(() => { load(); }, [load]));
 
-  if (!session && !sessionLoading) {
-    return (
-      <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <AppText variant="title" style={styles.centerText}>Sign in to see your saved listings</AppText>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>Save places and events you love and find them here.</AppText>
-        <Button label="Sign in" full={false} onPress={() => navigation.navigate('SignIn')} />
-      </SafeAreaView>
-    );
-  }
 
   const emptyText = tab === 'wishlist'
     ? 'Nothing on your wishlist yet — tap the bookmark on a place you want to visit.'
     : 'You haven’t saved anything yet — browse and tap the heart.';
+
+  // One line under the header: device saves for guests, or the result of the merge.
+  const savedBanner = !session ? (
+    <View style={styles.banner}>
+      <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>Your saves are kept on this device. Sign in to keep them on every device and share them with friends.</AppText>
+      <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
+        <AppText variant="bodySemi" color={colors.accent2}>Sign in</AppText>
+      </TouchableOpacity>
+    </View>
+  ) : mergedSaves ? (
+    <View style={styles.banner} role="status" aria-live="polite">
+      <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>{`${mergedSaves} ${mergedSaves === 1 ? 'save' : 'saves'} from this device ${mergedSaves === 1 ? 'is' : 'are'} now in your account.`}</AppText>
+      <TouchableOpacity accessibilityRole="button" onPress={clearMergedSaves} hitSlop={8}>
+        <AppText variant="bodySemi" color={colors.textLo}>Dismiss</AppText>
+      </TouchableOpacity>
+    </View>
+  ) : null;
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
@@ -134,7 +148,14 @@ export default function SavedScreen({ navigation }) {
         ))}
       </View>
 
-      {tab === 'collections' ? (
+      {savedBanner}
+
+      {tab === 'collections' && !session ? (
+        <View style={styles.center}>
+          <AppText variant="body" color={colors.textLo} style={styles.centerText}>Collections are named lists like “Date night” you can share. Sign in to make one.</AppText>
+          <Button label="Sign in" full={false} onPress={() => navigation.navigate('SignIn')} />
+        </View>
+      ) : tab === 'collections' ? (
         colLoading ? (
           <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
         ) : (
@@ -183,7 +204,7 @@ export default function SavedScreen({ navigation }) {
               item={item}
               width={tileW}
               onOpen={() => navigation.navigate('ListingDetail', { item })}
-              onMenu={() => setMenuItem(item)}
+              onMenu={session ? () => setMenuItem(item) : undefined}
             />
           )}
         />
@@ -215,6 +236,7 @@ export default function SavedScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
+  banner: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginHorizontal: space.base, marginBottom: space.sm, padding: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   center: { flex: 1, justifyContent: 'center', alignItems: 'center', paddingHorizontal: space.xl, gap: space.base },
   centerText: { textAlign: 'center' },

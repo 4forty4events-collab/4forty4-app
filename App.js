@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
+import { dismissBootScreen } from './lib/boot'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
 import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
@@ -15,7 +16,6 @@ import { SessionProvider } from './providers/SessionProvider'
 import { MarketProvider, useMarket } from './providers/MarketProvider'
 import { LocationProvider } from './providers/LocationProvider'
 import { LocaleProvider } from './providers/LocaleProvider'
-import OnboardingScreen from './screens/OnboardingScreen'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { DesktopRail } from './components/ui/DesktopRail'
 import { DesktopFrame } from './components/ui/DesktopFrame'
@@ -273,7 +273,6 @@ function useInertHiddenScreens() {
 
 function RootNavigator() {
   useInertHiddenScreens()
-  const { needsOnboarding } = useMarket()
   const { isDesktop, railW } = useLayout()
   const [current, setCurrent] = useState('BrowseTab')
   const reduced = useReducedMotion()
@@ -291,7 +290,6 @@ function RootNavigator() {
         transitionSpec: { open: openSpec, close: closeSpec },
         cardStyleInterpolator: cinematicInterpolator,
       }
-  if (needsOnboarding) return <OnboardingScreen />
   return (
     <NavigationContainer
       theme={navTheme}
@@ -395,7 +393,7 @@ export default function App() {
   // bare background between launch and first paint — it shares bgBase with the
   // app shell below, so the handoff is just the mark disappearing.
   useEffect(() => {
-    if (fontsLoaded) SplashScreen.hideAsync()
+    if (fontsLoaded) { SplashScreen.hideAsync(); dismissBootScreen() }
   }, [fontsLoaded])
 
   if (!fontsLoaded) return null
