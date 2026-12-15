@@ -13,3 +13,7 @@
 
 /manifest.webmanifest
   Cache-Control: no-cache
+
+# Web fonts are not content-hashed; a week, then revalidate (regenerated only on a font upgrade).
+/fonts/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

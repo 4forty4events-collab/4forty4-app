@@ -18,6 +18,7 @@ import { Icon } from '../components/ui/Icon';
 import { SavedItemMenu } from '../components/saved/SavedItemMenu';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
+import { useLocale } from '../providers/LocaleProvider';
 
 const TABS = [
   { key: 'favorite', label: 'Favorites' },
@@ -74,6 +75,7 @@ export default function SavedScreen({ navigation }) {
   const cols = isDesktop ? columnsFor(measure, 230, space.md, 6) : 2;
   const tileW = isDesktop ? Math.floor((measure - space.md * (cols - 1)) / cols) : null;
   const { session, loading: sessionLoading, mergedSaves, clearMergedSaves } = useSession();
+  const { t } = useLocale();
   const userId = session?.user?.id ?? null;
 
   const [tab, setTab] = useState('favorite');
@@ -117,16 +119,16 @@ export default function SavedScreen({ navigation }) {
   // One line under the header: device saves for guests, or the result of the merge.
   const savedBanner = !session ? (
     <View style={styles.banner}>
-      <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>Your saves are kept on this device. Sign in to keep them on every device and share them with friends.</AppText>
+      <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
       <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
-        <AppText variant="bodySemi" color={colors.accent2}>Sign in</AppText>
+        <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
       </TouchableOpacity>
     </View>
   ) : mergedSaves ? (
     <View style={styles.banner} role="status" aria-live="polite">
-      <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>{`${mergedSaves} ${mergedSaves === 1 ? 'save' : 'saves'} from this device ${mergedSaves === 1 ? 'is' : 'are'} now in your account.`}</AppText>
+      <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>{mergedSaves === 1 ? t('travel.mergedOne') : t('travel.mergedMany', { n: mergedSaves })}</AppText>
       <TouchableOpacity accessibilityRole="button" onPress={clearMergedSaves} hitSlop={8}>
-        <AppText variant="bodySemi" color={colors.textLo}>Dismiss</AppText>
+        <AppText variant="bodySemi" color={colors.textLo}>{t('travel.dismiss')}</AppText>
       </TouchableOpacity>
     </View>
   ) : null;
@@ -152,8 +154,8 @@ export default function SavedScreen({ navigation }) {
 
       {tab === 'collections' && !session ? (
         <View style={styles.center}>
-          <AppText variant="body" color={colors.textLo} style={styles.centerText}>Collections are named lists like “Date night” you can share. Sign in to make one.</AppText>
-          <Button label="Sign in" full={false} onPress={() => navigation.navigate('SignIn')} />
+          <AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('travel.collectionsGuest')}</AppText>
+          <Button label={t('travel.signIn')} full={false} onPress={() => navigation.navigate('SignIn')} />
         </View>
       ) : tab === 'collections' ? (
         colLoading ? (

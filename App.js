@@ -21,52 +21,10 @@ import { DesktopRail } from './components/ui/DesktopRail'
 import { DesktopFrame } from './components/ui/DesktopFrame'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
-import BrowseScreen from './screens/BrowseScreen'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
-import SavedScreen from './screens/SavedScreen'
-import PlansScreen from './screens/PlansScreen'
-import ProfileScreen from './screens/ProfileScreen'
-import SettingsScreen from './screens/SettingsScreen'
 import ListingDetailScreen from './screens/ListingDetailScreen'
-import SignInScreen from './screens/SignInScreen'
-import SearchScreen from './screens/SearchScreen'
-import NearbyScreen from './screens/NearbyScreen'
-import RadarScreen from './screens/RadarScreen'
-import NotificationsScreen from './screens/NotificationsScreen'
-import OrganizerHubScreen from './screens/OrganizerHubScreen'
-import OrganizerProfileEditor from './screens/OrganizerProfileEditor'
-import ListingAnalyticsScreen from './screens/ListingAnalyticsScreen'
-import SafetyScreen from './screens/SafetyScreen'
-import HiddenPeopleScreen from './screens/HiddenPeopleScreen'
-import TagRequestsScreen from './screens/TagRequestsScreen'
-import MessageRequestsScreen from './screens/MessageRequestsScreen'
-import TripsScreen from './screens/TripsScreen'
-import CalendarScreen from './screens/CalendarScreen'
-import TripWorkspaceScreen from './screens/TripWorkspaceScreen'
-import BlueprintPreviewScreen from './screens/BlueprintPreviewScreen'
-import PhoneEntryScreen from './screens/PhoneEntryScreen'
-import VerifyOtpScreen from './screens/VerifyOtpScreen'
-import CreatePlanScreen from './screens/CreatePlanScreen'
-import PlanDetailScreen from './screens/PlanDetailScreen'
-import AddToPlanScreen from './screens/AddToPlanScreen'
-import CollectionDetailScreen from './screens/CollectionDetailScreen'
-import PublicProfileScreen from './screens/PublicProfileScreen'
-import ActivityScreen from './screens/ActivityScreen'
-import FollowListScreen from './screens/FollowListScreen'
-import PublicCollectionScreen from './screens/PublicCollectionScreen'
-import ArchitectScreen from './screens/ArchitectScreen'
-import OutingResultScreen from './screens/OutingResultScreen'
-import ComposeMomentScreen from './screens/ComposeMomentScreen'
-import ComposeStoryScreen from './screens/ComposeStoryScreen'
-import DmThreadScreen from './screens/DmThreadScreen'
-import ConversationsScreen from './screens/ConversationsScreen'
-import BlueprintsScreen from './screens/BlueprintsScreen'
-import DailyPulseScreen from './screens/DailyPulseScreen'
-import MerchScreen from './screens/MerchScreen'
-import AboutScreen from './screens/AboutScreen'
-import SupportScreen from './screens/SupportScreen'
 
-// Admin-only tools are split into their own chunks on the web: visitors never
+// Screens load as their own chunks on the web. Admin-only tools: visitors never
 // download code for screens only curators can open.
 const lazyScreen = (load) => {
   const Lazy = React.lazy(load)
@@ -78,6 +36,50 @@ const lazyScreen = (load) => {
     )
   }
 }
+// Everything except the first screen (Discover) and the place page (shared links) is
+// also split, so a first visit downloads only what it shows.
+const BrowseScreen = lazyScreen(() => import('./screens/BrowseScreen'))
+const SavedScreen = lazyScreen(() => import('./screens/SavedScreen'))
+const PlansScreen = lazyScreen(() => import('./screens/PlansScreen'))
+const ProfileScreen = lazyScreen(() => import('./screens/ProfileScreen'))
+const SettingsScreen = lazyScreen(() => import('./screens/SettingsScreen'))
+const SignInScreen = lazyScreen(() => import('./screens/SignInScreen'))
+const SearchScreen = lazyScreen(() => import('./screens/SearchScreen'))
+const NearbyScreen = lazyScreen(() => import('./screens/NearbyScreen'))
+const RadarScreen = lazyScreen(() => import('./screens/RadarScreen'))
+const NotificationsScreen = lazyScreen(() => import('./screens/NotificationsScreen'))
+const OrganizerHubScreen = lazyScreen(() => import('./screens/OrganizerHubScreen'))
+const OrganizerProfileEditor = lazyScreen(() => import('./screens/OrganizerProfileEditor'))
+const ListingAnalyticsScreen = lazyScreen(() => import('./screens/ListingAnalyticsScreen'))
+const SafetyScreen = lazyScreen(() => import('./screens/SafetyScreen'))
+const HiddenPeopleScreen = lazyScreen(() => import('./screens/HiddenPeopleScreen'))
+const TagRequestsScreen = lazyScreen(() => import('./screens/TagRequestsScreen'))
+const MessageRequestsScreen = lazyScreen(() => import('./screens/MessageRequestsScreen'))
+const TripsScreen = lazyScreen(() => import('./screens/TripsScreen'))
+const CalendarScreen = lazyScreen(() => import('./screens/CalendarScreen'))
+const TripWorkspaceScreen = lazyScreen(() => import('./screens/TripWorkspaceScreen'))
+const BlueprintPreviewScreen = lazyScreen(() => import('./screens/BlueprintPreviewScreen'))
+const PhoneEntryScreen = lazyScreen(() => import('./screens/PhoneEntryScreen'))
+const VerifyOtpScreen = lazyScreen(() => import('./screens/VerifyOtpScreen'))
+const CreatePlanScreen = lazyScreen(() => import('./screens/CreatePlanScreen'))
+const PlanDetailScreen = lazyScreen(() => import('./screens/PlanDetailScreen'))
+const AddToPlanScreen = lazyScreen(() => import('./screens/AddToPlanScreen'))
+const CollectionDetailScreen = lazyScreen(() => import('./screens/CollectionDetailScreen'))
+const PublicProfileScreen = lazyScreen(() => import('./screens/PublicProfileScreen'))
+const ActivityScreen = lazyScreen(() => import('./screens/ActivityScreen'))
+const FollowListScreen = lazyScreen(() => import('./screens/FollowListScreen'))
+const PublicCollectionScreen = lazyScreen(() => import('./screens/PublicCollectionScreen'))
+const ArchitectScreen = lazyScreen(() => import('./screens/ArchitectScreen'))
+const OutingResultScreen = lazyScreen(() => import('./screens/OutingResultScreen'))
+const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScreen'))
+const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
+const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
+const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
+const BlueprintsScreen = lazyScreen(() => import('./screens/BlueprintsScreen'))
+const DailyPulseScreen = lazyScreen(() => import('./screens/DailyPulseScreen'))
+const MerchScreen = lazyScreen(() => import('./screens/MerchScreen'))
+const AboutScreen = lazyScreen(() => import('./screens/AboutScreen'))
+const SupportScreen = lazyScreen(() => import('./screens/SupportScreen'))
 const AdminIngestScreen = lazyScreen(() => import('./screens/AdminIngestScreen'))
 const ParseListingTestScreen = lazyScreen(() => import('./screens/ParseListingTestScreen'))
 const ReviewListingScreen = lazyScreen(() => import('./screens/ReviewListingScreen'))
@@ -385,15 +387,51 @@ function RootNavigator() {
   )
 }
 
+// Native: hold on the bundled typefaces (the splash covers the wait).
+// Web: the faces are declared and preloaded by public/index.html, so they download in
+// parallel with this bundle. Wait for the ones the first screen uses, but never more
+// than a short cap: on a very slow link the app shows in the system face and swaps
+// when the font lands, instead of staying blank.
+const WEB_FONT_CAP_MS = 1200
+function useWebFontsReady() {
+  const [ready, setReady] = useState(false)
+  useEffect(() => {
+    let done = false
+    const finish = () => { if (!done) { done = true; setReady(true) } }
+    let ar = false
+    try { ar = window.localStorage.getItem('app.language') === 'ar' } catch {}
+    const faces = ['16px Inter_400Regular', '16px Inter_500Medium', '16px Inter_600SemiBold', '16px Fraunces_700Bold',
+      ...(ar ? ['16px IBMPlexSansArabic_400Regular', '16px IBMPlexSansArabic_600SemiBold'] : [])]
+    const timer = setTimeout(finish, WEB_FONT_CAP_MS)
+    if (typeof document !== 'undefined' && document.fonts?.load) Promise.all(faces.map((f) => document.fonts.load(f))).then(finish, finish)
+    else finish()
+    return () => clearTimeout(timer)
+  }, [])
+  return ready
+}
+const useNativeFonts = () => useFonts(fontAssets())[0]
+const useAppFonts = Platform.OS === 'web' ? useWebFontsReady : useNativeFonts
+
 export default function App() {
-  // Hold on the loaded typefaces so no screen renders in a fallback face first.
-  const [fontsLoaded] = useFonts(fontAssets())
+  const fontsLoaded = useAppFonts()
 
   // The native splash covers the wait, so there is no spinner and no flash of a
   // bare background between launch and first paint — it shares bgBase with the
   // app shell below, so the handoff is just the mark disappearing.
   useEffect(() => {
-    if (fontsLoaded) { SplashScreen.hideAsync(); dismissBootScreen() }
+    if (!fontsLoaded) return
+    SplashScreen.hideAsync(); dismissBootScreen()
+    // Web: once the first screen is up, warm the chunks a visitor is likely to open next,
+    // so the tab bar and search feel instant. Idle-time only; never blocks first paint.
+    if (Platform.OS === 'web') {
+      const warm = () => { for (const load of [
+        () => import('./screens/SearchScreen'), () => import('./screens/RadarScreen'), () => import('./screens/TripsScreen'),
+        () => import('./screens/SavedScreen'), () => import('./screens/ProfileScreen'), () => import('./screens/BrowseScreen'),
+      ]) load().catch(() => {}) }
+      const ric = typeof window !== 'undefined' && window.requestIdleCallback
+      const t = ric ? ric(warm, { timeout: 4000 }) : setTimeout(warm, 2500)
+      return () => { if (ric) window.cancelIdleCallback?.(t); else clearTimeout(t) }
+    }
   }, [fontsLoaded])
 
   if (!fontsLoaded) return null

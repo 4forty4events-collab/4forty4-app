@@ -739,6 +739,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         participants={itin?.participants ?? []}
         canEdit={canEdit}
         isMember={!!myParticipant}
+        plannedIds={(itin?.items ?? []).map((i) => i.targetId).filter(Boolean)}
         onOpen={(it) => navigation.navigate('ListingDetail', { item: it })}
         onFindPlace={() => navigation.navigate('Search')}
       />
@@ -978,7 +979,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           tabs={[
             { id: 'itinerary', label: t('coordination.itinerary') },
             ...(isDesktop ? [] : [{ id: 'chat', label: t('coordination.chat') }]),
-            ...(myParticipant ? [{ id: 'decide', label: 'Decide' }, { id: 'money', label: 'Money' }] : []),
+            ...(myParticipant ? [{ id: 'decide', label: t('travel.decideTab') }, { id: 'money', label: 'Money' }] : []),
           ]}
           value={tab}
           onChange={setTab}

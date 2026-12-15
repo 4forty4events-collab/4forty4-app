@@ -620,9 +620,9 @@ export default function ListingDetailScreen({ route, navigation }) {
           </View>
           {!session && guestSaveNote ? (
             <View style={styles.guestNote} role="status" aria-live="polite">
-              <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>Saved on this device. Sign in to keep your saves on every device; nothing you saved is lost.</AppText>
+              <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSaveNote')}</AppText>
               <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
-                <AppText variant="bodySemi" color={colors.accent2}>Sign in</AppText>
+                <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
               </TouchableOpacity>
             </View>
           ) : null}

@@ -13,6 +13,31 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Purday" />
+    <!-- Web fonts (scripts/web/make-webfonts.py): WOFF2, subset per script, fetched in
+         parallel with the app bundle instead of after it. Arabic faces are preloaded only
+         when Arabic is the chosen language; otherwise they load if Arabic text needs them. -->
+    <link rel="preload" href="/fonts/Fraunces_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Fraunces_700Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Inter_500Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Inter_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Inter_700Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try { if (localStorage.getItem('app.language') === 'ar') ['400Regular', '600SemiBold', '700Bold'].forEach(function (w) {
+        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous';
+        l.href = '/fonts/IBMPlexSansArabic_' + w + '.woff2'; document.head.appendChild(l); }); } catch (e) {}
+    </script>
+    <style id="purday-fonts">
+      @font-face { font-family: 'Fraunces_600SemiBold'; src: url('/fonts/Fraunces_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Fraunces_700Bold'; src: url('/fonts/Fraunces_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter_400Regular'; src: url('/fonts/Inter_400Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter_500Medium'; src: url('/fonts/Inter_500Medium.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter_600SemiBold'; src: url('/fonts/Inter_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter_700Bold'; src: url('/fonts/Inter_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'IBMPlexSansArabic_400Regular'; src: url('/fonts/IBMPlexSansArabic_400Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
+      @font-face { font-family: 'IBMPlexSansArabic_600SemiBold'; src: url('/fonts/IBMPlexSansArabic_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
+      @font-face { font-family: 'IBMPlexSansArabic_700Bold'; src: url('/fonts/IBMPlexSansArabic_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
+    </style>
     <style id="expo-reset">
       html, body { height: 100%; background: #0B1220; }
       body { overflow: hidden; margin: 0; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }

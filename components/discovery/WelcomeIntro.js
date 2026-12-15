@@ -8,23 +8,25 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, radius, space, useLayout } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 
 const ACTIONS = [
-  { key: 'radar', icon: 'radar', title: "What's open near me", body: 'Places and events around you, with distance and hours.', route: 'Radar' },
-  { key: 'plan', icon: 'spark', title: 'Build a day out', body: 'Pick a mood and a budget; get a route of real places.', route: 'Architect' },
-  { key: 'tonight', icon: 'calendar', title: 'Tonight', body: 'Events coming up, soonest first.', route: 'DailyPulse' },
+  { key: 'radar', icon: 'radar', title: 'travel.nearTitle', body: 'travel.nearBody', route: 'Radar' },
+  { key: 'plan', icon: 'spark', title: 'travel.dayTitle', body: 'travel.dayBody', route: 'Architect' },
+  { key: 'tonight', icon: 'calendar', title: 'travel.tonightTitle', body: 'travel.tonightBody', route: 'DailyPulse' },
 ];
 
 export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCountry, onDismiss }) {
   const { isDesktop } = useLayout();
+  const { t } = useLocale();
   return (
-    <View style={[styles.wrap, isDesktop && styles.wrapDesk]} accessibilityRole="region" aria-label="Welcome to Purday">
+    <View style={[styles.wrap, isDesktop && styles.wrapDesk]} accessibilityRole="region" aria-label={t('travel.welcomeRegion')}>
       <View style={isDesktop ? styles.deskIntro : null}>
         <AppText variant="display" style={[styles.title, isDesktop && styles.titleDesk]}>
-          {`See what's worth doing in ${marketLabel} today`}
+          {t('travel.welcomeTitle', { city: marketLabel })}
         </AppText>
         <AppText variant="body" color={colors.textLo} style={styles.lede}>
-          Real places with photos and opening hours. Look around freely; sign in only when you want to plan with friends.
+          {t('travel.welcomeLede')}
         </AppText>
       </View>
 
@@ -33,14 +35,14 @@ export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCoun
           <Pressable
             key={a.key}
             accessibilityRole="button"
-            accessibilityLabel={`${a.title}. ${a.body}`}
+            accessibilityLabel={`${t(a.title)}. ${t(a.body)}`}
             onPress={() => onAction(a.route)}
             style={({ pressed, hovered }) => [styles.action, isDesktop && styles.actionDesk, (pressed || hovered) && styles.actionOn]}
           >
             <View style={styles.actionIcon}><Icon name={a.icon} size={20} color={colors.accent} /></View>
             <View style={styles.actionText}>
-              <AppText variant="bodySemi">{a.title}</AppText>
-              <AppText variant="label" color={colors.textLo}>{a.body}</AppText>
+              <AppText variant="bodySemi">{t(a.title)}</AppText>
+              <AppText variant="label" color={colors.textLo}>{t(a.body)}</AppText>
             </View>
           </Pressable>
         ))}
@@ -48,11 +50,11 @@ export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCoun
 
       <View style={styles.foot}>
         <Pressable accessibilityRole="button" onPress={onChangeCountry} hitSlop={8} style={styles.footBtn}>
-          <AppText variant="label" color={colors.textLo}>{`Exploring ${countryLabel ?? marketLabel}. `}</AppText>
-          <AppText variant="label" color={colors.accent2}>Change country</AppText>
+          <AppText variant="label" color={colors.textLo}>{t('travel.exploring', { country: countryLabel ?? marketLabel })}</AppText>
+          <AppText variant="label" color={colors.accent2}>{t('travel.changeCountry')}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={onDismiss} hitSlop={8} style={styles.footBtn}>
-          <AppText variant="bodySemi" color={colors.textHi}>Got it</AppText>
+          <AppText variant="bodySemi" color={colors.textHi}>{t('travel.gotIt')}</AppText>
         </Pressable>
       </View>
     </View>
@@ -83,5 +85,5 @@ const styles = StyleSheet.create({
   actionIcon: { paddingTop: 2 },
   actionText: { flex: 1, minWidth: 0, gap: 2 },
   foot: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: space.sm },
-  footBtn: { flexDirection: 'row', alignItems: 'center', minHeight: 32 },
+  footBtn: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', columnGap: 6, minHeight: 32 },
 });

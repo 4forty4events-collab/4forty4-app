@@ -28,6 +28,7 @@ import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 import { WelcomeIntro } from '../components/discovery/WelcomeIntro';
+import { useLocale } from '../providers/LocaleProvider';
 
 const ADMIN_LINKS = [
   ['Add listing', 'ParseListingTest'],
@@ -47,6 +48,11 @@ const ADMIN_LINKS = [
 const COUNTRY = {
   ZW: { flag: '🇿🇼', country: 'Zimbabwe', city: 'Harare' },
   DZ: { flag: '🇩🇿', country: 'Algeria', city: 'Algiers' },
+};
+// Place names in the reader's language (the welcome and the location chip).
+const COUNTRY_L10N = {
+  fr: { ZW: { country: 'Zimbabwe', city: 'Harare' }, DZ: { country: 'Algérie', city: 'Alger' } },
+  ar: { ZW: { country: 'زيمبابوي', city: 'هراري' }, DZ: { country: 'الجزائر', city: 'الجزائر العاصمة' } },
 };
 
 // Discover's top chips are LIVE FILTERS for the feed below (they no longer navigate to
@@ -104,7 +110,9 @@ export default function BrowseShelvesScreen({ navigation }) {
   const firstName = firstNameOf(session);
 
   const isAdmin = !!(session && profile?.is_admin);
-  const place = COUNTRY[market] ?? COUNTRY.DZ;
+  const { language } = useLocale();
+  const basePlace = COUNTRY[market] ?? COUNTRY.DZ;
+  const place = { ...basePlace, ...(COUNTRY_L10N[language]?.[market] ?? {}) };
   const marketLabel = place.country;
   // Two sources, deliberately ordered.
   //

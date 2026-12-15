@@ -15,22 +15,23 @@ import { rankShortlist, isUnanimous, nextVote } from '../../lib/coordination/sho
 import { addTripItem } from '../../lib/coordination/coordinationRepository';
 import { appendSortOrder } from './AddToTripSheet';
 import { CATEGORY_COLORS } from '../../lib/categories';
+import { useLocale } from '../../providers/LocaleProvider';
 
-function namesFor(ids, names, me) {
-  return ids.map((id) => (id === me ? 'you' : names[id] ?? 'someone'));
+function namesFor(ids, names, me, t) {
+  return ids.map((id) => (id === me ? t('travel.you') : names[id] ?? t('travel.someone')));
 }
-function joinNames(list) {
-  if (list.length <= 2) return list.join(' and ');
-  return `${list.slice(0, 2).join(', ')} and ${list.length - 2} more`;
+function joinNames(list, t) {
+  if (list.length <= 2) return list.join(` ${t('travel.and')} `);
+  return t('travel.andMore', { list: list.slice(0, 2).join(', '), n: list.length - 2 });
 }
 
-function VoteButton({ label, count, active, onPress, tone }) {
+function VoteButton({ label, count, active, onPress, tone, t }) {
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityState={{ selected: active }}
       aria-pressed={active}
-      accessibilityLabel={`${label}, ${count} ${count === 1 ? 'vote' : 'votes'}${active ? ', your vote' : ''}`}
+      accessibilityLabel={`${t('travel.voteA11y', { label, n: count })}${active ? `, ${t('travel.yourVote')}` : ''}`}
       onPress={onPress}
       style={({ hovered, pressed }) => [styles.vote, active && (tone === 'yes' ? styles.voteYes : styles.voteNo), (hovered || pressed) && !active && styles.voteHover]}
     >
@@ -40,9 +41,10 @@ function VoteButton({ label, count, active, onPress, tone }) {
   );
 }
 
-export function TripShortlistPanel({ tripId, userId, participants = [], canEdit, isMember, onOpen, onFindPlace }) {
+export function TripShortlistPanel({ tripId, userId, participants = [], plannedIds = [], canEdit, isMember, onOpen, onFindPlace }) {
   const qc = useQueryClient();
   const { isDesktop } = useLayout();
+  const { t } = useLocale();
   const { data, isLoading, isError, refetch } = useShortlist(tripId, isMember);
   const vote = useSetVote(tripId, userId);
   const withdraw = useWithdrawCandidate(tripId);
@@ -56,14 +58,14 @@ export function TripShortlistPanel({ tripId, userId, participants = [], canEdit,
   const people = participants.length;
 
   if (!isMember) {
-    return <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>Only people on this outing can see and vote on its shortlist.</AppText></View>;
+    return <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('travel.decideMembersOnly')}</AppText></View>;
   }
   if (isLoading) return <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>;
   if (isError) {
     return (
       <View style={styles.center}>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>The shortlist couldn't be loaded. Check your connection and try again.</AppText>
-        <Button label="Retry" variant="secondary" full={false} onPress={() => refetch()} />
+        <AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('travel.decideLoadError')}</AppText>
+        <Button label={t('travel.retry')} variant="secondary" full={false} onPress={() => refetch()} />
       </View>
     );
   }
@@ -74,9 +76,9 @@ export function TripShortlistPanel({ tripId, userId, participants = [], canEdit,
       await addTripItem(tripId, { type: c.listing.kind === 'event' ? 'event' : 'venue', id: c.listing.id }, { addedBy: userId, sortOrder: appendSortOrder() });
       qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] });
       setAdded((a) => ({ ...a, [c.id]: true }));
-      setNote(`${c.listing.title} is now on the plan.`);
+      setNote(t('travel.nowOnPlan', { title: c.listing.title }));
     } catch (e) {
-      setNote(`Couldn't add ${c.listing.title}: ${e?.message ?? 'try again.'}`);
+      setNote(t('travel.addFailed', { title: c.listing.title }));
     } finally {
       setAdding(null);
     }
@@ -85,9 +87,9 @@ export function TripShortlistPanel({ tripId, userId, participants = [], canEdit,
   return (
     <View style={[styles.wrap, isDesktop && styles.wrapDesk]}>
       <View style={styles.head}>
-        <AppText variant="heading">Where should we go?</AppText>
+        <AppText variant="heading">{t('travel.decideTitle')}</AppText>
         <AppText variant="label" color={colors.textLo}>
-          Propose places, vote yes or no, and the best-liked rise to the top. No long chat needed.
+          {t('travel.decideLede')}
         </AppText>
       </View>
 
@@ -95,9 +97,9 @@ export function TripShortlistPanel({ tripId, userId, participants = [], canEdit,
 
       {ranked.length === 0 ? (
         <View style={styles.empty}>
-          <AppText variant="bodySemi">Nothing proposed yet</AppText>
-          <AppText variant="body" color={colors.textLo}>Open any place and choose “Suggest for a vote” in Add to outing, or start from search.</AppText>
-          <Button label="Find a place" variant="secondary" full={false} onPress={onFindPlace} />
+          <AppText variant="bodySemi">{t('travel.decideEmptyTitle')}</AppText>
+          <AppText variant="body" color={colors.textLo}>{t('travel.decideEmptyBody')}</AppText>
+          <Button label={t('travel.findPlace')} variant="secondary" full={false} onPress={onFindPlace} />
         </View>
       ) : (
         <View style={styles.list}>
@@ -105,49 +107,49 @@ export function TripShortlistPanel({ tripId, userId, participants = [], canEdit,
             const it = c.listing;
             const share = people > 0 ? c.yes / people : 0;
             const everyone = isUnanimous(c, people);
-            const yesNames = namesFor(c.yesBy, names, userId);
-            const noNames = namesFor(c.noBy, names, userId);
+            const yesNames = namesFor(c.yesBy, names, userId, t);
+            const noNames = namesFor(c.noBy, names, userId, t);
             const canWithdraw = c.proposedBy === userId || canEdit;
             return (
               <View key={c.id} style={[styles.card, c.id === leader && styles.cardLead]}>
-                <Pressable accessibilityRole="link" accessibilityLabel={`Open ${it.title}`} onPress={() => onOpen(it)} style={styles.top}>
+                <Pressable accessibilityRole="link" accessibilityLabel={t('travel.openPlace', { title: it.title })} onPress={() => onOpen(it)} style={styles.top}>
                   <CoverImage uri={it.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other} label={it.category ?? 'place'} />
                   <View style={styles.meta}>
                     {c.id === leader || everyone ? (
-                      <AppText variant="label" color={colors.accent}>{everyone ? "Everyone's in" : 'Leading'}</AppText>
+                      <AppText variant="label" color={colors.accent}>{everyone ? t('travel.everyoneIn') : t('travel.leading')}</AppText>
                     ) : null}
                     <AppText variant="bodySemi" numberOfLines={2}>{it.title}</AppText>
                     <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-                      {[it.category, `proposed by ${c.proposedBy === userId ? 'you' : names[c.proposedBy] ?? 'someone'}`].filter(Boolean).join(', ')}
+                      {[it.category, t('travel.proposedBy', { name: c.proposedBy === userId ? t('travel.you') : names[c.proposedBy] ?? t('travel.someone') })].filter(Boolean).join(', ')}
                     </AppText>
                     {c.note ? <AppText variant="label" color={colors.textHi} numberOfLines={2}>“{c.note}”</AppText> : null}
                   </View>
                 </Pressable>
 
-                <View style={styles.bar} accessibilityLabel={`${c.yes} of ${people} said yes`}>
+                <View style={styles.bar} role="img" aria-label={t('travel.saidYes', { yes: c.yes, n: people })}>
                   <View style={[styles.barFill, { width: `${Math.round(share * 100)}%` }]} />
                 </View>
                 <AppText variant="label" color={colors.textLo}>
                   {c.yes || c.no
-                    ? [c.yes ? `Yes: ${joinNames(yesNames)}` : null, c.no ? `No: ${joinNames(noNames)}` : null].filter(Boolean).join('. ')
-                    : 'No votes yet.'}
+                    ? [c.yes ? t('travel.yesBy', { names: joinNames(yesNames, t) }) : null, c.no ? t('travel.noBy', { names: joinNames(noNames, t) }) : null].filter(Boolean).join('. ')
+                    : t('travel.noVotes')}
                 </AppText>
 
                 <View style={styles.actions}>
-                  <VoteButton label="Yes" tone="yes" count={c.yes} active={c.myVote === 1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, 1) })} />
-                  <VoteButton label="No" tone="no" count={c.no} active={c.myVote === -1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, -1) })} />
+                  <VoteButton t={t} label={t('travel.yes')} tone="yes" count={c.yes} active={c.myVote === 1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, 1) })} />
+                  <VoteButton t={t} label={t('travel.no')} tone="no" count={c.no} active={c.myVote === -1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, -1) })} />
                   <View style={{ flex: 1 }} />
                   {canEdit ? (
-                    added[c.id] ? (
-                      <AppText variant="label" color={colors.success}>On the plan</AppText>
+                    added[c.id] || plannedIds.includes(it.id) ? (
+                      <AppText variant="label" color={colors.success}>{t('travel.onPlan')}</AppText>
                     ) : (
-                      <Button label={adding === c.id ? 'Adding…' : 'Add to plan'} variant={c.id === leader ? 'primary' : 'secondary'} full={false} disabled={!!adding} onPress={() => addToPlan(c)} />
+                      <Button label={adding === c.id ? t('travel.adding') : t('travel.addToPlan')} variant={c.id === leader ? 'primary' : 'secondary'} full={false} disabled={!!adding} onPress={() => addToPlan(c)} />
                     )
                   ) : null}
                 </View>
                 {canWithdraw ? (
                   <Pressable accessibilityRole="button" onPress={() => withdraw.mutate(c.id)} hitSlop={8} style={styles.withdraw}>
-                    <AppText variant="label" color={colors.textMute}>Remove from shortlist</AppText>
+                    <AppText variant="label" color={colors.textMute}>{t('travel.removeShortlist')}</AppText>
                   </Pressable>
                 ) : null}
               </View>

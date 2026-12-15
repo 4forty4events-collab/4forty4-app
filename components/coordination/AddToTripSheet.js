@@ -53,7 +53,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
       qc.invalidateQueries({ queryKey: ['tripShortlist', tr.id] });
       setDoneTitle(null);
       setError(null);
-      setSuggested(r.alreadyThere ? `Already on the shortlist for ${tr.title}.` : `Suggested to ${tr.title}. Everyone on it can vote in Decide.`);
+      setSuggested(t(r.alreadyThere ? 'travel.alreadySuggested' : 'travel.suggested', { trip: tr.title }));
       setTimeout(close, 1400);
     } catch (e) {
       setError(e?.message ?? 'Could not suggest.');
@@ -94,12 +94,12 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
                   <AppText variant="bodySemi" numberOfLines={1}>{tr.title}</AppText>
                   {tr.startDate ? <AppText variant="label" color={colors.textLo} style={styles.tripDates}>{tr.startDate}{tr.endDate && tr.endDate !== tr.startDate ? ` → ${tr.endDate}` : ''}</AppText> : null}
                 </View>
-                <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Suggest for a vote in ${tr.title}`} style={styles.rowBtn} onPress={() => suggest(tr)} disabled={!!busyId}>
-                  {busyId === `s-${tr.id}` ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText variant="label" color={colors.accent2}>Suggest for a vote</AppText>}
+                <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('travel.suggestVoteIn', { trip: tr.title })} style={styles.rowBtn} onPress={() => suggest(tr)} disabled={!!busyId}>
+                  {busyId === `s-${tr.id}` ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText variant="label" color={colors.accent2}>{t('travel.suggestVote')}</AppText>}
                 </TouchableOpacity>
                 {isEditor(tr) ? (
-                  <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Add to ${tr.title}`} style={[styles.rowBtn, styles.rowAdd]} onPress={() => pick(tr)} disabled={!!busyId}>
-                    {busyId === tr.id ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} /> : <AppText variant="label" color={colors.onAccent}>Add</AppText>}
+                  <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('travel.addTo', { trip: tr.title })} style={[styles.rowBtn, styles.rowAdd]} onPress={() => pick(tr)} disabled={!!busyId}>
+                    {busyId === tr.id ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} /> : <AppText variant="label" color={colors.onAccent}>{t('travel.add')}</AppText>}
                   </TouchableOpacity>
                 ) : null}
               </View>

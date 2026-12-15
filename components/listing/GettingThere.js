@@ -16,11 +16,12 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocation } from '../../providers/LocationProvider';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
+import { useLocale } from '../../providers/LocaleProvider';
 
 const MODES = [
-  { mode: 'walking', label: 'Walk', icon: 'directions' },
-  { mode: 'transit', label: 'Public transport', icon: 'map' },
-  { mode: 'driving', label: 'Drive / taxi', icon: 'pin' },
+  { mode: 'walking', label: 'travel.modeWalk', icon: 'directions' },
+  { mode: 'transit', label: 'travel.modeTransit', icon: 'map' },
+  { mode: 'driving', label: 'travel.modeDrive', icon: 'pin' },
 ];
 
 const ASK_AR = 'من فضلك، خذني إلى هذا المكان';
@@ -41,6 +42,7 @@ export function directionsUrl({ lat, lng, query }, mode) {
 
 export function GettingThere({ item, style }) {
   const { coords } = useLocation();
+  const { t } = useLocale();
   const lat = item.latitude ?? null;
   const lng = item.longitude ?? null;
   const query = item.address || [item.venueName ?? item.title, item.city].filter(Boolean).join(', ');
@@ -52,7 +54,7 @@ export function GettingThere({ item, style }) {
   const address = item.address || (item.city ?? null);
   const onCopy = async () => {
     const ok = await copyText([placeName, address].filter(Boolean).join('\n'));
-    setCopyNote(ok ? 'Address copied' : 'Could not copy');
+    setCopyNote(ok ? t('travel.copied') : t('travel.copyFailed'));
     setTimeout(() => setCopyNote(null), 2200);
   };
 
@@ -61,39 +63,39 @@ export function GettingThere({ item, style }) {
 
   return (
     <View style={[styles.wrap, style]} accessibilityRole="summary">
-      <AppText variant="caption" color={colors.textMute}>GETTING THERE</AppText>
+      <AppText variant="caption" color={colors.textMute}>{t('travel.gettingThere')}</AppText>
       {meters != null ? (
         <AppText variant="bodyMed" color={colors.textHi}>
-          {formatDistance(meters)} from you
-          {walk ? <AppText variant="body" color={colors.textLo}>{`  ·  ≈ ${walk} min walk`}</AppText> : null}
+          {t('travel.fromYou', { d: formatDistance(meters) })}
+          {walk ? <AppText variant="body" color={colors.textLo}>{`  ·  ${t('travel.walkMins', { n: walk })}`}</AppText> : null}
         </AppText>
       ) : (
-        <AppText variant="label" color={colors.textLo}>Turn on location to see how far it is.</AppText>
+        <AppText variant="label" color={colors.textLo}>{t('travel.locationOff')}</AppText>
       )}
-      {meters != null ? <AppText variant="caption" color={colors.textMute}>Straight-line distance; the route will be longer.</AppText> : null}
+      {meters != null ? <AppText variant="caption" color={colors.textMute}>{t('travel.straightLine')}</AppText> : null}
       <View style={styles.modes}>
         {MODES.map((m) => (
           <Pressable
             key={m.mode}
             onPress={() => Linking.openURL(directionsUrl({ lat, lng, query }, m.mode))}
             accessibilityRole="link"
-            accessibilityLabel={`${m.label} directions in Google Maps`}
+            accessibilityLabel={t('travel.directionsA11y', { mode: t(m.label) })}
             style={({ hovered, pressed }) => [styles.mode, (hovered || pressed) && styles.modeOn]}
           >
             <Icon name={m.icon} size={16} color={colors.accent2} />
-            <AppText variant="label" color={colors.textHi}>{m.label}</AppText>
+            <AppText variant="label" color={colors.textHi}>{t(m.label)}</AppText>
           </Pressable>
         ))}
       </View>
-      <AppText variant="caption" color={colors.textMute}>Opens Google Maps with the route.</AppText>
+      <AppText variant="caption" color={colors.textMute}>{t('travel.opensMaps')}</AppText>
 
       <View style={styles.helpRow}>
         <Pressable accessibilityRole="button" onPress={() => setDriverOpen(true)} style={({ hovered, pressed }) => [styles.driverBtn, (hovered || pressed) && styles.driverBtnOn]}>
-          <AppText variant="bodySemi" color={colors.onAccent}>Show to a driver</AppText>
+          <AppText variant="bodySemi" color={colors.onAccent}>{t('travel.showDriver')}</AppText>
         </Pressable>
         {address && CAN_COPY ? (
           <Pressable accessibilityRole="button" onPress={onCopy} hitSlop={8} style={styles.copyBtn}>
-            <AppText variant="bodySemi" color={colors.accent2}>Copy address</AppText>
+            <AppText variant="bodySemi" color={colors.accent2}>{t('travel.copyAddress')}</AppText>
           </Pressable>
         ) : null}
       </View>
@@ -107,7 +109,7 @@ export function GettingThere({ item, style }) {
           <AppText style={styles.cardPlace} selectable>{placeName}</AppText>
           {address ? <AppText style={styles.cardAddress} selectable>{address}</AppText> : null}
           <Pressable accessibilityRole="button" onPress={() => setDriverOpen(false)} style={styles.cardClose}>
-            <AppText style={styles.cardCloseText}>Close</AppText>
+            <AppText style={styles.cardCloseText}>{t('travel.close')}</AppText>
           </Pressable>
         </ScrollView>
       </Modal>
