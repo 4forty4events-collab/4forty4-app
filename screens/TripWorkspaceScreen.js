@@ -49,6 +49,7 @@ import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
 import { formatMoney } from '../lib/money';
 import { imageVariant } from '../lib/images/variants';
 import { TripShortlistPanel } from '../components/coordination/TripShortlistPanel';
+import { AroundPlanPanel } from '../components/coordination/AroundPlanPanel';
 
 // A stop's place in the run of the day, in words. Returns null on an outing that hasn't
 // started, so a plan's timeline stays clean.
@@ -742,6 +743,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         plannedIds={(itin?.items ?? []).map((i) => i.targetId).filter(Boolean)}
         onOpen={(it) => navigation.navigate('ListingDetail', { item: it })}
         onFindPlace={() => navigation.navigate('Search')}
+      />
+      <AroundPlanPanel
+        tripId={tripId}
+        market={trip?.market ?? null}
+        items={itin?.items ?? []}
+        isMember={!!myParticipant}
+        onOpen={(it) => navigation.navigate('ListingDetail', { item: it })}
       />
     </ScrollView>
   );

@@ -109,6 +109,32 @@ t('chain: no location -> explicit reason, no stops', () => {
   assert.equal(c.reason, 'noLocation');
 });
 
+t('around a plan: ideas must be open when a timed stop ends, on that day', () => {
+  // Saturday 2026-12-19, dinner 20:00 for 90 min -> ideas checked at ~21:30+walk
+  const stops = [{ id: 's1', title: 'Dinner', category: 'restaurant', lat: 36.76, lng: 3.05, dayDate: '2026-12-19', startTime: '20:00', durationMins: 90 }];
+  const sat = { ...week('Closed'), Saturday: '8 AM–11:59 PM' };
+  const pool = [
+    v('cafeSat', 'cafe', sat, 0.002),
+    v('cafeShut', 'cafe', week('8 AM–9 PM'), 0.002),
+    v('bar', 'nightlife', week('6 PM–2 AM'), 0.003),
+    v('far', 'cafe', week('Open 24 hours'), 0.02),
+  ];
+  const r = M.aroundPlan({ stops, pool });
+  assert.equal(r.length, 1);
+  assert.equal(r[0].timed, true);
+  assert.equal(r[0].after, '21:30');
+  assert.deepEqual(r[0].ideas.map((i) => i.item.id).sort(), ['bar', 'cafeSat']);
+});
+
+t('around a plan: untimed stops get nearby ideas without any open claim; planned places excluded', () => {
+  const stops = [{ id: 's1', category: 'culture', lat: 36.76, lng: 3.05 }];
+  const pool = [v('c1', 'cafe', null, 0.002), v('planned', 'cafe', week('Open 24 hours'), 0.001)];
+  const r = M.aroundPlan({ stops, pool, exclude: new Set(['planned']) });
+  assert.equal(r[0].timed, false);
+  assert.deepEqual(r[0].ideas.map((i) => i.item.id), ['c1']);
+  assert.equal(r[0].ideas[0].closesAt, null);
+});
+
 t('walking route url threads every stop as a waypoint', () => {
   const u = M.walkingRouteUrl([{ lat: 1, lng: 2 }, { lat: 3, lng: 4 }, { lat: 5, lng: 6 }]);
   assert.ok(u.includes('origin=1,2') && u.includes('destination=5,6') && u.includes('waypoints=3%2C4') && u.includes('travelmode=walking'), u);
