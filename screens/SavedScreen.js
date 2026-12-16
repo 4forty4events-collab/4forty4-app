@@ -8,6 +8,8 @@ import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { fetchSavedItems } from '../lib/saves';
 import { fetchGuestSavedItems } from '../lib/guestSaves';
+import { readSnapshot, writeSnapshot } from '../lib/offline/offlinePack';
+import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollections, useCreateCollection } from '../lib/collections/hooks';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
@@ -83,6 +85,7 @@ export default function SavedScreen({ navigation }) {
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [offlineAt, setOfflineAt] = useState(null); // showing this device's copy (load failed)
 
   const [menuItem, setMenuItem] = useState(null);   // SavedItemMenu target
   const [collectItem, setCollectItem] = useState(null); // AddToCollectionSheet target
@@ -97,14 +100,19 @@ export default function SavedScreen({ navigation }) {
     if (!isListTab || sessionLoading) { setLoading(false); return; }
     setLoading(true);
     setError(null);
+    const uid = session?.user?.id ?? 'guest';
     try {
       // Guests see what they saved on this device (moved into the account on sign-in).
       const data = session
         ? await fetchSavedItems(session.user.id, normalizeVenue, normalizeEvent, { list: tab })
         : await fetchGuestSavedItems(normalizeVenue, normalizeEvent, { list: tab });
       setItems(data);
+      setOfflineAt(null);
+      writeSnapshot(uid, `saved.${tab}`, data); // the copy shown if a later load fails
     } catch (e) {
-      setError(e.message ?? 'Could not load your saves');
+      const snap = await readSnapshot(uid, `saved.${tab}`);
+      if (snap) { setItems(snap.data); setOfflineAt(snap.savedAt); }
+      else setError(e.message ?? 'Could not load your saves');
     } finally {
       setLoading(false);
     }
@@ -138,9 +146,14 @@ export default function SavedScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
         <AppText variant="title">Saved</AppText>
+        <View style={{ flexDirection: 'row', gap: space.sm }}>
+        <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Offline')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('off.title')}>
+          <Icon name="download" size={20} color={colors.textHi} />
+        </TouchableOpacity>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Calendar')} hitSlop={8}>
           <Icon name="calendar" size={20} color={colors.textHi} />
         </TouchableOpacity>
+        </View>
       </View>
 
       <View style={styles.segment}>
@@ -152,6 +165,7 @@ export default function SavedScreen({ navigation }) {
       </View>
 
       {savedBanner}
+      {isListTab ? <OfflineBanner savedAt={offlineAt} /> : null}
 
       {tab === 'collections' && !session ? (
         <View style={styles.center}>

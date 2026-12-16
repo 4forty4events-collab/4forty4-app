@@ -2,22 +2,24 @@
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { AppText, colors, radius, space } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
-function ago(iso) {
-  const mins = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
-  if (mins < 1) return 'just now';
-  if (mins < 60) return `${mins} min ago`;
+export function agoText(iso, t, now = Date.now()) {
+  const mins = Math.max(0, Math.round((now - new Date(iso).getTime()) / 60000));
+  if (mins < 1) return t('off.ago_now');
+  if (mins < 60) return t('off.ago_min', { n: mins });
   const h = Math.round(mins / 60);
-  if (h < 48) return `${h} h ago`;
-  return `${Math.round(h / 24)} days ago`;
+  if (h < 48) return t('off.ago_h', { n: h });
+  return t('off.ago_d', { n: Math.round(h / 24) });
 }
 
 export function OfflineBanner({ savedAt, style }) {
+  const { t } = useLocale();
   if (!savedAt) return null;
   return (
     <View style={[styles.wrap, style]} role="status" aria-live="polite">
-      <AppText variant="bodySemi" color={colors.textHi}>{`Offline copy · saved ${ago(savedAt)}`}</AppText>
-      <AppText variant="label" color={colors.textLo}>You're seeing what was saved on this device. Changes need a connection.</AppText>
+      <AppText variant="bodySemi" color={colors.textHi}>{t('off.copyTitle', { ago: agoText(savedAt, t) })}</AppText>
+      <AppText variant="label" color={colors.textLo}>{t('off.copyBody')}</AppText>
     </View>
   );
 }

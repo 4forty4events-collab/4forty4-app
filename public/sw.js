@@ -3,10 +3,15 @@
 //   - Hashed build assets (/_expo/static/…, /assets/…) are immutable: cache-first.
 //   - Page navigations: network-first, falling back to the cached app shell, so a
 //     new deploy is picked up as soon as the network allows.
-//   - Everything cross-origin (Supabase API, images, OpenStreetMap) is NOT touched:
-//     live data must never be served stale by the worker. The app keeps its own
-//     labelled caches where staleness is shown to the user (e.g. Radar).
-const VERSION = 'purday-v1';
+//   - Web fonts (/fonts/…): cache-first, so text keeps its faces offline.
+//   - Everything cross-origin (Supabase API, OpenStreetMap) is NOT touched: live data
+//     must never be served stale by the worker. The app keeps its own labelled copies
+//     where staleness is shown to the user (Radar, Available offline).
+//   - The one exception: photos the person chose to keep offline (Available offline
+//     writes them to IMG_CACHE). Only those are answered from the cache; every other
+//     image goes straight to the network as before.
+const VERSION = 'purday-v2';
+const IMG_CACHE = 'purday-offline-img-v1';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -16,7 +21,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== IMG_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -25,7 +30,12 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) {
+    if (req.destination === 'image') {
+      event.respondWith(caches.open(IMG_CACHE).then((c) => c.match(req.url)).then((hit) => hit || fetch(req)));
+    }
+    return;
+  }
 
   // Static pages (the privacy policy) are plain documents, not the app: never let them
   // be cached as the app shell below.
@@ -44,7 +54,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.pathname.startsWith('/_expo/static/') || url.pathname.startsWith('/assets/') || url.pathname.startsWith('/icons/')) {
+  if (url.pathname.startsWith('/_expo/static/') || url.pathname.startsWith('/assets/') || url.pathname.startsWith('/icons/') || url.pathname.startsWith('/fonts/')) {
     event.respondWith(
       caches.match(req).then((hit) => hit || fetch(req).then((res) => {
         if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }

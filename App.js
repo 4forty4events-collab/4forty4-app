@@ -23,6 +23,7 @@ import { usePushNotifications } from './lib/notifications/usePushNotifications'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
 import ListingDetailScreen from './screens/ListingDetailScreen'
+import { ConnectivityBar } from './components/offline/ConnectivityBar'
 
 // Screens load as their own chunks on the web. Admin-only tools: visitors never
 // download code for screens only curators can open.
@@ -78,6 +79,7 @@ const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScre
 const BlueprintsScreen = lazyScreen(() => import('./screens/BlueprintsScreen'))
 const DailyPulseScreen = lazyScreen(() => import('./screens/DailyPulseScreen'))
 const NowScreen = lazyScreen(() => import('./screens/NowScreen'))
+const OfflineScreen = lazyScreen(() => import('./screens/OfflineScreen'))
 const MerchScreen = lazyScreen(() => import('./screens/MerchScreen'))
 const AboutScreen = lazyScreen(() => import('./screens/AboutScreen'))
 const SupportScreen = lazyScreen(() => import('./screens/SupportScreen'))
@@ -203,6 +205,7 @@ const linking = {
       Nearby: 'nearby',
       DailyPulse: 'tonight',
       Now: 'now',
+      Offline: 'offline',
       Notifications: 'notifications',
       Conversations: 'messages',
       Calendar: 'calendar',
@@ -221,7 +224,7 @@ const linking = {
 // navigation.setOptions({ title }) (place pages use the place's name).
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
-  Architect: 'Plan an outing', DailyPulse: 'Tonight', Now: 'Right now', Merch: 'Store', SignIn: 'Sign in',
+  Architect: 'Plan an outing', DailyPulse: 'Tonight', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', DmThread: 'Messages', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
@@ -325,6 +328,7 @@ function RootNavigator() {
         />
       ) : null}
       <View style={{ flex: 1 }}>
+      <ConnectivityBar current={current} onOpen={() => navigationRef.navigate('Offline')} />
       <Stack.Navigator
         initialRouteName="Main"
         screenOptions={{ headerShown: false, ...motionOptions }}
@@ -377,6 +381,7 @@ function RootNavigator() {
         <Stack.Screen name="OutingResult" component={OutingResultScreen} />
         <Stack.Screen name="DailyPulse" component={DailyPulseScreen} />
         <Stack.Screen name="Now" component={NowScreen} />
+        <Stack.Screen name="Offline" component={OfflineScreen} />
         <Stack.Screen name="CreateDrop" component={CreateDropScreen} />
         <Stack.Screen name="Merch" component={MerchScreen} />
         <Stack.Screen name="MerchManager" component={MerchManagerScreen} />

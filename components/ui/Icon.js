@@ -136,6 +136,8 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
       </G>);
 
     case 'comment': return svg(<G><Rect x={4} y={5} width={16} height={12} rx={3.5} {...S} /><Path d="M9 17 L9 20 L13 17" {...S} /></G>);
+    case 'phone': return svg(<Path d="M6.6 3.5 h2.6 l1.4 3.9 -1.9 1.3 a11 11 0 0 0 6.6 6.6 l1.3 -1.9 3.9 1.4 v2.6 a2 2 0 0 1 -2.2 2 A16.5 16.5 0 0 1 4.6 5.7 a2 2 0 0 1 2 -2.2 z" {...S} />);
+    case 'download': return svg(<><Path d="M12 4 v11" {...S} /><Path d="M7.5 10.5 L12 15 L16.5 10.5" {...S} /><Path d="M5 19.5 h14" {...S} /></>);
     case 'chevronLeft': return svg(<Path d="M14.5 5 L8 12 L14.5 19" {...S} />);
     case 'chevronRight': return svg(<Path d="M9.5 5 L16 12 L9.5 19" {...S} />);
     case 'chevronUp': return svg(<Path d="M6 14.5 L12 8.5 L18 14.5" {...S} />);
