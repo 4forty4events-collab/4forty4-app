@@ -13,15 +13,14 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Purday" />
-    <!-- Web fonts (scripts/web/make-webfonts.py): WOFF2, subset per script, fetched in
-         parallel with the app bundle instead of after it. Arabic faces are preloaded only
+    <!-- Web fonts (scripts/web/make-webfonts.py): WOFF2, subset per script. Only the four faces
+         the first frame waits for (App.js useWebFontsReady) are preloaded — preloading all six
+         competed with the app bundle for bandwidth; the rest load via @font-face when used. Arabic faces are preloaded only
          when Arabic is the chosen language; otherwise they load if Arabic text needs them. -->
-    <link rel="preload" href="/fonts/Fraunces_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Fraunces_700Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Inter_500Medium.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Inter_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/Inter_700Bold.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       try { if (localStorage.getItem('app.language') === 'ar') ['400Regular', '600SemiBold', '700Bold'].forEach(function (w) {
         var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous';
