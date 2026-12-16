@@ -10,7 +10,6 @@ import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyTrips, useOutingEnrichment } from '../lib/coordination/hooks';
-import { fetchPlans } from '../lib/plans';
 import { CreateTripModal } from '../components/coordination/CreateTripModal';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
@@ -104,7 +103,7 @@ function OutingCard({ card, onPress }) {
   return (
     <TouchableOpacity style={[styles.card, card.cancelled && styles.cardCancelled]} onPress={onPress} activeOpacity={0.92}>
       {card.cover
-        ? <ExpoImage source={{ uri: imageVariant(card.cover, 'w800') }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} />
+        ? <ExpoImage source={{ uri: imageVariant(card.cover, 'w800') }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} accessibilityLabel="" /* decorative: the card's title says what it is (renders alt="") */ />
         : <LinearGradient colors={COVER_FALLBACK} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
       <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
 
@@ -142,8 +141,8 @@ function OutingCard({ card, onPress }) {
   );
 }
 
-// Outings — the single home for everything you've planned: AI/manual budget outings
-// AND collaborative trips, redesigned as rich, today-aware experience cards.
+// Outings — the single home for everything you've planned, as rich, today-aware
+// experience cards. (Legacy budget plans are retired from the UI; see below.)
 export default function TripsScreen({ navigation }) {
   const { session } = useSession();
   const { market } = useMarket();
@@ -151,15 +150,12 @@ export default function TripsScreen({ navigation }) {
   const insets = useSafeAreaInsets();
   const userId = session?.user?.id ?? null;
   const { data: trips = [], isLoading: tripsLoading, offlineSavedAt: tripsOfflineAt } = useMyTrips(userId);
-  const { data: plans = [], isLoading: plansLoading, refetch: refetchPlans } = useQuery({
-    queryKey: ['plans', userId ?? null],
-    queryFn: () => fetchPlans(userId),
-    enabled: !!userId,
-  });
-  useFocusEffect(useCallback(() => { if (userId) refetchPlans(); }, [userId, refetchPlans]));
+  // Legacy budget plans (budget_plans/budget_items) are retired from the UI: Outings is
+  // the one planning journey. Their rows are untouched in the database; nothing here
+  // reads or writes them any more.
   const [createOpen, setCreateOpen] = useState(false);
 
-  const { tripsMap, plansMap } = useOutingEnrichment(trips.map((tr) => tr.id), plans.map((p) => p.id));
+  const { tripsMap } = useOutingEnrichment(trips.map((tr) => tr.id), []);
 
   const openTrip = (tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole });
 
@@ -209,28 +205,15 @@ export default function TripsScreen({ navigation }) {
         onPress: () => openTrip(tr),
       };
     });
-    const planCards = plans.map((p) => {
-      const e = plansMap[p.id] ?? {};
-      const budget = Number(p.total_budget) || 0;
-      const progress = budget > 0 ? Math.min(100, Math.round((Number(p.spent) || 0) / budget * 100)) : 0;
-      return {
-        key: `plan-${p.id}`, kind: 'plan', past: false, sortKey: p.created_at || '',
-        title: p.name || t('out.outingPlan'), emoji: emojiFor(p.name), cover: e.cover ?? null,
-        badge: null, isBlueprint: false,
-        meta: `${p.itemCount} stop${p.itemCount === 1 ? '' : 's'}  ·  ${p.spent} / ${budget} ${p.currency}`,
-        budget, progress, over: (Number(p.spent) || 0) > budget,
-        onPress: () => navigation.navigate('PlanDetail', { planId: p.id }),
-      };
-    });
-    return [...tripCards, ...planCards].sort((a, b) => {
+    return tripCards.sort((a, b) => {
       if (a.past !== b.past) return a.past ? 1 : -1;
       return String(b.sortKey).localeCompare(String(a.sortKey));
     });
-  }, [trips, plans, tripsMap, plansMap, userId]);
+  }, [trips, tripsMap, userId, t, language]);
 
   const activeCards = cards.filter((c) => !c.past);
   const pastCards = cards.filter((c) => c.past);
-  const isLoading = tripsLoading || plansLoading;
+  const isLoading = tripsLoading;
   // Desktop: entry points side by side, outings as a grid inside a centred measure.
   const { isDesktop, contentW, gutter } = useLayout();
   const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);

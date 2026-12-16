@@ -28,7 +28,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
     if (!userId) { navigation.navigate('SignIn'); return; }
     clone.mutate(tripId, {
       onSuccess: (trip) => { Alert.alert(t('coordination.cloned')); navigation.replace('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' }); },
-      onError: (e) => Alert.alert('Error', String(e.message ?? e)),
+      onError: (e) => Alert.alert(t('bp.error'), String(e.message ?? e)),
     });
   };
   const openDetail = (kind, id) => { if (kind && id) navigation.navigate('ListingDetail', { id, kind }); };
@@ -42,7 +42,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={{ padding: space.base, paddingBottom: 100 }}>
           <AppText variant="title" style={styles.title}>{title ?? itin?.trip?.title}</AppText>

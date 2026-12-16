@@ -4,6 +4,8 @@ import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { CATEGORIES, categoryLabel, HIDDEN_CATEGORIES } from '../../lib/categories';
+import { useLocale } from '../../providers/LocaleProvider';
+import { catText } from '../moment/RouteTimeline';
 
 // "My Picks" — a place you know that Purday doesn't have yet.
 // Everything entered here is shown back as yours and is never used for verification
@@ -11,7 +13,8 @@ import { CATEGORIES, categoryLabel, HIDDEN_CATEGORIES } from '../../lib/categori
 
 const CATS = CATEGORIES.filter((c) => !HIDDEN_CATEGORIES.includes(c));
 
-export function CustomPlaceForm({ onSubmit, busy, submitLabel = 'Add', currency }) {
+export function CustomPlaceForm({ onSubmit, busy, submitLabel, currency }) {
+  const { t } = useLocale();
   const [name, setName] = useState('');
   const [category, setCategory] = useState(null);
   const [address, setAddress] = useState('');
@@ -30,20 +33,20 @@ export function CustomPlaceForm({ onSubmit, busy, submitLabel = 'Add', currency 
   return (
     <View>
       <AppText variant="label" color={colors.textLo} style={styles.lead}>
-        Details you enter are shown as yours — Purday hasn’t checked them.
+        {t('cpf.lead')}
       </AppText>
-      {field('NAME', name, setName, { placeholder: 'Place name', maxLength: 120 })}
-      <AppText variant="caption" color={colors.textMute}>CATEGORY (OPTIONAL)</AppText>
+      {field(t('cpf.name'), name, setName, { placeholder: t('cpf.namePh'), maxLength: 120 })}
+      <AppText variant="caption" color={colors.textMute}>{t('cpf.category')}</AppText>
       <View style={styles.cats}>
-        {CATS.map((c) => <Chip key={c} label={categoryLabel(c)} selected={category === c} onPress={() => setCategory(category === c ? null : c)} />)}
+        {CATS.map((c) => <Chip key={c} label={catText(c, t)} selected={category === c} onPress={() => setCategory(category === c ? null : c)} />)}
       </View>
-      {field('ADDRESS OR AREA (OPTIONAL)', address, setAddress, { placeholder: 'Street, neighbourhood…', maxLength: 200 })}
-      {field(`YOUR COST ESTIMATE PER PERSON (${currency ?? ''}, OPTIONAL)`, estCost, setEstCost, { keyboardType: 'numeric', placeholder: 'e.g. 1200' })}
-      {field('PHONE (OPTIONAL)', phone, setPhone, { keyboardType: 'phone-pad', maxLength: 40 })}
-      {field('WEBSITE (OPTIONAL)', website, setWebsite, { autoCapitalize: 'none', keyboardType: 'url', maxLength: 300 })}
-      {field('NOTES (OPTIONAL)', notes, setNotes, { multiline: true, maxLength: 280 })}
+      {field(t('cpf.address'), address, setAddress, { placeholder: t('cpf.addressPh'), maxLength: 200 })}
+      {field(t('cpf.cost', { c: currency ?? '' }), estCost, setEstCost, { keyboardType: 'numeric', placeholder: t('cpf.costPh') })}
+      {field(t('cpf.phone'), phone, setPhone, { keyboardType: 'phone-pad', maxLength: 40 })}
+      {field(t('cpf.website'), website, setWebsite, { autoCapitalize: 'none', keyboardType: 'url', maxLength: 300 })}
+      {field(t('cpf.notes'), notes, setNotes, { multiline: true, maxLength: 280 })}
       <Button
-        label={submitLabel}
+        label={submitLabel ?? t('common.add')}
         disabled={!name.trim()}
         loading={busy}
         onPress={() => onSubmit({ name, category, address, notes, estCost, phone, website })}

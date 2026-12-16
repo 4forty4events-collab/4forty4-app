@@ -10,15 +10,17 @@ import { CloneProgress } from '../components/coordination/CloneProgress';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { useLocale } from '../providers/LocaleProvider';
 
 const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
 const SCRIM = ['rgba(8,12,20,0)', 'rgba(8,12,20,0.4)', 'rgba(8,12,20,0.93)'];
 
 function StarRow({ value, onRate }) {
+  const { t } = useLocale();
   return (
     <View style={styles.stars}>
       {[1, 2, 3, 4, 5].map((n) => (
-        <Pressable key={n} onPress={() => onRate(n)} hitSlop={4}>
+        <Pressable key={n} onPress={() => onRate(n)} hitSlop={4} accessibilityRole="button" accessibilityLabel={t('bp.rate', { n })} aria-pressed={n <= value}>
           <Icon name="star" size={18} color={n <= value ? colors.star : 'rgba(255,255,255,0.45)'} fill={n <= value} />
         </Pressable>
       ))}
@@ -36,6 +38,7 @@ export default function BlueprintsScreen({ navigation }) {
   const { data: blueprints = [], isLoading } = useBlueprints(market);
   const rate = useRateBlueprint();
   const clone = useCloneBlueprint(userId);
+  const { t, isRTL } = useLocale();
   const [myRatings, setMyRatings] = useState({});
   const [cloningId, setCloningId] = useState(null);
   const [cloneTitle, setCloneTitle] = useState(null);
@@ -54,10 +57,10 @@ export default function BlueprintsScreen({ navigation }) {
   // registers before the workspace slides in.
   const onClone = (bp) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
-    Alert.alert('Clone this blueprint?', `"${bp.title}" will be copied into your outings to customize and make your own.`, [
-      { text: 'Cancel', style: 'cancel' },
+    Alert.alert(t('bp.cloneQ'), t('bp.cloneBody', { t: bp.title }), [
+      { text: t('bp.cancel'), style: 'cancel' },
       {
-        text: 'Clone',
+        text: t('bp.clone'),
         onPress: () => {
           setCloningId(bp.id);
           setCloneTitle(bp.title);
@@ -72,7 +75,7 @@ export default function BlueprintsScreen({ navigation }) {
             },
             onError: (e) => {
               setCloningId(null); setCloneDone(false);
-              Alert.alert('Could not clone', String(e?.message ?? e));
+              Alert.alert(t('bp.cloneErr'), String(e?.message ?? e));
             },
           });
         },
@@ -85,7 +88,7 @@ export default function BlueprintsScreen({ navigation }) {
     return (
       <View style={styles.card}>
         {bp.cover
-          ? <ExpoImage source={{ uri: bp.cover }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} />
+          ? <ExpoImage source={{ uri: bp.cover }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} accessibilityLabel="" />
           : <LinearGradient colors={COVER_FALLBACK} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
 
@@ -108,8 +111,8 @@ export default function BlueprintsScreen({ navigation }) {
             <StarRow value={myStars} onRate={(n) => onRate(bp.id, n)} />
             <TouchableOpacity style={styles.cloneBtn} onPress={() => onClone(bp)} disabled={cloningId === bp.id} activeOpacity={0.85}>
               {cloningId === bp.id
-                ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
-                : <><Icon name="plus" size={15} color={colors.onAccent} /><AppText variant="label" color={colors.onAccent}>Clone</AppText></>}
+                ? <ActivityIndicator accessibilityLabel={t('bp.loading')} size="small" color={colors.onAccent} />
+                : <><Icon name="plus" size={15} color={colors.onAccent} /><AppText variant="label" color={colors.onAccent}>{t('bp.clone')}</AppText></>}
             </TouchableOpacity>
           </View>
         </View>
@@ -120,16 +123,16 @@ export default function BlueprintsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><AppText style={styles.back}>{isRTL ? '›' : '‹'}</AppText></TouchableOpacity>
         <View style={{ flex: 1 }}>
-          <AppText variant="heading">Blueprints</AppText>
-          <AppText variant="caption" color={colors.textLo}>Steal a perfect day</AppText>
+          <AppText variant="heading" accessibilityRole="header">{t('bp.title')}</AppText>
+          <AppText variant="caption" color={colors.textLo}>{t('bp.sub')}</AppText>
         </View>
         <View style={{ width: 26 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel={t('bp.loading')} size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={blueprints}
@@ -139,8 +142,8 @@ export default function BlueprintsScreen({ navigation }) {
           showsVerticalScrollIndicator={false}
           ListEmptyComponent={(
             <View style={styles.center}>
-              <AppText variant="body" color={colors.textLo} style={styles.emptyText}>No blueprints yet.</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>Make one of your outings public to share it here.</AppText>
+              <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('bp.empty')}</AppText>
+              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>{t('bp.emptyHint')}</AppText>
             </View>
           )}
         />

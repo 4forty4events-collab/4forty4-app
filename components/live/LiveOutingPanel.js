@@ -72,8 +72,8 @@ export function LiveOutingPanel({
   const eta = clockOf(progress.etaFinish);
   const elapsed = progress.elapsedMins == null ? null
     : progress.elapsedMins >= 60
-      ? `${Math.floor(progress.elapsedMins / 60)}h ${progress.elapsedMins % 60}m`
-      : `${progress.elapsedMins}m`;
+      ? tl('live.hm', { h: Math.floor(progress.elapsedMins / 60), m: progress.elapsedMins % 60 })
+      : tl('live.m', { m: progress.elapsedMins });
 
   const arrived = !!stop?.arrivedAt;
 
@@ -102,26 +102,26 @@ export function LiveOutingPanel({
       <View style={styles.tiles}>
         <Tile value={progress.done || null} label={tl('live.done')} />
         <Tile value={elapsed} label={tl('live.elapsed')} />
-        <Tile value={progress.avgStopMins != null ? `${progress.avgStopMins}m` : null} label={tl('live.perStop')} />
+        <Tile value={progress.avgStopMins != null ? tl('live.m', { m: progress.avgStopMins }) : null} label={tl('live.perStop')} />
         <Tile value={eta} label={tl('live.finish')} />
       </View>
 
       {/* The current stop, and everything you can do about it right now. */}
       {stop ? (
         <View style={styles.stopCard}>
-          <AppText variant="caption" color={colors.accent2}>NOW</AppText>
+          <AppText variant="caption" color={colors.accent2}>{tl('live.now')}</AppText>
           <AppText variant="heading" numberOfLines={2}>{stop.title ?? tl('live.thisStop')}</AppText>
 
           {distanceM != null ? (
             <AppText variant="label" color={colors.textLo}>
               {distanceM < 100 ? tl('live.rightHere') : tl('live.away', { d: formatDistance(distanceM) })}
-              {stop.checkinVerified ? '  ·  ✓ arrival confirmed' : ''}
+              {stop.checkinVerified ? tl('live.arrivalConfirmed') : ''}
             </AppText>
           ) : locationStatus === 'denied' ? (
             // Honest about the consequence rather than silently degrading: without a fix
             // the server has nothing to measure, so a check-in here cannot be confirmed.
             <AppText variant="label" color={colors.textMute}>
-              Location is off — you can still check in, it just won’t be confirmed.
+              {tl('live.locOff')}
             </AppText>
           ) : null}
 
@@ -133,7 +133,7 @@ export function LiveOutingPanel({
 
           {msg ? (
             <View style={[styles.msg, msg.tone === 'urgent' && styles.msgUrgent, msg.tone === 'good' && styles.msgGood]}>
-              <AppText variant="body" color={colors.textHi}>{msg.text}</AppText>
+              <AppText variant="body" color={colors.textHi}>{msg.k ? tl(`live.cm_${msg.k}`, { ...msg.v, name: stop?.title ?? tl('live.thisStop') }) : msg.text}</AppText>
             </View>
           ) : null}
 

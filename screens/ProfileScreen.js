@@ -17,6 +17,7 @@ import { RadarShowcaseCard } from '../components/radar/RadarShowcaseCard';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '../lib/profile/hooks';
 import { useFollowStats, usePassport } from '../lib/social/hooks';
+import { useMyTrips } from '../lib/coordination/hooks';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
 import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
@@ -43,6 +44,9 @@ export default function ProfileScreen({ navigation }) {
 
   const { data: profile, isLoading } = useProfile(userId);
   const { data: stats } = useTravelStats(userId, market);
+  // Outings you're on (real trip memberships). Replaces the old 'Plans' tile, which
+  // counted retired budget plans.
+  const { data: myTrips } = useMyTrips(userId);
   const { data: passport, isLoading: passportLoading } = usePassport(userId);
   const { data: followStats } = useFollowStats(userId);
   const updateProfile = useUpdateProfile(userId);
@@ -155,9 +159,9 @@ export default function ProfileScreen({ navigation }) {
         </View>
 
         <View style={styles.statsRow}>
-          {[['placesExplored', 'profile.statsExplored'], ['placesSaved', 'profile.statsSaved'], ['plansCreated', 'profile.statsPlans'], ['categoriesExplored', 'profile.statsCategories']].map(([key, label]) => (
+          {[['placesExplored', 'profile.statsExplored', stats?.placesExplored], ['placesSaved', 'profile.statsSaved', stats?.placesSaved], ['outings', 'profile.statsOutings', myTrips ? myTrips.length : null], ['categoriesExplored', 'profile.statsCategories', stats?.categoriesExplored]].map(([key, label, value]) => (
             <View key={key} style={styles.statTile}>
-              <AppText variant="title">{stats?.[key] ?? 0}</AppText>
+              <AppText variant="title">{value ?? '—'}</AppText>
               <AppText variant="caption" color={colors.textLo} style={styles.statLabel}>{t(label)}</AppText>
             </View>
           ))}

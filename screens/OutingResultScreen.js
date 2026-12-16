@@ -3,7 +3,8 @@ import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
-import { composeOuting, saveComposedOuting } from '../lib/plans';
+import { composeOuting } from '../lib/plans';
+import { createGroupTrip, addTripItems, setTripBudget } from '../lib/coordination/coordinationRepository';
 import { slotFor } from '../lib/architect/intents';
 import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
 import { AppText, colors, space, radius } from '../lib/theme';
@@ -11,13 +12,17 @@ import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { imageVariant } from '../lib/images/variants';
 import { shareContent } from '../lib/share';
+import { useLocale } from '../providers/LocaleProvider';
+import { catText } from '../components/moment/RouteTimeline';
+import { formatDistance } from '../lib/geo';
 
 function StopRow({ index, item, currency, onPress }) {
+  const { t, isRTL } = useLocale();
   const slot = slotFor(item.category);
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  const km = item.distanceM != null ? `${(item.distanceM / 1000).toFixed(1)} km` : null;
+  const km = item.distanceM != null ? formatDistance(item.distanceM) : null;
   return (
-    <Pressable style={styles.stop} onPress={onPress}>
+    <Pressable style={styles.stop} onPress={onPress} accessibilityRole="button">
       <View style={styles.stopIndexCol}>
         <View style={styles.stopDot}><AppText variant="caption" color={colors.onAccent}>{index + 1}</AppText></View>
         <View style={styles.stopLine} />
@@ -26,13 +31,13 @@ function StopRow({ index, item, currency, onPress }) {
         ? <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.stopImg} />
         : <View style={[styles.stopImg, { backgroundColor: catColor }]} />}
       <View style={styles.stopBody}>
-        <AppText variant="caption" color={colors.accent2}>{slot.emoji} {slot.label.toUpperCase()}</AppText>
+        <AppText variant="caption" color={colors.accent2}>{slot.emoji} {t(`arch.s_${slot.key}`)}</AppText>
         <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
         <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-          {categoryLabel(item.category)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? 'price not listed' : item.plannerCost === 0 ? 'free' : `~${item.plannerCost} ${currency}`}
+          {catText(item.category, t)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? t('arch.priceNotListed') : item.plannerCost === 0 ? t('arch.free') : `~${item.plannerCost} ${currency}`}
         </AppText>
       </View>
-      <Icon name="chevronRight" size={18} color={colors.textMute} />
+      <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
     </Pressable>
   );
 }
@@ -42,6 +47,7 @@ function StopRow({ index, item, currency, onPress }) {
 export default function OutingResultScreen({ route, navigation }) {
   const spec = route.params?.spec;
   const { session } = useSession();
+  const { t, isRTL } = useLocale();
   const userId = session?.user?.id ?? null;
 
   const [loading, setLoading] = useState(true);
@@ -56,7 +62,7 @@ export default function OutingResultScreen({ route, navigation }) {
       const r = await composeOuting(spec, normalizeVenue, normalizeEvent);
       setResult(r);
     } catch (e) {
-      setError(e?.message ?? 'Could not build an outing.');
+      setError(e?.message ?? t('arch.buildErr'));
     } finally {
       setLoading(false);
     }
@@ -72,13 +78,15 @@ export default function OutingResultScreen({ route, navigation }) {
     if (!picks.length) return;
     setSaving(true);
     try {
-      await saveComposedOuting(userId, { name: spec.title, budget: spec.budget, currency: spec.currency, market: spec.market, planType: spec.planType }, picks);
-      Alert.alert('Saved', 'Your outing is in Outings — budget and tweak it any time.', [
-        { text: 'View outings', onPress: () => navigation.navigate('Main', { screen: 'TripsTab' }) },
-        { text: 'OK' },
-      ]);
+      // Saved as a real outing (not a legacy budget plan): the same workspace where friends
+      // can join, vote, chat and split costs. Stops keep the composed order; per-stop costs
+      // come from each listing's own price in the workspace, and the chosen budget is set.
+      const trip = await createGroupTrip({ title: spec.title || t('arch.myOuting'), market: spec.market, startDate: null, endDate: null });
+      await addTripItems(trip.id, picks.map((p, i) => ({ target: { type: p.kind === 'event' ? 'event' : 'venue', id: p.id }, sortOrder: i })), userId);
+      if (spec.budget > 0) await setTripBudget(trip.id, spec.budget, spec.currency).catch(() => {});
+      navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
     } catch (e) {
-      Alert.alert('Could not save', String(e?.message ?? e));
+      Alert.alert(t('arch.saveErr'), String(e?.message ?? e));
     } finally {
       setSaving(false);
     }
@@ -88,52 +96,52 @@ export default function OutingResultScreen({ route, navigation }) {
     if (!picks.length) return;
     const lines = picks.map((p, i) => `${i + 1}. ${p.title}`).join('\n');
     const unpriced = picks.filter((p) => p.priceKnown === false).length;
-    const cost = `~${result.spent} ${spec.currency}${unpriced ? ` (+${unpriced} without a listed price)` : ''}`;
-    shareContent({ title: spec.title, text: `${spec.title}, planned on Purday:\n${lines}\n${cost}` });
+    const cost = `~${result.spent} ${spec.currency}${unpriced ? t('arch.shareUnpriced', { n: unpriced }) : ''}`;
+    shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${lines}\n${cost}` });
   };
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
+          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{spec?.title ?? 'Your outing'}</AppText>
+        <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{spec?.title ?? t('arch.yourOuting')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       {loading ? (
         <View style={styles.center}>
-          <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
-          <AppText variant="body" color={colors.textLo}>Designing your outing…</AppText>
+          <ActivityIndicator accessibilityLabel={t('arch.loading')} size="large" color={colors.accent} />
+          <AppText variant="body" color={colors.textLo}>{t('arch.designing')}</AppText>
         </View>
       ) : error ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error}</AppText>
-          <Button label="Try again" variant="secondary" full={false} onPress={compose} />
+          <Button label={t('arch.tryAgain')} variant="secondary" full={false} onPress={compose} />
         </View>
       ) : picks.length === 0 ? (
         <View style={styles.center}>
-          <AppText variant="title" style={styles.centerText}>Nothing fits yet</AppText>
+          <AppText variant="title" style={styles.centerText}>{t('arch.nothingFits')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>
-            The priced catalog is still filling in for this. Try a higher budget, “Surprise me”, or turn off Near me.
+            {t('arch.nothingFitsBody')}
           </AppText>
-          <Button label="Adjust" variant="secondary" full={false} onPress={() => navigation.goBack()} />
+          <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => navigation.goBack()} />
         </View>
       ) : (
         <>
           <ScrollView contentContainerStyle={styles.body}>
             <View style={styles.summary}>
               <AppText variant="bodySemi" color={colors.textHi}>
-                {picks.length} stop{picks.length === 1 ? '' : 's'} · ~{result.spent} of {overBudget} {spec.currency}
+                {picks.length === 1 ? t('arch.summary1', { s: result.spent, b: overBudget, c: spec.currency }) : t('arch.summaryN', { n: picks.length, s: result.spent, b: overBudget, c: spec.currency })}
               </AppText>
               {picks.some((p) => p.priceKnown === false) ? (
                 <AppText variant="label" color={colors.textLo}>
-                  {`Total covers priced stops only; ${picks.filter((p) => p.priceKnown === false).length} without a listed price.`}
+                  {t('arch.pricedOnly', { n: picks.filter((p) => p.priceKnown === false).length })}
                 </AppText>
               ) : null}
               <AppText variant="label" color={colors.textLo}>
-                {result.typeCount >= 2 ? 'A varied day — a bite, something to do, and more.' : 'A focused pick for now — more variety fills in as the catalog grows.'}
+                {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
               </AppText>
             </View>
 
@@ -141,16 +149,16 @@ export default function OutingResultScreen({ route, navigation }) {
               <StopRow key={`${item.kind}-${item.id}`} index={i} item={item} currency={spec.currency} onPress={() => navigation.navigate('ListingDetail', { item })} />
             ))}
 
-            <AppText variant="caption" color={colors.textMute} style={styles.foot}>Real places from your local catalog. Prices are per-person estimates.</AppText>
+            <AppText variant="caption" color={colors.textMute} style={styles.foot}>{t('arch.foot')}</AppText>
           </ScrollView>
 
           <View style={styles.actions}>
-            <Button label="Reshuffle" icon="🎲" variant="secondary" onPress={compose} style={styles.actionBtn} />
-            <Button label={saving ? 'Saving…' : 'Save'} onPress={onSave} loading={saving} style={styles.actionBtn} />
+            <Button label={t('arch.reshuffle')} icon="🎲" variant="secondary" onPress={compose} style={styles.actionBtn} />
+            <Button label={saving ? t('arch.saving') : t('arch.save')} onPress={onSave} loading={saving} style={styles.actionBtn} />
           </View>
-          <TouchableOpacity style={styles.shareRow} onPress={onShare} hitSlop={8}>
+          <TouchableOpacity style={styles.shareRow} onPress={onShare} hitSlop={8} accessibilityRole="button">
             <Icon name="share" size={16} color={colors.textLo} />
-            <AppText variant="label" color={colors.textLo}>Share this outing</AppText>
+            <AppText variant="label" color={colors.textLo}>{t('arch.share')}</AppText>
           </TouchableOpacity>
         </>
       )}

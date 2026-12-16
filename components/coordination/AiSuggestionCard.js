@@ -49,14 +49,14 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
         </View>
         <Pressable style={styles.targetText} onPress={() => onOpen?.(node.kind, node.id)}>
           {slot ? <AppText variant="caption" color={colors.accent2} numberOfLines={1} style={styles.slot}>{slot}</AppText> : null}
-          <AppText variant="bodySemi" numberOfLines={1}>{formatVenueTitle(node.title) ?? (isEvent ? 'Event' : 'Venue')}</AppText>
+          <AppText variant="bodySemi" numberOfLines={1}>{formatVenueTitle(node.title) ?? (isEvent ? t('misc.event') : t('misc.venue'))}</AppText>
           {node.subtitle ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
         </Pressable>
-        <Pressable accessibilityRole="button" onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? 'Unsave' : 'Save'}>
+        <Pressable accessibilityRole="button" onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? t('misc.unsave') : t('misc.save')}>
           <Icon name="heart" size={18} color={on ? colors.danger : colors.textMute} fill={on} />
         </Pressable>
         {canEdit ? (
-          <Pressable accessibilityRole="button" onPress={() => onAdd?.(node)} hitSlop={6} style={styles.addChip} disabled={adding} accessibilityLabel="Add to itinerary">
+          <Pressable accessibilityRole="button" onPress={() => onAdd?.(node)} hitSlop={6} style={styles.addChip} disabled={adding} accessibilityLabel={t('misc.addItin')}>
             <Icon name="plus" size={16} color={colors.onAccent} />
           </Pressable>
         ) : null}
@@ -68,7 +68,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
     <View style={styles.card}>
       <View style={styles.header}>
         <View style={styles.brandMark}><Icon name="spark" size={13} color="#fff" fill /></View>
-        <AppText variant="bodySemi" color={colors.accent2}>Purday AI</AppText>
+        <AppText variant="bodySemi" color={colors.accent2}>{t('out.purdayAi')}</AppText>
       </View>
       {p.for_title ? <AppText variant="caption" color={colors.textMute} style={styles.body}>ALTERNATIVE TO {String(p.for_title).toUpperCase()}</AppText> : null}
       {message.body ? <AppText variant="body" color={colors.textLo} style={styles.body}>{message.body}</AppText> : null}
@@ -83,7 +83,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
             ))}
           </View>
           <TouchableOpacity style={[styles.addFull, !canEdit && styles.addBtnDisabled]} onPress={() => onAddBundle?.(items)} disabled={!canEdit || adding}>
-            {adding ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" size="small" /> : <AppText variant="label" color="#fff">＋ {t('coordination.addFullDay')}</AppText>}
+            {adding ? <ActivityIndicator accessibilityLabel={t('out.loading')} color="#fff" size="small" /> : <AppText variant="label" color="#fff">＋ {t('coordination.addFullDay')}</AppText>}
           </TouchableOpacity>
         </>
       ) : (

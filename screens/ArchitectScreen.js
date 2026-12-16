@@ -9,12 +9,14 @@ import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Outing Architect — the flagship entry. Structured intent (who / vibe / budget /
 // when / near me) that the composer turns into a real, sequenced outing. Chips over
 // free text so the result is solid even with a still-growing catalog.
 export default function ArchitectScreen({ navigation }) {
   const { market } = useMarket();
+  const { t, language, isRTL } = useLocale();
   const { coords, request } = useLocation();
   const currency = defaultCurrency(market);
   const presets = budgetPresets(market);
@@ -42,7 +44,8 @@ export default function ArchitectScreen({ navigation }) {
         categories: vibeByKey(vibe).categories,
         near: nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null,
         who, vibe, when,
-        title: outingTitle(who, vibe),
+        // English keeps its original phrasing; French/Arabic need their own word order.
+        title: language === 'en' ? outingTitle(who, vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${vibe}`), who: t(`arch.tw_${who ?? 'none'}`) }).trim(),
       },
     });
   };
@@ -50,35 +53,35 @@ export default function ArchitectScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
+          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading">Plan an outing</AppText>
+        <AppText variant="heading" accessibilityRole="header">{t('arch.title')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       <ScrollView contentContainerStyle={styles.body}>
         <View style={styles.hero}>
           <Icon name="spark" size={26} color={colors.accent2} fill />
-          <AppText variant="display" style={styles.heroTitle}>Tell us the vibe.</AppText>
-          <AppText variant="body" color={colors.textLo}>We’ll build a real outing from places around you — your budget, tonight.</AppText>
+          <AppText variant="display" style={styles.heroTitle}>{t('arch.hero')}</AppText>
+          <AppText variant="body" color={colors.textLo}>{t('arch.heroSub')}</AppText>
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>WHO’S COMING</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.who')}</AppText>
         <View style={styles.wrap}>
           {WHO.map((w) => (
-            <Chip key={w.key} label={`${w.emoji} ${w.label}`} selected={who === w.key} onPress={() => setWho(who === w.key ? null : w.key)} />
+            <Chip key={w.key} label={`${w.emoji} ${t(`arch.w_${w.key}`)}`} selected={who === w.key} onPress={() => setWho(who === w.key ? null : w.key)} />
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>THE VIBE</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.vibe')}</AppText>
         <View style={styles.wrap}>
           {VIBES.map((v) => (
-            <Chip key={v.key} label={`${v.emoji} ${v.label}`} selected={vibe === v.key} onPress={() => setVibe(v.key)} />
+            <Chip key={v.key} label={`${v.emoji} ${t(`arch.v_${v.key}`)}`} selected={vibe === v.key} onPress={() => setVibe(v.key)} />
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>ESTIMATED BUDGET PER PERSON ({currency})</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.budgetLabel', { c: currency })}</AppText>
         <View style={styles.budgetInputRow}>
           <AppText variant="bodySemi" color={colors.textLo}>{currency}</AppText>
           <TextInput
@@ -86,11 +89,11 @@ export default function ArchitectScreen({ navigation }) {
             value={budgetText}
             onChangeText={(txt) => setBudgetText(txt.replace(/[^0-9]/g, '').slice(0, 7))}
             keyboardType="number-pad"
-            placeholder="Enter amount"
+            placeholder={t('arch.amountPh')}
             placeholderTextColor={colors.textMute}
-            accessibilityLabel="Estimated budget per person"
+            accessibilityLabel={t('arch.budgetA11y')}
           />
-          <AppText variant="caption" color={colors.textMute}>per person</AppText>
+          <AppText variant="caption" color={colors.textMute}>{t('arch.perPerson')}</AppText>
         </View>
         <View style={styles.wrap}>
           {presets.map((b) => (
@@ -98,25 +101,25 @@ export default function ArchitectScreen({ navigation }) {
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>WHEN</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.when')}</AppText>
         <View style={styles.wrap}>
           {WHEN.map((w) => (
-            <Chip key={w.key} label={w.label} selected={when === w.key} onPress={() => setWhen(w.key)} />
+            <Chip key={w.key} label={t(`arch.n_${w.key}`)} selected={when === w.key} onPress={() => setWhen(w.key)} />
           ))}
         </View>
 
-        <TouchableOpacity style={[styles.nearRow, nearMe && styles.nearRowOn]} onPress={toggleNear} activeOpacity={0.8}>
+        <TouchableOpacity style={[styles.nearRow, nearMe && styles.nearRowOn]} onPress={toggleNear} activeOpacity={0.8} accessibilityRole="switch" aria-checked={nearMe} accessibilityLabel={t('arch.nearMe')}>
           <Icon name="pin" size={18} color={nearMe ? colors.accent2 : colors.textLo} fill={nearMe} />
           <View style={{ flex: 1 }}>
-            <AppText variant="bodySemi" color={nearMe ? colors.textHi : colors.textLo}>Near me</AppText>
-            <AppText variant="caption" color={colors.textMute}>{coords ? 'Prioritize places a short hop away' : 'Enable location to prioritize nearby'}</AppText>
+            <AppText variant="bodySemi" color={nearMe ? colors.textHi : colors.textLo}>{t('arch.nearMe')}</AppText>
+            <AppText variant="caption" color={colors.textMute}>{coords ? t('arch.nearOn') : t('arch.nearOff')}</AppText>
           </View>
           <View style={[styles.switch, nearMe && styles.switchOn]}><View style={[styles.knob, nearMe && styles.knobOn]} /></View>
         </TouchableOpacity>
       </ScrollView>
 
       <View style={styles.footer}>
-        <Button label="Plan my outing" icon="✨" onPress={plan} />
+        <Button label={t('arch.go')} icon="✨" onPress={plan} />
       </View>
     </SafeAreaView>
   );

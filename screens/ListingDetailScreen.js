@@ -435,13 +435,6 @@ export default function ListingDetailScreen({ route, navigation }) {
     }
   };
 
-  const onAddToPlan = () => {
-    // Guest: invite to sign in (the picker is owner-gated). No pending-resume
-    // here — which plan to add to is a choice they make after returning.
-    // (Alert.alert is a no-op on web, so the old 'Sign in to plan' prompt did nothing there.)
-    if (!session) { navigation.navigate('SignIn'); return; }
-    navigation.navigate('AddToPlan', { item });
-  };
 
 
   const onShare = async () => {
@@ -615,9 +608,6 @@ export default function ListingDetailScreen({ route, navigation }) {
             <Button label={shareNote ?? t('place.share')} variant="secondary" onPress={onShare} style={styles.actionButton} />
           </View>
           {/* Directions live in "Getting there" below (walk / transit / drive). */}
-          <Pressable onPress={onAddToPlan} accessibilityRole="button" style={styles.quietLink} hitSlop={6}>
-            <AppText variant="label" color={colors.accent2}>{t('place.addToPlan')}</AppText>
-          </Pressable>
 
           {/* Organizer: claim an unmanaged venue for your organizer profile. */}
           {!isEvent && myOrganizer && !item.organizerId && !claimedLocal && (

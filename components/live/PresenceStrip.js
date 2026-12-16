@@ -1,6 +1,7 @@
 import React from 'react';
 import { View, TouchableOpacity, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Group presence for a live outing.
 //
@@ -34,6 +35,8 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
   // Only people who have actually said something are listed. Rendering every participant
   // as "offline" would turn silence into a status, and silence usually just means the
   // app isn't open.
+  const { t } = useLocale();
+  const label = (id) => (BY_ID[id] ? t(`pres.${id}`) : id);
   const active = presence.filter((p) => p.state && p.state !== 'offline');
 
   return (
@@ -52,10 +55,10 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
               disabled={busy}
               accessibilityRole="button"
               aria-pressed={on}
-              accessibilityLabel={on ? `${s.label}, selected. Tap to clear.` : s.label}
+              accessibilityLabel={on ? t('pres.selected', { s: label(s.id) }) : label(s.id)}
             >
               <AppText variant="caption" color={on ? colors.onAccent : colors.textLo}>
-                {s.glyph}  {s.label}
+                {s.glyph}  {label(s.id)}
               </AppText>
             </TouchableOpacity>
           );
@@ -66,11 +69,11 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
         <View style={styles.others}>
           {active.map((p) => {
             const meta = BY_ID[p.state];
-            const who = names[p.userId] ?? 'Someone';
+            const who = names[p.userId] ?? t('pres.someone');
             return (
               <AppText key={p.userId} variant="caption" color={colors.textLo} style={styles.otherLine}>
                 <AppText variant="caption" color={meta?.color ?? colors.textLo}>{meta?.glyph} </AppText>
-                {who} · {meta?.label ?? p.state}
+                {who} · {meta ? label(p.state) : p.state}
               </AppText>
             );
           })}

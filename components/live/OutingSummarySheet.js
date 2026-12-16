@@ -4,7 +4,7 @@ import { Sheet } from '../ui/Sheet';
 import { Button } from '../ui/Button';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { outingProgress } from '../../lib/live/progress';
-import { outingSummaryLine } from '../../lib/live/companion';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // What an outing looks like the moment it ends.
 //
@@ -26,7 +26,18 @@ function Stat({ n, label, tone }) {
   );
 }
 
+// The closing line, in the reader's language (same facts as companion.outingSummaryLine).
+function summaryLine(t, { done = 0, skipped = 0, elapsedMins = null }) {
+  if (done === 0) return t('summ.closed');
+  const stops = done === 1 ? t('summ.stops1') : t('summ.stopsN', { n: done });
+  const hrs = elapsedMins != null ? Math.floor(elapsedMins / 60) : null;
+  if (hrs != null && hrs >= 1) return hrs === 1 ? t('summ.overH1', { s: stops }) : t('summ.overHN', { s: stops, h: hrs });
+  if (elapsedMins != null) return t('summ.inMin', { s: stops, m: elapsedMins });
+  return t('summ.doneS', { s: stops });
+}
+
 export function OutingSummarySheet({ visible, onClose, trip, items, onShare }) {
+  const { t } = useLocale();
   const p = useMemo(() => outingProgress(trip, items), [trip, items]);
 
   // Verified arrivals are counted separately because they are the only ones the SERVER
@@ -37,28 +48,27 @@ export function OutingSummarySheet({ visible, onClose, trip, items, onShare }) {
     [items],
   );
 
-  const line = outingSummaryLine({ done: p.done, skipped: p.skipped, elapsedMins: p.elapsedMins });
+  const line = summaryLine(t, { done: p.done, skipped: p.skipped, elapsedMins: p.elapsedMins });
 
   return (
-    <Sheet visible={visible} onClose={onClose} title="Outing complete">
+    <Sheet visible={visible} onClose={onClose} title={t('summ.title')}>
       <AppText variant="bodyLg" color={colors.textHi} style={styles.line}>{line}</AppText>
 
       <View style={styles.stats}>
-        <Stat n={p.done} label="STOPS DONE" />
-        <Stat n={verified} label="CONFIRMED" tone={colors.success} />
-        <Stat n={p.skipped} label="SKIPPED" tone={colors.textLo} />
+        <Stat n={p.done} label={t('summ.stopsDone')} />
+        <Stat n={verified} label={t('summ.confirmed')} tone={colors.success} />
+        <Stat n={p.skipped} label={t('summ.skipped')} tone={colors.textLo} />
       </View>
 
       <AppText variant="label" color={colors.textLo} style={styles.note}>
-        This outing moves to your past outings. Its chat and itinerary stay exactly as
-        they are — nothing is deleted.
+        {t('summ.note')}
       </AppText>
 
       <View style={styles.actions}>
         {onShare ? (
-          <Button label="Share a memory" onPress={onShare} style={styles.btn} />
+          <Button label={t('summ.share')} onPress={onShare} style={styles.btn} />
         ) : null}
-        <Button label="Done" variant="secondary" onPress={onClose} style={styles.btn} />
+        <Button label={t('summ.done')} variant="secondary" onPress={onClose} style={styles.btn} />
       </View>
     </Sheet>
   );

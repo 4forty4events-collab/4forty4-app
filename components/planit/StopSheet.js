@@ -22,6 +22,7 @@ import { formatDistance } from '../../lib/geo';
 import { navigateToStop, callVenue, openLink } from '../../lib/live/navigate';
 import { todayHoursText, hoursStatus } from '../../lib/live/venueHours';
 import { CustomPlaceForm } from './CustomPlaceForm';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // One stop, everything you can do about it, without leaving the itinerary.
 //
@@ -29,7 +30,6 @@ import { CustomPlaceForm } from './CustomPlaceForm';
 // modal reliably), so Plan B, Find alternatives and Quick Switch all live in this sheet
 // and closing it always returns you to exactly where you were in the timeline.
 
-const SOURCE_LABEL = { yours: 'your estimate', listed: 'listed price', estimated: 'estimated price' };
 
 function Row({ label, value, tone }) {
   if (value == null || value === '') return null;
@@ -51,12 +51,13 @@ function ActionPill({ icon, label, onPress, tone, disabled }) {
   );
 }
 
-const fail = (what) => (e) => Alert.alert(`Could not ${what}`, String(e?.message ?? e));
 
 export function StopSheet({
   visible, onClose, stop, items, alternatives = [], canEdit, market, currency,
-  onOpenDetail, onAskAi, onCapture, isLive, tripId, initialPage = 'main',
+  onOpenDetail, onAskAi, onCapture, isLive, tripId, initialPage = 'main', onRemove,
 }) {
+  const { t, isRTL } = useLocale();
+  const fail = (k) => (e) => Alert.alert(t(`stop.err_${k}`), String(e?.message ?? e));
   const [page, setPage] = useState(initialPage);
   const [mode, setMode] = useState('similar');
   const [pending, setPending] = useState(null);       // { alt?, listing? } for Quick Switch
@@ -97,7 +98,7 @@ export function StopSheet({
   const saveAsBackup = (listing) => {
     addAlt.mutate(
       { itemId: stop.id, target: { type: listing.kind ?? 'venue', id: listing.id }, rank: alternatives.length },
-      { onSuccess: () => setPage('main'), onError: fail('save that backup') },
+      { onSuccess: () => setPage('main'), onError: fail('saveBackup') },
     );
   };
 
@@ -116,22 +117,22 @@ export function StopSheet({
   };
 
   const confirmRemoveAlt = (alt) => {
-    Alert.alert('Remove backup', `Remove ${alt.title ?? 'this place'} from Plan B? The place itself stays in Purday.`, [
-      { text: 'Keep', style: 'cancel' },
-      { text: 'Remove', style: 'destructive', onPress: () => removeAlt.mutate(alt.id, { onError: fail('remove that backup') }) },
+    Alert.alert(t('stop.removeBackupQ'), t('stop.removeBackupBody', { s: alt.title ?? t('stop.thisPlace') }), [
+      { text: t('stop.keep'), style: 'cancel' },
+      { text: t('stop.removeShort'), style: 'destructive', onPress: () => removeAlt.mutate(alt.id, { onError: fail('removeBackup') }) },
     ]);
   };
 
-  const setRole = (role) => update.mutate({ itemId: stop.id, role }, { onError: fail('change the role') });
+  const setRole = (role) => update.mutate({ itemId: stop.id, role }, { onError: fail('role') });
 
   const saveDetails = () => {
     const t = timeDraft.trim();
     const time = t ? (/^\d{1,2}:\d{2}$/.test(t) && toMins(t.padStart(5, '0')) != null ? t.padStart(5, '0') : undefined) : null;
-    if (time === undefined) { Alert.alert('Time', 'Use a 24-hour time like 13:30.'); return; }
+    if (time === undefined) { Alert.alert(t('stop.timeTitle'), t('stop.timeErr')); return; }
     const dur = durDraft.trim() ? Number(durDraft) : null;
-    if (dur != null && !(dur >= 5 && dur <= 1440)) { Alert.alert('Duration', 'Between 5 and 1440 minutes.'); return; }
+    if (dur != null && !(dur >= 5 && dur <= 1440)) { Alert.alert(t('stop.durTitle'), t('stop.durErr')); return; }
     const c = costDraft.trim() ? Number(costDraft.replace(/[^\d.]/g, '')) : null;
-    if (c != null && !(c >= 0)) { Alert.alert('Estimate', 'Enter a positive amount.'); return; }
+    if (c != null && !(c >= 0)) { Alert.alert(t('stop.estTitle'), t('stop.estErr')); return; }
     update.mutate(
       { itemId: stop.id, startTime: time, durationMins: dur, estCost: c },
       { onSuccess: () => setPage('main'), onError: fail('save') },
@@ -141,10 +142,17 @@ export function StopSheet({
   const askCancel = () => {
     const isMust = stop.role === 'must_visit';
     Alert.alert(
-      isMust ? 'Cancel a must-visit?' : 'Cancel this stop?',
-      isMust ? 'You marked this as must-visit. It stays on the plan as cancelled, and you can reopen it.' : 'It stays on the plan as cancelled, and you can reopen it.',
-      [{ text: 'Keep', style: 'cancel' }, { text: 'Cancel stop', style: 'destructive', onPress: () => cancel.mutate(stop.id, { onError: fail('cancel') }) }],
+      isMust ? t('stop.cancelMustQ') : t('stop.cancelQ'),
+      isMust ? t('stop.cancelMustBody') : t('stop.cancelBody'),
+      [{ text: t('stop.keep'), style: 'cancel' }, { text: t('stop.cancelStop'), style: 'destructive', onPress: () => cancel.mutate(stop.id, { onError: fail('cancel') }) }],
     );
+  };
+
+  const askRemove = () => {
+    Alert.alert(t('stop.removeQ'), t('stop.removeBody', { s: stop.title ?? '' }), [
+      { text: t('stop.keep'), style: 'cancel' },
+      { text: t('stop.remove'), style: 'destructive', onPress: () => onRemove(stop) },
+    ]);
   };
 
   // ---------------------------------------------------------------- pages
@@ -156,61 +164,62 @@ export function StopSheet({
           : <View style={[styles.cover, styles.coverEmpty]}><Icon name="pin" size={22} color={colors.textMute} /></View>}
         <View style={{ flex: 1 }}>
           {stop.note ? <AppText variant="caption" color={colors.accent2}>{stop.note}</AppText> : null}
-          <AppText variant="heading" numberOfLines={2}>{stop.title ?? 'Stop'}</AppText>
+          <AppText variant="heading" numberOfLines={2}>{stop.title ?? t('stop.stopFallback')}</AppText>
           <StopBadges badges={badges} onAction={(a) => setPage(a === 'plan_b' ? 'planb' : 'role')} />
         </View>
       </View>
 
       <View style={styles.kvBlock}>
-        <Row label="TIME" value={stop.startTime ? `${stop.startTime}${stop.durationMins ? ` · ${stop.durationMins} min` : ''}` : (stop.durationMins ? `${stop.durationMins} min` : null)} />
-        <Row label="COST" value={cost.amount != null ? `${formatMoney(cost.amount, currency)} · ${SOURCE_LABEL[cost.source]}` : 'No price on record'} tone={cost.amount == null ? colors.textMute : undefined} />
-        <Row label="HOURS" value={hoursText ? `${hs?.open === false ? 'Closed now · ' : ''}${hoursText}` : null} tone={hs?.open === false ? colors.danger : undefined} />
-        <Row label="ADDRESS" value={stop.address} />
+        <Row label={t('stop.kTime')} value={stop.startTime ? `${stop.startTime}${stop.durationMins ? ` · ${t('stop.mins', { n: stop.durationMins })}` : ''}` : (stop.durationMins ? t('stop.mins', { n: stop.durationMins }) : null)} />
+        <Row label={t('stop.kCost')} value={cost.amount != null ? `${formatMoney(cost.amount, currency)} · ${t(`stop.src_${cost.source}`)}` : t('stop.noPriceRecord')} tone={cost.amount == null ? colors.textMute : undefined} />
+        <Row label={t('stop.kHours')} value={hoursText ? `${hs?.open === false ? t('stop.closedNowDot') : ''}${hoursText}` : null} tone={hs?.open === false ? colors.danger : undefined} />
+        <Row label={t('stop.kAddress')} value={stop.address} />
         {stop.customPlace ? (
           <AppText variant="caption" color={colors.textMute} style={styles.unverified}>
-            ADDED BY YOU · details are as you entered them and haven’t been checked by Purday
+            {t('stop.addedByYouNote')}
           </AppText>
         ) : null}
-        {stop.customPlace?.notes ? <Row label="NOTES" value={stop.customPlace.notes} /> : null}
+        {stop.customPlace?.notes ? <Row label={t('stop.kNotes')} value={stop.customPlace.notes} /> : null}
       </View>
 
       <View style={styles.pills}>
-        {stop.lat != null || stop.googleMapsUrl ? <ActionPill icon="directions" label="Navigate" onPress={() => navigateToStop(stop)} /> : null}
-        {stop.phone ? <ActionPill label="Call" onPress={() => callVenue(stop.phone)} /> : null}
+        {stop.lat != null || stop.googleMapsUrl ? <ActionPill icon="directions" label={t('stop.navigate')} onPress={() => navigateToStop(stop)} /> : null}
+        {stop.phone ? <ActionPill label={t('stop.call')} onPress={() => callVenue(stop.phone)} /> : null}
         {stop.whatsapp ? <ActionPill label="WhatsApp" onPress={() => openLink(`https://wa.me/${String(stop.whatsapp).replace(/[^\d]/g, '')}`)} /> : null}
-        {stop.website ? <ActionPill label="Website" onPress={() => openLink(stop.website)} /> : null}
+        {stop.website ? <ActionPill label={t('stop.website')} onPress={() => openLink(stop.website)} /> : null}
         {stop.instagram ? <ActionPill label="Instagram" onPress={() => openLink(`https://instagram.com/${String(stop.instagram).replace(/^@/, '')}`)} /> : null}
-        {stop.kind !== 'custom' && stop.targetId ? <ActionPill label="Details" onPress={() => { onClose?.(); onOpenDetail?.(stop.kind, stop.targetId); }} /> : null}
-        {isLive && onCapture ? <ActionPill icon="image" label="Capture" onPress={() => { onClose?.(); onCapture(stop); }} /> : null}
+        {stop.kind !== 'custom' && stop.targetId ? <ActionPill label={t('stop.details')} onPress={() => { onClose?.(); onOpenDetail?.(stop.kind, stop.targetId); }} /> : null}
+        {isLive && onCapture ? <ActionPill icon="image" label={t('stop.capture')} onPress={() => { onClose?.(); onCapture(stop); }} /> : null}
       </View>
 
       {canEdit ? (
         <>
-          <AppText variant="caption" color={colors.textMute} style={styles.section}>PLAN B</AppText>
-          <Pressable style={styles.planB} onPress={() => setPage('planb')} accessibilityRole="button" accessibilityLabel="Open Plan B">
+          <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('stop.planB')}</AppText>
+          <Pressable style={styles.planB} onPress={() => setPage('planb')} accessibilityRole="button" accessibilityLabel={t('stop.openPlanB')}>
             <AppText variant="bodySemi" color={alternatives.length ? colors.accent2 : colors.textLo}>
-              {alternatives.length ? `${alternatives.length} backup${alternatives.length === 1 ? '' : 's'} saved` : 'No backups yet'}
+              {alternatives.length ? (alternatives.length === 1 ? t('stop.backups1') : t('stop.backupsN', { n: alternatives.length })) : t('stop.noBackups')}
             </AppText>
-            <Icon name="chevronRight" size={16} color={colors.textLo} />
+            <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textLo} />
           </Pressable>
 
           <View style={styles.pills}>
-            {!done ? <ActionPill icon="search" label="Find alternatives" onPress={() => setPage('find')} /> : null}
-            {onAskAi && !done ? <ActionPill icon="spark" label="Ask Purday" tone={colors.accent2} onPress={() => setPage('ask')} /> : null}
-            <ActionPill icon="edit" label="Time & cost" onPress={() => setPage('edit')} />
-            <ActionPill label={`Role: ${ROLE_LABEL[stop.role] ?? 'Primary'}`} onPress={() => setPage('role')} />
+            {!done ? <ActionPill icon="search" label={t('stop.findAlts')} onPress={() => setPage('find')} /> : null}
+            {onAskAi && !done ? <ActionPill icon="spark" label={t('stop.askPurday')} tone={colors.accent2} onPress={() => setPage('ask')} /> : null}
+            <ActionPill icon="edit" label={t('stop.timeCost')} onPress={() => setPage('edit')} />
+            <ActionPill label={t('stop.roleIs', { r: t(`stop.role_${ROLE_LABEL[stop.role] ? stop.role : 'primary'}`) })} onPress={() => setPage('role')} />
           </View>
 
           <View style={styles.pills}>
             {settled ? (
-              <ActionPill label="Reopen stop" onPress={() => reopen.mutate(stop.id, { onError: fail('reopen') })} disabled={busy} />
+              <ActionPill label={t('stop.reopenStop')} onPress={() => reopen.mutate(stop.id, { onError: fail('reopen') })} disabled={busy} />
             ) : !done ? (
-              <ActionPill label="Cancel stop" tone={colors.danger} onPress={askCancel} disabled={busy} />
+              <ActionPill label={t('stop.cancelStop')} tone={colors.danger} onPress={askCancel} disabled={busy} />
             ) : null}
+            {onRemove ? <ActionPill icon="trash" label={t('stop.remove')} tone={colors.danger} onPress={askRemove} disabled={busy} /> : null}
           </View>
         </>
       ) : alternatives.length ? (
-        <AppText variant="label" color={colors.textLo} style={styles.section}>{alternatives.length} backup{alternatives.length === 1 ? '' : 's'} saved for this stop</AppText>
+        <AppText variant="label" color={colors.textLo} style={styles.section}>{alternatives.length === 1 ? t('stop.backupsFor1') : t('stop.backupsForN', { n: alternatives.length })}</AppText>
       ) : null}
     </>
   );
@@ -222,13 +231,13 @@ export function StopSheet({
       <View key={a.id ?? a.targetId} style={styles.altRow}>
         {a.coverImageUrl ? <Image source={{ uri: a.coverImageUrl }} style={styles.altThumb} /> : <View style={[styles.altThumb, styles.coverEmpty]} />}
         <View style={{ flex: 1, gap: 2 }}>
-          <AppText variant="bodySemi" numberOfLines={1}>{a.title ?? 'Place'}</AppText>
+          <AppText variant="bodySemi" numberOfLines={1}>{a.title ?? t('stop.placeFallback')}</AppText>
           <AppText variant="caption" color={colors.textLo} numberOfLines={1}>
             {[
-              c.amount != null ? `${formatMoney(c.amount, currency)}${c.source !== 'listed' ? ' (est.)' : ''}` : 'No price',
+              c.amount != null ? `${formatMoney(c.amount, currency)}${c.source !== 'listed' ? t('stop.est') : ''}` : t('stop.noPrice'),
               impact?.costDelta != null ? formatDelta(impact.costDelta, currency) : null,
-              a.distanceM != null ? `${formatDistance(a.distanceM)} from stop` : null,
-              a.customPlace ? 'added by you' : null,
+              a.distanceM != null ? t('stop.fromStop', { d: formatDistance(a.distanceM) }) : null,
+              a.customPlace ? t('stop.addedByYou') : null,
             ].filter(Boolean).join(' · ')}
           </AppText>
         </View>
@@ -248,20 +257,20 @@ export function StopSheet({
 
   const renderPlanB = () => (
     <>
-      <Back onPress={() => setPage('main')} title="Plan B" />
+      <Back onPress={() => setPage('main')} title={t('stop.planBTitle')} />
       <AppText variant="label" color={colors.textLo} style={styles.lead}>
-        Backups for {stop.title ?? 'this stop'}. Your plan stays as it is until you choose to switch.
+        {t('stop.planBLead', { s: stop.title ?? t('stop.thisStop') })}
       </AppText>
       {alternatives.length === 0 ? (
-        <AppText variant="body" color={colors.textMute} style={styles.empty}>Nothing saved yet.</AppText>
+        <AppText variant="body" color={colors.textMute} style={styles.empty}>{t('stop.nothingSaved')}</AppText>
       ) : alternatives.map((a) => renderAltRow(a, {
-        primaryLabel: 'Switch', onPrimary: () => { setPending({ alt: a }); setPage('switch'); },
-        secondaryLabel: 'Remove', onSecondary: () => confirmRemoveAlt(a),
+        primaryLabel: t('stop.switch'), onPrimary: () => { setPending({ alt: a }); setPage('switch'); },
+        secondaryLabel: t('stop.removeShort'), onSecondary: () => confirmRemoveAlt(a),
       }))}
       {canEdit && !done ? (
         <View style={styles.pills}>
-          <ActionPill icon="search" label="Find a backup" onPress={() => setPage('find')} />
-          <ActionPill icon="plus" label="Add your own place" onPress={() => setPage('custom')} />
+          <ActionPill icon="search" label={t('stop.findBackup')} onPress={() => setPage('find')} />
+          <ActionPill icon="plus" label={t('stop.addOwn')} onPress={() => setPage('custom')} />
         </View>
       ) : null}
     </>
@@ -271,20 +280,20 @@ export function StopSheet({
     const results = (search.data?.items ?? []).map((v) => ({ ...listingAsStop(v), id: v.id }));
     return (
       <>
-        <Back onPress={() => setPage('main')} title="Alternatives" />
+        <Back onPress={() => setPage('main')} title={t('stop.altsTitle')} />
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.modes}>
-          {ALT_MODES.map((m) => <Chip key={m.id} label={m.label} selected={mode === m.id} onPress={() => setMode(m.id)} />)}
+          {ALT_MODES.map((m) => <Chip key={m.id} label={t(`stop.mode_${m.id}`)} selected={mode === m.id} onPress={() => setMode(m.id)} />)}
         </ScrollView>
         {!search.data?.hasLocation && search.data ? (
-          <AppText variant="caption" color={colors.textMute} style={styles.lead}>This stop has no map location, so results aren’t sorted by distance.</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.lead}>{t('stop.noLocation')}</AppText>
         ) : null}
-        {search.isLoading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.empty} />
-          : search.isError ? <AppText variant="body" color={colors.danger} style={styles.empty}>Couldn’t search right now. Check your connection.</AppText>
-          : search.data?.needsPrice ? <AppText variant="body" color={colors.textMute} style={styles.empty}>This stop has no price on record, so “cheaper” can’t be worked out. Add your estimate under Time & cost.</AppText>
-          : results.length === 0 ? <AppText variant="body" color={colors.textMute} style={styles.empty}>No matching places in Purday near this stop.</AppText>
+        {search.isLoading ? <ActivityIndicator accessibilityLabel={t('stop.loading')} color={colors.accent} style={styles.empty} />
+          : search.isError ? <AppText variant="body" color={colors.danger} style={styles.empty}>{t('stop.searchErr')}</AppText>
+          : search.data?.needsPrice ? <AppText variant="body" color={colors.textMute} style={styles.empty}>{t('stop.needsPrice')}</AppText>
+          : results.length === 0 ? <AppText variant="body" color={colors.textMute} style={styles.empty}>{t('stop.noMatches')}</AppText>
           : results.map((r) => renderAltRow(r, {
-            primaryLabel: 'Use instead', onPrimary: () => { setPending({ listing: r }); setPage('switch'); },
-            secondaryLabel: 'Save as Plan B', onSecondary: () => saveAsBackup({ id: r.targetId, kind: r.kind }),
+            primaryLabel: t('stop.useInstead'), onPrimary: () => { setPending({ listing: r }); setPage('switch'); },
+            secondaryLabel: t('stop.saveAsPlanB'), onSecondary: () => saveAsBackup({ id: r.targetId, kind: r.kind }),
           }))}
       </>
     );
@@ -295,46 +304,46 @@ export function StopSheet({
     const impact = switchImpact(items, stop.id, target);
     return (
       <>
-        <Back onPress={() => setPage(pending?.alt ? 'planb' : 'find')} title="Quick switch" />
+        <Back onPress={() => setPage(pending?.alt ? 'planb' : 'find')} title={t('stop.quickSwitch')} />
         <View style={styles.compare}>
           <View style={styles.compareCol}>
-            <AppText variant="caption" color={colors.textMute}>CURRENT PLAN</AppText>
+            <AppText variant="caption" color={colors.textMute}>{t('stop.currentPlan')}</AppText>
             <AppText variant="bodySemi" numberOfLines={2}>{impact?.current.title ?? stop.title}</AppText>
-            <AppText variant="label" color={colors.textLo}>{impact?.current.cost.amount != null ? formatMoney(impact.current.cost.amount, currency) : 'No price'}</AppText>
+            <AppText variant="label" color={colors.textLo}>{impact?.current.cost.amount != null ? formatMoney(impact.current.cost.amount, currency) : t('stop.noPrice')}</AppText>
           </View>
-          <Icon name="chevronRight" size={18} color={colors.textMute} />
+          <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
           <View style={styles.compareCol}>
-            <AppText variant="caption" color={colors.accent}>NEW OPTION</AppText>
+            <AppText variant="caption" color={colors.accent}>{t('stop.newOption')}</AppText>
             <AppText variant="bodySemi" numberOfLines={2}>{target?.title}</AppText>
-            <AppText variant="label" color={colors.textLo}>{impact?.proposed.cost.amount != null ? formatMoney(impact.proposed.cost.amount, currency) : 'No price'}</AppText>
+            <AppText variant="label" color={colors.textLo}>{impact?.proposed.cost.amount != null ? formatMoney(impact.proposed.cost.amount, currency) : t('stop.noPrice')}</AppText>
           </View>
         </View>
         <View style={styles.kvBlock}>
-          <Row label="COST" value={impact?.costDelta != null ? formatDelta(impact.costDelta, currency) : 'Can’t compare — a price is missing'} tone={impact?.costDelta < 0 ? colors.success : undefined} />
-          <Row label="TRAVEL" value={impact?.travelDeltaM != null
-            ? `${impact.travelDeltaM >= 0 ? '+' : '−'}${formatDistance(Math.abs(impact.travelDeltaM)) ?? '0 m'} straight-line${impact.travelDeltaWalk ? ` (~${Math.abs(impact.travelDeltaWalk)} min walk, estimate)` : ''}`
-            : 'Travel change can’t be measured — a location is missing'} />
-          <Row label="SCHEDULE" value={impact?.scheduleAffected ? `${impact.nextTitle} may need to start later.` : 'Times and order stay the same.'} tone={impact?.scheduleAffected ? colors.accent : undefined} />
+          <Row label={t('stop.kCost')} value={impact?.costDelta != null ? formatDelta(impact.costDelta, currency) : t('stop.cantCompare')} tone={impact?.costDelta < 0 ? colors.success : undefined} />
+          <Row label={t('stop.kTravel')} value={impact?.travelDeltaM != null
+            ? `${t('stop.travelDelta', { sign: impact.travelDeltaM >= 0 ? '+' : '−', d: formatDistance(Math.abs(impact.travelDeltaM)) ?? '0 m' })}${impact.travelDeltaWalk ? t('stop.travelWalk', { n: Math.abs(impact.travelDeltaWalk) }) : ''}`
+            : t('stop.travelUnknown')} />
+          <Row label={t('stop.kSchedule')} value={impact?.scheduleAffected ? t('stop.mayStartLater', { s: impact.nextTitle }) : t('stop.sameTimes')} tone={impact?.scheduleAffected ? colors.accent : undefined} />
         </View>
         <View style={styles.keepRow}>
-          <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>Keep {stop.title ?? 'the current place'} as a backup</AppText>
-          <Switch accessibilityLabel={`Keep ${stop.title ?? 'the current place'} as a backup`} value={keepOriginal} onValueChange={setKeepOriginal} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
+          <AppText variant="label" color={colors.textHi} style={{ flex: 1 }}>{t('stop.keepAsBackup', { s: stop.title ?? t('stop.currentPlace') })}</AppText>
+          <Switch accessibilityLabel={t('stop.keepAsBackup', { s: stop.title ?? t('stop.currentPlace') })} value={keepOriginal} onValueChange={setKeepOriginal} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
         </View>
-        <Button label={doSwitch.isPending || addAlt.isPending ? 'Switching…' : `Switch to ${target?.title ?? 'this'}`} onPress={confirmSwitch} loading={busy} />
-        <Button label="Keep current plan" variant="ghost" textColor={colors.textLo} onPress={() => { setPending(null); setPage('main'); }} style={{ marginTop: space.sm }} />
+        <Button label={doSwitch.isPending || addAlt.isPending ? t('stop.switching') : t('stop.switchTo', { s: target?.title ?? t('stop.thisOne') })} onPress={confirmSwitch} loading={busy} />
+        <Button label={t('stop.keepCurrent')} variant="ghost" textColor={colors.textLo} onPress={() => { setPending(null); setPage('main'); }} style={{ marginTop: space.sm }} />
       </>
     );
   };
 
   const renderRole = () => (
     <>
-      <Back onPress={() => setPage('main')} title="How important is this stop?" />
+      <Back onPress={() => setPage('main')} title={t('stop.roleTitle')} />
       {ROLES.map((r) => (
         <Pressable key={r} style={[styles.roleRow, stop.role === r && styles.roleOn]} onPress={() => canEdit && setRole(r)}
           disabled={!canEdit || busy} accessibilityRole="radio" aria-checked={stop.role === r}>
           <View style={{ flex: 1 }}>
-            <AppText variant="bodySemi">{ROLE_LABEL[r]}</AppText>
-            <AppText variant="label" color={colors.textLo}>{ROLE_HINT[r]}</AppText>
+            <AppText variant="bodySemi">{t(`stop.role_${r}`)}</AppText>
+            <AppText variant="label" color={colors.textLo}>{t(`stop.hint_${r}`)}</AppText>
           </View>
           {stop.role === r ? <Icon name="check" size={18} color={colors.accent} /> : null}
         </Pressable>
@@ -344,30 +353,30 @@ export function StopSheet({
 
   const renderEdit = () => (
     <>
-      <Back onPress={() => setPage('main')} title="Time & cost" />
-      <AppText variant="caption" color={colors.textMute}>START TIME (24H)</AppText>
-      <TextInput style={styles.input} value={timeDraft} onChangeText={setTimeDraft} placeholder="e.g. 13:30 — leave empty for unscheduled"
+      <Back onPress={() => setPage('main')} title={t('stop.timeCost')} />
+      <AppText variant="caption" color={colors.textMute}>{t('stop.startTime24')}</AppText>
+      <TextInput style={styles.input} value={timeDraft} onChangeText={setTimeDraft} placeholder={t('stop.startTimePh')}
         placeholderTextColor={colors.textMute} keyboardType="numbers-and-punctuation" />
-      <AppText variant="caption" color={colors.textMute}>HOW LONG (MINUTES)</AppText>
-      <TextInput style={styles.input} value={durDraft} onChangeText={setDurDraft} placeholder="e.g. 90" placeholderTextColor={colors.textMute} keyboardType="number-pad" />
-      <AppText variant="caption" color={colors.textMute}>YOUR COST ESTIMATE PER PERSON ({currency})</AppText>
+      <AppText variant="caption" color={colors.textMute}>{t('stop.howLong')}</AppText>
+      <TextInput style={styles.input} value={durDraft} onChangeText={setDurDraft} placeholder={t('stop.howLongPh')} placeholderTextColor={colors.textMute} keyboardType="number-pad" />
+      <AppText variant="caption" color={colors.textMute}>{t('stop.yourEstimate', { c: currency })}</AppText>
       <TextInput style={styles.input} value={costDraft} onChangeText={setCostDraft}
-        placeholder={stop.pricePerPerson != null ? `Listed: ${formatMoney(stop.pricePerPerson, currency)}` : 'Optional'} placeholderTextColor={colors.textMute} keyboardType="numeric" />
-      <AppText variant="caption" color={colors.textMute} style={styles.lead}>Your estimate is shown as yours and replaces the listed price in totals.</AppText>
-      <Button label="Save" onPress={saveDetails} loading={update.isPending} />
+        placeholder={stop.pricePerPerson != null ? t('stop.listedPh', { v: formatMoney(stop.pricePerPerson, currency) }) : t('stop.optional')} placeholderTextColor={colors.textMute} keyboardType="numeric" />
+      <AppText variant="caption" color={colors.textMute} style={styles.lead}>{t('stop.estimateNote')}</AppText>
+      <Button label={t('stop.save')} onPress={saveDetails} loading={update.isPending} />
     </>
   );
 
   const renderCustom = () => (
     <>
-      <Back onPress={() => setPage('planb')} title="Add your own backup" />
+      <Back onPress={() => setPage('planb')} title={t('stop.addOwnBackup')} />
       <CustomPlaceForm
         currency={currency}
-        submitLabel="Save as Plan B"
+        submitLabel={t('stop.saveAsPlanB')}
         busy={addAlt.isPending}
         onSubmit={(place) => addAlt.mutate(
           { itemId: stop.id, target: { type: 'custom', place }, rank: alternatives.length },
-          { onSuccess: () => setPage('planb'), onError: fail('save that place') },
+          { onSuccess: () => setPage('planb'), onError: fail('savePlace') },
         )}
       />
     </>
@@ -384,20 +393,20 @@ export function StopSheet({
   };
   const renderAsk = () => (
     <>
-      <Back onPress={() => setPage('main')} title="Ask Purday" />
+      <Back onPress={() => setPage('main')} title={t('stop.askPurday')} />
       <AppText variant="caption" color={colors.textMute} style={styles.lead}>
-        About {stop.title ?? 'this stop'}. The answer arrives in the chat, and only real places in Purday are suggested.
+        {t('stop.askLead', { s: stop.title ?? t('stop.thisStop') })}
       </AppText>
       <View style={styles.pills}>
         {ASK_OPTIONS.map((o) => (
-          <ActionPill key={o.id} label={o.label} onPress={() => askAbout(o.text)} />
+          <ActionPill key={o.id} label={t(`stop.ask_${o.id}`)} onPress={() => askAbout(o.text)} />
         ))}
       </View>
-      <AppText variant="caption" color={colors.textMute} style={styles.section}>OR ASK IN YOUR OWN WORDS</AppText>
+      <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('stop.orAsk')}</AppText>
       <TextInput style={styles.input} value={askDraft} onChangeText={setAskDraft}
-        placeholder="e.g. somewhere quieter nearby" placeholderTextColor={colors.textMute}
+        placeholder={t('stop.askPh')} placeholderTextColor={colors.textMute}
         onSubmitEditing={() => askAbout(askDraft)} returnKeyType="send" />
-      <Button label="Ask" onPress={() => askAbout(askDraft)} disabled={!askDraft.trim()} />
+      <Button label={t('stop.ask')} onPress={() => askAbout(askDraft)} disabled={!askDraft.trim()} />
     </>
   );
 
@@ -417,10 +426,11 @@ export function StopSheet({
 }
 
 function Back({ onPress, title }) {
+  const { t, isRTL } = useLocale();
   return (
     <View style={styles.backRow}>
-      <TouchableOpacity onPress={onPress} hitSlop={10} accessibilityRole="button" accessibilityLabel="Back">
-        <Icon name="chevronLeft" size={20} color={colors.textHi} />
+      <TouchableOpacity onPress={onPress} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('stop.back')}>
+        <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={20} color={colors.textHi} />
       </TouchableOpacity>
       <AppText variant="heading" style={{ flex: 1 }}>{title}</AppText>
     </View>

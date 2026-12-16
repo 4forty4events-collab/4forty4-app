@@ -52,7 +52,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
   const [added, setAdded] = useState({});
   const [note, setNote] = useState(null);
 
-  const names = useMemo(() => Object.fromEntries(participants.map((p) => [p.userId, p.name ?? 'Explorer'])), [participants]);
+  const names = useMemo(() => Object.fromEntries(participants.map((p) => [p.userId, p.name ?? t('misc.explorer')])), [participants]);
   const ranked = useMemo(() => rankShortlist(data?.candidates ?? [], data?.votes ?? [], userId), [data, userId]);
   const leader = ranked.length > 1 && ranked[0].score > 0 && ranked[0].score > ranked[1].score ? ranked[0].id : (ranked.length === 1 && ranked[0].score > 0 ? ranked[0].id : null);
   const people = participants.length;
@@ -60,7 +60,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
   if (!isMember) {
     return <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('travel.decideMembersOnly')}</AppText></View>;
   }
-  if (isLoading) return <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>;
+  if (isLoading) return <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} color={colors.accent} /></View>;
   if (isError) {
     return (
       <View style={styles.center}>

@@ -5,6 +5,7 @@ import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { ROLES, ROLE_LABEL, ROLE_HINT, orderPlan } from '../../lib/planit/scenario';
 import { CustomPlaceForm } from './CustomPlaceForm';
 
@@ -14,6 +15,7 @@ import { CustomPlaceForm } from './CustomPlaceForm';
 // commits it through apply_plan_changes so the insert and the renumber are one write.
 
 export function AddPlaceSheet({ visible, onClose, items, currency, busy, onPickCatalog, onSubmitCustom }) {
+  const { t, isRTL } = useLocale();
   const [role, setRole] = useState('primary');
   const [after, setAfter] = useState(null);      // item id, or null = end of plan
   const [page, setPage] = useState('main');
@@ -27,33 +29,33 @@ export function AddPlaceSheet({ visible, onClose, items, currency, busy, onPickC
       <ScrollView style={styles.scroll} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
         {page === 'custom' ? (
           <>
-            <Pressable style={styles.back} onPress={() => setPage('main')} accessibilityRole="button" accessibilityLabel="Back">
-              <Icon name="chevronLeft" size={20} color={colors.textHi} />
-              <AppText variant="heading">Your own place</AppText>
+            <Pressable style={styles.back} onPress={() => setPage('main')} accessibilityRole="button" accessibilityLabel={t('addp.back')}>
+              <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={20} color={colors.textHi} />
+              <AppText variant="heading">{t('addp.ownPlace')}</AppText>
             </Pressable>
             <CustomPlaceForm currency={currency} busy={busy} submitLabel="Add to plan"
               onSubmit={(place) => onSubmitCustom?.(place, { role, after })} />
           </>
         ) : (
           <>
-            <AppText variant="heading">Add a place</AppText>
+            <AppText variant="heading">{t('addp.title')}</AppText>
 
-            <AppText variant="caption" color={colors.textMute} style={styles.section}>HOW IMPORTANT</AppText>
+            <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('addp.howImportant')}</AppText>
             <View style={styles.row}>
-              {ROLES.map((r) => <Chip key={r} label={ROLE_LABEL[r]} selected={role === r} onPress={() => setRole(r)} />)}
+              {ROLES.map((r) => <Chip key={r} label={t(`stop.role_${r}`)} selected={role === r} onPress={() => setRole(r)} />)}
             </View>
-            <AppText variant="caption" color={colors.textLo}>{ROLE_HINT[role]}</AppText>
+            <AppText variant="caption" color={colors.textLo}>{t(`stop.hint_${role}`)}</AppText>
 
-            <AppText variant="caption" color={colors.textMute} style={styles.section}>WHERE IN THE DAY</AppText>
+            <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('addp.where')}</AppText>
             <View style={styles.row}>
-              <Chip label="At the end" selected={after == null} onPress={() => setAfter(null)} />
+              <Chip label={t('addp.atEnd')} selected={after == null} onPress={() => setAfter(null)} />
               {ordered.map((it) => (
-                <Chip key={it.id} label={`After ${it.title ?? 'stop'}`} selected={after === it.id} onPress={() => setAfter(it.id)} />
+                <Chip key={it.id} label={t('addp.afterX', { s: it.title ?? t('addp.stop') })} selected={after === it.id} onPress={() => setAfter(it.id)} />
               ))}
             </View>
 
-            <Button label="Choose from Purday" onPress={() => onPickCatalog?.({ role, after })} style={styles.btn} />
-            <Button label="Add a place Purday doesn’t have" variant="secondary" onPress={() => setPage('custom')} style={styles.btn} />
+            <Button label={t('addp.fromPurday')} onPress={() => onPickCatalog?.({ role, after })} style={styles.btn} />
+            <Button label={t('addp.notInPurday')} variant="secondary" onPress={() => setPage('custom')} style={styles.btn} />
           </>
         )}
       </ScrollView>

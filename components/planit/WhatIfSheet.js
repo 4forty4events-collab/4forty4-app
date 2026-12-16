@@ -5,6 +5,8 @@ import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
+import { conflictText } from '../../lib/planit/scenario';
 import {
   applyOps, comparePlans, shiftOps, budgetCapOps, orderPlan, isActiveStop,
 } from '../../lib/planit/scenario';
@@ -23,6 +25,7 @@ import { formatMoney, formatDelta } from '../../lib/money';
 const SHIFTS = [-30, -15, 15, 30, 60];
 
 export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByItem, budget, currency, canEdit }) {
+  const { t } = useLocale();
   const [changes, setChanges] = useState([]);   // [{ key, label, ops }]
   const [capDraft, setCapDraft] = useState('');
   const [picking, setPicking] = useState(null); // 'skip' | 'switch' | null
@@ -55,22 +58,22 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
   const firstOpen = open[0] ?? null;
 
   const addChange = (key, label, newOps) => {
-    if (!newOps.length) { Alert.alert('Nothing to change', 'No stop in the plan is affected by that.'); return; }
+    if (!newOps.length) { Alert.alert(t('whatif.nothing'), t('whatif.nothingBody')); return; }
     setChanges((cur) => [...cur.filter((c) => c.key !== key), { key, label, ops: newOps }]);
     setPicking(null);
   };
 
   const onShift = (mins) => {
     const o = shiftOps(preview.items, mins, { fromItemId: firstOpen?.id ?? null, dayDate: firstOpen ? firstOpen.dayDate ?? null : undefined });
-    addChange('shift', mins > 0 ? `Start ${mins} min later` : `Start ${-mins} min earlier`, o);
+    addChange('shift', mins > 0 ? t('whatif.later', { n: mins }) : t('whatif.earlier', { n: -mins }), o);
   };
 
   const onCap = () => {
     const cap = Number(capDraft.replace(/[^\d.]/g, ''));
-    if (!(cap > 0)) { Alert.alert('Budget', 'Enter an amount greater than zero.'); return; }
+    if (!(cap > 0)) { Alert.alert(t('whatif.budget'), t('whatif.budgetErr')); return; }
     const r = budgetCapOps(preview.items, cap);
-    if (!r.ops.length && r.fits) { Alert.alert('Already fits', `The priced stops already come to ${formatMoney(r.total, currency)} or less.`); return; }
-    addChange('cap', `Spend at most ${formatMoney(cap, currency)}${r.fits ? '' : ' (can’t fully fit)'}`, r.ops);
+    if (!r.ops.length && r.fits) { Alert.alert(t('whatif.fits'), t('whatif.fitsBody', { v: formatMoney(r.total, currency) })); return; }
+    addChange('cap', `${t('whatif.capLabel', { v: formatMoney(cap, currency) })}${r.fits ? '' : t('whatif.cantFit')}`, r.ops);
   };
 
   const onApply = () => {
@@ -78,7 +81,7 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
     apply.mutate({ baseVersion, ops }, {
       onSuccess: () => { setChanges([]); onClose?.(); },
       onError: (e) => {
-        Alert.alert(e?.code === 'STALE' ? 'The plan changed' : 'Could not apply', String(e?.message ?? e));
+        Alert.alert(e?.code === 'STALE' ? t('whatif.stale') : t('whatif.applyErr'), String(e?.message ?? e));
         if (e?.code === 'STALE') { setChanges([]); setBaseVersion(null); version.refetch(); }
       },
     });
@@ -89,38 +92,38 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
   return (
     <Sheet visible={visible} onClose={onClose}>
       <ScrollView style={styles.scroll} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
-        <AppText variant="heading">What if…?</AppText>
+        <AppText variant="heading">{t('whatif.title')}</AppText>
         <AppText variant="label" color={colors.textLo} style={styles.lead}>
-          Try changes here. Your plan stays exactly as it is until you apply them.
+          {t('whatif.lead')}
         </AppText>
 
         {!canEdit ? (
-          <AppText variant="body" color={colors.textMute}>Only the outing’s owner and editors can change the plan.</AppText>
+          <AppText variant="body" color={colors.textMute}>{t('whatif.editorsOnly')}</AppText>
         ) : (
           <>
-            <AppText variant="caption" color={colors.textMute}>SHIFT THE REST OF THE DAY</AppText>
+            <AppText variant="caption" color={colors.textMute}>{t('whatif.shift')}</AppText>
             <View style={styles.row}>
-              {SHIFTS.map((m) => <Chip key={m} label={m > 0 ? `+${m} min` : `${m} min`} onPress={() => onShift(m)} />)}
+              {SHIFTS.map((m) => <Chip key={m} label={m > 0 ? `+${t('whatif.mins', { n: m })}` : t('whatif.mins', { n: m })} onPress={() => onShift(m)} />)}
             </View>
 
-            <AppText variant="caption" color={colors.textMute}>SPEND AT MOST ({currency ?? ''})</AppText>
+            <AppText variant="caption" color={colors.textMute}>{t('whatif.spendAtMost', { c: currency ?? '' })}</AppText>
             <View style={styles.capRow}>
               <TextInput style={styles.input} value={capDraft} onChangeText={setCapDraft} keyboardType="numeric"
-                placeholder="e.g. 3000" placeholderTextColor={colors.textMute} accessibilityLabel="Budget cap" />
-              <Button label="Try" full={false} variant="secondary" onPress={onCap} />
+                placeholder={t('whatif.capPh')} placeholderTextColor={colors.textMute} accessibilityLabel={t('whatif.capA11y')} />
+              <Button label={t('whatif.try')} full={false} variant="secondary" onPress={onCap} />
             </View>
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>
-              Drops optional stops first, then flexible ones. Must-visit and completed stops are never dropped.
+              {t('whatif.capHint')}
             </AppText>
 
             <View style={styles.row}>
-              <Chip label="Skip a stop" selected={picking === 'skip'} onPress={() => setPicking(picking === 'skip' ? null : 'skip')} />
-              {switchable.length ? <Chip label="Use a backup" selected={picking === 'switch'} onPress={() => setPicking(picking === 'switch' ? null : 'switch')} /> : null}
+              <Chip label={t('whatif.skipAStop')} selected={picking === 'skip'} onPress={() => setPicking(picking === 'skip' ? null : 'skip')} />
+              {switchable.length ? <Chip label={t('whatif.useBackup')} selected={picking === 'switch'} onPress={() => setPicking(picking === 'switch' ? null : 'switch')} /> : null}
             </View>
 
             {picking === 'skip' ? open.filter((it) => it.role !== 'must_visit').map((it) => (
-              <Pressable key={it.id} style={styles.pick} onPress={() => addChange(`skip:${it.id}`, `Skip ${it.title}`, [{ op: 'skip', item: it.id }])}
-                accessibilityRole="button" accessibilityLabel={`Skip ${it.title}`}>
+              <Pressable key={it.id} style={styles.pick} onPress={() => addChange(`skip:${it.id}`, t('whatif.skipX', { s: it.title }), [{ op: 'skip', item: it.id }])}
+                accessibilityRole="button" accessibilityLabel={t('whatif.skipX', { s: it.title })}>
                 <AppText variant="bodySemi" numberOfLines={1} style={{ flex: 1 }}>{it.title}</AppText>
                 <Icon name="plus" size={16} color={colors.textLo} />
               </Pressable>
@@ -129,7 +132,7 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
             {picking === 'switch' ? switchable.map((it) => (alternativesByItem.get(it.id) ?? []).map((a) => (
               <Pressable key={a.id} style={styles.pick}
                 onPress={() => addChange(`switch:${it.id}`, `${it.title} → ${a.title}`, [{ op: 'switch', item: it.id, alt: a.id, keep: true }])}
-                accessibilityRole="button" accessibilityLabel={`Use ${a.title} instead of ${it.title}`}>
+                accessibilityRole="button" accessibilityLabel={t('whatif.useXInstead', { a: a.title, s: it.title })}>
                 <AppText variant="label" numberOfLines={1} style={{ flex: 1 }}>{it.title} → {a.title}</AppText>
                 <Icon name="plus" size={16} color={colors.textLo} />
               </Pressable>
@@ -137,38 +140,38 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
 
             {changes.length ? (
               <>
-                <AppText variant="caption" color={colors.textMute} style={styles.section}>THIS SCENARIO</AppText>
+                <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('whatif.scenario')}</AppText>
                 {changes.map((c) => (
                   <View key={c.key} style={styles.change}>
                     <AppText variant="label" style={{ flex: 1 }}>{c.label}</AppText>
                     <TouchableOpacity onPress={() => setChanges((cur) => cur.filter((x) => x.key !== c.key))} hitSlop={8}
-                      accessibilityRole="button" accessibilityLabel={`Remove change: ${c.label}`}>
+                      accessibilityRole="button" accessibilityLabel={t('whatif.removeChange', { c: c.label })}>
                       <Icon name="close" size={16} color={colors.textLo} />
                     </TouchableOpacity>
                   </View>
                 ))}
 
                 <View style={styles.impact}>
-                  <Impact label="COST" value={
-                    cmp.costDelta === 0 ? 'No change'
-                      : `${formatDelta(cmp.costDelta, currency)} · ${formatMoney(cmp.after.total, currency)} total${cmp.after.unpriced ? ` + ${cmp.after.unpriced} unpriced` : ''}`
+                  <Impact label={t('whatif.kCost')} value={
+                    cmp.costDelta === 0 ? t('whatif.noChange')
+                      : `${t('whatif.total', { d: formatDelta(cmp.costDelta, currency), v: formatMoney(cmp.after.total, currency) })}${cmp.after.unpriced ? t('whatif.plusUnpriced', { n: cmp.after.unpriced }) : ''}`
                   } tone={cmp.costDelta < 0 ? colors.success : undefined} />
                   {cmp.after.budget != null ? (
-                    <Impact label="BUDGET" value={cmp.after.overBudget ? `Over by ${formatMoney(-cmp.after.remaining, currency)}` : `${formatMoney(cmp.after.remaining, currency)} left`}
+                    <Impact label={t('whatif.kBudget')} value={cmp.after.overBudget ? t('whatif.overBy', { v: formatMoney(-cmp.after.remaining, currency) }) : t('whatif.left', { v: formatMoney(cmp.after.remaining, currency) })}
                       tone={cmp.after.overBudget ? colors.danger : colors.success} />
                   ) : null}
-                  <Impact label="STOPS" value={cmp.stopDelta === 0 ? `${cmp.after.stops}` : `${cmp.before.stops} → ${cmp.after.stops}`} />
-                  <Impact label="FINISH" value={cmp.finishBefore || cmp.finishAfter
-                    ? `${cmp.finishBefore ?? '—'} → ${cmp.finishAfter ?? '—'}` : 'Unknown — add times and durations to see this'} />
-                  {cmp.newConflicts.map((c) => <Impact key={`n${c.itemId}`} label="CLASH" value={c.text} tone={colors.danger} />)}
-                  {cmp.resolvedConflicts.map((c) => <Impact key={`r${c.itemId}`} label="FIXED" value={c.text} tone={colors.success} />)}
-                  {cmp.droppedMustVisit.length ? <Impact label="MUST-VISIT" value={`Drops ${cmp.droppedMustVisit.map((x) => x.title).join(', ')}`} tone={colors.danger} /> : null}
-                  {preview.errors.length ? <Impact label="CAN’T" value={preview.errors.join('; ')} tone={colors.danger} /> : null}
+                  <Impact label={t('whatif.kStops')} value={cmp.stopDelta === 0 ? `${cmp.after.stops}` : `${cmp.before.stops} → ${cmp.after.stops}`} />
+                  <Impact label={t('whatif.kFinish')} value={cmp.finishBefore || cmp.finishAfter
+                    ? `${cmp.finishBefore ?? '—'} → ${cmp.finishAfter ?? '—'}` : t('whatif.finishUnknown')} />
+                  {cmp.newConflicts.map((c) => <Impact key={`n${c.itemId}`} label={t('whatif.kClash')} value={conflictText(c, t)} tone={colors.danger} />)}
+                  {cmp.resolvedConflicts.map((c) => <Impact key={`r${c.itemId}`} label={t('whatif.kFixed')} value={conflictText(c, t)} tone={colors.success} />)}
+                  {cmp.droppedMustVisit.length ? <Impact label={t('whatif.kMust')} value={t('whatif.drops', { s: cmp.droppedMustVisit.map((x) => x.title).join(', ') })} tone={colors.danger} /> : null}
+                  {preview.errors.length ? <Impact label={t('whatif.kCant')} value={preview.errors.join('; ')} tone={colors.danger} /> : null}
                 </View>
 
-                <Button label={apply.isPending ? 'Applying…' : 'Apply to my plan'} onPress={onApply}
+                <Button label={apply.isPending ? t('whatif.applying') : t('whatif.apply')} onPress={onApply}
                   loading={apply.isPending} disabled={baseVersion == null || preview.errors.length > 0} />
-                <Button label="Discard" variant="ghost" textColor={colors.textLo} onPress={() => setChanges([])} style={{ marginTop: space.sm }} />
+                <Button label={t('whatif.discard')} variant="ghost" textColor={colors.textLo} onPress={() => setChanges([])} style={{ marginTop: space.sm }} />
               </>
             ) : null}
           </>

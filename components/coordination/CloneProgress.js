@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { View, Modal, Animated, Easing, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 
 // Cloning a blueprint, shown as the sequence of things that ACTUALLY happen.
@@ -28,6 +29,7 @@ const STEPS = [
 const STEP_MS = 420;
 
 export function CloneProgress({ visible, title, done }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const [step, setStep] = useState(0);
   const fade = useRef(new Animated.Value(0)).current;
@@ -60,10 +62,10 @@ export function CloneProgress({ visible, title, done }) {
     <Modal visible transparent animationType="fade">
       <View style={styles.backdrop}>
         <View style={styles.sheet}>
-          <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>BUILDING YOUR OUTING</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>{t('clone.building')}</AppText>
           {title ? <AppText variant="title" color={colors.textHi} numberOfLines={2} style={styles.title}>{title}</AppText> : null}
 
-          <View style={styles.steps} accessible accessibilityLabel={`Cloning: ${STEPS[step].label}`}>
+          <View style={styles.steps} accessible accessibilityLabel={t('clone.a11y', { s: t(`clone.s${step}`) })}>
             {STEPS.map((s, i) => {
               const complete = i < step || (done && i <= step);
               const active = i === step && !complete;
@@ -81,7 +83,7 @@ export function CloneProgress({ visible, title, done }) {
                     color={complete ? colors.textHi : active ? colors.textHi : colors.textMute}
                     style={styles.stepLabel}
                   >
-                    {s.label}
+                    {t(`clone.s${i}`)}
                   </AppText>
                 </View>
               );
