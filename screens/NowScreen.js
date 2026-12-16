@@ -147,7 +147,7 @@ export default function NowScreen({ navigation, route }) {
 
   let routeBody;
   if (pool.isLoading) {
-    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} /><AppText variant="label" color={colors.textLo}>{t('now.loading')}</AppText></View>;
+    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} accessibilityLabel={t('now.loading')} /><AppText variant="label" color={colors.textLo}>{t('now.loading')}</AppText></View>;
   } else if (pool.isError) {
     routeBody = <View style={styles.state}><AppText variant="body" color={colors.textLo}>{t('now.error')}</AppText><Button label={t('now.retry')} variant="secondary" full={false} onPress={() => pool.refetch()} /></View>;
   } else if (!newStops.length) {

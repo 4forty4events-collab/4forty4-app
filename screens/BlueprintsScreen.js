@@ -20,7 +20,7 @@ function StarRow({ value, onRate }) {
   return (
     <View style={styles.stars}>
       {[1, 2, 3, 4, 5].map((n) => (
-        <Pressable key={n} onPress={() => onRate(n)} hitSlop={4} accessibilityRole="button" accessibilityLabel={t('bp.rate', { n })} aria-pressed={n <= value}>
+        <Pressable key={n} onPress={() => onRate(n)} style={styles.star} accessibilityRole="button" accessibilityLabel={t('bp.rate', { n })} aria-pressed={n <= value}>
           <Icon name="star" size={18} color={n <= value ? colors.star : 'rgba(255,255,255,0.45)'} fill={n <= value} />
         </Pressable>
       ))}
@@ -167,6 +167,7 @@ const styles = StyleSheet.create({
   title: { fontSize: 20 },
   meta: {},
   actions: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 },
-  stars: { flexDirection: 'row', gap: 4 },
+  stars: { flexDirection: 'row', gap: 2 },
+  star: { minWidth: 28, minHeight: 28, alignItems: 'center', justifyContent: 'center' }, // 24px+ target
   cloneBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 9, paddingHorizontal: 16, minWidth: 92, justifyContent: 'center' },
 });
