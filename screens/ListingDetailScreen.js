@@ -23,6 +23,7 @@ import { AddToTripSheet } from '../components/coordination/AddToTripSheet';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { deleteListing, setVenueCurated, VenueHasEventsError } from '../lib/curation';
 import { recordInteraction } from '../lib/discovery/interactions';
+import { recordDeviceView } from '../lib/taste/deviceSignals';
 import { ReviewsSection } from '../components/community/ReviewsSection';
 import { QAPanel } from '../components/community/QAPanel';
 import { NearThisShelf } from '../components/discovery/NearThisShelf';
@@ -288,6 +289,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   // fuel for Recently Viewed and future personalization. Fire-and-forget.
   useEffect(() => {
     if (session && item) recordInteraction(session.user.id, item, 'view');
+    else if (!session && item) recordDeviceView(item); // guests: this device only (lib/taste)
   }, [session, item?.id]);
 
   // Reflect the real saved state once we have both a session and a resolved item.

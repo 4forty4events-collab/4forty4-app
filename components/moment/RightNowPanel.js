@@ -10,6 +10,8 @@ import { useMarketClock, useHoursVenues } from '../../lib/moment/hooks';
 import { pickRightNow, clockAt } from '../../lib/moment/moment';
 import { useLocation } from '../../providers/LocationProvider';
 import { useLocale } from '../../providers/LocaleProvider';
+import { useTaste } from '../../lib/taste/useTaste';
+import { ForYouTag } from '../taste/TasteNote';
 import { catText } from './RouteTimeline';
 
 export function RightNowPanel({ market, onPressItem, onPlan }) {
@@ -18,7 +20,8 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
   const now = useMarketClock(market);
   const { coords } = useLocation();
   const pool = useHoursVenues(market);
-  const res = useMemo(() => (pool.data ? pickRightNow(pool.data, { now, origin: coords, limit: 10 }) : null), [pool.data, now, coords]);
+  const { taste } = useTaste();
+  const res = useMemo(() => (pool.data ? pickRightNow(pool.data, { now, origin: coords, limit: 10, taste }) : null), [pool.data, now, coords, taste]);
 
   if (!res || res.picks.length < 2) return null;
   const cardW = isDesktop ? Math.min(260, (contentW - gutter * 2 - space.md * 3) / 4) : 200;
@@ -43,10 +46,11 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
           const frac = p.closesInMins == null ? 1 : Math.max(0.08, Math.min(1, p.closesInMins / 360));
           return (
             <Pressable key={p.item.id} onPress={() => onPressItem(p.item)} accessibilityRole="button"
-              accessibilityLabel={`${p.item.title}, ${catText(p.item.category, t)}, ${until}${p.walk ? `, ${t('now.walk', { n: p.walk })}` : ''}`}
+              accessibilityLabel={`${p.item.title}, ${catText(p.item.category, t)}, ${until}${p.walk ? `, ${t('now.walk', { n: p.walk })}` : ''}${p.forYou ? `, ${t('taste.tagA11y')}` : ''}`}
               style={({ pressed }) => [styles.card, { width: cardW }, pressed && { opacity: 0.85 }]}>
               <CoverImage uri={p.item.imageUrl} style={styles.img} fallbackColor={tint} />
               <View style={styles.body}>
+                {p.forYou ? <ForYouTag /> : null}
                 <AppText variant="bodySemi" numberOfLines={1}>{p.item.title}</AppText>
                 <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <View style={styles.window} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">

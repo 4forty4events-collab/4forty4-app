@@ -191,7 +191,7 @@ export default function SettingsScreen({ navigation }) {
               </View>
             </View>
             <View style={styles.divider} />
-            <SettingRow label={t('settings.personalizedRecs')} description={t('settings.personalizedRecsDesc')} value={s.personalizedRecs} onValueChange={set('personalizedRecs')} />
+            <SettingRow label={t('settings.personalizedRecs')} description={t('settings.personalizedRecsDesc2')} value={s.personalizedRecs} onValueChange={set('personalizedRecs')} />
           </View>
 
           {/* Notifications */}

@@ -27,6 +27,8 @@ import { MARKET_CENTRES } from '../lib/radar/useRadarScan';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { createGroupTrip, addTripItems } from '../lib/coordination/coordinationRepository';
 import { useQueryClient } from '@tanstack/react-query';
+import { useTaste } from '../lib/taste/useTaste';
+import { TasteNote, ForYouTag } from '../components/taste/TasteNote';
 
 const BUDGETS = [60, 120, 180, 240];
 const MOODS = [
@@ -54,6 +56,7 @@ export default function NowScreen({ navigation, route }) {
   const qc = useQueryClient();
   const now = useMarketClock(market);
   const pool = useHoursVenues(market);
+  const { taste } = useTaste();
   const city = CITY_L10N[market]?.[language] ?? CITY[market] ?? '';
 
   const [budget, setBudget] = useState(Number(params.budget) || 120);
@@ -77,12 +80,12 @@ export default function NowScreen({ navigation, route }) {
   const moodCats = MOODS.find((m) => m.key === mood)?.cats ?? null;
   const chain = useMemo(() => (pool.data ? buildChain({
     anchor, origin: anchor ? null : origin, candidates: anchorRow && !anchor ? pool.data.filter((v) => v.id !== anchorRow.id) : pool.data, now,
-    budget: anchor ? budget + 75 : budget, maxStops: 5, maxLegM: 1000, lead: moodCats,
-  }) : null), [pool.data, anchor, anchorRow, origin.lat, origin.lng, now, budget, mood]); // eslint-disable-line react-hooks/exhaustive-deps
+    budget: anchor ? budget + 75 : budget, maxStops: 5, maxLegM: 1000, lead: moodCats, taste,
+  }) : null), [pool.data, anchor, anchorRow, origin.lat, origin.lng, now, budget, mood, taste]); // eslint-disable-line react-hooks/exhaustive-deps
   const stops = chain?.stops ?? [];
   const newStops = stops.filter((s) => !s.isAnchor);
 
-  const picks = useMemo(() => (pool.data ? pickRightNow(pool.data, { now, origin: coords ?? fromParam, limit: 12 }).picks : []), [pool.data, now, coords, fromParam?.lat, fromParam?.lng]); // eslint-disable-line react-hooks/exhaustive-deps
+  const picks = useMemo(() => (pool.data ? pickRightNow(pool.data, { now, origin: coords ?? fromParam, limit: 12, taste }).picks : []), [pool.data, now, coords, fromParam?.lat, fromParam?.lng, taste]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const mo = momentOf(now);
   const routePts = stops.map((s) => ({ lat: s.item.latitude, lng: s.item.longitude }));
@@ -133,6 +136,7 @@ export default function NowScreen({ navigation, route }) {
         <Chip label={t('now.any')} selected={!mood} onPress={() => setMood(null)} />
         {MOODS.map((m) => <Chip key={m.key} label={t(`now.m_${m.key}`)} selected={mood === m.key} onPress={() => setMood(m.key)} />)}
       </View>
+      <TasteNote style={styles.tasteNote} />
       {originKind === 'centre' && !anchor ? (
         <View style={styles.locBox}>
           <Icon name="pin" size={16} color={colors.accent2} />
@@ -186,11 +190,12 @@ export default function NowScreen({ navigation, route }) {
       <View style={styles.grid}>
         {picks.map((p) => (
           <Pressable key={p.item.id} onPress={() => open(p.item)} accessibilityRole="button"
-            accessibilityLabel={`${p.item.title}, ${catText(p.item.category, t)}, ${p.closesAt ? t('now.openUntil', { time: p.closesAt }) : t('now.openAllDay')}`}
+            accessibilityLabel={`${p.item.title}, ${catText(p.item.category, t)}, ${p.closesAt ? t('now.openUntil', { time: p.closesAt }) : t('now.openAllDay')}${p.forYou ? `, ${t('taste.tagA11y')}` : ''}`}
             style={({ pressed }) => [styles.tile, { width: `${100 / cols}%` }, pressed && { opacity: 0.85 }]}>
             <View style={styles.tileInner}>
               <CoverImage uri={p.item.imageUrl} style={styles.tileImg} fallbackColor={CATEGORY_COLORS[p.item.category] ?? CATEGORY_COLORS.other} />
               <View style={styles.tileText}>
+                {p.forYou ? <ForYouTag /> : null}
                 <AppText variant="bodySemi" numberOfLines={1}>{p.item.title}</AppText>
                 <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <AppText variant="label" color={colors.success} numberOfLines={1}>{p.closesAt ? t('now.openUntil', { time: p.closesAt }) : t('now.openAllDay')}</AppText>
@@ -239,6 +244,7 @@ const styles = StyleSheet.create({
   controls: { marginTop: space.lg },
   ctlLabel: { marginTop: space.md, marginBottom: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  tasteNote: { marginTop: space.md },
   locBox: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.md, marginTop: space.lg, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   locBtn: { paddingVertical: 8 },
   section: { marginTop: space.xl },

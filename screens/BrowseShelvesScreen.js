@@ -10,7 +10,7 @@ import { DiscoveryList } from '../components/discovery/DiscoveryList';
 import { LazyShelf } from '../components/discovery/LazyShelf';
 import { Shelf } from '../components/discovery/Shelf';
 import { FeaturedHero } from '../components/discovery/FeaturedHero';
-import { AiPicksShelf } from '../components/discovery/AiPicksShelf';
+import { TasteShelf } from '../components/taste/TasteShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
 import { InlineDrop } from '../components/discovery/InlineDrop';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
@@ -372,9 +372,8 @@ export default function BrowseShelvesScreen({ navigation }) {
         <LazyShelf><Shelf title={t('discover.premium')} subtitle={t('discover.premiumSub')} query={topRatedQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf estHeight={220}><MerchPromoCard market={market} onPress={() => navigation.navigate('Merch')} /></LazyShelf>
 
-        {session && (
-          <LazyShelf><AiPicksShelf userId={session.user.id} market={market} coords={coords} onPressItem={onPressItem} /></LazyShelf>
-        )}
+        {/* For you: guests and members, from what they really save, plan and open (lib/taste). */}
+        <LazyShelf><TasteShelf market={market} coords={coords} onPressItem={onPressItem} /></LazyShelf>
         {coords && (
           <LazyShelf>
             <Shelf title={t('discover.aroundYou')} subtitle={t('discover.shortWalk')} query={nearbyQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Nearby')} />
