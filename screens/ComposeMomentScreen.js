@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
-import { View, TextInput, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, TextInput, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, Switch, StyleSheet } from 'react-native';
+import { useQuery } from '@tanstack/react-query';
+import { supabase } from '../lib/supabase';
+import { setTripPublic } from '../lib/coordination/coordinationRepository';
+import { useLocale } from '../providers/LocaleProvider';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -42,6 +46,15 @@ export default function ComposeMomentScreen({ navigation, route }) {
   // the end-of-outing summary is that missing entry point.
   const tripId = route?.params?.tripId ?? null;
   const tripTitle = route?.params?.tripTitle ?? null;
+  const { t } = useLocale();
+  // Owners of a private outing may also share its route: the post then shows the day and
+  // anyone can copy it (it becomes a public blueprint). Off by default, never implied.
+  const tripMeta = useQuery({
+    queryKey: ['tripMeta', tripId],
+    enabled: !!tripId,
+    queryFn: async () => (await supabase.from('collaborative_trips').select('id, created_by, is_public').eq('id', tripId).maybeSingle()).data ?? null,
+  });
+  const [shareRoute, setShareRoute] = useState(false);
   // Opened from a live stop's Capture: the moment attaches to that stop automatically.
   const tripItemId = route?.params?.tripItemId ?? null;
   const [photoUrls, setPhotoUrls] = useState([]);
@@ -104,7 +117,11 @@ export default function ComposeMomentScreen({ navigation, route }) {
     create.mutate(
       { body, photoUrls, place, market, experienceType: type, coords: where, tripId, tripItemId },
       {
-        onSuccess: (res) => {
+        onSuccess: async (res) => {
+          if (shareRoute && tripId) {
+            try { await setTripPublic(tripId, true); }
+            catch { Alert.alert(t('day.routeFailTitle'), t('day.routeFail')); }
+          }
           // Say plainly when the claim was downgraded — never silently.
           if (type === 'live' && res?.verification !== 'verified') {
             Alert.alert(
@@ -200,9 +217,22 @@ export default function ComposeMomentScreen({ navigation, route }) {
             <View style={styles.tripRow}>
               <Icon name="spark" size={14} color={colors.accent} />
               <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.tripText}>
-                From your outing · {tripTitle}
+                {t('day.fromOuting', { title: tripTitle })}
               </AppText>
             </View>
+          ) : null}
+          {tripId && tripMeta.data && userId && tripMeta.data.created_by === userId ? (
+            tripMeta.data.is_public ? (
+              <AppText variant="caption" color={colors.textMute} style={styles.routeNote}>{t('day.routePublic')}</AppText>
+            ) : (
+              <View style={styles.routeRow}>
+                <View style={{ flex: 1 }}>
+                  <AppText variant="bodySemi">{t('day.shareRoute')}</AppText>
+                  <AppText variant="caption" color={colors.textLo}>{t('day.shareRouteDesc')}</AppText>
+                </View>
+                <Switch accessibilityLabel={t('day.shareRoute')} value={shareRoute} onValueChange={setShareRoute} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
+              </View>
+            )
           ) : null}
 
           {/* The place. Required for the present-tense types, optional otherwise. */}
@@ -274,6 +304,8 @@ const styles = StyleSheet.create({
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, minHeight: 120, textAlignVertical: 'top', marginTop: space.lg },
   placeRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingVertical: 12, paddingHorizontal: 12 },
   tripRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: space.sm },
+  routeRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm },
+  routeNote: { paddingBottom: space.sm },
   tripText: { flex: 1 },
   placeText: { flex: 1 },
   verifyBox: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, marginTop: space.md, borderWidth: 1, borderRadius: radius.md, padding: 12 },

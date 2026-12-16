@@ -25,6 +25,7 @@ import { ReportModal } from '../components/safety/ReportModal';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { TagPeopleSheet } from '../components/social/TagPeopleSheet';
 import { useTagsForPosts } from '../lib/social/tagHooks';
+import { useDaysForPosts } from '../lib/social/dayHooks';
 import { ExperienceCard } from '../components/discovery/ExperienceCard';
 import { StoriesBar } from '../components/feed/StoriesBar';
 import { FeedHeroCard } from '../components/feed/FeedHeroCard';
@@ -113,6 +114,10 @@ export default function BrowseScreen({ navigation, route }) {
     [posts],
   );
   const { data: tagsByPost } = useTagsForPosts(taggablePostIds, !!userId);
+  // Posts made from an outing carry the day — public outings only (dayHooks).
+  const dayTripIds = useMemo(() => posts.filter((p) => p.source === 'post' && p.tripId).map((p) => p.tripId), [posts]);
+  const { data: daysByTrip } = useDaysForPosts(dayTripIds);
+  const onTryDay = useCallback((tripId) => navigation.navigate('BlueprintPreview', { tripId }), [navigation]);
   // Times how long posts sit in the viewport -> content_views (dwell), feeding the ranker.
   const dwellPairs = useDwellTracker({ userId, market });
   const del = useDeletePost();
@@ -354,6 +359,8 @@ export default function BrowseScreen({ navigation, route }) {
           onShare={onShare}
           onAsk={item.ownerId && item.ownerId !== userId ? onAskAboutPost : undefined}
           viewerCoords={coords}
+          day={item.source === 'post' && item.tripId ? daysByTrip?.get(item.tripId) : undefined}
+          onTryDay={onTryDay}
         />
       );
     }

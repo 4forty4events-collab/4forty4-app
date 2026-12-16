@@ -206,6 +206,7 @@ const linking = {
       DailyPulse: 'tonight',
       Now: 'now',
       Offline: 'offline',
+      ComposeMoment: 'share',
       Notifications: 'notifications',
       Conversations: 'messages',
       Calendar: 'calendar',

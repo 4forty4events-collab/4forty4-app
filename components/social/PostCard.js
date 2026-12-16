@@ -5,6 +5,7 @@ import { CATEGORY_COLORS, categoryLabel, categoryInk } from '../../lib/categorie
 import { experienceBadge, placeLabel, resolveExperience } from '../../lib/social/experiences';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
 import { Icon } from '../ui/Icon';
+import { DayRibbon } from './DayRibbon';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 
 // Compact "time ago" — chronological context, not precise timestamps.
@@ -115,7 +116,7 @@ function LikeButton({ liked, count, onPress }) {
 // A card in the Explorer feed. It answers, in this order: what kind of experience, where,
 // how far, when — before it ever gets to the caption. That ordering is the difference
 // between "someone posted a photo" and "something is happening near me".
-function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onManagePerson, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk, onTagPeople, taggedPeople }) {
+function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onManagePerson, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk, onTagPeople, taggedPeople, day, onTryDay }) {
   const { author, place, body, photoUrls = [], rating, helpfulCount = 0 } = post;
   const uri = photoUrls[0];
   const likeCount = helpfulCount + (liked ? 1 : 0);
@@ -180,7 +181,16 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         </Pressable>
       </View>
 
-      <Pressable style={styles.imageWrap} onPress={() => onOpenPlace(place)} accessibilityRole="button">
+      <Pressable
+        style={styles.imageWrap}
+        // A button only when there is a place to open; a photo-less, place-less post's
+        // image area is decoration (it used to be an unnamed button that did nothing).
+        onPress={place ? () => onOpenPlace(place) : undefined}
+        disabled={!place}
+        accessible={!!place}
+        accessibilityRole={place ? 'button' : undefined}
+        accessibilityLabel={place ? (place.title ?? place.name ?? undefined) : undefined}
+      >
         {uri
           ? <ExpoImage source={{ uri }} style={styles.image} contentFit="cover" transition={220} cachePolicy="memory-disk" recyclingKey={post.id} />
           : <View style={[styles.image, { backgroundColor: accent }]} />}
@@ -218,6 +228,9 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           with {taggedPeople.map((t) => t.name ?? 'an explorer').join(', ')}
         </AppText>
       ) : null}
+
+      {/* The day this came out of — only for outings their owner made public. */}
+      {day ? <DayRibbon day={day} onTry={onTryDay} /> : null}
 
       <View style={styles.actions}>
         <LikeButton liked={liked} count={likeCount} onPress={() => onToggleLike(post, !liked)} />
@@ -282,6 +295,8 @@ export const PostCard = React.memo(PostCardImpl, (a, b) => (
   // participate in the comparison — otherwise an accepted tag would not show until the
   // row happened to remount for an unrelated reason.
   && a.taggedPeople === b.taggedPeople
+  && a.day === b.day
+  && a.onTryDay === b.onTryDay
 ));
 
 const styles = StyleSheet.create({
