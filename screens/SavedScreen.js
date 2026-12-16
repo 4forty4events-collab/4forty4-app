@@ -27,6 +27,7 @@ const TABS = [
 ];
 
 function SavedTile({ item, onOpen, onMenu, width }) {
+  const { t } = useLocale();
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
     <Pressable style={[styles.tile, width ? { width, flex: 0 } : null]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
@@ -40,7 +41,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
       <Scrim style={{ top: '40%' }} />
       <View style={styles.tilePillRow}>
         <View style={styles.kindPill}>
-          <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? 'EVENT' : 'PLACE'}</AppText>
+          <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
         </View>
         {onMenu ? (
           <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={`Actions for ${item.title}`}>

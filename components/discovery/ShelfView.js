@@ -3,6 +3,7 @@ import { View, TouchableOpacity, StyleSheet } from 'react-native';
 import { ShelfRow } from './ShelfRow';
 import { sortImagesFirst } from '../../lib/feed';
 import { AppText, colors, space, useLayout } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // Dumb, presentational horizontal shelf: a title/See-all header over a static card row
 // (ShelfRow — Netflix-style swipe, no auto-motion). Renders NOTHING when empty (and not
@@ -10,6 +11,7 @@ import { AppText, colors, space, useLayout } from '../../lib/theme';
 // with a real cover lead; imageless placeholders are relegated to the far end.
 export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSeeAll, variant }) {
   const { gutter } = useLayout();
+  const { t } = useLocale();
   // Images-first so a placeholder card is never among the first things seen; the static row
   // then shows them left to right (placeholders only reachable by scrolling to the far end).
   const data = useMemo(() => sortImagesFirst(items ?? []), [items]);
@@ -25,7 +27,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
         </View>
         {onSeeAll && data.length ? (
           <TouchableOpacity onPress={onSeeAll} hitSlop={8}>
-            <AppText variant="label" color={colors.accent2} style={styles.seeAll}>See all</AppText>
+            <AppText variant="label" color={colors.accent2} style={styles.seeAll}>{t('discover.seeAll')}</AppText>
           </TouchableOpacity>
         ) : null}
       </View>

@@ -108,16 +108,23 @@ function marketLocalDate(iso, market) {
   return new Date(new Date(iso).getTime() + offset * 3600 * 1000);
 }
 
-function formatDateTime(iso, market) {
+const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
+
+function formatDateTime(iso, market, language = 'en') {
   const d = marketLocalDate(iso, market);
   const hh = String(d.getUTCHours()).padStart(2, '0');
   const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} · ${hh}:${mm}`;
+  return `${formatDateShort(iso, market, language)} · ${hh}:${mm}`;
 }
 
-function formatDateShort(iso, market) {
+// Weekday + day + month in the reader's language (the date itself is the market's).
+function formatDateShort(iso, market, language = 'en') {
   const d = marketLocalDate(iso, market);
-  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`;
+  try {
+    return new Intl.DateTimeFormat(INTL_LOCALE[language] ?? 'en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(d);
+  } catch {
+    return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`;
+  }
 }
 
 // Same precedence as the feed — never reintroduce a price of 0.
@@ -139,6 +146,7 @@ function priceLine(item) {
 const DEFAULT_RATIO = 4 / 3; // sane placeholder until getSize resolves (avoids a 0-height jump)
 
 function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleSave }) {
+  const { t } = useLocale();
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   const isEvent = item.kind === 'event';
   const { height } = useWindowDimensions();
@@ -171,7 +179,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
     <View style={styles.headerArea}>
       {gallery.length === 0 ? (
         <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
-          <AppText variant="title" color="#FFFFFF">{item.category ?? 'other'}</AppText>
+          <AppText variant="title" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
         </View>
       ) : (
         <HeroGallery
@@ -179,7 +187,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           ratio={ratio}
           maxHeight={heroMaxHeight}
           color={color}
-          label={item.category ?? 'other'}
+          label={t(`now.c_${item.category ?? 'other'}`)}
           title={item.title}
         />
       )}
@@ -191,14 +199,14 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
       {/* Overlay sits inside the screen's top safe area (handled at root), so it
           renders below the status bar, not under it. */}
       <View style={styles.overlayRow} pointerEvents="box-none">
-        <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8} accessibilityRole="button" accessibilityLabel="Back">
+        <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('place.back')}>
           <Icon name="chevronLeft" size={22} color={colors.textHi} />
         </Pressable>
 
         <View style={styles.overlayRight}>
           {/* Save: shown to everyone — a guest tap routes through sign-in. Edit
               sits alongside it for admins. */}
-          <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8} accessibilityRole="button" accessibilityLabel={saved ? 'Saved. Remove from saved' : 'Save'} aria-pressed={!!saved}>
+          <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8} accessibilityRole="button" accessibilityLabel={saved ? t('place.savedRemove') : t('place.save')} aria-pressed={!!saved}>
             <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.accent : colors.textHi} />
           </Pressable>
           {canEdit && (
@@ -212,7 +220,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
             </Pressable>
           )}
           <View style={styles.glassChip}>
-            <AppText variant="caption" color={colors.textHi}>{isEvent ? 'EVENT' : 'PLACE'}</AppText>
+            <AppText variant="caption" color={colors.textHi}>{isEvent ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
           </View>
         </View>
       </View>
@@ -222,7 +230,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
 
 export default function ListingDetailScreen({ route, navigation }) {
   const { session, profile } = useSession();
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const { isDesktop, gutter } = useLayout();
   const { data: myOrgs } = useMyOrganizers(session?.user?.id ?? null);
   const myOrganizer = myOrgs?.[0] ?? null;
@@ -321,15 +329,15 @@ export default function ListingDetailScreen({ route, navigation }) {
   if (loading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
+        <ActivityIndicator accessibilityLabel={t('place.loading')} size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }
   if (error || !item) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error ?? 'Listing not found.'}</AppText>
-        <Button label="Go back" variant="secondary" full={false} onPress={() => navigation.goBack()} />
+        <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error ?? t('place.notFound')}</AppText>
+        <Button label={t('place.goBack')} variant="secondary" full={false} onPress={() => navigation.goBack()} />
       </SafeAreaView>
     );
   }
@@ -435,24 +443,21 @@ export default function ListingDetailScreen({ route, navigation }) {
     navigation.navigate('AddToPlan', { item });
   };
 
-  // Show Directions only when there's something to search — an empty maps
-  // query is worse than no button.
-  const hasLocation = !!(item.venueName || item.address || item.city);
 
   const onShare = async () => {
-    const when = isEvent && item.startTime ? ` on ${formatDateShort(item.startTime, item.market)}` : '';
+    const when = isEvent && item.startTime ? t('place.onDate', { date: formatDateShort(item.startTime, item.market, language) }) : '';
     const where = item.venueName
-      ? ` at ${item.venueName}`
+      ? t('place.atVenue', { venue: item.venueName })
       : item.city
-        ? ` in ${item.city}`
+        ? t('place.inCity', { city: item.city })
         : '';
     const r = await shareContent({
       title: item.title,
-      text: `${item.title}${where}${when}, on Purday`,
+      text: t('place.shareText', { title: item.title, where, when }),
       url: placeLink(item.kind, item.id),
     });
     if (r === 'copied' || r === 'failed') {
-      setShareNote(r === 'copied' ? 'Link copied' : 'Could not share');
+      setShareNote(r === 'copied' ? t('place.linkCopied') : t('place.couldNotShare'));
       setTimeout(() => setShareNote(null), 2200);
     }
   };
@@ -468,28 +473,7 @@ export default function ListingDetailScreen({ route, navigation }) {
     });
   };
 
-  const onDirections = () => {
-    // Pin-precise when we have real coordinates (Google venues); fall back to a
-    // text search for hand-entered listings that only have a name/address.
-    const hasCoords = item.latitude != null && item.longitude != null;
-    const coords = `${item.latitude},${item.longitude}`;
-    const query = encodeURIComponent(
-      item.venueName
-        ? `${item.venueName}, ${item.city ?? ''}`
-        : item.address
-          ? item.address
-          : `${item.title}, ${item.city ?? ''}`,
-    );
-    const webUrl = hasCoords
-      ? `https://www.google.com/maps/search/?api=1&query=${coords}`
-      : `https://www.google.com/maps/search/?api=1&query=${query}`;
-    const url = Platform.select({
-      ios: hasCoords ? `maps://?ll=${coords}&q=${encodeURIComponent(item.title)}` : `maps://?q=${query}`,
-      android: hasCoords ? `geo:${coords}?q=${coords}(${encodeURIComponent(item.title)})` : `geo:0,0?q=${query}`,
-      default: webUrl,
-    });
-    Linking.openURL(url).catch(() => Linking.openURL(webUrl));
-  };
+
 
   // Enrich: collect-by-URL place detail -> menu + categorized gallery onto this
   // venue. Admin-only, scraped venues only; needs the Maps URL or place_id.
@@ -581,7 +565,7 @@ export default function ListingDetailScreen({ route, navigation }) {
     <>
           {hasContact && (
             <View style={styles.contactSection}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>CONTACT</AppText>
+              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>{t('place.contact')}</AppText>
               <View style={styles.contactRow}>
                 {item.contactWhatsapp && (
                   <TouchableOpacity style={[styles.contactButton, styles.whatsappButton]} onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)}>
@@ -590,7 +574,7 @@ export default function ListingDetailScreen({ route, navigation }) {
                 )}
                 {item.contactPhone && (
                   <TouchableOpacity style={[styles.contactButton, styles.callButton]} onPress={() => openLink(`tel:${item.contactPhone}`)}>
-                    <AppText variant="label" color="#fff">Call</AppText>
+                    <AppText variant="label" color="#fff">{t('place.call')}</AppText>
                   </TouchableOpacity>
                 )}
                 {item.contactInstagram && (
@@ -604,9 +588,8 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {/* Add to trip is the one accent moment; the rest stay quiet. */}
           <Button label={t('coordination.addToTrip')} icon="＋" variant="primary" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
-          <Button label="Add to plan" variant="secondary" onPress={onAddToPlan} style={styles.blockBtn} />
           <Button
-            label="Share a moment"
+            label={t('place.shareMoment')}
             icon="📸"
             variant="secondary"
             onPress={() => (session
@@ -616,8 +599,8 @@ export default function ListingDetailScreen({ route, navigation }) {
           />
 
           <View style={styles.actionRow}>
-            <Button label={isWishlist ? '✓ Wishlist' : 'Wishlist'} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
-            <Button label="Save to collection" variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
+            <Button label={isWishlist ? t('place.wishlisted') : t('place.wishlist')} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
+            <Button label={t('place.saveToCollection')} variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
           </View>
           {!session && guestSaveNote ? (
             <View style={styles.guestNote} role="status" aria-live="polite">
@@ -629,9 +612,12 @@ export default function ListingDetailScreen({ route, navigation }) {
           ) : null}
 
           <View style={styles.actionRow}>
-            <Button label={shareNote ?? 'Share'} variant="secondary" onPress={onShare} style={styles.actionButton} />
-            {hasLocation && <Button label="Get directions" variant="secondary" onPress={onDirections} style={styles.actionButton} />}
+            <Button label={shareNote ?? t('place.share')} variant="secondary" onPress={onShare} style={styles.actionButton} />
           </View>
+          {/* Directions live in "Getting there" below (walk / transit / drive). */}
+          <Pressable onPress={onAddToPlan} accessibilityRole="button" style={styles.quietLink} hitSlop={6}>
+            <AppText variant="label" color={colors.accent2}>{t('place.addToPlan')}</AppText>
+          </Pressable>
 
           {/* Organizer: claim an unmanaged venue for your organizer profile. */}
           {!isEvent && myOrganizer && !item.organizerId && !claimedLocal && (
@@ -681,9 +667,9 @@ export default function ListingDetailScreen({ route, navigation }) {
           {isEvent ? (
             <View style={styles.metaBlock}>
               {item.startTime && (
-                <AppText variant="bodyMed" color={colors.textHi}>{formatDateTime(item.startTime, item.market)}</AppText>
+                <AppText variant="bodyMed" color={colors.textHi}>{formatDateTime(item.startTime, item.market, language)}</AppText>
               )}
-              {item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>at {item.venueName}</AppText>}
+              {item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
             </View>
           ) : (
             location !== '' && (
@@ -702,7 +688,9 @@ export default function ListingDetailScreen({ route, navigation }) {
                 {item.reviewCount || item.source?.startsWith('google') ? (
                   // Say whose rating this is: it sits above Purday's own (often empty) reviews.
                   <AppText variant="caption" color={colors.textLo}>
-                    {`  ${item.reviewCount ? `${item.reviewCount} ` : ''}${item.source?.startsWith('google') ? 'Google ' : ''}${item.reviewCount === 1 ? 'rating' : 'ratings'}`}
+                    {`  ${item.source?.startsWith('google')
+                      ? (item.reviewCount === 1 ? t('place.oneGoogleRating') : item.reviewCount ? t('place.nGoogleRatings', { n: item.reviewCount }) : t('place.googleRatings'))
+                      : (item.reviewCount === 1 ? t('place.oneRating') : t('place.nRatings', { n: item.reviewCount }))}`}
                   </AppText>
                 ) : null}
               </View>
@@ -710,13 +698,13 @@ export default function ListingDetailScreen({ route, navigation }) {
             {isEvent && price && <AppText variant="num" color={colors.accent} style={styles.priceNum}>{price}</AppText>}
             {perPersonPrice && (
               <AppText variant="num" color={colors.accent} style={styles.priceNum}>
-                {perPersonPrice} <AppText variant="caption" color={colors.textLo}>/ person</AppText>
+                {perPersonPrice} <AppText variant="caption" color={colors.textLo}>{t('place.perPerson')}</AppText>
               </AppText>
             )}
           </View>
 
           <View style={styles.chipRow}>
-            {item.category && <Chip label={item.category} selected tint={catColor} />}
+            {item.category && <Chip label={t(`now.c_${item.category}`)} selected tint={catColor} />}
             {(item.tags ?? []).map((tg) => <Chip key={tg} label={tg} />)}
           </View>
 
@@ -725,7 +713,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           {/* Structured menu (DZD) from enrichment — the real edge over Maps. */}
           {!isEvent && Array.isArray(item.menu) && item.menu.length > 0 && (
             <View style={styles.menuSection}>
-              <AppText variant="heading" style={styles.menuHeading}>Menu</AppText>
+              <AppText variant="heading" style={styles.menuHeading}>{t('place.menu')}</AppText>
               {groupMenu(item.menu).map((grp, gi) => (
                 <View key={gi} style={styles.menuGroup}>
                   {grp.section ? <AppText variant="caption" color={colors.textLo} style={styles.menuSectionLabel}>{grp.section}</AppText> : null}
@@ -747,13 +735,13 @@ export default function ListingDetailScreen({ route, navigation }) {
               structured scraped menu, so the "Menu" heading never doubles up. */}
           {!isEvent && !hasStructuredMenu && item.menuText ? (
             <View style={styles.menuSection}>
-              <AppText variant="heading" style={styles.menuHeading}>Menu</AppText>
+              <AppText variant="heading" style={styles.menuHeading}>{t('place.menu')}</AppText>
               <AppText variant="body" color={colors.textLo} style={styles.menuTextBody}>{item.menuText}</AppText>
             </View>
           ) : null}
 
           {!isEvent && menuUrlHref ? (
-            <Button label="View menu" variant="secondary" onPress={() => openLink(menuUrlHref)} style={styles.blockBtn} />
+            <Button label={t('place.viewMenu')} variant="secondary" onPress={() => openLink(menuUrlHref)} style={styles.blockBtn} />
           ) : null}
 
           {/* Admin: pull the full place page (menu + categorized photos) onto this venue. */}
@@ -782,7 +770,7 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {item.address ? (
             <View style={styles.addressBlock}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>ADDRESS</AppText>
+              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>{t('place.address')}</AppText>
               <AppText variant="body" color={colors.textLo}>{item.address}</AppText>
             </View>
           ) : null}
@@ -819,7 +807,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           {/* Required attribution wherever Google-sourced data/photos appear
               (Places API 'google' and the Maps scrape 'google_maps_scrape'). */}
           {item.source?.startsWith('google') && (
-            <AppText variant="caption" color={colors.textMute} style={styles.attribution}>Data from Google</AppText>
+            <AppText variant="caption" color={colors.textMute} style={styles.attribution}>{t('place.dataFromGoogle')}</AppText>
           )}
         </View>
         {isDesktop ? (
@@ -856,6 +844,7 @@ export default function ListingDetailScreen({ route, navigation }) {
 }
 
 const styles = StyleSheet.create({
+  quietLink: { alignSelf: 'flex-start', paddingVertical: space.sm, marginTop: space.xs },
   guestNote: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.sm, padding: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   deskRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl, maxWidth: 1320, width: '100%', alignSelf: 'center' },
   deskMain: { flex: 1, minWidth: 0 },

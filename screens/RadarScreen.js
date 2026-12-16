@@ -8,7 +8,7 @@ import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
 import { useRadarScan, MARKET_CENTRES } from '../lib/radar/useRadarScan';
 import { useRadarAlertsSetting } from '../lib/radar/useRadarAlerts';
-import { RADIUS_OPTIONS, laneResults, categoriesIn, ageLabel } from '../lib/radar/radarModel';
+import { RADIUS_OPTIONS, laneResults, categoriesIn, ageParts } from '../lib/radar/radarModel';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { formatDistance } from '../lib/geo';
 import { useUpdateSettings } from '../lib/profile/hooks';
@@ -22,10 +22,11 @@ import { useLocale } from '../providers/LocaleProvider';
 
 const WIDE = 960;
 
-function catLabel(id) {
+function rawCat(id) {
   if (!id) return 'Other';
   return id.charAt(0).toUpperCase() + id.slice(1).replace(/_/g, ' ');
 }
+const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
 
 export default function RadarScreen({ navigation }) {
   const { contentW: width } = useLayout();
@@ -47,7 +48,17 @@ export default function RadarScreen({ navigation }) {
   const scanning = busy || osm.status === 'loading';
   const twoCol = width >= 1280;
 
-  const { t } = useLocale();
+  const { t, language } = useLocale();
+  // Model labels carry a translation key next to their English text; ages are parts.
+  const catLabel = (id) => { const k = `now.c_${id}`; const v = id ? t(k) : null; return v && v !== k ? v : rawCat(id); };
+  const ageT = (iso) => {
+    const a = ageParts(iso);
+    if (!a) return t('radar.dateUnknown');
+    if (a.k === 'date') { try { return new Intl.DateTimeFormat(INTL_LOCALE[language] ?? 'en-GB', { month: 'short', year: 'numeric' }).format(a.date); } catch { return String(a.date.getFullYear()); } }
+    return t(`radar.age_${a.k}`, { n: a.n });
+  };
+  const centreName = t(`radar.centre${market === 'ZW' ? 'ZW' : 'DZ'}`);
+  const L = (o) => (!o ? null : o.tk ? t(o.tk, { ...(o.tv ?? {}), ...(o.at !== undefined ? { age: ageT(o.at) } : {}) }) : o.text);
   // Ask for location only when it's needed and the reason is on screen. If it's already
   // allowed (or permanently refused, which shows its own notice) scan straight away;
   // otherwise show the primer and let the person choose.
@@ -100,34 +111,34 @@ export default function RadarScreen({ navigation }) {
   const scopeSize = wide ? 380 : Math.min(width - space.base * 2, 340);
 
   // ---- status lines (where the results came from, how current) --------------------
-  const catalogLine = catalog.status === 'loading' ? 'Purday listings: scanning…'
-    : catalog.status === 'error' ? `Purday listings: couldn't load (${catalog.error})`
-    : catalog.status === 'ok' ? `Purday listings: ${catalog.rows.length >= 100 ? '100+ (best and nearest shown)' : catalog.rows.length} within ${formatDistance(radiusM)}`
+  const catalogLine = catalog.status === 'loading' ? t('radar.catScanning')
+    : catalog.status === 'error' ? t('radar.catError', { e: catalog.error })
+    : catalog.status === 'ok' ? (catalog.rows.length >= 100 ? t('radar.catCount100', { d: formatDistance(radiusM) }) : t('radar.catCount', { n: catalog.rows.length, d: formatDistance(radiusM) }))
     : null;
   const osmLine = (() => {
     switch (osm.status) {
       case 'loading': return osm.progress?.total > 1
-        ? `OpenStreetMap: fetching… ${osm.progress.done} of ${osm.progress.total} areas`
-        : 'OpenStreetMap: fetching…';
-      case 'live': return `OpenStreetMap: ${osm.items.length} more · fetched now`;
-      case 'cached': return `OpenStreetMap: ${osm.items.length} more · saved on this device ${ageLabel(osm.fetchedAt)}`;
-      case 'partial': return `OpenStreetMap: ${osm.items.length} more · part of the area only (saved ${ageLabel(osm.fetchedAt)})`;
-      case 'rate_limited': return 'OpenStreetMap: wait a few seconds before rescanning';
-      case 'unavailable': return 'OpenStreetMap: busy right now, so only Purday listings are shown. Try Scan again later.';
+        ? t('radar.osmFetchingN', { done: osm.progress.done, total: osm.progress.total })
+        : t('radar.osmFetching');
+      case 'live': return t('radar.osmNow', { n: osm.items.length });
+      case 'cached': return t('radar.osmSaved', { n: osm.items.length, age: ageT(osm.fetchedAt) });
+      case 'partial': return t('radar.osmPartial', { n: osm.items.length, age: ageT(osm.fetchedAt) });
+      case 'rate_limited': return t('radar.osmWait');
+      case 'unavailable': return t('radar.osmBusy');
       default: return null;
     }
   })();
 
   const header = (
     <View style={styles.header}>
-      <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel="Back" style={styles.back}>
+      <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('radar.back')} style={styles.back}>
         <AppText variant="title" color={colors.textHi}>‹</AppText>
       </Pressable>
       <View style={{ flex: 1 }}>
         <AppText variant="title">Radar</AppText>
         <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-          {origin ? `${origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} m` : ''}` : 'What’s around you right now'}
-          {catalog.at ? ` · scanned ${ageLabel(catalog.at)}` : ''}
+          {origin ? `${origin.isDevice ? t('radar.yourLocation') : origin.label === (MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label ? centreName : origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} m` : ''}` : t('radar.subtitle')}
+          {catalog.at ? t('radar.scannedAgo', { age: ageT(catalog.at) }) : ''}
         </AppText>
       </View>
       <Pressable
@@ -135,15 +146,14 @@ export default function RadarScreen({ navigation }) {
         disabled={busy}
         style={[styles.scanBtn, busy && { opacity: 0.6 }]}
         accessibilityRole="button"
-        accessibilityLabel="Scan again"
+        accessibilityLabel={t('radar.scanAgain')}
       >
-        {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} /> : <Icon name="search" size={16} color={colors.onAccent} />}
-        <AppText variant="label" color={colors.onAccent}>{busy ? 'Scanning' : 'Scan again'}</AppText>
+        {busy ? <ActivityIndicator accessibilityLabel={t('radar.loading')} size="small" color={colors.onAccent} /> : <Icon name="search" size={16} color={colors.onAccent} />}
+        <AppText variant="label" color={colors.onAccent}>{busy ? t('radar.scanning') : t('radar.scanAgain')}</AppText>
       </Pressable>
     </View>
   );
 
-  const centreName = t(`radar.centre${market === 'ZW' ? 'ZW' : 'DZ'}`);
   const primer = needsAsk && !origin && locationState === 'idle' ? (
     <View style={styles.primer} accessibilityRole="region" aria-label={t('radar.primerTitle')}>
       <AppText variant="heading">{t('radar.primerTitle')}</AppText>
@@ -162,14 +172,14 @@ export default function RadarScreen({ navigation }) {
 
   const locationNotice = primer ?? ((locationState === 'denied' || locationState === 'unavailable') && !origin ? (
     <View style={styles.notice}>
-      <AppText variant="bodySemi">{locationState === 'denied' ? 'Location is off for Purday' : 'Couldn’t get your location'}</AppText>
+      <AppText variant="bodySemi">{locationState === 'denied' ? t('radar.locOff') : t('radar.locFail')}</AppText>
       <AppText variant="label" color={colors.textLo}>
-        Radar needs to know where you are to show what’s near you. Your position is used for the scan and isn’t shown to anyone.
+        {t('radar.locWhy')}
       </AppText>
       <View style={styles.row}>
-        <Pressable style={styles.ghostBtn} onPress={() => rescan()} accessibilityRole="button"><AppText variant="label" color={colors.accent2}>Try again</AppText></Pressable>
+        <Pressable style={styles.ghostBtn} onPress={() => rescan()} accessibilityRole="button"><AppText variant="label" color={colors.accent2}>{t('radar.tryAgain')}</AppText></Pressable>
         <Pressable style={styles.ghostBtn} onPress={useCentre} accessibilityRole="button">
-          <AppText variant="label" color={colors.accent2}>Scan {(MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label} instead</AppText>
+          <AppText variant="label" color={colors.accent2}>{t('radar.scanCentre', { place: centreName })}</AppText>
         </Pressable>
       </View>
     </View>
@@ -177,7 +187,7 @@ export default function RadarScreen({ navigation }) {
 
   const controls = (
     <View style={{ gap: space.sm }}>
-      <View style={styles.chips} accessibilityRole="radiogroup" accessibilityLabel="Scan radius">
+      <View style={styles.chips} accessibilityRole="radiogroup" accessibilityLabel={t('radar.scanRadius')}>
         {RADIUS_OPTIONS.map((r) => (
           <Pressable key={r} onPress={() => pickRadius(r)} style={[styles.chip, r === radiusM && styles.chipOn]} accessibilityRole="radio" aria-checked={r === radiusM}>
             <AppText variant="label" color={r === radiusM ? colors.onAccent : colors.textHi}>{formatDistance(r)}</AppText>
@@ -188,7 +198,7 @@ export default function RadarScreen({ navigation }) {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
           {[{ id: 'all', n: results.length }, ...cats].map((c) => (
             <Pressable key={c.id} onPress={() => setCategory(c.id)} style={[styles.chip, c.id === category && styles.chipOn]} accessibilityRole="button" aria-pressed={c.id === category}>
-              <AppText variant="label" color={c.id === category ? colors.onAccent : colors.textHi}>{c.id === 'all' ? 'Everything' : catLabel(c.id)} · {c.n}</AppText>
+              <AppText variant="label" color={c.id === category ? colors.onAccent : colors.textHi}>{c.id === 'all' ? t('radar.everything') : catLabel(c.id)} · {c.n}</AppText>
             </Pressable>
           ))}
         </ScrollView>
@@ -202,7 +212,7 @@ export default function RadarScreen({ navigation }) {
       {osmLine ? <AppText variant="caption" color={osm.status === 'unavailable' ? colors.danger : colors.textLo}>{osmLine}</AppText> : null}
       {osm.items.length || osm.status === 'live' || osm.status === 'cached' ? (
         <Pressable onPress={() => Linking.openURL('https://www.openstreetmap.org/copyright').catch(() => {})} accessibilityRole="link">
-          <AppText variant="caption" color={colors.textMute}>OpenStreetMap data © OpenStreetMap contributors (ODbL). Fetched by your device for this ~1 km area.</AppText>
+          <AppText variant="caption" color={colors.textMute}>{t('radar.osmCredit')}</AppText>
         </Pressable>
       ) : null}
     </View>
@@ -211,17 +221,17 @@ export default function RadarScreen({ navigation }) {
   const alertsCard = (
     <View style={styles.alerts}>
       <View style={{ flex: 1 }}>
-        <AppText variant="bodySemi">Radar alerts</AppText>
+        <AppText variant="bodySemi">{t('radar.alertsTitle')}</AppText>
         <AppText variant="label" color={colors.textLo}>
           {userId
-            ? 'While Purday is open, get a heads-up when you pass a standout place or an event about to start (at most once a day per place).'
-            : 'Sign in to get a heads-up when you pass a standout place.'}
+            ? t('radar.alertsOn')
+            : t('radar.alertsSignIn')}
         </AppText>
       </View>
       <Switch
         value={!!userId && alerts.enabled}
         onValueChange={toggleAlerts}
-        accessibilityLabel="Radar alerts"
+        accessibilityLabel={t('radar.alertsTitle')}
         trackColor={{ true: colors.accent, false: colors.line }}
       />
     </View>
@@ -229,8 +239,8 @@ export default function RadarScreen({ navigation }) {
 
   const resultRow = (r) => {
     const dot = r.origin === 'osm' ? colors.textLo : (CATEGORY_COLORS[r.category] ?? CATEGORY_COLORS.other);
-    const meta = [r.distanceText, r.walkMins ? `${r.walkMins} min walk` : null].filter(Boolean).join(' · ');
-    const status = r.timing?.text ?? r.open?.text ?? null;
+    const meta = [r.approxLocation ? t('radar.approx') : r.distanceText, r.walkMins ? t('radar.minWalk', { n: r.walkMins }) : null].filter(Boolean).join(' · ');
+    const status = L(r.timing) ?? L(r.open) ?? null;
     const statusColor = r.timing?.live || r.open?.open ? colors.success : r.open && r.open.known && !r.open.open ? colors.textMute : colors.textLo;
     return (
       <Pressable
@@ -245,13 +255,13 @@ export default function RadarScreen({ navigation }) {
         <View style={{ flex: 1, gap: 2 }}>
           <AppText variant="bodySemi" numberOfLines={1}>{r.name}</AppText>
           <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-            {catLabel(r.category)}{r.kind === 'event' && r.venueName ? ` · at ${r.venueName}` : ''}{meta ? ` · ${meta}` : ''}
+            {catLabel(r.category)}{r.kind === 'event' && r.venueName ? t('radar.atVenue', { venue: r.venueName }) : ''}{meta ? ` · ${meta}` : ''}
           </AppText>
           {status ? <AppText variant="label" color={statusColor}>{status}</AppText> : null}
           <AppText variant="caption" color={colors.textMute} numberOfLines={1}>
-            {r.sourceInfo.text}
+            {L(r.sourceInfo)}
             {r.rating ? ` · ★ ${Number(r.rating).toFixed(1)}${r.reviewCount ? ` (${r.reviewCount})` : ''}` : ''}
-            {r.recentPosts ? ` · ${r.recentPosts} moment${r.recentPosts === 1 ? '' : 's'} here in the last 3 h` : ''}
+            {r.recentPosts ? ` · ${r.recentPosts === 1 ? t('radar.moments1') : t('radar.momentsN', { n: r.recentPosts })}` : ''}
           </AppText>
         </View>
         {r.origin === 'osm' ? <Icon name="directions" size={16} color={colors.textMute} /> : <AppText variant="bodySemi" color={colors.textMute}>›</AppText>}
@@ -279,22 +289,22 @@ export default function RadarScreen({ navigation }) {
       ) : null}
       {noResults ? (
         <View style={styles.notice}>
-          <AppText variant="bodySemi">Nothing found within {formatDistance(radiusM)}</AppText>
+          <AppText variant="bodySemi">{t('radar.nothingWithin', { d: formatDistance(radiusM) })}</AppText>
           <AppText variant="label" color={colors.textLo}>
             {osm.status === 'unavailable'
-              ? 'Purday has no listings here yet and OpenStreetMap couldn’t be reached, so this may not be the whole picture.'
-              : 'Neither Purday’s listings nor OpenStreetMap have places here that match.'}
+              ? t('radar.osmDownEmpty')
+              : t('radar.nothingMatch')}
           </AppText>
           {radiusM < 5000 ? (
             <Pressable style={styles.ghostBtn} onPress={() => pickRadius(RADIUS_OPTIONS[RADIUS_OPTIONS.indexOf(radiusM) + 1] ?? 5000)} accessibilityRole="button">
-              <AppText variant="label" color={colors.accent2}>Widen the scan</AppText>
+              <AppText variant="label" color={colors.accent2}>{t('radar.widen')}</AppText>
             </Pressable>
           ) : null}
         </View>
       ) : null}
       {lanes.map((lane) => (
         <View key={lane.id} style={{ gap: space.xs }}>
-          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{lane.title.toUpperCase()} · {lane.items.length}</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{t(`radar.lane_${lane.id}`).toUpperCase()} · {lane.items.length}</AppText>
           <View style={twoCol ? styles.grid : null}>
             {lane.items.slice(0, lane.id === 'osm' || lane.id === 'around' ? 26 : 12).map(resultRow)}
           </View>
@@ -307,9 +317,9 @@ export default function RadarScreen({ navigation }) {
     <Pressable onPress={() => open(selected)} style={styles.selected} accessibilityRole="button">
       <AppText variant="bodySemi" numberOfLines={1}>{selected.name}</AppText>
       <AppText variant="label" color={colors.textLo}>
-        {catLabel(selected.category)} · {selected.distanceText}{selected.walkMins ? ` · ${selected.walkMins} min walk` : ''}
+        {catLabel(selected.category)} · {selected.approxLocation ? t('radar.approx') : selected.distanceText}{selected.walkMins ? ` · ${t('radar.minWalk', { n: selected.walkMins })}` : ''}
       </AppText>
-      <AppText variant="caption" color={colors.textMute}>{selected.sourceInfo.text}</AppText>
+      <AppText variant="caption" color={colors.textMute}>{L(selected.sourceInfo)}</AppText>
     </Pressable>
   ) : null;
 

@@ -11,6 +11,7 @@ import { View, ScrollView, Pressable, Modal, StyleSheet, Platform, useWindowDime
 import { AppText, colors, radius, useLayout } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
+import { useLocale } from '../../providers/LocaleProvider';
 
 function useArrowKeys(active, onPrev, onNext, onEscape) {
   useEffect(() => {
@@ -72,6 +73,7 @@ function Counter({ page, total, style }) {
 }
 
 function Viewer({ photos, start, onClose, color, title }) {
+  const { t } = useLocale();
   const { width, height } = useWindowDimensions();
   const [page, setPage] = useState(start);
   const ref = useRef(null);
@@ -89,7 +91,7 @@ function Viewer({ photos, start, onClose, color, title }) {
 
   return (
     <Modal visible transparent={false} animationType="fade" onRequestClose={onClose}>
-      <View style={styles.viewer} accessibilityViewIsModal aria-label={title ? `${title}: photos` : 'Photos'}>
+      <View style={styles.viewer} accessibilityViewIsModal aria-label={title ? t('place.photosOf', { title }) : t('place.photos')}>
         <Pager
           pagerRef={ref}
           photos={photos}
@@ -101,14 +103,14 @@ function Viewer({ photos, start, onClose, color, title }) {
                 spinner resizeMode="contain" fallbackColor={color} style={{ width, height }} />
           )}
         />
-        <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel="Close photos" style={[styles.navBtn, styles.close]} hitSlop={8}>
+        <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel={t('place.closePhotos')} style={[styles.navBtn, styles.close]} hitSlop={8}>
           <Icon name="close" size={22} color={colors.textHi} />
         </Pressable>
         <Counter page={page} total={photos.length} style={styles.viewerCounter} />
         {photos.length > 1 ? (
           <>
-            <NavButton dir="prev" label="Previous photo" onPress={() => go(page - 1)} disabled={page === 0} style={[styles.side, { left: 16 }]} />
-            <NavButton dir="next" label="Next photo" onPress={() => go(page + 1)} disabled={page === photos.length - 1} style={[styles.side, { right: 16 }]} />
+            <NavButton dir="prev" label={t('place.prevPhoto')} onPress={() => go(page - 1)} disabled={page === 0} style={[styles.side, { left: 16 }]} />
+            <NavButton dir="next" label={t('place.nextPhoto')} onPress={() => go(page + 1)} disabled={page === photos.length - 1} style={[styles.side, { right: 16 }]} />
           </>
         ) : null}
       </View>
@@ -118,6 +120,7 @@ function Viewer({ photos, start, onClose, color, title }) {
 
 // photos: listing image URLs (first = hero). ratio: the hero's natural aspect ratio.
 export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
+  const { t } = useLocale();
   const { contentW: width, isDesktop } = useLayout();
   const [page, setPage] = useState(0);
   const [viewerAt, setViewerAt] = useState(null);
@@ -132,7 +135,7 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
   useArrowKeys(many && isDesktop && viewerAt === null, () => go(page - 1), () => go(page + 1), null);
 
   const open = (i) => setViewerAt(i);
-  const photoLabel = (i) => `Open photo ${i + 1} of ${photos.length}${title ? ` of ${title}` : ''}`;
+  const photoLabel = (i) => `${t('place.openPhoto', { i: i + 1, n: photos.length })}${title ? ` · ${title}` : ''}`;
 
   return (
     <View>
@@ -180,8 +183,8 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
           <Counter page={page} total={photos.length} style={styles.heroCounter} />
           {isDesktop ? (
             <>
-              <NavButton dir="prev" label="Previous photo" onPress={() => go(page - 1)} disabled={page === 0} style={[styles.side, { left: 16 }]} />
-              <NavButton dir="next" label="Next photo" onPress={() => go(page + 1)} disabled={page === photos.length - 1} style={[styles.side, { right: 16 }]} />
+              <NavButton dir="prev" label={t('place.prevPhoto')} onPress={() => go(page - 1)} disabled={page === 0} style={[styles.side, { left: 16 }]} />
+              <NavButton dir="next" label={t('place.nextPhoto')} onPress={() => go(page + 1)} disabled={page === photos.length - 1} style={[styles.side, { right: 16 }]} />
             </>
           ) : null}
         </>

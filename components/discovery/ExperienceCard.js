@@ -14,12 +14,16 @@ const MARKET_UTC_OFFSET_HOURS = { DZ: 1, ZW: 2 };
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-export function formatEventDate(iso, market) {
+const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
+export function formatEventDate(iso, market, language = 'en') {
   const offset = MARKET_UTC_OFFSET_HOURS[market] ?? 0;
   const d = new Date(new Date(iso).getTime() + offset * 3600 * 1000);
   const hh = String(d.getUTCHours()).padStart(2, '0');
   const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} · ${hh}:${mm}`;
+  let day;
+  try { day = new Intl.DateTimeFormat(INTL_LOCALE[language] ?? 'en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(d); }
+  catch { day = `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`; }
+  return `${day} · ${hh}:${mm}`;
 }
 
 function formatDistance(m) {
@@ -38,16 +42,16 @@ function proximityLabel(m) {
 }
 
 // Real price wins over the free tag wins over a note. Free is price=null + 'free'.
-function priceLine(item) {
+function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k])) {
   if (item.kind === 'event') {
     if (item.price != null) return `${item.price} ${item.currency ?? ''}`.trim();
-    if (item.tags?.includes('free')) return 'Free';
+    if (item.tags?.includes('free')) return tr('ui.free');
     if (item.priceNote) return item.priceNote;
     return null;
   }
   if (item.pricePerPerson != null) {
     const cur = item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD');
-    return `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${cur}/pp`;
+    return `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${cur}${tr('ui.pp')}`;
   }
   return null;
 }
@@ -59,11 +63,11 @@ function ImageBlock({ item, height }) {
 }
 
 export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge, saved, onToggleSave, highlighted, onHover }) {
-  const { t: tr } = useLocale();
+  const { t: tr, language } = useLocale();
   const isEvent = item.kind === 'event';
   const accent = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   const imgH = imageHeight ?? (width ? 120 : 170);
-  const price = priceLine(item);
+  const price = priceLine(item, tr);
   const distance = proximityLabel(item.distanceM);
   const subtitle = isEvent
     ? (item.venueName ? `at ${item.venueName}` : null)
@@ -83,7 +87,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         <ImageBlock item={item} height={imgH} />
         {isEvent && item.startTime && (
           <View style={styles.dateBadge}>
-            <AppText variant="caption" color={colors.textHi} numberOfLines={1}>{formatEventDate(item.startTime, item.market)}</AppText>
+            <AppText variant="caption" color={colors.textHi} numberOfLines={1}>{formatEventDate(item.startTime, item.market, language)}</AppText>
           </View>
         )}
         {distance && (
@@ -92,14 +96,14 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
           </View>
         )}
         <View style={[styles.kindPill, onToggleSave && styles.kindPillShift]}>
-          <AppText variant="caption" color={colors.textHi}>{isEvent ? 'EVENT' : 'PLACE'}</AppText>
+          <AppText variant="caption" color={colors.textHi}>{isEvent ? tr('place.kindEvent') : tr('place.kindPlace')}</AppText>
         </View>
         {badge && !onAddToTrip && (
           <View style={styles.newBadge}><AppText variant="caption" color={colors.onAccent}>{badge}</AppText></View>
         )}
         {onAddToTrip && (
           <Pressable style={styles.addTripBtn} onPress={() => onAddToTrip(item)} hitSlop={8}>
-            <AppText variant="caption" color={colors.onAccent}>＋ outing</AppText>
+            <AppText variant="caption" color={colors.onAccent}>{tr('ui.outingBtn')}</AppText>
           </Pressable>
         )}
       </View>
@@ -111,7 +115,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         <View style={styles.metaRow}>
           {item.category && (
             <View style={[styles.smallChip, { borderColor: accent }]}>
-              <AppText variant="caption" color={categoryInk(item.category)}>{item.category}</AppText>
+              <AppText variant="caption" color={categoryInk(item.category)}>{tr(`now.c_${item.category}`)}</AppText>
             </View>
           )}
           {item.rating != null && (

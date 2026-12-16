@@ -2,6 +2,7 @@ import React, { useMemo } from 'react';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { discoveryService } from '../../lib/discovery/services/discoveryService';
 import { ShelfView } from './ShelfView';
+import { useLocale } from '../../providers/LocaleProvider';
 
 const EMPTY_QUERY = {};
 
@@ -12,6 +13,7 @@ const EMPTY_QUERY = {};
 // walk away without asking. Renders nothing for items without coordinates (e.g.
 // manually-entered events), so it never shows an empty or misleading row.
 export function NearThisShelf({ item, market, onPressItem }) {
+  const { t } = useLocale();
   const near = useMemo(
     () => (item?.latitude != null && item?.longitude != null
       ? { lat: item.latitude, lng: item.longitude }
@@ -33,8 +35,8 @@ export function NearThisShelf({ item, market, onPressItem }) {
 
   return (
     <ShelfView
-      title="Near here"
-      subtitle="A short walk away"
+      title={t('place.nearHere')}
+      subtitle={t('place.shortWalk')}
       items={around}
       isLoading={isLoading}
       onPressItem={onPressItem}
