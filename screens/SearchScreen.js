@@ -3,35 +3,48 @@ import { View, TextInput, ScrollView, TouchableOpacity, Pressable, StyleSheet } 
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocation } from '../providers/LocationProvider';
+import { useLocale } from '../providers/LocaleProvider';
 import { discoveryService } from '../lib/discovery/services/discoveryService';
 import { useCategoryFacets } from '../lib/discovery/hooks/useCategoryFacets';
 import { useSuggestions } from '../lib/discovery/hooks/useSuggestions';
+import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 import { DiscoveryList } from '../components/discovery/DiscoveryList';
+import { ExploreMap } from '../components/discovery/ExploreMap';
 import { useSearchPeople } from '../lib/social/hooks';
 import { Avatar } from '../components/social/PostCard';
 import { SearchFilterSheet, DEFAULT_FILTERS } from '../components/discovery/SearchFilterSheet';
 import { getRecentSearches, addRecentSearch, clearRecentSearches } from '../lib/discovery/recentSearches';
 import { getSavedSearches, saveSearch, removeSavedSearch } from '../lib/discovery/savedSearches';
 import { useVoiceSearch } from '../lib/voice/useVoiceSearch';
-import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
+import { useMarketClock } from '../lib/moment/hooks';
+import { INTENTS, intentOf, openNowFilter } from '../lib/search/intents';
+import { useAreaCounts, areaName, AREA_RADIUS_M } from '../lib/search/areas';
+import { catText } from '../components/moment/RouteTimeline';
+import { CATEGORY_COLORS } from '../lib/categories';
 import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 
-const SORT_LABEL = { relevance: 'Best match', rating: 'Top rated', distance: 'Nearest', recent: 'Newest' };
-
-// Universal search 2.0: fuzzy relevance results (the `discover` RPC), plus smart
-// autocomplete, saved + recent searches, advanced filters (kind / sort / category),
-// and a voice-ready seam. All filters ride the same DiscoveryQuery pipeline.
+// Search: one place to find anything in the city — by name (fuzzy, the `discover` RPC),
+// by what you're after (intents), by neighbourhood (places within 1.2 km of its centre),
+// by category, or people. Results switch between a list and a map, and hand off to
+// Right now (a timed walk from that area or from you) and to outings (add from any card).
+// Filters, saved and recent searches all ride the same DiscoveryQuery pipeline.
 export default function SearchScreen({ navigation }) {
   const { isDesktop } = useLayout();
   const { market } = useMarket();
-  const { coords } = useLocation();
+  const { coords, request: requestLocation } = useLocation();
+  const { t, language, isRTL } = useLocale();
   const { data: facets = [] } = useCategoryFacets(market);
+  const { data: areas = [] } = useAreaCounts(market);
+  const now = useMarketClock(market);
 
   const [raw, setRaw] = useState('');
   const [text, setText] = useState('');           // debounced/committed term
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  const [intent, setIntent] = useState(null);     // INTENTS key
+  const [areaKey, setAreaKey] = useState(null);
+  const [view, setView] = useState('list');       // 'list' | 'map'
   const [filterOpen, setFilterOpen] = useState(false);
   const [recent, setRecent] = useState([]);
   const [saved, setSaved] = useState([]);
@@ -43,56 +56,123 @@ export default function SearchScreen({ navigation }) {
   // Debounce keystrokes so we hit the RPC ~5x/sec at most.
   useEffect(() => { const id = setTimeout(() => setText(raw.trim()), 300); return () => clearTimeout(id); }, [raw]);
 
-  const active = text.length >= 2;
+  const it = intentOf(intent);
+  const area = areaKey ? areas.find((a) => a.key === areaKey) ?? null : null;
+  const nearMissing = !!it?.near && !coords;
+  const active = text.length >= 2 || !!it || !!area || filters.category !== 'all';
   const { data: suggestions = [] } = useSuggestions(market, text, coords);
-  const voice = useVoiceSearch({ onResult: (t) => runTerm(t) });
+  const voice = useVoiceSearch({ onResult: (v) => runTerm(v) });
 
   // People are a separate source (search_people), so 'people' both adds the strip and
-  // suppresses the venue/event list rather than being passed to the discover RPC, which
-  // knows nothing about users.
+  // suppresses the venue/event list rather than being passed to the discover RPC.
   const peopleOnly = filters.kind === 'people';
-  const showPeople = filters.kind === 'all' || peopleOnly;
-  const { data: people = [] } = useSearchPeople(text, active && showPeople);
+  const showPeople = (filters.kind === 'all' || peopleOnly) && text.length >= 2;
+  const { data: people = [] } = useSearchPeople(text, showPeople);
 
-  const filtersActive =
-    filters.kind !== 'all' || filters.category !== 'all' || filters.sort !== 'relevance';
-  const filterCount =
-    (filters.kind !== 'all' ? 1 : 0) + (filters.category !== 'all' ? 1 : 0) + (filters.sort !== 'relevance' ? 1 : 0);
+  const filterCount = (filters.kind !== 'all' ? 1 : 0) + (filters.category !== 'all' ? 1 : 0) + (filters.sort !== 'relevance' ? 1 : 0);
 
-  const query = useMemo(
-    () => discoveryService.search({
-      market,
-      text,
-      near: coords,
-      categories: filters.category === 'all' ? null : [filters.category],
-      kinds: filters.kind === 'all' ? null : [filters.kind],
-      sort: filters.sort,
-    }),
-    [market, text, coords, filters],
+  const query = useMemo(() => {
+    const near = area ? { lat: area.lat, lng: area.lng, radiusM: AREA_RADIUS_M }
+      : it?.near && coords ? { lat: coords.lat, lng: coords.lng, radiusM: 3000 } : coords;
+    const categories = filters.category !== 'all' ? [filters.category] : it?.categories ?? null;
+    const kinds = filters.kind !== 'all' && filters.kind !== 'people' ? [filters.kind] : it?.kinds ?? (it?.openNow ? ['venue'] : null);
+    // Without a term, "best match" has nothing to match: rank by distance in an area or
+    // near you, otherwise by rating × reviews.
+    const sort = filters.sort !== 'relevance' ? filters.sort
+      : text.length >= 2 ? 'relevance' : (area || it?.near) ? 'distance' : 'trending';
+    return discoveryService.search({ market, text: text.length >= 2 ? text : '', near, categories, kinds, sort });
+  }, [market, text, coords, filters, intent, areaKey, area?.lat]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const filterItems = useMemo(() => (it?.openNow ? openNowFilter(now) : null), [intent, now]); // eslint-disable-line react-hooks/exhaustive-deps
+  const mapData = useDiscovery(query, { enabled: active && view === 'map' && !peopleOnly });
+  const mapItems = useMemo(() => {
+    const items = mapData.items ?? [];
+    return (filterItems ? items.filter(filterItems) : items).filter((x) => x.latitude != null);
+  }, [mapData.items, filterItems]);
+
+  const runTerm = (term) => { setRaw(term); setText(term.trim()); if (term.trim()) addRecentSearch(term).then(refreshRecent); };
+  const onPressItem = (item) => { if (text) addRecentSearch(text).then(refreshRecent); navigation.navigate('ListingDetail', { item }); };
+  const applySaved = (s) => { setFilters(s.filters ?? DEFAULT_FILTERS); setIntent(s.intent ?? null); setAreaKey(s.area ?? null); runTerm(s.term ?? ''); };
+  const onSaveSearch = () => { saveSearch({ term: text, filters, intent, area: areaKey }).then(refreshSaved); };
+  const pickCategory = (c) => { setIntent(null); setFilters((f) => ({ ...f, category: c })); };
+  const resetAll = () => { setRaw(''); setText(''); setIntent(null); setAreaKey(null); setFilters(DEFAULT_FILTERS); };
+
+  const savedLabel = (s) => [
+    s.term || null,
+    s.intent ? t(`srch.i_${s.intent}`) : null,
+    s.area ? areaName(areas.find((a) => a.key === s.area), language) || null : null,
+    s.filters?.kind && s.filters.kind !== 'all' ? t(`srch.k_${s.filters.kind}`) : null,
+    s.filters?.category && s.filters.category !== 'all' ? catText(s.filters.category, t) : null,
+    s.filters?.sort && s.filters.sort !== 'relevance' ? t(`srch.s_${s.filters.sort}`) : null,
+  ].filter(Boolean).join(' · ') || t('srch.all');
+
+  const intentRow = (
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.intentStrip} contentContainerStyle={styles.intentContent}>
+      {INTENTS.map((i) => (
+        <Chip key={i.key} label={t(`srch.i_${i.key}`)} selected={intent === i.key}
+          onPress={() => { setIntent(intent === i.key ? null : i.key); if (i.near && !coords) requestLocation?.(); }} />
+      ))}
+    </ScrollView>
   );
 
-  const runTerm = (term) => { setRaw(term); setText(term.trim()); addRecentSearch(term).then(refreshRecent); };
-  const onPressItem = (item) => { addRecentSearch(text).then(refreshRecent); navigation.navigate('ListingDetail', { item }); };
+  const planHere = () => (area
+    ? navigation.navigate('Now', { lat: area.lat, lng: area.lng, label: areaName(area, language) })
+    : navigation.navigate('Now'));
 
-  const applySaved = (s) => { setFilters(s.filters ?? DEFAULT_FILTERS); runTerm(s.term); };
-  const onSaveSearch = () => { saveSearch({ term: text, filters }).then(refreshSaved); };
+  const contextBar = active && !peopleOnly ? (
+    <View style={styles.contextBar}>
+      <View style={{ flex: 1, minWidth: 0 }}>
+        {area ? <AppText variant="label" color={colors.textHi}>{t('srch.aroundArea', { area: areaName(area, language), km: (AREA_RADIUS_M / 1000).toLocaleString(language) })}</AppText> : null}
+        {it?.openNow ? <AppText variant="caption" color={colors.textMute}>{t('srch.openNote')}</AppText> : null}
+        {nearMissing ? (
+          <Pressable onPress={() => requestLocation?.()} accessibilityRole="button" hitSlop={6}>
+            <AppText variant="label" color={colors.accent2}>{t('srch.nearNeedsLoc')} {t('srch.useLocation')}</AppText>
+          </Pressable>
+        ) : null}
+      </View>
+      <View style={styles.seg} accessibilityRole="tablist">
+        {['list', 'map'].map((v) => (
+          <Pressable key={v} onPress={() => setView(v)} accessibilityRole="tab" aria-selected={view === v} style={[styles.segItem, view === v && styles.segItemOn]}>
+            <Icon name={v === 'list' ? 'grid' : 'map'} size={14} color={view === v ? colors.textHi : colors.textLo} />
+            <AppText variant="label" color={view === v ? colors.textHi : colors.textLo}>{t(`srch.${v}`)}</AppText>
+          </Pressable>
+        ))}
+      </View>
+      {(area || coords) ? (
+        <Pressable onPress={planHere} accessibilityRole="button" style={styles.planBtn} hitSlop={4}>
+          <Icon name="clock" size={14} color={colors.accent} />
+          <AppText variant="label" color={colors.accent}>{area ? t('srch.planHere') : t('srch.planNear')}</AppText>
+        </Pressable>
+      ) : null}
+    </View>
+  ) : null;
 
-  const filterSummary = [
-    filters.kind !== 'all' ? ({ venue: 'Places', event: 'Events', people: 'People' }[filters.kind] ?? null) : null,
-    filters.category !== 'all' ? categoryLabel(filters.category) : null,
-    filters.sort !== 'relevance' ? SORT_LABEL[filters.sort] : null,
-  ].filter(Boolean).join(' · ');
+  const results = peopleOnly ? (
+    people.length === 0 && text.length >= 2 ? (
+      // Deliberately not "no such person": only discoverable profiles appear.
+      <AppText variant="body" color={colors.textLo} style={[styles.hint, { paddingHorizontal: space.base }]}>{t('srch.noPeople', { q: text })}</AppText>
+    ) : null
+  ) : view === 'map' ? (
+    <View style={styles.mapBox}>
+      <ExploreMap items={mapItems} center={area ? { lat: area.lat, lng: area.lng } : coords ?? null} radiusM={area ? AREA_RADIUS_M : 3000}
+        onOpenItem={onPressItem} />
+    </View>
+  ) : (
+    <DiscoveryList query={query} onPressItem={onPressItem} enableAddToTrip filterItems={filterItems}
+      emptyText={text.length >= 2 ? t('srch.noResults', { q: text }) : t('srch.noResultsHere')} />
+  );
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.searchBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={26} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.back')}>
+          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={26} color={colors.textHi} />
         </TouchableOpacity>
         <View style={styles.inputWrap}>
           <TextInput
-            style={styles.input}
-            placeholder="Search places, events, cafés…"
+            style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
+            placeholder={t('srch.ph')}
+            accessibilityLabel={t('srch.ph')}
             placeholderTextColor={colors.textMute}
             value={raw}
             onChangeText={setRaw}
@@ -102,12 +182,12 @@ export default function SearchScreen({ navigation }) {
             returnKeyType="search"
             onSubmitEditing={() => runTerm(raw)}
           />
-          {raw ? (
-            <TouchableOpacity onPress={() => { setRaw(''); setText(''); }} hitSlop={10}>
+          {raw || active ? (
+            <TouchableOpacity onPress={resetAll} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.clear')}>
               <Icon name="close" size={18} color={colors.textLo} />
             </TouchableOpacity>
           ) : (
-            <TouchableOpacity accessibilityRole="button" onPress={voice.start} hitSlop={10} accessibilityLabel="Voice search">
+            <TouchableOpacity accessibilityRole="button" onPress={voice.start} hitSlop={10} accessibilityLabel={t('srch.voice')}>
               <Icon name="mic" size={19} color={colors.textLo} />
             </TouchableOpacity>
           )}
@@ -115,26 +195,30 @@ export default function SearchScreen({ navigation }) {
       </View>
 
       <View style={styles.toolRow}>
-        <TouchableOpacity style={[styles.filterBtn, filtersActive && styles.filterBtnOn]} onPress={() => setFilterOpen(true)}>
-          <Icon name="settings" size={16} color={filtersActive ? colors.accent2 : colors.textLo} />
-          <AppText variant="label" color={filtersActive ? colors.accent2 : colors.textLo}>
-            {filtersActive ? filterSummary : 'Filters'}{filterCount ? ` (${filterCount})` : ''}
+        <TouchableOpacity accessibilityRole="button" style={[styles.filterBtn, filterCount > 0 && styles.filterBtnOn]} onPress={() => setFilterOpen(true)}>
+          <Icon name="settings" size={16} color={filterCount ? colors.accent2 : colors.textLo} />
+          <AppText variant="label" color={filterCount ? colors.accent2 : colors.textLo}>
+            {t('srch.filters')}{filterCount ? ` (${filterCount})` : ''}
           </AppText>
         </TouchableOpacity>
+        {area ? <Chip label={areaName(area, language)} selected onPress={() => setAreaKey(null)} /> : null}
+        <View style={{ flex: 1 }} />
         {active ? (
-          <TouchableOpacity accessibilityRole="button" style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel="Save search">
+          <TouchableOpacity accessibilityRole="button" style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel={t('srch.saveA11y')}>
             <Icon name="bookmark" size={16} color={colors.textLo} />
-            <AppText variant="label" color={colors.textLo}>Save</AppText>
+            <AppText variant="label" color={colors.textLo}>{t('srch.save')}</AppText>
           </TouchableOpacity>
         ) : null}
       </View>
 
+      {intentRow}
+
       {active ? (
         <>
-          {suggestions.length > 0 && (
+          {suggestions.length > 0 && text.length >= 2 && (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.suggestStrip} contentContainerStyle={styles.suggestContent}>
               {suggestions.slice(0, 6).map((s) => (
-                <TouchableOpacity key={`${s.kind}-${s.id}`} style={styles.suggestPill} onPress={() => onPressItem(s)}>
+                <TouchableOpacity key={`${s.kind}-${s.id}`} style={styles.suggestPill} onPress={() => onPressItem(s)} accessibilityRole="link">
                   <Icon name="search" size={13} color={colors.textMute} />
                   <AppText variant="label" numberOfLines={1} style={styles.suggestText}>{s.title}</AppText>
                 </TouchableOpacity>
@@ -143,55 +227,47 @@ export default function SearchScreen({ navigation }) {
           )}
           {showPeople && people.length > 0 ? (
             <View style={styles.peopleWrap}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>PEOPLE</AppText>
+              <AppText variant="label" color={colors.textMute} style={styles.sectionLabel}>{t('srch.people')}</AppText>
               {people.map((u) => (
-                <TouchableOpacity
-                  key={u.id}
-                  style={styles.personRow}
-                  onPress={() => navigation.navigate('PublicProfile', { userId: u.id })}
-                  activeOpacity={0.75}
-                >
+                <TouchableOpacity key={u.id} style={styles.personRow} onPress={() => navigation.navigate('PublicProfile', { userId: u.id })} activeOpacity={0.75} accessibilityRole="link">
                   <Avatar url={u.avatarUrl} name={u.name} size={40} />
-                  <AppText variant="bodySemi" numberOfLines={1} style={styles.personName}>{u.name ?? 'Explorer'}</AppText>
-                  <Icon name="chevronRight" size={18} color={colors.textMute} />
+                  <AppText variant="bodySemi" numberOfLines={1} style={styles.personName}>{u.name ?? t('srch.explorer')}</AppText>
+                  <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
                 </TouchableOpacity>
               ))}
             </View>
           ) : null}
-
-          {peopleOnly ? (
-            people.length === 0 ? (
-              // Deliberately does not say "no such person". Only people who have made
-              // themselves discoverable appear here, so an absent result is not evidence
-              // that an account does not exist.
-              <AppText variant="body" color={colors.textLo} style={styles.hint}>
-                No explorers match "{text}". Only people who have made their profile
-                discoverable appear in search.
-              </AppText>
-            ) : null
-          ) : (
-            <DiscoveryList query={query} onPressItem={onPressItem} enableAddToTrip emptyText={`No results for "${text}"`} />
-          )}
+          {contextBar}
+          {results}
         </>
       ) : (
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent} keyboardShouldPersistTaps="handled">
+          {areas.length > 0 && (
+            <>
+              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.areas')}</AppText>
+              <View style={styles.catWrap}>
+                {areas.map((a) => (
+                  <Pressable key={a.key} onPress={() => setAreaKey(a.key)} accessibilityRole="button"
+                    accessibilityLabel={`${areaName(a, language)}, ${t('srch.areaPlaces', { n: a.count })}`}
+                    style={({ pressed }) => [styles.areaChip, pressed && { opacity: 0.8 }]}>
+                    <AppText variant="label" color={colors.textHi}>{areaName(a, language)}</AppText>
+                    <AppText variant="caption" color={colors.textMute}>{t('srch.areaPlaces', { n: a.count })}</AppText>
+                  </Pressable>
+                ))}
+              </View>
+            </>
+          )}
+
           {saved.length > 0 && (
             <>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>SAVED SEARCHES</AppText>
+              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.savedSearches')}</AppText>
               {saved.map((s) => (
                 <View key={s.id} style={styles.savedRow}>
-                  <TouchableOpacity style={styles.savedMain} onPress={() => applySaved(s)}>
+                  <TouchableOpacity style={styles.savedMain} onPress={() => applySaved(s)} accessibilityRole="button">
                     <Icon name="bookmark" size={16} color={colors.accent2} fill />
-                    <View style={{ flex: 1 }}>
-                      <AppText variant="bodyLg" numberOfLines={1}>{s.term || 'All'}</AppText>
-                      {s.filters && (s.filters.kind !== 'all' || s.filters.category !== 'all' || s.filters.sort !== 'relevance') ? (
-                        <AppText variant="caption" color={colors.textMute} numberOfLines={1}>
-                          {[s.filters.kind !== 'all' ? (s.filters.kind === 'venue' ? 'Places' : 'Events') : null, s.filters.category !== 'all' ? categoryLabel(s.filters.category) : null, s.filters.sort !== 'relevance' ? SORT_LABEL[s.filters.sort] : null].filter(Boolean).join(' · ')}
-                        </AppText>
-                      ) : null}
-                    </View>
+                    <AppText variant="bodyLg" numberOfLines={1} style={{ flex: 1 }}>{savedLabel(s)}</AppText>
                   </TouchableOpacity>
-                  <TouchableOpacity onPress={() => removeSavedSearch(s.id).then(refreshSaved)} hitSlop={10}>
+                  <TouchableOpacity onPress={() => removeSavedSearch(s.id).then(refreshSaved)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.removeSaved')}>
                     <Icon name="close" size={16} color={colors.textMute} />
                   </TouchableOpacity>
                 </View>
@@ -202,13 +278,13 @@ export default function SearchScreen({ navigation }) {
           {recent.length > 0 && (
             <>
               <View style={styles.recentHeader}>
-                <AppText variant="caption" color={colors.textMute}>RECENT</AppText>
-                <TouchableOpacity onPress={() => clearRecentSearches().then(() => setRecent([]))}>
-                  <AppText variant="label" color={colors.accent2}>Clear</AppText>
+                <AppText variant="bodySemi" accessibilityRole="header">{t('srch.recent')}</AppText>
+                <TouchableOpacity onPress={() => clearRecentSearches().then(() => setRecent([]))} accessibilityRole="button">
+                  <AppText variant="label" color={colors.accent2}>{t('srch.clearRecent')}</AppText>
                 </TouchableOpacity>
               </View>
               {recent.map((term) => (
-                <TouchableOpacity key={term} style={styles.recentRow} onPress={() => runTerm(term)}>
+                <TouchableOpacity key={term} style={styles.recentRow} onPress={() => runTerm(term)} accessibilityRole="button">
                   <Icon name="clock" size={16} color={colors.textMute} />
                   <AppText variant="bodyLg">{term}</AppText>
                 </TouchableOpacity>
@@ -218,54 +294,42 @@ export default function SearchScreen({ navigation }) {
 
           {facets.length > 0 && (
             <>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>BROWSE BY CATEGORY</AppText>
+              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.browseCat')}</AppText>
               {isDesktop ? (
-                // Desktop has room for tiles: each shows how many live listings it holds.
                 <View style={styles.catGrid}>
                   {facets.map(({ category: c, count }) => (
-                    <Pressable
-                      key={c}
-                      onPress={() => { setFilters((f) => ({ ...f, category: c })); runTerm(categoryLabel(c)); }}
-                      accessibilityRole="button"
-                      accessibilityLabel={`${categoryLabel(c)}, ${count} listings`}
-                      style={({ hovered }) => [styles.catTile, { borderLeftColor: CATEGORY_COLORS[c] ?? CATEGORY_COLORS.other }, hovered && styles.catTileOn]}
-                    >
-                      <AppText variant="bodySemi">{categoryLabel(c)}</AppText>
-                      <AppText variant="caption" color={colors.textMute}>{count} {count === 1 ? 'listing' : 'listings'}</AppText>
+                    <Pressable key={c} onPress={() => pickCategory(c)}
+                      accessibilityRole="button" accessibilityLabel={`${catText(c, t)}, ${t('srch.listings', { n: count })}`}
+                      style={({ hovered }) => [styles.catTile, { borderStartColor: CATEGORY_COLORS[c] ?? CATEGORY_COLORS.other }, hovered && styles.catTileOn]}>
+                      <AppText variant="bodySemi">{catText(c, t)}</AppText>
+                      <AppText variant="caption" color={colors.textMute}>{t('srch.listings', { n: count })}</AppText>
                     </Pressable>
                   ))}
                 </View>
               ) : (
                 <View style={styles.catWrap}>
                   {facets.map(({ category: c }) => (
-                    <Chip key={c} label={categoryLabel(c)} tint={CATEGORY_COLORS[c]} onPress={() => { setFilters((f) => ({ ...f, category: c })); runTerm(categoryLabel(c)); }} />
+                    <Chip key={c} label={catText(c, t)} tint={CATEGORY_COLORS[c]} onPress={() => pickCategory(c)} />
                   ))}
                 </View>
               )}
             </>
           )}
 
-          {saved.length === 0 && recent.length === 0 && facets.length === 0 ? (
-            <AppText variant="body" color={colors.textLo} style={styles.hint}>Try "restaurant", "musée", "café", "park", or an event name.</AppText>
+          {saved.length === 0 && recent.length === 0 && facets.length === 0 && areas.length === 0 ? (
+            <AppText variant="body" color={colors.textLo} style={styles.hint}>{t('srch.hint')}</AppText>
           ) : null}
         </ScrollView>
       )}
 
-      <SearchFilterSheet
-        visible={filterOpen}
-        filters={filters}
-        facets={facets}
-        hasLocation={!!coords}
-        onApply={setFilters}
-        onClose={() => setFilterOpen(false)}
-      />
+      <SearchFilterSheet visible={filterOpen} filters={filters} facets={facets} hasLocation={!!coords || !!area} onApply={setFilters} onClose={() => setFilterOpen(false)} />
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   catGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
-  catTile: { width: 210, gap: 2, paddingVertical: space.md, paddingHorizontal: space.base, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderLeftWidth: 4 },
+  catTile: { width: 210, gap: 2, paddingVertical: space.md, paddingHorizontal: space.base, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderStartWidth: 4 },
   catTileOn: { backgroundColor: colors.bgElevated2 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   peopleWrap: { paddingHorizontal: space.base, paddingTop: space.sm },
@@ -274,19 +338,28 @@ const styles = StyleSheet.create({
   searchBar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, paddingBottom: space.sm },
   inputWrap: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14 },
   input: { flex: 1, paddingVertical: 10, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },
-  toolRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingBottom: space.sm, gap: space.sm },
-  filterBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md, flexShrink: 1 },
+  toolRow: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: space.base, paddingBottom: space.sm, gap: space.sm },
+  filterBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md, flexShrink: 1, minHeight: 36 },
   filterBtnOn: { borderColor: colors.accent2 },
-  saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 7, paddingHorizontal: space.sm },
+  saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 7, paddingHorizontal: space.sm, minHeight: 36 },
+  intentStrip: { flexGrow: 0, maxHeight: 52 },
+  intentContent: { paddingHorizontal: space.base, gap: space.sm, paddingBottom: space.sm, alignItems: 'center' },
   suggestStrip: { flexGrow: 0, maxHeight: 44 },
   suggestContent: { paddingHorizontal: space.base, gap: space.sm, paddingBottom: space.sm },
   suggestPill: { flexDirection: 'row', alignItems: 'center', gap: 6, maxWidth: 220, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md },
   suggestText: { flexShrink: 1 },
+  contextBar: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },
+  seg: { flexDirection: 'row', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 2 },
+  segItem: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, paddingHorizontal: space.md, borderRadius: radius.sm, minHeight: 32 },
+  segItemOn: { backgroundColor: colors.bgElevated2 },
+  planBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, minHeight: 32 },
+  mapBox: { flex: 1, marginHorizontal: space.base, marginBottom: space.base, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 1, borderColor: colors.line, minHeight: 360 },
   body: { flex: 1 },
   bodyContent: { paddingHorizontal: space.base, paddingTop: space.xs, paddingBottom: space.xxl },
   sectionLabel: { marginTop: space.base, marginBottom: space.sm },
+  areaChip: { paddingVertical: 8, paddingHorizontal: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, gap: 1, minHeight: 44, justifyContent: 'center' },
   savedRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
-  savedMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
+  savedMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 40 },
   recentHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: space.base, marginBottom: space.sm },
   recentRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   catWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },

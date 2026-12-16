@@ -3,14 +3,16 @@ import { Modal, View, ScrollView, TouchableOpacity, StyleSheet } from 'react-nat
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Chip } from '../ui/Chip';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
+import { useLocale } from '../../providers/LocaleProvider';
+import { catText } from '../moment/RouteTimeline';
 
 export const DEFAULT_FILTERS = { kind: 'all', category: 'all', sort: 'relevance' };
 
 // 'people' is handled by the SCREEN, not by the discover RPC: people come from
 // search_people(), which enforces profile_visibility and blocks server-side. The venue
 // /event query is skipped entirely when this is selected.
-const KINDS = [['all', 'Everything'], ['venue', 'Places'], ['event', 'Events'], ['people', 'People']];
-const SORTS = [['relevance', 'Best match'], ['rating', 'Top rated'], ['distance', 'Nearest'], ['recent', 'Newest']];
+const KINDS = ['all', 'venue', 'event', 'people'];
+const SORTS = ['relevance', 'rating', 'distance', 'recent'];
 
 // Advanced filters for search — kind, sort, and category, all of which the `discover`
 // RPC already understands (so results stay correctly paginated, not client-filtered).
@@ -20,6 +22,7 @@ export function SearchFilterSheet({ visible, filters, facets = [], hasLocation, 
   useEffect(() => { if (visible) setDraft(filters ?? DEFAULT_FILTERS); }, [visible, filters]);
 
   const set = (patch) => setDraft((d) => ({ ...d, ...patch }));
+  const { t } = useLocale();
 
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
@@ -27,39 +30,39 @@ export function SearchFilterSheet({ visible, filters, facets = [], hasLocation, 
       <View style={styles.sheet}>
         <View style={styles.handle} />
         <View style={styles.headRow}>
-          <AppText variant="title">Filters</AppText>
-          <TouchableOpacity onPress={() => setDraft(DEFAULT_FILTERS)}><AppText variant="label" color={colors.accent2}>Reset</AppText></TouchableOpacity>
+          <AppText variant="title" accessibilityRole="header">{t('srch.filters')}</AppText>
+          <TouchableOpacity accessibilityRole="button" onPress={() => setDraft(DEFAULT_FILTERS)}><AppText variant="label" color={colors.accent2}>{t('srch.reset')}</AppText></TouchableOpacity>
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>SHOW</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('srch.show')}</AppText>
         <View style={styles.segment}>
-          {KINDS.map(([k, lbl]) => (
-            <TouchableOpacity key={k} style={[styles.segItem, draft.kind === k && styles.segItemOn]} onPress={() => set({ kind: k })}>
-              <AppText variant="label" color={draft.kind === k ? colors.textHi : colors.textLo}>{lbl}</AppText>
+          {KINDS.map((k) => (
+            <TouchableOpacity key={k} accessibilityRole="button" aria-pressed={draft.kind === k} style={[styles.segItem, draft.kind === k && styles.segItemOn]} onPress={() => set({ kind: k })}>
+              <AppText variant="label" color={draft.kind === k ? colors.textHi : colors.textLo}>{t(`srch.k_${k}`)}</AppText>
             </TouchableOpacity>
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>SORT BY</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('srch.sortBy')}</AppText>
         <View style={styles.wrapRow}>
-          {SORTS.map(([s, lbl]) => {
+          {SORTS.map((s) => {
             const disabled = s === 'distance' && !hasLocation;
             return (
-              <Chip key={s} label={lbl} selected={draft.sort === s} onPress={() => !disabled && set({ sort: s })} style={disabled ? styles.disabled : null} />
+              <Chip key={s} label={disabled ? `${t(`srch.s_${s}`)} ${t('srch.needsLoc')}` : t(`srch.s_${s}`)} selected={draft.sort === s} onPress={() => !disabled && set({ sort: s })} style={disabled ? styles.disabled : null} />
             );
           })}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>CATEGORY</AppText>
+        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('srch.category')}</AppText>
         <ScrollView style={styles.catScroll} contentContainerStyle={styles.wrapRow}>
-          <Chip label="All" selected={draft.category === 'all'} onPress={() => set({ category: 'all' })} />
+          <Chip label={t('srch.all')} selected={draft.category === 'all'} onPress={() => set({ category: 'all' })} />
           {facets.map(({ category: c }) => (
-            <Chip key={c} label={categoryLabel(c)} tint={CATEGORY_COLORS[c]} selected={draft.category === c} onPress={() => set({ category: c })} />
+            <Chip key={c} label={catText(c, t)} tint={CATEGORY_COLORS[c]} selected={draft.category === c} onPress={() => set({ category: c })} />
           ))}
         </ScrollView>
 
-        <TouchableOpacity style={styles.apply} onPress={() => { onApply(draft); onClose(); }}>
-          <AppText variant="bodySemi" color={colors.onAccent}>Apply</AppText>
+        <TouchableOpacity accessibilityRole="button" style={styles.apply} onPress={() => { onApply(draft); onClose(); }}>
+          <AppText variant="bodySemi" color={colors.onAccent}>{t('srch.apply')}</AppText>
         </TouchableOpacity>
       </View>
     </Modal>

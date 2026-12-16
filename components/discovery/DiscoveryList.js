@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useMemo, useCallback, useEffect, useRef, useState } from 'react';
 import { View, FlatList, ActivityIndicator, useWindowDimensions, StyleSheet } from 'react-native';
 import { ExperienceCard } from './ExperienceCard';
 import { ShelfRevealContext } from './LazyShelf';
@@ -40,6 +40,7 @@ export function DiscoveryList({
   highlightKey = null,   // card to outline (map pin hovered or selected)
   scrollToKey = null,    // card to bring into view (map pin clicked)
   onHoverItem,           // card hovered/focused -> the map highlights its pin
+  filterItems = null,    // optional client-side filter (e.g. Search's "Open now")
 }) {
   const listRef = useRef(null);
   const { session } = useSession();
@@ -70,9 +71,10 @@ export function DiscoveryList({
   const { isSaved, toggle, guestNote, dismissNote } = useSaveToggle();
   const navigation = useNavigation();
   const {
-    items, isLoading, isError, error, refetch, isRefetching,
+    items: allItems, isLoading, isError, error, refetch, isRefetching,
     fetchNextPage, hasNextPage, isFetchingNextPage,
   } = useDiscovery(query);
+  const items = useMemo(() => (filterItems ? (allItems ?? []).filter(filterItems) : allItems), [allItems, filterItems]);
 
   // A pin was clicked on the map: bring its card into view.
   useEffect(() => {
