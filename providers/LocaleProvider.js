@@ -30,6 +30,11 @@ export function LocaleProvider({ children }) {
   const [language, setLang] = useState('en');
   // Dates and times follow the chosen language (set during render so the first paint matches).
   setIntlLanguage(language);
+  // Web: tell assistive tech which language the page is in (screen readers pick the voice
+  // from <html lang>). Direction stays per-component (isRTL), so only `lang` is set here.
+  useEffect(() => {
+    if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = language;
+  }, [language]);
 
   useEffect(() => {
     AsyncStorage.getItem(STORAGE_KEY).then((v) => { if (v && STRINGS[v]) setLang(v); }).catch(() => {});

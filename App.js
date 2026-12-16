@@ -4,7 +4,7 @@ import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { dismissBootScreen } from './lib/boot'
-import { GestureHandlerRootView } from 'react-native-gesture-handler'
+import { GestureRoot } from './components/ui/GestureRoot'
 import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
 import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
@@ -424,22 +424,28 @@ export default function App() {
   useEffect(() => {
     if (!fontsLoaded) return
     SplashScreen.hideAsync(); dismissBootScreen()
-    // Web: once the first screen is up, warm the chunks a visitor is likely to open next,
-    // so the tab bar and search feel instant. Idle-time only; never blocks first paint.
+    // Web: warm the chunks a visitor is likely to open next, so the tab bar and search feel
+    // instant — but only once the first screen's own data has arrived (measured: warming at
+    // first paint put six chunk downloads in the same window as Discover's first queries).
+    // Capped at 10 s so a slow or stuck query never stops the warm-up entirely.
     if (Platform.OS === 'web') {
-      const warm = () => { for (const load of [
+      let cancelled = false
+      const warm = () => { if (cancelled) return; cancelled = true; for (const load of [
         () => import('./screens/SearchScreen'), () => import('./screens/RadarScreen'), () => import('./screens/TripsScreen'),
         () => import('./screens/SavedScreen'), () => import('./screens/ProfileScreen'), () => import('./screens/BrowseScreen'),
       ]) load().catch(() => {}) }
-      const ric = typeof window !== 'undefined' && window.requestIdleCallback
-      const t = ric ? ric(warm, { timeout: 4000 }) : setTimeout(warm, 2500)
-      return () => { if (ric) window.cancelIdleCallback?.(t); else clearTimeout(t) }
+      const started = Date.now()
+      const iv = setInterval(() => {
+        const settled = queryClient.isFetching() === 0 && Date.now() - started > 1500
+        if (settled || Date.now() - started > 10000) { clearInterval(iv); const ric = window.requestIdleCallback; ric ? ric(warm, { timeout: 2000 }) : warm() }
+      }, 400)
+      return () => { cancelled = true; clearInterval(iv) }
     }
   }, [fontsLoaded])
 
   if (!fontsLoaded) return null
   return (
-    <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.bgBase }}>
+    <GestureRoot style={{ flex: 1, backgroundColor: colors.bgBase }}>
     <SafeAreaProvider>
       <QueryClientProvider client={queryClient}>
         <LocaleProvider>
@@ -453,6 +459,6 @@ export default function App() {
         </LocaleProvider>
       </QueryClientProvider>
     </SafeAreaProvider>
-    </GestureHandlerRootView>
+    </GestureRoot>
   )
 }

@@ -63,6 +63,11 @@
       <div class="boot-track" aria-hidden="true"><div class="boot-bar"></div></div>
       <div class="boot-line">Loading Purday…</div>
     </div>
+    <script>
+      // The boot screen speaks the language chosen in Purday (runs before first paint).
+      try { var L = localStorage.getItem('app.language'), B = document.getElementById('boot'), T = { fr: 'Chargement de Purday…', ar: 'جارٍ تحميل Purday…' };
+        if (T[L]) { B.querySelector('.boot-line').textContent = T[L]; B.setAttribute('lang', L); document.documentElement.lang = L; if (L === 'ar') B.setAttribute('dir', 'rtl'); } } catch (e) {}
+    </script>
     <div id="root"></div>
     <script>
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {

@@ -17,7 +17,7 @@ import { Image } from 'expo-image';
 // callers supply spacing only, and any framing belongs to a sibling element.
 //
 // Sizes honour each asset's true aspect, so `contain` never letterboxes:
-//   symbol      432x500 (0.864)  — the bare mark, reads on dark
+//   symbol      216x250 (0.864)  — the bare mark, reads on dark (master: logo-symbol.png 432x500)
 //   full-slogan 1024x1024        — mark + wordmark + slogan, DARK artwork
 //   icon        1024x1024        — the rounded app-icon badge
 //
@@ -25,7 +25,8 @@ import { Image } from 'expo-image';
 // dark cinematic UI. Use `symbol` plus real text on dark surfaces; reach for
 // full-slogan only on a light background.
 const ASSETS = {
-  symbol: require('../../assets/brand/logo-symbol.png'),
+  // 216x250 copy of the 432x500 master: still >3x the largest box (66x76) — 162 KB -> ~30 KB.
+  symbol: require('../../assets/brand/logo-symbol-216.png'),
   'full-slogan': require('../../assets/brand/logo-slogan.png'),
   icon: require('../../assets/brand/app-icon.png'),
 };
