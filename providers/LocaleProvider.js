@@ -2,6 +2,7 @@ import React, { createContext, useContext, useState, useEffect, useMemo, useCall
 import { I18nManager } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { STRINGS } from '../lib/i18n/strings';
+import { setIntlLanguage } from '../lib/i18n/intl';
 
 // App localization. Owns the single render language + a t() resolver, and exposes
 // isRTL so screens can mirror direction. Persists to AsyncStorage (works for
@@ -27,6 +28,8 @@ const LocaleContext = createContext(undefined);
 
 export function LocaleProvider({ children }) {
   const [language, setLang] = useState('en');
+  // Dates and times follow the chosen language (set during render so the first paint matches).
+  setIntlLanguage(language);
 
   useEffect(() => {
     AsyncStorage.getItem(STORAGE_KEY).then((v) => { if (v && STRINGS[v]) setLang(v); }).catch(() => {});

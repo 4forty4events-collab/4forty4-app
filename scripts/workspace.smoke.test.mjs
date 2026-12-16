@@ -15,6 +15,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OUT = process.argv[2];
+// Real English copy (with {var} interpolation), so assertions read what users read.
+const { STRINGS } = await import(new URL('../lib/i18n/strings.js', import.meta.url).href);
+const tEn = (key, vars) => {
+  const v = key.split('.').reduce((o, k) => (o == null ? o : o[k]), STRINGS.en);
+  if (typeof v !== 'string') return key;
+  return vars ? v.replace(/\{(\w+)\}/g, (m, n) => (vars[n] != null ? String(vars[n]) : m)) : v;
+};
 const require = createRequire(path.join(process.cwd(), 'noop.js'));
 const babel = require('@babel/core');
 
@@ -71,7 +78,7 @@ const mutation = () => ({ mutate: () => {}, mutateAsync: async () => {}, isPendi
 const fixture = {};
 const HOOKS = {
   useSession: () => ({ session: fixture.userId ? { user: { id: fixture.userId } } : null, profile: { is_admin: false } }),
-  useLocale: () => ({ t: (k) => k, locale: 'en' }),
+  useLocale: () => ({ t: tEn, locale: 'en', language: 'en' }),
   useQueryClient: () => ({ invalidateQueries: () => {}, setQueryData: () => {}, cancelQueries: async () => {}, getQueryData: () => undefined }),
   useTripItinerary: () => ({ data: fixture.itin, isFetched: fixture.itinFetched ?? true, isError: !!fixture.itinError, offlineSavedAt: fixture.offlineAt ?? null }),
   useTripMessages: () => ({ data: fixture.messages }),

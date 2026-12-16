@@ -1,4 +1,5 @@
 import React, { useCallback, useMemo, useState } from 'react';
+import { intlLocale } from '../lib/i18n/intl';
 import { View, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -71,14 +72,15 @@ function outingBadge(startDate, endDate, isPast, { status, earliestTime } = {}) 
     return { label: 'TODAY', tone: 'today' };
   }
   if (days === 1) return { label: 'TOMORROW', tone: 'soon' };
-  if (days >= 2 && days <= 6) return { label: start.toLocaleDateString(undefined, { weekday: 'long' }).toUpperCase(), tone: 'soon' };
+  if (days >= 2 && days <= 6) return { label: start.toLocaleDateString(intlLocale(), { weekday: 'long' }).toUpperCase(), tone: 'soon' };
   return { label: 'UPCOMING', tone: 'upcoming' };
 }
 
-function fmtDate(ymd) {
+const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
+function fmtDate(ymd, language = 'en') {
   if (!ymd) return null;
   const d = new Date(`${ymd}T00:00:00`);
-  return d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+  return d.toLocaleDateString(INTL_LOCALE[language] ?? undefined, { weekday: 'short', day: 'numeric', month: 'short' });
 }
 
 function AvatarStack({ members, extra }) {
@@ -145,7 +147,7 @@ function OutingCard({ card, onPress }) {
 export default function TripsScreen({ navigation }) {
   const { session } = useSession();
   const { market } = useMarket();
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const insets = useSafeAreaInsets();
   const userId = session?.user?.id ?? null;
   const { data: trips = [], isLoading: tripsLoading, offlineSavedAt: tripsOfflineAt } = useMyTrips(userId);
@@ -187,13 +189,13 @@ export default function TripsScreen({ navigation }) {
       const budget = Number(tr.budget) || 0;
       const spent = Number(e.spent) || 0;
       const bits = [
-        fmtDate(tr.startDate),
+        fmtDate(tr.startDate, language),
         // Friends = everyone on the outing except you; a solo outing shows no count.
         (() => {
           const n = (e.memberIds ?? []).filter((id) => id !== userId).length;
-          return n ? `${n} friend${n === 1 ? '' : 's'}` : null;
+          return n ? (n === 1 ? t('out.friends1') : t('out.friendsN', { n })) : null;
         })(),
-        e.placeCount ? `${e.placeCount} place${e.placeCount === 1 ? '' : 's'}` : null,
+        e.placeCount ? (e.placeCount === 1 ? t('out.places1') : t('out.placesN', { n: e.placeCount })) : null,
         budget > 0 ? `${Math.round(spent)} / ${Math.round(budget)} ${tr.currency}` : null,
       ].filter(Boolean);
       return {
@@ -202,7 +204,7 @@ export default function TripsScreen({ navigation }) {
         badge: outingBadge(tr.startDate, tr.endDate, past, { status: tr.status, earliestTime: e.earliestTime }),
         isBlueprint: !!tr.isPublic,
         cancelled: tr.status === 'cancelled',
-        meta: bits.join('  ·  ') || 'Tap to open', members: e.members ?? [], memberCount: e.memberCount ?? 0,
+        meta: bits.join('  ·  ') || t('out.tapToOpen'), members: e.members ?? [], memberCount: e.memberCount ?? 0,
         budget, progress: budget > 0 ? Math.min(100, Math.round((spent / budget) * 100)) : 0, over: spent > budget,
         onPress: () => openTrip(tr),
       };
@@ -213,7 +215,7 @@ export default function TripsScreen({ navigation }) {
       const progress = budget > 0 ? Math.min(100, Math.round((Number(p.spent) || 0) / budget * 100)) : 0;
       return {
         key: `plan-${p.id}`, kind: 'plan', past: false, sortKey: p.created_at || '',
-        title: p.name || 'Outing plan', emoji: emojiFor(p.name), cover: e.cover ?? null,
+        title: p.name || t('out.outingPlan'), emoji: emojiFor(p.name), cover: e.cover ?? null,
         badge: null, isBlueprint: false,
         meta: `${p.itemCount} stop${p.itemCount === 1 ? '' : 's'}  ·  ${p.spent} / ${budget} ${p.currency}`,
         budget, progress, over: (Number(p.spent) || 0) > budget,
@@ -240,13 +242,13 @@ export default function TripsScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={[styles.header, isDesktop && { paddingHorizontal: gutter, paddingTop: space.xl, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]}>
         <View style={{ flex: 1 }}>
-          <AppText variant="display" style={styles.hTitle}>Outings</AppText>
-          <AppText variant="label" color={colors.textLo}>Every plan. Every memory.</AppText>
+          <AppText variant="display" style={styles.hTitle}>{t('out.title')}</AppText>
+          <AppText variant="label" color={colors.textLo}>{t('out.tagline')}</AppText>
         </View>
         {userId ? (
           <TouchableOpacity style={styles.newBtn} onPress={() => setCreateOpen(true)} activeOpacity={0.85}>
             <Icon name="plus" size={16} color={colors.onAccent} />
-            <AppText variant="label" color={colors.onAccent}>New outing</AppText>
+            <AppText variant="label" color={colors.onAccent}>{t('out.newOuting')}</AppText>
           </TouchableOpacity>
         ) : null}
       </View>
@@ -260,8 +262,8 @@ export default function TripsScreen({ navigation }) {
             <View style={styles.aiGlow} pointerEvents="none" />
             <View style={styles.aiSpark}><Icon name="spark" size={22} color="#fff" fill /></View>
             <View style={{ flex: 1 }}>
-              <AppText variant="heading" color="#fff">Plan an outing</AppText>
-              <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>Pick a vibe and a budget. Purday builds a day from real places.</AppText>
+              <AppText variant="heading" color="#fff">{t('out.planOuting')}</AppText>
+              <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>{t('out.planOutingSub')}</AppText>
             </View>
             <Icon name="chevronRight" size={20} color="rgba(255,255,255,0.85)" />
           </TouchableOpacity>
@@ -270,8 +272,8 @@ export default function TripsScreen({ navigation }) {
           <TouchableOpacity style={[styles.blueprintRow, isDesktop && { flex: 1, marginTop: 0 }]} onPress={() => navigation.navigate('Blueprints')} activeOpacity={0.85}>
             <AppText style={styles.blueprintIcon}>◎</AppText>
             <View style={{ flex: 1 }}>
-              <AppText variant="bodySemi" color={colors.textHi}>Browse Blueprints</AppText>
-              <AppText variant="caption" color={colors.textLo}>Steal a perfect day and make it yours</AppText>
+              <AppText variant="bodySemi" color={colors.textHi}>{t('out.browseBlueprints')}</AppText>
+              <AppText variant="caption" color={colors.textLo}>{t('out.browseBlueprintsSub')}</AppText>
             </View>
             <Icon name="chevronRight" size={18} color={colors.textMute} />
           </TouchableOpacity>
@@ -281,12 +283,12 @@ export default function TripsScreen({ navigation }) {
             // Guests can plan with the AI and browse Blueprints (both above); saving an
             // outing, inviting people and splitting costs need an account.
             <View style={styles.guestCard}>
-              <AppText variant="heading">Your outings live here</AppText>
-              <AppText variant="body" color={colors.textLo}>Sign in to save plans, invite friends, chat about the day and split the costs.</AppText>
+              <AppText variant="heading">{t('out.guestTitle')}</AppText>
+              <AppText variant="body" color={colors.textLo}>{t('out.guestBody')}</AppText>
               <Button label="Sign in" onPress={() => navigation.navigate('SignIn')} full={false} />
             </View>
           ) : isLoading ? (
-            <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+            <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
           ) : cards.length === 0 ? (
             <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('coordination.noTrips')}</AppText></View>
           ) : (

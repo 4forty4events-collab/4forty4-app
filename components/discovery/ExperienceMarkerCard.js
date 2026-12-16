@@ -1,4 +1,5 @@
 import React from 'react';
+import { intlLocale } from '../../lib/i18n/intl';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
@@ -29,8 +30,8 @@ function whenText(startsAt) {
   const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - today) / 86400000);
   if (days === 0) return 'Today';
   if (days === 1) return 'Tomorrow';
-  if (days > 1 && days < 7) return d.toLocaleDateString(undefined, { weekday: 'long' });
-  return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+  if (days > 1 && days < 7) return d.toLocaleDateString(intlLocale(), { weekday: 'long' });
+  return d.toLocaleDateString(intlLocale(), { day: 'numeric', month: 'short' });
 }
 
 // The preview raised by tapping an experience marker.

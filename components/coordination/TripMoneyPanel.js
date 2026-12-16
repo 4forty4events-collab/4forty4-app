@@ -2,6 +2,7 @@
 // A shared record, not a payment — Purday never moves money. Every figure is derived
 // from rows people entered (trip_expenses); nothing is estimated or invented.
 import React, { useMemo, useState } from 'react';
+import { useLocale } from '../../providers/LocaleProvider';
 import { View, ScrollView, Pressable, TextInput, StyleSheet, Alert, Platform } from 'react-native';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
@@ -14,14 +15,15 @@ import { toMinor, fromMinor, formatMoney } from '../../lib/money';
 const money = (minor, cur) => formatMoney(fromMinor(minor, cur), cur) ?? '—';
 
 export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit, isParticipant }) {
+  const { t: tr } = useLocale();
   const { data: expenses = [], isLoading, error } = useTripExpenses(tripId, isParticipant);
   const del = useDeleteTripExpense(tripId);
   const [addOpen, setAddOpen] = useState(false);
 
   const nameOf = useMemo(() => {
-    const m = new Map((participants ?? []).map((p) => [p.userId, p.userId === userId ? 'You' : (p.name ?? 'Explorer')]));
-    return (id) => m.get(id) ?? 'Former member';
-  }, [participants, userId]);
+    const m = new Map((participants ?? []).map((p) => [p.userId, p.userId === userId ? tr('money.you') : (p.name ?? tr('out.explorer'))]));
+    return (id) => m.get(id) ?? tr('money.formerMember');
+  }, [participants, userId, tr]);
 
   // Expenses in another currency (if the outing's currency changed) are shown but kept
   // out of the maths rather than silently converted.
@@ -35,57 +37,57 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
   if (!isParticipant) {
     return (
       <View style={styles.center}>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>Only people on this outing can see its money.</AppText>
+        <AppText variant="body" color={colors.textLo} style={styles.centerText}>{tr('money.membersOnly')}</AppText>
       </View>
     );
   }
 
   const confirmDelete = (e) => {
-    const go = () => del.mutate(e.id, { onError: (err) => Alert.alert('Could not delete', String(err?.message ?? err)) });
+    const go = () => del.mutate(e.id, { onError: (err) => Alert.alert(tr('money.couldNotDelete'), String(err?.message ?? err)) });
     if (Platform.OS === 'web') { go(); return; }
-    Alert.alert('Delete expense?', `${e.title} · ${money(e.amountMinor, e.currency)}`, [
-      { text: 'Cancel', style: 'cancel' },
-      { text: 'Delete', style: 'destructive', onPress: go },
+    Alert.alert(tr('money.deleteQ'), `${e.title} · ${money(e.amountMinor, e.currency)}`, [
+      { text: tr('money.cancel'), style: 'cancel' },
+      { text: tr('money.delete'), style: 'destructive', onPress: go },
     ]);
   };
 
   return (
     <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
       <View style={styles.summary}>
-        <AppText variant="caption" color={colors.textMute}>SPENT TOGETHER</AppText>
+        <AppText variant="caption" color={colors.textMute}>{tr('money.spentTogether')}</AppText>
         {/* While loading the total is unknown: show a dash, never a made-up 0. */}
         <AppText variant="title" color={colors.textHi}>{isLoading ? '—' : money(total, currency)}</AppText>
         {me ? (
           <AppText variant="bodyMed" color={me.netMinor > 0 ? colors.success : me.netMinor < 0 ? colors.accent : colors.textLo}>
-            {me.netMinor > 0 ? `You're owed ${money(me.netMinor, currency)}`
-              : me.netMinor < 0 ? `You owe ${money(-me.netMinor, currency)}`
-              : 'You\'re even'}
+            {me.netMinor > 0 ? tr('money.owed', { v: money(me.netMinor, currency) })
+              : me.netMinor < 0 ? tr('money.owe', { v: money(-me.netMinor, currency) })
+              : tr('money.even')}
           </AppText>
         ) : null}
         <AppText variant="label" color={colors.textMute}>
-          A shared record of who paid. Purday doesn't move money — settle up however your group pays.
+          {tr('money.note')}
         </AppText>
       </View>
 
-      <Button label="Add an expense" onPress={() => setAddOpen(true)} />
+      <Button label={tr('money.add')} onPress={() => setAddOpen(true)} />
 
-      {error ? <AppText variant="body" color={colors.danger}>Couldn't load expenses: {String(error.message ?? error)}</AppText> : null}
-      {isLoading ? <AppText variant="body" color={colors.textLo}>Loading…</AppText> : null}
+      {error ? <AppText variant="body" color={colors.danger}>{tr('money.loadErr', { e: String(error.message ?? error) })}</AppText> : null}
+      {isLoading ? <AppText variant="body" color={colors.textLo}>{tr('money.loading')}</AppText> : null}
 
       {transfers.length ? (
         <View style={styles.block}>
-          <AppText variant="caption" color={colors.textMute}>TO SETTLE UP · {transfers.length} TRANSFER{transfers.length === 1 ? '' : 'S'}</AppText>
+          <AppText variant="caption" color={colors.textMute}>{transfers.length === 1 ? tr('money.settle1') : tr('money.settleN', { n: transfers.length })}</AppText>
           {transfers.map((t) => (
             <View key={`${t.from}>${t.to}`} style={styles.transfer}>
               <AppText variant="bodySemi" color={colors.textHi} style={{ flex: 1 }}>
-                {nameOf(t.from)} <AppText variant="body" color={colors.textLo}>{t.from === userId ? 'pay' : 'pays'}</AppText> {nameOf(t.to)}
+                {nameOf(t.from)} <AppText variant="body" color={colors.textLo}>{t.from === userId ? tr('money.payYou') : tr('money.pays')}</AppText> {nameOf(t.to)}
               </AppText>
               <AppText variant="num" color={colors.textHi}>{money(t.amountMinor, currency)}</AppText>
             </View>
           ))}
         </View>
       ) : same.length ? (
-        <AppText variant="bodyMed" color={colors.success}>Everyone is even.</AppText>
+        <AppText variant="bodyMed" color={colors.success}>{tr('money.allEven')}</AppText>
       ) : null}
 
       {rows.length ? (
@@ -106,9 +108,9 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
       ) : null}
 
       <View style={styles.block}>
-        <AppText variant="caption" color={colors.textMute}>EXPENSES · {expenses.length}</AppText>
+        <AppText variant="caption" color={colors.textMute}>{tr('money.expensesN', { n: expenses.length })}</AppText>
         {!isLoading && !expenses.length ? (
-          <AppText variant="body" color={colors.textLo}>Nothing recorded yet. Add the first one when someone pays for the group.</AppText>
+          <AppText variant="body" color={colors.textLo}>{tr('money.empty')}</AppText>
         ) : null}
         {other ? (
           <AppText variant="label" color={colors.textMute}>{other} in another currency — listed, not included in the totals.</AppText>
@@ -127,7 +129,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
               </View>
               <AppText variant="num" color={colors.textHi}>{money(e.amountMinor, e.currency)}</AppText>
               {canDelete ? (
-                <Pressable onPress={() => confirmDelete(e)} hitSlop={10} accessibilityRole="button" accessibilityLabel={`Delete ${e.title}`} style={styles.del}>
+                <Pressable onPress={() => confirmDelete(e)} hitSlop={10} accessibilityRole="button" accessibilityLabel={tr('money.deleteA11y', { title: e.title })} style={styles.del}>
                   <Icon name="trash" size={16} color={colors.textMute} />
                 </Pressable>
               ) : null}
@@ -150,6 +152,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
 }
 
 function AddExpenseSheet({ visible, onClose, tripId, participants, currency, userId, nameOf }) {
+  const { t: tr } = useLocale();
   const add = useAddTripExpense(tripId);
   const everyone = participants.map((p) => p.userId);
   const [title, setTitle] = useState('');
@@ -174,7 +177,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
       { title, amountMinor, currency, paidBy, splitAmong: splitIds },
       {
         onSuccess: () => { reset(); onClose(); },
-        onError: (e) => Alert.alert('Could not save', String(e?.message ?? e)),
+        onError: (e) => Alert.alert(tr('money.couldNotSave'), String(e?.message ?? e)),
       },
     );
   };
@@ -182,15 +185,15 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
   return (
     <Sheet visible={visible} onClose={onClose} title="Add an expense">
       <View style={styles.form}>
-        <AppText variant="label" color={colors.textLo}>What was it?</AppText>
+        <AppText variant="label" color={colors.textLo}>{tr('money.what')}</AppText>
         <TextInput
           value={title}
           onChangeText={setTitle}
-          placeholder="Dinner, taxi, tickets…"
+          placeholder={tr('money.whatPh')}
           placeholderTextColor={colors.textMute}
           maxLength={80}
           style={styles.input}
-          accessibilityLabel="Expense description"
+          accessibilityLabel={tr('money.whatA11y')}
         />
         <AppText variant="label" color={colors.textLo}>Amount ({currency})</AppText>
         <TextInput
@@ -200,15 +203,15 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
           placeholderTextColor={colors.textMute}
           keyboardType="decimal-pad"
           style={styles.input}
-          accessibilityLabel={`Amount in ${currency}`}
+          accessibilityLabel={tr('money.amountA11y', { c: currency })}
         />
-        <AppText variant="label" color={colors.textLo}>Who paid?</AppText>
+        <AppText variant="label" color={colors.textLo}>{tr('money.whoPaid')}</AppText>
         <View style={styles.chips}>
           {participants.map((p) => (
             <Chip key={p.userId} on={paidBy === p.userId} label={nameOf(p.userId)} onPress={() => setPaidBy(p.userId)} role="radio" />
           ))}
         </View>
-        <AppText variant="label" color={colors.textLo}>Split between</AppText>
+        <AppText variant="label" color={colors.textLo}>{tr('money.split')}</AppText>
         <View style={styles.chips}>
           {participants.map((p) => (
             <Chip key={p.userId} on={splitIds.includes(p.userId)} label={nameOf(p.userId)} onPress={() => toggle(p.userId)} role="checkbox" />
@@ -221,7 +224,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
               : `${money(Math.min(...perHead.values()), currency)}–${money(Math.max(...perHead.values()), currency)} each (the odd unit goes to the first people)`}
           </AppText>
         ) : null}
-        <Button label="Save expense" onPress={save} disabled={!valid} loading={add.isPending} />
+        <Button label={tr('money.save')} onPress={save} disabled={!valid} loading={add.isPending} />
       </View>
     </Sheet>
   );

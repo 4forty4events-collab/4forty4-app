@@ -1,4 +1,6 @@
 import React, { useMemo } from 'react';
+import { intlLocale } from '../../lib/i18n/intl';
+import { useLocale } from '../../providers/LocaleProvider';
 import { View, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
@@ -36,7 +38,7 @@ function Tile({ value, label }) {
 
 function clockOf(date) {
   if (!date) return null;
-  return date.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+  return date.toLocaleTimeString(intlLocale(), { hour: '2-digit', minute: '2-digit' });
 }
 
 // `canEdit` (owner/editor) gates the controls that drive the outing; `canSetPresence`
@@ -53,6 +55,7 @@ export function LiveOutingPanel({
   onCheckIn, onNavigate, onComplete, onSkip, onEnd, busy,
   canEdit = false, canSetPresence = false,
 }) {
+  const { t: tl } = useLocale();
   const reduced = useReducedMotion();
   const progress = useMemo(() => outingProgress(trip, items), [trip, items]);
   const stop = useMemo(() => currentStop(items), [items]);
@@ -85,10 +88,10 @@ export function LiveOutingPanel({
     <View style={styles.panel}>
       <View style={styles.headRow}>
         <LiveDot animate={!reduced} />
-        <AppText variant="caption" color={colors.success}>LIVE NOW</AppText>
+        <AppText variant="caption" color={colors.success}>{tl('live.liveNow')}</AppText>
         <View style={{ flex: 1 }} />
         <AppText variant="caption" color={colors.textMute}>
-          {progress.total ? `STOP ${Math.min(progress.index, progress.total)} OF ${progress.total}` : null}
+          {progress.total ? tl('live.stopOf', { i: Math.min(progress.index, progress.total), n: progress.total }) : null}
         </AppText>
       </View>
 
@@ -97,21 +100,21 @@ export function LiveOutingPanel({
       </View>
 
       <View style={styles.tiles}>
-        <Tile value={progress.done || null} label="DONE" />
-        <Tile value={elapsed} label="ELAPSED" />
-        <Tile value={progress.avgStopMins != null ? `${progress.avgStopMins}m` : null} label="PER STOP" />
-        <Tile value={eta} label="FINISH ~" />
+        <Tile value={progress.done || null} label={tl('live.done')} />
+        <Tile value={elapsed} label={tl('live.elapsed')} />
+        <Tile value={progress.avgStopMins != null ? `${progress.avgStopMins}m` : null} label={tl('live.perStop')} />
+        <Tile value={eta} label={tl('live.finish')} />
       </View>
 
       {/* The current stop, and everything you can do about it right now. */}
       {stop ? (
         <View style={styles.stopCard}>
           <AppText variant="caption" color={colors.accent2}>NOW</AppText>
-          <AppText variant="heading" numberOfLines={2}>{stop.title ?? 'This stop'}</AppText>
+          <AppText variant="heading" numberOfLines={2}>{stop.title ?? tl('live.thisStop')}</AppText>
 
           {distanceM != null ? (
             <AppText variant="label" color={colors.textLo}>
-              {distanceM < 100 ? 'You’re right here' : `${formatDistance(distanceM)} away`}
+              {distanceM < 100 ? tl('live.rightHere') : tl('live.away', { d: formatDistance(distanceM) })}
               {stop.checkinVerified ? '  ·  ✓ arrival confirmed' : ''}
             </AppText>
           ) : locationStatus === 'denied' ? (
@@ -124,7 +127,7 @@ export function LiveOutingPanel({
 
           {hoursText ? (
             <AppText variant="label" color={hours && !hours.open ? colors.danger : colors.textLo}>
-              {hours?.open === false ? 'Closed now' : 'Open today'} · {hoursText}
+              {hours?.open === false ? tl('live.closedNow') : tl('live.openToday')} · {hoursText}
             </AppText>
           ) : null}
 
@@ -137,42 +140,42 @@ export function LiveOutingPanel({
           <View style={styles.actions}>
             {canEdit && !arrived ? (
               <TouchableOpacity style={[styles.action, styles.actionPrimary]} onPress={() => onCheckIn?.(stop)} disabled={busy}
-                accessibilityRole="button" accessibilityLabel={`Check in at ${stop.title ?? 'this stop'}`}>
-                {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
-                      : <AppText variant="bodySemi" color={colors.onAccent}>Check in</AppText>}
+                accessibilityRole="button" accessibilityLabel={tl('live.checkInA11y', { s: stop.title ?? tl('live.thisStop') })}>
+                {busy ? <ActivityIndicator accessibilityLabel={tl('money.loading')} size="small" color={colors.onAccent} />
+                      : <AppText variant="bodySemi" color={colors.onAccent}>{tl('live.checkIn')}</AppText>}
               </TouchableOpacity>
             ) : canEdit ? (
               <TouchableOpacity style={[styles.action, styles.actionPrimary]} onPress={() => onComplete?.(stop)} disabled={busy}
-                accessibilityRole="button" accessibilityLabel={`Finish ${stop.title ?? 'this stop'} and move on`}>
-                <AppText variant="bodySemi" color={colors.onAccent}>Done here</AppText>
+                accessibilityRole="button" accessibilityLabel={tl('live.doneA11y', { s: stop.title ?? tl('live.thisStop') })}>
+                <AppText variant="bodySemi" color={colors.onAccent}>{tl('live.doneHere')}</AppText>
               </TouchableOpacity>
             ) : null}
 
             {stop.lat != null || stop.googleMapsUrl ? (
               <TouchableOpacity style={styles.action} onPress={() => onNavigate?.(stop)}
-                accessibilityRole="button" accessibilityLabel={`Navigate to ${stop.title ?? 'this stop'}`}>
+                accessibilityRole="button" accessibilityLabel={tl('live.navA11y', { s: stop.title ?? tl('live.thisStop') })}>
                 <Icon name="directions" size={15} color={colors.textHi} />
-                <AppText variant="label" color={colors.textHi}>Take me there</AppText>
+                <AppText variant="label" color={colors.textHi}>{tl('live.takeMe')}</AppText>
               </TouchableOpacity>
             ) : null}
 
             {canEdit ? (
               <TouchableOpacity style={styles.action} onPress={() => onSkip?.(stop)} disabled={busy}
-                accessibilityRole="button" accessibilityLabel={`Skip ${stop.title ?? 'this stop'}`}>
-                <AppText variant="label" color={colors.textLo}>Skip</AppText>
+                accessibilityRole="button" accessibilityLabel={tl('live.skipA11y', { s: stop.title ?? tl('live.thisStop') })}>
+                <AppText variant="label" color={colors.textLo}>{tl('live.skip')}</AppText>
               </TouchableOpacity>
             ) : null}
           </View>
         </View>
       ) : (
         <AppText variant="body" color={colors.textLo} style={styles.allDone}>
-          {canEdit ? 'Every stop is settled. End the outing when you’re ready.' : 'Every stop is settled.'}
+          {canEdit ? tl('live.settledEdit') : tl('live.settled')}
         </AppText>
       )}
 
       <View style={styles.divider} />
 
-      <AppText variant="caption" color={colors.textMute}>WHERE EVERYONE IS</AppText>
+      <AppText variant="caption" color={colors.textMute}>{tl('live.whereEveryone')}</AppText>
       <PresenceStrip
         presence={presence}
         mine={myPresence}
@@ -184,8 +187,8 @@ export function LiveOutingPanel({
 
       {canEdit ? (
         <TouchableOpacity style={styles.endBtn} onPress={onEnd} disabled={busy}
-          accessibilityRole="button" accessibilityLabel="End this outing">
-          <AppText variant="label" color={colors.danger}>End outing</AppText>
+          accessibilityRole="button" accessibilityLabel={tl('live.endA11y')}>
+          <AppText variant="label" color={colors.danger}>{tl('live.end')}</AppText>
         </TouchableOpacity>
       ) : null}
     </View>

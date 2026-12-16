@@ -97,7 +97,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // tripId is present, and the loaded trip supplies the title.
   const { tripId, title: titleParam, myRole } = route.params ?? {};
   const { session, profile } = useSession();
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const userId = session?.user?.id ?? null;
   const isAdmin = !!profile?.is_admin;
   const [tab, setTab] = useState('itinerary');
@@ -188,7 +188,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     [messages],
   );
   const participantNames = useMemo(
-    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? 'Explorer'])),
+    () => Object.fromEntries((itin?.participants ?? []).map((p) => [p.userId, p.name ?? t('out.explorer')])),
     [itin],
   );
   // "Seen by" sits under my most recent message only, and lists people whose read marker
@@ -390,7 +390,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // Other people on the outing. The viewer is not their own friend: solo = no count.
   const friendCount = (itin?.participants ?? []).filter((p) => p.userId !== userId).length;
   const heroDate = trip?.startDate
-    ? new Date(`${trip.startDate}T00:00:00`).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })
+    ? new Date(`${trip.startDate}T00:00:00`).toLocaleDateString(({ en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' })[language] ?? undefined, { weekday: 'long', day: 'numeric', month: 'long' })
     : null;
 
   // Realtime: one channel per trip. Any INSERT/DELETE on this trip's messages or
@@ -540,7 +540,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             {stopStateLabel(it) ? (
               <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it)}</AppText>
             ) : null}
-            {saving ? <AppText variant="caption" color={colors.textMute}>Saving…</AppText> : null}
+            {saving ? <AppText variant="caption" color={colors.textMute}>{t('out.saving')}</AppText> : null}
             {stopMeta(it) ? <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{stopMeta(it)}</AppText> : null}
             {conflictIds.has(it.id) ? <AppText variant="caption" color={colors.danger}>TIME CLASH</AppText> : null}
             <StopBadges
@@ -655,7 +655,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               );
             })}
             <TouchableOpacity style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
-              <AppText variant="caption" color={colors.textHi}>Reply</AppText>
+              <AppText variant="caption" color={colors.textHi}>{t('out.reply')}</AppText>
             </TouchableOpacity>
             {canEdit ? (
               <TouchableOpacity style={styles.reactChip}
@@ -681,12 +681,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <View style={styles.planActions}>
               <TouchableOpacity style={[styles.addExpBtn, { flex: 1 }]} onPress={() => setAddOpen(true)} accessibilityRole="button">
                 <Icon name="plus" size={16} color={colors.accent} />
-                <AppText variant="bodySemi" color={colors.accent}>Add a place</AppText>
+                <AppText variant="bodySemi" color={colors.accent}>{t('out.addPlace')}</AppText>
               </TouchableOpacity>
               {(itin?.items?.length ?? 0) > 0 && !isCompleted ? (
-                <TouchableOpacity style={[styles.addExpBtn, styles.whatIfBtn]} onPress={() => setWhatIfOpen(true)} accessibilityRole="button" accessibilityLabel="What if: explore changes">
+                <TouchableOpacity style={[styles.addExpBtn, styles.whatIfBtn]} onPress={() => setWhatIfOpen(true)} accessibilityRole="button" accessibilityLabel={t('out.whatIfA11y')}>
                   <Icon name="spark" size={16} color={colors.accent2} />
-                  <AppText variant="bodySemi" color={colors.accent2}>What if…?</AppText>
+                  <AppText variant="bodySemi" color={colors.accent2}>{t('out.whatIf')}</AppText>
                 </TouchableOpacity>
               ) : null}
             </View>
@@ -696,12 +696,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <View style={styles.planSummary}>
               <AppText variant="caption" color={colors.textLo}>
                 {[
-                  `${totals.stops} stop${totals.stops === 1 ? '' : 's'}`,
-                  totals.completed ? `${totals.completed} done` : null,
-                  totals.total > 0 ? `${totals.isEstimate ? '~' : ''}${formatMoney(totals.total, trip?.currency)} pp` : null,
-                  totals.unpriced ? `${totals.unpriced} unpriced` : null,
-                  totals.finish ? `ends ~${totals.finish}` : null,
-                  totals.mustVisit ? `${totals.mustVisit} must-visit` : null,
+                  totals.stops === 1 ? t('out.stops1') : t('out.stopsN', { n: totals.stops }),
+                  totals.completed ? t('out.done', { n: totals.completed }) : null,
+                  totals.total > 0 ? t('out.pp', { v: `${totals.isEstimate ? '~' : ''}${formatMoney(totals.total, trip?.currency)}` }) : null,
+                  totals.unpriced ? t('out.unpriced', { n: totals.unpriced }) : null,
+                  totals.finish ? t('out.endsAt', { t: totals.finish }) : null,
+                  totals.mustVisit ? t('out.mustVisit', { n: totals.mustVisit }) : null,
                 ].filter(Boolean).join('  ·  ')}
               </AppText>
               {conflicts.slice(0, 2).map((c) => (
@@ -725,7 +725,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           {isAdmin ? (
             <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
               {adminDelete.isPending
-                ? <ActivityIndicator accessibilityLabel="Loading" color={colors.danger} />
+                ? <ActivityIndicator accessibilityLabel={t('out.loading')} color={colors.danger} />
                 : <AppText variant="label" color={colors.danger}>🗑  {t('coordination.deletePlan')}</AppText>}
             </TouchableOpacity>
           ) : null}
@@ -784,16 +784,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           {!canChat ? (
             <AppText variant="caption" color={colors.textMute} style={styles.chatClosed}>
               {isCompleted
-                ? 'This outing has ended. The chat is kept as a record and is read-only.'
-                : 'Only people on this outing can post in its chat.'}
+                ? t('out.chatEnded')
+                : t('out.chatMembersOnly')}
             </AppText>
           ) : null}
           {canChat && replyTo ? (
             <View style={styles.replyBar}>
               <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={{ flex: 1 }}>
-                Replying to {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
+                {t('out.replyingTo')} {replyTo.author?.name ?? (replyTo.isAiResponse ? 'Purday AI' : '—')}: {replyTo.body ?? '…'}
               </AppText>
-              <TouchableOpacity accessibilityRole="button" onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel="Cancel reply">
+              <TouchableOpacity accessibilityRole="button" onPress={() => setReplyTo(null)} hitSlop={8} accessibilityLabel={t('out.cancelReply')}>
                 <Icon name="close" size={16} color={colors.textLo} />
               </TouchableOpacity>
             </View>
@@ -808,7 +808,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               ref={composerRef}
               style={styles.composerInput}
               value={draft} onChangeText={setDraft}
-              placeholder="Ask AI anything…" placeholderTextColor={colors.textMute}
+              placeholder={t('out.askPh')} placeholderTextColor={colors.textMute}
               onSubmitEditing={onSend} returnKeyType="send"
               // Keep the keyboard up and the cursor in the box between messages.
               // Native RN 0.81 reads submitBehavior; react-native-web 0.21 only blurOnSubmit.
@@ -823,13 +823,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               disabled={!draft.trim()}
               accessibilityLabel={t('coordination.askAi')}
             >
-              {send.isPending ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
+              {send.isPending ? <ActivityIndicator accessibilityLabel={t('out.loading')} color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
             <TouchableOpacity accessibilityRole="button"
               style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onSend}
               disabled={!draft.trim()}
-              accessibilityLabel="Send"
+              accessibilityLabel={t('out.send')}
             >
               <Icon name="send" size={18} color={colors.onAccent} />
             </TouchableOpacity>
@@ -849,7 +849,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   if ((itinFetched && !trip) || itinError) {
     return (
       <SafeAreaView style={[styles.container, styles.unavailable]} edges={['top', 'left', 'right']}>
-        <AppText variant="title" style={{ textAlign: 'center' }}>This outing isn't available</AppText>
+        <AppText variant="title" style={{ textAlign: 'center' }}>{t('out.unavailable')}</AppText>
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
           {itinError ? "It couldn't be loaded. Check your connection and try again." : "It may have been cancelled, or you're no longer part of it."}
         </AppText>
@@ -894,14 +894,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <View style={styles.blueprintIconWrap}><Icon name="spark" size={16} color={colors.accent} fill /></View>
           <View style={{ flex: 1 }}>
             <AppText variant="bodySemi">{t('coordination.publicBlueprint')}</AppText>
-            <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{isPublic ? 'Public · anyone can clone this' : t('coordination.publicHint')}</AppText>
+            <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{isPublic ? t('out.publicClone') : t('coordination.publicHint')}</AppText>
           </View>
           <Switch accessibilityLabel={t('coordination.publicBlueprint')} value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
         </View>
       ) : isPublic ? (
         <View style={styles.blueprintCard}>
           <View style={styles.blueprintIconWrap}><Icon name="spark" size={16} color={colors.accent} fill /></View>
-          <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>Public blueprint · anyone can clone this</AppText>
+          <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('out.publicBlueprint')}</AppText>
         </View>
       ) : null}
 
@@ -930,11 +930,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
                 style={styles.metaPill}
                 onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }}
               >
-                <AppText variant="caption" color={colors.textLo}>{budgetTotal > 0 ? 'Edit budget' : '＋ Set budget'}</AppText>
+                <AppText variant="caption" color={colors.textLo}>{budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget')}</AppText>
               </TouchableOpacity>
               <TouchableOpacity style={styles.metaPill} onPress={confirmCancelOuting} disabled={setStatus.isPending}>
                 <AppText variant="caption" color={isCancelled ? colors.accent2 : colors.danger}>
-                  {isCancelled ? 'Restore outing' : 'Cancel outing'}
+                  {isCancelled ? t('out.restore') : t('out.cancelOuting')}
                 </AppText>
               </TouchableOpacity>
               {/* Starting is only offered when there is actually something to start:
@@ -946,10 +946,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
                   onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert('Could not start', String(e?.message ?? e)) })}
                   disabled={startOuting.isPending}
                   accessibilityRole="button"
-                  accessibilityLabel="Start this outing"
+                  accessibilityLabel={t('out.startA11y')}
                 >
                   <AppText variant="caption" color={colors.onAccent}>
-                    {startOuting.isPending ? 'Starting...' : 'Start outing'}
+                    {startOuting.isPending ? t('out.starting') : t('out.start')}
                   </AppText>
                 </TouchableOpacity>
               ) : null}
@@ -987,7 +987,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           tabs={[
             { id: 'itinerary', label: t('coordination.itinerary') },
             ...(isDesktop ? [] : [{ id: 'chat', label: t('coordination.chat') }]),
-            ...(myParticipant ? [{ id: 'decide', label: t('travel.decideTab') }, { id: 'money', label: 'Money' }] : []),
+            ...(myParticipant ? [{ id: 'decide', label: t('travel.decideTab') }, { id: 'money', label: t('money.tab') }] : []),
           ]}
           value={tab}
           onChange={setTab}
@@ -1086,7 +1086,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           />
           <TextInput
             style={styles.editInput} value={editTime} onChangeText={setEditTime}
-            placeholder="Start time (e.g. 19:30) — optional" placeholderTextColor={colors.textMute}
+            placeholder={t('out.timePh')} placeholderTextColor={colors.textMute}
             autoCapitalize="none" keyboardType="numbers-and-punctuation"
           />
           <View style={styles.editBtnRow}>
@@ -1102,13 +1102,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <KeyboardAwareView dismissOnTap={false}>
           <Pressable style={styles.editBackdrop} onPress={() => setBudgetOpen(false)}>
             <Pressable style={styles.editSheet} onPress={() => {}}>
-              <AppText variant="title">Outing budget</AppText>
+              <AppText variant="title">{t('out.budgetTitle')}</AppText>
               <AppText variant="body" color={colors.textLo} style={styles.editVenue}>
                 Spend so far is the sum of your stops’ per-person prices. Leave empty to remove the budget.
               </AppText>
               <TextInput
                 style={styles.editInput} value={budgetDraft} onChangeText={setBudgetDraft}
-                placeholder={`Total per person (${trip?.currency ?? 'DZD'})`} placeholderTextColor={colors.textMute}
+                placeholder={t('out.budgetPh', { c: trip?.currency ?? 'DZD' })} placeholderTextColor={colors.textMute}
                 keyboardType="numeric"
               />
               <View style={styles.editBtnRow}>
