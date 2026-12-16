@@ -36,6 +36,7 @@ import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
+import { PeopleSheet } from '../components/coordination/PeopleSheet';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -97,10 +98,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // tripId is present, and the loaded trip supplies the title.
   const { tripId, title: titleParam, myRole } = route.params ?? {};
   const { session, profile } = useSession();
-  const { t, language } = useLocale();
+  const { t, language, isRTL } = useLocale();
   const userId = session?.user?.id ?? null;
   const isAdmin = !!profile?.is_admin;
   const [tab, setTab] = useState('itinerary');
+  const [peopleOpen, setPeopleOpen] = useState(false);
   // Desktop keeps the chat open beside the plan, so it is always "visible" there.
   const { isDesktop } = useLayout();
   const chatVisible = isDesktop || tab === 'chat';
@@ -734,6 +736,15 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   const decideEl = (
     <ScrollView contentContainerStyle={{ paddingBottom: 48 }}>
+      {canEdit && friendCount === 0 ? (
+        <View style={styles.togetherBox}>
+          <AppText variant="bodySemi">{t('ppl.togetherTitle')}</AppText>
+          <AppText variant="label" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
+          <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" style={styles.togetherBtn} hitSlop={4}>
+            <AppText variant="label" color={colors.accent}>{t('ppl.addTitle')}</AppText>
+          </Pressable>
+        </View>
+      ) : null}
       <TripShortlistPanel
         tripId={tripId}
         userId={userId}
@@ -868,8 +879,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           : <LinearGradient colors={['#3A2350', '#7A2A57', '#B8532E']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={['rgba(8,12,20,0.4)', 'rgba(8,12,20,0.1)', 'rgba(8,12,20,0.96)']} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn}><Icon name="chevronLeft" size={22} color="#fff" /></Pressable>
-          {friendCount ? <View style={styles.heroMembers}><Icon name="spark" size={13} color="#fff" /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
+          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color="#fff" /></Pressable>
+          {myParticipant ? (
+            <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
+              <Icon name="spark" size={13} color="#fff" />
+              <AppText variant="caption" color="#fff">{(itin?.participants ?? []).length === 1 ? t('ppl.people1') : t('ppl.people', { n: (itin?.participants ?? []).length })}</AppText>
+            </Pressable>
+          ) : friendCount ? <View style={styles.heroMembers}><Icon name="spark" size={13} color="#fff" /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
         </View>
         <View style={styles.heroBody}>
           {isCancelled ? (
@@ -882,7 +898,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <AppText variant="display" color="#fff" numberOfLines={2} style={styles.heroTitle}>{title}</AppText>
           {(heroDate || friendCount) ? (
             <AppText variant="label" color="#FFFFFF">
-              {[heroDate, friendCount ? `${friendCount} friend${friendCount === 1 ? '' : 's'}` : null].filter(Boolean).join('  ·  ')}
+              {[heroDate, friendCount ? (friendCount === 1 ? t('ppl.friend1') : t('ppl.friends', { n: friendCount })) : null].filter(Boolean).join('  ·  ')}
             </AppText>
           ) : null}
         </View>
@@ -1013,6 +1029,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       ) : null}
 
+      <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []}
+        userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); navigation.goBack(); }} />
       <OutingSummarySheet
         visible={summaryOpen}
         onClose={() => setSummaryOpen(false)}
@@ -1141,6 +1159,8 @@ const styles = StyleSheet.create({
   hero: { height: 196, justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
   heroTop: { position: 'absolute', top: space.md, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   heroBtn: { width: 38, height: 38, borderRadius: 19, backgroundColor: 'rgba(11,18,32,0.5)', alignItems: 'center', justifyContent: 'center' },
+  togetherBox: { margin: space.base, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, gap: 4 },
+  togetherBtn: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },
   heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
   heroBody: { padding: space.base, gap: 3 },
   heroTitle: { fontSize: 30, lineHeight: 34 },
