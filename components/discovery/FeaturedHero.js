@@ -5,6 +5,7 @@ import { CATEGORY_COLORS } from '../../lib/categories';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { hasCoverImage } from '../../lib/feed';
+import { LtrBox, RtlCell, useShelfRtl } from '../ui/Direction';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -52,7 +53,7 @@ function FeaturedCard({ item, width, height, onPress }) {
           ) : <View />}
           <View style={styles.seeMore}>
             <AppText variant="label" color={colors.onAccent}>{tr('ui.seeMore')}</AppText>
-            <Icon name="chevronRight" size={15} color={colors.onAccent} />
+            <Icon name="forward" size={15} color={colors.onAccent} />
           </View>
         </View>
       </View>
@@ -80,6 +81,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, containerWidth
   const CARD_H = Math.min(Math.round(CARD_W * 0.62), maxHeight ?? Infinity);
   const STRIDE = CARD_W + GAP;
 
+  const rtl = useShelfRtl();
   const listRef = useRef(null);
   const idx = useRef(0);
   const resumeT = useRef(null);
@@ -117,14 +119,16 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, containerWidth
 
   return (
     <Animated.View style={{ opacity: fade }}>
+      <LtrBox>
       <FlatList
         ref={listRef}
         data={slides}
+        inverted={rtl}
         keyExtractor={(it) => `${it.kind}-${it.id}`}
         renderItem={({ item }) => (
-          <View style={{ width: CARD_W, marginRight: GAP }}>
+          <RtlCell style={[{ width: CARD_W }, rtl ? { marginLeft: GAP } : { marginRight: GAP }]}>
             <FeaturedCard item={item} width={CARD_W} height={CARD_H} onPress={() => onPressItem?.(item)} />
-          </View>
+          </RtlCell>
         )}
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -141,6 +145,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, containerWidth
           scheduleResume();
         }}
       />
+      </LtrBox>
       {slides.length > 1 && (
         <View style={styles.dots}>
           {slides.map((s, i) => (
@@ -155,7 +160,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, containerWidth
 const styles = StyleSheet.create({
   content: { paddingHorizontal: space.base },
   card: { borderRadius: radius.xl, overflow: 'hidden', justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
-  tag: { position: 'absolute', top: space.md, left: space.md, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 5, paddingHorizontal: 11 },
+  tag: { position: 'absolute', top: space.md, start: space.md, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 5, paddingHorizontal: 11 },
   body: { padding: space.base },
   title: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: '#fff' },
   whereRow: { flexDirection: 'row', alignItems: 'center', gap: 5, marginTop: 4 },

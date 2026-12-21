@@ -184,7 +184,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
   };
 
   return (
-    <Sheet visible={visible} onClose={onClose} title="Add an expense">
+    <Sheet visible={visible} onClose={onClose} title={tr('pp.expense')}>
       <View style={styles.form}>
         <AppText variant="label" color={colors.textLo}>{tr('money.what')}</AppText>
         <TextInput

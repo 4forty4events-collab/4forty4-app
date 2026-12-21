@@ -1,11 +1,12 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { View, ScrollView, TouchableOpacity, Image, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, ScrollView, TouchableOpacity, Image, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { OrderDetailSheet } from '../components/merch/OrderDetailSheet';
 import { ORDER_STATUS_LABEL, orderStatusColor, formatOrderDate } from '../components/merch/orderMeta';
 import { fetchMerchOrders } from '../lib/merch/merchRepository';
+import { Spinner } from '../components/ui/Spinner';
 
 const FILTERS = [['all', 'All'], ['new', 'New'], ['paid', 'Paid'], ['shipped', 'Shipped'], ['cancelled', 'Cancelled']];
 
@@ -30,7 +31,7 @@ export default function MerchOrdersScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">Orders</AppText>
         <TouchableOpacity onPress={load} hitSlop={10}>
@@ -50,7 +51,7 @@ export default function MerchOrdersScreen({ navigation }) {
 
       <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.list}>
         {loading ? (
-          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginTop: space.xxl }} />
+          <Spinner color={colors.accent} style={{ marginTop: space.xxl }} />
         ) : error ? (
           <AppText variant="body" color={colors.danger} style={styles.empty}>{error}</AppText>
         ) : orders.length === 0 ? (
@@ -77,7 +78,7 @@ export default function MerchOrdersScreen({ navigation }) {
                   {[o.phone, formatOrderDate(o.createdAt)].filter(Boolean).join('  ·  ')}
                 </AppText>
               </View>
-              <Icon name="chevronRight" size={18} color={colors.textMute} />
+              <Icon name="forward" size={18} color={colors.textMute} />
             </TouchableOpacity>
           ))
         )}

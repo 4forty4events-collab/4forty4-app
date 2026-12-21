@@ -1,10 +1,11 @@
 import React from 'react';
-import { View, ScrollView, TouchableOpacity, ActivityIndicator, Linking, StyleSheet } from 'react-native';
+import { View, ScrollView, TouchableOpacity, Linking, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useSafetyContacts } from '../lib/safety/hooks';
 import { AppText, colors, space, radius } from '../lib/theme';
+import { Spinner } from '../components/ui/Spinner';
 
 const CAT_ICON = {
   police: '🚓', ambulance: '🚑', fire: '🚒', civil_protection: '🛟', emergency: '🆘',
@@ -27,7 +28,7 @@ export default function SafetyScreen({ navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('safety.directory')} · {market}</AppText>

@@ -1,11 +1,13 @@
 import React from 'react';
-import { View, Image, FlatList, TouchableOpacity, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, Image, FlatList, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { usePendingTags, useRespondToTag } from '../lib/social/tagHooks';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
+import { useLocale } from '../providers/LocaleProvider';
 
 // The recipient's side: tags offered to you, and nothing else.
 //
@@ -18,21 +20,22 @@ import { Icon } from '../components/ui/Icon';
 // consent to appearing in something you have not seen.
 export default function TagRequestsScreen({ navigation }) {
   const { session } = useSession();
+  const { t } = useLocale();
   const userId = session?.user?.id ?? null;
   const { data: pending = [], isLoading, isError, refetch, isRefetching } = usePendingTags(!!userId);
   const respond = useRespondToTag();
 
   const answer = (postId, accept) => {
     respond.mutate({ postId, accept }, {
-      onError: (e) => Alert.alert('Could not respond', String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('dm.respondFail'), t('pp.tryAgain')),
     });
   };
 
   const confirmDecline = (item) => {
-    const msg = 'They will not be able to tag you in this post again.';
-    Alert.alert('Decline this tag?', msg, [
-      { text: 'Cancel', style: 'cancel' },
-      { text: 'Decline', style: 'destructive', onPress: () => answer(item.postId, false) },
+    const msg = t('dm.tagDeclineBody');
+    Alert.alert(t('dm.tagDeclineQ'), msg, [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('dm.decline'), style: 'destructive', onPress: () => answer(item.postId, false) },
     ]);
   };
 
@@ -43,8 +46,8 @@ export default function TagRequestsScreen({ navigation }) {
         <View style={styles.head}>
           <Avatar url={item.authorAvatar} name={item.authorName} size={36} />
           <View style={styles.headText}>
-            <AppText variant="bodySemi" numberOfLines={1}>{item.authorName ?? 'An explorer'}</AppText>
-            <AppText variant="caption" color={colors.textMute}>tagged you in an experience</AppText>
+            <AppText variant="bodySemi" numberOfLines={1}>{item.authorName ?? t('pp.explorer')}</AppText>
+            <AppText variant="caption" color={colors.textMute}>{t('dm.tagged')}</AppText>
           </View>
         </View>
 
@@ -68,19 +71,19 @@ export default function TagRequestsScreen({ navigation }) {
             onPress={() => answer(item.postId, true)}
             disabled={busy}
             accessibilityRole="button"
-            accessibilityLabel="Accept this tag"
+            accessibilityLabel={t('dm.accept')}
           >
-            {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
-                  : <AppText variant="bodySemi" color={colors.onAccent}>Accept</AppText>}
+            {busy ? <Spinner size="small" color={colors.onAccent} />
+                  : <AppText variant="bodySemi" color={colors.onAccent}>{t('dm.accept')}</AppText>}
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.btn}
             onPress={() => confirmDecline(item)}
             disabled={busy}
             accessibilityRole="button"
-            accessibilityLabel="Decline this tag"
+            accessibilityLabel={t('dm.decline')}
           >
-            <AppText variant="bodySemi" color={colors.textLo}>Decline</AppText>
+            <AppText variant="bodySemi" color={colors.textLo}>{t('dm.decline')}</AppText>
           </TouchableOpacity>
         </View>
       </View>
@@ -90,22 +93,22 @@ export default function TagRequestsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading">Tag requests</AppText>
+        <AppText variant="heading">{t('dm.tagReq')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : isError ? (
         // Distinct from empty: telling someone they have no requests when the query failed
         // could hide a request they need to answer.
         <View style={styles.center}>
-          <AppText variant="bodySemi" color={colors.danger}>Couldn’t load your tag requests.</AppText>
+          <AppText variant="bodySemi" color={colors.danger}>{t('dm.tagLoadFail')}</AppText>
           <TouchableOpacity onPress={refetch} style={styles.retry}>
-            <AppText variant="bodySemi" color={colors.accent}>Retry</AppText>
+            <AppText variant="bodySemi" color={colors.accent}>{t('err.retry')}</AppText>
           </TouchableOpacity>
         </View>
       ) : (
@@ -118,9 +121,9 @@ export default function TagRequestsScreen({ navigation }) {
           refreshing={isRefetching}
           ListEmptyComponent={(
             <View style={styles.center}>
-              <AppText variant="body" color={colors.textLo}>No tag requests right now.</AppText>
+              <AppText variant="body" color={colors.textLo}>{t('dm.tagNone')}</AppText>
               <AppText variant="label" color={colors.textMute} style={styles.emptyHint}>
-                When someone tags you in an experience, it waits here until you accept.
+                {t('dm.tagHint')}
               </AppText>
             </View>
           )}

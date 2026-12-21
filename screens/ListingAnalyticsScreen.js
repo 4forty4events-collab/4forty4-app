@@ -1,10 +1,11 @@
 import React from 'react';
-import { View, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocale } from '../providers/LocaleProvider';
 import { useListingAnalytics } from '../lib/organizer/hooks';
 import { AnalyticsChart } from '../components/organizer/AnalyticsChart';
 import { AppText, colors, space, radius } from '../lib/theme';
+import { Spinner } from '../components/ui/Spinner';
 
 // Merchant analytics for one listing: summary tiles + a daily views chart.
 export default function ListingAnalyticsScreen({ route, navigation }) {
@@ -29,7 +30,7 @@ export default function ListingAnalyticsScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           {title ? <AppText variant="heading">{title}</AppText> : null}

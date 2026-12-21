@@ -1,30 +1,22 @@
 import React, { useMemo, useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useConversations } from '../lib/social/hooks';
 import { useMessageRequestCount } from '../lib/social/tagHooks';
-import { Avatar } from '../components/social/PostCard';
+import { Avatar, timeAgo } from '../components/social/PostCard';
 import { AppText, colors, space, useLayout } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import DmThreadScreen from './DmThreadScreen';
+import { Spinner } from '../components/ui/Spinner';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Compact relative time: 2m, 1h, 3d, else a short date.
-function ago(iso) {
-  const diff = Date.now() - new Date(iso).getTime();
-  const m = Math.floor(diff / 60000);
-  if (m < 1) return 'now';
-  if (m < 60) return `${m}m`;
-  const h = Math.floor(m / 60);
-  if (h < 24) return `${h}h`;
-  const d = Math.floor(h / 24);
-  if (d < 7) return `${d}d`;
-  return new Date(iso).toLocaleDateString();
-}
 
 // The user's 1:1 DM conversations — reached from the Feed chat icon. Tapping a row
 // opens the thread. (Story replies create these; there's no separate inbox concept.)
 export default function ConversationsScreen({ navigation }) {
+  const { t } = useLocale();
   // Desktop is master-detail: the inbox stays put and the thread opens beside it.
   const { isDesktop } = useLayout();
   const [active, setActive] = useState(null); // { otherUserId, otherName }
@@ -37,7 +29,7 @@ export default function ConversationsScreen({ navigation }) {
   const { data: requestCount = 0 } = useMessageRequestCount(!!meId);
 
   const open = (c) => {
-    const params = { otherUserId: c.otherId, otherName: c.name ?? 'Chat' };
+    const params = { otherUserId: c.otherId, otherName: c.name ?? t('dm.chat') };
     if (isDesktop) setActive(params); else navigation.navigate('DmThread', params);
   };
   // The embedded thread's "back"/blocked exits close the pane instead of popping the stack.
@@ -50,13 +42,13 @@ export default function ConversationsScreen({ navigation }) {
       activeOpacity={0.7}
       accessibilityRole="button"
       aria-pressed={isDesktop && active?.otherUserId === c.otherId}
-      accessibilityLabel={`${c.name ?? 'Traveler'}${c.unread > 0 ? `, ${c.unread} unread` : ''}`}
+      accessibilityLabel={c.unread > 0 ? t('dm.unreadN', { name: c.name ?? t('dm.someone'), n: c.unread }) : (c.name ?? t('dm.someone'))}
     >
       <Avatar url={c.avatarUrl} name={c.name} size={48} />
       <View style={styles.rowBody}>
         <View style={styles.rowTop}>
-          <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{c.name ?? 'Traveler'}</AppText>
-          <AppText variant="caption" color={colors.textMute}>{ago(c.lastAt)}</AppText>
+          <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{c.name ?? t('dm.someone')}</AppText>
+          <AppText variant="caption" color={colors.textMute}>{timeAgo(c.lastAt, t)}</AppText>
         </View>
         <AppText
           variant="label"
@@ -64,7 +56,7 @@ export default function ConversationsScreen({ navigation }) {
           numberOfLines={1}
           style={styles.preview}
         >
-          {c.lastMine ? 'You: ' : ''}{c.lastBody}
+          {c.lastMine ? t('dm.you') : ''}{c.lastBody}
         </AppText>
       </View>
       {c.unread > 0 ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{c.unread}</AppText></View> : null}
@@ -74,15 +66,15 @@ export default function ConversationsScreen({ navigation }) {
   const inbox = (
     <>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <AppText style={styles.back}>‹</AppText>
         </TouchableOpacity>
-        <AppText variant="heading">Messages</AppText>
+        <AppText variant="heading">{t('dm.messages')}</AppText>
         <View style={{ width: 26 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={conversations}
@@ -99,19 +91,19 @@ export default function ConversationsScreen({ navigation }) {
               style={styles.requestRow}
               onPress={() => navigation.navigate('MessageRequests')}
               accessibilityRole="button"
-              accessibilityLabel={`${requestCount} message ${requestCount === 1 ? 'request' : 'requests'}`}
+              accessibilityLabel={`${t('dm.requests')}: ${requestCount}`}
             >
               <View style={styles.requestBadge}>
                 <AppText variant="caption" color={colors.onAccent}>{requestCount}</AppText>
               </View>
-              <AppText variant="bodySemi" style={{ flex: 1 }}>Message requests</AppText>
-              <AppText variant="label" color={colors.textLo}>Review</AppText>
+              <AppText variant="bodySemi" style={{ flex: 1 }}>{t('dm.requests')}</AppText>
+              <AppText variant="label" color={colors.textLo}>{t('dm.review')}</AppText>
             </TouchableOpacity>
           ) : null}
           ListEmptyComponent={(
             <View style={styles.center}>
-              <AppText variant="body" color={colors.textLo} style={styles.emptyText}>No messages yet.</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>Reply to a story to start a conversation.</AppText>
+              <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
+              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>{t('dm.replyStart')}</AppText>
             </View>
           )}
         />
@@ -131,8 +123,8 @@ export default function ConversationsScreen({ navigation }) {
         ) : (
           <View style={styles.center}>
             <Icon name="comment" size={36} color={colors.textMute} />
-            <AppText variant="heading" style={styles.emptyText}>Your messages</AppText>
-            <AppText variant="label" color={colors.textLo} style={styles.emptyText}>Pick a conversation to read it here.</AppText>
+            <AppText variant="heading" style={styles.emptyText}>{t('dm.yours')}</AppText>
+            <AppText variant="label" color={colors.textLo} style={styles.emptyText}>{t('dm.pick')}</AppText>
           </View>
         )}
       </View>
@@ -151,7 +143,7 @@ const styles = StyleSheet.create({
   content: { paddingVertical: space.xs },
   rowActive: { backgroundColor: colors.bgElevated },
   deskRow: { flexDirection: 'row' },
-  deskList: { width: 380, borderRightWidth: 1, borderRightColor: colors.line },
+  deskList: { width: 380, borderEndWidth: 1, borderEndColor: colors.line },
   deskPane: { flex: 1, minWidth: 0 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, paddingHorizontal: space.base },
   rowBody: { flex: 1 },

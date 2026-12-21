@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { View, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, StyleSheet } from 'react-native';
 import { StarRating } from './StarRating';
 import { ReviewCard } from './ReviewCard';
 import { ReviewComposer } from './ReviewComposer';
@@ -8,6 +8,7 @@ import { useSession } from '../../providers/SessionProvider';
 import { useReviews, useMyReview, useMyHelpful } from '../../lib/community/hooks';
 import { AppText, colors, space } from '../../lib/theme';
 import { Button } from '../ui/Button';
+import { Spinner } from '../ui/Spinner';
 
 // Reviews block for a venue/event Detail: rating summary, a write/edit CTA, and
 // the list of reviews with helpful counters. Renders inline (mapped, not a nested
@@ -54,7 +55,7 @@ export function ReviewsSection({ item, navigation }) {
       />
 
       {isLoading ? (
-        <ActivityIndicator accessibilityLabel="Loading" style={{ marginVertical: space.base }} color={colors.accent} />
+        <Spinner style={{ marginVertical: space.base }} color={colors.accent} />
       ) : reviews.length === 0 ? (
         <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('community.noReviews')}</AppText>
       ) : (

@@ -3,6 +3,7 @@ import { View, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { categoryLabel, CATEGORY_COLORS } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // The Passport — what a Purday profile is instead of a follower count. ("Explorer"
 // survives as the person and the level, not as a prefix on the object: your Passport
@@ -40,6 +41,7 @@ function Row({ label, children }) {
 }
 
 export function Passport({ passport, name, loading }) {
+  const { t } = useLocale();
   if (loading || !passport) return null;
 
   const {
@@ -56,11 +58,11 @@ export function Passport({ passport, name, loading }) {
       <View style={styles.card}>
         <LinearGradient colors={PASSPORT_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
         <View style={styles.head}>
-          <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>PASSPORT</AppText>
+          <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>{t('pp.passport')}</AppText>
         </View>
         {name ? <AppText variant="title" color={colors.textHi} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
         <AppText variant="body" color={colors.textLo} style={styles.newText}>
-          This explorer keeps their passport private.
+          {t('pp.private')}
         </AppText>
       </View>
     );
@@ -75,27 +77,27 @@ export function Passport({ passport, name, loading }) {
       <LinearGradient colors={PASSPORT_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
 
       <View style={styles.head}>
-        <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>PASSPORT</AppText>
-        <View style={styles.levelPill} accessible accessibilityLabel={`Explorer level ${level}`}>
-          <AppText variant="caption" color={colors.onAccent}>EXPLORER LEVEL {level}</AppText>
+        <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>{t('pp.passport')}</AppText>
+        <View style={styles.levelPill} accessible accessibilityLabel={t('pp.level', { n: level })}>
+          <AppText variant="caption" color={colors.onAccent}>{t('pp.level', { n: level })}</AppText>
         </View>
       </View>
       {name ? <AppText variant="title" color={colors.textHi} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
 
       {isNew ? (
         <AppText variant="body" color={colors.textLo} style={styles.newText}>
-          Hasn’t explored yet. A passport fills up with verified experiences, outings and blueprints.
+          {t('pp.isNew')}
         </AppText>
       ) : (
         <>
           <View style={styles.stats}>
             {verified > 0 ? (
-              <Stat value={verified} label="Verified" a11y={`${verified} verified ${verified === 1 ? 'experience' : 'experiences'}`} />
+              <Stat value={verified} label={t('pp.verified')} />
             ) : null}
-            {experiences > 0 ? <Stat value={experiences} label="Experiences" /> : null}
-            {outings > 0 ? <Stat value={outings} label="Outings" /> : null}
+            {experiences > 0 ? <Stat value={experiences} label={t('pp.experiences')} /> : null}
+            {outings > 0 ? <Stat value={outings} label={t('pp.outings')} /> : null}
             {cities.length > 0 ? (
-              <Stat value={cities.length} label={cities.length === 1 ? 'City' : 'Cities'} a11y={`${cities.length} cities explored`} />
+              <Stat value={cities.length} label={t('pp.cities')} />
             ) : null}
           </View>
 
@@ -104,10 +106,10 @@ export function Passport({ passport, name, loading }) {
               because a post or review of theirs is tied to a venue in that city; none
               of it can be typed in. */}
           {cities.length > 0 ? (
-            <Row label="CITIES EXPLORED">
+            <Row label={t('pp.cityStamps')}>
               <View style={styles.stamps}>
                 {cities.map((c) => (
-                  <View key={c} style={styles.stamp} accessible accessibilityLabel={`${c}, visited`}>
+                  <View key={c} style={styles.stamp} accessible accessibilityLabel={c}>
                     <AppText variant="caption" color={colors.accent} style={styles.stampText} numberOfLines={1}>{c.toUpperCase()}</AppText>
                   </View>
                 ))}
@@ -116,13 +118,13 @@ export function Passport({ passport, name, loading }) {
           ) : null}
 
           {categories.length > 0 ? (
-            <Row label="FAVORITE CATEGORIES">
+            <Row label={t('pp.favCats')}>
               <View style={styles.chips}>
                 {categories.map((c) => {
                   const tint = CATEGORY_COLORS[c] ?? CATEGORY_COLORS.other;
                   return (
                     <View key={c} style={[styles.chip, { borderColor: `${tint}88`, backgroundColor: `${tint}1A` }]}>
-                      <AppText variant="caption" color={colors.textHi}>{categoryLabel(c)}</AppText>
+                      <AppText variant="caption" color={colors.textHi}>{t(`now.c_${c}`)}</AppText>
                     </View>
                   );
                 })}
@@ -131,17 +133,17 @@ export function Passport({ passport, name, loading }) {
           ) : null}
 
           {streakWeeks > 1 ? (
-            <Row label="EXPLORATION STREAK">
+            <Row label={t('pp.streak')}>
               <AppText variant="label" color={colors.accent}>
-                Exploring {streakWeeks} weeks running
+                {t('pp.streakN', { n: streakWeeks })}
               </AppText>
             </Row>
           ) : null}
 
           {blueprints > 0 ? (
-            <Row label="PUBLIC BLUEPRINTS">
+            <Row label={t('pp.blueprints')}>
               <AppText variant="label" color={colors.textHi}>
-                {blueprints} shared{clones > 0 ? ` · copied ${clones}×` : ''}
+                {t('pp.sharedN', { n: blueprints })}{clones > 0 ? ` · ${t('pp.copiedN', { n: clones })}` : ''}
               </AppText>
             </Row>
           ) : null}
@@ -149,14 +151,14 @@ export function Passport({ passport, name, loading }) {
           {/* Two different things, kept apart rather than blended into one flattering
               number: replies they wrote, and helpful marks their reviews received. */}
           {answers > 0 ? (
-            <Row label="HELPFUL REPLIES">
-              <AppText variant="label" color={colors.textHi}>{answers} answered</AppText>
+            <Row label={t('pp.replies')}>
+              <AppText variant="label" color={colors.textHi}>{t('pp.answeredN', { n: answers })}</AppText>
             </Row>
           ) : null}
 
           {helpful > 0 ? (
-            <Row label="TRUSTED BY">
-              <AppText variant="label" color={colors.textHi}>{helpful} helpful marks</AppText>
+            <Row label={t('pp.trusted')}>
+              <AppText variant="label" color={colors.textHi}>{t('pp.helpfulN', { n: helpful })}</AppText>
             </Row>
           ) : null}
         </>
@@ -165,42 +167,17 @@ export function Passport({ passport, name, loading }) {
   );
 }
 
-// The progression ladder, shown to the viewer about THEMSELVES. Framed as progress, not
-// punishment — the app is asking you to go outside, not withholding a feature.
+// What exploring opens up for the viewer. Only the one thing that exists: starting a
+// conversation from anywhere (enforced by the database). No ladder of future features.
 export function PassportUnlocks({ passport }) {
+  const { t } = useLocale();
   if (!passport) return null;
-  const { credits = 0, unlocks = {} } = passport;
-  const steps = [
-    { at: 1, label: 'Explorer Chat', on: unlocks.chat },
-    { at: 5, label: 'Create groups', on: unlocks.groups },
-    { at: 20, label: 'Host public meetups', on: unlocks.meetups },
-  ];
-  const next = steps.find((s) => !s.on);
-
+  const open = !!passport.unlocks?.chat;
   return (
     <View style={styles.unlockCard}>
-      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>PROGRESSION</AppText>
-      {steps.map((s) => (
-        <View
-          key={s.label}
-          style={styles.unlockRow}
-          accessible
-          accessibilityLabel={`${s.label}: ${s.on ? 'unlocked' : `locked, needs ${s.at} credits`}`}
-        >
-          <AppText style={styles.unlockGlyph}>{s.on ? '✓' : '○'}</AppText>
-          <AppText variant="label" color={s.on ? colors.textHi : colors.textMute} style={styles.unlockLabel}>{s.label}</AppText>
-          <AppText variant="caption" color={colors.textMute}>{s.at}</AppText>
-        </View>
-      ))}
-      {/* Say WHY, in both directions. Locked reads as a next step, not a refusal; and
-          once earned, it says so plainly — the chat is a reward for exploring, not the
-          reason the app exists. */}
-      <AppText variant="caption" color={unlocks.chat ? LIVE_GREEN : colors.textLo} style={styles.unlockHint}>
-        {!unlocks.chat
-          ? '🔒 Complete one verified outing to unlock Explorer Chat.'
-          : next
-            ? `You’ve earned Explorer Messaging. ${credits} of ${next.at} toward ${next.label.toLowerCase()}.`
-            : 'You’ve earned everything here. Go host something.'}
+      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>{t('pp.startChats')}</AppText>
+      <AppText variant="caption" color={open ? LIVE_GREEN : colors.textLo} style={styles.unlockHint}>
+        {open ? t('pp.chatOpen') : t('pp.chatLocked')}
       </AppText>
     </View>
   );

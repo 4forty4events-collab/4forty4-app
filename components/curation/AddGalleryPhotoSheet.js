@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import { Modal, View, Pressable, TextInput, ActivityIndicator, StyleSheet } from 'react-native';
+import { Modal, View, Pressable, TextInput, StyleSheet } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { uploadBlobToR2 } from '../../lib/r2';
 import { compressForUpload } from '../../lib/image';
+import { Spinner } from '../ui/Spinner';
 
 const IMG_EXT = /\.(jpe?g|png|webp|gif|avif|heic)(\?|#|$)/i;
 
@@ -78,7 +79,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             <View style={styles.headRow}>
               {mode === 'url' ? (
                 <Pressable onPress={() => { setMode('choose'); setError(null); }} hitSlop={10} style={styles.back}>
-                  <Icon name="chevronLeft" size={22} color={colors.textHi} />
+                  <Icon name="back" size={22} color={colors.textHi} />
                 </Pressable>
               ) : <View style={styles.back} />}
               <AppText variant="title" style={styles.title}>{mode === 'url' ? 'Paste image link' : 'Add a photo'}</AppText>
@@ -93,7 +94,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                     <AppText variant="bodySemi">Choose from Gallery / Device</AppText>
                     <AppText variant="label" color={colors.textLo}>Pick a photo already on your phone.</AppText>
                   </View>
-                  <Icon name="chevronRight" size={18} color={colors.textMute} />
+                  <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
 
                 <Pressable onPress={() => { setMode('url'); setError(null); }} disabled={busy} style={({ pressed }) => [styles.option, pressed && styles.optionPressed]}>
@@ -102,7 +103,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                     <AppText variant="bodySemi">Paste Web Image Link</AppText>
                     <AppText variant="label" color={colors.textLo}>We fetch it and save it to your storage.</AppText>
                   </View>
-                  <Icon name="chevronRight" size={18} color={colors.textMute} />
+                  <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
               </>
             ) : (
@@ -122,7 +123,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                   returnKeyType="done"
                 />
                 <Pressable onPress={fetchFromUrl} disabled={busy} style={({ pressed }) => [styles.confirm, busy && styles.confirmOff, pressed && !busy && styles.confirmPressed]}>
-                  {busy ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} /> : (
+                  {busy ? <Spinner color={colors.onAccent} /> : (
                     <>
                       <Icon name="check" size={18} color={colors.onAccent} />
                       <AppText variant="label" color={colors.onAccent}>Fetch & add to gallery</AppText>
@@ -139,7 +140,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             ) : null}
 
             {busy && mode === 'choose' ? (
-              <View style={styles.busyRow}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
+              <View style={styles.busyRow}><Spinner color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
             ) : null}
 
             <View style={{ height: space.sm }} />

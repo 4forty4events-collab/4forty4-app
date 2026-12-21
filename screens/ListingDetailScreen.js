@@ -201,7 +201,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           renders below the status bar, not under it. */}
       <View style={styles.overlayRow} pointerEvents="box-none">
         <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('place.back')}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </Pressable>
 
         <View style={styles.overlayRight}>
@@ -320,7 +320,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         await addSave(session.user.id, item.kind, item.id);
         if (active) setSaveListState('favorite');
       } catch {
-        if (active) Alert.alert('Could not save', 'Please try again.');
+        if (active) Alert.alert(t('pp.notSaved'), t('pp.tryAgain'));
       } finally {
         if (active) setPendingSave(false);
       }
@@ -409,11 +409,11 @@ export default function ListingDetailScreen({ route, navigation }) {
     const prev = saveList;
     if (isFavorite) {
       setSaveListState(null);
-      removeSave(session.user.id, item.kind, item.id).catch(() => { setSaveListState(prev); Alert.alert('Could not update', 'Please try again.'); });
+      removeSave(session.user.id, item.kind, item.id).catch(() => { setSaveListState(prev); Alert.alert(t('pp.notUpdated'), t('pp.tryAgain')); });
     } else {
       setSaveListState('favorite');
       recordInteraction(session.user.id, item, 'save');
-      setSaveListRemote(session.user.id, item.kind, item.id, 'favorite').catch(() => { setSaveListState(prev); Alert.alert('Could not update', 'Please try again.'); });
+      setSaveListRemote(session.user.id, item.kind, item.id, 'favorite').catch(() => { setSaveListState(prev); Alert.alert(t('pp.notUpdated'), t('pp.tryAgain')); });
     }
   };
 
@@ -430,10 +430,10 @@ export default function ListingDetailScreen({ route, navigation }) {
     const prev = saveList;
     if (isWishlist) {
       setSaveListState(null);
-      removeSave(session.user.id, item.kind, item.id).catch(() => { setSaveListState(prev); Alert.alert('Could not update', 'Please try again.'); });
+      removeSave(session.user.id, item.kind, item.id).catch(() => { setSaveListState(prev); Alert.alert(t('pp.notUpdated'), t('pp.tryAgain')); });
     } else {
       setSaveListState('wishlist');
-      setSaveListRemote(session.user.id, item.kind, item.id, 'wishlist').catch(() => { setSaveListState(prev); Alert.alert('Could not update', 'Please try again.'); });
+      setSaveListRemote(session.user.id, item.kind, item.id, 'wishlist').catch(() => { setSaveListState(prev); Alert.alert(t('pp.notUpdated'), t('pp.tryAgain')); });
     }
   };
 
@@ -546,7 +546,7 @@ export default function ListingDetailScreen({ route, navigation }) {
       }
     } catch (e) {
       setCurating(false);
-      Alert.alert('Could not update', e.message ?? 'Please try again.');
+      Alert.alert(t('pp.notUpdated'), t('pp.tryAgain'));
     }
   };
 

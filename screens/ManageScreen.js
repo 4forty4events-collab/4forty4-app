@@ -1,6 +1,6 @@
 import React, { useCallback, useMemo, useState } from 'react';
 import {
-  View, Image, FlatList, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet, Alert,
+  View, Image, FlatList, ScrollView, TouchableOpacity, StyleSheet, Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -19,6 +19,7 @@ import { AppText, colors, space, radius } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
 
 const TABS = [
   { key: 'venues', label: 'Venues' },
@@ -262,7 +263,7 @@ export default function ManageScreen({ navigation }) {
       </View>
 
       {loading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : error ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error}</AppText>

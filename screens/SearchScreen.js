@@ -166,7 +166,7 @@ export default function SearchScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.searchBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.back')}>
-          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={26} color={colors.textHi} />
+          <Icon name="back" size={26} color={colors.textHi} />
         </TouchableOpacity>
         <View style={styles.inputWrap}>
           <TextInput
@@ -232,7 +232,7 @@ export default function SearchScreen({ navigation }) {
                 <TouchableOpacity key={u.id} style={styles.personRow} onPress={() => navigation.navigate('PublicProfile', { userId: u.id })} activeOpacity={0.75} accessibilityRole="link">
                   <Avatar url={u.avatarUrl} name={u.name} size={40} />
                   <AppText variant="bodySemi" numberOfLines={1} style={styles.personName}>{u.name ?? t('srch.explorer')}</AppText>
-                  <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
+                  <Icon name="forward" size={18} color={colors.textMute} />
                 </TouchableOpacity>
               ))}
             </View>

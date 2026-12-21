@@ -26,7 +26,7 @@ function Card({ title, children, action }) {
 }
 
 export function FeedSidebar({ navigation, userId, market, onCreate }) {
-  const { t, isRTL } = useLocale();
+  const { t, isRTL, language } = useLocale();
   const { data: people = [] } = useActiveTravelers(market, userId);
   const tonightQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
   const { items: events = [] } = useDiscovery(tonightQuery, { staleTime: 120_000 });
@@ -54,7 +54,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
               <View style={{ flex: 1, minWidth: 0 }}>
                 <AppText variant="bodySemi" numberOfLines={1}>{e.title}</AppText>
                 <AppText variant="caption" color={colors.textMute} numberOfLines={1}>
-                  {[e.startTime ? formatEventDate(e.startTime, e.market) : null, e.venueName].filter(Boolean).join(' · ')}
+                  {[e.startTime ? formatEventDate(e.startTime, e.market, language) : null, e.venueName].filter(Boolean).join(' · ')}
                 </AppText>
               </View>
             </Pressable>
@@ -76,7 +76,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
                 ? <Image source={{ uri: p.avatar_url }} style={styles.avatar} />
                 : <View style={[styles.avatar, styles.avatarFallback]}><AppText variant="label">{(p.full_name || 'T').slice(0, 1).toUpperCase()}</AppText></View>}
               <AppText variant="bodyMed" numberOfLines={1} style={{ flex: 1 }}>{p.full_name || t('ui.traveler')}</AppText>
-              <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textMute} />
+              <Icon name="forward" size={16} color={colors.textMute} />
             </Pressable>
           ))}
         </Card>
@@ -94,7 +94,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
 }
 
 const styles = StyleSheet.create({
-  col: { width: 340, flexGrow: 0, borderLeftWidth: 1, borderLeftColor: colors.line },
+  col: { width: 340, flexGrow: 0, borderStartWidth: 1, borderStartColor: colors.line },
   colContent: { padding: space.lg, gap: space.base },
   card: { gap: space.sm, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   cardHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },

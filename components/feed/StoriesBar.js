@@ -71,6 +71,6 @@ const styles = StyleSheet.create({
   ringGap: { backgroundColor: colors.bgBase, alignItems: 'center', justifyContent: 'center' },
   plainRing: { alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: colors.line },
   fallback: { backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  plusBadge: { position: 'absolute', bottom: -1, right: -1, width: 20, height: 20, borderRadius: 10, backgroundColor: colors.accent, borderWidth: 2, borderColor: colors.bgBase, alignItems: 'center', justifyContent: 'center' },
+  plusBadge: { position: 'absolute', bottom: -1, end: -1, width: 20, height: 20, borderRadius: 10, backgroundColor: colors.accent, borderWidth: 2, borderColor: colors.bgBase, alignItems: 'center', justifyContent: 'center' },
   addCircle: { width: 62, height: 62, borderRadius: 31, borderWidth: 1.5, borderColor: colors.accent, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgElevated },
 });

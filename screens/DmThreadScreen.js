@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { View, TextInput, Pressable, FlatList, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, TextInput, Pressable, FlatList, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -10,6 +10,8 @@ import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
 import { useMarket } from '../providers/MarketProvider';
+import { Spinner } from '../components/ui/Spinner';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Lightweight 1:1 DM thread. Reached from "Ask about this" on an experience, a story
 // reply, or a message notification (route 'DmThread', params { otherUserId, otherName,
@@ -21,9 +23,10 @@ import { useMarket } from '../providers/MarketProvider';
 // database says no if it isn't there — we surface that refusal as progress, not an error.
 export default function DmThreadScreen({ navigation, route }) {
   const { session } = useSession();
+  const { t } = useLocale();
   const meId = session?.user?.id ?? null;
   const otherUserId = route?.params?.otherUserId ?? null;
-  const otherName = route?.params?.otherName || 'Chat';
+  const otherName = route?.params?.otherName || t('dm.chat');
   const origin = route?.params?.origin ?? null;  // { postId, placeName } | null
 
   const { data: messages = [], isLoading } = useThread(meId, otherUserId);
@@ -31,7 +34,7 @@ export default function DmThreadScreen({ navigation, route }) {
   const markRead = useMarkThreadRead();
   // Opening from an experience seeds the obvious question, so the conversation starts
   // where it should — about the place, not "hey".
-  const [draft, setDraft] = useState(() => (origin?.placeName ? `How was ${origin.placeName}?` : ''));
+  const [draft, setDraft] = useState(() => (origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
   const [locked, setLocked] = useState(null);
   const [safetyOpen, setSafetyOpen] = useState(false);
 
@@ -65,15 +68,15 @@ export default function DmThreadScreen({ navigation, route }) {
     setLocked(null);
     sendRequest.mutate({ userId: otherUserId, body }, {
       onSuccess: () => setLocked(
-        'Request sent. They will see it in their message requests - you can send one message until they accept.',
+        t('dm.reqSent'),
       ),
       onError: (e) => {
         setDraft(body);
         const msg = String(e?.message ?? '');
         setLocked(
           e?.code === '42901' || msg.includes('too many requests')
-            ? 'You have sent a lot of requests today. Try again tomorrow.'
-            : msg || 'Could not send that request.',
+            ? t('dm.tooManyReq')
+            : t('dm.reqFail'),
         );
       },
     });
@@ -100,11 +103,14 @@ export default function DmThreadScreen({ navigation, route }) {
           // A block, in whichever direction. Deliberately not phrased as "you were
           // blocked": the person on the other side may be the one who blocked, and
           // confirming that is exactly what a determined harasser is fishing for.
-          setLocked('This conversation is unavailable.');
+          setLocked(t('dm.unavailable'));
         } else if (e?.code === '42901' || msg.includes('too many new people')) {
-          setLocked('You are messaging a lot of new people right now. Try again in a little while.');
+          setLocked(t('dm.tooManyNew'));
         } else if (e?.code === '42501' || msg.includes('Explorer Chat is locked')) {
-          setLocked('Explorer Chat is locked. Share a verified experience or finish an outing, then you can start conversations from anywhere.');
+          setLocked(t('dm.locked'));
+        } else {
+          // The draft is back in the box; say why, instead of failing silently.
+          setLocked(t('dm.sendFail'));
         }
       },
     });
@@ -115,7 +121,7 @@ export default function DmThreadScreen({ navigation, route }) {
       <View style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
         {(item.storyId || item.postId) ? (
           <AppText variant="caption" color={item.mine ? 'rgba(11,18,32,0.6)' : colors.textMute} style={styles.storyTag}>
-            {item.postId ? 'About an experience' : 'Replying to a story'}
+            {item.postId ? t('dm.aboutExp') : t('dm.replyStory')}
           </AppText>
         ) : null}
         <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>
@@ -127,11 +133,11 @@ export default function DmThreadScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel="Back"><AppText variant="label" color={colors.textHi}>‹ Back</AppText></Pressable>}
+          {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
           <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
           {otherUserId && otherUserId !== meId ? (
             <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
-              accessibilityRole="button" accessibilityLabel="Mute, block or report this person">
+              accessibilityRole="button" accessibilityLabel={t('dm.safetyA11y')}>
               <Icon name="more" size={20} color={colors.textLo} />
             </Pressable>
           ) : <View style={{ width: 40 }} />}
@@ -142,7 +148,7 @@ export default function DmThreadScreen({ navigation, route }) {
           <View style={styles.originBar}>
             <Icon name="pin" size={13} color={colors.accent2} />
             <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.originText}>
-              About their experience at {origin.placeName}
+              {t('dm.aboutAt', { place: origin.placeName })}
             </AppText>
           </View>
         ) : null}
@@ -154,12 +160,12 @@ export default function DmThreadScreen({ navigation, route }) {
         ) : null}
 
         {isLoading ? (
-          <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
+          <View style={styles.center}><Spinner color={colors.accent} /></View>
         ) : messages.length === 0 ? (
           <View style={styles.center}>
-            <AppText variant="body" color={colors.textLo} style={styles.emptyText}>No messages yet.</AppText>
+            <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
             <AppText variant="label" color={colors.textMute} style={styles.emptyText}>
-              {origin?.placeName ? 'Ask them about the place.' : 'Say hello and plan something.'}
+              {origin?.placeName ? t('dm.askPlace') : t('dm.sayHello')}
             </AppText>
           </View>
         ) : (
@@ -188,8 +194,7 @@ export default function DmThreadScreen({ navigation, route }) {
         {mode === 'request' ? (
           <View style={styles.requestBar}>
             <AppText variant="caption" color={colors.textLo} style={styles.requestText}>
-              You can send one message request. It waits in their requests until they
-              accept - it does not reach their inbox.
+              {t('dm.oneReq')}
             </AppText>
             {/* Only rendered when the server actually returned a shared fact. */}
             {perm?.context ? (
@@ -204,12 +209,12 @@ export default function DmThreadScreen({ navigation, route }) {
           <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
             <AppText variant="label" color={colors.textLo} style={styles.refusedText}>
               {perm?.reason === 'not_accepting'
-                ? 'This explorer is not accepting message requests.'
+                ? t('dm.notAccepting')
                 : perm?.reason === 'no_shared_context'
-                  ? 'You can message this explorer once you have shared an outing or a place.'
+                  ? t('dm.noShared')
                   : perm?.reason === 'already_requested'
-                    ? 'Your request is waiting for them to respond.'
-                    : 'This conversation is unavailable.'}
+                    ? t('dm.waiting')
+                    : t('dm.unavailable')}
             </AppText>
           </View>
         ) : (
@@ -218,7 +223,7 @@ export default function DmThreadScreen({ navigation, route }) {
             style={styles.input}
             value={draft}
             onChangeText={setDraft}
-            placeholder={mode === 'request' ? 'Introduce yourself…' : 'Message…'}
+            placeholder={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')}
             placeholderTextColor={colors.textMute}
             multiline
             maxLength={1000}
@@ -228,10 +233,10 @@ export default function DmThreadScreen({ navigation, route }) {
             style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendBtnOff]}
             onPress={submit}
             disabled={!draft.trim() || send.isPending}
-            accessibilityLabel="Send message"
+            accessibilityLabel={t('dm.send')}
           >
             {(send.isPending || sendRequest.isPending)
-              ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} size="small" />
+              ? <Spinner color={colors.onAccent} size="small" />
               : <Icon name="send" size={18} color={colors.onAccent} />}
           </Pressable>
         </View>

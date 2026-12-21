@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
-import { I18nManager } from 'react-native';
+import { I18nManager, Platform, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { STRINGS } from '../lib/i18n/strings';
 import { setIntlLanguage } from '../lib/i18n/intl';
@@ -8,7 +8,10 @@ import { setIntlLanguage } from '../lib/i18n/intl';
 // isRTL so screens can mirror direction. Persists to AsyncStorage (works for
 // guests + instant); the Settings language row also writes app_language to the DB
 // for cross-device. Full app-wide layout mirroring (I18nManager.forceRTL) needs a
-// reload, so we drive direction per-component from isRTL instead — live, no reload.
+// reload. On web the whole document switches direction live (`dir` on <html> for layout
+// and portals, and on a root View so react-native-web resolves start/end styles); see
+// components/ui/Direction.js for the few things that must stay left-to-right. On native,
+// direction is still per-component from isRTL.
 const RTL_LANGUAGES = new Set(['ar']);
 const STORAGE_KEY = 'app.language';
 
@@ -24,16 +27,19 @@ function interpolate(str, vars) {
   return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] != null ? String(vars[k]) : `{${k}}`));
 }
 
-const LocaleContext = createContext(undefined);
+export const LocaleContext = createContext(undefined);
 
 export function LocaleProvider({ children }) {
   const [language, setLang] = useState('en');
   // Dates and times follow the chosen language (set during render so the first paint matches).
   setIntlLanguage(language);
   // Web: tell assistive tech which language the page is in (screen readers pick the voice
-  // from <html lang>). Direction stays per-component (isRTL), so only `lang` is set here.
+  // from <html lang>) and which way it reads.
   useEffect(() => {
-    if (typeof document !== 'undefined' && document.documentElement) document.documentElement.lang = language;
+    if (typeof document !== 'undefined' && document.documentElement) {
+      document.documentElement.lang = language;
+      document.documentElement.dir = RTL_LANGUAGES.has(language) ? 'rtl' : 'ltr';
+    }
   }, [language]);
 
   useEffect(() => {
@@ -57,7 +63,13 @@ export function LocaleProvider({ children }) {
   const isRTL = RTL_LANGUAGES.has(language);
   const value = useMemo(() => ({ language, isRTL, setLanguage, t }), [language, isRTL, setLanguage, t]);
 
-  return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
+  return (
+    <LocaleContext.Provider value={value}>
+      {Platform.OS === 'web'
+        ? <View dir={isRTL ? 'rtl' : 'ltr'} style={{ flex: 1 }}>{children}</View>
+        : children}
+    </LocaleContext.Provider>
+  );
 }
 
 export function useLocale() {

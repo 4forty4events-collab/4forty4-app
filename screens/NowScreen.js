@@ -111,7 +111,7 @@ export default function NowScreen({ navigation, route }) {
 
   const header = (
     <View style={styles.head}>
-      <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel="Back" hitSlop={10} style={styles.back}>
+      <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('ppl.back')} hitSlop={10} style={styles.back}>
         <AppText variant="heading" color={colors.textLo}>‹</AppText>
       </Pressable>
       <View style={{ flex: 1 }}>

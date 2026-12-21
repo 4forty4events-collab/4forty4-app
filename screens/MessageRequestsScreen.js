@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
@@ -9,6 +9,8 @@ import { Avatar } from '../components/social/PostCard';
 import { TrustBadge } from '../components/safety/TrustBadge';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Requests from people who are not yet allowed to start a normal conversation.
 //
@@ -22,6 +24,7 @@ import { Icon } from '../components/ui/Icon';
 // already allow — the request grants no extra visibility.
 export default function MessageRequestsScreen({ navigation }) {
   const { session } = useSession();
+  const { t } = useLocale();
   const { market } = useMarket();
   const userId = session?.user?.id ?? null;
   const { data: requests = [], isLoading, isError, refetch, isRefetching } = useMessageRequests(!!userId);
@@ -33,19 +36,19 @@ export default function MessageRequestsScreen({ navigation }) {
       onSuccess: () => {
         // Accepting IS opening the conversation — going straight there is the action the
         // person just chose, rather than making them find it in the DM list afterwards.
-        if (accept) navigation.replace('DmThread', { otherUserId: senderId, otherName: name ?? 'Chat' });
+        if (accept) navigation.replace('DmThread', { otherUserId: senderId, otherName: name ?? t('dm.chat') });
       },
-      onError: (e) => Alert.alert('Could not respond', String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('dm.respondFail'), t('pp.tryAgain')),
     });
   };
 
   const confirmDecline = (item) => {
     Alert.alert(
-      'Decline this request?',
-      'They will not be able to send you another request for a while, and they are not told.',
+      t('dm.declineQ'),
+      t('dm.declineBody'),
       [
-        { text: 'Cancel', style: 'cancel' },
-        { text: 'Decline', style: 'destructive', onPress: () => answer(item.senderId, false, item.name) },
+        { text: t('common.cancel'), style: 'cancel' },
+        { text: t('dm.decline'), style: 'destructive', onPress: () => answer(item.senderId, false, item.name) },
       ],
     );
   };
@@ -58,7 +61,7 @@ export default function MessageRequestsScreen({ navigation }) {
           <Avatar url={item.avatarUrl} name={item.name} size={40} />
           <View style={styles.headText}>
             <View style={styles.nameRow}>
-              <AppText variant="bodySemi" numberOfLines={1}>{item.name ?? 'An explorer'}</AppText>
+              <AppText variant="bodySemi" numberOfLines={1}>{item.name ?? t('pp.explorer')}</AppText>
               <TrustBadge tier={item.trustTier} compact />
             </View>
             {/* Shown only when it is true. No generic "you may know each other". */}
@@ -70,7 +73,7 @@ export default function MessageRequestsScreen({ navigation }) {
             onPress={() => setSafetyFor({ id: item.senderId, name: item.name })}
             hitSlop={10}
             accessibilityRole="button"
-            accessibilityLabel={`Mute, block or report ${item.name ?? 'this person'}`}
+            accessibilityLabel={t('dm.safetyA11y')}
           >
             <Icon name="more" size={18} color={colors.textLo} />
           </TouchableOpacity>
@@ -84,19 +87,19 @@ export default function MessageRequestsScreen({ navigation }) {
             onPress={() => answer(item.senderId, true, item.name)}
             disabled={busy}
             accessibilityRole="button"
-            accessibilityLabel="Accept and open the conversation"
+            accessibilityLabel={t('dm.accept')}
           >
-            {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} />
-                  : <AppText variant="bodySemi" color={colors.onAccent}>Accept</AppText>}
+            {busy ? <Spinner size="small" color={colors.onAccent} />
+                  : <AppText variant="bodySemi" color={colors.onAccent}>{t('dm.accept')}</AppText>}
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.btn}
             onPress={() => confirmDecline(item)}
             disabled={busy}
             accessibilityRole="button"
-            accessibilityLabel="Decline this request"
+            accessibilityLabel={t('dm.decline')}
           >
-            <AppText variant="bodySemi" color={colors.textLo}>Decline</AppText>
+            <AppText variant="bodySemi" color={colors.textLo}>{t('dm.decline')}</AppText>
           </TouchableOpacity>
         </View>
       </View>
@@ -106,20 +109,20 @@ export default function MessageRequestsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading">Message requests</AppText>
+        <AppText variant="heading">{t('dm.requests')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : isError ? (
         <View style={styles.center}>
-          <AppText variant="bodySemi" color={colors.danger}>Couldn’t load your requests.</AppText>
+          <AppText variant="bodySemi" color={colors.danger}>{t('dm.reqLoadFail')}</AppText>
           <TouchableOpacity onPress={refetch} style={styles.retry}>
-            <AppText variant="bodySemi" color={colors.accent}>Retry</AppText>
+            <AppText variant="bodySemi" color={colors.accent}>{t('err.retry')}</AppText>
           </TouchableOpacity>
         </View>
       ) : (
@@ -132,10 +135,9 @@ export default function MessageRequestsScreen({ navigation }) {
           refreshing={isRefetching}
           ListEmptyComponent={(
             <View style={styles.center}>
-              <AppText variant="body" color={colors.textLo}>No message requests.</AppText>
+              <AppText variant="body" color={colors.textLo}>{t('dm.reqNone')}</AppText>
               <AppText variant="label" color={colors.textMute} style={styles.emptyHint}>
-                People who can’t message you directly can ask here first. Nothing reaches
-                your inbox until you accept.
+                {t('dm.reqHint')}
               </AppText>
             </View>
           )}

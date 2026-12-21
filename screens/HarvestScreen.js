@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  View, TextInput, TouchableOpacity, ScrollView, StyleSheet, ActivityIndicator, useWindowDimensions, Platform,
+  View, TextInput, TouchableOpacity, ScrollView, StyleSheet, useWindowDimensions, Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -9,6 +9,7 @@ import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
+import { Spinner } from '../components/ui/Spinner';
 
 const TICK_INTERVAL_MS = 12000;
 
@@ -371,7 +372,7 @@ export default function HarvestScreen({ navigation }) {
               {!ticking && (
                 <TouchableOpacity style={[styles.smallBtn, styles.resetBtn]} onPress={reset} disabled={busy}><AppText variant="label" color={colors.textHi}>{isTerminal ? 'New run' : 'Close'}</AppText></TouchableOpacity>
               )}
-              {busy && <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginLeft: 8 }} />}
+              {busy && <Spinner color={colors.accent} style={{ marginStart: 8 }} />}
             </View>
           </View>
         )}

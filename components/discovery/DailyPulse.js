@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  View, Text, Image, Pressable, Animated, Easing, FlatList, ActivityIndicator,
+  View, Text, Image, Pressable, Animated, Easing, FlatList,
   useWindowDimensions, StyleSheet,
 } from 'react-native';
 import { Scrim } from '../ui/Scrim';
@@ -9,6 +9,10 @@ import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
 import { colors, space, radius, fonts, useReducedMotion, useLayout, columnsFor } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
+import { LtrBox } from '../ui/Direction';
+import { formatEventDate } from './ExperienceCard';
+import { useLocale } from '../../providers/LocaleProvider';
+import { Spinner } from '../ui/Spinner';
 
 // ── "The Daily Pulse" ────────────────────────────────────────────────────────────
 // A luxury, living heartbeat of upcoming local culture. Two tiers: a full-bleed
@@ -21,32 +25,23 @@ import { imageVariant } from '../../lib/images/variants';
 // neons if you want to diverge harder from the house palette.
 
 const MARKET_OFFSET_H = { DZ: 1, ZW: 2 };
-const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-
 function marketDate(ms, market) {
   return new Date(ms + (MARKET_OFFSET_H[market] ?? 0) * 3600 * 1000);
-}
-function fmtDate(iso, market) {
-  const d = marketDate(new Date(iso).getTime(), market);
-  const hh = String(d.getUTCHours()).padStart(2, '0');
-  const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} · ${hh}:${mm}`;
 }
 // LIVE NOW while running; TONIGHT if it's today in the market's day; else the date.
 function eventStatus(startIso, endIso, market) {
   const now = Date.now();
   const start = new Date(startIso).getTime();
   const end = endIso ? new Date(endIso).getTime() : start + 3 * 3600 * 1000;
-  if (now >= start && now <= end) return { label: 'LIVE NOW', tone: 'live' };
+  if (now >= start && now <= end) return { key: 'pp.liveNow', tone: 'live' };
   const dNow = marketDate(now, market);
   const dStart = marketDate(start, market);
   const sameDay =
     dNow.getUTCFullYear() === dStart.getUTCFullYear() &&
     dNow.getUTCMonth() === dStart.getUTCMonth() &&
     dNow.getUTCDate() === dStart.getUTCDate();
-  if (sameDay && start >= now) return { label: 'TONIGHT', tone: 'soon' };
-  return { label: fmtDate(startIso, market), tone: 'date' };
+  if (sameDay && start >= now) return { key: 'pp.today', tone: 'soon' };
+  return { date: startIso, market, tone: 'date' };
 }
 
 // Performance-first image container. RN Image today; drop-in `expo-image` (Image +
@@ -80,12 +75,13 @@ function GlassTag({ label, style }) {
 }
 
 function StatusBadge({ status, large }) {
+  const { t, language } = useLocale();
   const live = status.tone === 'live';
   const soon = status.tone === 'soon';
   return (
     <View style={[styles.status, live && styles.statusLive, soon && styles.statusSoon, large && styles.statusLarge]}>
       {live && <LiveDot />}
-      <Text style={[styles.statusText, live && styles.statusTextLive, soon && styles.statusTextSoon]}>{status.label}</Text>
+      <Text style={[styles.statusText, live && styles.statusTextLive, soon && styles.statusTextSoon]}>{status.key ? t(status.key) : formatEventDate(status.date, status.market, language)}</Text>
     </View>
   );
 }
@@ -130,33 +126,34 @@ function MarqueeText({ text, style }) {
   }, [reduced, overflowing, tw, x]);
 
   return (
-    <View style={styles.marqueeWrap} onLayout={(e) => setCw(e.nativeEvent.layout.width)}>
+    <View style={styles.marqueeWrap} onLayout={(e) => setCw(e.nativeEvent.layout.width)}><LtrBox>
       {overflowing ? (
         <Animated.View style={[styles.marqueeRow, { transform: [{ translateX: x }] }]}>
-          <Text style={[style, { paddingRight: GAP }]} onLayout={(e) => setTw(e.nativeEvent.layout.width)}>{text}</Text>
-          <Text style={[style, { paddingRight: GAP }]}>{text}</Text>
+          <Text style={[style, { paddingEnd: GAP }]} onLayout={(e) => setTw(e.nativeEvent.layout.width)}>{text}</Text>
+          <Text style={[style, { paddingEnd: GAP }]}>{text}</Text>
         </Animated.View>
       ) : (
         <Text style={style} numberOfLines={1} onLayout={(e) => setTw(e.nativeEvent.layout.width)}>{text}</Text>
       )}
-    </View>
+    </LtrBox></View>
   );
 }
 
 // Tier 1 — the full-bleed Spotlight billboard.
 function SpotlightBillboard({ event, onPress, height }) {
+  const { t, language } = useLocale();
   const status = eventStatus(event.startTime, event.endTime, event.market);
-  const meta = [event.venueName, fmtDate(event.startTime, event.market)].filter(Boolean).join('   ·   ');
+  const meta = [event.venueName, formatEventDate(event.startTime, event.market, language)].filter(Boolean).join('   ·   ');
   return (
     <PressableScale onPress={() => onPress?.(event)} style={[styles.billboard, { height }]}>
       <PosterImage uri={event.imageUrl} style={StyleSheet.absoluteFill} />
       <Scrim colors={['transparent', 'rgba(0,0,0,0.35)', 'rgba(0,0,0,0.94)']} locations={[0, 0.5, 1]} />
       <View style={styles.billboardTop}>
-        <View style={styles.spotlightTag}><Text style={styles.spotlightTagText}>◆  SPOTLIGHT</Text></View>
+        <View style={styles.spotlightTag}><Text style={styles.spotlightTagText}>◆  {t('pp.spotlight')}</Text></View>
         <StatusBadge status={status} large />
       </View>
       <View style={styles.billboardBottom}>
-        {event.category ? <GlassTag label={event.category.toUpperCase()} /> : null}
+        {event.category ? <GlassTag label={t(`now.c_${event.category}`)} /> : null}
         <MarqueeText text={event.title} style={styles.billboardTitle} />
         <Text style={styles.billboardMeta} numberOfLines={1}>{meta}</Text>
       </View>
@@ -166,18 +163,19 @@ function SpotlightBillboard({ event, onPress, height }) {
 
 // Tier 2 — a magazine-cover stream card.
 function PulseCard({ event, onPress, width }) {
+  const { t, language } = useLocale();
   const status = eventStatus(event.startTime, event.endTime, event.market);
-  const meta = [event.venueName, fmtDate(event.startTime, event.market)].filter(Boolean).join('   ·   ');
+  const meta = [event.venueName, formatEventDate(event.startTime, event.market, language)].filter(Boolean).join('   ·   ');
   return (
     <PressableScale onPress={() => onPress?.(event)} style={[styles.card, width ? { width, marginHorizontal: 0, marginBottom: 0, height: Math.round(width * 0.72) } : null]}>
       <PosterImage uri={event.imageUrl} style={styles.cardPoster} />
       <Scrim colors={['transparent', 'rgba(0,0,0,0.45)', 'rgba(0,0,0,0.9)']} locations={[0, 0.45, 1]} />
       <View style={styles.cardTop}>
         <StatusBadge status={status} />
-        {event.isFeatured ? <View style={styles.boostTag}><Text style={styles.boostText}>★ BOOSTED</Text></View> : null}
+        {event.isFeatured ? <View style={styles.boostTag}><Text style={styles.boostText}>★ {t('pp.featured')}</Text></View> : null}
       </View>
       <View style={styles.cardBottom}>
-        {event.category ? <GlassTag label={event.category.toUpperCase()} style={styles.cardCatTag} /> : null}
+        {event.category ? <GlassTag label={t(`now.c_${event.category}`)} style={styles.cardCatTag} /> : null}
         <Text style={styles.cardTitle} numberOfLines={2}>{event.title}</Text>
         <Text style={styles.cardMeta} numberOfLines={1}>{meta}</Text>
       </View>
@@ -186,6 +184,7 @@ function PulseCard({ event, onPress, width }) {
 }
 
 export function DailyPulse({ market, cityLabel, onPressEvent }) {
+  const { t } = useLocale();
   const { contentW: width, isDesktop, gutter } = useLayout();
   const { spotlight, stream, loading } = useDailyPulse(market);
   // Desktop: the stream becomes a poster grid and the billboard a banner.
@@ -199,7 +198,7 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
     <View>
       <View style={styles.masthead}>
         <Text style={styles.kicker}>THE DAILY PULSE</Text>
-        <Text style={styles.h1}>Tonight in {cityLabel ?? (market === 'ZW' ? 'Harare' : 'Algiers')}</Text>
+        <Text style={styles.h1}>{t('pp.tonightIn', { city: t(market === 'ZW' ? 'pp.cityZW' : 'pp.cityDZ') })}</Text>
       </View>
       {/* The 4Forty4 Drop takes the hero slot when one is running; otherwise the boosted
           Spotlight billboard leads. Never both, so the eye lands on a single anchor. */}
@@ -224,9 +223,9 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
       ListHeaderComponent={header}
       ListEmptyComponent={
         loading
-          ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.loader} />
+          ? <Spinner color={colors.accent} style={styles.loader} />
           : !spotlight
-            ? <Text style={styles.empty}>No upcoming events yet. Check back soon.</Text>
+            ? <Text style={styles.empty}>{t('pp.noEvents')}</Text>
             : null
       }
       contentContainerStyle={styles.list}

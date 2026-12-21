@@ -36,7 +36,9 @@ export default function BlueprintsScreen({ navigation }) {
   const { market } = useMarket();
   const insets = useSafeAreaInsets();
   const userId = session?.user?.id ?? null;
-  const { data: blueprints = [], isLoading } = useBlueprints(market);
+  const { data: allBlueprints = [], isLoading } = useBlueprints(market);
+  // A plan with no stops has nothing to copy, so it isn't offered.
+  const blueprints = allBlueprints.filter((b) => b.itemCount > 0);
   const rate = useRateBlueprint();
   const clone = useCloneBlueprint(userId);
   const { t, isRTL } = useLocale();
@@ -100,7 +102,7 @@ export default function BlueprintsScreen({ navigation }) {
         <View style={styles.body}>
           <AppText variant="heading" color="#fff" numberOfLines={1} style={styles.title}>{bp.title}</AppText>
           <AppText variant="label" color="rgba(255,255,255,0.9)" style={styles.meta}>
-            {bp.itemCount} stop{bp.itemCount === 1 ? '' : 's'}
+            {t('pp.stopsN', { n: bp.itemCount })}
             {bp.ratingCount ? `  ·  ★ ${bp.ratingAvg.toFixed(1)} (${bp.ratingCount})` : ''}
             {bp.cloneCount ? `  ·  ↻ ${bp.cloneCount}` : ''}
           </AppText>
@@ -121,7 +123,7 @@ export default function BlueprintsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><AppText style={styles.back}>{isRTL ? '›' : '‹'}</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
         <View style={{ flex: 1 }}>
           <AppText variant="heading" accessibilityRole="header">{t('bp.title')}</AppText>
           <AppText variant="caption" color={colors.textLo}>{t('bp.sub')}</AppText>
@@ -160,7 +162,7 @@ const styles = StyleSheet.create({
   back: { fontSize: 26, color: colors.textHi },
   content: { padding: space.base },
   card: { height: 200, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2, marginBottom: space.md, justifyContent: 'flex-end' },
-  creator: { position: 'absolute', top: space.md, left: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 4, paddingLeft: 4, paddingRight: 10 },
+  creator: { position: 'absolute', top: space.md, start: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 4, paddingStart: 4, paddingEnd: 10 },
   body: { padding: space.base, gap: 6 },
   title: { fontSize: 20 },
   meta: {},

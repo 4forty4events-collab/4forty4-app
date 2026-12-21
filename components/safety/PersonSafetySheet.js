@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, TextInput, TouchableOpacity, Alert, StyleSheet, ActivityIndicator } from 'react-native';
+import { View, TextInput, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { Sheet } from '../ui/Sheet';
 import { Button } from '../ui/Button';
 import { Icon } from '../ui/Icon';
@@ -7,6 +7,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { REASONS } from '../../lib/safety/safetyRepository';
 import { useRelationship, useSetBlocked, useSetMuted, useReportUser } from '../../lib/safety/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { Spinner } from '../ui/Spinner';
 
 // Everything you can do ABOUT a person, in one sheet: mute, restrict, block, report.
 //
@@ -37,7 +38,7 @@ function Row({ icon, label, hint, tone = 'default', active, onPress, busy }) {
         <AppText variant="bodySemi" color={active ? colors.accent : tint}>{label}</AppText>
         <AppText variant="label" color={colors.textLo} style={styles.hint}>{hint}</AppText>
       </View>
-      {busy ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.textLo} />
+      {busy ? <Spinner size="small" color={colors.textLo} />
             : active ? <Icon name="check" size={16} color={colors.accent} /> : null}
     </TouchableOpacity>
   );
@@ -63,20 +64,20 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
   const muted = !!rel?.muted;
   const restricted = !!rel?.restricted;
 
-  const fail = (e) => Alert.alert('Error', String(e?.message ?? e));
+  const fail = (e) => Alert.alert(t('pp.notUpdated'), t('pp.tryAgain'));
 
   // Blocking is the one irreversible-feeling action here, so it confirms first and says
   // what it will do to the follow edges — which the server removes, not the client.
   const onBlockPress = () => {
     if (blocked) {
       Alert.alert(t('safety.unblockConfirm', { name: display }), undefined, [
-        { text: 'Cancel', style: 'cancel' },
+        { text: t('common.cancel'), style: 'cancel' },
         { text: t('safety.unblock'), onPress: () => setBlocked.mutate({ targetId: userId, blocked: false }, { onError: fail }) },
       ]);
       return;
     }
     Alert.alert(t('safety.blockConfirm', { name: display }), t('safety.blockConfirmBody'), [
-      { text: 'Cancel', style: 'cancel' },
+      { text: t('common.cancel'), style: 'cancel' },
       {
         text: t('safety.block'),
         style: 'destructive',
@@ -108,7 +109,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
   return (
     <Sheet visible={visible} onClose={close} title={title}>
       {isLoading && mode === 'menu' ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner color={colors.accent} /></View>
       ) : mode === 'report' ? (
         <View>
           <AppText variant="label" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>
@@ -144,7 +145,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
 
           <Button label={t('safety.submit')} loading={report.isPending} disabled={!reason} onPress={submitReport} style={styles.submit} />
           <TouchableOpacity onPress={() => setMode('menu')} style={styles.back}>
-            <AppText variant="label" color={colors.textLo}>Back</AppText>
+            <AppText variant="label" color={colors.textLo}>{t('common.back')}</AppText>
           </TouchableOpacity>
         </View>
       ) : (

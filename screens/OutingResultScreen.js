@@ -37,7 +37,7 @@ function StopRow({ index, item, currency, onPress }) {
           {catText(item.category, t)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? t('arch.priceNotListed') : item.plannerCost === 0 ? t('arch.free') : `~${item.plannerCost} ${currency}`}
         </AppText>
       </View>
-      <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
+      <Icon name="forward" size={18} color={colors.textMute} />
     </Pressable>
   );
 }
@@ -104,7 +104,7 @@ export default function OutingResultScreen({ route, navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
-          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{spec?.title ?? t('arch.yourOuting')}</AppText>
         <View style={{ width: 22 }} />

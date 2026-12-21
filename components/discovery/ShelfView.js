@@ -43,5 +43,5 @@ const styles = StyleSheet.create({
   headingBlock: { flex: 1 },
   title: { fontSize: 20 },
   subtitle: { marginTop: 2 },
-  seeAll: { marginLeft: space.md },
+  seeAll: { marginStart: space.md },
 });

@@ -12,6 +12,7 @@ import { AppText, colors, radius, useLayout } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
 import { useLocale } from '../../providers/LocaleProvider';
+import { LtrBox } from '../ui/Direction';
 
 function useArrowKeys(active, onPrev, onNext, onEscape) {
   useEffect(() => {
@@ -31,7 +32,7 @@ function useArrowKeys(active, onPrev, onNext, onEscape) {
 // A horizontally paged strip that can also be driven programmatically.
 function Pager({ photos, width, page, onPage, renderPhoto, pagerRef }) {
   return (
-    <ScrollView
+    <LtrBox><ScrollView
       ref={pagerRef}
       horizontal
       pagingEnabled
@@ -45,7 +46,7 @@ function Pager({ photos, width, page, onPage, renderPhoto, pagerRef }) {
       {photos.map((uri, i) => (
         <View key={`${uri}-${i}`} style={{ width }}>{renderPhoto(uri, i)}</View>
       ))}
-    </ScrollView>
+    </ScrollView></LtrBox>
   );
 }
 

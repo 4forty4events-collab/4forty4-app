@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { View, TextInput, ScrollView, TouchableOpacity, Switch, Image, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, TextInput, ScrollView, TouchableOpacity, Switch, Image, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { useQueryClient } from '@tanstack/react-query';
@@ -11,6 +11,7 @@ import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { PaymentEditor } from '../components/merch/PaymentEditor';
 import { THEMES, THEME_KEYS, THEME_LABELS, SIZES, formatPrice } from '../components/merch/catalog';
 import { fetchAllMerchProducts, upsertMerchProduct, deleteMerchProduct } from '../lib/merch/merchRepository';
+import { Spinner } from '../components/ui/Spinner';
 
 const EMPTY = {
   id: null, name: '', category: '', kind: '', fabric: '',
@@ -179,7 +180,7 @@ export default function MerchManagerScreen({ navigation }) {
       <KeyboardAwareView>
         <View style={styles.topBar}>
           <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-            <Icon name="chevronLeft" size={22} color={colors.textHi} />
+            <Icon name="back" size={22} color={colors.textHi} />
           </TouchableOpacity>
           <AppText variant="heading">Merch Manager</AppText>
           <TouchableOpacity onPress={() => navigation.navigate('Merch')} hitSlop={10}>
@@ -194,7 +195,7 @@ export default function MerchManagerScreen({ navigation }) {
               <AppText variant="bodySemi">Customer orders</AppText>
               <AppText variant="label" color={colors.textLo}>View, mark paid / shipped, edit or delete.</AppText>
             </View>
-            <Icon name="chevronRight" size={18} color={colors.textMute} />
+            <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>
@@ -262,7 +263,7 @@ export default function MerchManagerScreen({ navigation }) {
               ))}
               <TouchableOpacity style={styles.addTile} onPress={pickImages} disabled={uploading} activeOpacity={0.7}>
                 {uploading
-                  ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} />
+                  ? <Spinner color={colors.accent} />
                   : <><Icon name="plus" size={22} color={colors.accent} /><AppText variant="caption" color={colors.textLo}>Add</AppText></>}
               </TouchableOpacity>
             </ScrollView>
@@ -368,11 +369,11 @@ const styles = StyleSheet.create({
   galleryRow: { gap: space.sm, paddingVertical: space.xs },
   thumbWrap: { width: 88, height: 112, borderRadius: radius.md, overflow: 'hidden', backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line },
   galleryThumb: { width: '100%', height: '100%' },
-  coverBadge: { position: 'absolute', left: 4, bottom: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
+  coverBadge: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
   coverBadgeText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
-  coverSet: { position: 'absolute', left: 4, bottom: 4, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
+  coverSet: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
   coverSetText: { fontFamily: fonts.bodySemi, fontSize: 9, color: colors.textHi },
-  thumbDel: { position: 'absolute', top: 4, right: 4, width: 22, height: 22, borderRadius: 11, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' },
+  thumbDel: { position: 'absolute', top: 4, end: 4, width: 22, height: 22, borderRadius: 11, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' },
   addTile: { width: 88, height: 112, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center', gap: 4, backgroundColor: colors.bgElevated },
 
   themeLabel: { marginTop: space.xs },
@@ -395,7 +396,7 @@ const styles = StyleSheet.create({
   submit: { marginTop: space.sm },
   cancelEdit: { alignItems: 'center', paddingVertical: space.md },
 
-  listRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: space.sm, paddingRight: space.xs },
+  listRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: space.sm, paddingEnd: space.xs },
   listRowMuted: { opacity: 0.55 },
   thumb: { width: 46, height: 46, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   rowBtn: { padding: 8 },

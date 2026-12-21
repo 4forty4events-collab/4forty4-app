@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, Switch, Linking, Platform, useWindowDimensions, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { unit } from '../lib/i18n/intl';
 import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
 import { useMarket } from '../providers/MarketProvider';
@@ -135,9 +136,9 @@ export default function RadarScreen({ navigation }) {
         <AppText variant="title" color={colors.textHi}>‹</AppText>
       </Pressable>
       <View style={{ flex: 1 }}>
-        <AppText variant="title">Radar</AppText>
+        <AppText variant="title">{t('nav.radar')}</AppText>
         <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-          {origin ? `${origin.isDevice ? t('radar.yourLocation') : origin.label === (MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label ? centreName : origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} m` : ''}` : t('radar.subtitle')}
+          {origin ? `${origin.isDevice ? t('radar.yourLocation') : origin.label === (MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label ? centreName : origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} ${unit('m')}` : ''}` : t('radar.subtitle')}
           {catalog.at ? t('radar.scannedAgo', { age: ageT(catalog.at) }) : ''}
         </AppText>
       </View>
@@ -368,7 +369,7 @@ const styles = StyleSheet.create({
   back: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
   scanBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.accent, paddingHorizontal: 14, minHeight: 40, borderRadius: radius.pill },
   wideRow: { flex: 1, flexDirection: 'row' },
-  wideLeft: { width: 420, flexGrow: 0, borderRightWidth: 1, borderRightColor: colors.line },
+  wideLeft: { width: 420, flexGrow: 0, borderEndWidth: 1, borderEndColor: colors.line },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   chipOn: { backgroundColor: colors.accent, borderColor: colors.accent },

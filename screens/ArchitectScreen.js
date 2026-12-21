@@ -54,7 +54,7 @@ export default function ArchitectScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
-          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" accessibilityRole="header">{t('arch.title')}</AppText>
         <View style={{ width: 22 }} />

@@ -1,11 +1,12 @@
 import React, { useCallback, useMemo, useState } from 'react';
-import { View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useNotifications, useMarkAllRead, useMarkRead, useActorProfiles } from '../lib/notifications/hooks';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space } from '../lib/theme';
+import { Spinner } from '../components/ui/Spinner';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
@@ -15,7 +16,7 @@ const TYPE_ICON = {
   radar_alert: '📡', registration_closing: '📅', date_approaching: '📅', feedback_prompt: '📝',
   message: '💬', story_like: '❤️', new_follower: '👤', trip_invite: '🧭',
 };
-const TABS = [['all', 'All'], ['activity', 'Activity'], ['system', 'System']];
+const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 
 function relativeTime(iso, t) {
   const diff = Date.now() - new Date(iso).getTime();
@@ -58,7 +59,7 @@ export default function NotificationsScreen({ navigation }) {
   const renderItem = ({ item: n }) => {
     const actor = n.actorId ? actors[n.actorId] : null;
     return (
-      <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : 'Unread. '}${n.title}${n.body ? `. ${n.body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
+      <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : `${t('pp.unread')}. `}${n.title}${n.body ? `. ${n.body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
         {actor ? (
           <Avatar url={actor.avatarUrl} name={actor.name} size={40} />
         ) : (
@@ -79,7 +80,7 @@ export default function NotificationsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity accessibilityRole="button" accessibilityLabel="Back" onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('ppl.back')} onPress={() => navigation.goBack()} hitSlop={10}>
           <AppText style={styles.back}>‹</AppText>
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>
@@ -91,13 +92,13 @@ export default function NotificationsScreen({ navigation }) {
       <View style={styles.tabs} role="tablist">
         {TABS.map(([key, label]) => (
           <Pressable key={key} accessibilityRole="tab" accessibilityState={{ selected: tab === key }} style={[styles.tab, tab === key && styles.tabOn]} onPress={() => setTab(key)}>
-            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{label}</AppText>
+            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(label)}</AppText>
           </Pressable>
         ))}
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
           data={filtered}
@@ -105,7 +106,7 @@ export default function NotificationsScreen({ navigation }) {
           renderItem={renderItem}
           contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.md }]}
           ListEmptyComponent={<View style={styles.center}><AppText variant="body" color={colors.textLo}>{t('notifications.empty')}</AppText></View>}
-          ListFooterComponent={isFetchingNextPage ? <ActivityIndicator accessibilityLabel="Loading" style={{ paddingVertical: 18 }} color={colors.textLo} /> : null}
+          ListFooterComponent={isFetchingNextPage ? <Spinner style={{ paddingVertical: 18 }} color={colors.textLo} /> : null}
           onEndReached={onEndReached}
           onEndReachedThreshold={0.5}
           refreshing={isRefetching}

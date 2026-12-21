@@ -1,9 +1,10 @@
 import React from 'react';
-import { View, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, TouchableOpacity, StyleSheet } from 'react-native';
 import { useGoogleAuth } from '../../lib/auth/useGoogleAuth';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { BrandLogo } from '../common/BrandLogo';
+import { Spinner } from '../ui/Spinner';
 
 // Premium in-tab auth gateway (dark). Continue with Google is the primary action;
 // a quiet "Continue as guest" sits beneath it. On successful sign-in the parent
@@ -23,7 +24,7 @@ export function AuthGateway({ onGuest }) {
       <View style={styles.actions}>
         <TouchableOpacity style={styles.googleBtn} onPress={signIn} disabled={loading} activeOpacity={0.85}>
           {loading ? (
-            <ActivityIndicator accessibilityLabel="Loading" color={colors.textHi} />
+            <Spinner color={colors.textHi} />
           ) : (
             <>
               <AppText style={styles.googleG} color="#6AA9FF">G</AppText>

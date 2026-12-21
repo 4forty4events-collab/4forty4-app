@@ -86,12 +86,12 @@ function AvatarStack({ members, extra }) {
   return (
     <View style={styles.stack}>
       {members.map((m, i) => (
-        <View key={m.id ?? i} style={[styles.stackItem, i > 0 && { marginLeft: -10 }]}>
+        <View key={m.id ?? i} style={[styles.stackItem, i > 0 && { marginStart: -10 }]}>
           <Avatar url={m.avatarUrl} name={m.name} size={26} />
         </View>
       ))}
       {extra > 0 ? (
-        <View style={[styles.stackItem, styles.stackMore, { marginLeft: -10 }]}>
+        <View style={[styles.stackItem, styles.stackMore, { marginStart: -10 }]}>
           <AppText variant="caption" color="#fff">+{extra}</AppText>
         </View>
       ) : null}
@@ -248,7 +248,7 @@ export default function TripsScreen({ navigation }) {
               <AppText variant="heading" color="#fff">{t('out.planOuting')}</AppText>
               <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>{t('out.planOutingSub')}</AppText>
             </View>
-            <Icon name="chevronRight" size={20} color="rgba(255,255,255,0.85)" />
+            <Icon name="forward" size={20} color="rgba(255,255,255,0.85)" />
           </TouchableOpacity>
 
           {/* Blueprints — browse & clone perfect days others have shared. */}
@@ -258,7 +258,7 @@ export default function TripsScreen({ navigation }) {
               <AppText variant="bodySemi" color={colors.textHi}>{t('out.browseBlueprints')}</AppText>
               <AppText variant="caption" color={colors.textLo}>{t('out.browseBlueprintsSub')}</AppText>
             </View>
-            <Icon name="chevronRight" size={18} color={colors.textMute} />
+            <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           </View>
 
@@ -268,7 +268,7 @@ export default function TripsScreen({ navigation }) {
             <View style={styles.guestCard}>
               <AppText variant="heading">{t('out.guestTitle')}</AppText>
               <AppText variant="body" color={colors.textLo}>{t('out.guestBody')}</AppText>
-              <Button label="Sign in" onPress={() => navigation.navigate('SignIn')} full={false} />
+              <Button label={t('pp.signIn')} onPress={() => navigation.navigate('SignIn')} full={false} />
             </View>
           ) : isLoading ? (
             <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
@@ -307,7 +307,7 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.base },
 
   aiCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, borderRadius: radius.xl, overflow: 'hidden', padding: space.base, minHeight: 96, borderWidth: 1, borderColor: 'rgba(180,120,255,0.35)' },
-  aiGlow: { position: 'absolute', right: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'rgba(180,80,220,0.35)' },
+  aiGlow: { position: 'absolute', end: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'rgba(180,80,220,0.35)' },
   aiSpark: { width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
   aiSub: { marginTop: 3, lineHeight: 18 },
 
@@ -322,7 +322,7 @@ const styles = StyleSheet.create({
   badgeRow: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   badge: { borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
   blueprint: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(11,18,32,0.5)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.25)', borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
-  coverEmoji: { position: 'absolute', top: space.lg, right: space.base, fontSize: 40, opacity: 0.9 },
+  coverEmoji: { position: 'absolute', top: space.lg, end: space.base, fontSize: 40, opacity: 0.9 },
   cardBody: { padding: space.base, gap: 5 },
   cardTitle: { fontSize: 20 },
   meta: {},

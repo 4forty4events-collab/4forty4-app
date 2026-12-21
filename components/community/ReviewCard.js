@@ -106,7 +106,7 @@ const styles = StyleSheet.create({
   subRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: 3 },
   title: { marginBottom: 4 },
   photos: { marginTop: space.sm },
-  photo: { width: 92, height: 92, borderRadius: radius.md, marginRight: space.sm, backgroundColor: colors.bgElevated2 },
+  photo: { width: 92, height: 92, borderRadius: radius.md, marginEnd: space.sm, backgroundColor: colors.bgElevated2 },
   helpfulBtn: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', marginTop: space.md, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingVertical: 7, paddingHorizontal: space.md },
   helpfulOn: { backgroundColor: 'rgba(79,190,143,0.14)', borderColor: 'rgba(79,190,143,0.4)' },
 });

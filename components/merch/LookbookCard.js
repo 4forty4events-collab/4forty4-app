@@ -5,6 +5,7 @@ import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
 import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './catalog';
+import { LtrBox } from '../ui/Direction';
 
 // A full-width editorial "plate" for one apparel item — lookbook, not e-commerce grid.
 // Art direction is a 2-stop diagonal gradient with the TOZVINZWISISA wordmark printed
@@ -49,7 +50,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
             <AppText style={styles.print} numberOfLines={1}>{BRAND}</AppText>
           </View>
           {images.length > 0 ? (
-            <ScrollView
+            <LtrBox style={StyleSheet.absoluteFill}><ScrollView
               horizontal
               pagingEnabled
               scrollEnabled={images.length > 1}
@@ -60,7 +61,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
               {images.map((uri, i) => (
                 <Image key={`${uri}-${i}`} source={{ uri }} style={{ width: cardW, height }} resizeMode="cover" />
               ))}
-            </ScrollView>
+            </ScrollView></LtrBox>
           ) : null}
           <Scrim
             colors={['transparent', 'rgba(11,18,32,0.35)', 'rgba(11,18,32,0.96)']}

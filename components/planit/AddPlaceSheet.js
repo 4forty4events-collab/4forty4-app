@@ -30,7 +30,7 @@ export function AddPlaceSheet({ visible, onClose, items, currency, busy, onPickC
         {page === 'custom' ? (
           <>
             <Pressable style={styles.back} onPress={() => setPage('main')} accessibilityRole="button" accessibilityLabel={t('addp.back')}>
-              <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={20} color={colors.textHi} />
+              <Icon name="back" size={20} color={colors.textHi} />
               <AppText variant="heading">{t('addp.ownPlace')}</AppText>
             </Pressable>
             <CustomPlaceForm currency={currency} busy={busy} submitLabel="Add to plan"

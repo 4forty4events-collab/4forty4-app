@@ -45,7 +45,7 @@ export function MerchPromoCard({ market, onPress }) {
             <View style={styles.priceTag}><AppText style={styles.priceText}>{formatPrice(p.price, market)}</AppText></View>
             <View style={styles.cta}>
               <AppText variant="label" color={colors.textHi}>Shop the collection</AppText>
-              <Icon name="chevronRight" size={16} color={colors.textHi} />
+              <Icon name="forward" size={16} color={colors.textHi} />
             </View>
           </View>
         </View>

@@ -111,7 +111,7 @@ const genericModule = (spec) => new Proxy({ __esModule: true }, {
 });
 
 // Real code for the pure modules the screen computes with; stubs for everything else.
-const REAL = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js'].map((f) => path.join(OUT, f)));
+const REAL = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js', 'lib/i18n/intl.js'].map((f) => path.join(OUT, f)));
 const origLoad = Module._load;
 Module._load = function load(request, parent, isMain) {
   if (request === 'react') return ReactShim;

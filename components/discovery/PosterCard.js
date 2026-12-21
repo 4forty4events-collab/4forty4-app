@@ -54,7 +54,7 @@ export function PosterCard({ item, width, onPress }) {
 
 const styles = StyleSheet.create({
   poster: { borderRadius: radius.lg, overflow: 'hidden', justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
-  tag: { position: 'absolute', top: 10, left: 10, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, maxWidth: '80%' },
+  tag: { position: 'absolute', top: 10, start: 10, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, maxWidth: '80%' },
   body: { padding: space.md, gap: 4 },
   metaRow: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   metaText: { flex: 1 },

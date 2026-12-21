@@ -456,13 +456,13 @@ const styles = StyleSheet.create({
 
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, marginBottom: space.md },
   topBarLeft: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexShrink: 1 },
-  locBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, paddingRight: 4, flexShrink: 1 },
+  locBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, paddingEnd: 4, flexShrink: 1 },
   flag: { fontSize: 16 },
   countryRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 12 },
   countryFlag: { fontSize: 24 },
   countryLabel: { flex: 1 },
   bellBtn: { width: 42, height: 42, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
-  badge: { position: 'absolute', top: 4, right: 4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: colors.danger, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
+  badge: { position: 'absolute', top: 4, end: 4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: colors.danger, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
 
   greetRow: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: space.md, paddingHorizontal: space.base, marginBottom: space.base },
   greetText: { flex: 1 },

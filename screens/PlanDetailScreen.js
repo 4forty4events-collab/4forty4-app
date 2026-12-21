@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet, Alert } from 'react-native';
+import { View, FlatList, TouchableOpacity, StyleSheet, Alert } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
@@ -7,6 +7,7 @@ import { fetchPlan, fetchPlanItems, removePlanItem, autoBuildPlan, priceEstimate
 import { FeedCard } from '../components/FeedCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { Spinner } from '../components/ui/Spinner';
 
 function planTypeLabel(t) {
   return t === 'trip' ? 'Multi-day' : 'Single Day';
@@ -91,7 +92,7 @@ export default function PlanDetailScreen({ route, navigation }) {
   if (loading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
+        <Spinner size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }

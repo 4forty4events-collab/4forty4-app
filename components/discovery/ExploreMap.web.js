@@ -17,10 +17,12 @@ import { View, Image, Pressable, StyleSheet } from 'react-native';
 let L = null;
 const loadLeaflet = () => (L ? Promise.resolve(L) : import('leaflet').then((m) => { L = m.default ?? m; return L; }));
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
-import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
+import { CATEGORY_COLORS } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
+import { unit } from '../../lib/i18n/intl';
 import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
 import { imageVariant } from '../../lib/images/variants';
+import { useLocale } from '../../providers/LocaleProvider';
 
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -64,6 +66,7 @@ export function ExploreMap({
   // route: ordered stops [{ lat, lng }] drawn as a dashed walking line with numbers.
   route = null,
 }) {
+  const { t, isRTL } = useLocale();
   const markersRef = useRef(new Map()); // `${kind}-${id}` -> circleMarker
   const focusRef = useRef(focusId);
   focusRef.current = focusId;
@@ -201,19 +204,20 @@ export function ExploreMap({
     <View style={styles.wrap}>
       <View
         ref={hostRef}
+        dir="ltr"
         style={StyleSheet.absoluteFill}
-        accessibilityLabel={`Map with ${pins.length} place${pins.length === 1 ? '' : 's'}. The same places are listed alongside.`}
+        accessibilityLabel={t('ui.mapA11y', { n: pins.length })}
       />
 
       {liveNow > 0 ? (
         <View style={styles.livePill} pointerEvents="none">
           <View style={styles.liveDot} />
-          <AppText variant="caption" color={colors.textHi}>{liveNow} live nearby</AppText>
+          <AppText variant="caption" color={colors.textHi}>{t('ui.liveNearby', { n: liveNow })}</AppText>
         </View>
       ) : null}
 
       {center ? (
-        <Pressable style={styles.recenter} onPress={recenter} accessibilityRole="button" accessibilityLabel="Recenter on your search area">
+        <Pressable style={styles.recenter} onPress={recenter} accessibilityRole="button" accessibilityLabel={t('ui.recenter')}>
           <Icon name="pin" size={20} color={colors.textHi} />
         </Pressable>
       ) : null}
@@ -221,7 +225,7 @@ export function ExploreMap({
       {selectedExp ? <ExperienceMarkerCard item={selectedExp} onOpen={onOpenExperience} /> : null}
 
       {selected && !selectedExp ? (
-        <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={`Open ${selected.title}`}>
+        <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={t('travel.openPlace', { title: selected.title })}>
           {selected.imageUrl ? (
             <Image source={{ uri: imageVariant(selected.imageUrl, 'w800') }} style={styles.cardImg} />
           ) : (
@@ -230,11 +234,11 @@ export function ExploreMap({
           <View style={styles.cardBody}>
             <AppText variant="bodySemi" numberOfLines={1}>{selected.title}</AppText>
             <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-              {categoryLabel(selected.category) ?? ''}
-              {selected.distanceM != null ? ` · ${(selected.distanceM / 1000).toFixed(1)} km` : ''}
+              {selected.category ? t(`now.c_${selected.category}`) : ''}
+              {selected.distanceM != null ? ` · ${(selected.distanceM / 1000).toFixed(1)} ${unit('km')}` : ''}
             </AppText>
           </View>
-          <Icon name="chevronRight" size={18} color={colors.textMute} />
+          <Icon name="forward" size={18} color={colors.textMute} />
         </Pressable>
       ) : null}
     </View>
@@ -243,8 +247,8 @@ export function ExploreMap({
 
 const styles = StyleSheet.create({
   wrap: { flex: 1, overflow: 'hidden', backgroundColor: colors.bgBase },
-  recenter: { position: 'absolute', right: space.base, bottom: space.base + 92, zIndex: 500, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
-  card: { position: 'absolute', zIndex: 600, left: space.base, right: space.base, bottom: space.base, maxWidth: 460, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingRight: space.md },
+  recenter: { position: 'absolute', end: space.base, bottom: space.base + 92, zIndex: 500, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  card: { position: 'absolute', zIndex: 600, left: space.base, right: space.base, bottom: space.base, maxWidth: 460, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingEnd: space.md },
   cardImg: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
   cardBody: { flex: 1, gap: 2 },
   livePill: { position: 'absolute', zIndex: 500, top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },

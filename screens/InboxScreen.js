@@ -1,6 +1,6 @@
 import React, { useCallback, useState } from 'react';
 import {
-  View, TextInput, TouchableOpacity, ScrollView, StyleSheet, ActivityIndicator, Image, Alert,
+  View, TextInput, TouchableOpacity, ScrollView, StyleSheet, Image, Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -10,6 +10,7 @@ import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
+import { Spinner } from '../components/ui/Spinner';
 
 // Admin content Inbox. Pull (ingest-apify for roster accounts) + Queue (pending
 // drafts, each Approve → Review form or Delete).
@@ -156,7 +157,7 @@ export default function InboxScreen({ navigation }) {
         </View>
 
         {loading ? (
-          <ActivityIndicator accessibilityLabel="Loading" style={{ marginTop: 24 }} color={colors.accent} />
+          <Spinner style={{ marginTop: 24 }} color={colors.accent} />
         ) : drafts.length === 0 ? (
           <AppText variant="body" color={colors.textLo} style={styles.emptyText}>Nothing to review. Pull some posts above.</AppText>
         ) : (
@@ -177,7 +178,7 @@ export default function InboxScreen({ navigation }) {
                 <AppText variant="label" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
                 <View style={styles.draftActions}>
                   {busyId === d.id ? (
-                    <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} />
+                    <Spinner color={colors.accent} />
                   ) : (
                     <>
                       <TouchableOpacity style={styles.approveBtn} onPress={() => approve(d)}>

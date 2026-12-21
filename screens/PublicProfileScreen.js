@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Image, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { usePublicProfile, useFollowStats, useToggleFollow, usePassport } from '../lib/social/hooks';
@@ -13,6 +13,7 @@ import { FollowButton } from '../components/social/FollowButton';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
 
 function CountStat({ n, label, onPress }) {
   return (
@@ -54,7 +55,7 @@ export default function PublicProfileScreen({ route, navigation }) {
   const { data: passport, isLoading: passportLoading } = usePassport(userId);
   const toggle = useToggleFollow(viewerId);
 
-  const name = profile?.full_name || 'Explorer';
+  const name = profile?.full_name || t('pp.explorer');
   const initial = (name[0] ?? '?').toUpperCase();
   const isFollowing = !!stats?.isFollowing;
 
@@ -66,10 +67,10 @@ export default function PublicProfileScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading">Profile</AppText>
+        <AppText variant="heading">{t('pp.profile')}</AppText>
         {isSelf || !viewerId ? (
           <View style={{ width: 22 }} />
         ) : (
@@ -85,7 +86,7 @@ export default function PublicProfileScreen({ route, navigation }) {
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : isBlocked ? (
         <View style={styles.center}>
           <AppText variant="heading" style={styles.blockedTitle}>{t('safety.blockedEmpty')}</AppText>
@@ -114,26 +115,26 @@ export default function PublicProfileScreen({ route, navigation }) {
           {isSelf ? <PassportUnlocks passport={passport} /> : null}
 
           <View style={styles.statsRow}>
-            <CountStat n={stats?.followers ?? 0} label="Followers" onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: 'Followers' })} />
-            <CountStat n={stats?.following ?? 0} label="Following" onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: 'Following' })} />
+            <CountStat n={stats?.followers ?? 0} label={t('pp.followers')} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })} />
+            <CountStat n={stats?.following ?? 0} label={t('pp.following')} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })} />
           </View>
 
           {!isSelf && (
             <FollowButton isFollowing={isFollowing} loading={toggle.isPending} onPress={onFollow} style={styles.followBtn} />
           )}
 
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>SHARED COLLECTIONS</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('pp.sharedCols')}</AppText>
           {collections.length === 0 ? (
-            <AppText variant="body" color={colors.textLo} style={styles.empty}>No public collections yet.</AppText>
+            <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('pp.noCols')}</AppText>
           ) : (
             collections.map((c) => (
               <TouchableOpacity key={c.id} style={styles.colRow} onPress={() => navigation.navigate('PublicCollection', { collection: c })}>
                 <AppText variant="title" style={styles.colEmoji}>{c.emoji ?? '📁'}</AppText>
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
-                  <AppText variant="label" color={colors.textLo}>{c.count} {c.count === 1 ? 'place' : 'places'}</AppText>
+                  <AppText variant="label" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
                 </View>
-                <Icon name="chevronRight" size={18} color={colors.textMute} />
+                <Icon name="forward" size={18} color={colors.textMute} />
               </TouchableOpacity>
             ))
           )}

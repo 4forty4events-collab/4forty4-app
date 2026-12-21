@@ -1,6 +1,7 @@
 import React from 'react';
-import { Pressable, ActivityIndicator, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText, colors, radius, space } from '../../lib/theme';
+import { Spinner } from './Spinner';
 
 // The app's button. `variant`: primary (accent — the one bold moment), secondary
 // (outlined, quiet), ghost (text-only), danger. Press state dims/deepens; disabled
@@ -25,7 +26,7 @@ export function Button({
       ]}
     >
       {loading ? (
-        <ActivityIndicator accessibilityLabel="Loading" color={v.fg} />
+        <Spinner color={v.fg} />
       ) : (
         <View style={styles.row}>
           {icon ? <AppText variant="bodySemi" color={textColor ?? v.fg} style={styles.icon}>{icon}</AppText> : null}

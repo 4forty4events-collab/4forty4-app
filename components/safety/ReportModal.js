@@ -21,7 +21,7 @@ export function ReportModal({ visible, onClose, target, userId, market }) {
     if (!reason || !target?.id) return;
     create.mutate({ target, reason, details }, {
       onSuccess: () => { close(); Alert.alert(t('safety.thanks')); },
-      onError: (e) => Alert.alert('Error', String(e.message ?? e)),
+      onError: (e) => Alert.alert(t('pp.notUpdated'), t('pp.tryAgain')),
     });
   };
 

@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { useSession } from '../providers/SessionProvider';
@@ -7,6 +7,7 @@ import { supabase } from '../lib/supabase';
 import { fetchPlans } from '../lib/plans';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { Spinner } from '../components/ui/Spinner';
 
 function planTypeLabel(t) {
   return t === 'trip' ? 'Multi-day' : 'Single Day';
@@ -85,7 +86,7 @@ export default function PlansScreen({ navigation }) {
   if (loading) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} />
+        <Spinner size="large" color={colors.accent} />
       </SafeAreaView>
     );
   }
@@ -154,6 +155,6 @@ const styles = StyleSheet.create({
   planRow: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
   planRowTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 },
   planName: { flexShrink: 1 },
-  typePill: { backgroundColor: colors.bgElevated2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, marginLeft: space.sm },
+  typePill: { backgroundColor: colors.bgElevated2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, marginStart: space.sm },
   planMeta: { marginBottom: 4 },
 });

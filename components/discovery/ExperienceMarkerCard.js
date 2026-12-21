@@ -82,13 +82,13 @@ export function ExperienceMarkerCard({ item, onOpen }) {
           <AppText variant="caption" color={colors.textMute} numberOfLines={1}>by {item.hostName}</AppText>
         ) : null}
       </View>
-      <Icon name="chevronRight" size={18} color={colors.textMute} />
+      <Icon name="forward" size={18} color={colors.textMute} />
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  card: { position: 'absolute', left: space.base, right: space.base, bottom: space.base, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingRight: space.md },
+  card: { position: 'absolute', left: space.base, right: space.base, bottom: space.base, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingEnd: space.md },
   img: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
   body: { flex: 1, gap: 2 },
   badgeRow: { flexDirection: 'row', alignItems: 'center', gap: 5 },

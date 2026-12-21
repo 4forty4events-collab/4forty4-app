@@ -163,7 +163,7 @@ function LinkRow({ label, description, onPress }) {
         <AppText variant="bodySemi">{label}</AppText>
         {description ? <AppText variant="label" color={colors.textLo} style={styles.linkDesc}>{description}</AppText> : null}
       </View>
-      <Icon name="chevronRight" size={18} color={colors.textLo} />
+      <Icon name="forward" size={18} color={colors.textLo} />
     </TouchableOpacity>
   );
 }
@@ -358,7 +358,7 @@ const styles = StyleSheet.create({
   linkRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 14, paddingHorizontal: 14 },
   linkText: { flex: 1 },
   linkDesc: { marginTop: 2 },
-  divider: { height: StyleSheet.hairlineWidth, backgroundColor: CARD_BORDER, marginLeft: 14 },
+  divider: { height: StyleSheet.hairlineWidth, backgroundColor: CARD_BORDER, marginStart: 14 },
 
   footer: { alignItems: 'center', marginTop: space.xxl, gap: 8 },
   // Light-text mark on transparency (no chip) with a soft red brand glow (no offset

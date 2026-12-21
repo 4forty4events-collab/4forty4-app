@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, ScrollView, TouchableOpacity, Image, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, ScrollView, TouchableOpacity, Image, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
@@ -8,6 +8,7 @@ import { useMyOrganizers, useMyVenues, useMyEvents, useDeleteEvent } from '../li
 import { EventComposer } from '../components/organizer/EventComposer';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { Spinner } from '../components/ui/Spinner';
 
 const VERIF = {
   verified: ['verified', colors.success, 'rgba(79,190,143,0.14)'],
@@ -41,7 +42,7 @@ export default function OrganizerHubScreen({ navigation }) {
     return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}><AppText variant="body" color={colors.textLo}>{t('common.signInToContinue')}</AppText></SafeAreaView>;
   }
   if (isLoading) {
-    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>{TopBar}<ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></SafeAreaView>;
+    return <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>{TopBar}<Spinner size="large" color={colors.accent} /></SafeAreaView>;
   }
 
   // Onboarding — no organizer yet.
@@ -102,7 +103,7 @@ export default function OrganizerHubScreen({ navigation }) {
               <AppText variant="bodySemi" numberOfLines={1}>{e.title}</AppText>
             </TouchableOpacity>
             <TouchableOpacity onPress={() => navigation.navigate('ListingAnalytics', { kind: 'event', id: e.id, title: e.title })}><AppText variant="caption" color={colors.accent2}>{t('organizer.analytics')}</AppText></TouchableOpacity>
-            <TouchableOpacity onPress={() => confirmDelete(e)} style={{ marginLeft: space.sm }}><AppText color={colors.danger} style={styles.deleteX}>✕</AppText></TouchableOpacity>
+            <TouchableOpacity onPress={() => confirmDelete(e)} style={{ marginStart: space.sm }}><AppText color={colors.danger} style={styles.deleteX}>✕</AppText></TouchableOpacity>
           </View>
         ))}
 

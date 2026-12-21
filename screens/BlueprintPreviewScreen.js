@@ -42,7 +42,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText style={styles.back}>{isRTL ? '›' : '‹'}</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{t('coordination.blueprint')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -66,7 +66,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
                     <AppText variant="bodySemi" numberOfLines={1}>{it.title ?? it.kind}</AppText>
                     {it.note ? <AppText variant="label" color={colors.textLo} style={styles.itemNote}>{it.note}</AppText> : null}
                   </View>
-                  {it.kind === 'custom' ? null : <AppText style={styles.chevron} color={colors.textMute}>{isRTL ? '‹' : '›'}</AppText>}
+                  {it.kind === 'custom' ? null : <AppText style={styles.chevron} color={colors.textMute}>›</AppText>}
                 </TouchableOpacity>
               ))}
             </View>

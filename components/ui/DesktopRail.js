@@ -139,7 +139,7 @@ export function DesktopRail({ width, current, onNavigate }) {
 }
 
 const styles = StyleSheet.create({
-  rail: { backgroundColor: '#0E1626', borderRightWidth: 1, borderRightColor: colors.line, height: '100%' },
+  rail: { backgroundColor: '#0E1626', borderEndWidth: 1, borderEndColor: colors.line, height: '100%' },
   brand: { paddingHorizontal: 22, paddingTop: 26, paddingBottom: 18, gap: 2 },
   brandCompact: { paddingHorizontal: 0, alignItems: 'center' },
   wordmark: { fontFamily: fonts.display, fontSize: 28, lineHeight: 32, color: colors.textHi, letterSpacing: -0.5 },
@@ -156,5 +156,5 @@ const styles = StyleSheet.create({
   iconBox: { width: 26, height: 24, alignItems: 'center', justifyContent: 'center' },
   compactLabel: { fontSize: 10, letterSpacing: 0.3 },
   badge: { minWidth: 22, height: 20, paddingHorizontal: 6, borderRadius: 10, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  dot: { position: 'absolute', top: 0, right: 0, width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent },
+  dot: { position: 'absolute', top: 0, end: 0, width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent },
 });

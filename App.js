@@ -16,6 +16,7 @@ import { SessionProvider } from './providers/SessionProvider'
 import { MarketProvider, useMarket } from './providers/MarketProvider'
 import { LocationProvider } from './providers/LocationProvider'
 import { LocaleProvider } from './providers/LocaleProvider'
+import { DialogHost } from './components/ui/DialogHost'
 import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { DesktopRail } from './components/ui/DesktopRail'
 import { DesktopFrame } from './components/ui/DesktopFrame'
@@ -459,6 +460,7 @@ export default function App() {
           <MarketProvider>
             <LocationProvider>
               <RootNavigator />
+              <DialogHost />
             </LocationProvider>
           </MarketProvider>
         </SessionProvider>

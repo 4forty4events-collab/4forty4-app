@@ -1,9 +1,11 @@
 import React, { useRef, useState } from 'react';
-import { View, Animated, StyleSheet, Pressable } from 'react-native';
+import { Animated, StyleSheet, Pressable } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { ExperienceCard } from './ExperienceCard';
 import { PosterCard } from './PosterCard';
 import { useReducedMotion, colors, space, useLayout } from '../../lib/theme';
+import { LtrBox, RtlCell, useShelfRtl } from '../ui/Direction';
+import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 
 // A static, Netflix-style horizontal row: manual swipe only, native momentum + snap, and a
@@ -36,6 +38,8 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
   const reduced = useReducedMotion();
   const { isDesktop, gutter, contentW } = useLayout();
   const scrollX = useRef(new Animated.Value(0)).current;
+  const rtl = useShelfRtl();
+  const { t } = useLocale();
   const listRef = useRef(null);
   const offset = useRef(0);
   const [atStart, setAtStart] = useState(true);
@@ -78,17 +82,18 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
           extrapolate: 'clamp',
         });
     return (
-      <Animated.View style={[{ width: CARD_W, marginRight: GAP }, { transform: [{ scale }] }]}>
-        {spec.render(item, () => onPressItem?.(item), CARD_W)}
+      <Animated.View style={[{ width: CARD_W }, rtl ? { marginLeft: GAP } : { marginRight: GAP }, { transform: [{ scale }] }]}>
+        <RtlCell>{spec.render(item, () => onPressItem?.(item), CARD_W)}</RtlCell>
       </Animated.View>
     );
   };
 
   return (
-    <View style={styles.stage}>
+    <LtrBox style={styles.stage}>
       <Animated.FlatList
         ref={listRef}
         data={data}
+        inverted={rtl}
         keyExtractor={(it, i) => `${it.kind}-${it.id}-${i}`}
         renderItem={renderItem}
         getItemLayout={(_, index) => ({ length: STEP, offset: STEP * index, index })}
@@ -122,25 +127,25 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
       />
       {isDesktop && data.length > 2 ? (
         <>
-          <PageButton dir={-1} disabled={atStart} onPress={() => page(-1)} />
-          <PageButton dir={1} disabled={atEnd} onPress={() => page(1)} />
+          <PageButton side={rtl ? 1 : -1} label={t('ui.prev')} disabled={atStart} onPress={() => page(-1)} />
+          <PageButton side={rtl ? -1 : 1} label={t('ui.next')} disabled={atEnd} onPress={() => page(1)} />
         </>
       ) : null}
-    </View>
+    </LtrBox>
   );
 }
 
-function PageButton({ dir, disabled, onPress }) {
+function PageButton({ side, label, disabled, onPress }) {
   return (
     <Pressable
       onPress={onPress}
       disabled={disabled}
       accessibilityRole="button"
-      accessibilityLabel={dir < 0 ? 'Previous' : 'Next'}
+      accessibilityLabel={label}
       aria-disabled={disabled}
-      style={({ hovered }) => [styles.pageBtn, dir < 0 ? { left: 8 } : { right: 8 }, disabled && { opacity: 0 }, hovered && styles.pageBtnHover]}
+      style={({ hovered }) => [styles.pageBtn, side < 0 ? { left: 8 } : { right: 8 }, disabled && { opacity: 0 }, hovered && styles.pageBtnHover]}
     >
-      <Icon name={dir < 0 ? 'chevronLeft' : 'chevronRight'} size={20} color={colors.textHi} />
+      <Icon name={side < 0 ? 'chevronLeft' : 'chevronRight'} size={20} color={colors.textHi} />
     </Pressable>
   );
 }

@@ -6,7 +6,7 @@ import { Sheet } from '../ui/Sheet';
 import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, TEXT_END, colors, space, radius, fonts } from '../../lib/theme';
 import { StopBadges } from './StopBadges';
 import {
   ROLES, ROLE_LABEL, stopBadges, stopCost, switchImpact, toMins, ASK_OPTIONS,
@@ -200,7 +200,7 @@ export function StopSheet({
             <AppText variant="bodySemi" color={alternatives.length ? colors.accent2 : colors.textLo}>
               {alternatives.length ? (alternatives.length === 1 ? t('stop.backups1') : t('stop.backupsN', { n: alternatives.length })) : t('stop.noBackups')}
             </AppText>
-            <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textLo} />
+            <Icon name="forward" size={16} color={colors.textLo} />
           </Pressable>
 
           <View style={styles.pills}>
@@ -312,7 +312,7 @@ export function StopSheet({
             <AppText variant="bodySemi" numberOfLines={2}>{impact?.current.title ?? stop.title}</AppText>
             <AppText variant="label" color={colors.textLo}>{impact?.current.cost.amount != null ? formatMoney(impact.current.cost.amount, currency) : t('stop.noPrice')}</AppText>
           </View>
-          <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
+          <Icon name="forward" size={18} color={colors.textMute} />
           <View style={styles.compareCol}>
             <AppText variant="caption" color={colors.accent}>{t('stop.newOption')}</AppText>
             <AppText variant="bodySemi" numberOfLines={2}>{target?.title}</AppText>
@@ -431,7 +431,7 @@ function Back({ onPress, title }) {
   return (
     <View style={styles.backRow}>
       <TouchableOpacity onPress={onPress} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('stop.back')}>
-        <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={20} color={colors.textHi} />
+        <Icon name="back" size={20} color={colors.textHi} />
       </TouchableOpacity>
       <AppText variant="heading" style={{ flex: 1 }}>{title}</AppText>
     </View>
@@ -445,7 +445,7 @@ const styles = StyleSheet.create({
   coverEmpty: { alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgElevated2 },
   kvBlock: { gap: 6, paddingVertical: space.sm, borderTopWidth: StyleSheet.hairlineWidth, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.line, marginBottom: space.md },
   kv: { flexDirection: 'row', gap: space.md },
-  kvVal: { flex: 1, textAlign: 'right' },
+  kvVal: { flex: 1, textAlign: TEXT_END },
   unverified: { marginTop: 2 },
   pills: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginBottom: space.sm },
   pill: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 14, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },

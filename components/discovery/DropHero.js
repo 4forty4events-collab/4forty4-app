@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   View, Text, Image, Pressable, TextInput, Animated, Easing,
-  ActivityIndicator, StyleSheet, useWindowDimensions,
+  StyleSheet, useWindowDimensions,
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
@@ -9,6 +9,7 @@ import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
 import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
+import { Spinner } from '../ui/Spinner';
 
 // ── The 4Forty4 Drop hero ────────────────────────────────────────────────────────────
 // The most-anticipated slot of The Daily Pulse. Three lifecycles over ONE mounted card:
@@ -201,7 +202,7 @@ export function DropHero({ state, onPressDetail, flush }) {
                 <Pressable onPress={claim} disabled={claiming} style={({ pressed }) => [styles.claimBtn, pressed && styles.pressed]}>
                   <LinearGradient colors={[colors.accent2, colors.accent]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.claimGrad}>
                     {claiming
-                      ? <ActivityIndicator accessibilityLabel="Loading" color={colors.onAccent} />
+                      ? <Spinner color={colors.onAccent} />
                       : <Text style={styles.claimText}>CLAIM EXCLUSIVE ACCESS</Text>}
                   </LinearGradient>
                 </Pressable>

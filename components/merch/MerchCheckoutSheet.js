@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Modal, View, Pressable, ScrollView, TextInput, Image, StyleSheet } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, TEXT_END, colors, space, radius, fonts } from '../../lib/theme';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
 import { MARKETS, configuredPayment } from './catalog';
@@ -255,7 +255,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                     accessibilityRole="button"
                   >
                     <AppText variant="label" color={colors.onAccent}>{placing ? 'Placing…' : (isTip ? 'Confirm contribution' : 'Place order')}</AppText>
-                    {!placing ? <Icon name="chevronRight" size={18} color={colors.onAccent} /> : null}
+                    {!placing ? <Icon name="forward" size={18} color={colors.onAccent} /> : null}
                   </Pressable>
                   {!ready ? (
                     <AppText variant="caption" color={colors.textMute} style={styles.gateHint}>
@@ -365,7 +365,7 @@ const styles = StyleSheet.create({
   lines: { marginTop: space.md, gap: space.sm },
   lineRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.md },
   lineKey: { width: 96 },
-  lineVal: { flex: 1, textAlign: 'right' },
+  lineVal: { flex: 1, textAlign: TEXT_END },
   payNote: { marginTop: space.md, lineHeight: 19 },
 
   alsoLabel: { marginBottom: space.sm },
@@ -387,7 +387,7 @@ const styles = StyleSheet.create({
   summaryCard: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginTop: space.lg, gap: space.sm },
   summaryRow: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: space.md },
   summaryKey: { width: 88, paddingTop: 1 },
-  summaryVal: { flex: 1, textAlign: 'right' },
+  summaryVal: { flex: 1, textAlign: TEXT_END },
   nextCard: { flexDirection: 'row', gap: space.md, alignItems: 'center', backgroundColor: colors.bgElevated2, borderRadius: radius.lg, padding: space.base, marginTop: space.md },
   nextEmoji: { fontSize: 20, lineHeight: 26 },
   nextText: { flex: 1, lineHeight: 19 },

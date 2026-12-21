@@ -50,7 +50,7 @@ function CarouselCard({ post, onOpen }) {
   return (
     <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
-      <View style={styles.arrow}><Icon name="chevronRight" size={18} color="#fff" /></View>
+      <View style={styles.arrow}><Icon name="forward" size={18} color="#fff" /></View>
       <LinearGradient colors={['rgba(11,18,32,0.55)', 'transparent', 'rgba(11,18,32,0.95)']} style={styles.fullScrim}>
         <View style={styles.byline}>
           <AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText>
@@ -111,8 +111,8 @@ const styles = StyleSheet.create({
   card: { width: CARD_W, height: 300, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
   bg: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   bgFallback: { backgroundColor: colors.bgElevated2 },
-  tagTL: { position: 'absolute', top: space.sm, left: space.sm, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  arrow: { position: 'absolute', top: '44%', right: space.sm, width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  tagTL: { position: 'absolute', top: space.sm, start: space.sm, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
+  arrow: { position: 'absolute', top: '44%', end: space.sm, width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
   footScrim: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, gap: 5 },
   fullScrim: { ...StyleSheet.absoluteFillObject, padding: space.base, justifyContent: 'flex-start' },
   grow: { flex: 1 },

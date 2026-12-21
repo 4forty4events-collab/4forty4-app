@@ -184,7 +184,7 @@ const COMPONENTS = [
 ];
 const compiledComponents = new Map(COMPONENTS.map(([f]) => [f, compile(f)]));
 
-const REAL_PURE = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js', 'lib/coordination/expenses.js'].map((f) => path.join(OUT, f)));
+const REAL_PURE = new Set(['lib/planit/scenario.js', 'lib/money.js', 'lib/geo.js', 'lib/i18n/intl.js', 'lib/coordination/expenses.js'].map((f) => path.join(OUT, f)));
 const origLoad = Module._load;
 Module._load = function load(request, parent, isMain) {
   // Resolved from the project (the compiled files live in a temp dir with no node_modules).

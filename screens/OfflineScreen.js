@@ -9,7 +9,7 @@ import { View, ScrollView, Pressable, Linking, StyleSheet, Platform } from 'reac
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useOnline } from '../lib/offline/useOnline';
 import { useFocusEffect } from '@react-navigation/native';
-import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { AppText, TEXT_END, colors, space, radius, useLayout } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { CoverImage } from '../components/ui/CoverImage';
@@ -89,7 +89,7 @@ export default function OfflineScreen({ navigation }) {
 
   const back = (
     <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('off.back')} hitSlop={10} style={styles.back}>
-      <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textLo} />
+      <Icon name="back" size={22} color={colors.textLo} />
     </Pressable>
   );
 
@@ -230,7 +230,7 @@ const styles = StyleSheet.create({
   tick: { width: 22, height: 22, borderRadius: 11, borderWidth: 1.5, borderColor: colors.textMute, alignItems: 'center', justifyContent: 'center' },
   tickOn: { backgroundColor: colors.success, borderColor: colors.success },
   lineLabel: { flex: 1 },
-  lineValue: { textAlign: 'right', flexShrink: 1 },
+  lineValue: { textAlign: TEXT_END, flexShrink: 1 },
   note: { marginTop: space.sm },
   cta: { alignSelf: 'stretch' },
   remove: { alignSelf: 'flex-start', paddingVertical: space.md, minHeight: 44, justifyContent: 'center' },

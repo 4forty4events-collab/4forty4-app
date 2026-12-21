@@ -3,31 +3,30 @@ import { Pressable, View, StyleSheet } from 'react-native';
 import { RadarPulse } from './RadarPulse';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // The Radar card on the You tab — a portrait card set apart from the lists around it.
 // Taps open the Radar screen, where alerts are switched on.
 export function RadarShowcaseCard({ onPress }) {
+  const { t } = useLocale();
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel="Open Radar and alert settings"
+      accessibilityLabel={t('pp.openRadar')}
       style={({ pressed }) => [styles.card, pressed && styles.pressed]}
     >
       <View style={styles.topRow}>
         <RadarPulse size={58} />
-        <View style={styles.flagship}>
-          <AppText variant="caption" color={colors.bgBase}>LIVE</AppText>
-        </View>
       </View>
 
       <AppText variant="title" style={styles.title}>Purday Radar</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>
-        Scan what’s around you, and get a heads-up when you pass a standout place while Purday is open.
+        {t('pp.radarSub')}
       </AppText>
 
       <View style={styles.footer}>
-        <AppText variant="label" color={colors.accent}>Open Radar</AppText>
+        <AppText variant="label" color={colors.accent}>{t('pp.openRadar')}</AppText>
         
       </View>
     </Pressable>

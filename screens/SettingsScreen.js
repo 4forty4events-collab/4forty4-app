@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import {
-  View, ScrollView, TouchableOpacity, Switch, ActivityIndicator, StyleSheet, Linking, Platform,
+  View, ScrollView, TouchableOpacity, Switch, StyleSheet, Linking, Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -16,6 +16,7 @@ import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { unregisterPushToken } from '../lib/notifications/push';
 import { webBase } from '../lib/share';
+import { Spinner } from '../components/ui/Spinner';
 
 // Hoisted (not defined inside render) so toggling one Switch doesn't remount all
 // the others.
@@ -86,7 +87,7 @@ export default function SettingsScreen({ navigation }) {
         // Settings belong to an account; a guest (e.g. arriving at /settings) signs in here.
         <AuthGateway onGuest={() => navigation.navigate('Main')} />
       ) : isLoading || !s ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           {/* Preferences: language + country */}
@@ -238,15 +239,15 @@ export default function SettingsScreen({ navigation }) {
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>ABOUT & HELP</AppText>
           <View style={styles.card}>
             <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('Support')}>
-              <AppText variant="bodySemi">Help & Support</AppText>
+              <AppText variant="bodySemi">{t('pp.help')}</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
             <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('About')}>
-              <AppText variant="bodySemi">About Purday</AppText>
+              <AppText variant="bodySemi">{t('pp.about')}</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
             <TouchableOpacity accessibilityRole="link" style={styles.accountRow} onPress={() => Linking.openURL(`${Platform.OS === 'web' ? '' : webBase()}/privacy?lang=${language}`)}>
-              <AppText variant="bodySemi">Privacy policy</AppText>
+              <AppText variant="bodySemi">{t('pp.privacy')}</AppText>
             </TouchableOpacity>
           </View>
 
@@ -291,7 +292,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14, paddingHorizontal: 14, gap: space.md },
   rowText: { flex: 1 },
   rowDesc: { marginTop: 2, lineHeight: 16 },
-  divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginLeft: 14 },
+  divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginStart: 14 },
 
   prefBlock: { paddingVertical: 14, paddingHorizontal: 14 },
   segRow: { flexDirection: 'row', gap: space.sm, marginTop: space.sm },

@@ -1,5 +1,5 @@
 import React, { useMemo, useCallback, useEffect, useRef, useState } from 'react';
-import { View, FlatList, ActivityIndicator, useWindowDimensions, StyleSheet } from 'react-native';
+import { View, FlatList, useWindowDimensions, StyleSheet } from 'react-native';
 import { ExperienceCard } from './ExperienceCard';
 import { ShelfRevealContext } from './LazyShelf';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
@@ -10,6 +10,8 @@ import { Button } from '../ui/Button';
 import { useSaveToggle } from '../../lib/useSaveToggle';
 import { useNavigation } from '@react-navigation/native';
 import { GuestSaveToast } from '../ui/GuestSaveToast';
+import { Spinner } from '../ui/Spinner';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // How far below the fold a shelf is mounted (px). Big enough that covers finish loading
 // before the shelf slides into view; quantized so scrolling only bumps the reveal line in
@@ -22,17 +24,17 @@ const REVEAL_STEP = 300;
 // pull-to-refresh so screens don't reimplement any of it. `ListHeaderComponent`
 // lets a screen mount chrome (filters, shelves) above the list in the same scroll.
 // Raw transport errors ("TypeError: Failed to fetch") mean nothing to a traveller.
-function friendlyLoadError(error) {
+function friendlyLoadError(error, t) {
   const m = String(error?.message ?? '');
-  if (/fetch|network|timeout|offline|Load failed/i.test(m)) return 'Purday could not be reached. Check your connection and try again.';
-  return 'Something went wrong on our side. Try again in a moment.';
+  if (/fetch|network|timeout|offline|Load failed/i.test(m)) return t('near.offline');
+  return t('near.broke');
 }
 
 export function DiscoveryList({
   query,
   onPressItem,
   ListHeaderComponent,
-  emptyText = 'Nothing here yet.',
+  emptyText,
   contentContainerStyle,
   enableAddToTrip = false,
   lazyShelves = false,
@@ -43,6 +45,7 @@ export function DiscoveryList({
   filterItems = null,    // optional client-side filter (e.g. Search's "Open now")
 }) {
   const listRef = useRef(null);
+  const { t } = useLocale();
   const { session } = useSession();
   const userId = session?.user?.id ?? null;
   const { height: winH } = useWindowDimensions();
@@ -108,19 +111,19 @@ export function DiscoveryList({
   );
 
   const footer = isFetchingNextPage ? (
-    <ActivityIndicator accessibilityLabel="Loading" style={styles.footer} color={colors.textLo} />
+    <Spinner style={styles.footer} color={colors.textLo} />
   ) : null;
 
   const empty = isLoading ? (
-    <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+    <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
   ) : isError ? (
     <View style={styles.center}>
-      <AppText variant="bodySemi" style={styles.centerText}>{"Couldn't load places"}</AppText>
-      <AppText variant="body" color={colors.textLo} style={styles.centerText}>{friendlyLoadError(error)}</AppText>
-      <Button label="Retry" variant="secondary" full={false} onPress={() => refetch()} />
+      <AppText variant="bodySemi" style={styles.centerText}>{t('near.loadFail')}</AppText>
+      <AppText variant="body" color={colors.textLo} style={styles.centerText}>{friendlyLoadError(error, t)}</AppText>
+      <Button label={t('err.retry')} variant="secondary" full={false} onPress={() => refetch()} />
     </View>
   ) : (
-    <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>{emptyText}</AppText></View>
+    <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.centerText}>{emptyText ?? t('near.empty')}</AppText></View>
   );
 
   return (

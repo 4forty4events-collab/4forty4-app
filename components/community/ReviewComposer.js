@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import {
-  Modal, View, TextInput, TouchableOpacity, Image, ScrollView, ActivityIndicator, Alert, StyleSheet,
+  Modal, View, TextInput, TouchableOpacity, Image, ScrollView, Alert, StyleSheet,
 } from 'react-native';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -11,6 +11,7 @@ import { uploadBlobToR2 } from '../../lib/r2';
 import { useSaveReview } from '../../lib/community/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
+import { Spinner } from '../ui/Spinner';
 
 // Review composer modal (dark). 1–5 star selector, optional title, body, and photo
 // preview boxes that upload to R2. Handles both new reviews and editing your own.
@@ -25,7 +26,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
 
   const addPhoto = async () => {
     const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (!perm.granted) { Alert.alert('Permission needed', 'Allow photo access to add photos.'); return; }
+    if (!perm.granted) { Alert.alert(t('pp.permTitle'), t('pp.permBody')); return; }
     const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.8 });
     if (res.canceled) return;
     const asset = res.assets[0];
@@ -35,7 +36,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
       const url = await uploadBlobToR2(blob, asset.mimeType ?? 'image/jpeg');
       setPhotoUrls((p) => [...p, url]);
     } catch (e) {
-      Alert.alert('Upload failed', String(e.message ?? e));
+      Alert.alert(t('pp.uploadFail'), t('pp.uploadBody'));
     } finally {
       setUploading(false);
     }
@@ -45,7 +46,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
     if (rating < 1) return;
     save.mutate(
       { rating, title, body, photoUrls, market },
-      { onSuccess: onClose, onError: (e) => Alert.alert('Could not post', String(e.message ?? e)) },
+      { onSuccess: onClose, onError: (e) => Alert.alert(t('pp.postFail'), t('pp.tryAgain')) },
     );
   };
 
@@ -85,7 +86,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
               </View>
             ))}
             <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
-              {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <AppText style={styles.addPhotoText} color={colors.textLo}>＋</AppText>}
+              {uploading ? <Spinner color={colors.accent} /> : <AppText style={styles.addPhotoText} color={colors.textLo}>＋</AppText>}
             </TouchableOpacity>
           </View>
           <AppText variant="caption" color={colors.textMute} style={styles.hint}>{t('community.addPhotos')}</AppText>
@@ -117,7 +118,7 @@ const styles = StyleSheet.create({
   photoRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.base },
   photoBox: { position: 'relative' },
   photo: { width: 84, height: 84, borderRadius: radius.md, backgroundColor: colors.bgElevated2 },
-  photoRemove: { position: 'absolute', top: -6, right: -6, width: 22, height: 22, borderRadius: 11, backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
+  photoRemove: { position: 'absolute', top: -6, end: -6, width: 22, height: 22, borderRadius: 11, backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
   photoRemoveText: { fontSize: 12 },
   addPhoto: { width: 84, height: 84, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
   addPhotoText: { fontSize: 28 },

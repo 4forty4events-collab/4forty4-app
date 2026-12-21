@@ -33,7 +33,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
   const { t } = useLocale();
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
-    <Pressable style={[styles.tile, width ? { width, flex: 0 } : null]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
+    <Pressable style={[styles.tile, { width }]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
         <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
       ) : (
@@ -68,7 +68,7 @@ function CollectionCard({ collection, onPress }) {
         <AppText variant="bodySemi" numberOfLines={1}>{collection.is_pinned ? '★ ' : ''}{collection.name}</AppText>
         <AppText variant="label" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
       </View>
-      <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
+      <Icon name="forward" size={18} color={colors.textMute} />
     </TouchableOpacity>
   );
 }
@@ -78,7 +78,7 @@ export default function SavedScreen({ navigation }) {
   const { isDesktop, contentW, gutter } = useLayout();
   const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
   const cols = isDesktop ? columnsFor(measure, 230, space.md, 6) : 2;
-  const tileW = isDesktop ? Math.floor((measure - space.md * (cols - 1)) / cols) : null;
+  const tileW = Math.floor((measure - space.md * (cols - 1)) / cols);
   const { session, loading: sessionLoading, mergedSaves, clearMergedSaves } = useSession();
   const { t } = useLocale();
   const userId = session?.user?.id ?? null;
@@ -272,7 +272,7 @@ const styles = StyleSheet.create({
   colEmpty: { textAlign: 'center', marginTop: space.xl, paddingHorizontal: space.lg },
   colCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
   colEmoji: { width: 44, textAlign: 'center' },
-  tile: { flex: 1, aspectRatio: 0.82, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  tile: { aspectRatio: 0.82, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   tileImage: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   tileFallback: { alignItems: 'center', justifyContent: 'center' },
   tilePillRow: { position: 'absolute', top: space.sm, left: space.sm, right: space.sm, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },

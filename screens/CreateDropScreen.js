@@ -132,7 +132,7 @@ export default function CreateDropScreen({ navigation }) {
       <KeyboardAwareView>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">Create Drop</AppText>
         <View style={{ width: 22 }} />

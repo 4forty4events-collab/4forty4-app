@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import {
-  Modal, View, TextInput, ScrollView, TouchableOpacity, Image, ActivityIndicator, Alert, StyleSheet,
+  Modal, View, TextInput, ScrollView, TouchableOpacity, Image, Alert, StyleSheet,
 } from 'react-native';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,6 +12,7 @@ import { useSaveEvent } from '../../lib/organizer/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
+import { Spinner } from '../ui/Spinner';
 
 // Wall-clock (market-local) "YYYY-MM-DD HH:MM" -> UTC ISO, using the app's fixed
 // market offsets (same model the feed/detail display use).
@@ -107,7 +108,7 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
           <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={500} placeholderTextColor={colors.textMute} />
 
           <TouchableOpacity style={styles.coverBtn} onPress={addCover} disabled={uploading}>
-            {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : coverUrl ? <Image source={{ uri: coverUrl }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
+            {uploading ? <Spinner color={colors.accent} /> : coverUrl ? <Image source={{ uri: coverUrl }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
           </TouchableOpacity>
           <View style={{ height: space.lg }} />
         </ScrollView>

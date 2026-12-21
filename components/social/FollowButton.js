@@ -1,7 +1,8 @@
 import React from 'react';
-import { TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { TouchableOpacity, StyleSheet } from 'react-native';
 import { AppText, colors, radius, space } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
+import { Spinner } from '../ui/Spinner';
 
 // Presentational follow toggle. Filled accent = "Follow", quiet outline =
 // "Following" (so unfollowing reads as the reversible action). Parent owns state.
@@ -16,7 +17,7 @@ export function FollowButton({ isFollowing, loading, onPress, style }) {
       aria-pressed={!!isFollowing}
     >
       {loading ? (
-        <ActivityIndicator accessibilityLabel="Loading" size="small" color={isFollowing ? colors.textHi : colors.onAccent} />
+        <Spinner size="small" color={isFollowing ? colors.textHi : colors.onAccent} />
       ) : (
         <AppText variant="label" color={isFollowing ? colors.textHi : colors.onAccent}>
           {isFollowing ? tr('ui.following') : tr('ui.follow')}

@@ -4,6 +4,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { usePublicTrips } from '../../lib/coordination/hooks';
 import { useAutoScroll } from '../discovery/useAutoScroll';
 import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
+import { LtrBox, RtlCell } from '../ui/Direction';
 
 // Discovery shelf of published trip blueprints. Tapping opens a read-only preview
 // with a Clone action. Renders nothing until at least one public trip exists.
@@ -22,16 +23,16 @@ export function BlueprintShelf({ navigation }) {
         <AppText variant="title">{t('coordination.communityBlueprints')}</AppText>
         <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{t('coordination.communityBlueprintsHint')}</AppText>
       </View>
-      <ScrollView ref={listRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]} {...auto}>
+      <LtrBox><ScrollView ref={listRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]} {...auto}>
         {trips.map((tr) => (
-          <TouchableOpacity key={tr.id} style={styles.card} activeOpacity={0.85}
+          <RtlCell key={tr.id}><TouchableOpacity accessibilityRole="button" style={styles.card} activeOpacity={0.85}
             onPress={() => navigation.navigate('BlueprintPreview', { tripId: tr.id, title: tr.title })}>
             <AppText style={styles.emoji}>🗺️</AppText>
             <AppText variant="bodySemi" numberOfLines={2} style={styles.title}>{tr.title}</AppText>
             <AppText variant="caption" color={colors.accent2} style={styles.meta}>{t('coordination.stops', { n: tr.itemCount })}{tr.market ? ` · ${tr.market}` : ''}</AppText>
-          </TouchableOpacity>
+          </TouchableOpacity></RtlCell>
         ))}
-      </ScrollView>
+      </ScrollView></LtrBox>
     </View>
   );
 }

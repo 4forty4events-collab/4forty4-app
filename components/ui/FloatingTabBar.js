@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { View, Text, Pressable, Animated, StyleSheet } from 'react-native';
+import { View, Text, Pressable, Animated, StyleSheet, Platform } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
 import { NAV_ICONS, ExploreIcon } from './NavIcons';
@@ -38,7 +38,9 @@ export function FloatingTabBar({ state, navigation }) {
     if (reduced) { anim.setValue(state.index); return; }
     Animated.spring(anim, { toValue: state.index, useNativeDriver: true, friction: 9, tension: 80 }).start();
   }, [state.index, reduced, anim]);
-  const translateX = Animated.multiply(anim, tabW);
+  // On web the pod itself mirrors for Arabic, so the capsule slides from the right.
+  const rtl = Platform.OS === 'web' && language === 'ar';
+  const translateX = Animated.multiply(anim, rtl ? -tabW : tabW);
 
   return (
     <View style={[styles.wrap, { paddingBottom: Math.max(insets.bottom, 10) }]} pointerEvents="box-none">
@@ -95,7 +97,7 @@ const styles = StyleSheet.create({
   // The sliding bubble — a warm accent-tinted capsule that frames icon + label.
   capsule: {
     position: 'absolute',
-    left: POD_PAD,
+    start: POD_PAD,
     top: POD_PAD,
     bottom: POD_PAD,
     borderRadius: radius.pill,

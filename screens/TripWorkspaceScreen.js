@@ -864,7 +864,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
           {itinError ? "It couldn't be loaded. Check your connection and try again." : "It may have been cancelled, or you're no longer part of it."}
         </AppText>
-        <Button label="Go to Outings" full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
+        <Button label={t('pp.goOutings')} full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
       </SafeAreaView>
     );
   }
@@ -879,7 +879,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           : <LinearGradient colors={['#3A2350', '#7A2A57', '#B8532E']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={['rgba(8,12,20,0.4)', 'rgba(8,12,20,0.1)', 'rgba(8,12,20,0.96)']} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color="#fff" /></Pressable>
+          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color="#fff" /></Pressable>
           {myParticipant ? (
             <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
               <Icon name="spark" size={13} color="#fff" />
@@ -1146,7 +1146,7 @@ const styles = StyleSheet.create({
   unavailable: { alignItems: 'center', justifyContent: 'center', gap: 14, padding: 24 },
   deskRow: { flex: 1, flexDirection: 'row', minHeight: 0 },
   deskMain: { flex: 1, minWidth: 0 },
-  deskChat: { width: 400, borderLeftWidth: 1, borderLeftColor: colors.line, backgroundColor: colors.bgBase },
+  deskChat: { width: 400, borderStartWidth: 1, borderStartColor: colors.line, backgroundColor: colors.bgBase },
   planActions: { flexDirection: 'row', gap: space.sm },
   whatIfBtn: { paddingHorizontal: space.md, borderColor: colors.accent2 },
   planSummary: { gap: 4, marginBottom: space.md, paddingHorizontal: 2 },
@@ -1175,7 +1175,7 @@ const styles = StyleSheet.create({
   daySection: { marginBottom: space.lg },
   dayLabel: { marginBottom: space.sm },
   itemWrap: { borderRadius: radius.md, overflow: 'hidden', marginBottom: space.sm },
-  item: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingRight: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
+  item: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingEnd: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
   itemMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
   thumb: { width: 46, height: 46, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   thumbFallback: { alignItems: 'center', justifyContent: 'center' },
@@ -1205,13 +1205,13 @@ const styles = StyleSheet.create({
   // Vertical timeline: an optional clock column, then a rail (dot + connecting line)
   // beside each stop card.
   timelineRow: { flexDirection: 'row', alignItems: 'stretch' },
-  timeCol: { width: 46, paddingTop: 20, alignItems: 'flex-end', paddingRight: space.xs },
+  timeCol: { width: 46, paddingTop: 20, alignItems: 'flex-end', paddingEnd: space.xs },
   timeText: { fontVariant: ['tabular-nums'] },
   rail: { width: 22, alignItems: 'center' },
   railDot: { width: 12, height: 12, borderRadius: 6, borderWidth: 3, borderColor: colors.accent, backgroundColor: colors.bgBase, marginTop: 24 },
   railLine: { width: 2, flex: 1, backgroundColor: colors.line, marginTop: 2, marginBottom: -space.sm },
   stopFlex: { flex: 1, marginBottom: space.sm, borderRadius: radius.md, overflow: 'hidden' },
-  stopCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingRight: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
+  stopCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingEnd: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
   stopMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
   stopThumb: { width: 56, height: 56, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   deletePlanBtn: { marginTop: space.sm, paddingVertical: space.base, alignItems: 'center', borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
@@ -1233,8 +1233,8 @@ const styles = StyleSheet.create({
   stopSaving: { opacity: 0.6 },
   msgWrapMine: { alignSelf: 'stretch', alignItems: 'flex-end' },
   msgWrapTheirs: { alignSelf: 'stretch', alignItems: 'flex-start' },
-  quote: { borderLeftWidth: 2, borderLeftColor: colors.line, paddingLeft: 8, marginBottom: 4, opacity: 0.85 },
-  quoteMine: { borderLeftColor: colors.onAccent },
+  quote: { borderStartWidth: 2, borderStartColor: colors.line, paddingStart: 8, marginBottom: 4, opacity: 0.85 },
+  quoteMine: { borderStartColor: colors.onAccent },
   reactRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 4, marginTop: -2, marginBottom: 2 },
   reactRowMine: { justifyContent: 'flex-end' },
   reactChip: { minHeight: 32, minWidth: 32, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8, borderRadius: radius.pill, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },

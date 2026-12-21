@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
   title: { marginBottom: space.sm },
   subtitle: { marginBottom: space.xxl },
   inputRow: { flexDirection: 'row', borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, marginBottom: space.lg, alignItems: 'center' },
-  prefix: { paddingHorizontal: 14, borderRightWidth: 1, borderRightColor: colors.line },
+  prefix: { paddingHorizontal: 14, borderEndWidth: 1, borderEndColor: colors.line },
   input: { flex: 1, padding: 14, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },
   error: { marginTop: space.base, textAlign: 'center', lineHeight: 20 },
 })

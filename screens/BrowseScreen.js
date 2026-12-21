@@ -394,7 +394,7 @@ export default function BrowseScreen({ navigation, route }) {
         <View style={styles.titleLeft}>
           {navigation.canGoBack() && !isDesktop ? (
             <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel={t('feed.back')}>
-              <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={24} color={colors.textHi} />
+              <Icon name="back" size={24} color={colors.textHi} />
             </Pressable>
           ) : null}
           <View>
@@ -684,5 +684,5 @@ const styles = StyleSheet.create({
   emptyCta: { marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 12, paddingHorizontal: 24 },
   footer: { paddingVertical: space.lg },
 
-  fab: { position: 'absolute', right: space.base, bottom: space.xl, width: 58, height: 58, borderRadius: 29, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center', shadowColor: colors.accent, shadowOpacity: 0.5, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 10 },
+  fab: { position: 'absolute', end: space.base, bottom: space.xl, width: 58, height: 58, borderRadius: 29, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center', shadowColor: colors.accent, shadowOpacity: 0.5, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 10 },
 });

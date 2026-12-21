@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
 
   sectionLabel: { marginTop: space.lg, marginBottom: space.sm },
   card: { backgroundColor: colors.bgElevated, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, overflow: 'hidden' },
-  divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginLeft: 14 },
+  divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginStart: 14 },
 
   faqHead: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 15, paddingHorizontal: 14 },
   faqQ: { flex: 1 },

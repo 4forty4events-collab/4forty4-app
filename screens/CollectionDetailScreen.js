@@ -3,7 +3,7 @@ import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, 
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { CATEGORY_COLORS } from '../lib/categories';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Scrim } from '../components/ui/Scrim';
 import {
@@ -17,11 +17,11 @@ import { shareContent, collectionLink } from '../lib/share';
 import { useLocale } from '../providers/LocaleProvider';
 import { errorText } from '../lib/i18n/errors';
 
-function Tile({ item, onOpen, onRemove }) {
+function Tile({ item, width, onOpen, onRemove }) {
   const { t } = useLocale();
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
-    <Pressable style={styles.tile} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
+    <Pressable style={[styles.tile, { width }]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
         <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
       ) : (
@@ -45,6 +45,11 @@ function Tile({ item, onOpen, onRemove }) {
 // or count change reflects immediately) and falls back to the route param.
 export default function CollectionDetailScreen({ route, navigation }) {
   const { t, isRTL } = useLocale();
+  // Same grid as Saved: two columns on a phone, ~230 px tiles on a desktop.
+  const { isDesktop, contentW, gutter } = useLayout();
+  const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
+  const cols = isDesktop ? columnsFor(measure, 230, space.md, 6) : 2;
+  const tileW = Math.floor((measure - space.md * (cols - 1)) / cols);
   const { session } = useSession();
   const userId = session?.user?.id ?? null;
   const passed = route.params?.collection;
@@ -106,7 +111,7 @@ export default function CollectionDetailScreen({ route, navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
-          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <View style={styles.headActions}>
           <TouchableOpacity onPress={onShare} hitSlop={8} style={styles.headBtn} disabled={setPublic.isPending} accessibilityRole="button" accessibilityLabel={t('sv.share')}>
@@ -147,10 +152,11 @@ export default function CollectionDetailScreen({ route, navigation }) {
           style={styles.list}
           data={items}
           keyExtractor={(it) => `${it.kind}-${it.id}`}
-          numColumns={2}
+          key={`grid-${cols}`}
+          numColumns={cols}
           columnWrapperStyle={styles.column}
-          contentContainerStyle={styles.listContent}
-          renderItem={({ item }) => <Tile item={item} onOpen={() => onOpen(item)} onRemove={() => onRemove(item)} />}
+          contentContainerStyle={[styles.listContent, { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]}
+          renderItem={({ item }) => <Tile item={item} width={tileW} onOpen={() => onOpen(item)} onRemove={() => onRemove(item)} />}
         />
       )}
 
@@ -177,9 +183,9 @@ const styles = StyleSheet.create({
   list: { flex: 1 },
   listContent: { padding: space.base, gap: space.md },
   column: { gap: space.md },
-  tile: { flex: 1, aspectRatio: 0.82, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  tile: { aspectRatio: 0.82, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   tileImage: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   tileFallback: { alignItems: 'center', justifyContent: 'center' },
-  remove: { position: 'absolute', top: space.sm, right: space.sm, width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  remove: { position: 'absolute', top: space.sm, end: space.sm, width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
   tileCaption: { position: 'absolute', left: space.md, right: space.md, bottom: space.md },
 });

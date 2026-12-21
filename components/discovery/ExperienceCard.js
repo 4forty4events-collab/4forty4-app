@@ -4,6 +4,7 @@ import { CoverImage } from '../ui/CoverImage';
 import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { unit } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 
 // The canonical discovery card (dark). Renders any FeedItem (venue or event) and
@@ -28,8 +29,8 @@ export function formatEventDate(iso, market, language = 'en') {
 
 function formatDistance(m) {
   if (m == null) return null;
-  if (m < 1000) return `${Math.round(m)} m`;
-  return `${(m / 1000).toFixed(m < 10000 ? 1 : 0)} km`;
+  if (m < 1000) return `${Math.round(m)} ${unit('m')}`;
+  return `${(m / 1000).toFixed(m < 10000 ? 1 : 0)} ${unit('km')}`;
 }
 
 // Walkable distances read as time ("🚶 5 min", ~4.8 km/h) — friendlier than metres for the
@@ -37,7 +38,7 @@ function formatDistance(m) {
 function proximityLabel(m) {
   if (m == null) return null;
   const min = Math.round(m / 80);
-  if (min <= 20) return `🚶 ${Math.max(min, 1)} min`;
+  if (min <= 20) return `🚶 ${Math.max(min, 1)} ${unit('min')}`;
   return formatDistance(m);
 }
 
@@ -70,7 +71,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
   const price = priceLine(item, tr);
   const distance = proximityLabel(item.distanceM);
   const subtitle = isEvent
-    ? (item.venueName ? `at ${item.venueName}` : null)
+    ? (item.venueName ? tr('ui.atPlace', { place: item.venueName }) : null)
     : [item.city, item.address].filter(Boolean).join(' · ') || null;
 
   const card = (
@@ -142,7 +143,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         accessibilityLabel={`${saved ? tr('ui.saved') : tr('ui.save')}: ${item.title}`}
         onPress={() => onToggleSave(item, !saved)}
         hitSlop={6}
-        style={({ hovered, pressed }) => [styles.saveBtn, (hovered || pressed) && styles.saveBtnOn]}
+        style={({ hovered, pressed }) => [styles.saveBtn, !width && styles.saveBtnFull, (hovered || pressed) && styles.saveBtnOn]}
       >
         <Icon name="bookmark" size={17} fill={!!saved} color={saved ? colors.accent : colors.textHi} />
       </Pressable>
@@ -156,15 +157,17 @@ const styles = StyleSheet.create({
   imageArea: { position: 'relative', backgroundColor: colors.bgElevated2 },
   image: { width: '100%' },
   imagePlaceholder: { justifyContent: 'center', alignItems: 'center' },
-  dateBadge: { position: 'absolute', bottom: 8, left: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 8, maxWidth: '80%' },
-  distanceBadge: { position: 'absolute', bottom: 8, right: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  addTripBtn: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
-  newBadge: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.accent2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  kindPillShift: { right: 52 },
+  dateBadge: { position: 'absolute', bottom: 8, start: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 8, maxWidth: '80%' },
+  distanceBadge: { position: 'absolute', bottom: 8, end: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
+  addTripBtn: { position: 'absolute', top: 8, start: 8, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
+  newBadge: { position: 'absolute', top: 8, start: 8, backgroundColor: colors.accent2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
+  kindPillShift: { end: 52 },
   cardHighlighted: { borderColor: colors.accent },
-  saveBtn: { position: 'absolute', top: 6, right: 6, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder },
+  saveBtn: { position: 'absolute', top: 6, end: 6, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder },
+  // A full-width card has its own side margin; the button belongs on the card.
+  saveBtnFull: { end: 6 + space.base },
   saveBtnOn: { backgroundColor: colors.bgElevated2 },
-  kindPill: { position: 'absolute', top: 8, right: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
+  kindPill: { position: 'absolute', top: 8, end: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
   cardBody: { padding: space.md },
   subtitle: { marginTop: 2, marginBottom: space.sm },
   metaRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: 2 },

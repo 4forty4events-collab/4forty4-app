@@ -248,7 +248,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
                 <Icon name="close" size={15} color={colors.textLo} />
               </Pressable>
             ) : (
-              <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textMute} />
+              <Icon name="forward" size={16} color={colors.textMute} />
             )}
           </Pressable>
 
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   photoRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.lg },
   photoBox: { position: 'relative' },
   photo: { width: 96, height: 96, borderRadius: radius.md, backgroundColor: colors.bgElevated2 },
-  photoRemove: { position: 'absolute', top: -6, right: -6, width: 22, height: 22, borderRadius: 11, backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
+  photoRemove: { position: 'absolute', top: -6, end: -6, width: 22, height: 22, borderRadius: 11, backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
   addPhoto: { width: 96, height: 96, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
   hint: { marginTop: space.sm },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, minHeight: 120, textAlignVertical: 'top', marginTop: space.lg },

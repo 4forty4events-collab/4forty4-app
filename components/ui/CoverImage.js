@@ -37,7 +37,7 @@ export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cov
       ) : null}
       {spinner && !loaded ? (
         <View style={[StyleSheet.absoluteFill, styles.center]} pointerEvents="none">
-          <ActivityIndicator color={colors.textLo} accessibilityLabel="Loading photo" />
+          <ActivityIndicator color={colors.textLo} accessibilityLabel="" />
         </View>
       ) : null}
       <Image

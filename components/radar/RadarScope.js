@@ -4,6 +4,7 @@ import Svg, { Circle, Line, Defs, RadialGradient, Stop } from 'react-native-svg'
 import { AppText, colors, useReducedMotion } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { blipPosition } from '../../lib/radar/radarModel';
+import { useLocale } from '../../providers/LocaleProvider';
 import { formatDistance } from '../../lib/geo';
 
 // Radar's signature: a sonar scope where every blip is a REAL result, placed by its true
@@ -12,6 +13,7 @@ import { formatDistance } from '../../lib/geo';
 // line turns while a scan is running; with reduce-motion on, it's a static scope.
 
 export function RadarScope({ size = 300, radiusM, results = [], scanning = false, selectedKey = null, onSelect }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const sweep = useRef(new Animated.Value(0)).current;
 
@@ -36,7 +38,7 @@ export function RadarScope({ size = 300, radiusM, results = [], scanning = false
       style={[styles.wrap, { width: size, height: size }]}
       accessible
       accessibilityRole="image"
-      accessibilityLabel={`Radar scope, ${plotted.length} places plotted within ${formatDistance(radiusM)}. North is up.`}
+      accessibilityLabel={t("radar.scopeA11y", { n: plotted.length, d: formatDistance(radiusM) })}
     >
       <Svg width={size} height={size} style={StyleSheet.absoluteFill}>
         <Defs>

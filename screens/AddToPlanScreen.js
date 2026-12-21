@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet, Alert } from 'react-native';
+import { View, FlatList, TouchableOpacity, StyleSheet, Alert } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { useSession } from '../providers/SessionProvider';
@@ -7,6 +7,7 @@ import { fetchPlans, addPlanItem, planTypeForDuration } from '../lib/plans';
 import { recordInteraction } from '../lib/discovery/interactions';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { Spinner } from '../components/ui/Spinner';
 
 function planTypeLabel(t) {
   return t === 'trip' ? 'Multi-day' : 'Single Day';
@@ -75,7 +76,7 @@ export default function AddToPlanScreen({ route, navigation }) {
       </AppText>
 
       {loading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : error ? (
         <View style={styles.center}><AppText variant="body" color={colors.textLo}>{error}</AppText></View>
       ) : plans.length === 0 ? (

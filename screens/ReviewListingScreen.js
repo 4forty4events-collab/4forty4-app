@@ -21,6 +21,7 @@ import { uploadBlobToR2 } from '../lib/r2';
 import { AddGalleryPhotoSheet } from '../components/curation/AddGalleryPhotoSheet';
 import { colors, fonts } from '../lib/theme';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { Spinner } from '../components/ui/Spinner';
 
 const TAGS = [
   'free', 'budget', 'upscale', 'date_spot', 'family_friendly',
@@ -129,7 +130,7 @@ const GalleryPhoto = React.memo(function GalleryPhoto({
         )}
         <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onReadMenu(uri)} disabled={disabled}>
           {isReading
-            ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.textHi} />
+            ? <Spinner size="small" color={colors.textHi} />
             : <Text style={styles.galleryActionText}>Read menu</Text>}
         </TouchableOpacity>
         <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onRemove(index)}>
@@ -620,7 +621,7 @@ export default function ReviewListingScreen({ route, navigation }) {
   if (creatingDraft) {
     return (
       <View style={styles.center}>
-        <ActivityIndicator accessibilityLabel="Loading" />
+        <Spinner />
       </View>
     );
   }
@@ -718,7 +719,7 @@ export default function ReviewListingScreen({ route, navigation }) {
         <>
           <TouchableOpacity style={styles.imagePicker} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
             {uploadingImage ? (
-              <ActivityIndicator accessibilityLabel="Loading" />
+              <Spinner />
             ) : (
               <Text style={styles.imagePickerText}>+ Add cover image</Text>
             )}
@@ -908,7 +909,7 @@ export default function ReviewListingScreen({ route, navigation }) {
                 disabled={readingMenu}
               >
                 {readingMenu && readingUri === 'auto'
-                  ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" />
+                  ? <Spinner color="#fff" />
                   : <Text style={styles.ocrButtonText}>
                       {readingMenu ? 'Reading menu…' : 'Read menu from photo (auto-find)'}
                     </Text>}
@@ -1005,12 +1006,12 @@ export default function ReviewListingScreen({ route, navigation }) {
       />
 
       <TouchableOpacity style={styles.publishButton} onPress={() => submit()} disabled={saving || uploadingImage}>
-        {saving ? <ActivityIndicator accessibilityLabel="Loading" color="#fff" /> : <Text style={styles.publishButtonText}>{isEdit ? 'Save changes' : 'Publish'}</Text>}
+        {saving ? <Spinner color="#fff" /> : <Text style={styles.publishButtonText}>{isEdit ? 'Save changes' : 'Publish'}</Text>}
       </TouchableOpacity>
 
       {isEdit && targetType === 'venue' && (
         <TouchableOpacity style={styles.skipReviewButton} onPress={markReviewedAndSkip} disabled={saving || marking || uploadingImage}>
-          {marking ? <ActivityIndicator accessibilityLabel="Loading" color={colors.textHi} /> : <Text style={styles.skipReviewText}>Mark reviewed / Skip</Text>}
+          {marking ? <Spinner color={colors.textHi} /> : <Text style={styles.skipReviewText}>Mark reviewed / Skip</Text>}
         </TouchableOpacity>
       )}
 
@@ -1051,7 +1052,7 @@ const styles = StyleSheet.create({
   galleryWrap: { gap: 12, marginBottom: 10 },
   galleryItem: { position: 'relative' },
   galleryThumb: { width: '100%', height: 160, borderRadius: 10, backgroundColor: colors.bgElevated2 },
-  coverBadge: { position: 'absolute', top: 8, left: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: 6, paddingVertical: 3, paddingHorizontal: 8 },
+  coverBadge: { position: 'absolute', top: 8, start: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: 6, paddingVertical: 3, paddingHorizontal: 8 },
   coverBadgeText: { color: colors.textHi, fontSize: 11, fontFamily: fonts.bodyBold, letterSpacing: 0.5 },
   galleryItemButtons: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 6 },
   galleryActionBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: 8, paddingVertical: 6, paddingHorizontal: 12 },

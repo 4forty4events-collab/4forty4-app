@@ -172,7 +172,7 @@ export function ExploreMap({
               {selected.distanceM != null ? ` · ${(selected.distanceM / 1000).toFixed(1)} km` : ''}
             </AppText>
           </View>
-          <Icon name="chevronRight" size={18} color={colors.textMute} />
+          <Icon name="forward" size={18} color={colors.textMute} />
         </Pressable>
       )}
     </View>
@@ -184,8 +184,8 @@ const styles = StyleSheet.create({
   fallback: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xxl, gap: space.sm },
   fallbackTitle: { textAlign: 'center', marginTop: space.xs },
   fallbackBody: { textAlign: 'center', lineHeight: 21 },
-  recenter: { position: 'absolute', right: space.base, bottom: space.base + 92, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
-  card: { position: 'absolute', left: space.base, right: space.base, bottom: space.base, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingRight: space.md },
+  recenter: { position: 'absolute', end: space.base, bottom: space.base + 92, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  card: { position: 'absolute', left: space.base, right: space.base, bottom: space.base, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingEnd: space.md },
   cardImg: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
   cardBody: { flex: 1, gap: 2 },
   expPin: { minWidth: 22, height: 22, paddingHorizontal: 4, borderRadius: 11, borderWidth: 2, backgroundColor: colors.bgBase, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 3 },

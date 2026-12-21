@@ -128,7 +128,7 @@ const styles = StyleSheet.create({
   intro: { marginBottom: space.base, lineHeight: 20 },
   coverBox: { height: 120, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   cover: { width: '100%', height: '100%' },
-  logoBox: { width: 72, height: 72, borderRadius: radius.md, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center', marginTop: -36, marginLeft: space.base, borderWidth: 3, borderColor: colors.bgBase, overflow: 'hidden' },
+  logoBox: { width: 72, height: 72, borderRadius: radius.md, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center', marginTop: -36, marginStart: space.base, borderWidth: 3, borderColor: colors.bgBase, overflow: 'hidden' },
   logo: { width: '100%', height: '100%' },
   label: { marginTop: space.base, marginBottom: 6 },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },

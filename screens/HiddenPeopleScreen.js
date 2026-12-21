@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, FlatList, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMarket } from '../providers/MarketProvider';
@@ -8,6 +8,7 @@ import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
 
 // Everyone the viewer has hidden, and the single place to undo it.
 //
@@ -29,7 +30,7 @@ const RELATION_TONE = {
 export default function HiddenPeopleScreen({ navigation }) {
   const { t } = useLocale();
   const { market } = useMarket();
-  const { data: people = [], isLoading, isError, error, refetch, isRefetching } = useHiddenPeople();
+  const { data: people = [], isLoading, isError, refetch, isRefetching } = useHiddenPeople();
   const [selected, setSelected] = useState(null);
 
   const renderItem = ({ item }) => (
@@ -38,42 +39,42 @@ export default function HiddenPeopleScreen({ navigation }) {
       activeOpacity={0.75}
       onPress={() => setSelected({ id: item.userId, name: item.name })}
       accessibilityRole="button"
-      accessibilityLabel={`${item.name ?? 'Explorer'}, ${t(`safety.relation_${item.relation}`)}. ${t('safety.manageSomeone')}`}
+      accessibilityLabel={`${item.name ?? t('pp.explorer')}, ${t(`safety.relation_${item.relation}`)}. ${t('safety.manageSomeone')}`}
     >
       <Avatar url={item.avatarUrl} name={item.name} size={44} />
       <View style={styles.rowBody}>
-        <AppText variant="bodySemi" numberOfLines={1}>{item.name ?? 'Explorer'}</AppText>
+        <AppText variant="bodySemi" numberOfLines={1}>{item.name ?? t('pp.explorer')}</AppText>
         <AppText variant="label" color={RELATION_TONE[item.relation] ?? colors.textLo}>
           {t(`safety.relation_${item.relation}`)}
         </AppText>
       </View>
-      <Icon name="chevronRight" size={18} color={colors.textMute} />
+      <Icon name="forward" size={18} color={colors.textMute} />
     </TouchableOpacity>
   );
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+          <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('safety.hiddenPeople')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : isError ? (
         // Distinct from the empty state on purpose. Rendering "you haven't hidden anyone"
         // when the query actually FAILED would tell someone their blocks are gone, which
         // is the most alarming possible lie this screen could tell.
         <View style={styles.center}>
-          <AppText variant="bodySemi" color={colors.danger}>Couldn’t load this list.</AppText>
+          <AppText variant="bodySemi" color={colors.danger}>{t('near.broke')}</AppText>
           <AppText variant="label" color={colors.textLo} style={styles.errBody} numberOfLines={3}>
-            {String(error?.message ?? 'Please try again.')}
+            {t('pp.tryAgain')}
           </AppText>
           <TouchableOpacity onPress={refetch} style={styles.retry} accessibilityRole="button">
-            <AppText variant="bodySemi" color={colors.accent}>Retry</AppText>
+            <AppText variant="bodySemi" color={colors.accent}>{t('err.retry')}</AppText>
           </TouchableOpacity>
         </View>
       ) : (

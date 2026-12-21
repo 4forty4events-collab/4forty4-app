@@ -1,19 +1,24 @@
 import React from 'react';
 import Svg, { Path, Circle, Rect, Line, G } from 'react-native-svg';
-import { colors, strokeW } from '../../lib/theme';
+import { colors, strokeW, useMirrored } from '../../lib/theme';
 
 // One bespoke icon system for the whole app — same geometric language as the nav
 // pod (uniform 1.75 stroke, round joins/caps). Line by default; pass `fill` for
 // the solid "active" state on the fillable marks (heart / star / bookmark / pin).
 // Usage: <Icon name="search" size={20} color={colors.textLo} />
 export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = strokeW, fill = false, style }) {
+  const mirrored = useMirrored();
   const S = { stroke: color, strokeWidth, strokeLinecap: 'round', strokeLinejoin: 'round', fill: 'none' };
   const F = (fillable) => (fillable && fill ? color : 'none');
   const svg = (children) => (
     <Svg width={size} height={size} viewBox="0 0 24 24" fill="none" style={style}>{children}</Svg>
   );
 
-  switch (name) {
+  // 'back' and 'forward' follow the reading direction; chevronLeft/Right never do.
+  const glyph = name === 'back' ? (mirrored ? 'chevronRight' : 'chevronLeft')
+    : name === 'forward' ? (mirrored ? 'chevronLeft' : 'chevronRight')
+    : name;
+  switch (glyph) {
     case 'search': // sharp lens, not a stock magnifier
       return svg(<G>
         <Circle cx={10.5} cy={10.5} r={6.4} {...S} />

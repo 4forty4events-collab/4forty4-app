@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { View, TextInput, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, TextInput, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { TrustBadge } from '../safety/TrustBadge';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useSession } from '../../providers/SessionProvider';
@@ -7,6 +7,7 @@ import { useQuestions, useAskQuestion, useAnswerQuestion } from '../../lib/commu
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { PersonSafetySheet } from '../safety/PersonSafetySheet';
+import { Spinner } from '../ui/Spinner';
 
 // Inline Q&A for a Detail view: anyone signed in can ask; answers show their
 // author, and answers from an admin/organizer carry an "Official" verified badge.
@@ -60,7 +61,7 @@ export function QAPanel({ item, navigation }) {
       </View>
 
       {isLoading ? (
-        <ActivityIndicator accessibilityLabel="Loading" style={{ marginVertical: space.md }} color={colors.accent} />
+        <Spinner style={{ marginVertical: space.md }} color={colors.accent} />
       ) : questions.length === 0 ? (
         <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('community.noQuestions')}</AppText>
       ) : (
@@ -134,7 +135,7 @@ const styles = StyleSheet.create({
   qBlock: { backgroundColor: colors.bgElevated, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, padding: space.base, marginBottom: space.md },
   authorRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 3 },
   grow: { flex: 1 },
-  answer: { marginTop: space.sm, paddingLeft: space.md, borderLeftWidth: 2, borderLeftColor: colors.line },
+  answer: { marginTop: space.sm, paddingStart: space.md, borderStartWidth: 2, borderStartColor: colors.line },
   answerHead: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   official: { overflow: 'hidden' },
   answerBody: { marginTop: 3 },
