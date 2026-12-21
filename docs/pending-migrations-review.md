@@ -151,3 +151,11 @@ Live counts re-read afterwards were unchanged.
 Adds create_celebration_outing(): the open version of a birthday outing (the person it is for
 is on it from the start and gets the ordinary invitation). Rollback drops it too.
 In-memory tests: 60/60 alone, 60/60 together with the (now applied) invite rule, rollback 55/55.
+
+## 6. 20261222150000_enquiries (FOR REVIEW, NOT APPLIED)
+
+Keeps "Write an enquiry" history in the account (today it is kept on the device; the app
+switches by itself once this exists). Owner-only table; only status can change after
+sending; no 'confirmed' is ever written by Purday; venue owners get enquiry_count(venue), a
+number only. Deleting a venue keeps the person's history (venue_id becomes null); deleting
+an account deletes its enquiries. In-memory test 16/16 incl. rollback.
