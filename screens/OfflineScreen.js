@@ -130,6 +130,8 @@ export default function OfflineScreen({ navigation }) {
         label={busy ? t(`off.step_${busy.step}`, { done: busy.done, total: busy.total }) : pack ? t('off.update') : t('off.download')}
         onPress={run} loading={!!busy} disabled={!!busy} style={styles.cta}
       />
+      {/* The button turns into a spinner while it works, so the real step is written out. */}
+      {busy ? <AppText variant="label" color={colors.textLo} role="status" style={styles.msg}>{t(`off.step_${busy.step}`, { done: busy.done, total: busy.total })}</AppText> : null}
       {pack && !busy ? (
         <Pressable onPress={remove} accessibilityRole="button" style={styles.remove} hitSlop={6}>
           <AppText variant="label" color={colors.danger}>{t('off.remove')}</AppText>
