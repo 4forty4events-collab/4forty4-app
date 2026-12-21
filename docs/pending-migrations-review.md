@@ -89,4 +89,41 @@ delete most of those rows silently, so the migration never relies on them.
 ## Tested
 
 In-memory Postgres using the real function definitions, not a copy of production:
-migrations 1 and 2, 40/40; migration 3, 13/13. All three rollbacks were run.
+migrations 1 and 2, 40/40; migration 3, 13/13; migration 4, 51/51 (also with migration 2), rollback 55/55.
+All four rollbacks were run. Test for migration 4: `supabase/tests/birthdays_surprise.pglite.mjs`.
+
+## 4. Birthdays between friends, and surprise outings (`20261222130000_birthdays_and_surprise_outings.sql`)
+
+**Why it exists.** A birthday is the most common reason friends organise a day out, and a
+surprise is the one plan the guest of honour must not see. Purday could not do that: every
+participant sees the outing and every invite notifies. This adds the smallest version that
+works: share your birthday (day and month, never the year) with friends if you want, get one
+reminder on the day and a heads-up list two weeks ahead, and plan a surprise outing that the
+person it's for cannot see until the organiser brings them in.
+
+**Affects.** New table `birthdays` (owner-only RLS). New functions `are_friends`,
+`next_birthday`, `upcoming_friend_birthdays`, `claim_birthday_reminders`,
+`create_surprise_outing`, `reveal_surprise`, plus guard functions. New columns on
+`collaborative_trips`: `honoree_id` (FK, set null on account deletion), `is_surprise`
+(default false), `occasion` (birthday | celebration, nullable). New triggers on
+`collaborative_trips`, `trip_participants` and `posts`. `notifications_type_check` gains
+`birthday`; a partial unique index makes a birthday reminder once per friend per year.
+
+**Existing data.** No row is changed. Existing outings get `is_surprise = false` and null
+honoree/occasion, so behave exactly as today.
+
+**Privacy rules (all enforced in the database, all tested).** Private by default; only
+mutual followers who aren't blocked ever see a shared birthday; no year is stored; turning
+reminders off stops both the list and the notifications; the birthday person is never told
+about their own birthday or their surprise; the honoree cannot be added to their surprise
+by any path, the surprise cannot be made public, no day post can be published from its stops,
+and only the owner can end it. Revealing adds the honoree and sends the ordinary invitation.
+
+**Conflicts.** None with migrations 1–3; tested alone and together with migration 2 (invite
+rule), 51/51 each. Rollback tested: removes the feature, keeps every outing, 55/55.
+
+**Rollback.** `supabase/rollbacks/20261222130000_birthdays_and_surprise_outings.sql`. Deletes the
+stored birthdays and birthday reminders (that is the point of a rollback); outings stay.
+
+**App.** The interface for this ships on the design branch and stays hidden until this is
+applied: it checks for the functions and shows nothing if they're missing.
