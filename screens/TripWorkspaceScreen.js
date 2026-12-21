@@ -34,6 +34,7 @@ import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
 import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { intlLocale } from '../lib/i18n/intl';
 import { SurpriseBanner } from '../components/birthdays/SurpriseBanner';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
@@ -716,7 +717,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             const showTimes = items.some((it) => it.startTime);
             return (
               <View key={day} style={styles.daySection}>
-                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{day}</AppText> : null}
+                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{/^\d{4}-\d{2}-\d{2}$/.test(day) ? new Date(`${day}T12:00:00`).toLocaleDateString(intlLocale(), { weekday: 'long', day: 'numeric', month: 'long' }) : day}</AppText> : null}
                 {items.map((it, idx) => renderStop(it, items, idx, showTimes))}
               </View>
             );
