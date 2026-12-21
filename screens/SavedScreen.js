@@ -151,7 +151,7 @@ export default function SavedScreen({ navigation }) {
         <AppText variant="title">{t('sv.title')}</AppText>
         <View style={{ flexDirection: 'row', gap: space.sm }}>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Offline')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('off.title')}>
-          <Icon name="download" size={20} color={colors.textHi} />
+          <Icon name="offline" size={20} color={colors.textHi} />
         </TouchableOpacity>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Calendar')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('sv.calendar')}>
           <Icon name="calendar" size={20} color={colors.textHi} />

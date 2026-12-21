@@ -12,8 +12,8 @@ import { useLocale } from '../../providers/LocaleProvider';
 
 const ACTIONS = [
   { key: 'radar', icon: 'radar', title: 'travel.nearTitle', body: 'travel.nearBody', route: 'Radar' },
-  { key: 'plan', icon: 'spark', title: 'travel.dayTitle', body: 'travel.dayBody', route: 'Architect' },
-  { key: 'tonight', icon: 'calendar', title: 'travel.tonightTitle', body: 'travel.tonightBody', route: 'DailyPulse' },
+  { key: 'plan', icon: 'route', title: 'travel.dayTitle', body: 'travel.dayBody', route: 'Architect' },
+  { key: 'tonight', icon: 'ticket', title: 'travel.tonightTitle', body: 'travel.tonightBody', route: 'DailyPulse' },
 ];
 
 export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCountry, onDismiss }) {

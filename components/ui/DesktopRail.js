@@ -31,12 +31,12 @@ const SPACES = [
 ];
 const EXPLORE = [
   { key: 'Search', label: 'Search', icon: 'search' },
-  { key: 'Now', label: 'Right now', icon: 'clock' },
+  { key: 'Now', label: 'Right now', icon: 'compass' },
   { key: 'Nearby', label: 'Map', icon: 'map' },
   { key: 'Radar', label: 'Radar', icon: 'radar' },
-  { key: 'DailyPulse', label: 'Tonight', icon: 'calendar' },
-  { key: 'Architect', label: 'Plan an outing', icon: 'spark' },
-  { key: 'Blueprints', label: 'Blueprints', icon: 'compass' },
+  { key: 'DailyPulse', label: 'Tonight', icon: 'ticket' },
+  { key: 'Architect', label: 'Plan an outing', icon: 'route' },
+  { key: 'Blueprints', label: 'Blueprints', icon: 'grid' },
 ];
 const MINE = [
   { key: 'Notifications', label: 'Notifications', icon: 'bell', badge: 'notif' },
@@ -46,7 +46,7 @@ const MINE = [
 ];
 const STORE = [{ key: 'Merch', label: 'Store', icon: 'bag' }];
 const ADMIN = [
-  { key: 'Manage', label: 'Manage', icon: 'shield' },
+  { key: 'Manage', label: 'Manage', icon: 'list' },
   { key: 'Inbox', label: 'Content review', icon: 'flag' },
   { key: 'MerchManager', label: 'Store manager', icon: 'edit' },
 ];
@@ -129,7 +129,7 @@ export function DesktopRail({ width, current, onNavigate }) {
         {isAdmin ? section('Admin', ADMIN, 'admin') : null}
         {!userId ? (
           <View style={styles.section}>
-            {item({ key: 'SignIn', label: 'Sign in', icon: 'send' }, 'auth')}
+            {item({ key: 'SignIn', label: 'Sign in', icon: 'user' }, 'auth')}
           </View>
         ) : null}
         <View style={styles.section}>

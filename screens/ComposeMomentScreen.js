@@ -217,7 +217,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
               before it is published, not surprise anyone afterwards. */}
           {tripTitle ? (
             <View style={styles.tripRow}>
-              <Icon name="spark" size={14} color={colors.accent} />
+              <Icon name="route" size={14} color={colors.accent} />
               <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.tripText}>
                 {t('day.fromOuting', { title: tripTitle })}
               </AppText>

@@ -882,10 +882,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
           {myParticipant ? (
             <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
-              <Icon name="spark" size={13} color="#fff" />
+              <Icon name="people" size={15} color={colors.onPhoto} />
               <AppText variant="caption" color="#fff">{(itin?.participants ?? []).length === 1 ? t('ppl.people1') : t('ppl.people', { n: (itin?.participants ?? []).length })}</AppText>
             </Pressable>
-          ) : friendCount ? <View style={styles.heroMembers}><Icon name="spark" size={13} color="#fff" /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
+          ) : friendCount ? <View style={styles.heroMembers}><Icon name="people" size={15} color={colors.onPhoto} /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
         </View>
         <View style={styles.heroBody}>
           {isCancelled ? (

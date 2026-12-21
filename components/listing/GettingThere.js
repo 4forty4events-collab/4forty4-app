@@ -19,9 +19,9 @@ import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
 import { useLocale } from '../../providers/LocaleProvider';
 
 const MODES = [
-  { mode: 'walking', label: 'travel.modeWalk', icon: 'directions' },
-  { mode: 'transit', label: 'travel.modeTransit', icon: 'map' },
-  { mode: 'driving', label: 'travel.modeDrive', icon: 'pin' },
+  { mode: 'walking', label: 'travel.modeWalk', icon: 'walk' },
+  { mode: 'transit', label: 'travel.modeTransit', icon: 'bus' },
+  { mode: 'driving', label: 'travel.modeDrive', icon: 'car' },
 ];
 
 const ASK_AR = 'من فضلك، خذني إلى هذا المكان';

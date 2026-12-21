@@ -189,7 +189,7 @@ export default function ProfileScreen({ navigation }) {
             <AppText variant="meta" color={colors.textLo}>{t('pp.following')}</AppText>
           </TouchableOpacity>
           <TouchableOpacity style={[styles.followStat, styles.activityLink]} onPress={() => navigation.navigate('Activity')}>
-            <Icon name="spark" size={18} color={colors.accent2} />
+            <Icon name="people" size={18} color={colors.accent2} />
             <AppText variant="label" color={colors.accent2}>{t('pp.activity')}</AppText>
           </TouchableOpacity>
         </View>
@@ -216,7 +216,7 @@ export default function ProfileScreen({ navigation }) {
           </TouchableOpacity>
           <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('OrganizerHub')} activeOpacity={0.7}>
-            <Icon name="grid" size={20} color={colors.accent} />
+            <Icon name="ticket" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('organizer.manageBusiness')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>

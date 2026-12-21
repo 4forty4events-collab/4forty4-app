@@ -171,10 +171,10 @@ export default function BrowseShelvesScreen({ navigation }) {
 
   // Four ways in, each said as the thing you came to do.
   const actions = [
-    { key: 'goNow', icon: 'clock', go: () => navigation.navigate('Now') },
-    { key: 'whatsOn', icon: 'calendar', go: () => navigation.navigate('DailyPulse') },
-    { key: 'plan', icon: 'directions', go: () => navigation.navigate('Architect') },
-    { key: 'map', icon: 'pin', go: () => navigation.navigate('Nearby', { initialView: 'map' }) },
+    { key: 'goNow', icon: 'compass', go: () => navigation.navigate('Now') },
+    { key: 'whatsOn', icon: 'ticket', go: () => navigation.navigate('DailyPulse') },
+    { key: 'plan', icon: 'route', go: () => navigation.navigate('Architect') },
+    { key: 'map', icon: 'map', go: () => navigation.navigate('Nearby', { initialView: 'map' }) },
   ];
 
   // Header pieces, composed differently per form factor: phones stack them in one
