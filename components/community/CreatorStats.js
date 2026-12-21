@@ -3,9 +3,10 @@ import { View, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useCreatorStats, useUserBadges } from '../../lib/community/hooks';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
 
 const BADGE_ICON = {
-  verified_visitor: '✓', verified_creator: '★', top_reviewer: '🏆', local_expert: '📍', organizer: '🎫',
+  verified_visitor: 'check', verified_creator: 'star', top_reviewer: 'comment', local_expert: 'pin', organizer: 'ticket',
 };
 
 const TILES = [
@@ -25,7 +26,7 @@ export function CreatorStats({ userId }) {
 
   return (
     <View>
-      <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('community.creatorStats')}</AppText>
+      <AppText variant="heading" style={styles.sectionLabel}>{t('community.creatorStats')}</AppText>
       {/* Secondary metrics: a borderless inline row with thin dividers, so it reads as
           a quiet credibility line — not a second data grid competing with the header. */}
       <View style={styles.inlineRow}>
@@ -42,12 +43,12 @@ export function CreatorStats({ userId }) {
 
       {badges.length > 0 && (
         <>
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('community.badges')}</AppText>
+          <AppText variant="heading" style={styles.sectionLabel}>{t('community.badges')}</AppText>
           <View style={styles.badgeWrap}>
             {badges.map((b) => (
               <View key={b.badge} style={styles.badge}>
-                <AppText style={styles.badgeIcon}>{BADGE_ICON[b.badge] ?? '🎖'}</AppText>
-                <AppText variant="label" color={colors.star}>{t(`community.badge_${b.badge}`)}</AppText>
+                <Icon name={BADGE_ICON[b.badge] ?? 'star'} size={16} color={colors.accent} />
+                <AppText variant="label">{t(`community.badge_${b.badge}`)}</AppText>
               </View>
             ))}
           </View>
@@ -64,6 +65,6 @@ const styles = StyleSheet.create({
   inlineLabel: { marginTop: 2 },
   inlineDivider: { width: StyleSheet.hairlineWidth, height: 22, backgroundColor: colors.line },
   badgeWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.xs },
-  badge: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: tint(colors.star, 0.14), borderWidth: 1, borderColor: tint(colors.star, 0.4), borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
+  badge: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
   badgeIcon: { fontSize: 14 },
 });

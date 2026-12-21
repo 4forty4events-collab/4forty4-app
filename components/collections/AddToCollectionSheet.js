@@ -1,3 +1,4 @@
+import { CollectionGlyph } from './CollectionGlyph';
 import React, { useState } from 'react';
 import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
@@ -59,7 +60,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
               const active = inSet(c.id);
               return (
                 <TouchableOpacity style={styles.row} onPress={() => onToggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: active }} aria-checked={active}>
-                  <AppText variant="title" style={styles.rowEmoji}>{c.emoji ?? '📁'}</AppText>
+                  <CollectionGlyph value={c.emoji} size={24} />
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
                     <AppText variant="meta" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>

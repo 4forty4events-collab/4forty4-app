@@ -52,7 +52,7 @@ export default function OrganizerHubScreen({ navigation }) {
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
         {TopBar}
         <View style={styles.onboard}>
-          <AppText style={styles.onboardEmoji}>🏪</AppText>
+          <Icon name="ticket" size={40} color={colors.accent} />
           <AppText variant="title" style={styles.centerText}>{t('organizer.onboardTitle')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('organizer.onboardBody')}</AppText>
           <Button label={t('organizer.create')} full={false} onPress={() => navigation.navigate('OrganizerProfileEditor', {})} />

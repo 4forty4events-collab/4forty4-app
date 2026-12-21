@@ -17,11 +17,11 @@ import { useLocale } from '../../providers/LocaleProvider';
 
 export const PRESENCE_STATES = [
   // walking/driving are self-reported words like the rest — nothing measures speed.
-  { id: 'en_route', label: 'On my way', glyph: '🧭', color: colors.accent2 },
-  { id: 'walking', label: 'Walking over', glyph: '🚶', color: colors.accent2 },
-  { id: 'driving', label: 'Driving over', glyph: '🚗', color: colors.accent2 },
-  { id: 'arrived', label: 'I’m here', glyph: '📍', color: colors.success },
-  { id: 'running_late', label: 'Running late', glyph: '⏳', color: colors.accent },
+  { id: 'en_route', label: 'On my way', color: colors.accent2 },
+  { id: 'walking', label: 'Walking over', color: colors.accent2 },
+  { id: 'driving', label: 'Driving over', color: colors.accent2 },
+  { id: 'arrived', label: 'I’m here', color: colors.success },
+  { id: 'running_late', label: 'Running late', color: colors.accent },
 ];
 
 const BY_ID = Object.fromEntries(PRESENCE_STATES.map((s) => [s.id, s]));

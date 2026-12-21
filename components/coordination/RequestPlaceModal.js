@@ -1,3 +1,4 @@
+import { Icon } from '../ui/Icon';
 import React, { useState } from 'react';
 import {
   Modal, View, TextInput, TouchableOpacity, ScrollView, Alert, StyleSheet, Pressable,
@@ -60,7 +61,7 @@ export function RequestPlaceModal({ visible, onClose, userId, market }) {
 
             <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.location')}</AppText>
             <TouchableOpacity style={styles.locBtn} onPress={useMine}>
-              <AppText style={styles.locIcon}>📍</AppText>
+              <Icon name="pin" size={20} color={colors.accent} />
               <AppText variant="bodyMed">{loc ? `${loc.lat.toFixed(5)}, ${loc.lng.toFixed(5)}` : t('coordination.useMyLocation')}</AppText>
             </TouchableOpacity>
           </ScrollView>

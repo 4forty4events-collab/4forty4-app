@@ -67,7 +67,7 @@ export function OrderDetailSheet({ order, onClose, onChanged }) {
               <View style={styles.head}>
                 {order.imageUrl
                   ? <Image source={{ uri: order.imageUrl }} style={styles.thumb} />
-                  : <View style={[styles.thumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{order.kind === 'tip' ? '🙏' : '👕'}</AppText></View>}
+                  : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={order.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={2}>{order.itemName}</AppText>
                   <AppText variant="meta" color={colors.textLo}>

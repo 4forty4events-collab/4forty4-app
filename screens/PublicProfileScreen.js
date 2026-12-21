@@ -1,3 +1,4 @@
+import { CollectionGlyph } from '../components/collections/CollectionGlyph';
 import React, { useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -129,7 +130,7 @@ export default function PublicProfileScreen({ route, navigation }) {
           ) : (
             collections.map((c) => (
               <TouchableOpacity key={c.id} style={styles.colRow} onPress={() => navigation.navigate('PublicCollection', { collection: c })}>
-                <AppText variant="title" style={styles.colEmoji}>{c.emoji ?? '📁'}</AppText>
+                <CollectionGlyph value={c.emoji} size={26} />
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
                   <AppText variant="meta" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>

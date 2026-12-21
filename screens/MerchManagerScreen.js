@@ -190,7 +190,7 @@ export default function MerchManagerScreen({ navigation }) {
 
         <ScrollView style={styles.flex} contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
           <TouchableOpacity style={styles.ordersLink} onPress={() => navigation.navigate('MerchOrders')} activeOpacity={0.8}>
-            <AppText style={styles.ordersEmoji}>📦</AppText>
+            <Icon name="bag" size={22} color={colors.accent} />
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Customer orders</AppText>
               <AppText variant="meta" color={colors.textLo}>View, mark paid / shipped, edit or delete.</AppText>
@@ -328,7 +328,7 @@ export default function MerchManagerScreen({ navigation }) {
                 <TouchableOpacity style={{ flex: 1 }} onPress={() => edit(p)} activeOpacity={0.7}>
                   <AppText variant="bodySemi" numberOfLines={1}>{p.name}</AppText>
                   <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
-                    {[p.category, formatPrice(p.price, 'DZ'), formatPrice(p.price, 'ZW'), p.featured ? '★ featured' : null, p.promoted ? '📣 Discover' : null, p.soldOut ? 'SOLD OUT' : null, !p.active ? 'hidden' : null].filter(Boolean).join(' · ')}
+                    {[p.category, formatPrice(p.price, 'DZ'), formatPrice(p.price, 'ZW'), p.featured ? '★ featured' : null, p.promoted ? 'on Discover' : null, p.soldOut ? 'SOLD OUT' : null, !p.active ? 'hidden' : null].filter(Boolean).join(' · ')}
                   </AppText>
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => edit(p)} hitSlop={8} style={styles.rowBtn}><Icon name="edit" size={18} color={colors.textLo} /></TouchableOpacity>

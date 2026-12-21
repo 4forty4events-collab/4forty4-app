@@ -1,9 +1,10 @@
+import { CollectionGlyph, COLLECTION_ICONS } from './CollectionGlyph';
 import React, { useState, useEffect } from 'react';
 import { Modal, View, TextInput, TouchableOpacity, ScrollView, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
-const EMOJI = ['📍', '🌆', '🍽️', '☕', '🏖️', '🎶', '🌙', '🎨', '💐', '🥾', '🛍️', '❤️'];
+const EMOJI = COLLECTION_ICONS;
 
 // Create-or-rename a collection. One modal, two modes: pass `initial` (name/emoji)
 // to edit, omit to create. Keeps its own draft state so the parent just handles the
@@ -51,7 +52,7 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
               aria-pressed={emoji === e}
               style={[styles.emojiBtn, emoji === e && styles.emojiBtnActive]}
             >
-              <AppText variant="title">{e}</AppText>
+              <CollectionGlyph value={e} size={22} color={emoji === e ? colors.onMark : colors.accent} />
             </TouchableOpacity>
           ))}
         </ScrollView>
@@ -78,8 +79,8 @@ const styles = StyleSheet.create({
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   input: { marginTop: space.base, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14, paddingVertical: 12, color: colors.textHi, fontSize: 16 },
   emojiRow: { gap: space.sm, paddingVertical: space.base },
-  emojiBtn: { width: 46, height: 46, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
-  emojiBtnActive: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.12) },
+  emojiBtn: { width: 46, height: 46, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.lineStrong },
+  emojiBtnActive: { borderColor: colors.mark, backgroundColor: colors.mark },
   submit: { marginTop: space.sm, backgroundColor: colors.accent, borderRadius: radius.md, paddingVertical: 14, alignItems: 'center' },
   submitDisabled: { opacity: 0.5 },
   cancel: { marginTop: space.sm, paddingVertical: space.md, alignItems: 'center' },

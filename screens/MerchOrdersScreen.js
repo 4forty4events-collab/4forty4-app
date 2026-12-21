@@ -63,7 +63,7 @@ export default function MerchOrdersScreen({ navigation }) {
             <TouchableOpacity key={o.id} style={styles.card} onPress={() => setSelected(o)} activeOpacity={0.7}>
               {o.imageUrl
                 ? <Image source={{ uri: o.imageUrl }} style={styles.thumb} />
-                : <View style={[styles.thumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{o.kind === 'tip' ? '🙏' : '👕'}</AppText></View>}
+                : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={o.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}
               <View style={{ flex: 1 }}>
                 <View style={styles.cardTop}>
                   <AppText variant="bodySemi" numberOfLines={1} style={{ flex: 1 }}>{o.itemName}</AppText>

@@ -1,3 +1,4 @@
+import { CollectionGlyph } from '../components/collections/CollectionGlyph';
 import React, { useCallback, useState } from 'react';
 import {
   View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet,
@@ -64,7 +65,7 @@ function CollectionCard({ collection, onPress }) {
   const { t, isRTL } = useLocale();
   return (
     <TouchableOpacity style={styles.colCard} onPress={onPress} accessibilityRole="button">
-      <AppText variant="display" style={styles.colEmoji}>{collection.emoji ?? '📁'}</AppText>
+      <CollectionGlyph value={collection.emoji} size={30} />
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi" numberOfLines={1}>{collection.is_pinned ? '★ ' : ''}{collection.name}</AppText>
         <AppText variant="meta" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>

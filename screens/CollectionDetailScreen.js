@@ -135,7 +135,7 @@ export default function CollectionDetailScreen({ route, navigation }) {
           <AppText variant="meta" color={colors.textLo}>{items.length === 1 ? t('sv.place1') : t('sv.placeN', { n: items.length })}</AppText>
           {meta?.is_public && (
             <TouchableOpacity onPress={onMakePrivate} hitSlop={6} accessibilityRole="button">
-              <AppText variant="label" color={colors.accent2}>· 🌐 {t('sv.shared')} · {t('sv.makePrivate')}</AppText>
+              <AppText variant="label" color={colors.accent2}>· {t('sv.shared')} · {t('sv.makePrivate')}</AppText>
             </TouchableOpacity>
           )}
         </View>

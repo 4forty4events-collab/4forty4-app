@@ -141,7 +141,7 @@ export default function NearbyScreen({ navigation, route }) {
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
         {TopBar}
         <View style={styles.gate}>
-          <AppText style={styles.gateEmoji}>📍</AppText>
+          <Icon name="pin" size={44} color={colors.accent} />
           <AppText variant="title" style={styles.gateTitle}>{t('near.gateTitle')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.gateBody}>
             {t('near.gateBody')}

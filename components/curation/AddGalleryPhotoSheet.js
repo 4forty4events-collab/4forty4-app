@@ -89,7 +89,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             {mode === 'choose' ? (
               <>
                 <Pressable onPress={pickFromDevice} disabled={busy} style={({ pressed }) => [styles.option, pressed && styles.optionPressed]}>
-                  <View style={styles.optIcon}><AppText style={styles.optEmoji}>📁</AppText></View>
+                  <View style={styles.optIcon}><Icon name="image" size={22} color={colors.accent} /></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Choose from Gallery / Device</AppText>
                     <AppText variant="meta" color={colors.textLo}>Pick a photo already on your phone.</AppText>
@@ -98,7 +98,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                 </Pressable>
 
                 <Pressable onPress={() => { setMode('url'); setError(null); }} disabled={busy} style={({ pressed }) => [styles.option, pressed && styles.optionPressed]}>
-                  <View style={styles.optIcon}><AppText style={styles.optEmoji}>🔗</AppText></View>
+                  <View style={styles.optIcon}><Icon name="share" size={22} color={colors.accent} /></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Paste Web Image Link</AppText>
                     <AppText variant="meta" color={colors.textLo}>We fetch it and save it to your storage.</AppText>

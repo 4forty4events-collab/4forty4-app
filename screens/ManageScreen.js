@@ -274,7 +274,7 @@ export default function ManageScreen({ navigation }) {
           <AppText variant="body" color={colors.textLo}>
             {tab === 'past' ? 'No past events yet.'
               : tab === 'events' ? 'No upcoming events.'
-              : curation === 'pending' ? 'Nothing left to curate. 🎉'
+              : curation === 'pending' ? 'Nothing left to curate.'
               : 'No venues match.'}
           </AppText>
         </View>
