@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { View, StyleSheet, Switch, TextInput, Pressable } from 'react-native';
+import { View, StyleSheet, TextInput, Pressable, Linking, Platform } from 'react-native';
+import { webBase } from '../../lib/share';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
@@ -9,7 +10,7 @@ import { useMyBirthday, useSaveMyBirthday, validBirthday } from '../../lib/birth
 // means people you follow who follow you back. Nothing here is shown if the database
 // doesn't have the feature yet.
 export function BirthdaySettings({ userId, Row, sectionStyle, groupStyle, dividerStyle }) {
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const { data } = useMyBirthday(userId);
   const save = useSaveMyBirthday(userId);
   const [day, setDay] = useState('');
@@ -73,6 +74,9 @@ export function BirthdaySettings({ userId, Row, sectionStyle, groupStyle, divide
         <View style={dividerStyle} />
         <Row label={t('bd.remind')} description={t('bd.remindDesc')} value={data.remind} onValueChange={(v) => save.mutate({ remind: v })} />
       </View>
+      <Pressable accessibilityRole="link" onPress={() => Linking.openURL(`${Platform.OS === 'web' ? '' : webBase()}/privacy?lang=${language}`)} style={styles.clear}>
+        <AppText variant="label" color={colors.accent2}>{t('bd.privacyLink')}</AppText>
+      </Pressable>
     </>
   );
 }

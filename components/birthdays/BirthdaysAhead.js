@@ -31,10 +31,10 @@ export function BirthdaysAhead({ userId, market, navigation }) {
     return t('bd.onDay', { day: d, n: p.daysUntil });
   };
 
-  const plan = async (p) => {
-    setError(null); setBusy(p.id);
+  const plan = async (p, surprise) => {
+    setError(null); setBusy(`${p.id}:${surprise}`);
     try {
-      const trip = await create.mutateAsync({ honoreeId: p.id, title: t('bd.outingTitle', { name: p.name ?? t('bd.friend') }), date: p.onDate, market });
+      const trip = await create.mutateAsync({ surprise, honoreeId: p.id, title: t('bd.outingTitle', { name: p.name ?? t('bd.friend') }), date: p.onDate, market });
       navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
     } catch (e) {
       setError(e?.message ?? t('bd.couldNotPlan'));
@@ -58,7 +58,8 @@ export function BirthdaysAhead({ userId, market, navigation }) {
             </View>
           </Pressable>
           <View style={styles.actions}>
-            <Button full={false} variant="secondary" icon="route" label={busy === p.id ? t('bd.planning') : t('bd.plan')} disabled={!!busy} onPress={() => plan(p)} />
+            <Button full={false} variant="secondary" icon="gift" label={busy === `${p.id}:true` ? t('bd.planning') : t('bd.plan')} disabled={!!busy} onPress={() => plan(p, true)} />
+            <Button full={false} variant="secondary" icon="people" label={busy === `${p.id}:false` ? t('bd.planning') : t('bd.celebrate')} disabled={!!busy} onPress={() => plan(p, false)} />
             {p.daysUntil === 0 ? (
               <Pressable onPress={() => navigation.navigate('DmThread', { otherUserId: p.id, otherName: p.name, draft: t('bd.wish', { name: p.name ?? '' }) })} accessibilityRole="button" style={styles.link} hitSlop={6}>
                 <Icon name="send" size={16} color={colors.accent2} />
