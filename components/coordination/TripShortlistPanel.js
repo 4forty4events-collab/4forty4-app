@@ -4,10 +4,13 @@
 //
 // Honesty rules: "Leading" only when one proposal is strictly ahead; "Everyone's in"
 // only when every person on the outing voted yes. Counts are real rows.
-import React, { useMemo, useState } from 'react';
-import { View, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { View, Pressable, ActivityIndicator, StyleSheet, Animated, LayoutAnimation, Platform } from 'react-native';
 import { useQueryClient } from '@tanstack/react-query';
-import { AppText, colors, radius, space, useLayout } from '../../lib/theme';
+import { AppText, colors, radius, space, useLayout, useReducedMotion } from '../../lib/theme';
+import { dur, ease, ND } from '../../lib/motion';
+import { usePop } from '../motion';
+import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
 import { Button } from '../ui/Button';
 import { useShortlist, useSetVote, useWithdrawCandidate } from '../../lib/coordination/shortlist';
@@ -25,6 +28,55 @@ function joinNames(list, t) {
   return t('travel.andMore', { list: list.slice(0, 2).join(', '), n: list.length - 2 });
 }
 
+// On phones the list re-ranks with a short move instead of a jump. (LayoutAnimation is a
+// no-op on the web, where the bar and the badge carry the change.)
+function smoothReorder() {
+  if (Platform.OS === 'web') return;
+  LayoutAnimation.configureNext(LayoutAnimation.create(dur.enter, 'easeInEaseOut', 'opacity'));
+}
+
+function PopCount({ count, color }) {
+  const scale = usePop(count);
+  return (
+    <Animated.View style={{ transform: [{ scale }] }}>
+      <AppText variant="bodySemi" color={color} style={styles.count}>{count}</AppText>
+    </Animated.View>
+  );
+}
+
+// The yes share, growing to its new length when a vote lands.
+function ShareBar({ share, label }) {
+  const reduced = useReducedMotion();
+  const v = useRef(new Animated.Value(share)).current;
+  useEffect(() => {
+    if (reduced) { v.setValue(share); return; }
+    Animated.timing(v, { toValue: share, duration: dur.enter, easing: ease.standard, useNativeDriver: false }).start();
+  }, [share, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <View style={styles.bar} role="img" aria-label={label}>
+      <Animated.View style={[styles.barFill, { width: v.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }]} />
+    </View>
+  );
+}
+
+// The group has decided: everyone on the outing said yes. The one celebratory moment in
+// Decide, and it is earned: a lime mark that lands once, then stays still.
+function Agreed({ label }) {
+  const reduced = useReducedMotion();
+  const v = useRef(new Animated.Value(reduced ? 1 : 0)).current;
+  useEffect(() => {
+    if (reduced) return;
+    v.setValue(0);
+    Animated.timing(v, { toValue: 1, duration: dur.emphasis, easing: ease.settle, useNativeDriver: ND }).start();
+  }, [reduced]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <Animated.View role="status" aria-live="polite" style={[styles.agreed, { opacity: v, transform: [{ scale: v.interpolate({ inputRange: [0, 1], outputRange: [0.85, 1] }) }] }]}>
+      <Icon name="check" size={14} color={colors.onMark} />
+      <AppText variant="caption" color={colors.onMark}>{label}</AppText>
+    </Animated.View>
+  );
+}
+
 function VoteButton({ label, count, active, onPress, tone, t }) {
   return (
     <Pressable
@@ -36,7 +88,7 @@ function VoteButton({ label, count, active, onPress, tone, t }) {
       style={({ hovered, pressed }) => [styles.vote, active && (tone === 'yes' ? styles.voteYes : styles.voteNo), (hovered || pressed) && !active && styles.voteHover]}
     >
       <AppText variant="bodySemi" color={active ? colors.onAccent : colors.textHi}>{label}</AppText>
-      <AppText variant="bodySemi" color={active ? colors.onAccent : colors.textLo} style={styles.count}>{count}</AppText>
+      <PopCount count={count} color={active ? colors.onAccent : colors.textLo} />
     </Pressable>
   );
 }
@@ -115,8 +167,8 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                 <Pressable accessibilityRole="link" accessibilityLabel={t('travel.openPlace', { title: it.title })} onPress={() => onOpen(it)} style={styles.top}>
                   <CoverImage uri={it.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other} label={it.category ?? 'place'} />
                   <View style={styles.meta}>
-                    {c.id === leader || everyone ? (
-                      <AppText variant="label" color={colors.accent}>{everyone ? t('travel.everyoneIn') : t('travel.leading')}</AppText>
+                    {everyone ? <Agreed label={t('travel.everyoneIn')} /> : c.id === leader ? (
+                      <AppText variant="label" color={colors.accent}>{t('travel.leading')}</AppText>
                     ) : null}
                     <AppText variant="bodySemi" numberOfLines={2}>{it.title}</AppText>
                     <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
@@ -126,9 +178,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                   </View>
                 </Pressable>
 
-                <View style={styles.bar} role="img" aria-label={t('travel.saidYes', { yes: c.yes, n: people })}>
-                  <View style={[styles.barFill, { width: `${Math.round(share * 100)}%` }]} />
-                </View>
+                <ShareBar share={share} label={t('travel.saidYes', { yes: c.yes, n: people })} />
                 <AppText variant="meta" color={colors.textLo}>
                   {c.yes || c.no
                     ? [c.yes ? t('travel.yesBy', { names: joinNames(yesNames, t) }) : null, c.no ? t('travel.noBy', { names: joinNames(noNames, t) }) : null].filter(Boolean).join('. ')
@@ -136,8 +186,8 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                 </AppText>
 
                 <View style={styles.actions}>
-                  <VoteButton t={t} label={t('travel.yes')} tone="yes" count={c.yes} active={c.myVote === 1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, 1) })} />
-                  <VoteButton t={t} label={t('travel.no')} tone="no" count={c.no} active={c.myVote === -1} onPress={() => vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, -1) })} />
+                  <VoteButton t={t} label={t('travel.yes')} tone="yes" count={c.yes} active={c.myVote === 1} onPress={() => { smoothReorder(); vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, 1) }); }} />
+                  <VoteButton t={t} label={t('travel.no')} tone="no" count={c.no} active={c.myVote === -1} onPress={() => { smoothReorder(); vote.mutate({ candidateId: c.id, value: nextVote(c.myVote, -1) }); }} />
                   <View style={{ flex: 1 }} />
                   {canEdit ? (
                     added[c.id] || plannedIds.includes(it.id) ? (
@@ -173,6 +223,7 @@ const styles = StyleSheet.create({
   card: { gap: space.sm, padding: space.md, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   cardLead: { borderColor: colors.accent },
   top: { flexDirection: 'row', gap: space.md },
+  agreed: { flexDirection: 'row', alignItems: 'center', gap: 4, alignSelf: 'flex-start', backgroundColor: colors.mark, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 7, marginBottom: 2 },
   thumb: { width: 72, height: 72, borderRadius: radius.md },
   meta: { flex: 1, minWidth: 0, gap: 2 },
   bar: { height: 6, borderRadius: 3, backgroundColor: colors.bgBase, overflow: 'hidden' },

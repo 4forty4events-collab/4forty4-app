@@ -1,4 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Icon } from '../components/ui/Icon';
+import { FadeSwap } from '../components/motion';
 import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -235,15 +237,16 @@ export default function NearbyScreen({ navigation, route }) {
           </ScrollView>
         </View>
         <View style={styles.toggle}>
-          <TouchableOpacity style={[styles.toggleItem, view === 'list' && styles.toggleItemActive]} onPress={() => setView('list')}>
-            <AppText variant="label" color={view === 'list' ? colors.textHi : colors.textLo}>{t('near.list')}</AppText>
-          </TouchableOpacity>
-          <TouchableOpacity style={[styles.toggleItem, view === 'map' && styles.toggleItemActive]} onPress={() => setView('map')}>
-            <AppText variant="label" color={view === 'map' ? colors.textHi : colors.textLo}>{t('near.map')}</AppText>
-          </TouchableOpacity>
+          {['list', 'map'].map((v) => (
+            <TouchableOpacity key={v} style={[styles.toggleItem, view === v && styles.toggleItemActive]} onPress={() => setView(v)} accessibilityRole="button" aria-pressed={view === v}>
+              <Icon name={v === 'list' ? 'list' : 'map'} size={16} color={view === v ? colors.onMark : colors.textLo} />
+              <AppText variant="label" color={view === v ? colors.onMark : colors.textLo}>{t(`near.${v}`)}</AppText>
+            </TouchableOpacity>
+          ))}
         </View>
       </View>
 
+      <FadeSwap swapKey={view} style={{ flex: 1 }}>
       {view === 'map' ? (
         <ExploreMap
           items={mapItems}
@@ -262,6 +265,7 @@ export default function NearbyScreen({ navigation, route }) {
           emptyText={category === 'all' ? t('near.none', { d: kmLabel(radiusM) }) : t('near.noneCat', { d: kmLabel(radiusM), cat: catLabel(category) })}
         />
       )}
+      </FadeSwap>
         </>
       )}
     </SafeAreaView>
@@ -282,13 +286,13 @@ const styles = StyleSheet.create({
   gateNote: { textAlign: 'center', lineHeight: 19, marginTop: 4 },
   gateButton: { marginTop: space.md, minWidth: 180 },
   radiusRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingVertical: 6 },
-  radiusChip: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, paddingVertical: 8, alignItems: 'center' },
-  radiusChipActive: { backgroundColor: colors.accent, borderColor: colors.accent },
+  radiusChip: { flex: 1, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, paddingVertical: 8, alignItems: 'center' },
+  radiusChipActive: { backgroundColor: colors.mark, borderColor: colors.mark },
   controlsRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 2 },
   railWrap: { flex: 1, height: 44 },
   chipScroll: { flexGrow: 0 },
   chipScrollContent: { paddingHorizontal: space.base, paddingVertical: 6, gap: space.sm, alignItems: 'center' },
-  toggle: { flexDirection: 'row', marginEnd: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 3 },
-  toggleItem: { paddingVertical: 6, paddingHorizontal: 12, borderRadius: radius.sm },
-  toggleItemActive: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
+  toggle: { flexDirection: 'row', marginEnd: space.base, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, overflow: 'hidden' },
+  toggleItem: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 12 },
+  toggleItemActive: { backgroundColor: colors.mark },
 });

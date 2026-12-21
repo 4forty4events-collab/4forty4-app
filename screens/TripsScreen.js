@@ -13,6 +13,7 @@ import { AppText, colors, space, radius, useLayout, CONTENT_MAX } from '../lib/t
 import { CoverImage } from '../components/ui/CoverImage';
 import { RouteMark } from '../components/ui/RouteMark';
 import { DateSlab } from '../components/events/EventRow';
+import { Appear } from '../components/motion';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
@@ -229,14 +230,14 @@ export default function TripsScreen({ navigation }) {
       {lead ? (
         <>
           <AppText variant="title" accessibilityRole="header" style={styles.groupTitle}>{t(lead.live ? 'out.bLive' : 'out.next')}</AppText>
-          <OutingLead card={lead} onPress={lead.onPress} wide={isDesktop} />
+          <Appear><OutingLead card={lead} onPress={lead.onPress} wide={isDesktop} /></Appear>
         </>
       ) : null}
       {groups.map((g) => (
         <View key={g.key} style={styles.group}>
           <AppText variant="title" accessibilityRole="header" style={styles.groupTitle}>{t(`out.${g.key}`)}</AppText>
           <View style={isDesktop ? styles.grid : null}>
-            {g.items.map((c) => <View key={c.key} style={isDesktop ? styles.gridCell : null}><OutingRow card={c} onPress={c.onPress} /></View>)}
+            {g.items.map((c, i) => <Appear key={c.key} index={i} style={isDesktop ? styles.gridCell : null}><OutingRow card={c} onPress={c.onPress} /></Appear>)}
           </View>
         </View>
       ))}

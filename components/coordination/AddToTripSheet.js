@@ -9,6 +9,8 @@ import { useMyTrips } from '../../lib/coordination/hooks';
 import { addTripItem } from '../../lib/coordination/coordinationRepository';
 import { proposeCandidate } from '../../lib/coordination/shortlist';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
+import { RouteMark } from '../ui/RouteMark';
+import { Icon } from '../ui/Icon';
 
 // Append order that stays small + monotonically increasing, so a stop added later
 // sorts after earlier ones within its (null) day. User can reorder afterwards.
@@ -23,6 +25,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
   const { data: trips = [], isLoading } = useMyTrips(userId);
   const [busyId, setBusyId] = useState(null);
   const [doneTitle, setDoneTitle] = useState(null);
+  const [doneStops, setDoneStops] = useState(0);
   const [error, setError] = useState(null);
   const [suggested, setSuggested] = useState(null);
 
@@ -39,8 +42,9 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
     try {
       await addTripItem(tr.id, { type: venue.kind === 'event' ? 'event' : 'venue', id: venue.id }, { addedBy: userId, sortOrder: appendSortOrder() });
       qc.invalidateQueries({ queryKey: ['tripItinerary', tr.id] });
+      setDoneStops((tr.itemCount ?? 0) + 1);
       setDoneTitle(tr.title);
-      setTimeout(close, 850);
+      setTimeout(close, 1500);
     } catch (e) {
       setError(e?.message ?? t('misc.couldNotAdd'));
       setBusyId(null);
@@ -74,11 +78,14 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
 
         {suggested ? (
           <View style={styles.doneBox} role="status" aria-live="polite">
-            <AppText variant="bodySemi" color={colors.success} style={styles.doneText}>{suggested}</AppText>
+            <Icon name="check" size={24} color={colors.success} />
+            <AppText variant="bodySemi" style={styles.doneText}>{suggested}</AppText>
           </View>
         ) : doneTitle ? (
-          <View style={styles.doneBox}>
-            <AppText variant="bodySemi" color={colors.success} style={styles.doneText}>✓ {t('coordination.addedToTrip').replace('{trip}', doneTitle)}</AppText>
+          <View style={styles.doneBox} role="status" aria-live="polite">
+            {/* The stop joins the route: the outing's real stop count, the new one landing lime. */}
+            <RouteMark stops={doneStops + 1} joined />
+            <AppText variant="bodySemi" style={styles.doneText}>{t('coordination.addedToTrip').replace('{trip}', doneTitle)}</AppText>
           </View>
         ) : !userId ? (
           <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('common.signInToContinue')}</AppText>
@@ -130,7 +137,7 @@ const styles = StyleSheet.create({
   tripDates: { marginTop: 2 },
   rowBtn: { minHeight: 40, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, justifyContent: 'center' },
   rowAdd: { backgroundColor: colors.accent, borderColor: colors.accent },
-  doneBox: { backgroundColor: tint(colors.success, 0.14), borderRadius: radius.md, padding: space.base, marginVertical: space.base },
+  doneBox: { alignItems: 'center', gap: space.md, paddingVertical: space.xl, marginVertical: space.sm, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   doneText: { textAlign: 'center' },
   error: { marginTop: space.sm, textAlign: 'center' },
   cancelBtn: { marginTop: space.base, paddingVertical: space.md, alignItems: 'center' },

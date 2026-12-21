@@ -232,22 +232,43 @@ A badge is a **claim**, and its worth is exactly its scarcity plus its enforceab
 
 ## 7. Motion principles
 
-> **Motion is a status light, not decoration.**
+> **Motion explains a change. It never decorates, and it never makes anyone wait.**
 
-- **Only present-tense things move.** Live breathes (1400 ms in/out). On-the-way drifts
-  sideways (2200 ms), as if travelling. Just-finished and memories are **completely
-  still**. So a glance down the feed reads the city's activity without reading a word.
-- **Motion stops by itself.** Because claims decay, a post stops animating when its claim
-  expires. Nothing pulses at you forever.
-- **Motion punctuates; it does not perform.** One moving element per screen region.
-  Marquees, carousels that scroll themselves, and parallax-for-its-own-sake are out — a
-  self-scrolling shelf was deliberately deleted during the Discover redesign.
-- **Earned moments get one gesture.** The verified stamp presses and settles
-  (`Easing.out(Easing.back)`), the like springs in on the way in and does nothing on the
-  way out — un-liking should not be celebrated.
-- **Durations** come from `motion` tokens: `fast 120` (state flips), `base 220`
-  (transitions), `slow 360` (entrances). Loops are longer and gentler.
-- **`useNativeDriver: true`**, always. Animate `opacity` and `transform` only.
+Source of truth: `lib/motion.js` (tokens) and `components/motion` (primitives).
+
+**Tokens.** `press 90` / `release 160` touch feedback · `fast 140` state flips · `enter 240`
+arrivals (screens, sheets, panels, list items) · `exit 170` departures · `emphasis 360` a
+confirmed result · `stagger 36` (max 6 items) · `breathe 1400` the live pulse. Curves:
+`enter` decelerates, `exit` accelerates, `standard` for movement within a screen,
+`settle` (≤ 6 % overshoot) only for a confirmed result. Distances 8 / 24 / 48 px.
+
+**Rules.**
+
+- Things arrive decelerating and leave faster than they came, so the screen clears.
+- Only present-tense things loop: LIVE breathes, nothing else pulses. Starting soon,
+  just added and few left are lime marks that stay still. Nothing flashes, spins or bounces.
+- Every animation runs after the action has happened and can be interrupted. Navigation
+  never waits for one.
+- One moving element per region. No parallax, no self-scrolling carousels, no marquees.
+- `useNativeDriver` (`ND`) wherever the platform has it; animate opacity and transform.
+  Width animations (the tab rail, vote bars) are the only JS-driven ones, and are short.
+
+**Signature moments (the only celebratory motion in the app, each earned by a real event).**
+
+- *A stop joins the route*: after Add to outing, the outing's real stop count is drawn and
+  the new stop travels along the line and lands lime (`RouteMark joined`).
+- *The group decides*: when everyone on an outing votes yes, "Everyone's in" lands once.
+  Vote bars grow to their new share; on phones the list re-ranks with a short move.
+- *Saved*: the bookmark settles when it fills; un-saving is quiet.
+- *Something new*: the unread count lands when it goes up, never when it goes down.
+- *Loading*: the route's stops fill one after another (`Spinner` → `RouteLoader`); it is
+  shown only while a request is actually in flight.
+
+**Primitives.** `Appear` (arrive once, staggered), `PressableScale` (single-target cards
+give to 0.97–0.98 under the finger), `usePop` (a confirmed change lands), `useBreath`
+(live), `FadeSwap` (list ↔ map, panel swaps), `SegmentedTabs` (the rail line slides).
+Screens push with a fade and a 12 px rise; tab changes on web are instant (inactive tabs
+must not stay focusable).
 
 ### Reduce Motion is absolute
 

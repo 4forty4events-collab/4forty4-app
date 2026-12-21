@@ -43,6 +43,7 @@ import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
+import { SaveMark } from '../components/ui/SaveMark';
 import { Icon } from '../components/ui/Icon';
 import { getGuestSaveList, setGuestSave } from '../lib/guestSaves';
 
@@ -208,7 +209,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           {/* Save: shown to everyone — a guest tap routes through sign-in. Edit
               sits alongside it for admins. */}
           <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8} accessibilityRole="button" accessibilityLabel={saved ? t('place.savedRemove') : t('place.save')} aria-pressed={!!saved}>
-            <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.mark : colors.onPhoto} />
+            <SaveMark saved={saved} />
           </Pressable>
           {canEdit && (
             <Pressable style={styles.glassChip} onPress={onEdit} hitSlop={8}>

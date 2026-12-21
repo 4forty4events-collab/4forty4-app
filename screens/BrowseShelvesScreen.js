@@ -25,6 +25,7 @@ import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
 import { MARKETS, marketLabel as localMarketLabel } from '../lib/markets';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
+import { UnreadBadge } from '../components/ui/UnreadBadge';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
@@ -196,11 +197,9 @@ export default function BrowseShelvesScreen({ navigation }) {
           </TouchableOpacity>
         </View>
         {session && (
-          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel={t('discover.notifications')}>
+          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel={unread > 0 ? `${t('discover.notifications')}, ${t('nav.unread', { n: unread })}` : t('discover.notifications')}>
             <Icon name="bell" size={20} color={colors.textHi} />
-            {unread > 0 && (
-              <View style={styles.badge}><AppText variant="caption" color={colors.onLive}>{unread > 99 ? '99+' : unread}</AppText></View>
-            )}
+            <UnreadBadge count={unread} />
           </TouchableOpacity>
         )}
       </View>

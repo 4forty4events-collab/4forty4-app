@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { View, Text, Pressable, Animated, StyleSheet, Platform } from 'react-native';
+import { dur, ease, ND } from '../../lib/motion';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { colors, isDark, fonts, useReducedMotion } from '../../lib/theme';
 import { NAV_ICONS, ExploreIcon } from './NavIcons';
@@ -34,7 +35,7 @@ export function FloatingTabBar({ state, navigation }) {
   const anim = useRef(new Animated.Value(state.index)).current;
   useEffect(() => {
     if (reduced) { anim.setValue(state.index); return; }
-    Animated.spring(anim, { toValue: state.index, useNativeDriver: true, friction: 9, tension: 80 }).start();
+    Animated.timing(anim, { toValue: state.index, duration: dur.enter, easing: ease.standard, useNativeDriver: ND }).start();
   }, [state.index, reduced, anim]);
   // On web the pod itself mirrors for Arabic, so the capsule slides from the right.
   const rtl = Platform.OS === 'web' && language === 'ar';

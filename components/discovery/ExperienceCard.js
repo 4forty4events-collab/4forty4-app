@@ -6,6 +6,8 @@ import { eventStatus } from '../../lib/events/status';
 import { DateSlab } from '../events/EventRow';
 import { EventStatus } from '../events/EventStatus';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { PressableScale } from '../motion';
+import { SaveMark } from '../ui/SaveMark';
 import { Icon } from '../ui/Icon';
 import { unit } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -76,8 +78,9 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
   const kind = item.category ? tr(`now.c_${item.category}`) : tr(isEvent ? 'place.kindEvent' : 'place.kindPlace');
 
   const card = (
-    <Pressable
-      style={({ pressed }) => [width ? { width } : styles.cardFull, pressed && { opacity: 0.8 }]}
+    <PressableScale
+      scaleTo={0.98}
+      style={width ? { width } : styles.cardFull}
       onPress={onPress}
       accessibilityRole="button"
       onHoverIn={onHover ? () => onHover(item) : undefined}
@@ -108,7 +111,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
           </View>
         ) : null}
       </View>
-    </Pressable>
+    </PressableScale>
   );
   if (!onToggleSave && !onAddToTrip) return card;
   // Save and Add sit beside the card's own button, never inside it, so each is one control.
@@ -129,7 +132,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
           aria-pressed={!!saved}
           style={({ pressed }) => [styles.saveBtn, !width && styles.saveBtnFull, saved && styles.saveBtnOn, pressed && { opacity: 0.8 }]}
         >
-          <Icon name="bookmark" size={19} fill={!!saved} color={saved ? colors.mark : colors.onPhoto} />
+          <SaveMark saved={!!saved} />
         </Pressable>
       ) : null}
     </View>
@@ -153,3 +156,4 @@ const styles = StyleSheet.create({
   saveBtnFull: { end: 6 + space.base },
   saveBtnOn: { backgroundColor: colors.shade },
 });
+

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
-import { View, Animated, Easing, StyleSheet } from 'react-native';
+import { View, Animated, StyleSheet } from 'react-native';
+import { useBreath } from '../motion';
 import { AppText, colors, space, useReducedMotion } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -17,18 +18,7 @@ const LOOK = {
 
 // Only something live moves, and only gently.
 function LiveDot() {
-  const reduced = useReducedMotion();
-  const a = useRef(new Animated.Value(1)).current;
-  useEffect(() => {
-    if (reduced) return undefined;
-    const ease = Easing.inOut(Easing.ease);
-    const loop = Animated.loop(Animated.sequence([
-      Animated.timing(a, { toValue: 0.35, duration: 1400, easing: ease, useNativeDriver: true }),
-      Animated.timing(a, { toValue: 1, duration: 1400, easing: ease, useNativeDriver: true }),
-    ]));
-    loop.start();
-    return () => loop.stop();
-  }, [reduced, a]);
+  const a = useBreath(true, 0.35);
   return <Animated.View style={[styles.dot, { opacity: a }]} />;
 }
 

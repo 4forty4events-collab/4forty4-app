@@ -8,6 +8,7 @@ import { GestureRoot } from './components/ui/GestureRoot'
 import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
 import { fontAssets, colors, isDark, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
+import { dur, ease, travel } from './lib/motion'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -146,13 +147,14 @@ function MainTabs() {
 // inside MarketProvider/LocaleProvider so it has market + i18n context.
 // Deliberate, minimal screen motion (spec): a soft fade + gentle 14px rise on
 // push, with a dark overlay behind the incoming card. Restraint reads as premium.
-const openSpec = { animation: 'timing', config: { duration: 240, easing: Easing.out(Easing.cubic) } }
-const closeSpec = { animation: 'timing', config: { duration: 190, easing: Easing.in(Easing.cubic) } }
+// Screens arrive with the motion tokens: decelerating in, quicker out (lib/motion.js).
+const openSpec = { animation: 'timing', config: { duration: dur.enter, easing: ease.enter } }
+const closeSpec = { animation: 'timing', config: { duration: dur.exit, easing: ease.exit } }
 function cinematicInterpolator({ current }) {
   return {
     cardStyle: {
       opacity: current.progress.interpolate({ inputRange: [0, 1], outputRange: [0, 1] }),
-      transform: [{ translateY: current.progress.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }],
+      transform: [{ translateY: current.progress.interpolate({ inputRange: [0, 1], outputRange: [travel.panel / 2, 0] }) }],
     },
     overlayStyle: {
       opacity: current.progress.interpolate({ inputRange: [0, 1], outputRange: [0, 0.45] }),
