@@ -44,6 +44,7 @@ import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
 import { EnquirySheet } from '../components/enquiry/EnquirySheet';
+import { PlaceEssentials } from '../components/discovery/PlaceEssentials';
 import { channelsFor } from '../lib/enquiryMessage';
 import { SaveMark } from '../components/ui/SaveMark';
 import { Icon } from '../components/ui/Icon';
@@ -620,6 +621,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           )}
 
       <GettingThere item={item} style={isDesktop ? null : styles.blockBtn} />
+      {!isEvent ? <PlaceEssentials place={{ id: item.id, lat: item.latitude, lng: item.longitude }} /> : null}
     </>
   );
 
