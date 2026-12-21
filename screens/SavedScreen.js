@@ -17,6 +17,7 @@ import { CoverImage } from '../components/ui/CoverImage';
 import { Button } from '../components/ui/Button';
 import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
+import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { SavedItemMenu } from '../components/saved/SavedItemMenu';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
@@ -158,13 +159,7 @@ export default function SavedScreen({ navigation }) {
         </View>
       </View>
 
-      <View style={styles.segment}>
-        {TABS.map(({ key }) => (
-          <TouchableOpacity key={key} style={[styles.segmentItem, tab === key && styles.segmentItemActive]} onPress={() => setTab(key)} accessibilityRole="button" aria-pressed={tab === key}>
-            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(`sv.${key}`)}</AppText>
-          </TouchableOpacity>
-        ))}
-      </View>
+      <SegmentedTabs tabs={TABS.map(({ key }) => ({ id: key, label: t(`sv.${key}`) }))} value={tab} onChange={setTab} style={styles.segment} />
 
       {savedBanner}
       {isListTab ? <OfflineBanner savedAt={offlineAt} /> : null}
@@ -261,9 +256,7 @@ const styles = StyleSheet.create({
   centerText: { textAlign: 'center' },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.base, paddingBottom: space.sm },
   calendarBtn: { width: 40, height: 40, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
-  segment: { flexDirection: 'row', marginHorizontal: space.base, marginBottom: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 3 },
-  segmentItem: { flex: 1, paddingVertical: 8, alignItems: 'center', borderRadius: radius.sm },
-  segmentItemActive: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
+  segment: { marginHorizontal: space.base, marginBottom: space.sm },
   list: { flex: 1 },
   listContent: { padding: space.base, gap: space.md },
   column: { gap: space.md },

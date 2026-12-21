@@ -168,6 +168,6 @@ const styles = StyleSheet.create({
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   body: { lineHeight: 21 },
   actions: { flexDirection: 'row', gap: space.sm, marginTop: space.xs },
-  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line },
+  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
   accept: { backgroundColor: colors.accent, borderColor: colors.accent },
 });

@@ -71,7 +71,7 @@ const styles = StyleSheet.create({
 
   headRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
   iconBadge: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.accent, 0.16), borderWidth: 1, borderColor: tint(colors.accent, 0.4) },
-  kicker: { letterSpacing: 2 },
+  kicker: {},
   title: { marginTop: 2 },
   blurb: { marginTop: space.md, lineHeight: 21 },
 

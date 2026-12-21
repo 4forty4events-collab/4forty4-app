@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import {
   View, TextInput, ScrollView, TouchableOpacity, Alert, StyleSheet,
 } from 'react-native';
@@ -39,7 +40,7 @@ export default function AdminIngestScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">Ingest Reel · {market}</AppText>
           <View style={{ width: 24 }} />
         </View>

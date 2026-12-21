@@ -1,11 +1,13 @@
 import React, { useCallback, useMemo, useState } from 'react';
+import { Chip } from '../components/ui/Chip';
+import { Icon } from '../components/ui/Icon';
 import { View, FlatList, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useNotifications, useMarkAllRead, useMarkRead, useActorProfiles } from '../lib/notifications/hooks';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space } from '../lib/theme';
+import { AppText, colors, space, radius } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
@@ -90,7 +92,7 @@ export default function NotificationsScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
         <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('ppl.back')} onPress={() => navigation.goBack()} hitSlop={10}>
-          <AppText style={styles.back}>‹</AppText>
+          <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>
         <TouchableOpacity accessibilityRole="button" accessibilityState={{ disabled: markAll.isPending || allRead }} onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
@@ -98,12 +100,8 @@ export default function NotificationsScreen({ navigation }) {
         </TouchableOpacity>
       </View>
 
-      <View style={styles.tabs} role="tablist">
-        {TABS.map(([key, label]) => (
-          <Pressable key={key} accessibilityRole="tab" accessibilityState={{ selected: tab === key }} style={[styles.tab, tab === key && styles.tabOn]} onPress={() => setTab(key)}>
-            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(label)}</AppText>
-          </Pressable>
-        ))}
+      <View style={styles.tabs} >
+        {TABS.map(([key, label]) => <Chip key={key} label={t(label)} selected={tab === key} onPress={() => setTab(key)} />)}
       </View>
 
       {isLoading ? (
@@ -132,8 +130,6 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   back: { fontSize: 26, color: colors.textHi },
   tabs: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
-  tab: { paddingVertical: 7, paddingHorizontal: 16, borderRadius: 999, borderWidth: 1, borderColor: colors.line },
-  tabOn: { backgroundColor: colors.bgElevated, borderColor: colors.accent2 },
   content: { paddingVertical: space.sm },
   card: { flexDirection: 'row', alignItems: 'flex-start', gap: space.md, paddingVertical: space.base, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   cardUnread: { backgroundColor: colors.bgElevated },

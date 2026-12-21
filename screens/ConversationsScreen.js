@@ -67,7 +67,7 @@ export default function ConversationsScreen({ navigation }) {
     <>
       <View style={styles.topBar}>
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
-          <AppText style={styles.back}>‹</AppText>
+          <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.messages')}</AppText>
         <View style={{ width: 26 }} />

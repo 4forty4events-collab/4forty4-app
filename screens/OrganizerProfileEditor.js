@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import {
   View, TextInput, ScrollView, TouchableOpacity, Image, Alert, StyleSheet,
 } from 'react-native';
@@ -82,7 +83,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
      <KeyboardAwareView style={styles.flex}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{existing ? t('organizer.manageBusiness') : t('organizer.onboardTitle')}</AppText>
         <View style={{ width: 24 }} />
       </View>

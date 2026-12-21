@@ -138,7 +138,7 @@ const styles = StyleSheet.create({
   print: { fontFamily: fonts.display, fontSize: 46, letterSpacing: 2, color: 'rgba(255,255,255,0.12)' },
 
   topRow: { position: 'absolute', top: space.base, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  catTag: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  catTag: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 6, paddingHorizontal: 12 },
   catText: { fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 2, color: colors.onPhoto },
   dropBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 11 },
   dropText: { fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 1.6 },
@@ -151,7 +151,7 @@ const styles = StyleSheet.create({
   dots: { flexDirection: 'row', gap: 5, marginBottom: space.sm },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.42)' },
   dotOn: { backgroundColor: '#fff', width: 16 },
-  priceTag: { alignSelf: 'flex-start', backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 14, marginBottom: space.xs },
+  priceTag: { alignSelf: 'flex-start', backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 14, marginBottom: space.xs },
   priceText: { fontFamily: fonts.bodyBold, fontSize: 15, letterSpacing: 0.4, color: colors.onAccent },
   name: { fontFamily: fonts.display, fontSize: 28, lineHeight: 32, color: '#fff' },
   fabric: { marginTop: 4, lineHeight: 19 },

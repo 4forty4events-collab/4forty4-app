@@ -135,6 +135,6 @@ const styles = StyleSheet.create({
   cardRule: { height: 2, backgroundColor: '#DEDDCE', marginVertical: 6 },
   cardPlace: { color: INK, fontSize: 40, lineHeight: 48, fontFamily: fonts.display },
   cardAddress: { color: INK, fontSize: 24, lineHeight: 32, fontFamily: fonts.body },
-  cardClose: { alignSelf: 'flex-start', marginTop: 18, minHeight: 48, paddingHorizontal: 22, borderRadius: 999, borderWidth: 2, borderColor: INK, justifyContent: 'center' },
+  cardClose: { alignSelf: 'flex-start', marginTop: 18, minHeight: 48, paddingHorizontal: 22, borderRadius: radius.sm, borderWidth: 2, borderColor: INK, justifyContent: 'center' },
   cardCloseText: { color: INK, fontSize: 18, fontFamily: fonts.bodySemi },
 });

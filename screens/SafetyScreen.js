@@ -1,4 +1,5 @@
 import React from 'react';
+import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, Linking, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -22,7 +23,7 @@ export default function SafetyScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{t('safety.title')}</AppText>
         <View style={{ width: 24 }} />
       </View>

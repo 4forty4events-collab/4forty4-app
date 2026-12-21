@@ -209,6 +209,6 @@ const styles = StyleSheet.create({
   captionText: { textShadowColor: 'rgba(0,0,0,0.9)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6, lineHeight: 22 },
   replyDock: { position: 'absolute', left: 0, right: 0, bottom: 0 },
   replyRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingVertical: space.md },
-  replyInput: { flex: 1, height: 44, borderRadius: radius.pill, borderWidth: 1, borderColor: 'rgba(255,255,255,0.5)', paddingHorizontal: 16, color: '#fff', fontSize: 15, backgroundColor: 'rgba(0,0,0,0.25)' },
+  replyInput: { flex: 1, height: 44, borderRadius: radius.sm, borderWidth: 1, borderColor: 'rgba(255,255,255,0.5)', paddingHorizontal: 16, color: '#fff', fontSize: 15, backgroundColor: 'rgba(0,0,0,0.25)' },
   replyAction: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
 });

@@ -356,7 +356,7 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.sm },
   body: { padding: space.base, paddingBottom: space.huge, gap: space.md },
 
-  sectionLabel: { marginTop: space.lg, marginBottom: space.xs, letterSpacing: 1.5 },
+  sectionLabel: { marginTop: space.lg, marginBottom: space.xs },
   payHint: { marginBottom: space.md, lineHeight: 18 },
   ordersLink: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.accent2, borderRadius: radius.md, padding: space.base, marginTop: space.xs },
   ordersEmoji: { fontSize: 20, lineHeight: 26 },
@@ -370,7 +370,7 @@ const styles = StyleSheet.create({
   thumbWrap: { width: 88, height: 112, borderRadius: radius.md, overflow: 'hidden', backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line },
   galleryThumb: { width: '100%', height: '100%' },
   coverBadge: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
-  coverBadgeText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
+  coverBadgeText: { fontFamily: fonts.bodyBold, fontSize: 9, color: colors.onAccent },
   coverSet: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
   coverSetText: { fontFamily: fonts.bodySemi, fontSize: 9, color: colors.textHi },
   thumbDel: { position: 'absolute', top: 4, end: 4, width: 22, height: 22, borderRadius: 11, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' },

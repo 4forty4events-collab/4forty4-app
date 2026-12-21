@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   tab: { flex: 1, borderWidth: 1.5, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, paddingVertical: 9, alignItems: 'center' },
   tabActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   segmentRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },
-  segment: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 7, alignItems: 'center' },
+  segment: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.sm, paddingVertical: 7, alignItems: 'center' },
   segmentActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   skipBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.sm },
   filters: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },

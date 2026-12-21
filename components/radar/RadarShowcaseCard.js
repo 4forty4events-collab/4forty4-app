@@ -50,7 +50,7 @@ const styles = StyleSheet.create({
   },
   pressed: { opacity: 0.9 },
   topRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space.md },
-  flagship: { backgroundColor: colors.star, borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 11 },
+  flagship: { backgroundColor: colors.star, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 11 },
   title: { fontSize: 22, marginBottom: 4 },
   subtitle: { lineHeight: 21, marginBottom: space.base },
   footer: { flexDirection: 'row', alignItems: 'center', gap: 4 },

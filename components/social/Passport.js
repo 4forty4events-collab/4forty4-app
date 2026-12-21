@@ -1,6 +1,5 @@
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
 import { categoryLabel, CATEGORY_COLORS } from '../../lib/categories';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -17,16 +16,15 @@ import { useLocale } from '../../providers/LocaleProvider';
 // The one number that carries weight is verified experiences: those were confirmed by
 // the server at the moment of posting and cannot be self-declared.
 
-const PASSPORT_GRADIENT = [colors.forest, colors.forest];
-const LIVE_GREEN = colors.live;   // the same green the verified badge uses — earned status
+const OPEN = colors.success;
 
 // Screen readers get "12 verified experiences", not a bare number floating next to a
 // truncated label.
 function Stat({ value, label, a11y }) {
   return (
     <View style={styles.stat} accessible accessibilityLabel={a11y ?? `${value} ${label}`}>
-      <AppText variant="title" color={colors.textHi} style={styles.statValue}>{value}</AppText>
-      <AppText variant="caption" color={colors.textLo}>{label}</AppText>
+      <AppText variant="title" color={colors.onPhoto} style={styles.statValue}>{value}</AppText>
+      <AppText variant="caption" color={colors.onPhotoLo}>{label}</AppText>
     </View>
   );
 }
@@ -34,7 +32,7 @@ function Stat({ value, label, a11y }) {
 function Row({ label, children }) {
   return (
     <View style={styles.row}>
-      <AppText variant="caption" color={colors.textMute} style={styles.rowLabel}>{label}</AppText>
+      <AppText variant="caption" color={colors.onPhotoLo} style={styles.rowLabel}>{label}</AppText>
       <View style={styles.rowBody}>{children}</View>
     </View>
   );
@@ -56,12 +54,11 @@ export function Passport({ passport, name, loading }) {
   if (passport.isPrivate) {
     return (
       <View style={styles.card}>
-        <LinearGradient colors={PASSPORT_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
         <View style={styles.head}>
-          <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>{t('pp.passport')}</AppText>
+          <AppText variant="caption" color={colors.mark} style={styles.eyebrow}>{t('pp.passport')}</AppText>
         </View>
-        {name ? <AppText variant="title" color={colors.textHi} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
-        <AppText variant="body" color={colors.textLo} style={styles.newText}>
+        {name ? <AppText variant="title" color={colors.onPhoto} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
+        <AppText variant="body" color={colors.onPhotoLo} style={styles.newText}>
           {t('pp.private')}
         </AppText>
       </View>
@@ -74,18 +71,17 @@ export function Passport({ passport, name, loading }) {
 
   return (
     <View style={styles.card}>
-      <LinearGradient colors={PASSPORT_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
 
       <View style={styles.head}>
-        <AppText variant="caption" color={colors.accent} style={styles.eyebrow}>{t('pp.passport')}</AppText>
+        <AppText variant="caption" color={colors.mark} style={styles.eyebrow}>{t('pp.passport')}</AppText>
         <View style={styles.levelPill} accessible accessibilityLabel={t('pp.level', { n: level })}>
-          <AppText variant="caption" color={colors.onAccent}>{t('pp.level', { n: level })}</AppText>
+          <AppText variant="caption" color={colors.onMark}>{t('pp.level', { n: level })}</AppText>
         </View>
       </View>
-      {name ? <AppText variant="title" color={colors.textHi} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
+      {name ? <AppText variant="title" color={colors.onPhoto} style={styles.name} numberOfLines={1}>{name}</AppText> : null}
 
       {isNew ? (
-        <AppText variant="body" color={colors.textLo} style={styles.newText}>
+        <AppText variant="body" color={colors.onPhotoLo} style={styles.newText}>
           {t('pp.isNew')}
         </AppText>
       ) : (
@@ -110,7 +106,7 @@ export function Passport({ passport, name, loading }) {
               <View style={styles.stamps}>
                 {cities.map((c) => (
                   <View key={c} style={styles.stamp} accessible accessibilityLabel={c}>
-                    <AppText variant="caption" color={colors.accent} style={styles.stampText} numberOfLines={1}>{c.toUpperCase()}</AppText>
+                    <AppText variant="caption" color={colors.mark} style={styles.stampText} numberOfLines={1}>{c}</AppText>
                   </View>
                 ))}
               </View>
@@ -123,8 +119,8 @@ export function Passport({ passport, name, loading }) {
                 {categories.map((c) => {
                   const tint = CATEGORY_COLORS[c] ?? CATEGORY_COLORS.other;
                   return (
-                    <View key={c} style={[styles.chip, { borderColor: `${tint}88`, backgroundColor: `${tint}1A` }]}>
-                      <AppText variant="caption" color={colors.textHi}>{t(`now.c_${c}`)}</AppText>
+                    <View key={c} style={[styles.chip, { borderColor: colors.onPhotoLo }]}>
+                      <AppText variant="caption" color={colors.onPhoto}>{t(`now.c_${c}`)}</AppText>
                     </View>
                   );
                 })}
@@ -134,7 +130,7 @@ export function Passport({ passport, name, loading }) {
 
           {streakWeeks > 1 ? (
             <Row label={t('pp.streak')}>
-              <AppText variant="label" color={colors.accent}>
+              <AppText variant="label" color={colors.mark}>
                 {t('pp.streakN', { n: streakWeeks })}
               </AppText>
             </Row>
@@ -142,7 +138,7 @@ export function Passport({ passport, name, loading }) {
 
           {blueprints > 0 ? (
             <Row label={t('pp.blueprints')}>
-              <AppText variant="label" color={colors.textHi}>
+              <AppText variant="label" color={colors.onPhoto}>
                 {t('pp.sharedN', { n: blueprints })}{clones > 0 ? ` · ${t('pp.copiedN', { n: clones })}` : ''}
               </AppText>
             </Row>
@@ -152,13 +148,13 @@ export function Passport({ passport, name, loading }) {
               number: replies they wrote, and helpful marks their reviews received. */}
           {answers > 0 ? (
             <Row label={t('pp.replies')}>
-              <AppText variant="label" color={colors.textHi}>{t('pp.answeredN', { n: answers })}</AppText>
+              <AppText variant="label" color={colors.onPhoto}>{t('pp.answeredN', { n: answers })}</AppText>
             </Row>
           ) : null}
 
           {helpful > 0 ? (
             <Row label={t('pp.trusted')}>
-              <AppText variant="label" color={colors.textHi}>{t('pp.helpfulN', { n: helpful })}</AppText>
+              <AppText variant="label" color={colors.onPhoto}>{t('pp.helpfulN', { n: helpful })}</AppText>
             </Row>
           ) : null}
         </>
@@ -175,8 +171,8 @@ export function PassportUnlocks({ passport }) {
   const open = !!passport.unlocks?.chat;
   return (
     <View style={styles.unlockCard}>
-      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>{t('pp.startChats')}</AppText>
-      <AppText variant="caption" color={open ? LIVE_GREEN : colors.textLo} style={styles.unlockHint}>
+      <AppText variant="heading" style={styles.eyebrow}>{t('pp.startChats')}</AppText>
+      <AppText variant="meta" color={open ? OPEN : colors.textLo} style={styles.unlockHint}>
         {open ? t('pp.chatOpen') : t('pp.chatLocked')}
       </AppText>
     </View>
@@ -184,10 +180,10 @@ export function PassportUnlocks({ passport }) {
 }
 
 const styles = StyleSheet.create({
-  card: { borderRadius: radius.lg, overflow: 'hidden', padding: space.base, borderWidth: 1, borderColor: colors.line, gap: space.sm },
+  card: { borderRadius: radius.sm, overflow: 'hidden', padding: space.lg, backgroundColor: colors.forest, gap: space.sm },
   head: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  eyebrow: { letterSpacing: 1.2 },
-  levelPill: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 3, paddingHorizontal: 10 },
+  eyebrow: {},
+  levelPill: { backgroundColor: colors.mark, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 10 },
   name: { fontSize: 22 },
   newText: { lineHeight: 20, marginTop: 2 },
 
@@ -196,21 +192,21 @@ const styles = StyleSheet.create({
   statValue: { fontSize: 22 },
 
   row: { marginTop: space.sm, gap: 3 },
-  rowLabel: { letterSpacing: 1 },
+  rowLabel: {},
   rowBody: {},
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
-  chip: { borderWidth: 1, borderRadius: radius.pill, paddingVertical: 3, paddingHorizontal: 9 },
+  chip: { borderWidth: 1, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 9 },
   // Passport stamps: a dashed border and a slight tilt, so a row of cities reads as
   // something collected rather than a list of tags.
   stamps: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 2 },
   stamp: {
-    borderWidth: 1.5, borderStyle: 'dashed', borderColor: tint(colors.accent, 0.55),
+    borderWidth: 1.5, borderStyle: 'dashed', borderColor: colors.mark,
     borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10,
     transform: [{ rotate: '-2deg' }], maxWidth: 150,
   },
-  stampText: { letterSpacing: 1 },
+  stampText: {},
 
-  unlockCard: { borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, padding: space.base, gap: 6 },
+  unlockCard: { paddingVertical: space.md, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, gap: 2 },
   unlockRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   unlockGlyph: { width: 16, color: colors.accent, fontSize: 13 },
   unlockLabel: { flex: 1 },

@@ -116,7 +116,7 @@ const styles = StyleSheet.create({
   footScrim: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, gap: 5 },
   fullScrim: { ...StyleSheet.absoluteFillObject, padding: space.base, justifyContent: 'flex-start' },
   grow: { flex: 1 },
-  joinBtn: { alignSelf: 'flex-start', marginTop: 4, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 16 },
+  joinBtn: { alignSelf: 'flex-start', marginTop: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 16 },
   byline: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   metaRow: { flexDirection: 'row', gap: space.md, marginTop: 2 },
   meta: { flexDirection: 'row', alignItems: 'center', gap: 4 },

@@ -69,7 +69,7 @@ const styles = StyleSheet.create({
   title: { marginBottom: space.base },
   label: { marginBottom: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginBottom: space.base },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 13 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.sm, paddingVertical: 8, paddingHorizontal: 13 },
   chipOn: { backgroundColor: colors.danger, borderColor: colors.danger },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, minHeight: 90, textAlignVertical: 'top', marginBottom: space.base },
   submit: { marginTop: space.xs },

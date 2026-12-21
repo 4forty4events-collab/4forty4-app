@@ -86,7 +86,7 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
 const styles = StyleSheet.create({
   wrap: { gap: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 12 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 12 },
   hidden: { display: 'none' },
   others: { gap: 3 },
   otherLine: { lineHeight: 17 },

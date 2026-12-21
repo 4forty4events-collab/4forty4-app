@@ -681,7 +681,7 @@ const styles = StyleSheet.create({
   center: { paddingVertical: space.huge, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl, gap: space.sm },
   centerText: { textAlign: 'center' },
   emptyGlyph: { fontSize: 44, marginBottom: space.xs },
-  emptyCta: { marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 12, paddingHorizontal: 24 },
+  emptyCta: { marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 12, paddingHorizontal: 24 },
   footer: { paddingVertical: space.lg },
 
   fab: { position: 'absolute', end: space.base, bottom: space.xl, width: 58, height: 58, borderRadius: 29, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center', shadowColor: colors.accent, shadowOpacity: 0.5, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 10 },

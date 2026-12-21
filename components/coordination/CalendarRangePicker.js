@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Icon } from '../ui/Icon';
 import { Modal, View, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
@@ -83,9 +84,9 @@ export function CalendarRangePicker({ visible, initialStart, initialEnd, onClose
         <AppText variant="bodySemi" style={styles.summary}>{summary}</AppText>
 
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><AppText style={styles.nav}>‹</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">{MONTHS[lang][cur.m]} {cur.y}</AppText>
-          <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><AppText style={styles.nav}>›</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
         </View>
 
         <View style={styles.weekRow}>

@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
   content: { padding: space.lg },
 
   typeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  typeChip: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 12 },
+  typeChip: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 8, paddingHorizontal: 12 },
   typeGlyph: { fontSize: 14 },
 
   photoRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.lg },

@@ -96,7 +96,7 @@ const styles = StyleSheet.create({
 
   filterWrap: { height: 44 },
   filterRow: { paddingHorizontal: space.base, gap: space.sm, alignItems: 'center' },
-  filterChip: { paddingVertical: 7, paddingHorizontal: 14, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  filterChip: { paddingVertical: 7, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   filterChipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
 
   list: { paddingHorizontal: space.base, paddingTop: space.sm },

@@ -112,12 +112,12 @@ export default function NowScreen({ navigation, route }) {
   const header = (
     <View style={styles.head}>
       <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('ppl.back')} hitSlop={10} style={styles.back}>
-        <AppText variant="heading" color={colors.textLo}>‹</AppText>
+        <Icon name="back" size={24} color={colors.textHi} />
       </Pressable>
       <View style={{ flex: 1 }}>
         <View style={styles.clockRow}>
           <View style={styles.liveDot} />
-          <AppText variant="caption" color={colors.accent} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{t('now.title').toUpperCase()} · {clockAt(now)} · {city.toUpperCase()}</AppText>
+          <AppText variant="caption" color={colors.accent} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{t('now.title')} · {clockAt(now)} · {city.toUpperCase()}</AppText>
         </View>
         <AppText variant="display" accessibilityRole="header" style={styles.h1}>{t('now.screenTitle')}</AppText>
         <AppText variant="body" color={colors.textLo}>{t('now.screenSub')}</AppText>

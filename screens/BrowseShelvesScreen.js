@@ -210,7 +210,7 @@ export default function BrowseShelvesScreen({ navigation }) {
   const greetEl = (
     <View style={styles.greet}>
       <AppText variant="body" color={colors.textLo}>{t(part.greeting)}{firstName ? `, ${firstName}` : ''}</AppText>
-      <AppText variant="display" accessibilityRole="header" style={isDesktop && styles.headlineDesk}>{`${t(`home.${part.key}`)}, ${place.city}`}</AppText>
+      <AppText variant="display" accessibilityRole="header" style={isDesktop && styles.headlineDesk}>{t('home.headline', { when: t(`home.${part.key}`), city: place.city })}</AppText>
     </View>
   );
   const searchEl = (

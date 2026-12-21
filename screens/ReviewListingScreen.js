@@ -19,7 +19,7 @@ import { CATEGORIES } from '../lib/categories';
 import { setVenueCurated } from '../lib/curation';
 import { uploadBlobToR2 } from '../lib/r2';
 import { AddGalleryPhotoSheet } from '../components/curation/AddGalleryPhotoSheet';
-import { colors, fonts, tint } from '../lib/theme';
+import { colors, fonts, tint, radius } from '../lib/theme';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { Spinner } from '../components/ui/Spinner';
 
@@ -1037,7 +1037,7 @@ const styles = StyleSheet.create({
   multiline: { minHeight: 90, textAlignVertical: 'top' },
   row: { flexDirection: 'row', gap: 8 },
   wrapRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: 999, paddingVertical: 7, paddingHorizontal: 13, marginBottom: 8 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 13, marginBottom: 8 },
   chipActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   chipText: { fontSize: 13, fontFamily: fonts.bodySemi, color: colors.textLo },
   chipTextActive: { color: colors.onAccent },

@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
   bar: { height: 6, borderRadius: 3, backgroundColor: colors.bgBase, overflow: 'hidden' },
   barFill: { height: '100%', borderRadius: 3, backgroundColor: colors.success },
   actions: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' },
-  vote: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
+  vote: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
   voteHover: { borderColor: colors.textLo },
   voteYes: { backgroundColor: colors.success, borderColor: colors.success },
   voteNo: { backgroundColor: colors.danger, borderColor: colors.danger },

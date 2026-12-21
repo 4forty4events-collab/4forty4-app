@@ -133,7 +133,7 @@ export default function RadarScreen({ navigation }) {
   const header = (
     <View style={styles.header}>
       <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('radar.back')} style={styles.back}>
-        <AppText variant="title" color={colors.textHi}>‹</AppText>
+        <Icon name="back" size={24} color={colors.textHi} />
       </Pressable>
       <View style={{ flex: 1 }}>
         <AppText variant="title">{t('nav.radar')}</AppText>
@@ -305,7 +305,7 @@ export default function RadarScreen({ navigation }) {
       ) : null}
       {lanes.map((lane) => (
         <View key={lane.id} style={{ gap: space.xs }}>
-          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{t(`radar.lane_${lane.id}`).toUpperCase()} · {lane.items.length}</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{t(`radar.lane_${lane.id}`)} · {lane.items.length}</AppText>
           <View style={twoCol ? styles.grid : null}>
             {lane.items.slice(0, lane.id === 'osm' || lane.id === 'around' ? 26 : 12).map(resultRow)}
           </View>
@@ -363,22 +363,22 @@ export default function RadarScreen({ navigation }) {
 const styles = StyleSheet.create({
   planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.accent, 0.45), backgroundColor: tint(colors.accent, 0.07) },
   primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
-  primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, backgroundColor: colors.accent },
+  primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.sm, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },
   header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: colors.line },
   back: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
-  scanBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.accent, paddingHorizontal: 14, minHeight: 40, borderRadius: radius.pill },
+  scanBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.accent, paddingHorizontal: 14, minHeight: 40, borderRadius: radius.sm },
   wideRow: { flex: 1, flexDirection: 'row' },
   wideLeft: { width: 420, flexGrow: 0, borderEndWidth: 1, borderEndColor: colors.line },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   chipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
   sources: { gap: 4 },
   notice: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
   ghostBtn: { minHeight: 36, justifyContent: 'center' },
   alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
-  laneTitle: { letterSpacing: 1, marginBottom: 2 },
+  laneTitle: { marginBottom: 2 },
   result: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, paddingHorizontal: space.sm, borderRadius: radius.md, minHeight: 56 },
   resultOn: { backgroundColor: colors.bgElevated },
   resultHalf: { width: '49.5%' },

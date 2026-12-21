@@ -123,7 +123,7 @@ export default function BlueprintsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <View style={{ flex: 1 }}>
           <AppText variant="heading" accessibilityRole="header">{t('bp.title')}</AppText>
           <AppText variant="caption" color={colors.textLo}>{t('bp.sub')}</AppText>
@@ -162,12 +162,12 @@ const styles = StyleSheet.create({
   back: { fontSize: 26, color: colors.textHi },
   content: { padding: space.base },
   card: { height: 200, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2, marginBottom: space.md, justifyContent: 'flex-end' },
-  creator: { position: 'absolute', top: space.md, start: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: tint(colors.shade, 0.5), borderRadius: radius.pill, paddingVertical: 4, paddingStart: 4, paddingEnd: 10 },
+  creator: { position: 'absolute', top: space.md, start: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: tint(colors.shade, 0.5), borderRadius: radius.sm, paddingVertical: 4, paddingStart: 4, paddingEnd: 10 },
   body: { padding: space.base, gap: 6 },
   title: { fontSize: 20 },
   meta: {},
   actions: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 },
   stars: { flexDirection: 'row', gap: 2 },
   star: { minWidth: 28, minHeight: 28, alignItems: 'center', justifyContent: 'center' }, // 24px+ target
-  cloneBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 9, paddingHorizontal: 16, minWidth: 92, justifyContent: 'center' },
+  cloneBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 9, paddingHorizontal: 16, minWidth: 92, justifyContent: 'center' },
 });

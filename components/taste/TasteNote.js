@@ -51,5 +51,5 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' },
   text: { flexShrink: 1 },
   btn: { minHeight: 24, justifyContent: 'center' },
-  tag: { flexDirection: 'row', alignItems: 'center', gap: 3, alignSelf: 'flex-start', paddingHorizontal: 6, paddingVertical: 2, borderRadius: radius.pill ?? 999, borderWidth: 1, borderColor: colors.accent2 },
+  tag: { flexDirection: 'row', alignItems: 'center', gap: 3, alignSelf: 'flex-start', paddingHorizontal: 6, paddingVertical: 2, borderRadius: radius.sm ?? 999, borderWidth: 1, borderColor: colors.accent2 },
 });

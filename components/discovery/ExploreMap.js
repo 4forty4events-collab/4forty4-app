@@ -190,7 +190,7 @@ const styles = StyleSheet.create({
   cardBody: { flex: 1, gap: 2 },
   expPin: { minWidth: 22, height: 22, paddingHorizontal: 4, borderRadius: 11, borderWidth: 2, backgroundColor: colors.bgBase, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 3 },
   expDot: { width: 8, height: 8, borderRadius: 4 },
-  livePill: { position: 'absolute', top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  livePill: { position: 'absolute', top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 6, paddingHorizontal: 12 },
   liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.success },
   expCount: { fontSize: 10, lineHeight: 12 },
 });

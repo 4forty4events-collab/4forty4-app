@@ -70,7 +70,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
         <View style={styles.brandMark}><Icon name="spark" size={13} color="#fff" fill /></View>
         <AppText variant="bodySemi" color={colors.accent2}>{t('out.purdayAi')}</AppText>
       </View>
-      {p.for_title ? <AppText variant="caption" color={colors.textMute} style={styles.body}>ALTERNATIVE TO {String(p.for_title).toUpperCase()}</AppText> : null}
+      {p.for_title ? <AppText variant="meta" color={colors.textLo} style={styles.body}>{t('out.suggestedAlt', { s: p.for_title })}</AppText> : null}
       {message.body ? <AppText variant="body" color={colors.textLo} style={styles.body}>{message.body}</AppText> : null}
 
       {items ? (

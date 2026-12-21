@@ -147,6 +147,6 @@ const styles = StyleSheet.create({
   body: { lineHeight: 20 },
   placeRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   actions: { flexDirection: 'row', gap: space.sm, marginTop: space.xs },
-  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line },
+  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
   accept: { backgroundColor: colors.accent, borderColor: colors.accent },
 });

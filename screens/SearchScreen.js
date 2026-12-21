@@ -40,6 +40,7 @@ export default function SearchScreen({ navigation, route }) {
   const now = useMarketClock(market);
 
   const [raw, setRaw] = useState('');
+  const [focused, setFocused] = useState(false);
   const [text, setText] = useState('');           // debounced/committed term
   // Discover's index opens Search on one kind of place.
   const asked = route.params?.category;
@@ -171,7 +172,7 @@ export default function SearchScreen({ navigation, route }) {
         <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.back')}>
           <Icon name="back" size={26} color={colors.textHi} />
         </TouchableOpacity>
-        <View style={styles.inputWrap}>
+        <View style={[styles.inputWrap, focused && styles.inputWrapOn]}>
           <TextInput
             style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
             placeholder={t('srch.ph')}
@@ -179,6 +180,8 @@ export default function SearchScreen({ navigation, route }) {
             placeholderTextColor={colors.textMute}
             value={raw}
             onChangeText={setRaw}
+            onFocus={() => setFocused(true)}
+            onBlur={() => setFocused(false)}
             autoFocus={!asked}
             autoCorrect={false}
             autoCapitalize="none"
@@ -340,7 +343,8 @@ const styles = StyleSheet.create({
   personName: { flex: 1 },
   searchBar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, paddingBottom: space.sm },
   inputWrap: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, paddingHorizontal: 14, minHeight: 50 },
-  input: { flex: 1, paddingVertical: 10, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },
+  inputWrapOn: { borderColor: colors.accent, borderWidth: 2, paddingHorizontal: 13 },
+  input: { flex: 1, outlineStyle: 'none', paddingVertical: 10, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },
   toolRow: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: space.base, paddingBottom: space.sm, gap: space.sm },
   filterBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingHorizontal: space.md, flexShrink: 1, minHeight: 40 },
   filterBtnOn: { borderColor: colors.accent2 },

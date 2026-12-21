@@ -118,5 +118,5 @@ const styles = StyleSheet.create({
   line: { textAlign: 'center', lineHeight: 20 },
   statRow: { flexDirection: 'row', justifyContent: 'center', gap: space.xl, marginTop: space.xs },
   stat: { alignItems: 'center', gap: 1 },
-  doneBtn: { marginTop: space.xs, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 12, paddingHorizontal: 32 },
+  doneBtn: { marginTop: space.xs, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 12, paddingHorizontal: 32 },
 });

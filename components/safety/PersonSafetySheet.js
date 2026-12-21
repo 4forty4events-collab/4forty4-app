@@ -179,7 +179,7 @@ const styles = StyleSheet.create({
   hint: { lineHeight: 17 },
   label: { marginBottom: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginBottom: space.base },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 13 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.sm, paddingVertical: 8, paddingHorizontal: 13 },
   chipOn: { backgroundColor: colors.danger, borderColor: colors.danger },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, minHeight: 90, textAlignVertical: 'top', marginBottom: space.base },
   checkRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: space.sm },

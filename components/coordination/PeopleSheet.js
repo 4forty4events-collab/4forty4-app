@@ -88,5 +88,5 @@ const styles = StyleSheet.create({
   action: { minHeight: 36, justifyContent: 'center', paddingHorizontal: space.sm },
   addBox: { marginTop: space.lg, paddingTop: space.base, borderTopWidth: 1, borderColor: colors.line, gap: space.xs },
   note: { marginBottom: space.sm },
-  addBtn: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.base, minHeight: 34, justifyContent: 'center' },
+  addBtn: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.base, minHeight: 34, justifyContent: 'center' },
 });

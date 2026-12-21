@@ -128,7 +128,7 @@ const styles = StyleSheet.create({
   empty: { textAlign: 'center', marginVertical: 24 },
   tripRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   tripDates: { marginTop: 2 },
-  rowBtn: { minHeight: 40, paddingHorizontal: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, justifyContent: 'center' },
+  rowBtn: { minHeight: 40, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, justifyContent: 'center' },
   rowAdd: { backgroundColor: colors.accent, borderColor: colors.accent },
   doneBox: { backgroundColor: tint(colors.success, 0.14), borderRadius: radius.md, padding: space.base, marginVertical: space.base },
   doneText: { textAlign: 'center' },

@@ -260,6 +260,6 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bgBase, color: colors.textHi, fontFamily: fonts.body, fontSize: 16,
   },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: 999, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   chipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
 });

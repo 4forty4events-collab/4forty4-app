@@ -95,11 +95,11 @@ const styles = StyleSheet.create({
     borderWidth: 1, borderColor: tint(colors.live, 0.3), gap: space.sm,
   },
   head: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  eyebrow: { letterSpacing: 1 },
+  eyebrow: {},
   count: { fontSize: 19 },
   dotWrap: { alignItems: 'center', justifyContent: 'center' },
   halo: { position: 'absolute' },
   rows: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: 2 },
-  pill: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderRadius: radius.pill, paddingVertical: 5, paddingHorizontal: 10 },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
   glyph: { fontSize: 12 },
 });

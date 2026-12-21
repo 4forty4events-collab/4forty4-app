@@ -300,12 +300,12 @@ const styles = StyleSheet.create({
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
   scroll: { paddingHorizontal: space.lg, paddingBottom: space.lg },
 
-  kicker: { letterSpacing: 1.6, marginTop: space.xs },
+  kicker: { marginTop: space.xs },
   title: { marginTop: 4, marginBottom: space.base },
 
   orderRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base },
   orderSub: { marginTop: 3 },
-  orderPrice: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 14 },
+  orderPrice: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 14 },
   orderPriceText: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.onAccent },
   orderThumbs: { gap: space.sm, paddingTop: space.md },
   orderThumb: { width: 72, height: 90, borderRadius: radius.md, backgroundColor: colors.bgElevated2 },
@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
   payCardPrimary: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.07) },
   payHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   recommend: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  recommendText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
+  recommendText: { fontFamily: fonts.bodyBold, fontSize: 9, color: colors.onAccent },
   payTag: { marginTop: 3, letterSpacing: 0.5 },
   lines: { marginTop: space.md, gap: space.sm },
   lineRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.md },

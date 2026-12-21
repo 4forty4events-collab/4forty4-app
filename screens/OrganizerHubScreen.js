@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, Image, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -32,7 +33,7 @@ export default function OrganizerHubScreen({ navigation }) {
 
   const TopBar = (
     <View style={styles.topBar}>
-      <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+      <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
       <AppText variant="heading">{t('organizer.portal')}</AppText>
       <View style={{ width: 24 }} />
     </View>

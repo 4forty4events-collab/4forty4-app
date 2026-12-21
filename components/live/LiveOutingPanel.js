@@ -207,7 +207,7 @@ const styles = StyleSheet.create({
   msgUrgent: { borderStartColor: colors.danger },
   msgGood: { borderStartColor: colors.success },
   actions: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.xs },
-  action: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingVertical: 10, paddingHorizontal: 14, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
+  action: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingVertical: 10, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
   actionPrimary: { backgroundColor: colors.accent, borderColor: colors.accent },
   allDone: { paddingVertical: space.sm },
   divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginVertical: space.xs },

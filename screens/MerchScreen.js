@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
   content: { paddingHorizontal: space.lg, paddingTop: space.md },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.lg },
 
-  brandKicker: { letterSpacing: 2.4, marginBottom: space.sm },
+  brandKicker: { marginBottom: space.sm },
   h1: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.textHi },
   h1sub: { fontFamily: fonts.display, fontSize: 40, lineHeight: 46, color: colors.accent },
   lede: { marginTop: space.base, lineHeight: 25 },
@@ -119,7 +119,7 @@ const styles = StyleSheet.create({
   pledgeDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.success },
   pledgeText: { flex: 1, lineHeight: 19 },
 
-  sectionLabel: { marginTop: space.huge, marginBottom: space.lg, letterSpacing: 2 },
+  sectionLabel: { marginTop: space.huge, marginBottom: space.lg },
 
   footer: { marginTop: space.sm, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, paddingTop: space.lg },
   footerHead: { letterSpacing: 0.3 },
