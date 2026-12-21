@@ -72,7 +72,6 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
             const who = names[p.userId] ?? t('pres.someone');
             return (
               <AppText key={p.userId} variant="caption" color={colors.textLo} style={styles.otherLine}>
-                <AppText variant="caption" color={meta?.color ?? colors.textLo}>{meta?.glyph} </AppText>
                 {who} · {meta ? label(p.state) : p.state}
               </AppText>
             );
