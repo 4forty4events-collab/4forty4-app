@@ -9,6 +9,7 @@ drop function if exists public.guard_post_surprise();
 drop function if exists public.guard_trip_participant_surprise();
 drop function if exists public.guard_trip_surprise();
 drop function if exists public.reveal_surprise(uuid);
+drop function if exists public.create_celebration_outing(uuid, text, date, text, text);
 drop function if exists public.create_surprise_outing(uuid, text, date, text, text);
 alter table public.collaborative_trips
   drop column if exists occasion,

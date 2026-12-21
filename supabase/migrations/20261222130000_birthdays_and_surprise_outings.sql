@@ -16,6 +16,7 @@
 --        * it cannot be made public, so it never appears as a blueprint;
 --        * nobody can post a day post from its stops (posts would reach the honoree's feed);
 --        * only the owner can end the surprise; honoree and occasion can't be changed by clients.
+--      create_celebration_outing() is the open version: the honoree is on it from the start.
 --      reveal_surprise() ends it and adds the honoree, who then gets the normal
 --      "X added you to an outing" notification. Nothing reaches the honoree before that.
 --
@@ -227,6 +228,33 @@ begin
 end $$;
 revoke all on function public.create_surprise_outing(uuid, text, date, text, text) from public, anon;
 grant execute on function public.create_surprise_outing(uuid, text, date, text, text) to authenticated;
+
+-- An open celebration: the person it's for is on it from the start, as a viewer, and gets
+-- the ordinary invitation. Same friendship rule as a surprise.
+create or replace function public.create_celebration_outing(
+  p_honoree uuid, p_title text, p_date date default null, p_market text default null, p_occasion text default 'birthday')
+returns public.collaborative_trips
+language plpgsql security definer set search_path = public as $$
+declare
+  v_me uuid := auth.uid();
+  v_trip public.collaborative_trips;
+begin
+  if v_me is null then raise exception 'Sign in first.'; end if;
+  if not public.are_friends(v_me, p_honoree) then
+    raise exception 'You can plan a celebration for a friend: someone you follow who follows you back.' using errcode = '42501';
+  end if;
+  if p_occasion not in ('birthday', 'celebration') then raise exception 'Bad occasion.'; end if;
+  if nullif(btrim(p_title), '') is null then raise exception 'Give it a name.'; end if;
+
+  insert into public.collaborative_trips (title, market, start_date, end_date, created_by, honoree_id, is_surprise, occasion)
+  values (left(btrim(p_title), 120), p_market, p_date, p_date, v_me, p_honoree, false, p_occasion)
+  returning * into v_trip;
+  insert into public.trip_participants (trip_id, user_id, role) values (v_trip.id, v_me, 'owner');
+  insert into public.trip_participants (trip_id, user_id, role) values (v_trip.id, p_honoree, 'viewer');
+  return v_trip;
+end $$;
+revoke all on function public.create_celebration_outing(uuid, text, date, text, text) from public, anon;
+grant execute on function public.create_celebration_outing(uuid, text, date, text, text) to authenticated;
 
 -- Ends the surprise and brings the honoree in (as a viewer; the owner can change it).
 create or replace function public.reveal_surprise(p_trip uuid) returns void

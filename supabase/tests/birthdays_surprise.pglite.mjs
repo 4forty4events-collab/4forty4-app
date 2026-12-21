@@ -111,6 +111,19 @@ r = await as(F, `select reveal_surprise('${T}')`); ok('non-owner reveal refused'
 const T2 = (await as(A, `select (create_surprise_outing('${E}', 'Eya', null, 'DZ')).id`)).rows[0].id;
 await x(`set session_replication_role = default; delete from follows where follower_id='${E}' or following_id='${E}'; delete from auth.users where id='${E}'`).catch(async (er) => { ok('account deletion with a pending surprise', false, er.message); });
 ok('honoree account deletion ends the surprise', (await cnt(`select count(*) n from collaborative_trips where id='${T2}' and honoree_id is null and not is_surprise`)) === 1);
+console.log('-- open celebrations');
+const before = await cnt(`select count(*) n from notifications where user_id='${F}' and type='trip_invite'`);
+r = await as(L, `select (create_celebration_outing('${F}', 'Farid''s birthday', current_date + 2, 'DZ')).id`); ok('a friend opens a celebration', !r.err, r.err);
+const C1 = r.rows?.[0]?.id;
+ok('the person it is for is on it from the start, as viewer', (await cnt(`select count(*) n from trip_participants where trip_id='${C1}' and user_id='${F}' and role='viewer'`)) === 1);
+ok('…and gets exactly one ordinary invitation', (await cnt(`select count(*) n from notifications where user_id='${F}' and type='trip_invite'`)) === before + 1);
+r = await as(F, `select * from collaborative_trips where id='${C1}' and not is_surprise and occasion='birthday'`); ok('…and can read it', r.rows.length === 1);
+r = await as(S, `select (create_celebration_outing('${A}', 'x', null, 'DZ')).id`); ok('a one-way follower cannot open one', r.code === '42501', JSON.stringify(r));
+r = await as(L, `select (create_celebration_outing('${B}', 'x', null, 'DZ')).id`); ok('blocked people are never friends', !!r.err);
+r = await as(L, `select (create_celebration_outing('${L}', 'x', null, 'DZ')).id`); ok('not for yourself', !!r.err);
+r = await as(L, `update collaborative_trips set is_public = true where id='${C1}'`); ok('an open celebration can be shared publicly', !r.err, r.err);
+r = await as(L, `update collaborative_trips set is_surprise = true where id='${C1}'`); ok('…but cannot become a surprise later', !!r.err);
+
 // Ordinary outings are untouched.
 r = await as(A, `select (create_group_trip('Plain','DZ')).id`); const P = r.rows[0].id;
 r = await as(A, `update collaborative_trips set is_public = true where id='${P}'`); ok('ordinary outings can still go public', !r.err, r.err);

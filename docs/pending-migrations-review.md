@@ -145,3 +145,9 @@ Production dry run (whole block raised at the end, so it rolled back): would lea
 notifications 10 -> 6, collections 1 -> 0, budget_plans 9 -> 8, saved_items 8 -> 4,
 featured venues 14 -> 8, venues 1374 unchanged, retired_demo_rows 20 -> 43 (23 archived).
 Live counts re-read afterwards were unchanged.
+
+### Update 2026-12-22 to migration 4 (still NOT applied)
+
+Adds create_celebration_outing(): the open version of a birthday outing (the person it is for
+is on it from the start and gets the ordinary invitation). Rollback drops it too.
+In-memory tests: 60/60 alone, 60/60 together with the (now applied) invite rule, rollback 55/55.
