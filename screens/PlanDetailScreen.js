@@ -202,7 +202,7 @@ export default function PlanDetailScreen({ route, navigation }) {
                   <View style={styles.breakdown}>
                     {item.breakdown.map((it, i) => (
                       <View key={i} style={styles.breakdownRow}>
-                        <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.breakdownName}>{it.name || 'Item'}</AppText>
+                        <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.breakdownName}>{it.name || 'Item'}</AppText>
                         <AppText variant="label">{it.price} {plan.currency}</AppText>
                       </View>
                     ))}

@@ -35,7 +35,7 @@ export function ReportModal({ visible, onClose, target, userId, market }) {
           <View style={styles.handle} />
           <AppText variant="title" style={styles.title}>{t('safety.reportTitle')}</AppText>
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>
           <View style={styles.chips}>
             {REASONS.map((r) => {
               const on = reason === r;

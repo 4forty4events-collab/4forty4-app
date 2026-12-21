@@ -25,7 +25,7 @@ function SettingRow({ label, description, value, onValueChange }) {
     <View style={styles.row}>
       <View style={styles.rowText}>
         <AppText variant="bodySemi">{label}</AppText>
-        {description ? <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{description}</AppText> : null}
+        {description ? <AppText variant="meta" color={colors.textLo} style={styles.rowDesc}>{description}</AppText> : null}
       </View>
       <Switch accessibilityLabel={label} value={!!value} onValueChange={onValueChange} trackColor={{ true: colors.accent, false: colors.bgElevated2 }} thumbColor="#fff" />
     </View>
@@ -115,7 +115,7 @@ export default function SettingsScreen({ navigation }) {
                 than who may enter. */}
             <View style={styles.prefBlock}>
               <AppText variant="bodySemi">{t('settings.allowRequests')}</AppText>
-              <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowRequestsDesc')}</AppText>
+              <AppText variant="meta" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowRequestsDesc')}</AppText>
               <View style={styles.segRow}>
                 {['everyone', 'shared', 'nobody'].map((k) => {
                   const on = (s.allowRequestsFrom ?? 'everyone') === k;
@@ -174,7 +174,7 @@ export default function SettingsScreen({ navigation }) {
                 without answering for it. */}
             <View style={styles.prefBlock}>
               <AppText variant="bodySemi">{t('settings.allowTags')}</AppText>
-              <AppText variant="label" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowTagsDesc')}</AppText>
+              <AppText variant="meta" color={colors.textLo} style={styles.rowDesc}>{t('settings.allowTagsDesc')}</AppText>
               <View style={styles.segRow}>
                 {['everyone', 'participants', 'nobody'].map((k) => {
                   const on = (s.allowTagsFrom ?? 'participants') === k;

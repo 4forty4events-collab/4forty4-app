@@ -54,7 +54,7 @@ export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged,
         <Row icon="trash" label={t('sv.remove')} danger onPress={() => run(() => removeSave(userId, item.kind, item.id))} />
 
         <TouchableOpacity style={styles.cancel} onPress={onClose} accessibilityRole="button">
-          <AppText variant="label" color={colors.textLo}>{t('sv.cancel')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('sv.cancel')}</AppText>
         </TouchableOpacity>
       </View>
     </Modal>

@@ -238,7 +238,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           <Icon name={a.icon} size={22} color={colors.accent} />
           <View style={styles.actionWords}>
             <AppText variant="heading">{t(`home.${a.key}`)}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t(`home.${a.key}B`)}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t(`home.${a.key}B`)}</AppText>
           </View>
         </Pressable>
       ))}
@@ -252,14 +252,14 @@ export default function BrowseShelvesScreen({ navigation }) {
         <View style={styles.adminWrap}>
           <TouchableOpacity style={styles.adminToggle} onPress={() => setAdminOpen((v) => !v)} activeOpacity={0.7}>
             <Icon name="settings" size={15} color={colors.textLo} />
-            <AppText variant="label" color={colors.textLo}>Admin</AppText>
+            <AppText variant="meta" color={colors.textLo}>Admin</AppText>
             <Icon name={adminOpen ? 'chevronUp' : 'chevronDown'} size={14} color={colors.textLo} />
           </TouchableOpacity>
           {adminOpen && (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.adminBar} contentContainerStyle={styles.adminBarContent}>
               {ADMIN_LINKS.map(([label, screen]) => (
                 <TouchableOpacity key={screen} style={styles.adminChip} onPress={() => navigation.navigate(screen)}>
-                  <AppText variant="label" color={colors.textLo}>{label}</AppText>
+                  <AppText variant="meta" color={colors.textLo}>{label}</AppText>
                 </TouchableOpacity>
               ))}
             </ScrollView>

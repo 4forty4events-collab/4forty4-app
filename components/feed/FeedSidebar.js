@@ -85,7 +85,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
       <View style={styles.links}>
         {[[t('feed.safety'), 'Safety'], [t('feed.help'), 'Support'], [t('feed.about'), 'About']].map(([label, route]) => (
           <Pressable key={route} onPress={() => navigation.navigate(route)} accessibilityRole="link" hitSlop={6}>
-            <AppText variant="label" color={colors.textMute}>{label}</AppText>
+            <AppText variant="meta" color={colors.textMute}>{label}</AppText>
           </Pressable>
         ))}
       </View>

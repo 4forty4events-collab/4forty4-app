@@ -137,7 +137,7 @@ export default function RadarScreen({ navigation }) {
       </Pressable>
       <View style={{ flex: 1 }}>
         <AppText variant="title">{t('nav.radar')}</AppText>
-        <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+        <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
           {origin ? `${origin.isDevice ? t('radar.yourLocation') : origin.label === (MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label ? centreName : origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} ${unit('m')}` : ''}` : t('radar.subtitle')}
           {catalog.at ? t('radar.scannedAgo', { age: ageT(catalog.at) }) : ''}
         </AppText>
@@ -174,7 +174,7 @@ export default function RadarScreen({ navigation }) {
   const locationNotice = primer ?? ((locationState === 'denied' || locationState === 'unavailable') && !origin ? (
     <View style={styles.notice}>
       <AppText variant="bodySemi">{locationState === 'denied' ? t('radar.locOff') : t('radar.locFail')}</AppText>
-      <AppText variant="label" color={colors.textLo}>
+      <AppText variant="meta" color={colors.textLo}>
         {t('radar.locWhy')}
       </AppText>
       <View style={styles.row}>
@@ -223,7 +223,7 @@ export default function RadarScreen({ navigation }) {
     <View style={styles.alerts}>
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi">{t('radar.alertsTitle')}</AppText>
-        <AppText variant="label" color={colors.textLo}>
+        <AppText variant="meta" color={colors.textLo}>
           {userId
             ? t('radar.alertsOn')
             : t('radar.alertsSignIn')}
@@ -255,7 +255,7 @@ export default function RadarScreen({ navigation }) {
         <View style={[styles.dot, { backgroundColor: dot }]} />
         <View style={{ flex: 1, gap: 2 }}>
           <AppText variant="bodySemi" numberOfLines={1}>{r.name}</AppText>
-          <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+          <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
             {catLabel(r.category)}{r.kind === 'event' && r.venueName ? t('radar.atVenue', { venue: r.venueName }) : ''}{meta ? ` · ${meta}` : ''}
           </AppText>
           {status ? <AppText variant="label" color={statusColor}>{status}</AppText> : null}
@@ -283,7 +283,7 @@ export default function RadarScreen({ navigation }) {
           <Icon name="clock" size={20} color={colors.accent} />
           <View style={{ flex: 1 }}>
             <AppText variant="bodySemi">{t('now.radarPlan')}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('now.radarPlanSub')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('now.radarPlanSub')}</AppText>
           </View>
           <AppText variant="bodySemi" color={colors.accent}>→</AppText>
         </Pressable>
@@ -291,7 +291,7 @@ export default function RadarScreen({ navigation }) {
       {noResults ? (
         <View style={styles.notice}>
           <AppText variant="bodySemi">{t('radar.nothingWithin', { d: formatDistance(radiusM) })}</AppText>
-          <AppText variant="label" color={colors.textLo}>
+          <AppText variant="meta" color={colors.textLo}>
             {osm.status === 'unavailable'
               ? t('radar.osmDownEmpty')
               : t('radar.nothingMatch')}
@@ -317,7 +317,7 @@ export default function RadarScreen({ navigation }) {
   const selectedCard = selected ? (
     <Pressable onPress={() => open(selected)} style={styles.selected} accessibilityRole="button">
       <AppText variant="bodySemi" numberOfLines={1}>{selected.name}</AppText>
-      <AppText variant="label" color={colors.textLo}>
+      <AppText variant="meta" color={colors.textLo}>
         {catLabel(selected.category)} · {selected.approxLocation ? t('radar.approx') : selected.distanceText}{selected.walkMins ? ` · ${t('radar.minWalk', { n: selected.walkMins })}` : ''}
       </AppText>
       <AppText variant="caption" color={colors.textMute}>{L(selected.sourceInfo)}</AppText>

@@ -132,7 +132,7 @@ export default function PublicProfileScreen({ route, navigation }) {
                 <AppText variant="title" style={styles.colEmoji}>{c.emoji ?? '📁'}</AppText>
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
-                  <AppText variant="label" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
+                  <AppText variant="meta" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
                 </View>
                 <Icon name="forward" size={18} color={colors.textMute} />
               </TouchableOpacity>

@@ -52,24 +52,24 @@ export default function ImportPlacesScreen({ navigation }) {
           Pulls places (restaurants, cafés, hotels) into the feed. Re-running an area won't create duplicates.
         </AppText>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Market</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Market</AppText>
         <View style={styles.row}>
           {['DZ', 'ZW'].map((m) => (
             <Chip key={m} label={m} selected={market === m} onPress={() => { setMarket(m); setCity(m === 'ZW' ? 'Harare' : 'Algiers'); }} />
           ))}
         </View>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>City</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>City</AppText>
         <TextInput style={styles.input} value={city} onChangeText={setCity} placeholder="e.g. Algiers" placeholderTextColor={colors.textMute} />
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Category</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Category</AppText>
         <View style={styles.wrapRow}>
           {IMPORTABLE.map((c) => (
             <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
           ))}
         </View>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Custom search (optional)</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Custom search (optional)</AppText>
         <AppText variant="caption" color={colors.textMute} style={styles.hint}>Overrides category — e.g. "rooftop coffee in Hydra".</AppText>
         <TextInput style={styles.input} value={query} onChangeText={setQuery} placeholder="Leave blank to use the category above" placeholderTextColor={colors.textMute} />
 
@@ -79,7 +79,7 @@ export default function ImportPlacesScreen({ navigation }) {
         {result && (
           <View style={styles.resultBox}>
             <AppText variant="bodySemi" color={colors.success} style={styles.resultText}>{result.message}</AppText>
-            <AppText variant="label" color={colors.textLo}>{result.total} found · {result.imported} new · {result.existed} already in catalog</AppText>
+            <AppText variant="meta" color={colors.textLo}>{result.total} found · {result.imported} new · {result.existed} already in catalog</AppText>
           </View>
         )}
       </ScrollView>

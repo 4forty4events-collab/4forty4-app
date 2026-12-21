@@ -60,7 +60,7 @@ export function OutingSummarySheet({ visible, onClose, trip, items, onShare }) {
         <Stat n={p.skipped} label={t('summ.skipped')} tone={colors.textLo} />
       </View>
 
-      <AppText variant="label" color={colors.textLo} style={styles.note}>
+      <AppText variant="meta" color={colors.textLo} style={styles.note}>
         {t('summ.note')}
       </AppText>
 

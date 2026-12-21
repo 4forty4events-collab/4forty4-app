@@ -50,7 +50,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
         <Pressable style={styles.targetText} onPress={() => onOpen?.(node.kind, node.id)}>
           {slot ? <AppText variant="caption" color={colors.accent2} numberOfLines={1} style={styles.slot}>{slot}</AppText> : null}
           <AppText variant="bodySemi" numberOfLines={1}>{formatVenueTitle(node.title) ?? (isEvent ? t('misc.event') : t('misc.venue'))}</AppText>
-          {node.subtitle ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
+          {node.subtitle ? <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
         </Pressable>
         <Pressable accessibilityRole="button" onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? t('misc.unsave') : t('misc.save')}>
           <Icon name="heart" size={18} color={on ? colors.danger : colors.textMute} fill={on} />

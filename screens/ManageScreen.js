@@ -190,7 +190,7 @@ export default function ManageScreen({ navigation }) {
           {item.kind === 'venue' && (
             item.lastCuratedAt ? (
               <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, false)}>
-                <AppText variant="label" color={colors.textLo}>Reopen</AppText>
+                <AppText variant="meta" color={colors.textLo}>Reopen</AppText>
               </TouchableOpacity>
             ) : (
               <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, true)}>

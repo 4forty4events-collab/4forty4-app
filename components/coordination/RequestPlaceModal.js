@@ -45,20 +45,20 @@ export function RequestPlaceModal({ visible, onClose, userId, market }) {
           <View style={styles.handle} />
           <AppText variant="title" style={styles.title}>{t('coordination.suggestTitle')}</AppText>
           <ScrollView keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag">
-            <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.placeName')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.placeName')}</AppText>
             <TextInput style={styles.input} value={name} onChangeText={setName} placeholderTextColor={colors.textMute} />
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.placeDesc')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.placeDesc')}</AppText>
             <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={300} placeholderTextColor={colors.textMute} />
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.placeCategory')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.placeCategory')}</AppText>
             <View style={styles.chips}>
               {CATEGORIES.map((c) => (
                 <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
               ))}
             </View>
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.location')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.location')}</AppText>
             <TouchableOpacity style={styles.locBtn} onPress={useMine}>
               <AppText style={styles.locIcon}>📍</AppText>
               <AppText variant="bodyMed">{loc ? `${loc.lat.toFixed(5)}, ${loc.lng.toFixed(5)}` : t('coordination.useMyLocation')}</AppText>

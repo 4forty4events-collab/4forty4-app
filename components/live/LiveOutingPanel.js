@@ -113,14 +113,14 @@ export function LiveOutingPanel({
           <AppText variant="heading" numberOfLines={2}>{stop.title ?? tl('live.thisStop')}</AppText>
 
           {distanceM != null ? (
-            <AppText variant="label" color={colors.textLo}>
+            <AppText variant="meta" color={colors.textLo}>
               {distanceM < 100 ? tl('live.rightHere') : tl('live.away', { d: formatDistance(distanceM) })}
               {stop.checkinVerified ? tl('live.arrivalConfirmed') : ''}
             </AppText>
           ) : locationStatus === 'denied' ? (
             // Honest about the consequence rather than silently degrading: without a fix
             // the server has nothing to measure, so a check-in here cannot be confirmed.
-            <AppText variant="label" color={colors.textMute}>
+            <AppText variant="meta" color={colors.textMute}>
               {tl('live.locOff')}
             </AppText>
           ) : null}
@@ -162,7 +162,7 @@ export function LiveOutingPanel({
             {canEdit ? (
               <TouchableOpacity style={styles.action} onPress={() => onSkip?.(stop)} disabled={busy}
                 accessibilityRole="button" accessibilityLabel={tl('live.skipA11y', { s: stop.title ?? tl('live.thisStop') })}>
-                <AppText variant="label" color={colors.textLo}>{tl('live.skip')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{tl('live.skip')}</AppText>
               </TouchableOpacity>
             ) : null}
           </View>

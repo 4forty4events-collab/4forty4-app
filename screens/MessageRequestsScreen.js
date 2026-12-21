@@ -136,7 +136,7 @@ export default function MessageRequestsScreen({ navigation }) {
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo}>{t('dm.reqNone')}</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyHint}>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyHint}>
                 {t('dm.reqHint')}
               </AppText>
             </View>

@@ -134,7 +134,7 @@ export default function SeedVenuesScreen({ navigation }) {
           "Discover by location" — searches coordinates + keyword. Small live-test batch. Covers re-host to R2; re-running won't duplicate. The scrape takes ~2 min; polling is automatic.
         </AppText>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Market</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Market</AppText>
         <View style={styles.row}>
           {['DZ', 'ZW'].map((m) => (
             <Chip key={m} label={m} selected={market === m} onPress={() => {
@@ -145,14 +145,14 @@ export default function SeedVenuesScreen({ navigation }) {
           ))}
         </View>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>City (stored on each venue)</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>City (stored on each venue)</AppText>
         <TextInput style={styles.input} value={city} onChangeText={setCity} placeholder="e.g. Algiers" placeholderTextColor={colors.textMute} />
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Keyword</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Keyword</AppText>
         <AppText variant="caption" color={colors.textMute} style={styles.hint}>Category or term to search, e.g. "restaurants", "cafes". Not an address.</AppText>
         <TextInput style={styles.input} value={keyword} onChangeText={setKeyword} autoCapitalize="none" placeholderTextColor={colors.textMute} />
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Neighborhood coordinates</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Neighborhood coordinates</AppText>
         <AppText variant="caption" color={colors.textMute} style={styles.hint}>Default = Hydra, Algiers. Change to seed another area.</AppText>
         <View style={styles.row}>
           <TextInput style={[styles.input, styles.half]} value={lat} onChangeText={setLat} placeholder="lat" placeholderTextColor={colors.textMute} keyboardType="numbers-and-punctuation" />
@@ -169,7 +169,7 @@ export default function SeedVenuesScreen({ navigation }) {
           </View>
         </View>
 
-        <AppText variant="label" color={colors.textLo} style={styles.label}>Category (fallback tag for the batch)</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>Category (fallback tag for the batch)</AppText>
         <View style={styles.wrapRow}>
           {CATEGORIES.map((c) => (
             <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
@@ -182,15 +182,15 @@ export default function SeedVenuesScreen({ navigation }) {
           <Button label="Seed venues" loading={loading} onPress={seed} style={styles.seedButton} />
         )}
 
-        {statusText && <AppText variant="label" color={colors.textLo} style={styles.workingText}>{statusText}</AppText>}
+        {statusText && <AppText variant="meta" color={colors.textLo} style={styles.workingText}>{statusText}</AppText>}
         {error && <AppText variant="label" color={colors.danger} style={styles.errorText}>{error}</AppText>}
         {result && (
           <View style={styles.resultBox}>
             <AppText variant="bodySemi" color={colors.success} style={styles.resultText}>{result.message}</AppText>
-            <AppText variant="label" color={colors.textLo}>{result.total} found · {result.imported} new · {result.existed} refreshed · {result.images} covers to R2</AppText>
-            {result.area_multiplier != null ? <AppText variant="label" color={colors.textLo}>Area pricing multiplier: ×{result.area_multiplier}</AppText> : null}
-            <AppText variant="label" color={colors.textLo}>Galleries + menus come from Enrich on each Detail screen.</AppText>
-            {result.photo_structure ? <AppText variant="label" color={colors.textLo}>Structure: {result.photo_structure}</AppText> : null}
+            <AppText variant="meta" color={colors.textLo}>{result.total} found · {result.imported} new · {result.existed} refreshed · {result.images} covers to R2</AppText>
+            {result.area_multiplier != null ? <AppText variant="meta" color={colors.textLo}>Area pricing multiplier: ×{result.area_multiplier}</AppText> : null}
+            <AppText variant="meta" color={colors.textLo}>Galleries + menus come from Enrich on each Detail screen.</AppText>
+            {result.photo_structure ? <AppText variant="meta" color={colors.textLo}>Structure: {result.photo_structure}</AppText> : null}
           </View>
         )}
       </ScrollView>

@@ -40,7 +40,7 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
     <View style={styles.wrap}>
       <View style={[styles.header, { paddingHorizontal: gutter }]}>
         <AppText variant="title" style={styles.title}>{title}</AppText>
-        {subtitle ? <AppText variant="label" color={colors.textLo}>{subtitle}</AppText> : null}
+        {subtitle ? <AppText variant="meta" color={colors.textLo}>{subtitle}</AppText> : null}
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]}>
         {travelers.map((t) => (

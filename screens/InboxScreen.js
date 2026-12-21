@@ -121,7 +121,7 @@ export default function InboxScreen({ navigation }) {
         {/* Pull */}
         <View style={styles.pullCard}>
           <AppText variant="heading">Pull from Instagram</AppText>
-          <AppText variant="label" color={colors.textLo} style={styles.pullHint}>
+          <AppText variant="meta" color={colors.textLo} style={styles.pullHint}>
             One profile URL per line. Re-pulling won't add posts you've already seen.
           </AppText>
 
@@ -175,7 +175,7 @@ export default function InboxScreen({ navigation }) {
                   <View style={styles.draftBadge}><AppText variant="caption" color={colors.textLo}>{d.market}</AppText></View>
                   {d.source === 'instagram' && <View style={styles.draftBadgeIg}><AppText variant="caption" color="#fff">IG</AppText></View>}
                 </View>
-                <AppText variant="label" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
                 <View style={styles.draftActions}>
                   {busyId === d.id ? (
                     <Spinner color={colors.accent} />

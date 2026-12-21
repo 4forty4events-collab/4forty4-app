@@ -64,7 +64,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
                     : <View style={styles.itemDot} />}
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{it.title ?? it.kind}</AppText>
-                    {it.note ? <AppText variant="label" color={colors.textLo} style={styles.itemNote}>{it.note}</AppText> : null}
+                    {it.note ? <AppText variant="meta" color={colors.textLo} style={styles.itemNote}>{it.note}</AppText> : null}
                   </View>
                   {it.kind === 'custom' ? null : <AppText style={styles.chevron} color={colors.textMute}>›</AppText>}
                 </TouchableOpacity>

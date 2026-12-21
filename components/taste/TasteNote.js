@@ -29,7 +29,7 @@ export function TasteNote({ style }) {
   return (
     <View style={[styles.row, style]}>
       <Icon name="spark" size={14} color={enabled ? colors.accent2 : colors.textMute} fill={enabled} />
-      <AppText variant="label" color={colors.textLo} style={styles.text}>{text}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.text}>{text}</AppText>
       <Pressable onPress={() => setEnabled(!enabled)} accessibilityRole="button" hitSlop={8} style={styles.btn}>
         <AppText variant="label" color={colors.accent}>{enabled ? t('taste.showAll') : t('taste.tuneOn')}</AppText>
       </Pressable>

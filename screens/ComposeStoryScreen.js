@@ -111,7 +111,7 @@ export default function ComposeStoryScreen({ navigation }) {
 
         <View style={styles.footer}>
           {uri
-            ? <Pressable onPress={pick} disabled={uploading} hitSlop={8}><AppText variant="label" color={colors.textLo}>{t('mom.storyReplace')}</AppText></Pressable>
+            ? <Pressable onPress={pick} disabled={uploading} hitSlop={8}><AppText variant="meta" color={colors.textLo}>{t('mom.storyReplace')}</AppText></Pressable>
             : <View />}
           <Button label={t('mom.storyShare')} full={false} loading={create.isPending} disabled={!mediaUrl || uploading} onPress={share} />
         </View>

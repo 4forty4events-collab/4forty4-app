@@ -63,14 +63,14 @@ export function GettingThere({ item, style }) {
 
   return (
     <View style={[styles.wrap, style]} accessibilityRole="summary">
-      <AppText variant="caption" color={colors.textMute}>{t('travel.gettingThere')}</AppText>
+      <AppText variant="heading" accessibilityRole="header">{t('travel.gettingThere')}</AppText>
       {meters != null ? (
         <AppText variant="bodyMed" color={colors.textHi}>
           {t('travel.fromYou', { d: formatDistance(meters) })}
           {walk ? <AppText variant="body" color={colors.textLo}>{`  ·  ${t('travel.walkMins', { n: walk })}`}</AppText> : null}
         </AppText>
       ) : (
-        <AppText variant="label" color={colors.textLo}>{t('travel.locationOff')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{t('travel.locationOff')}</AppText>
       )}
       {meters != null ? <AppText variant="caption" color={colors.textMute}>{t('travel.straightLine')}</AppText> : null}
       <View style={styles.modes}>
@@ -91,7 +91,7 @@ export function GettingThere({ item, style }) {
 
       <View style={styles.helpRow}>
         <Pressable accessibilityRole="button" onPress={() => setDriverOpen(true)} style={({ hovered, pressed }) => [styles.driverBtn, (hovered || pressed) && styles.driverBtnOn]}>
-          <AppText variant="bodySemi" color={colors.onAccent}>{t('travel.showDriver')}</AppText>
+          <AppText variant="bodySemi" color={colors.textHi}>{t('travel.showDriver')}</AppText>
         </Pressable>
         {address && CAN_COPY ? (
           <Pressable accessibilityRole="button" onPress={onCopy} hitSlop={8} style={styles.copyBtn}>
@@ -99,7 +99,7 @@ export function GettingThere({ item, style }) {
           </Pressable>
         ) : null}
       </View>
-      {copyNote ? <AppText variant="label" color={colors.textLo} role="status" aria-live="polite">{copyNote}</AppText> : null}
+      {copyNote ? <AppText variant="meta" color={colors.textLo} role="status" aria-live="polite">{copyNote}</AppText> : null}
 
       <Modal visible={driverOpen} animationType="fade" onRequestClose={() => setDriverOpen(false)}>
         <ScrollView style={styles.cardBg} contentContainerStyle={styles.card}>
@@ -118,13 +118,13 @@ export function GettingThere({ item, style }) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { gap: 6, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  wrap: { gap: 6, marginTop: space.xl },
   modes: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: 4 },
-  mode: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
+  mode: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 44, paddingHorizontal: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
   modeOn: { backgroundColor: colors.bgElevated2 },
   helpRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.lg, marginTop: space.sm },
-  driverBtn: { minHeight: 44, paddingHorizontal: space.lg, borderRadius: radius.pill, backgroundColor: colors.accent, justifyContent: 'center' },
-  driverBtnOn: { backgroundColor: colors.accentPress },
+  driverBtn: { minHeight: 44, paddingHorizontal: space.lg, borderRadius: radius.md, borderWidth: 1, borderColor: colors.lineStrong, justifyContent: 'center' },
+  driverBtnOn: { backgroundColor: colors.bgElevated2 },
   copyBtn: { minHeight: 44, justifyContent: 'center' },
   // The driver card is reversed on purpose: black on white reads best in sunlight and
   // from a driver's seat.

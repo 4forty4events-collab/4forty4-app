@@ -153,7 +153,7 @@ export default function ProfileScreen({ navigation }) {
           </TouchableOpacity>
           <View style={styles.identity}>
             <AppText variant="title" numberOfLines={1}>{displayName}</AppText>
-            {profile?.email ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.email}>{profile.email}</AppText> : null}
+            {profile?.email ? <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.email}>{profile.email}</AppText> : null}
           </View>
           <TouchableOpacity style={styles.gearBtn} onPress={() => navigation.navigate('Settings')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('settings.title')}>
             <Icon name="settings" size={22} color={colors.textHi} />
@@ -169,7 +169,7 @@ export default function ProfileScreen({ navigation }) {
           ))}
         </View>
         {stats?.topCategory ? (
-          <AppText variant="label" color={colors.textLo} style={styles.topCat}>{t('profile.mostExplored')}: <AppText variant="label" color={colors.textHi}>{t(`now.c_${stats.topCategory}`)}</AppText></AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.topCat}>{t('profile.mostExplored')}: <AppText variant="label" color={colors.textHi}>{t(`now.c_${stats.topCategory}`)}</AppText></AppText>
         ) : null}
 
         {/* Your Passport and what exploring unlocks next. Same component the
@@ -182,11 +182,11 @@ export default function ProfileScreen({ navigation }) {
         <View style={styles.followRow}>
           <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })}>
             <AppText variant="bodySemi">{followStats?.followers ?? 0}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('pp.followers')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('pp.followers')}</AppText>
           </TouchableOpacity>
           <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })}>
             <AppText variant="bodySemi">{followStats?.following ?? 0}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('pp.following')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('pp.following')}</AppText>
           </TouchableOpacity>
           <TouchableOpacity style={[styles.followStat, styles.activityLink]} onPress={() => navigation.navigate('Activity')}>
             <Icon name="spark" size={18} color={colors.accent2} />

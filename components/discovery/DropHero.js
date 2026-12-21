@@ -43,7 +43,7 @@ export function DropHero({ state }) {
       {teaser ? null : <CoverImage uri={drop.coverImageUrl} variant="w1600" style={[styles.img, isDesktop && styles.imgDesk]} fallbackColor={colors.forest} />}
       <View style={[styles.words, isDesktop && { flex: 1 }]}>
         <View style={styles.top}>
-          <AppText variant="label" color={colors.onPhotoLo}>{t('drop.kicker')}</AppText>
+          <AppText variant="meta" color={colors.onPhotoLo}>{t('drop.kicker')}</AppText>
           <EventStatus status={dropStatus(drop)} onPhoto style={styles.badge} />
         </View>
         <AppText variant="display" color={colors.onPhoto} accessibilityRole="header">{teaser ? (drop.teaser ?? t('drop.teaser')) : drop.title}</AppText>
@@ -73,7 +73,7 @@ export function DropHero({ state }) {
             <AppText variant="label" color={colors.onPhoto}>{t('drop.allGone', { total })}</AppText>
             {listed ? <AppText variant="label" color={colors.mark} accessibilityLiveRegion="polite">{t('drop.listed')}</AppText> : (
               <View style={styles.wait}>
-                <AppText variant="label" color={colors.onPhotoLo}>{t('drop.wait')}</AppText>
+                <AppText variant="meta" color={colors.onPhotoLo}>{t('drop.wait')}</AppText>
                 <View style={styles.waitRow}>
                   <TextInput style={styles.input} value={phone} onChangeText={setPhone} accessibilityLabel={t('drop.phone')} placeholder={t('drop.phone')} placeholderTextColor={colors.onPhotoLo} keyboardType="phone-pad" returnKeyType="done" onSubmitEditing={onWaitlist} />
                   <Button full={false} variant="onForest" disabled={phone.trim().length < 6} label={t('drop.join')} onPress={onWaitlist} />

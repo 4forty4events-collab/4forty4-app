@@ -53,6 +53,12 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
         <Path d="M5 17.5 L10 12.5 L13 15 L16 12 L19 15" {...S} />
       </G>);
 
+    case 'camera':
+      return svg(<G>
+        <Path d="M4 8.5 H8 L9.5 6 H14.5 L16 8.5 H20 V18.5 H4 Z" {...S} />
+        <Circle cx={12} cy={13.2} r={3} {...S} />
+      </G>);
+
     case 'heart':
       return svg(<Path d="M12 20 C 12 20, 4 15, 4 9.3 A4.2 4.2 0 0 1 12 7.3 A4.2 4.2 0 0 1 20 9.3 C 20 15, 12 20, 12 20 Z" {...S} fill={F(true)} />);
 

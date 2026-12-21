@@ -34,7 +34,7 @@ export default function ListingAnalyticsScreen({ route, navigation }) {
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           {title ? <AppText variant="heading">{title}</AppText> : null}
-          <AppText variant="label" color={colors.textLo} style={styles.period}>{t('organizer.last30')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.period}>{t('organizer.last30')}</AppText>
 
           <View style={styles.tilesRow}>
             {tiles.map(([value, label]) => (

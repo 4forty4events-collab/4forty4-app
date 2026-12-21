@@ -143,7 +143,7 @@ export default function BlueprintsScreen({ navigation }) {
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('bp.empty')}</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>{t('bp.emptyHint')}</AppText>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>{t('bp.emptyHint')}</AppText>
             </View>
           )}
         />

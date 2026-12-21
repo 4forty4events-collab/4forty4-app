@@ -36,7 +36,7 @@ function Row({ icon, label, hint, tone = 'default', active, onPress, busy }) {
       <Icon name={icon} size={18} color={active ? colors.accent : tint} />
       <View style={styles.rowText}>
         <AppText variant="bodySemi" color={active ? colors.accent : tint}>{label}</AppText>
-        <AppText variant="label" color={colors.textLo} style={styles.hint}>{hint}</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.hint}>{hint}</AppText>
       </View>
       {busy ? <Spinner size="small" color={colors.textLo} />
             : active ? <Icon name="check" size={16} color={colors.accent} /> : null}
@@ -112,7 +112,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
         <View style={styles.center}><Spinner color={colors.accent} /></View>
       ) : mode === 'report' ? (
         <View>
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('safety.reason')}</AppText>
           <View style={styles.chips}>
             {REASONS.map((r) => {
               const on = reason === r;
@@ -145,7 +145,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
 
           <Button label={t('safety.submit')} loading={report.isPending} disabled={!reason} onPress={submitReport} style={styles.submit} />
           <TouchableOpacity onPress={() => setMode('menu')} style={styles.back}>
-            <AppText variant="label" color={colors.textLo}>{t('common.back')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('common.back')}</AppText>
           </TouchableOpacity>
         </View>
       ) : (

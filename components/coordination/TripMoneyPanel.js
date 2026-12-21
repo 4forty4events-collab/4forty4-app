@@ -65,7 +65,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
               : tr('money.even')}
           </AppText>
         ) : null}
-        <AppText variant="label" color={colors.textMute}>
+        <AppText variant="meta" color={colors.textMute}>
           {tr('money.note')}
         </AppText>
       </View>
@@ -98,7 +98,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
             <View key={r.userId} style={styles.balance}>
               <View style={{ flex: 1 }}>
                 <AppText variant="bodySemi" color={colors.textHi}>{nameOf(r.userId)}</AppText>
-                <AppText variant="label" color={colors.textMute}>paid {money(r.paidMinor, currency)} · share {money(r.shareMinor, currency)}</AppText>
+                <AppText variant="meta" color={colors.textMute}>paid {money(r.paidMinor, currency)} · share {money(r.shareMinor, currency)}</AppText>
               </View>
               <AppText variant="num" color={r.netMinor > 0 ? colors.success : r.netMinor < 0 ? colors.accent : colors.textLo}>
                 {r.netMinor > 0 ? '+' : r.netMinor < 0 ? '−' : ''}{money(Math.abs(r.netMinor), currency)}
@@ -114,7 +114,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
           <AppText variant="body" color={colors.textLo}>{tr('money.empty')}</AppText>
         ) : null}
         {other ? (
-          <AppText variant="label" color={colors.textMute}>{other} in another currency — listed, not included in the totals.</AppText>
+          <AppText variant="meta" color={colors.textMute}>{other} in another currency — listed, not included in the totals.</AppText>
         ) : null}
         {expenses.map((e) => {
           const mine = shares(e.amountMinor, e.splitAmong).get(userId);
@@ -123,7 +123,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
             <View key={e.id} style={styles.expense}>
               <View style={{ flex: 1 }}>
                 <AppText variant="bodySemi" color={colors.textHi}>{e.title}</AppText>
-                <AppText variant="label" color={colors.textMute}>
+                <AppText variant="meta" color={colors.textMute}>
                   {nameOf(e.paidBy)} paid · split {e.splitAmong.length} way{e.splitAmong.length === 1 ? '' : 's'}
                   {mine != null ? ` · your share ${money(mine, e.currency)}` : ''}
                 </AppText>
@@ -186,7 +186,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
   return (
     <Sheet visible={visible} onClose={onClose} title={tr('pp.expense')}>
       <View style={styles.form}>
-        <AppText variant="label" color={colors.textLo}>{tr('money.what')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{tr('money.what')}</AppText>
         <TextInput
           value={title}
           onChangeText={setTitle}
@@ -196,7 +196,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
           style={styles.input}
           accessibilityLabel={tr('money.whatA11y')}
         />
-        <AppText variant="label" color={colors.textLo}>Amount ({currency})</AppText>
+        <AppText variant="meta" color={colors.textLo}>Amount ({currency})</AppText>
         <TextInput
           value={amount}
           onChangeText={setAmount}
@@ -206,20 +206,20 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
           style={styles.input}
           accessibilityLabel={tr('money.amountA11y', { c: currency })}
         />
-        <AppText variant="label" color={colors.textLo}>{tr('money.whoPaid')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{tr('money.whoPaid')}</AppText>
         <View style={styles.chips}>
           {participants.map((p) => (
             <Chip key={p.userId} on={paidBy === p.userId} label={nameOf(p.userId)} onPress={() => setPaidBy(p.userId)} role="radio" />
           ))}
         </View>
-        <AppText variant="label" color={colors.textLo}>{tr('money.split')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{tr('money.split')}</AppText>
         <View style={styles.chips}>
           {participants.map((p) => (
             <Chip key={p.userId} on={splitIds.includes(p.userId)} label={nameOf(p.userId)} onPress={() => toggle(p.userId)} role="checkbox" />
           ))}
         </View>
         {perHead && perHead.size ? (
-          <AppText variant="label" color={colors.textMute}>
+          <AppText variant="meta" color={colors.textMute}>
             {[...new Set(perHead.values())].length === 1
               ? `${money([...perHead.values()][0], currency)} each`
               : `${money(Math.min(...perHead.values()), currency)}–${money(Math.max(...perHead.values()), currency)} each (the odd unit goes to the first people)`}

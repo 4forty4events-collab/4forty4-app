@@ -88,7 +88,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
     <View style={[styles.wrap, isDesktop && styles.wrapDesk]}>
       <View style={styles.head}>
         <AppText variant="heading">{t('travel.decideTitle')}</AppText>
-        <AppText variant="label" color={colors.textLo}>
+        <AppText variant="meta" color={colors.textLo}>
           {t('travel.decideLede')}
         </AppText>
       </View>
@@ -119,7 +119,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                       <AppText variant="label" color={colors.accent}>{everyone ? t('travel.everyoneIn') : t('travel.leading')}</AppText>
                     ) : null}
                     <AppText variant="bodySemi" numberOfLines={2}>{it.title}</AppText>
-                    <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+                    <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
                       {[it.category, t('travel.proposedBy', { name: c.proposedBy === userId ? t('travel.you') : names[c.proposedBy] ?? t('travel.someone') })].filter(Boolean).join(', ')}
                     </AppText>
                     {c.note ? <AppText variant="label" color={colors.textHi} numberOfLines={2}>“{c.note}”</AppText> : null}
@@ -129,7 +129,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                 <View style={styles.bar} role="img" aria-label={t('travel.saidYes', { yes: c.yes, n: people })}>
                   <View style={[styles.barFill, { width: `${Math.round(share * 100)}%` }]} />
                 </View>
-                <AppText variant="label" color={colors.textLo}>
+                <AppText variant="meta" color={colors.textLo}>
                   {c.yes || c.no
                     ? [c.yes ? t('travel.yesBy', { names: joinNames(yesNames, t) }) : null, c.no ? t('travel.noBy', { names: joinNames(noNames, t) }) : null].filter(Boolean).join('. ')
                     : t('travel.noVotes')}
@@ -149,7 +149,7 @@ export function TripShortlistPanel({ tripId, userId, participants = [], plannedI
                 </View>
                 {canWithdraw ? (
                   <Pressable accessibilityRole="button" onPress={() => withdraw.mutate(c.id)} hitSlop={8} style={styles.withdraw}>
-                    <AppText variant="label" color={colors.textMute}>{t('travel.removeShortlist')}</AppText>
+                    <AppText variant="meta" color={colors.textMute}>{t('travel.removeShortlist')}</AppText>
                   </Pressable>
                 ) : null}
               </View>

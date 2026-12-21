@@ -74,11 +74,11 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
       <View style={styles.actions}>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} aria-pressed={!!liked} accessibilityLabel={tr(liked ? 'feed.unlike' : 'feed.like')}>
           <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
-          <AppText variant="label" color={colors.textLo}>{likeCount}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{likeCount}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel={tr('feed.comments')}>
           <Icon name="comment" size={19} color={colors.textLo} />
-          <AppText variant="label" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel={tr('feed.share')}>
           <Icon name="share" size={18} color={colors.textLo} />

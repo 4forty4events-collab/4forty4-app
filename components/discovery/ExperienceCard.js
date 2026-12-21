@@ -44,12 +44,13 @@ function proximityLabel(m, tr) {
 // Real price wins over the free tag wins over a note. Free is price=null + 'free'.
 function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k])) {
   if (item.kind === 'event') {
-    if (item.price != null) return `${item.price} ${item.currency ?? ''}`.trim();
+    if (item.price != null) return Number(item.price) === 0 ? tr('ui.free') : `${item.price} ${item.currency ?? ''}`.trim();
     if (item.tags?.includes('free')) return tr('ui.free');
     if (item.priceNote) return item.priceNote;
     return null;
   }
-  if (item.pricePerPerson != null) {
+  // An estimate of zero is a missing price, not a free place.
+  if (item.pricePerPerson != null && !(item.priceEstimated && Number(item.pricePerPerson) === 0)) {
     const cur = item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD');
     return `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${cur}${tr('ui.pp')}`;
   }
@@ -88,23 +89,18 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         <ImageBlock item={item} height={imgH} label={kind} />
         {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={status?.id === 'live' || status?.id === 'soon'} style={styles.slab} /> : null}
         {badge && !onAddToTrip ? <View style={styles.badge}><AppText variant="caption" color={colors.onMark}>{badge}</AppText></View> : null}
-        {onAddToTrip ? (
-          <Pressable accessibilityRole="button" style={styles.addTrip} onPress={() => onAddToTrip(item)} hitSlop={8}>
-            <AppText variant="caption" color={colors.onPhoto}>{tr('ui.outingBtn')}</AppText>
-          </Pressable>
-        ) : null}
       </View>
       <View style={styles.words}>
         {status ? <EventStatus status={status} style={styles.status} /> : null}
         <AppText variant="heading" numberOfLines={2}>{item.title}</AppText>
-        <AppText variant="label" color={colors.textLo} numberOfLines={1}>{[kind, where].filter(Boolean).join(' · ')}</AppText>
+        <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{[kind, where].filter(Boolean).join(' · ')}</AppText>
         {item.rating != null || distance || price ? (
           <View style={styles.facts}>
             {item.rating != null ? (
               <View style={styles.rating}>
                 <Icon name="star" size={13} fill color={colors.star} strokeWidth={1.3} />
                 <AppText variant="label">{Number(item.rating).toFixed(1)}</AppText>
-                {item.reviewCount ? <AppText variant="label" color={colors.textMute}>{`(${item.reviewCount})`}</AppText> : null}
+                {item.reviewCount ? <AppText variant="meta" color={colors.textMute}>{`(${item.reviewCount})`}</AppText> : null}
               </View>
             ) : null}
             {distance ? <AppText variant="label" color={colors.accent}>{distance}</AppText> : null}
@@ -114,21 +110,28 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
       </View>
     </Pressable>
   );
-  if (!onToggleSave) return card;
+  if (!onToggleSave && !onAddToTrip) return card;
+  // Save and Add sit beside the card's own button, never inside it, so each is one control.
   return (
     <View style={width ? { width } : null}>
       {card}
-      <Pressable
-        accessibilityRole="button"
-        aria-pressed={!!saved}
-        accessibilityState={{ selected: !!saved }}
-        accessibilityLabel={`${saved ? tr('ui.saved') : tr('ui.save')}: ${item.title}`}
-        onPress={() => onToggleSave(item, !saved)}
-        hitSlop={6}
-        style={({ hovered, pressed }) => [styles.saveBtn, !width && styles.saveBtnFull, (hovered || pressed) && styles.saveBtnOn]}
-      >
-        <Icon name="bookmark" size={17} fill={!!saved} color={saved ? colors.mark : colors.onPhoto} />
-      </Pressable>
+      {onAddToTrip ? (
+        <Pressable accessibilityRole="button" accessibilityLabel={`${tr('ui.outingBtn')}: ${item.title}`} style={[styles.addTrip, { top: imgH - 40 }, !width && { start: space.sm + space.base }]} onPress={() => onAddToTrip(item)} hitSlop={6}>
+          <AppText variant="caption" color={colors.onPhoto}>{tr('ui.outingBtn')}</AppText>
+        </Pressable>
+      ) : null}
+      {onToggleSave ? (
+        <Pressable
+          onPress={() => onToggleSave(item, !saved)}
+          hitSlop={6}
+          accessibilityRole="button"
+          accessibilityLabel={`${saved ? tr('ui.saved') : tr('ui.save')}: ${item.title}`}
+          aria-pressed={!!saved}
+          style={({ pressed }) => [styles.saveBtn, !width && styles.saveBtnFull, saved && styles.saveBtnOn, pressed && { opacity: 0.8 }]}
+        >
+          <Icon name="bookmark" size={19} fill={!!saved} color={saved ? colors.mark : colors.onPhoto} />
+        </Pressable>
+      ) : null}
     </View>
   );
 }
@@ -140,7 +143,7 @@ const styles = StyleSheet.create({
   image: { width: '100%' },
   slab: { position: 'absolute', top: 0, start: 0, borderRadius: 0 },
   badge: { position: 'absolute', bottom: 0, start: 0, backgroundColor: colors.mark, paddingVertical: 4, paddingHorizontal: space.sm },
-  addTrip: { position: 'absolute', bottom: space.sm, start: space.sm, minHeight: 32, justifyContent: 'center', backgroundColor: colors.glass, borderRadius: radius.sm, paddingHorizontal: 10 },
+  addTrip: { position: 'absolute', start: space.sm, minHeight: 32, justifyContent: 'center', backgroundColor: colors.glass, borderRadius: radius.sm, paddingHorizontal: 10 },
   words: { paddingTop: 10, gap: 2 },
   status: { marginBottom: 4 },
   facts: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', columnGap: 12, rowGap: 2, marginTop: 2 },

@@ -119,7 +119,7 @@ export default function ArchitectScreen({ navigation }) {
       </ScrollView>
 
       <View style={styles.footer}>
-        <Button label={t('arch.go')} icon="✨" onPress={plan} />
+        <Button label={t('arch.go')} onPress={plan} />
       </View>
     </SafeAreaView>
   );

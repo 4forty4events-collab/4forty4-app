@@ -71,7 +71,7 @@ export default function MerchOrdersScreen({ navigation }) {
                     <AppText style={styles.statusPillText}>{ORDER_STATUS_LABEL[o.status] ?? o.status}</AppText>
                   </View>
                 </View>
-                <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
                   {[o.size ? `Size ${o.size}` : null, o.amountLabel, o.name].filter(Boolean).join(' · ')}
                 </AppText>
                 <AppText variant="caption" color={colors.textMute} numberOfLines={1} style={styles.cardMeta}>

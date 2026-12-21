@@ -17,7 +17,7 @@ const MARKETS = [['DZ', 'Algeria'], ['ZW', 'Zimbabwe']];
 function Field({ label, value, onChangeText, placeholder, kind, multiline }) {
   return (
     <View style={styles.field}>
-      <AppText variant="label" color={colors.textLo}>{label}</AppText>
+      <AppText variant="meta" color={colors.textLo}>{label}</AppText>
       <TextInput
         style={[styles.input, multiline && styles.inputMulti]}
         value={value}
@@ -150,7 +150,7 @@ export default function CreateDropScreen({ navigation }) {
         <Field label="VENUE / LOCATION LABEL" value={venueName} onChangeText={setVenueName} placeholder="Undisclosed · Algiers" />
         <Field label="CATEGORY" value={category} onChangeText={setCategory} placeholder="nightlife" />
         <View style={styles.field}>
-          <AppText variant="label" color={colors.textLo}>COVER IMAGE</AppText>
+          <AppText variant="meta" color={colors.textLo}>COVER IMAGE</AppText>
           <TextInput
             style={styles.input}
             value={coverImageUrl}
@@ -198,7 +198,7 @@ export default function CreateDropScreen({ navigation }) {
             <View key={d.id} style={styles.row}>
               <View style={{ flex: 1 }}>
                 <AppText variant="bodySemi" color={colors.textHi} numberOfLines={1}>{d.title}</AppText>
-                <AppText variant="label" color={colors.textLo}>
+                <AppText variant="meta" color={colors.textLo}>
                   {d.market} · {d.status} · {d.claimedCount}/{d.allocation} · {fmt(d.dropAt)}
                 </AppText>
               </View>

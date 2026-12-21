@@ -52,7 +52,7 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
               </Pressable>
             ) : isOwner && p.role !== 'owner' ? (
               <Pressable onPress={() => remove.mutate(p.userId)} accessibilityRole="button" accessibilityLabel={t('ppl.removeA11y', { name: p.name ?? t('ppl.explorer') })} style={styles.action} hitSlop={6}>
-                <AppText variant="label" color={colors.textLo}>{t('ppl.remove')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{t('ppl.remove')}</AppText>
               </Pressable>
             ) : null}
           </View>
@@ -64,7 +64,7 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
           <AppText variant="bodySemi" accessibilityRole="header">{t('ppl.addTitle')}</AppText>
           <AppText variant="caption" color={colors.textLo} style={styles.note}>{t('ppl.addNote')}</AppText>
           {followers.isLoading ? <ActivityIndicator accessibilityLabel={t('ppl.loading')} color={colors.accent} /> : candidates.length === 0 ? (
-            <AppText variant="label" color={colors.textMute}>{(followers.data ?? []).length ? t('ppl.allAdded') : t('ppl.noFollowers')}</AppText>
+            <AppText variant="meta" color={colors.textMute}>{(followers.data ?? []).length ? t('ppl.allAdded') : t('ppl.noFollowers')}</AppText>
           ) : candidates.map((f) => (
             <View key={f.id} style={styles.row}>
               <Avatar url={f.avatar_url} name={f.full_name} size={36} />

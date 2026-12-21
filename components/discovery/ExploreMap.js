@@ -167,7 +167,7 @@ export function ExploreMap({
           )}
           <View style={styles.cardBody}>
             <AppText variant="bodySemi" numberOfLines={1}>{selected.title}</AppText>
-            <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+            <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
               {categoryLabel(selected.category) ?? ''}
               {selected.distanceM != null ? ` · ${(selected.distanceM / 1000).toFixed(1)} km` : ''}
             </AppText>

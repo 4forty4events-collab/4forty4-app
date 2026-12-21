@@ -45,7 +45,7 @@ export function EventRow({ event, onPress, now }) {
           {isJustAdded(event, now) ? <EventStatus status={{ id: 'justAdded' }} /> : null}
         </View>
         <AppText variant="heading" numberOfLines={2}>{event.title}</AppText>
-        {facts ? <AppText variant="label" color={colors.textLo} numberOfLines={2}>{facts}</AppText> : null}
+        {facts ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{facts}</AppText> : null}
       </View>
       {event.imageUrl ? <CoverImage uri={event.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} /> : null}
     </Pressable>

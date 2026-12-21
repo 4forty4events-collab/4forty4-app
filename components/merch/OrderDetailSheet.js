@@ -70,7 +70,7 @@ export function OrderDetailSheet({ order, onClose, onChanged }) {
                   : <View style={[styles.thumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{order.kind === 'tip' ? '🙏' : '👕'}</AppText></View>}
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={2}>{order.itemName}</AppText>
-                  <AppText variant="label" color={colors.textLo}>
+                  <AppText variant="meta" color={colors.textLo}>
                     {[order.size ? `Size ${order.size}` : null, order.amountLabel, order.payMethod].filter(Boolean).join(' · ')}
                   </AppText>
                   <AppText variant="caption" color={colors.textMute} style={styles.date}>{formatOrderDate(order.createdAt)}</AppText>

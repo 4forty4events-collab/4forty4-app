@@ -65,7 +65,7 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
           <AppText variant="bodySemi" color={colors.onAccent}>{editing ? t('sv.save') : t('sv.create')}</AppText>
         </TouchableOpacity>
         <TouchableOpacity style={styles.cancel} onPress={onClose} accessibilityRole="button">
-          <AppText variant="label" color={colors.textLo}>{t('sv.cancel')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('sv.cancel')}</AppText>
         </TouchableOpacity>
       </KeyboardAvoidingView>
     </Modal>

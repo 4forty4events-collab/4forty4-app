@@ -16,7 +16,7 @@ function Rating({ item }) {
     <View style={styles.rating}>
       <Icon name="star" size={14} fill color={colors.star} strokeWidth={1.2} />
       <AppText variant="label">{Number(item.rating).toFixed(1)}</AppText>
-      {item.reviewCount ? <AppText variant="label" color={colors.textMute}>{`(${item.reviewCount})`}</AppText> : null}
+      {item.reviewCount ? <AppText variant="meta" color={colors.textMute}>{`(${item.reviewCount})`}</AppText> : null}
     </View>
   );
 }
@@ -37,7 +37,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, wide }) {
     <View>
       <View style={[styles.head, !wide && styles.inset]}>
         <AppText variant="title" accessibilityRole="header">{t(useFallback ? 'home.lead' : 'ev.today')}</AppText>
-        {useFallback && lead.rating != null ? <AppText variant="label" color={colors.textLo}>{t('home.leadB')}</AppText> : null}
+        {useFallback && lead.rating != null ? <AppText variant="meta" color={colors.textLo}>{t('home.leadB')}</AppText> : null}
       </View>
       <View style={wide ? styles.wide : null}>
       <Pressable onPress={() => onPressItem?.(lead)} accessibilityRole="button" style={({ pressed }) => [wide && styles.leadCol, pressed && styles.pressed]}>
@@ -56,7 +56,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, wide }) {
             <CoverImage uri={it.imageUrl || it.imageUrls?.[0]} style={styles.thumb} fallbackColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other} />
             <View style={styles.rowWords}>
               <AppText variant="heading" numberOfLines={2}>{it.title}</AppText>
-              <AppText variant="label" color={colors.textLo} numberOfLines={1}>{line(it)}</AppText>
+              <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{line(it)}</AppText>
               <Rating item={it} />
             </View>
           </Pressable>

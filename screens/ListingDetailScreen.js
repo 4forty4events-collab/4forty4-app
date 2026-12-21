@@ -37,11 +37,12 @@ import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
-import { OpeningHours } from '../components/listing/OpeningHours';
+import { eventStatus } from '../lib/events/status';
+import { DateSlab } from '../components/events/EventRow';
+import { EventStatus } from '../components/events/EventStatus';
+import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
-import { Chip } from '../components/ui/Chip';
-import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
 import { getGuestSaveList, setGuestSave } from '../lib/guestSaves';
 
@@ -151,12 +152,14 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   const isEvent = item.kind === 'event';
   const { height } = useWindowDimensions();
-  const { contentW: width, isDesktop } = useLayout();
+  const { isDesktop, gutter } = useLayout();
+  // A place's photo is cropped to leave room for its name and hours on the first screen (tap
+  // it to see it whole). An event's poster carries information, so it is always shown whole.
   // On web the app runs at full browser width, so a portrait flyer's natural
   // aspect ratio makes the hero taller than the viewport and buries the rest of
   // the page (you can't reach the details/scroll). Cap the hero on web only —
   // native keeps the full, uncropped flyer at phone width.
-  const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.55)) : Platform.OS === 'web' ? Math.round(height * 0.7) : undefined;
+  const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.52)) : isEvent ? (Platform.OS === 'web' ? Math.round(height * 0.7) : undefined) : Math.round(height * 0.42);
   const gallery = item.imageUrls?.length ? item.imageUrls : (item.imageUrl ? [item.imageUrl] : []);
   const [ratio, setRatio] = React.useState(DEFAULT_RATIO);
 
@@ -177,7 +180,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   }, [gallery[0]]);
 
   return (
-    <View style={styles.headerArea}>
+    <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
       {gallery.length === 0 ? (
         <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
           <AppText variant="title" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
@@ -190,39 +193,33 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           color={color}
           label={t(`now.c_${item.category ?? 'other'}`)}
           title={item.title}
+          whole={isEvent}
         />
       )}
-
-      {/* Bottom fade blends the hero into the dark body so the magazine layout
-          reads as one surface. */}
-      <Scrim style={styles.heroFade} colors={[colors.scrimTop, colors.bgBase]} locations={[0, 1]} />
 
       {/* Overlay sits inside the screen's top safe area (handled at root), so it
           renders below the status bar, not under it. */}
       <View style={styles.overlayRow} pointerEvents="box-none">
         <Pressable style={styles.glassRound} onPress={onBack} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('place.back')}>
-          <Icon name="back" size={22} color={colors.textHi} />
+          <Icon name="back" size={22} color={colors.onPhoto} />
         </Pressable>
 
         <View style={styles.overlayRight}>
           {/* Save: shown to everyone — a guest tap routes through sign-in. Edit
               sits alongside it for admins. */}
           <Pressable style={styles.glassRound} onPress={onToggleSave} hitSlop={8} accessibilityRole="button" accessibilityLabel={saved ? t('place.savedRemove') : t('place.save')} aria-pressed={!!saved}>
-            <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.accent : colors.textHi} />
+            <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.mark : colors.onPhoto} />
           </Pressable>
           {canEdit && (
             <Pressable style={styles.glassChip} onPress={onEdit} hitSlop={8}>
-              <AppText variant="label" color={colors.textHi}>Edit</AppText>
+              <AppText variant="label" color={colors.onPhoto}>Edit</AppText>
             </Pressable>
           )}
           {canEdit && (
             <Pressable style={[styles.glassChip, styles.deleteChip]} onPress={onDelete} hitSlop={8}>
-              <AppText variant="label" color={colors.danger}>Delete</AppText>
+              <AppText variant="label" color={colors.onPhoto}>Delete</AppText>
             </Pressable>
           )}
-          <View style={styles.glassChip}>
-            <AppText variant="caption" color={colors.textHi}>{isEvent ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
-          </View>
         </View>
       </View>
     </View>
@@ -348,8 +345,10 @@ export default function ListingDetailScreen({ route, navigation }) {
   const isFavorite = saveList === 'favorite';
   const isWishlist = saveList === 'wishlist';
   const price = priceLine(item);
-  const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  const location = [item.city, item.address].filter(Boolean).join(' · ');
+  const status = isEvent ? eventStatus(item) : null;
+  const kindName = t(item.category ? `now.c_${item.category}` : isEvent ? 'place.kindEvent' : 'place.kindPlace');
+  // Tags that only repeat the category add nothing.
+  const kindLine = [kindName, ...(item.tags ?? []).filter((x) => ![kindName.toLowerCase(), item.category].includes(String(x).toLowerCase()))].join(' · ');
 
   const canEdit = !!profile?.is_admin;
   const onEdit = () => navigation.navigate('ReviewListing', { mode: 'edit', item });
@@ -550,7 +549,7 @@ export default function ListingDetailScreen({ route, navigation }) {
     }
   };
 
-  const perPersonPrice = !isEvent && item.pricePerPerson != null
+  const perPersonPrice = !isEvent && item.pricePerPerson != null && !(item.priceEstimated && Number(item.pricePerPerson) === 0)
     ? `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD')}`
     : null;
 
@@ -558,58 +557,39 @@ export default function ListingDetailScreen({ route, navigation }) {
   // pins them in a side panel that stays in view while you read.
   const actionsEl = (
     <>
-          {hasContact && (
-            <View style={styles.contactSection}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>{t('place.contact')}</AppText>
-              <View style={styles.contactRow}>
-                {item.contactWhatsapp && (
-                  <TouchableOpacity style={[styles.contactButton, styles.whatsappButton]} onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)}>
-                    <AppText variant="label" color="#fff">WhatsApp</AppText>
-                  </TouchableOpacity>
-                )}
-                {item.contactPhone && (
-                  <TouchableOpacity style={[styles.contactButton, styles.callButton]} onPress={() => openLink(`tel:${item.contactPhone}`)}>
-                    <AppText variant="label" color="#fff">{t('place.call')}</AppText>
-                  </TouchableOpacity>
-                )}
-                {item.contactInstagram && (
-                  <TouchableOpacity style={[styles.contactButton, styles.instagramButton]} onPress={() => openLink(`https://instagram.com/${item.contactInstagram}`)}>
-                    <AppText variant="label" color="#fff">Instagram</AppText>
-                  </TouchableOpacity>
-                )}
-              </View>
-            </View>
-          )}
-
-          {/* Add to trip is the one accent moment; the rest stay quiet. */}
-          <Button label={t('coordination.addToTrip')} icon="＋" variant="primary" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
-          <Button
-            label={t('place.shareMoment')}
-            icon="📸"
-            variant="secondary"
-            onPress={() => (session
-              ? navigation.navigate('ComposeMoment', { place: { kind: item.kind, id: item.id, name: item.title ?? item.name } })
-              : navigation.navigate('SignIn'))}
-            style={styles.blockBtn}
-          />
-
-          <View style={styles.actionRow}>
-            <Button label={isWishlist ? t('place.wishlisted') : t('place.wishlist')} icon={isWishlist ? undefined : '🔖'} variant="secondary" onPress={onToggleWishlist} style={styles.actionButton} />
-            <Button label={t('place.saveToCollection')} variant="secondary" onPress={() => (session ? setCollectOpen(true) : navigation.navigate('SignIn'))} style={styles.actionButton} />
+          <Button label={t('coordination.addToTrip')} icon="plus" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
+          <View style={styles.quiet}>
+            {[
+              { key: 'wish', icon: 'heart', on: isWishlist, label: isWishlist ? t('place.wishlisted') : t('place.wishlist'), go: onToggleWishlist },
+              { key: 'collect', icon: 'grid', label: t('place.saveToCollection'), go: () => (session ? setCollectOpen(true) : navigation.navigate('SignIn')) },
+              { key: 'moment', icon: 'camera', label: t('place.shareMoment'), go: () => (session ? navigation.navigate('ComposeMoment', { place: { kind: item.kind, id: item.id, name: item.title ?? item.name } }) : navigation.navigate('SignIn')) },
+              { key: 'share', icon: 'share', label: shareNote ?? t('place.share'), go: onShare },
+            ].map((a) => (
+              <Pressable key={a.key} onPress={a.go} accessibilityRole="button" aria-pressed={a.on} style={({ pressed, hovered }) => [styles.quietItem, (pressed || hovered) && styles.quietOn]}>
+                <Icon name={a.icon} size={22} color={colors.accent} fill={!!a.on} />
+                <AppText variant="caption" style={styles.quietLabel}>{a.label}</AppText>
+              </Pressable>
+            ))}
           </View>
           {!session && guestSaveNote ? (
             <View style={styles.guestNote} role="status" aria-live="polite">
-              <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSaveNote')}</AppText>
+              <AppText variant="meta" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSaveNote')}</AppText>
               <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
                 <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
               </TouchableOpacity>
             </View>
           ) : null}
 
-          <View style={styles.actionRow}>
-            <Button label={shareNote ?? t('place.share')} variant="secondary" onPress={onShare} style={styles.actionButton} />
-          </View>
-          {/* Directions live in "Getting there" below (walk / transit / drive). */}
+          {hasContact && (
+            <View style={styles.contactSection}>
+              <AppText variant="heading" accessibilityRole="header">{t('place.contact')}</AppText>
+              <View style={styles.contactRow}>
+                {item.contactPhone && <Button full={false} variant="secondary" icon="phone" label={t('place.call')} onPress={() => openLink(`tel:${item.contactPhone}`)} />}
+                {item.contactWhatsapp && <Button full={false} variant="secondary" icon="comment" label="WhatsApp" onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)} />}
+                {item.contactInstagram && <Button full={false} variant="secondary" icon="image" label="Instagram" onPress={() => openLink(`https://instagram.com/${item.contactInstagram}`)} />}
+              </View>
+            </View>
+          )}
 
           {/* Organizer: claim an unmanaged venue for your organizer profile. */}
           {!isEvent && myOrganizer && !item.organizerId && !claimedLocal && (
@@ -654,7 +634,15 @@ export default function ListingDetailScreen({ route, navigation }) {
 
         <View style={isDesktop ? [styles.deskRow, { paddingHorizontal: gutter - space.base }] : null}>
         <View style={[styles.body, isDesktop && styles.deskMain]}>
-          <AppText variant="display" style={styles.title}>{item.title}</AppText>
+          <View style={styles.titleRow}>
+            {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={status?.id === 'live' || status?.id === 'soon'} size="lg" /> : null}
+            <View style={styles.titleWords}>
+              {isEvent ? <EventStatus status={status} /> : null}
+              <AppText variant="display" accessibilityRole="header">{item.title}</AppText>
+              <AppText variant="body" color={colors.textLo}>{kindLine}</AppText>
+            </View>
+          </View>
+          {!isEvent ? <OpenLine hours={item.hours} market={item.market} style={styles.metaBlock} /> : null}
 
           {isEvent ? (
             <View style={styles.metaBlock}>
@@ -664,9 +652,9 @@ export default function ListingDetailScreen({ route, navigation }) {
               {item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
             </View>
           ) : (
-            location !== '' && (
+            item.city && !item.address && (
               <View style={styles.metaBlock}>
-                <AppText variant="bodyMed" color={colors.textLo}>{location}</AppText>
+                <AppText variant="body" color={colors.textLo}>{item.city}</AppText>
               </View>
             )
           )}
@@ -693,11 +681,6 @@ export default function ListingDetailScreen({ route, navigation }) {
                 {perPersonPrice} <AppText variant="caption" color={colors.textLo}>{t('place.perPerson')}</AppText>
               </AppText>
             )}
-          </View>
-
-          <View style={styles.chipRow}>
-            {item.category && <Chip label={t(`now.c_${item.category}`)} selected tint={catColor} />}
-            {(item.tags ?? []).map((tg) => <Chip key={tg} label={tg} />)}
           </View>
 
           {item.description ? <AppText variant="bodyLg" color={colors.textLo} style={styles.description}>{item.description}</AppText> : null}
@@ -762,7 +745,7 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {item.address ? (
             <View style={styles.addressBlock}>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionMini}>{t('place.address')}</AppText>
+              <AppText variant="heading" accessibilityRole="header">{t('place.address')}</AppText>
               <AppText variant="body" color={colors.textLo}>{item.address}</AppText>
             </View>
           ) : null}
@@ -850,10 +833,10 @@ const styles = StyleSheet.create({
 
   // Hero: aspectRatio (set inline per image) drives the height. The letterbox
   // shows the elevated surface behind a contained flyer — intentional on dark.
-  headerArea: { position: 'relative', width: '100%', backgroundColor: colors.bgElevated },
+  headerArea: { position: 'relative', width: '100%', backgroundColor: colors.shade },
+  headerDesk: { width: 'auto', borderRadius: radius.sm, overflow: 'hidden', marginTop: space.base },
   headerImage: { width: '100%' },
   headerPlaceholder: { justifyContent: 'center', alignItems: 'center' },
-  heroFade: { top: '70%' },
 
   dotsRow: { position: 'absolute', bottom: 16, left: 0, right: 0, flexDirection: 'row', justifyContent: 'center', gap: 6 },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.5)' },
@@ -861,14 +844,15 @@ const styles = StyleSheet.create({
 
   overlayRow: { position: 'absolute', top: space.sm, left: 0, right: 0, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: space.md },
   overlayRight: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
-  glassRound: { width: 38, height: 38, borderRadius: radius.pill, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, justifyContent: 'center', alignItems: 'center' },
+  glassRound: { width: 44, height: 44, borderRadius: radius.pill, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, justifyContent: 'center', alignItems: 'center' },
   glassChip: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 6, paddingHorizontal: 10 },
   deleteChip: { borderColor: tint(colors.danger, 0.5) },
   backGlyph: { fontSize: 26, lineHeight: 28, marginTop: -2 },
   saveIcon: { fontSize: 20, lineHeight: 22 },
 
-  body: { paddingHorizontal: space.lg, paddingTop: space.sm },
-  title: { marginBottom: space.sm },
+  body: { paddingHorizontal: space.base, paddingTop: space.lg },
+  titleRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.base, marginBottom: space.md },
+  titleWords: { flex: 1, minWidth: 0, gap: 4 },
   metaBlock: { marginBottom: space.sm },
   metaSecondary: { marginTop: 2 },
   utilityRow: { flexDirection: 'row', alignItems: 'center', gap: space.base, marginBottom: space.md, flexWrap: 'wrap' },
@@ -876,7 +860,6 @@ const styles = StyleSheet.create({
   star: { fontSize: 15 },
   priceNum: { fontSize: 16 },
 
-  chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginBottom: space.base },
   description: { marginBottom: space.lg },
 
   menuSection: { marginTop: space.md },
@@ -891,20 +874,18 @@ const styles = StyleSheet.create({
   enrichBar: { marginTop: space.base },
   enrichStatus: { marginTop: space.sm, textAlign: 'center' },
 
-  addressBlock: { marginTop: space.lg },
-  sectionMini: { marginBottom: space.xs },
+  addressBlock: { marginTop: space.xl, gap: 2 },
 
-  contactSection: { marginTop: space.lg },
+  contactSection: { marginTop: space.xl, gap: space.sm },
   contactRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.xs },
-  contactButton: { paddingVertical: 12, paddingHorizontal: space.lg, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
-  whatsappButton: { backgroundColor: '#1e7a46' },
-  callButton: { backgroundColor: colors.bgElevated2 },
-  instagramButton: { backgroundColor: '#B23A78' },
 
   primaryAction: { marginTop: space.xl },
   blockBtn: { marginTop: space.md },
-  actionRow: { flexDirection: 'row', gap: space.md, marginTop: space.md },
-  actionButton: { flex: 1 },
+  // Four quiet things you might do with a place, on one ruled line.
+  quiet: { flexDirection: 'row', marginTop: space.md, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  quietItem: { flex: 1, minWidth: 0, alignItems: 'center', gap: 6, paddingVertical: space.md, paddingHorizontal: 4 },
+  quietOn: { backgroundColor: colors.bgElevated2 },
+  quietLabel: { textAlign: 'center' },
   claimButton: { marginTop: space.lg },
   claimedNote: { marginTop: space.lg, textAlign: 'center' },
   reportLink: { alignSelf: 'center', marginTop: space.xl, paddingVertical: 6, paddingHorizontal: space.md },

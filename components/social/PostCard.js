@@ -112,7 +112,7 @@ function LikeButton({ liked, count, onPress }) {
       <Animated.View style={{ transform: [{ scale: v }] }}>
         <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
       </Animated.View>
-      {count > 0 ? <AppText variant="label" color={colors.textLo}>{count}</AppText> : null}
+      {count > 0 ? <AppText variant="meta" color={colors.textLo}>{count}</AppText> : null}
     </Pressable>
   );
 }
@@ -229,7 +229,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           and rendering one here would publish the association the consent step exists to
           gate. The parent supplies the list; a card with no tags renders nothing. */}
       {taggedPeople?.length ? (
-        <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.withRow}>
+        <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.withRow}>
           {t('feed.with', { n: taggedPeople.map((p) => p.name ?? t('feed.explorer')).join(', ') })}
         </AppText>
       ) : null}
@@ -242,7 +242,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         {post.source === 'post' ? (
           <Pressable style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('feed.comments')}>
             <Icon name="comment" size={19} color={colors.textLo} />
-            {post.commentCount > 0 ? <AppText variant="label" color={colors.textLo}>{post.commentCount}</AppText> : null}
+            {post.commentCount > 0 ? <AppText variant="meta" color={colors.textLo}>{post.commentCount}</AppText> : null}
           </Pressable>
         ) : null}
         <Pressable style={styles.action} onPress={() => onShare(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('feed.share')}>

@@ -62,7 +62,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
                   <AppText variant="title" style={styles.rowEmoji}>{c.emoji ?? '📁'}</AppText>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
-                    <AppText variant="label" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
+                    <AppText variant="meta" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
                   </View>
                   <View style={[styles.check, active && styles.checkActive]}>
                     {active && <Icon name="check" size={15} color={colors.onAccent} />}
@@ -81,7 +81,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
         ) : null}
 
         <TouchableOpacity style={styles.done} onPress={onClose} accessibilityRole="button">
-          <AppText variant="label" color={colors.textLo}>{t('sv.done')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('sv.done')}</AppText>
         </TouchableOpacity>
       </View>
 

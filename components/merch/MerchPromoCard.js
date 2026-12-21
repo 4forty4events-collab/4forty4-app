@@ -19,7 +19,7 @@ export function MerchPromoCard({ market, onPress }) {
     <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => [styles.row, { marginHorizontal: gutter }, pressed && { opacity: 0.8 }]}>
       <CoverImage uri={p.image} style={styles.img} fallbackColor={colors.forest} />
       <View style={styles.words}>
-        <AppText variant="label" color={colors.textLo}>{t('shop.official')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{t('shop.official')}</AppText>
         <AppText variant="heading" numberOfLines={2}>{p.name}</AppText>
         <AppText variant="label">{formatPrice(p.price, market)}</AppText>
       </View>

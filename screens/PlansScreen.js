@@ -23,7 +23,7 @@ function PlanRow({ plan, onPress }) {
           <AppText variant="caption" color={colors.textLo}>{planTypeLabel(plan.plan_type)}</AppText>
         </View>
       </View>
-      <AppText variant="label" color={colors.textLo} style={styles.planMeta}>
+      <AppText variant="meta" color={colors.textLo} style={styles.planMeta}>
         {plan.itemCount} item{plan.itemCount === 1 ? '' : 's'} · {plan.spent} / {plan.total_budget} {plan.currency}
       </AppText>
       <AppText variant="label" color={over ? colors.danger : colors.success}>

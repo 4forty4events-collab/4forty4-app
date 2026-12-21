@@ -42,7 +42,7 @@ export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCoun
             <View style={styles.actionIcon}><Icon name={a.icon} size={20} color={colors.accent} /></View>
             <View style={styles.actionText}>
               <AppText variant="heading">{t(a.title)}</AppText>
-              <AppText variant="label" color={colors.textLo}>{t(a.body)}</AppText>
+              <AppText variant="meta" color={colors.textLo}>{t(a.body)}</AppText>
             </View>
           </Pressable>
         ))}
@@ -50,7 +50,7 @@ export function WelcomeIntro({ marketLabel, countryLabel, onAction, onChangeCoun
 
       <View style={styles.foot}>
         <Pressable accessibilityRole="button" onPress={onChangeCountry} hitSlop={8} style={styles.footBtn}>
-          <AppText variant="label" color={colors.textLo}>{t('travel.exploring', { country: countryLabel ?? marketLabel })}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('travel.exploring', { country: countryLabel ?? marketLabel })}</AppText>
           <AppText variant="label" color={colors.accent2}>{t('travel.changeCountry')}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={onDismiss} hitSlop={8} style={styles.footBtn}>

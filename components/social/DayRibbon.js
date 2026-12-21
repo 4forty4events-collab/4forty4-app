@@ -17,7 +17,7 @@ export function DayRibbon({ day, onTry }) {
   const more = day.stops.length - shown.length;
   return (
     <View style={styles.wrap}>
-      <AppText variant="label" color={colors.textLo} numberOfLines={1}>{t('day.theDay', { title: day.title, n: day.stops.length })}</AppText>
+      <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{t('day.theDay', { title: day.title, n: day.stops.length })}</AppText>
       <View style={styles.route}>
         {shown.map((s, i) => (
           <View key={`${i}-${s.name}`} style={styles.stop}>

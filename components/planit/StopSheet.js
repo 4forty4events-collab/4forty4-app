@@ -220,7 +220,7 @@ export function StopSheet({
           </View>
         </>
       ) : alternatives.length ? (
-        <AppText variant="label" color={colors.textLo} style={styles.section}>{alternatives.length === 1 ? t('stop.backupsFor1') : t('stop.backupsForN', { n: alternatives.length })}</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.section}>{alternatives.length === 1 ? t('stop.backupsFor1') : t('stop.backupsForN', { n: alternatives.length })}</AppText>
       ) : null}
     </>
   );
@@ -245,7 +245,7 @@ export function StopSheet({
         <View style={styles.altBtns}>
           {onSecondary ? (
             <TouchableOpacity onPress={onSecondary} hitSlop={6} accessibilityRole="button" accessibilityLabel={`${secondaryLabel} ${a.title}`}>
-              <AppText variant="label" color={colors.textLo}>{secondaryLabel}</AppText>
+              <AppText variant="meta" color={colors.textLo}>{secondaryLabel}</AppText>
             </TouchableOpacity>
           ) : null}
           <TouchableOpacity style={styles.altPrimary} onPress={onPrimary} disabled={busy} accessibilityRole="button" accessibilityLabel={`${primaryLabel} ${a.title}`}>
@@ -259,7 +259,7 @@ export function StopSheet({
   const renderPlanB = () => (
     <>
       <Back onPress={() => setPage('main')} title={t('stop.planBTitle')} />
-      <AppText variant="label" color={colors.textLo} style={styles.lead}>
+      <AppText variant="meta" color={colors.textLo} style={styles.lead}>
         {t('stop.planBLead', { s: stop.title ?? t('stop.thisStop') })}
       </AppText>
       {alternatives.length === 0 ? (
@@ -310,13 +310,13 @@ export function StopSheet({
           <View style={styles.compareCol}>
             <AppText variant="caption" color={colors.textMute}>{t('stop.currentPlan')}</AppText>
             <AppText variant="bodySemi" numberOfLines={2}>{impact?.current.title ?? stop.title}</AppText>
-            <AppText variant="label" color={colors.textLo}>{impact?.current.cost.amount != null ? formatMoney(impact.current.cost.amount, currency) : t('stop.noPrice')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{impact?.current.cost.amount != null ? formatMoney(impact.current.cost.amount, currency) : t('stop.noPrice')}</AppText>
           </View>
           <Icon name="forward" size={18} color={colors.textMute} />
           <View style={styles.compareCol}>
             <AppText variant="caption" color={colors.accent}>{t('stop.newOption')}</AppText>
             <AppText variant="bodySemi" numberOfLines={2}>{target?.title}</AppText>
-            <AppText variant="label" color={colors.textLo}>{impact?.proposed.cost.amount != null ? formatMoney(impact.proposed.cost.amount, currency) : t('stop.noPrice')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{impact?.proposed.cost.amount != null ? formatMoney(impact.proposed.cost.amount, currency) : t('stop.noPrice')}</AppText>
           </View>
         </View>
         <View style={styles.kvBlock}>
@@ -344,7 +344,7 @@ export function StopSheet({
           disabled={!canEdit || busy} accessibilityRole="radio" aria-checked={stop.role === r}>
           <View style={{ flex: 1 }}>
             <AppText variant="bodySemi">{t(`stop.role_${r}`)}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t(`stop.hint_${r}`)}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t(`stop.hint_${r}`)}</AppText>
           </View>
           {stop.role === r ? <Icon name="check" size={18} color={colors.accent} /> : null}
         </Pressable>

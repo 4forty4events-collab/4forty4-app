@@ -30,7 +30,7 @@ import { Icon } from '../components/ui/Icon';
 // by category, or people. Results switch between a list and a map, and hand off to
 // Right now (a timed walk from that area or from you) and to outings (add from any card).
 // Filters, saved and recent searches all ride the same DiscoveryQuery pipeline.
-export default function SearchScreen({ navigation }) {
+export default function SearchScreen({ navigation, route }) {
   const { isDesktop } = useLayout();
   const { market } = useMarket();
   const { coords, request: requestLocation } = useLocation();
@@ -41,7 +41,10 @@ export default function SearchScreen({ navigation }) {
 
   const [raw, setRaw] = useState('');
   const [text, setText] = useState('');           // debounced/committed term
-  const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  // Discover's index opens Search on one kind of place.
+  const asked = route.params?.category;
+  const [filters, setFilters] = useState(() => (asked ? { ...DEFAULT_FILTERS, category: asked } : DEFAULT_FILTERS));
+  useEffect(() => { if (asked) setFilters((f) => ({ ...f, category: asked })); }, [asked]);
   const [intent, setIntent] = useState(null);     // INTENTS key
   const [areaKey, setAreaKey] = useState(null);
   const [view, setView] = useState('list');       // 'list' | 'map'
@@ -133,8 +136,8 @@ export default function SearchScreen({ navigation }) {
       <View style={styles.seg} accessibilityRole="tablist">
         {['list', 'map'].map((v) => (
           <Pressable key={v} onPress={() => setView(v)} accessibilityRole="tab" aria-selected={view === v} style={[styles.segItem, view === v && styles.segItemOn]}>
-            <Icon name={v === 'list' ? 'grid' : 'map'} size={14} color={view === v ? colors.textHi : colors.textLo} />
-            <AppText variant="label" color={view === v ? colors.textHi : colors.textLo}>{t(`srch.${v}`)}</AppText>
+            <Icon name={v === 'list' ? 'grid' : 'map'} size={14} color={view === v ? colors.onMark : colors.textLo} />
+            <AppText variant="label" color={view === v ? colors.onMark : colors.textLo}>{t(`srch.${v}`)}</AppText>
           </Pressable>
         ))}
       </View>
@@ -176,7 +179,7 @@ export default function SearchScreen({ navigation }) {
             placeholderTextColor={colors.textMute}
             value={raw}
             onChangeText={setRaw}
-            autoFocus
+            autoFocus={!asked}
             autoCorrect={false}
             autoCapitalize="none"
             returnKeyType="search"
@@ -206,7 +209,7 @@ export default function SearchScreen({ navigation }) {
         {active ? (
           <TouchableOpacity accessibilityRole="button" style={styles.saveBtn} onPress={onSaveSearch} hitSlop={8} accessibilityLabel={t('srch.saveA11y')}>
             <Icon name="bookmark" size={16} color={colors.textLo} />
-            <AppText variant="label" color={colors.textLo}>{t('srch.save')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('srch.save')}</AppText>
           </TouchableOpacity>
         ) : null}
       </View>
@@ -227,7 +230,7 @@ export default function SearchScreen({ navigation }) {
           )}
           {showPeople && people.length > 0 ? (
             <View style={styles.peopleWrap}>
-              <AppText variant="label" color={colors.textMute} style={styles.sectionLabel}>{t('srch.people')}</AppText>
+              <AppText variant="meta" color={colors.textMute} style={styles.sectionLabel}>{t('srch.people')}</AppText>
               {people.map((u) => (
                 <TouchableOpacity key={u.id} style={styles.personRow} onPress={() => navigation.navigate('PublicProfile', { userId: u.id })} activeOpacity={0.75} accessibilityRole="link">
                   <Avatar url={u.avatarUrl} name={u.name} size={40} />
@@ -244,7 +247,7 @@ export default function SearchScreen({ navigation }) {
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent} keyboardShouldPersistTaps="handled">
           {areas.length > 0 && (
             <>
-              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.areas')}</AppText>
+              <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.areas')}</AppText>
               <View style={styles.catWrap}>
                 {areas.map((a) => (
                   <Pressable key={a.key} onPress={() => setAreaKey(a.key)} accessibilityRole="button"
@@ -260,7 +263,7 @@ export default function SearchScreen({ navigation }) {
 
           {saved.length > 0 && (
             <>
-              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.savedSearches')}</AppText>
+              <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.savedSearches')}</AppText>
               {saved.map((s) => (
                 <View key={s.id} style={styles.savedRow}>
                   <TouchableOpacity style={styles.savedMain} onPress={() => applySaved(s)} accessibilityRole="button">
@@ -278,7 +281,7 @@ export default function SearchScreen({ navigation }) {
           {recent.length > 0 && (
             <>
               <View style={styles.recentHeader}>
-                <AppText variant="bodySemi" accessibilityRole="header">{t('srch.recent')}</AppText>
+                <AppText variant="heading" accessibilityRole="header">{t('srch.recent')}</AppText>
                 <TouchableOpacity onPress={() => clearRecentSearches().then(() => setRecent([]))} accessibilityRole="button">
                   <AppText variant="label" color={colors.accent2}>{t('srch.clearRecent')}</AppText>
                 </TouchableOpacity>
@@ -294,7 +297,7 @@ export default function SearchScreen({ navigation }) {
 
           {facets.length > 0 && (
             <>
-              <AppText variant="bodySemi" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.browseCat')}</AppText>
+              <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('srch.browseCat')}</AppText>
               {isDesktop ? (
                 <View style={styles.catGrid}>
                   {facets.map(({ category: c, count }) => (
@@ -329,35 +332,35 @@ export default function SearchScreen({ navigation }) {
 
 const styles = StyleSheet.create({
   catGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
-  catTile: { width: 210, gap: 2, paddingVertical: space.md, paddingHorizontal: space.base, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderStartWidth: 4 },
+  catTile: { width: 210, gap: 2, paddingVertical: space.md, paddingHorizontal: space.md, borderBottomWidth: 1, borderBottomColor: colors.line, borderStartWidth: 4 },
   catTileOn: { backgroundColor: colors.bgElevated2 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   peopleWrap: { paddingHorizontal: space.base, paddingTop: space.sm },
   personRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 10 },
   personName: { flex: 1 },
   searchBar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, paddingBottom: space.sm },
-  inputWrap: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14 },
+  inputWrap: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, paddingHorizontal: 14, minHeight: 50 },
   input: { flex: 1, paddingVertical: 10, fontSize: 16, fontFamily: fonts.body, color: colors.textHi },
   toolRow: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: space.base, paddingBottom: space.sm, gap: space.sm },
-  filterBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md, flexShrink: 1, minHeight: 36 },
+  filterBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingHorizontal: space.md, flexShrink: 1, minHeight: 40 },
   filterBtnOn: { borderColor: colors.accent2 },
   saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 7, paddingHorizontal: space.sm, minHeight: 36 },
   intentStrip: { flexGrow: 0, maxHeight: 52 },
   intentContent: { paddingHorizontal: space.base, gap: space.sm, paddingBottom: space.sm, alignItems: 'center' },
   suggestStrip: { flexGrow: 0, maxHeight: 44 },
   suggestContent: { paddingHorizontal: space.base, gap: space.sm, paddingBottom: space.sm },
-  suggestPill: { flexDirection: 'row', alignItems: 'center', gap: 6, maxWidth: 220, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md },
+  suggestPill: { flexDirection: 'row', alignItems: 'center', gap: 6, maxWidth: 220, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
   suggestText: { flexShrink: 1 },
   contextBar: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },
-  seg: { flexDirection: 'row', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 2 },
+  seg: { flexDirection: 'row', borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm },
   segItem: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, paddingHorizontal: space.md, borderRadius: radius.sm, minHeight: 32 },
-  segItemOn: { backgroundColor: colors.bgElevated2 },
+  segItemOn: { backgroundColor: colors.mark },
   planBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, minHeight: 32 },
-  mapBox: { flex: 1, marginHorizontal: space.base, marginBottom: space.base, borderRadius: radius.lg, overflow: 'hidden', borderWidth: 1, borderColor: colors.line, minHeight: 360 },
+  mapBox: { flex: 1, marginHorizontal: space.base, marginBottom: space.base, borderRadius: radius.sm, overflow: 'hidden', minHeight: 360 },
   body: { flex: 1 },
   bodyContent: { paddingHorizontal: space.base, paddingTop: space.xs, paddingBottom: space.xxl },
   sectionLabel: { marginTop: space.base, marginBottom: space.sm },
-  areaChip: { paddingVertical: 8, paddingHorizontal: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, gap: 1, minHeight: 44, justifyContent: 'center' },
+  areaChip: { paddingVertical: 8, paddingHorizontal: space.md, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, gap: 1, minHeight: 44, justifyContent: 'center' },
   savedRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   savedMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 40 },
   recentHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: space.base, marginBottom: space.sm },

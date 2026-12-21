@@ -17,7 +17,7 @@ export function BlueprintShelf({ navigation }) {
     <View style={styles.wrap}>
       <View style={[styles.headingBlock, { marginHorizontal: gutter }]}>
         <AppText variant="title">{t('coordination.communityBlueprints')}</AppText>
-        <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{t('coordination.communityBlueprintsHint')}</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>{t('coordination.communityBlueprintsHint')}</AppText>
       </View>
       <LtrBox><ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]}>
         {trips.map((tr) => (

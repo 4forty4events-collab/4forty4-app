@@ -1,79 +1,44 @@
 import React, { useCallback, useMemo, useState } from 'react';
-import { intlLocale } from '../lib/i18n/intl';
-import { View, ScrollView, TouchableOpacity, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, ScrollView, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { useQuery } from '@tanstack/react-query';
-import { Image as ExpoImage } from 'expo-image';
-import { LinearGradient } from 'expo-linear-gradient';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyTrips, useOutingEnrichment } from '../lib/coordination/hooks';
 import { CreateTripModal } from '../components/coordination/CreateTripModal';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX, tint } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, CONTENT_MAX } from '../lib/theme';
+import { CoverImage } from '../components/ui/CoverImage';
+import { RouteMark } from '../components/ui/RouteMark';
+import { DateSlab } from '../components/events/EventRow';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
-import { imageVariant } from '../lib/images/variants';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
-
-// Cover fallback (no stop photo yet) + the AI planner card use the brand gradient.
-const COVER_FALLBACK = [colors.forest, colors.forest];
-const AI_GRADIENT = [colors.forest, colors.forest];
-const SCRIM = [tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.92)];
-
-const BADGE_TONE = {
-  today: { backgroundColor: colors.accent, color: colors.onAccent },
-  tonight: { backgroundColor: colors.mark, color: colors.onMark },
-  soon: { backgroundColor: colors.mark, color: colors.onMark },
-  upcoming: { backgroundColor: 'rgba(255,255,255,0.16)', color: '#fff' },
-  muted: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
-  cancelled: { backgroundColor: colors.danger, color: '#fff' },
-  live: { backgroundColor: colors.live, color: colors.onLive },
-  done: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
-};
-
-const EMOJI_RULES = [
-  [/birthday|cake/i, '🎂'], [/beach|ocean|sea|coast/i, '🏖️'], [/girls?|ladies|brunch/i, '✨'],
-  [/dinner|lunch|food|eat|feast/i, '🍽️'], [/trip|mountain|hike|nature|adventure/i, '⛰️'],
-  [/party|club|night/i, '🎉'], [/coffee|cafe|café/i, '☕'], [/date|romantic|anniversary/i, '💕'],
-];
-function emojiFor(title) {
-  for (const [re, e] of EMOJI_RULES) if (re.test(title || '')) return e;
-  return '✨';
-}
 
 function toYMD(d) { return d.toLocaleDateString('en-CA'); }
 
-// "CANCELLED" always wins; then LIVE NOW for an outing actually under way; then
-// "TONIGHT" for an outing happening today whose first stop is timed at/after 17:00,
-// "TODAY" otherwise, "TOMORROW", a weekday name within the week, "UPCOMING" beyond
-// that, "MEMORIES" once it's past.
-//
-// LIVE outranks every date-derived label because it is a fact about the present, while
-// the others are inferences from a calendar date. It also outranks isPast: an outing
-// that runs past midnight is still happening, and reading "MEMORIES" while you are
-// standing in the third bar would be the screen contradicting the person holding it.
+// What an outing's date means today. A live outing outranks its calendar date: one that runs
+// past midnight is still happening. "Tonight" needs a first stop timed at or after 17:00.
 const TONIGHT_FROM = '17:00';
-function outingBadge(startDate, endDate, isPast, { status, earliestTime } = {}) {
-  if (status === 'cancelled') return { label: 'CANCELLED', tone: 'cancelled' };
-  if (status === 'live') return { label: 'LIVE NOW', tone: 'live' };
-  if (status === 'completed') return { label: 'COMPLETED', tone: 'done' };
-  if (isPast) return { label: 'MEMORIES', tone: 'muted' };
-  if (!startDate) return null;
+function outingBadge(startDate, endDate, isPast, { status, earliestTime } = {}, t) {
+  if (status === 'cancelled') return { label: t('out.bCancelled'), tone: 'cancelled' };
+  if (status === 'live') return { label: t('out.bLive'), tone: 'live' };
+  if (status === 'completed') return { label: t('out.bDone'), tone: 'quiet' };
+  if (isPast || !startDate) return null;
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  const start = new Date(`${startDate}T00:00:00`);
-  const days = Math.round((start - today) / 86400000);
-  const ongoing = days <= 0 && (!endDate || endDate >= toYMD(today));
-  if (ongoing) {
-    if (earliestTime && earliestTime >= TONIGHT_FROM) return { label: 'TONIGHT', tone: 'tonight' };
-    return { label: 'TODAY', tone: 'today' };
-  }
-  if (days === 1) return { label: 'TOMORROW', tone: 'soon' };
-  if (days >= 2 && days <= 6) return { label: start.toLocaleDateString(intlLocale(), { weekday: 'long' }).toUpperCase(), tone: 'soon' };
-  return { label: 'UPCOMING', tone: 'upcoming' };
+  const days = Math.round((new Date(`${startDate}T00:00:00`) - today) / 86400000);
+  if (days <= 0 && (!endDate || endDate >= toYMD(today))) return { label: t(earliestTime >= TONIGHT_FROM ? 'out.bTonight' : 'out.bToday'), tone: 'hot' };
+  if (days === 1) return { label: t('out.bTomorrow'), tone: 'hot' };
+  return { label: t('ev.inDays', { n: days }), tone: 'quiet' };
 }
+const TONE = {
+  cancelled: { bg: colors.danger, fg: colors.bgBase },
+  live: { bg: colors.live, fg: colors.onLive },
+  hot: { bg: colors.mark, fg: colors.onMark },
+  quiet: { bg: 'transparent', fg: colors.textLo, line: colors.lineStrong },
+};
 
 const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
 function fmtDate(ymd, language = 'en') {
@@ -92,52 +57,59 @@ function AvatarStack({ members, extra }) {
       ))}
       {extra > 0 ? (
         <View style={[styles.stackItem, styles.stackMore, { marginStart: -10 }]}>
-          <AppText variant="caption" color="#fff">+{extra}</AppText>
+          <AppText variant="caption">+{extra}</AppText>
         </View>
       ) : null}
     </View>
   );
 }
 
-function OutingCard({ card, onPress }) {
+function Badge({ badge }) {
+  if (!badge) return null;
+  const tone = TONE[badge.tone];
+  return <View style={[styles.badge, { backgroundColor: tone.bg, borderColor: tone.line ?? tone.bg }]}><AppText variant="caption" color={tone.fg}>{badge.label}</AppText></View>;
+}
+
+// The leaf that dates an outing, the same one events wear. No date, no leaf.
+function Leaf({ card, size }) {
+  if (!card.date) return <View style={[styles.noLeaf, size === 'lg' && styles.noLeafLg]}><Icon name="calendar" size={22} color={colors.textLo} /></View>;
+  return <DateSlab iso={`${card.date}T12:00:00Z`} hot={card.badge?.tone === 'hot'} size={size} />;
+}
+
+// One outing as a diary entry: its day, its name, its route, who is coming.
+function OutingRow({ card, onPress }) {
   return (
-    <TouchableOpacity style={[styles.card, card.cancelled && styles.cardCancelled]} onPress={onPress} activeOpacity={0.92}>
-      {card.cover
-        ? <ExpoImage source={{ uri: imageVariant(card.cover, 'w800') }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} accessibilityLabel="" /* decorative: the card's title says what it is (renders alt="") */ />
-        : <LinearGradient colors={COVER_FALLBACK} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
-      <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
-
-      <View style={styles.badgeRow} pointerEvents="none">
-        {card.badge ? (
-          <View style={[styles.badge, { backgroundColor: BADGE_TONE[card.badge.tone].backgroundColor }]}>
-            <AppText variant="caption" color={BADGE_TONE[card.badge.tone].color}>{card.badge.label}</AppText>
-          </View>
-        ) : <View />}
-        {card.isBlueprint ? (
-          <View style={styles.blueprint}><AppText variant="caption" color="#fff">◎ Blueprint</AppText></View>
-        ) : null}
+    <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed, hovered }) => [styles.row, (pressed || hovered) && styles.rowOn]}>
+      <Leaf card={card} />
+      <View style={styles.rowWords}>
+        <Badge badge={card.badge} />
+        <AppText variant="heading" numberOfLines={2}>{card.title}</AppText>
+        {card.meta ? <AppText variant="meta" color={colors.textLo}>{card.meta}</AppText> : null}
+        <RouteMark stops={card.places} style={styles.route} />
       </View>
-      {!card.cover ? <AppText style={styles.coverEmoji} pointerEvents="none">{card.emoji}</AppText> : null}
+      {card.cover ? <CoverImage uri={card.cover} style={styles.thumb} fallbackColor={colors.forest} /> : null}
+    </Pressable>
+  );
+}
 
-      <View style={styles.cardBody}>
-        <AppText variant="heading" color="#fff" numberOfLines={1} style={styles.cardTitle}>{card.title}  {card.emoji}</AppText>
-        <AppText variant="label" color="rgba(255,255,255,0.9)" numberOfLines={1} style={styles.meta}>{card.meta}</AppText>
-
-        {card.budget ? (
-          <View style={styles.progWrap}>
-            <View style={styles.progTrack}>
-              <View style={[styles.progFill, { width: `${card.progress}%` }, card.over && styles.progOver]} />
-            </View>
-            <AppText variant="caption" color="rgba(255,255,255,0.9)">{card.progress}%</AppText>
+// The next outing gets the room: it is what you came here for.
+function OutingLead({ card, onPress, wide }) {
+  return (
+    <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => [styles.lead, wide && styles.leadWide, pressed && { opacity: 0.9 }]}>
+      {card.cover ? <CoverImage uri={card.cover} variant="w1600" style={[styles.leadImg, wide && styles.leadImgWide]} fallbackColor={colors.forest} /> : null}
+      <View style={[styles.leadWords, wide && { flex: 1 }]}>
+        <View style={styles.leadTop}>
+          <Leaf card={card} size="lg" />
+          <View style={{ flex: 1, gap: 6 }}>
+            <Badge badge={card.badge} />
+            <AppText variant="display" numberOfLines={3}>{card.title}</AppText>
           </View>
-        ) : null}
-        {card.members?.length ? (
-          <View style={styles.bottomRow}>
-            <AvatarStack members={card.members} extra={card.memberCount - card.members.length} />
-          </View>
-        ) : null}
+        </View>
+        {card.meta ? <AppText variant="body" color={colors.textLo}>{card.meta}</AppText> : null}
+        <RouteMark stops={card.places} />
+        {card.members.length ? <AvatarStack members={card.members} extra={card.memberCount - card.members.length} /> : null}
       </View>
-    </TouchableOpacity>
+    </Pressable>
   );
 }
 
@@ -179,7 +151,7 @@ export default function TripsScreen({ navigation }) {
   const cards = useMemo(() => {
     const tripCards = trips.map((tr) => {
       const e = tripsMap[tr.id] ?? {};
-      const past = isPastTrip(tr);
+      const past = isPastTrip(tr) || tr.status === 'cancelled';
       // A trip's "spent" is the sum of its stops' per-person prices — only meaningful
       // once the owner has set a budget, so the bar stays hidden otherwise.
       const budget = Number(tr.budget) || 0;
@@ -192,102 +164,97 @@ export default function TripsScreen({ navigation }) {
           return n ? (n === 1 ? t('out.friends1') : t('out.friendsN', { n })) : null;
         })(),
         e.placeCount ? (e.placeCount === 1 ? t('out.places1') : t('out.placesN', { n: e.placeCount })) : null,
-        budget > 0 ? `${Math.round(spent)} / ${Math.round(budget)} ${tr.currency}` : null,
+        budget > 0 ? t('out.spentOf', { a: Math.round(spent), b: Math.round(budget), c: tr.currency }) : null,
+        tr.isPublic ? t('out.shared') : null,
       ].filter(Boolean);
       return {
-        key: `trip-${tr.id}`, kind: 'trip', past, sortKey: tr.startDate || tr.createdAt || '',
-        title: tr.title, emoji: emojiFor(tr.title), cover: e.cover ?? null,
-        badge: outingBadge(tr.startDate, tr.endDate, past, { status: tr.status, earliestTime: e.earliestTime }),
-        isBlueprint: !!tr.isPublic,
-        cancelled: tr.status === 'cancelled',
-        meta: bits.join('  ·  ') || t('out.tapToOpen'), members: e.members ?? [], memberCount: e.memberCount ?? 0,
-        budget, progress: budget > 0 ? Math.min(100, Math.round((spent / budget) * 100)) : 0, over: spent > budget,
+        key: `trip-${tr.id}`, past, live: tr.status === 'live', date: tr.startDate || null, sortKey: tr.startDate || tr.createdAt || '',
+        title: tr.title, cover: e.cover ?? null, places: e.placeCount ?? 0,
+        badge: outingBadge(tr.startDate, tr.endDate, past, { status: tr.status, earliestTime: e.earliestTime }, t),
+        meta: bits.join(' · '), members: e.members ?? [], memberCount: e.memberCount ?? 0,
         onPress: () => openTrip(tr),
       };
     });
-    return tripCards.sort((a, b) => {
-      if (a.past !== b.past) return a.past ? 1 : -1;
-      return String(b.sortKey).localeCompare(String(a.sortKey));
-    });
+    // Soonest first while it's ahead of you, most recent first once it's behind.
+    return tripCards.sort((a, b) => (a.past && b.past ? String(b.sortKey).localeCompare(String(a.sortKey)) : String(a.sortKey).localeCompare(String(b.sortKey))));
   }, [trips, tripsMap, userId, t, language]);
 
-  const activeCards = cards.filter((c) => !c.past);
-  const pastCards = cards.filter((c) => c.past);
+  const dated = cards.filter((c) => !c.past && c.date);
+  const lead = dated.find((c) => c.live) ?? dated[0] ?? null;
+  const groups = [
+    { key: 'later', items: dated.filter((c) => c !== lead) },
+    { key: 'noDate', items: cards.filter((c) => !c.past && !c.date) },
+    { key: 'past', items: cards.filter((c) => c.past) },
+  ].filter((g) => g.items.length);
   const isLoading = tripsLoading;
-  // Desktop: entry points side by side, outings as a grid inside a centred measure.
-  const { isDesktop, contentW, gutter } = useLayout();
-  const measure = Math.min(contentW - gutter * 2, CONTENT_MAX);
-  const cols = isDesktop ? columnsFor(measure, 340, space.base, 3) : 1;
-  const colW = cols > 1 ? Math.floor((measure - space.base * (cols - 1)) / cols) : null;
-  const cell = (key, node, dim) => (colW ? <View key={key} style={[{ width: colW }, dim && styles.pastWrap]}>{node}</View> : (dim ? <View key={key} style={styles.pastWrap}>{node}</View> : node));
+  const { isDesktop, gutter } = useLayout();
+  const frame = isDesktop ? { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' } : null;
+
+  // Two other ways to start: let Purday compose a day, or copy someone's.
+  const starts = (
+    <View style={isDesktop ? styles.startsDesk : styles.starts}>
+      {[
+        { key: 'plan', icon: 'directions', title: t('out.planOuting'), body: t('out.planOutingSub'), go: () => navigation.navigate('Architect') },
+        { key: 'blue', icon: 'compass', title: t('out.browseBlueprints'), body: t('out.browseBlueprintsSub'), go: () => navigation.navigate('Blueprints') },
+      ].map((a) => (
+        <Pressable key={a.key} onPress={a.go} accessibilityRole="button" style={({ pressed, hovered }) => [styles.start, (pressed || hovered) && styles.startOn]}>
+          <Icon name={a.icon} size={22} color={colors.accent} />
+          <View style={{ flex: 1 }}>
+            <AppText variant="heading">{a.title}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{a.body}</AppText>
+          </View>
+        </Pressable>
+      ))}
+    </View>
+  );
+
+  const list = !userId ? (
+    // Guests can compose a day and browse Blueprints; saving an outing, inviting people
+    // and splitting costs need an account.
+    <View style={styles.note}>
+      <AppText variant="title">{t('out.guestTitle')}</AppText>
+      <AppText variant="body" color={colors.textLo}>{t('out.guestBody')}</AppText>
+      <Button label={t('pp.signIn')} onPress={() => navigation.navigate('SignIn')} full={false} style={styles.noteBtn} />
+    </View>
+  ) : tripsLoading ? (
+    <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
+  ) : cards.length === 0 ? (
+    <View style={styles.note}>
+      <AppText variant="title">{t('out.emptyT')}</AppText>
+      <AppText variant="body" color={colors.textLo}>{t('out.emptyB')}</AppText>
+      <Button label={t('out.newOuting')} icon="plus" onPress={() => setCreateOpen(true)} full={false} style={styles.noteBtn} />
+    </View>
+  ) : (
+    <>
+      {lead ? (
+        <>
+          <AppText variant="title" accessibilityRole="header" style={styles.groupTitle}>{t(lead.live ? 'out.bLive' : 'out.next')}</AppText>
+          <OutingLead card={lead} onPress={lead.onPress} wide={isDesktop} />
+        </>
+      ) : null}
+      {groups.map((g) => (
+        <View key={g.key} style={styles.group}>
+          <AppText variant="title" accessibilityRole="header" style={styles.groupTitle}>{t(`out.${g.key}`)}</AppText>
+          <View style={isDesktop ? styles.grid : null}>
+            {g.items.map((c) => <View key={c.key} style={isDesktop ? styles.gridCell : null}><OutingRow card={c} onPress={c.onPress} /></View>)}
+          </View>
+        </View>
+      ))}
+    </>
+  );
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <View style={[styles.header, isDesktop && { paddingHorizontal: gutter, paddingTop: space.xl, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]}>
-        <View style={{ flex: 1 }}>
-          <AppText variant="display" style={styles.hTitle}>{t('out.title')}</AppText>
-          <AppText variant="label" color={colors.textLo}>{t('out.tagline')}</AppText>
-        </View>
-        {userId ? (
-          <TouchableOpacity style={styles.newBtn} onPress={() => setCreateOpen(true)} activeOpacity={0.85}>
-            <Icon name="plus" size={16} color={colors.onAccent} />
-            <AppText variant="label" color={colors.onAccent}>{t('out.newOuting')}</AppText>
-          </TouchableOpacity>
-        ) : null}
-      </View>
-
-        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }, isDesktop && { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' }]} showsVerticalScrollIndicator={false}>
-          <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
-          <View style={isDesktop ? styles.deskPair : null}>
-          {/* Outing planner: composes a day from real places (deterministic, no AI). */}
-          <TouchableOpacity style={[styles.aiCard, isDesktop && { flex: 1 }]} onPress={() => navigation.navigate('Architect')} activeOpacity={0.9}>
-            <LinearGradient colors={AI_GRADIENT} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-            <View style={styles.aiGlow} pointerEvents="none" />
-            <View style={styles.aiSpark}><Icon name="spark" size={22} color="#fff" fill /></View>
-            <View style={{ flex: 1 }}>
-              <AppText variant="heading" color="#fff">{t('out.planOuting')}</AppText>
-              <AppText variant="label" color="rgba(255,255,255,0.78)" style={styles.aiSub}>{t('out.planOutingSub')}</AppText>
-            </View>
-            <Icon name="forward" size={20} color="rgba(255,255,255,0.85)" />
-          </TouchableOpacity>
-
-          {/* Blueprints — browse & clone perfect days others have shared. */}
-          <TouchableOpacity style={[styles.blueprintRow, isDesktop && { flex: 1, marginTop: 0 }]} onPress={() => navigation.navigate('Blueprints')} activeOpacity={0.85}>
-            <AppText style={styles.blueprintIcon}>◎</AppText>
-            <View style={{ flex: 1 }}>
-              <AppText variant="bodySemi" color={colors.textHi}>{t('out.browseBlueprints')}</AppText>
-              <AppText variant="caption" color={colors.textLo}>{t('out.browseBlueprintsSub')}</AppText>
-            </View>
-            <Icon name="forward" size={18} color={colors.textMute} />
-          </TouchableOpacity>
+      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xxl }, frame]} showsVerticalScrollIndicator={false}>
+        <View style={styles.header}>
+          <View style={{ flex: 1 }}>
+            <AppText variant="display" accessibilityRole="header">{t('out.title')}</AppText>
           </View>
-
-          {!userId ? (
-            // Guests can plan with the AI and browse Blueprints (both above); saving an
-            // outing, inviting people and splitting costs need an account.
-            <View style={styles.guestCard}>
-              <AppText variant="heading">{t('out.guestTitle')}</AppText>
-              <AppText variant="body" color={colors.textLo}>{t('out.guestBody')}</AppText>
-              <Button label={t('pp.signIn')} onPress={() => navigation.navigate('SignIn')} full={false} />
-            </View>
-          ) : isLoading ? (
-            <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
-          ) : cards.length === 0 ? (
-            <View style={styles.center}><AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('coordination.noTrips')}</AppText></View>
-          ) : (
-            <>
-              <AppText variant="caption" color={colors.textMute} style={styles.sectionHeader}>YOUR OUTINGS</AppText>
-              <View style={colW ? styles.grid : null}>{activeCards.map((c) => cell(c.key, <OutingCard card={c} onPress={c.onPress} />, false))}</View>
-
-              {pastCards.length > 0 ? (
-                <>
-                  <AppText variant="caption" color={colors.textMute} style={styles.sectionHeader}>MEMORIES</AppText>
-                  <View style={colW ? styles.grid : null}>{pastCards.map((c) => cell(c.key, <OutingCard card={c} onPress={c.onPress} />, true))}</View>
-                </>
-              ) : null}
-            </>
-          )}
-        </ScrollView>
+          {userId ? <Button full={false} icon="plus" label={t('out.newOuting')} onPress={() => setCreateOpen(true)} /> : null}
+        </View>
+        <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
+        {cards.length ? <>{list}{starts}</> : <>{starts}{list}</>}
+      </ScrollView>
 
       <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={openTrip} />
     </SafeAreaView>
@@ -296,42 +263,40 @@ export default function TripsScreen({ navigation }) {
 
 const styles = StyleSheet.create({
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
-  center: { alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl, paddingVertical: 60 },
-  emptyText: { textAlign: 'center' },
-  header: { flexDirection: 'row', alignItems: 'flex-end', gap: space.md, paddingHorizontal: space.base, paddingTop: space.sm, paddingBottom: space.base },
-  hTitle: { marginBottom: 2 },
-  newBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 9, paddingHorizontal: 14 },
   content: { paddingHorizontal: space.base },
-  guestCard: { gap: space.sm, marginTop: space.lg, padding: space.lg, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'flex-start' },
-  deskPair: { flexDirection: 'row', gap: space.base, alignItems: 'stretch' },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.base },
+  center: { alignItems: 'center', paddingVertical: 60 },
+  header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingTop: space.lg, paddingBottom: space.lg },
 
-  aiCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, borderRadius: radius.xl, overflow: 'hidden', padding: space.base, minHeight: 96, borderWidth: 1, borderColor: 'rgba(180,120,255,0.35)' },
-  aiGlow: { position: 'absolute', end: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'transparent' },
-  aiSpark: { width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
-  aiSub: { marginTop: 3, lineHeight: 18 },
+  starts: { marginBottom: space.xl },
+  startsDesk: { flexDirection: 'row', gap: space.xl, marginBottom: space.xxl },
+  start: { flexGrow: 1, flexShrink: 1, flexBasis: 'auto', flexDirection: 'row', gap: space.md, paddingVertical: space.base, borderTopWidth: 1, borderTopColor: colors.line },
+  startOn: { borderTopColor: colors.accent },
 
-  blueprintRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.md, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
-  blueprintIcon: { fontSize: 22, color: colors.accent2, width: 26, textAlign: 'center' },
+  note: { gap: space.sm, maxWidth: 520, paddingVertical: space.lg },
+  noteBtn: { alignSelf: 'flex-start', marginTop: space.sm },
 
-  sectionHeader: { marginTop: space.xl, marginBottom: space.sm },
-  pastWrap: { opacity: 0.7 },
+  group: { marginBottom: space.xxl },
+  groupTitle: { marginBottom: space.md },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', columnGap: space.xxl },
+  gridCell: { flexGrow: 1, flexBasis: '45%', maxWidth: '49%' },
 
-  card: { height: 168, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2, marginBottom: space.md, justifyContent: 'flex-end' },
-  cardCancelled: { opacity: 0.62 },
-  badgeRow: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  badge: { borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
-  blueprint: { flexDirection: 'row', alignItems: 'center', backgroundColor: tint(colors.shade, 0.5), borderWidth: 1, borderColor: 'rgba(255,255,255,0.25)', borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
-  coverEmoji: { position: 'absolute', top: space.lg, end: space.base, fontSize: 40, opacity: 0.9 },
-  cardBody: { padding: space.base, gap: 5 },
-  cardTitle: { fontSize: 20 },
-  meta: {},
-  progWrap: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: 2 },
-  progTrack: { flex: 1, height: 7, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.22)', overflow: 'hidden' },
-  progFill: { height: '100%', borderRadius: 4, backgroundColor: colors.accent },
-  progOver: { backgroundColor: colors.danger },
-  bottomRow: { flexDirection: 'row', alignItems: 'center', marginTop: 2 },
+  row: { flexDirection: 'row', gap: space.base, paddingVertical: space.base, borderTopWidth: 1, borderTopColor: colors.line },
+  rowOn: { borderTopColor: colors.textHi },
+  rowWords: { flex: 1, minWidth: 0, gap: 3 },
+  route: { marginTop: 6 },
+  thumb: { width: 84, height: 84, borderRadius: radius.sm },
+  badge: { alignSelf: 'flex-start', borderWidth: 1, borderRadius: radius.sm, minHeight: 24, justifyContent: 'center', paddingHorizontal: space.sm },
+  noLeaf: { width: 58, height: 76, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.lineStrong, alignItems: 'center', justifyContent: 'center' },
+  noLeafLg: { width: 82, height: 104 },
+
+  lead: { marginBottom: space.xxl, gap: space.base },
+  leadWide: { flexDirection: 'row', alignItems: 'center', gap: space.xxl },
+  leadImg: { width: '100%', height: 200, borderRadius: radius.sm },
+  leadImgWide: { width: '52%', height: 320 },
+  leadWords: { gap: space.md },
+  leadTop: { flexDirection: 'row', gap: space.base },
+
   stack: { flexDirection: 'row', alignItems: 'center' },
-  stackItem: { borderWidth: 2, borderColor: tint(colors.shade, 0.9), borderRadius: 15 },
+  stackItem: { borderWidth: 2, borderColor: colors.bgBase, borderRadius: 15 },
   stackMore: { width: 30, height: 30, borderRadius: 15, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
 });

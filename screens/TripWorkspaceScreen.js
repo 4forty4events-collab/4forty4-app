@@ -739,7 +739,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       {canEdit && friendCount === 0 ? (
         <View style={styles.togetherBox}>
           <AppText variant="bodySemi">{t('ppl.togetherTitle')}</AppText>
-          <AppText variant="label" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
           <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" style={styles.togetherBtn} hitSlop={4}>
             <AppText variant="label" color={colors.accent}>{t('ppl.addTitle')}</AppText>
           </Pressable>
@@ -917,7 +917,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       ) : isPublic ? (
         <View style={styles.blueprintCard}>
           <View style={styles.blueprintIconWrap}><Icon name="spark" size={16} color={colors.accent} fill /></View>
-          <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('out.publicBlueprint')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={{ flex: 1 }}>{t('out.publicBlueprint')}</AppText>
         </View>
       ) : null}
 

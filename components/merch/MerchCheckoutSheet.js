@@ -29,12 +29,12 @@ function PaymentBlock({ p, primary }) {
       <View style={styles.lines}>
         {p.lines.map(([k, v]) => (
           <View key={k} style={styles.lineRow}>
-            <AppText variant="label" color={colors.textMute} style={styles.lineKey}>{k}</AppText>
+            <AppText variant="meta" color={colors.textMute} style={styles.lineKey}>{k}</AppText>
             <AppText variant="bodySemi" color={colors.textHi} style={styles.lineVal} selectable>{v}</AppText>
           </View>
         ))}
       </View>
-      <AppText variant="label" color={colors.textLo} style={styles.payNote}>{p.note}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.payNote}>{p.note}</AppText>
     </View>
   );
 }
@@ -130,7 +130,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                       <View style={styles.orderRow}>
                         <View style={{ flex: 1 }}>
                           <AppText variant="bodySemi" numberOfLines={2}>{order.title}</AppText>
-                          {order.subtitle ? <AppText variant="label" color={colors.textLo} style={styles.orderSub}>{order.subtitle}</AppText> : null}
+                          {order.subtitle ? <AppText variant="meta" color={colors.textLo} style={styles.orderSub}>{order.subtitle}</AppText> : null}
                         </View>
                         <View style={styles.orderPrice}><AppText style={styles.orderPriceText}>{order.priceLabel}</AppText></View>
                       </View>
@@ -202,7 +202,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                         {payLoading ? t('shop.payLoad') : payError ? t('shop.payErr') : t('shop.payOff', { method: primaryKey })}
                       </AppText>
                       {!payLoading ? (
-                        <AppText variant="label" color={colors.textLo}>
+                        <AppText variant="meta" color={colors.textLo}>
                           {t(payError ? 'shop.payErrB' : 'shop.payOffB')}
                         </AppText>
                       ) : null}
@@ -210,7 +210,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                   )}
                   {payment[otherKey] ? (
                     <>
-                      <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>{t('shop.also')}</AppText>
+                      <AppText variant="meta" color={colors.textMute} style={styles.alsoLabel}>{t('shop.also')}</AppText>
                       <PaymentBlock p={payment[otherKey]} />
                     </>
                   ) : null}
@@ -227,7 +227,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                   {saveFailed ? (
                     <View style={styles.notRecorded}>
                       <AppText variant="bodySemi" color={colors.danger}>{t('shop.fail')}</AppText>
-                      <AppText variant="label" color={colors.textLo}>{t('shop.failB')}</AppText>
+                      <AppText variant="meta" color={colors.textLo}>{t('shop.failB')}</AppText>
                     </View>
                   ) : null}
                   <Pressable
@@ -278,7 +278,7 @@ function ConfirmationView({ order, market, name, phone, address, size, isTip, on
       <View style={styles.summaryCard}>
         {rows.map(([k, v]) => (
           <View key={k} style={styles.summaryRow}>
-            <AppText variant="label" color={colors.textMute} style={styles.summaryKey}>{k}</AppText>
+            <AppText variant="meta" color={colors.textMute} style={styles.summaryKey}>{k}</AppText>
             <AppText variant="bodySemi" color={colors.textHi} style={styles.summaryVal} selectable>{v}</AppText>
           </View>
         ))}

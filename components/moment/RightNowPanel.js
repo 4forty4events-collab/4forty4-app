@@ -32,7 +32,7 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
       <View style={[styles.head, { paddingHorizontal: gutter }]}>
         <View style={{ flex: 1 }}>
           <AppText variant="title" accessibilityRole="header">{t(`now.h_${res.moment}`)}</AppText>
-          <AppText variant="label" color={colors.textLo}>{`${clockAt(now)} · ${t('now.panelSub')}`}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{`${clockAt(now)} · ${t('now.panelSub')}`}</AppText>
         </View>
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: gutter, gap: space.md }}>
@@ -49,7 +49,7 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
               <View style={styles.body}>
                 {p.forYou ? <ForYouTag /> : null}
                 <AppText variant="heading" numberOfLines={1}>{p.item.title}</AppText>
-                <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <View style={styles.window} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
                   <View style={[styles.windowFill, { width: `${frac * 100}%` }]} />
                 </View>

@@ -261,18 +261,18 @@ export default function HarvestScreen({ navigation }) {
 
         {!hasRun && (
           <>
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Market</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Market</AppText>
             <View style={styles.row}>
               {['DZ', 'ZW'].map((m) => (
                 <Chip key={m} label={m} selected={market === m} onPress={() => setMarket(m)} />
               ))}
             </View>
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Hard venue cap (safety)</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Hard venue cap (safety)</AppText>
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>Sweep STOPS at this many new venues. Start low; raise once cost is confirmed.</AppText>
             <TextInput style={styles.input} value={cap} onChangeText={setCap} keyboardType="number-pad" maxLength={5} placeholderTextColor={colors.textMute} />
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Harvest mode</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Harvest mode</AppText>
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>Grid (breadth) = broad category sweep per neighborhood sector. Single = one keyword everywhere. The old keyword tiers are retired.</AppText>
             <View style={[styles.row, { flexWrap: 'wrap' }]}>
               {[['Grid (breadth)', 'breadth'], ['Single', 'single']].map(([lbl, val]) => (
@@ -280,7 +280,7 @@ export default function HarvestScreen({ navigation }) {
               ))}
             </View>
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Areas</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Areas</AppText>
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>
               Default = all {AREA_NAMES.length} areas, swept central-first. A capped run fills up downtown and never reaches the outer suburbs, so pick specific areas to guarantee coverage of under-swept malls/suburbs (Cheraga, Bab Ezzouar, Mohammadia...).
             </AppText>
@@ -303,7 +303,7 @@ export default function HarvestScreen({ navigation }) {
 
             {harvestMode === 'breadth' && (
               <>
-                <AppText variant="label" color={colors.textLo} style={styles.label}>Sweep order</AppText>
+                <AppText variant="meta" color={colors.textLo} style={styles.label}>Sweep order</AppText>
                 <AppText variant="caption" color={colors.textMute} style={styles.hint}>
                   Even = one category across ALL areas before the next, so a capped run spreads city-wide (restaurants land in every suburb/mall first). Deep = all categories per area, central-first (a capped run stays downtown but with a category mix). Same result if you run to completion.
                 </AppText>
@@ -317,16 +317,16 @@ export default function HarvestScreen({ navigation }) {
 
             {harvestMode === 'single' && (
               <>
-                <AppText variant="label" color={colors.textLo} style={styles.label}>Keyword</AppText>
+                <AppText variant="meta" color={colors.textLo} style={styles.label}>Keyword</AppText>
                 <AppText variant="caption" color={colors.textMute} style={styles.hint}>Searched in every sector (e.g. "restaurants").</AppText>
                 <TextInput style={styles.input} value={keyword} onChangeText={setKeyword} autoCapitalize="none" placeholderTextColor={colors.textMute} />
               </>
             )}
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Zoom (sector radius)</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Zoom (sector radius)</AppText>
             <TextInput style={styles.input} value={zoom} onChangeText={setZoom} keyboardType="number-pad" maxLength={2} placeholderTextColor={colors.textMute} />
 
-            <AppText variant="label" color={colors.textLo} style={styles.label}>Enrich (menu + photos)</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.label}>Enrich (menu + photos)</AppText>
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>After discovery, scrape menus + galleries for restaurants/cafes/hotels/bars. Doubles cost (~2 scrapes/venue).</AppText>
             <View style={styles.row}>
               {[['Discovery only', false], ['Discover + enrich', true]].map(([lbl, val]) => (
@@ -342,19 +342,19 @@ export default function HarvestScreen({ navigation }) {
           <View style={styles.runBox}>
             <AppText variant="bodySemi" style={styles.runStatus}>{run.status.toUpperCase()}{ticking ? ' - sweeping...' : ''}</AppText>
 
-            <AppText variant="label" color={colors.textLo} style={styles.barLabel}>Sectors: {run.sectors_done}/{run.sectors_total} ({pct}%)</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.barLabel}>Sectors: {run.sectors_done}/{run.sectors_total} ({pct}%)</AppText>
             <View style={styles.barTrack}><View style={[styles.barFill, { width: `${pct}%` }]} /></View>
 
-            <AppText variant="label" color={colors.textLo} style={styles.barLabel}>Venues found: {run.venues_ingested}/{run.max_venues} ({capPct}%)</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.barLabel}>Venues found: {run.venues_ingested}/{run.max_venues} ({capPct}%)</AppText>
             <View style={styles.barTrack}><View style={[styles.barFill, styles.barFillCap, { width: `${capPct}%` }]} /></View>
 
             {run.enrich && (
-              <AppText variant="label" color={colors.textLo} style={styles.barLabel}>
+              <AppText variant="meta" color={colors.textLo} style={styles.barLabel}>
                 Enriched: {run.venues_enriched ?? 0}{run.enrich_failed ? `  (${run.enrich_failed} failed)` : ''}{phase === 'enriching' ? '  - scraping menu...' : ''}
               </AppText>
             )}
 
-            {message && <AppText variant="label" color={colors.textLo} style={styles.message}>{message}</AppText>}
+            {message && <AppText variant="meta" color={colors.textLo} style={styles.message}>{message}</AppText>}
 
             <View style={styles.btnRow}>
               {ticking && (

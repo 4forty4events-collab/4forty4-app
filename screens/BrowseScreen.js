@@ -399,7 +399,7 @@ export default function BrowseScreen({ navigation, route }) {
           ) : null}
           <View>
             <AppText variant="display" style={styles.title}>{t('feed.title')}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('feed.sub')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('feed.sub')}</AppText>
           </View>
         </View>
         <View style={styles.headerIcons}>

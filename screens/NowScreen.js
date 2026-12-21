@@ -127,11 +127,11 @@ export default function NowScreen({ navigation, route }) {
 
   const controls = (
     <View style={styles.controls}>
-      <AppText variant="label" color={colors.textLo} style={styles.ctlLabel}>{t('now.howLong')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.ctlLabel}>{t('now.howLong')}</AppText>
       <View style={styles.chips}>
         {BUDGETS.map((b) => <Chip key={b} label={t('now.hours', { n: b / 60 })} selected={budget === b} onPress={() => setBudget(b)} />)}
       </View>
-      <AppText variant="label" color={colors.textLo} style={styles.ctlLabel}>{t('now.mood')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.ctlLabel}>{t('now.mood')}</AppText>
       <View style={styles.chips}>
         <Chip label={t('now.any')} selected={!mood} onPress={() => setMood(null)} />
         {MOODS.map((m) => <Chip key={m.key} label={t(`now.m_${m.key}`)} selected={mood === m.key} onPress={() => setMood(m.key)} />)}
@@ -151,7 +151,7 @@ export default function NowScreen({ navigation, route }) {
 
   let routeBody;
   if (pool.isLoading) {
-    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} accessibilityLabel={t('now.loading')} /><AppText variant="label" color={colors.textLo}>{t('now.loading')}</AppText></View>;
+    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} accessibilityLabel={t('now.loading')} /><AppText variant="meta" color={colors.textLo}>{t('now.loading')}</AppText></View>;
   } else if (pool.isError) {
     routeBody = <View style={styles.state}><AppText variant="body" color={colors.textLo}>{t('now.error')}</AppText><Button label={t('now.retry')} variant="secondary" full={false} onPress={() => pool.refetch()} /></View>;
   } else if (!newStops.length) {
@@ -159,7 +159,7 @@ export default function NowScreen({ navigation, route }) {
   } else {
     routeBody = (
       <>
-        {anchorRow && !anchor ? <AppText variant="label" color={colors.textLo} style={styles.note}>{t('now.closedHere', { place: anchorRow.title })}</AppText> : null}
+        {anchorRow && !anchor ? <AppText variant="meta" color={colors.textLo} style={styles.note}>{t('now.closedHere', { place: anchorRow.title })}</AppText> : null}
         <RouteTimeline stops={stops} now={now} startLabel={startLabel} onPressItem={open} />
         <View style={[styles.actions, isDesktop && styles.actionsRow]}>
           {mapsUrl ? <Button label={t('now.walkInMaps')} onPress={() => Linking.openURL(mapsUrl)} full={!isDesktop} /> : null}
@@ -186,7 +186,7 @@ export default function NowScreen({ navigation, route }) {
   const openNowEl = picks.length ? (
     <View style={styles.section}>
       <AppText variant="title" accessibilityRole="header">{coords ? t('now.openNowNear') : t('now.openNowIn', { city })}</AppText>
-      <AppText variant="label" color={colors.textLo} style={styles.sub}>{t(`now.h_${mo.key}`)}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.sub}>{t(`now.h_${mo.key}`)}</AppText>
       <View style={styles.grid}>
         {picks.map((p) => (
           <Pressable key={p.item.id} onPress={() => open(p.item)} accessibilityRole="button"
@@ -197,7 +197,7 @@ export default function NowScreen({ navigation, route }) {
               <View style={styles.tileText}>
                 {p.forYou ? <ForYouTag /> : null}
                 <AppText variant="bodySemi" numberOfLines={1}>{p.item.title}</AppText>
-                <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <AppText variant="label" color={colors.success} numberOfLines={1}>{p.closesAt ? t('now.openUntil', { time: p.closesAt }) : t('now.openAllDay')}</AppText>
               </View>
             </View>

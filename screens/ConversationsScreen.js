@@ -97,13 +97,13 @@ export default function ConversationsScreen({ navigation }) {
                 <AppText variant="caption" color={colors.onAccent}>{requestCount}</AppText>
               </View>
               <AppText variant="bodySemi" style={{ flex: 1 }}>{t('dm.requests')}</AppText>
-              <AppText variant="label" color={colors.textLo}>{t('dm.review')}</AppText>
+              <AppText variant="meta" color={colors.textLo}>{t('dm.review')}</AppText>
             </TouchableOpacity>
           ) : null}
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyText}>{t('dm.replyStart')}</AppText>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>{t('dm.replyStart')}</AppText>
             </View>
           )}
         />
@@ -124,7 +124,7 @@ export default function ConversationsScreen({ navigation }) {
           <View style={styles.center}>
             <Icon name="comment" size={36} color={colors.textMute} />
             <AppText variant="heading" style={styles.emptyText}>{t('dm.yours')}</AppText>
-            <AppText variant="label" color={colors.textLo} style={styles.emptyText}>{t('dm.pick')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.emptyText}>{t('dm.pick')}</AppText>
           </View>
         )}
       </View>

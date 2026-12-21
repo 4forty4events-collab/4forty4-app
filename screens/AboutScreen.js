@@ -63,7 +63,7 @@ export default function AboutScreen({ navigation }) {
           {build ? <Row label={t('about.build')} value={String(build)} /> : null}
           <Row label={t('about.server')} value={t(`about.${status}`)} />
 
-          <AppText variant="label" color={colors.textMute} style={styles.copy}>{`© ${new Date().getFullYear()} 4Forty4 Events`}</AppText>
+          <AppText variant="meta" color={colors.textMute} style={styles.copy}>{`© ${new Date().getFullYear()} 4Forty4 Events`}</AppText>
         </View>
       </ScrollView>
     </SafeAreaView>

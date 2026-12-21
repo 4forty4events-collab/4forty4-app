@@ -61,7 +61,7 @@ export default function TagRequestsScreen({ navigation }) {
         {item.placeLabel ? (
           <View style={styles.placeRow}>
             <Icon name="pin" size={13} color={colors.accent2} />
-            <AppText variant="label" color={colors.textLo} numberOfLines={1}>{item.placeLabel}</AppText>
+            <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{item.placeLabel}</AppText>
           </View>
         ) : null}
 
@@ -122,7 +122,7 @@ export default function TagRequestsScreen({ navigation }) {
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo}>{t('dm.tagNone')}</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyHint}>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyHint}>
                 {t('dm.tagHint')}
               </AppText>
             </View>

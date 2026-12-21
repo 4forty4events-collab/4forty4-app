@@ -23,7 +23,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
       <View style={[styles.header, { paddingHorizontal: gutter }]}>
         <View style={styles.headingBlock}>
           <AppText variant="title" accessibilityRole="header">{title}</AppText>
-          {subtitle ? <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{subtitle}</AppText> : null}
+          {subtitle ? <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>{subtitle}</AppText> : null}
         </View>
         {onSeeAll && data.length ? (
           <TouchableOpacity onPress={onSeeAll} hitSlop={8}>

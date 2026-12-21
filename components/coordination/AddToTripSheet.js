@@ -95,7 +95,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
               <View style={styles.tripRow}>
                 <View style={{ flex: 1, minWidth: 0 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{tr.title}</AppText>
-                  {tr.startDate ? <AppText variant="label" color={colors.textLo} style={styles.tripDates}>{dayText(tr.startDate)}{tr.endDate && tr.endDate !== tr.startDate ? ` → ${dayText(tr.endDate)}` : ''}</AppText> : null}
+                  {tr.startDate ? <AppText variant="meta" color={colors.textLo} style={styles.tripDates}>{dayText(tr.startDate)}{tr.endDate && tr.endDate !== tr.startDate ? ` → ${dayText(tr.endDate)}` : ''}</AppText> : null}
                 </View>
                 <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('travel.suggestVoteIn', { trip: tr.title })} style={styles.rowBtn} onPress={() => suggest(tr)} disabled={!!busyId}>
                   {busyId === `s-${tr.id}` ? <ActivityIndicator accessibilityLabel={t('out.loading')} color={colors.accent} /> : <AppText variant="label" color={colors.accent2}>{t('travel.suggestVote')}</AppText>}
@@ -113,7 +113,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
         {error ? <AppText variant="label" color={colors.danger} style={styles.error}>{error}</AppText> : null}
 
         <TouchableOpacity style={styles.cancelBtn} onPress={close}>
-          <AppText variant="label" color={colors.textLo}>{t('common.cancel')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('common.cancel')}</AppText>
         </TouchableOpacity>
       </View>
     </Modal>

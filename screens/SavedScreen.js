@@ -66,7 +66,7 @@ function CollectionCard({ collection, onPress }) {
       <AppText variant="display" style={styles.colEmoji}>{collection.emoji ?? '📁'}</AppText>
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi" numberOfLines={1}>{collection.is_pinned ? '★ ' : ''}{collection.name}</AppText>
-        <AppText variant="label" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
       </View>
       <Icon name="forward" size={18} color={colors.textMute} />
     </TouchableOpacity>
@@ -130,7 +130,7 @@ export default function SavedScreen({ navigation }) {
   // One line under the header: device saves for guests, or the result of the merge.
   const savedBanner = !session ? (
     <View style={styles.banner}>
-      <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
       <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
         <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
       </TouchableOpacity>

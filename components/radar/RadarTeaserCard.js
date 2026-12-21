@@ -20,7 +20,7 @@ export function RadarTeaserCard({ onPress, style }) {
 
         <View style={styles.body}>
           <AppText variant="title" color={colors.onPhoto}>{tr('ui.radarTitle')}</AppText>
-          <AppText variant="label" color={colors.onPhotoLo}>
+          <AppText variant="meta" color={colors.onPhotoLo}>
             {tr('ui.radarBody')}
           </AppText>
         </View>

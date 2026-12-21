@@ -39,10 +39,10 @@ export function CreateTripModal({ visible, onClose, userId, market, onCreated })
           <View style={styles.handle} />
           <AppText variant="title" style={styles.title}>{t('coordination.createTrip')}</AppText>
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.tripTitle')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.tripTitle')}</AppText>
           <TextInput style={styles.input} value={title} onChangeText={setTitle} placeholderTextColor={colors.textMute} />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.dates')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.dates')}</AppText>
           <TouchableOpacity style={styles.dateField} onPress={() => setPickerOpen(true)} activeOpacity={0.7}>
             <AppText variant="bodyMed" color={dateSummary ? colors.textHi : colors.textMute}>
               {dateSummary ?? t('coordination.selectDates')}

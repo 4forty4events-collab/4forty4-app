@@ -112,7 +112,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
 
             <View style={styles.ctaRow}>
               {soldOut ? (
-                <AppText variant="label" color={colors.onPhotoLo}>{t('shop.sold')}</AppText>
+                <AppText variant="meta" color={colors.onPhotoLo}>{t('shop.sold')}</AppText>
               ) : (
                 <>
                   <AppText variant="label" color={colors.onPhoto}>{t('shop.view')}</AppText>

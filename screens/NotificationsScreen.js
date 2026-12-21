@@ -77,7 +77,7 @@ export default function NotificationsScreen({ navigation }) {
         <View style={styles.body}>
           <AppText variant="caption" color={colors.textMute}>{relativeTime(n.createdAt, t)}</AppText>
           <AppText variant="bodySemi" numberOfLines={2} style={styles.title}>{title}</AppText>
-          {body ? <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.text}>{body}</AppText> : null}
+          {body ? <AppText variant="meta" color={colors.textLo} numberOfLines={2} style={styles.text}>{body}</AppText> : null}
         </View>
         {!n.isRead ? <View style={styles.dot} /> : null}
       </TouchableOpacity>

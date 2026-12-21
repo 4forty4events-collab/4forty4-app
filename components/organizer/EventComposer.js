@@ -73,19 +73,19 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
         </View>
 
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('organizer.eventTitle')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.eventTitle')}</AppText>
           <TextInput style={styles.input} value={title} onChangeText={setTitle} placeholderTextColor={colors.textMute} />
 
           {!existing ? (
             <>
-              <AppText variant="label" color={colors.textLo} style={styles.label}>{t('organizer.eventDate')}</AppText>
+              <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.eventDate')}</AppText>
               <TextInput style={styles.input} value={when} onChangeText={setWhen} placeholder="2026-08-01 20:00" placeholderTextColor={colors.textMute} />
             </>
           ) : null}
 
           {venues.length > 0 ? (
             <>
-              <AppText variant="label" color={colors.textLo} style={styles.label}>{t('organizer.myVenues')}</AppText>
+              <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.myVenues')}</AppText>
               <View style={styles.wrapRow}>
                 {venues.map((v) => (
                   <Chip key={v.id} label={v.title} selected={venueId === v.id} onPress={() => setVenueId(v.id)} style={styles.venueChip} />
@@ -94,17 +94,17 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
             </>
           ) : null}
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('profile.favoriteCategories')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('profile.favoriteCategories')}</AppText>
           <View style={styles.wrapRow}>
             {CATEGORIES.map((c) => (
               <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
             ))}
           </View>
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{market === 'ZW' ? 'Price (USD)' : 'Price (DZD)'}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{market === 'ZW' ? 'Price (USD)' : 'Price (DZD)'}</AppText>
           <TextInput style={styles.input} value={price} onChangeText={setPrice} keyboardType="numeric" placeholderTextColor={colors.textMute} />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('organizer.description')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.description')}</AppText>
           <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={500} placeholderTextColor={colors.textMute} />
 
           <TouchableOpacity style={styles.coverBtn} onPress={addCover} disabled={uploading}>

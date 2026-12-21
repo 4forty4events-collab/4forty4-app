@@ -39,7 +39,7 @@ export default function SafetyScreen({ navigation }) {
               <AppText style={styles.icon}>{CAT_ICON[c.category] ?? '📞'}</AppText>
               <View style={styles.body}>
                 <AppText variant="heading" numberOfLines={1}>{c.name}</AppText>
-                <AppText variant="label" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>
+                <AppText variant="meta" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>
               </View>
               <View style={styles.callPill}>
                 <AppText color="#fff" style={styles.callPhone}>{c.phone}</AppText>

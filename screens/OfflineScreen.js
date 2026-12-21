@@ -103,7 +103,7 @@ export default function OfflineScreen({ navigation }) {
         {pack ? (
           <>
             <AppText variant="bodySemi" color={stale ? colors.star : colors.textHi}>{t('off.savedAgo', { ago: agoText(pack.savedAt, t) })}</AppText>
-            <AppText variant="label" color={colors.textLo}>{stale ? t('off.stale') : t('off.fresh')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{stale ? t('off.stale') : t('off.fresh')}</AppText>
           </>
         ) : <AppText variant="bodySemi" color={colors.textHi}>{t('off.none')}</AppText>}
       </View>
@@ -131,13 +131,13 @@ export default function OfflineScreen({ navigation }) {
         onPress={run} loading={!!busy} disabled={!!busy} style={styles.cta}
       />
       {/* The button turns into a spinner while it works, so the real step is written out. */}
-      {busy ? <AppText variant="label" color={colors.textLo} role="status" style={styles.msg}>{t(`off.step_${busy.step}`, { done: busy.done, total: busy.total })}</AppText> : null}
+      {busy ? <AppText variant="meta" color={colors.textLo} role="status" style={styles.msg}>{t(`off.step_${busy.step}`, { done: busy.done, total: busy.total })}</AppText> : null}
       {pack && !busy ? (
         <Pressable onPress={remove} accessibilityRole="button" style={styles.remove} hitSlop={6}>
           <AppText variant="label" color={colors.danger}>{t('off.remove')}</AppText>
         </Pressable>
       ) : null}
-      {msg ? <AppText variant="label" color={colors.textLo} role="alert" style={styles.msg}>{msg}</AppText> : null}
+      {msg ? <AppText variant="meta" color={colors.textLo} role="alert" style={styles.msg}>{msg}</AppText> : null}
       {est?.usage ? <AppText variant="caption" color={colors.textMute} style={styles.msg}>{t('off.storage', { mb: (est.usage / 1048576).toFixed(1) })}</AppText> : null}
     </View>
   );
@@ -153,8 +153,8 @@ export default function OfflineScreen({ navigation }) {
           <CoverImage uri={p.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[p.category] ?? CATEGORY_COLORS.other} />
           <View style={{ flex: 1, minWidth: 0 }}>
             <AppText variant="bodySemi" numberOfLines={1}>{p.title}</AppText>
-            <AppText variant="label" color={colors.textLo} numberOfLines={2}>{[catText(p.category, t), p.address].filter(Boolean).join(' · ')}</AppText>
-            {hours ? <AppText variant="label" color={colors.textMute} numberOfLines={1}>{t('off.hoursToday', { hours })}</AppText> : null}
+            <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{[catText(p.category, t), p.address].filter(Boolean).join(' · ')}</AppText>
+            {hours ? <AppText variant="meta" color={colors.textMute} numberOfLines={1}>{t('off.hoursToday', { hours })}</AppText> : null}
           </View>
         </Pressable>
         <View style={styles.acts}>
@@ -172,7 +172,7 @@ export default function OfflineScreen({ navigation }) {
       <View key={tr.id} style={styles.outing}>
         <Pressable onPress={() => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title })} accessibilityRole="button">
           <AppText variant="heading">{tr.title}</AppText>
-          <AppText variant="label" color={colors.textLo}>{[dateText(tr.startDate) ?? t('off.undated'), t('off.stops', { n: items.length })].join(' · ')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{[dateText(tr.startDate) ?? t('off.undated'), t('off.stops', { n: items.length })].join(' · ')}</AppText>
         </Pressable>
         <View style={styles.stops}>
           {items.map((s) => {
@@ -182,7 +182,7 @@ export default function OfflineScreen({ navigation }) {
                 <AppText variant="label" color={s.startTime ? colors.accent2 : colors.textMute} style={styles.stopTime}>{s.startTime ? s.startTime.slice(0, 5) : t('off.untimed')}</AppText>
                 <View style={{ flex: 1, minWidth: 0 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{s.title}</AppText>
-                  {s.address ? <AppText variant="label" color={colors.textLo} numberOfLines={2}>{s.address}</AppText> : null}
+                  {s.address ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{s.address}</AppText> : null}
                 </View>
                 {dir ? <Pressable onPress={() => Linking.openURL(dir)} accessibilityRole="link" accessibilityLabel={t('off.directionsA11y', { name: s.title })} hitSlop={6} style={styles.iconAct}><Icon name="directions" size={18} color={colors.accent} /></Pressable> : null}
               </View>
@@ -197,9 +197,9 @@ export default function OfflineScreen({ navigation }) {
   const contents = hasContent ? (
     <View style={styles.contents}>
       <AppText variant="title" accessibilityRole="header" style={styles.h2}>{t('off.onDevice')}</AppText>
-      {outings.length ? <><AppText variant="label" color={colors.textMute} style={styles.group}>{t('off.line_outings')}</AppText>{outings.map(outingBlock)}</> : null}
-      {places.favorite.length ? <><AppText variant="label" color={colors.textMute} style={styles.group}>{t('off.favorites')}</AppText>{places.favorite.map(placeRow)}</> : null}
-      {places.wishlist.length ? <><AppText variant="label" color={colors.textMute} style={styles.group}>{t('off.wishlist')}</AppText>{places.wishlist.map(placeRow)}</> : null}
+      {outings.length ? <><AppText variant="meta" color={colors.textMute} style={styles.group}>{t('off.line_outings')}</AppText>{outings.map(outingBlock)}</> : null}
+      {places.favorite.length ? <><AppText variant="meta" color={colors.textMute} style={styles.group}>{t('off.favorites')}</AppText>{places.favorite.map(placeRow)}</> : null}
+      {places.wishlist.length ? <><AppText variant="meta" color={colors.textMute} style={styles.group}>{t('off.wishlist')}</AppText>{places.wishlist.map(placeRow)}</> : null}
     </View>
   ) : null;
 

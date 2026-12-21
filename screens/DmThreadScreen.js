@@ -164,7 +164,7 @@ export default function DmThreadScreen({ navigation, route }) {
         ) : messages.length === 0 ? (
           <View style={styles.center}>
             <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
-            <AppText variant="label" color={colors.textMute} style={styles.emptyText}>
+            <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>
               {origin?.placeName ? t('dm.askPlace') : t('dm.sayHello')}
             </AppText>
           </View>
@@ -207,7 +207,7 @@ export default function DmThreadScreen({ navigation, route }) {
 
         {mode === 'refused' ? (
           <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-            <AppText variant="label" color={colors.textLo} style={styles.refusedText}>
+            <AppText variant="meta" color={colors.textLo} style={styles.refusedText}>
               {perm?.reason === 'not_accepting'
                 ? t('dm.notAccepting')
                 : perm?.reason === 'no_shared_context'

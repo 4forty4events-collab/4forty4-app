@@ -73,7 +73,7 @@ function EventCard({ item, imageHeight, onPress }) {
       </View>
       <View style={styles.cardBody}>
         <AppText variant="heading" numberOfLines={1}>{item.title}</AppText>
-        {item.venueName && <AppText variant="label" color={colors.textLo} style={styles.subtitle}>at {item.venueName}</AppText>}
+        {item.venueName && <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>at {item.venueName}</AppText>}
         <View style={styles.chipRow}>
           {item.category && <CategoryChipSmall category={item.category} />}
           {item.tags.map((tg) => <TagChip key={tg} label={tg} />)}
@@ -96,7 +96,7 @@ function VenueCard({ item, imageHeight, onPress }) {
       </View>
       <View style={styles.cardBody}>
         <AppText variant="heading" numberOfLines={1}>{item.title}</AppText>
-        {location && <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{location}</AppText>}
+        {location && <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>{location}</AppText>}
         <View style={styles.chipRow}>
           {item.category && <CategoryChipSmall category={item.category} />}
           {item.tags.map((tg) => <TagChip key={tg} label={tg} />)}

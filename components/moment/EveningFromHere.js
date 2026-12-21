@@ -36,7 +36,7 @@ export function EveningFromHere({ item, onPressItem, onPlanMore }) {
   return (
     <View style={styles.wrap}>
       <AppText variant="heading" accessibilityRole="header">{title}</AppText>
-      <AppText variant="label" color={colors.textLo}>{t('now.eveningSub')}</AppText>
+      <AppText variant="meta" color={colors.textLo}>{t('now.eveningSub')}</AppText>
       <RouteTimeline stops={next} now={now} startLabel={startLabel} onPressItem={onPressItem} compact />
       <Pressable onPress={onPlanMore} accessibilityRole="button" style={({ pressed }) => [styles.more, pressed && { opacity: 0.8 }]}>
         <AppText variant="label" color={colors.accent2}>{t('now.planMore')} →</AppText>

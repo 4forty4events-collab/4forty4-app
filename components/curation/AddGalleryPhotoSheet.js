@@ -92,7 +92,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                   <View style={styles.optIcon}><AppText style={styles.optEmoji}>📁</AppText></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Choose from Gallery / Device</AppText>
-                    <AppText variant="label" color={colors.textLo}>Pick a photo already on your phone.</AppText>
+                    <AppText variant="meta" color={colors.textLo}>Pick a photo already on your phone.</AppText>
                   </View>
                   <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
@@ -101,7 +101,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
                   <View style={styles.optIcon}><AppText style={styles.optEmoji}>🔗</AppText></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Paste Web Image Link</AppText>
-                    <AppText variant="label" color={colors.textLo}>We fetch it and save it to your storage.</AppText>
+                    <AppText variant="meta" color={colors.textLo}>We fetch it and save it to your storage.</AppText>
                   </View>
                   <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
@@ -140,7 +140,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             ) : null}
 
             {busy && mode === 'choose' ? (
-              <View style={styles.busyRow}><Spinner color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
+              <View style={styles.busyRow}><Spinner color={colors.accent} /><AppText variant="meta" color={colors.textLo}>Uploading…</AppText></View>
             ) : null}
 
             <View style={{ height: space.sm }} />

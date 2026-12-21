@@ -2,10 +2,11 @@ import React from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { AppText, colors, radius, space, tint } from '../../lib/theme';
 import { Spinner } from './Spinner';
+import { Icon } from './Icon';
 
 // The app's button. `variant`: primary (one per screen), secondary
 // (outlined, quiet), ghost (text-only), danger. Press state dims/deepens; disabled
-// mutes. Full-width by default; pass style to constrain.
+// mutes. `icon` is a name from Icon.js. Full-width by default; pass style to constrain.
 export function Button({
   label, onPress, variant = 'primary', disabled, loading, icon, style, textColor, full = true,
 }) {
@@ -29,7 +30,7 @@ export function Button({
         <Spinner color={v.fg} />
       ) : (
         <View style={styles.row}>
-          {icon ? <AppText variant="bodySemi" color={textColor ?? v.fg} style={styles.icon}>{icon}</AppText> : null}
+          {icon ? <Icon name={icon} size={18} color={textColor ?? v.fg} /> : null}
           <AppText variant="label" color={textColor ?? v.fg} style={styles.label}>{label}</AppText>
         </View>
       )}
@@ -50,6 +51,5 @@ const styles = StyleSheet.create({
   full: { alignSelf: 'stretch' },
   disabled: { opacity: 0.45 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
-  icon: { fontSize: 15 },
   label: { fontSize: 15 },
 });

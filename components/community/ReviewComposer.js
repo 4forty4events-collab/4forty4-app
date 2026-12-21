@@ -61,7 +61,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
         </View>
 
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('community.ratingLabel')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('community.ratingLabel')}</AppText>
           <StarRating value={rating} onChange={setRating} size={34} />
 
           <TextInput

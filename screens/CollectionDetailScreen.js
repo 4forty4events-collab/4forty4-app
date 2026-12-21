@@ -132,7 +132,7 @@ export default function CollectionDetailScreen({ route, navigation }) {
       <View style={styles.titleBlock}>
         <AppText variant="display">{meta?.emoji ? `${meta.emoji} ` : ''}{meta?.name ?? t('sv.collection')}</AppText>
         <View style={styles.metaLine}>
-          <AppText variant="label" color={colors.textLo}>{items.length === 1 ? t('sv.place1') : t('sv.placeN', { n: items.length })}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{items.length === 1 ? t('sv.place1') : t('sv.placeN', { n: items.length })}</AppText>
           {meta?.is_public && (
             <TouchableOpacity onPress={onMakePrivate} hitSlop={6} accessibilityRole="button">
               <AppText variant="label" color={colors.accent2}>· 🌐 {t('sv.shared')} · {t('sv.makePrivate')}</AppText>
