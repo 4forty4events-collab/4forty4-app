@@ -3,6 +3,7 @@ import { Modal, View, Pressable, ScrollView, TextInput, Image, StyleSheet } from
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { AppText, TEXT_END, colors, space, radius, fonts } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
 import { MARKETS, configuredPayment } from './catalog';
@@ -16,12 +17,13 @@ function mergePayment(dbPay) {
 // One payment destination, rendered as a card. The account values are `selectable`
 // so a long-press natively copies them — no clipboard dependency, no fake gateway.
 function PaymentBlock({ p, primary }) {
+  const { t } = useLocale();
   if (!p) return null;
   return (
     <View style={[styles.payCard, primary && styles.payCardPrimary]}>
       <View style={styles.payHead}>
         <AppText variant="bodySemi" color={primary ? colors.textHi : colors.textLo}>{p.label}</AppText>
-        {primary ? <View style={styles.recommend}><AppText style={styles.recommendText}>YOUR REGION</AppText></View> : null}
+        {primary ? <View style={styles.recommend}><AppText style={styles.recommendText}>{t('shop.region')}</AppText></View> : null}
       </View>
       <AppText variant="caption" color={colors.textMute} style={styles.payTag}>{p.tag}</AppText>
       <View style={styles.lines}>
@@ -46,6 +48,7 @@ function PaymentBlock({ p, primary }) {
 // how orders are reconciled manually today.
 export function MerchCheckoutSheet({ visible, order, market, onClose }) {
   const m = MARKETS[market] ?? MARKETS.DZ;
+  const { t } = useLocale();
   const primaryKey = m.method; // 'CCP' | 'EcoCash'
   const otherKey = primaryKey === 'CCP' ? 'EcoCash' : 'CCP';
   const isTip = order?.kind === 'tip';
@@ -74,9 +77,8 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
   // with sizes also needs a size chosen.
   const ready = canPay && name.trim() && phone.trim() && (isTip || address.trim()) && (!hasSizes || !!size);
 
-  // Persist the order, then flip to the confirmation. A failed save doesn't block the
-  // buyer — the summary they send with their receipt still works — but the confirmation
-  // says plainly that the order was NOT recorded online, instead of implying it was.
+  // Persist the order, then flip to the confirmation. A failed save says so and asks the
+  // buyer not to pay: there is no public inbox where they could send a receipt.
   const confirm = async () => {
     if (!ready || placing) return;
     setPlacing(true);
@@ -94,20 +96,16 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
         address: isTip ? null : address.trim(),
         imageUrl: order?.images?.[0] ?? null,
       });
+      setSubmitted(true);
     } catch {
-      setSaveFailed(true);
+      setSaveFailed(true); // stay on the form, with everything still typed in
     } finally {
       setPlacing(false);
-      setSubmitted(true);
     }
   };
 
   const steps = [
-    `Transfer the amount via ${primaryKey} using the details below.`,
-    'Keep your receipt / confirmation SMS as proof of payment.',
-    isTip
-      ? 'Send it over and we’ll shout you out — that’s it.'
-      : `Send it with the delivery details above — we ship by ${m.courier} across ${m.country}.`,
+    t('shop.s1', { method: primaryKey }), t('shop.s2'), t(isTip ? 'shop.s3t' : 'shop.s3'),
   ];
 
   return (
@@ -120,20 +118,12 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
             <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
               {submitted ? (
                 <>
-                  {saveFailed ? (
-                    <View style={styles.notRecorded}>
-                      <AppText variant="bodySemi" color={colors.danger}>We couldn’t record this order online</AppText>
-                      <AppText variant="label" color={colors.textLo}>
-                        Nothing was saved on our side. Send the summary below with your payment receipt so we can process it.
-                      </AppText>
-                    </View>
-                  ) : null}
                   <ConfirmationView order={order} market={market} name={name} phone={phone} address={address} size={size} isTip={isTip} onClose={onClose} />
                 </>
               ) : (
                 <>
-                  <AppText variant="caption" color={colors.accent} style={styles.kicker}>MANUAL PAYMENT · NO CARD NEEDED</AppText>
-                  <AppText variant="title" style={styles.title}>Complete your support</AppText>
+                  <AppText variant="caption" color={colors.accent} style={styles.kicker}>{t('shop.nocard')}</AppText>
+                  <AppText variant="title" style={styles.title}>{t(isTip ? 'shop.checkoutT' : 'shop.checkout')}</AppText>
 
                   {order ? (
                     <>
@@ -155,7 +145,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                   {/* Size selection (apparel with sizes) */}
                   {hasSizes ? (
                     <>
-                      <AppText variant="caption" color={colors.textMute} style={styles.section}>SELECT SIZE</AppText>
+                      <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('shop.pickSize')}</AppText>
                       <View style={styles.sizeRow}>
                         {order.sizes.map(({ size: code, soldOut }) => {
                           const on = size === code;
@@ -178,69 +168,55 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
 
                   {/* Delivery capture */}
                   <AppText variant="caption" color={colors.textMute} style={styles.section}>
-                    {isTip ? 'YOUR DETAILS' : 'DELIVERY DETAILS'}
+                    {t(isTip ? 'shop.details' : 'shop.delivery')}
                   </AppText>
                   <TextInput
                     style={styles.input}
                     value={name} onChangeText={setName}
-                    placeholder="Full name" placeholderTextColor={colors.textMute}
+                    placeholder={t('shop.name')} aria-label={t('shop.name')} placeholderTextColor={colors.textMute}
                     returnKeyType="next"
                   />
                   <TextInput
                     style={styles.input}
                     value={phone} onChangeText={setPhone}
-                    placeholder="Phone (for delivery confirmation)" placeholderTextColor={colors.textMute}
+                    placeholder={t('shop.phone')} aria-label={t('shop.phone')} placeholderTextColor={colors.textMute}
                     keyboardType="phone-pad"
                   />
                   {!isTip ? (
                     <TextInput
                       style={[styles.input, styles.inputMulti]}
                       value={address} onChangeText={setAddress}
-                      placeholder={`Delivery address — neighbourhood, city (${m.country})`}
+                      placeholder={t('shop.addr')} aria-label={t('shop.addr')}
                       placeholderTextColor={colors.textMute}
                       multiline
                     />
                   ) : null}
 
                   {/* Payment destinations */}
-                  <AppText variant="caption" color={colors.textMute} style={styles.section}>PAYMENT DETAILS</AppText>
+                  <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('shop.pay')}</AppText>
                   {canPay ? (
                     <PaymentBlock p={payment[primaryKey]} primary />
                   ) : (
                     <View style={styles.notRecorded}>
                       <AppText variant="bodySemi">
-                        {payLoading ? 'Loading payment details…' : payError ? 'Couldn’t load payment details' : `${primaryKey} payment isn’t set up yet`}
+                        {payLoading ? t('shop.payLoad') : payError ? t('shop.payErr') : t('shop.payOff', { method: primaryKey })}
                       </AppText>
                       {!payLoading ? (
                         <AppText variant="label" color={colors.textLo}>
-                          {payError ? 'Check your connection and try again.' : `Orders in ${m.country} open as soon as the account details are added. Nothing is charged or recorded until then.`}
+                          {t(payError ? 'shop.payErrB' : 'shop.payOffB')}
                         </AppText>
                       ) : null}
                     </View>
                   )}
                   {payment[otherKey] ? (
                     <>
-                      <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>Also accepted</AppText>
+                      <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>{t('shop.also')}</AppText>
                       <PaymentBlock p={payment[otherKey]} />
                     </>
                   ) : null}
 
-                  {/* Delivery notice */}
-                  {!isTip ? (
-                    <View style={styles.deliveryCard}>
-                      <View style={styles.deliveryIcon}><AppText style={styles.deliveryEmoji}>📦</AppText></View>
-                      <View style={{ flex: 1 }}>
-                        <AppText variant="bodySemi">Delivered by local courier</AppText>
-                        <AppText variant="label" color={colors.textLo} style={styles.deliveryText}>
-                          Fulfilment is handled directly via local courier / livraison — no global shipping, no customs.
-                          We confirm your address by phone and hand-deliver anywhere in {m.country}.
-                        </AppText>
-                      </View>
-                    </View>
-                  ) : null}
-
                   {/* How it works */}
-                  <AppText variant="caption" color={colors.textMute} style={styles.section}>HOW IT WORKS</AppText>
+                  <AppText variant="caption" color={colors.textMute} style={styles.section}>{t('shop.how')}</AppText>
                   {steps.map((s, i) => (
                     <View key={i} style={styles.stepRow}>
                       <View style={styles.stepNum}><AppText style={styles.stepNumText}>{i + 1}</AppText></View>
@@ -248,20 +224,24 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                     </View>
                   ))}
 
+                  {saveFailed ? (
+                    <View style={styles.notRecorded}>
+                      <AppText variant="bodySemi" color={colors.danger}>{t('shop.fail')}</AppText>
+                      <AppText variant="label" color={colors.textLo}>{t('shop.failB')}</AppText>
+                    </View>
+                  ) : null}
                   <Pressable
                     onPress={confirm}
                     disabled={!ready || placing}
                     style={({ pressed }) => [styles.done, (!ready || placing) && styles.doneOff, pressed && ready && !placing && styles.donePressed]}
                     accessibilityRole="button"
                   >
-                    <AppText variant="label" color={colors.onAccent}>{placing ? 'Placing…' : (isTip ? 'Confirm contribution' : 'Place order')}</AppText>
+                    <AppText variant="label" color={colors.onAccent}>{t(placing ? 'shop.placing' : isTip ? 'shop.placeT' : 'shop.place')}</AppText>
                     {!placing ? <Icon name="forward" size={18} color={colors.onAccent} /> : null}
                   </Pressable>
                   {!ready ? (
                     <AppText variant="caption" color={colors.textMute} style={styles.gateHint}>
-                      {hasSizes && !size
-                        ? 'Select a size, then add your name, phone and address.'
-                        : (isTip ? 'Add your name and phone to continue.' : 'Add your name, phone and address to continue.')}
+                      {t(hasSizes && !size ? 'shop.needSize' : isTip ? 'shop.needT' : 'shop.need')}
                     </AppText>
                   ) : null}
                   <View style={{ height: space.md }} />
@@ -279,24 +259,21 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
 // block into WhatsApp/Instagram alongside their payment receipt to finalise the order.
 function ConfirmationView({ order, market, name, phone, address, size, isTip, onClose }) {
   const m = MARKETS[market] ?? MARKETS.DZ;
+  const { t } = useLocale();
   const rows = [
-    ['Item', order?.title],
-    ...(size ? [['Size', size]] : []),
-    ['Amount', order?.priceLabel],
-    ['Pay by', m.method],
-    ['Name', name.trim()],
-    ['Phone', phone.trim()],
-    ...(isTip ? [] : [['Deliver to', address.trim()], ['Courier', `${m.courier} · ${m.country}`]]),
+    [t('shop.r_item'), order?.title],
+    ...(size ? [[t('shop.pickSize'), size]] : []),
+    [t('shop.r_amount'), order?.priceLabel],
+    [t('shop.r_pay'), m.method],
+    [t('shop.r_name'), name.trim()],
+    [t('shop.r_phone'), phone.trim()],
+    ...(isTip ? [] : [[t('shop.r_to'), address.trim()]]),
   ];
   return (
     <View>
       <View style={styles.successBadge}><Icon name="check" size={26} color={colors.onAccent} /></View>
-      <AppText variant="title" style={styles.successTitle}>{isTip ? 'Contribution noted' : 'Order noted'}</AppText>
-      <AppText variant="body" color={colors.textLo} style={styles.successLede}>
-        {isTip
-          ? 'Complete your transfer, then send the summary below with your receipt — we’ll shout you out.'
-          : 'Complete your transfer, then send the summary below with your receipt. We confirm delivery by phone before dispatch.'}
-      </AppText>
+      <AppText variant="title" style={styles.successTitle}>{t(isTip ? 'shop.notedT' : 'shop.noted')}</AppText>
+      <AppText variant="body" color={colors.textLo} style={styles.successLede}>{t('shop.next')}</AppText>
 
       <View style={styles.summaryCard}>
         {rows.map(([k, v]) => (
@@ -307,16 +284,9 @@ function ConfirmationView({ order, market, name, phone, address, size, isTip, on
         ))}
       </View>
 
-      <View style={styles.nextCard}>
-        <AppText style={styles.nextEmoji}>💬</AppText>
-        <AppText variant="label" color={colors.textLo} style={styles.nextText}>
-          Send it to our WhatsApp / Instagram with your {m.method} receipt to finalise. No card, no gateway — just a quick message.
-        </AppText>
-      </View>
-
       <Pressable onPress={onClose} style={({ pressed }) => [styles.done, pressed && styles.donePressed]} accessibilityRole="button">
         <Icon name="check" size={18} color={colors.onAccent} />
-        <AppText variant="label" color={colors.onAccent}>Done</AppText>
+        <AppText variant="label" color={colors.onAccent}>{t('shop.done')}</AppText>
       </Pressable>
       <View style={{ height: space.md }} />
     </View>

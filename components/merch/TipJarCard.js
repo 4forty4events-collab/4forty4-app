@@ -3,6 +3,7 @@ import { View, Pressable, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { TIPS, formatAmount } from './catalog';
 
 // Interactive "Direct Contribution" tier — a lighter card variant for supporters who
@@ -10,6 +11,7 @@ import { TIPS, formatAmount } from './catalog';
 // leave it and Contribute uses the middle tier. onContribute(amountLabel) opens the
 // same manual-payment checkout the apparel uses.
 export function TipJarCard({ market, onContribute }) {
+  const { t } = useLocale();
   const tiers = TIPS[market] ?? TIPS.DZ;
   const [selected, setSelected] = useState(tiers[1]);
 
@@ -25,13 +27,12 @@ export function TipJarCard({ market, onContribute }) {
         <View style={styles.headRow}>
           <View style={styles.iconBadge}><Icon name="heart" size={18} color={colors.accent} fill /></View>
           <View style={{ flex: 1 }}>
-            <AppText variant="caption" color={colors.accent2} style={styles.kicker}>DIRECT CONTRIBUTION</AppText>
-            <AppText variant="heading" style={styles.title}>Tip the Vision</AppText>
+            <AppText variant="heading" style={styles.title}>{t('shop.tip')}</AppText>
           </View>
         </View>
 
         <AppText variant="body" color={colors.textLo} style={styles.blurb}>
-          No merch, all heart. Chip in directly to keep the servers lit and the flagship shipping.
+          {t('shop.tipB')}
         </AppText>
 
         <View style={styles.tierRow}>
@@ -56,7 +57,7 @@ export function TipJarCard({ market, onContribute }) {
           style={({ pressed }) => [styles.cta, pressed && styles.ctaPressed]}
           accessibilityRole="button"
         >
-          <AppText variant="label" color={colors.onAccent}>Contribute {formatAmount(selected, market)}</AppText>
+          <AppText variant="label" color={colors.onAccent}>{t('shop.give', { amount: formatAmount(selected, market) })}</AppText>
           <Icon name="send" size={16} color={colors.onAccent} />
         </Pressable>
       </View>

@@ -1,9 +1,10 @@
 import React from 'react';
-import { View, Pressable, Image, StyleSheet, useWindowDimensions } from 'react-native';
+import { View, Pressable, Image, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { BRAND, formatPrice } from './catalog';
 import { usePromotedMerch } from '../../lib/merch/hooks';
 
@@ -11,6 +12,7 @@ import { usePromotedMerch } from '../../lib/merch/hooks';
 // flagged `promoted` in the Merch Manager. Renders NOTHING when nothing is promoted, so
 // it's safe to always mount on Discover. Everyone sees it; only the admin can enable it.
 export function MerchPromoCard({ market, onPress }) {
+  const { t } = useLocale();
   const { gutter } = useLayout();
   const { data: promoted } = usePromotedMerch();
   const { contentW: width } = useLayout();
@@ -23,7 +25,7 @@ export function MerchPromoCard({ market, onPress }) {
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel={`${p.name} — official merch, support the platform`}
+      accessibilityLabel={`${p.name}, ${t('shop.official')}`}
       style={({ pressed }) => [styles.wrap, { marginHorizontal: gutter }, pressed && styles.pressed]}
     >
       <View style={[styles.card, { height, shadowColor: p.glow }]}>
@@ -35,16 +37,15 @@ export function MerchPromoCard({ market, onPress }) {
         <Scrim colors={['rgba(11,18,32,0.15)', 'rgba(11,18,32,0.55)', 'rgba(11,18,32,0.95)']} locations={[0, 0.5, 1]} />
 
         <View style={styles.topRow}>
-          <View style={styles.adTag}><AppText style={styles.adText}>OFFICIAL MERCH</AppText></View>
+          <View style={styles.adTag}><AppText style={styles.adText}>{t('shop.official')}</AppText></View>
         </View>
 
         <View style={styles.body}>
-          <AppText variant="caption" color={colors.accent} style={styles.kicker}>SUPPORT THE VISION</AppText>
           <AppText style={styles.name} numberOfLines={1}>{p.name}</AppText>
           <View style={styles.footerRow}>
             <View style={styles.priceTag}><AppText style={styles.priceText}>{formatPrice(p.price, market)}</AppText></View>
             <View style={styles.cta}>
-              <AppText variant="label" color={colors.textHi}>Shop the collection</AppText>
+              <AppText variant="label" color={colors.textHi}>{t('shop.see')}</AppText>
               <Icon name="forward" size={16} color={colors.textHi} />
             </View>
           </View>

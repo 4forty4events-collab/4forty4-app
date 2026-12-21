@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { View, Pressable, Image, ScrollView, StyleSheet, useWindowDimensions } from 'react-native';
+import { View, Pressable, Image, ScrollView, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
-import { BRAND, PROCEEDS_TAG, formatPrice, availableSizes, isSoldOut } from './catalog';
+import { BRAND, formatPrice, availableSizes, isSoldOut } from './catalog';
+import { useLocale } from '../../providers/LocaleProvider';
 import { LtrBox } from '../ui/Direction';
 
 // A full-width editorial "plate" for one apparel item — lookbook, not e-commerce grid.
@@ -13,6 +14,7 @@ import { LtrBox } from '../ui/Direction';
 // image dependency; drop a real `product.image` uri in later and it layers on top.
 // Featured items carry an ambient colored halo (iOS shadow / Android elevation).
 export function LookbookCard({ product, market, onPress, width: fixedW }) {
+  const { t } = useLocale();
   const { contentW: width } = useLayout();
   // A grid cell passes its width (desktop); a phone plate spans the screen.
   const cardW = fixedW ?? width - space.lg * 2;
@@ -28,7 +30,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
       onPress={soldOut ? undefined : onPress}
       disabled={soldOut}
       accessibilityRole="button"
-      accessibilityLabel={`${product.name}, ${priceLabel}${soldOut ? ', sold out' : ''}`}
+      accessibilityLabel={`${product.name}, ${priceLabel}${soldOut ? `, ${t('shop.sold')}` : ''}`}
       style={({ pressed }) => [styles.wrap, fixedW ? { width: fixedW, marginBottom: 0 } : null, pressed && !soldOut && styles.pressed]}
     >
       {/* Ambient halo — a tinted glow that reads as a lit product, strongest on the drop. */}
@@ -72,7 +74,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
           <View style={styles.topRow}>
             <View style={styles.catTag}><AppText style={styles.catText}>{product.category}</AppText></View>
             {soldOut ? (
-              <View style={styles.soldBadge}><AppText style={styles.soldBadgeText}>SOLD OUT</AppText></View>
+              <View style={styles.soldBadge}><AppText style={styles.soldBadgeText}>{t('shop.sold')}</AppText></View>
             ) : product.featured ? (
               <View style={[styles.dropBadge, { borderColor: product.glow }]}>
                 <Icon name="spark" size={12} color={product.glow} fill />
@@ -96,7 +98,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
 
             {sizes.length > 0 && !soldOut ? (
               <View style={styles.sizeLine}>
-                <AppText variant="caption" color="rgba(255,255,255,0.6)">SIZES</AppText>
+                <AppText variant="caption" color="rgba(255,255,255,0.6)">{t('shop.sizes')}</AppText>
                 {sizes.map((s) => (
                   <View key={s} style={styles.sizePip}><AppText variant="caption" color={colors.textHi}>{s}</AppText></View>
                 ))}
@@ -105,15 +107,15 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
 
             <View style={styles.proceedsRow}>
               <View style={styles.proceedsDot} />
-              <AppText variant="caption" color="rgba(255,255,255,0.68)" style={styles.proceeds}>{PROCEEDS_TAG}</AppText>
+              <AppText variant="caption" color="rgba(255,255,255,0.68)" style={styles.proceeds}>{t('shop.proceeds')}</AppText>
             </View>
 
             <View style={styles.ctaRow}>
               {soldOut ? (
-                <AppText variant="label" color={colors.textMute}>Sold out — back soon</AppText>
+                <AppText variant="label" color={colors.textMute}>{t('shop.sold')}</AppText>
               ) : (
                 <>
-                  <AppText variant="label" color={colors.textHi}>Reserve · Support</AppText>
+                  <AppText variant="label" color={colors.textHi}>{t('shop.view')}</AppText>
                   <Icon name="chevronRight" size={18} color={colors.textHi} />
                 </>
               )}
