@@ -127,3 +127,21 @@ stored birthdays and birthday reminders (that is the point of a rollback); outin
 
 **App.** The interface for this ships on the design branch and stays hidden until this is
 applied: it checks for the functions and shows nothing if they're missing.
+
+## 5. 20261222140000_retire_remaining_seed_content (FOR REVIEW, NOT APPLIED)
+
+Status of 1-3: applied to production on 2026-12-21 and recorded in the migration history.
+Migration 4 (birthdays) remains pending, separate.
+
+Scope by exact id: 4 notifications (incl. "TravelWithZ started following you"), collection
+"Date night in Algiers" + 4 items, budget plan "Weekend in Algiers" + 3 items, 4 seeded saves,
+6 seed-set featured flags (venues kept). Merch products, the 3 other owner notifications, the
+4 other saves, the 8 later-featured venues and all venue rows are out of scope.
+
+Dependencies found (2026-12-22): only the 4 collection items and 3 budget items (both seeded,
+deleted explicitly). activity.collection_id: 0 rows. No other foreign key points at these rows.
+
+Production dry run (whole block raised at the end, so it rolled back): would leave
+notifications 10 -> 6, collections 1 -> 0, budget_plans 9 -> 8, saved_items 8 -> 4,
+featured venues 14 -> 8, venues 1374 unchanged, retired_demo_rows 20 -> 43 (23 archived).
+Live counts re-read afterwards were unchanged.
