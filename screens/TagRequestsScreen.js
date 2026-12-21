@@ -61,7 +61,7 @@ export default function TagRequestsScreen({ navigation }) {
         {item.placeLabel ? (
           <View style={styles.placeRow}>
             <Icon name="pin" size={13} color={colors.accent2} />
-            <AppText variant="label" color={colors.textLo} numberOfLines={1}>{item.placeLabel}</AppText>
+            <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{item.placeLabel}</AppText>
           </View>
         ) : null}
 
@@ -122,7 +122,7 @@ export default function TagRequestsScreen({ navigation }) {
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo}>{t('dm.tagNone')}</AppText>
-              <AppText variant="label" color={colors.textMute} style={styles.emptyHint}>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyHint}>
                 {t('dm.tagHint')}
               </AppText>
             </View>
@@ -147,6 +147,6 @@ const styles = StyleSheet.create({
   body: { lineHeight: 20 },
   placeRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   actions: { flexDirection: 'row', gap: space.sm, marginTop: space.xs },
-  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line },
+  btn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 12, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
   accept: { backgroundColor: colors.accent, borderColor: colors.accent },
 });

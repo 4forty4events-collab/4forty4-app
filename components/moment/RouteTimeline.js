@@ -27,7 +27,7 @@ export function RouteTimeline({ stops, now, startLabel, onPressItem, compact = f
         <View style={styles.row}>
           <View style={styles.timeCol}><AppText variant="num" color={colors.textLo}>{clockAt(now, 0)}</AppText></View>
           <View style={styles.rail}><View style={[styles.dot, styles.dotStart]} /><View style={styles.line} /></View>
-          <AppText variant="label" color={colors.textLo} style={styles.startText}>{startLabel}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.startText}>{startLabel}</AppText>
         </View>
       ) : null}
       {stops.map((s, i) => {
@@ -61,7 +61,7 @@ export function RouteTimeline({ stops, now, startLabel, onPressItem, compact = f
                 <CoverImage uri={s.item.imageUrl} style={[styles.thumb, compact && styles.thumbCompact]} fallbackColor={tint} />
                 <View style={styles.cardText}>
                   <AppText variant="bodySemi" numberOfLines={1}>{s.item.title}</AppText>
-                  <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+                  <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
                     {catText(s.item.category, t)} · {t('now.allow', { d: durationText(stayMins, t) })}
                   </AppText>
                   {status ? <AppText variant="label" color={colors.success} numberOfLines={1}>{status}</AppText> : null}

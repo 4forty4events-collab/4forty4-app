@@ -32,7 +32,7 @@ export function CustomPlaceForm({ onSubmit, busy, submitLabel, currency }) {
 
   return (
     <View>
-      <AppText variant="label" color={colors.textLo} style={styles.lead}>
+      <AppText variant="meta" color={colors.textLo} style={styles.lead}>
         {t('cpf.lead')}
       </AppText>
       {field(t('cpf.name'), name, setName, { placeholder: t('cpf.namePh'), maxLength: 120 })}

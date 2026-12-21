@@ -5,9 +5,10 @@ import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { dismissBootScreen } from './lib/boot'
 import { GestureRoot } from './components/ui/GestureRoot'
-import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
-import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
+import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
+import { fontAssets, colors, isDark, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
+import { dur, ease, travel } from './lib/motion'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
@@ -21,6 +22,8 @@ import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { DesktopRail } from './components/ui/DesktopRail'
 import { DesktopFrame } from './components/ui/DesktopFrame'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
+import { useBirthdayReminders } from './lib/birthdays'
+import { useSession } from './providers/SessionProvider'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
 import ListingDetailScreen from './screens/ListingDetailScreen'
@@ -146,13 +149,14 @@ function MainTabs() {
 // inside MarketProvider/LocaleProvider so it has market + i18n context.
 // Deliberate, minimal screen motion (spec): a soft fade + gentle 14px rise on
 // push, with a dark overlay behind the incoming card. Restraint reads as premium.
-const openSpec = { animation: 'timing', config: { duration: 240, easing: Easing.out(Easing.cubic) } }
-const closeSpec = { animation: 'timing', config: { duration: 190, easing: Easing.in(Easing.cubic) } }
+// Screens arrive with the motion tokens: decelerating in, quicker out (lib/motion.js).
+const openSpec = { animation: 'timing', config: { duration: dur.enter, easing: ease.enter } }
+const closeSpec = { animation: 'timing', config: { duration: dur.exit, easing: ease.exit } }
 function cinematicInterpolator({ current }) {
   return {
     cardStyle: {
       opacity: current.progress.interpolate({ inputRange: [0, 1], outputRange: [0, 1] }),
-      transform: [{ translateY: current.progress.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }],
+      transform: [{ translateY: current.progress.interpolate({ inputRange: [0, 1], outputRange: [travel.panel / 2, 0] }) }],
     },
     overlayStyle: {
       opacity: current.progress.interpolate({ inputRange: [0, 1], outputRange: [0, 0.45] }),
@@ -162,9 +166,9 @@ function cinematicInterpolator({ current }) {
 
 // Dark navigation theme so screen backgrounds/transitions never flash white.
 const navTheme = {
-  ...DarkTheme,
+  ...(isDark ? DarkTheme : DefaultTheme),
   colors: {
-    ...DarkTheme.colors,
+    ...(isDark ? DarkTheme : DefaultTheme).colors,
     background: colors.bgBase,
     card: colors.bgBase,
     text: colors.textHi,
@@ -253,7 +257,7 @@ if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getEle
   const el = document.createElement('style')
   el.id = 'purday-a11y'
   el.textContent = [
-    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 6px; }`,
+    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 4px; }`,
     '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }',
   ].join('\n')
   document.head.appendChild(el)
@@ -288,6 +292,8 @@ function RootNavigator() {
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
   usePushNotifications(navigationRef)
+  // Today's friend birthdays become notifications, once per friend per year (no-op until the migration exists).
+  useBirthdayReminders(useSession().session?.user?.id ?? null)
   // Radar alerts: foreground proximity checks for signed-in users who opted in on this device.
   useRadarAlerts()
   // Reduce-motion: no card animation at all. Otherwise the cinematic fade+rise.
@@ -410,7 +416,7 @@ function useWebFontsReady() {
     const finish = () => { if (!done) { done = true; setReady(true) } }
     let ar = false
     try { ar = window.localStorage.getItem('app.language') === 'ar' } catch {}
-    const faces = ['16px Inter_400Regular', '16px Inter_500Medium', '16px Inter_600SemiBold', '16px Fraunces_700Bold',
+    const faces = ['16px IBMPlexSans_400Regular', '16px IBMPlexSans_500Medium', '16px IBMPlexSans_600SemiBold', '16px Alexandria_700Bold',
       ...(ar ? ['16px IBMPlexSansArabic_400Regular', '16px IBMPlexSansArabic_600SemiBold'] : [])]
     const timer = setTimeout(finish, WEB_FONT_CAP_MS)
     if (typeof document !== 'undefined' && document.fonts?.load) Promise.all(faces.map((f) => document.fonts.load(f))).then(finish, finish)

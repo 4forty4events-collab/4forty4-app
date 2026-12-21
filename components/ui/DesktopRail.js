@@ -14,6 +14,7 @@ import { View, Pressable, ScrollView, StyleSheet, Platform } from 'react-native'
 import { AppText, colors, fonts, RAIL } from '../../lib/theme';
 import { NAV_ICONS } from './NavIcons';
 import { Icon } from './Icon';
+import { BrandLogo } from '../common/BrandLogo';
 import { useSession } from '../../providers/SessionProvider';
 import { useMarket } from '../../providers/MarketProvider';
 import { marketLabel } from '../../lib/markets';
@@ -30,12 +31,12 @@ const SPACES = [
 ];
 const EXPLORE = [
   { key: 'Search', label: 'Search', icon: 'search' },
-  { key: 'Now', label: 'Right now', icon: 'clock' },
+  { key: 'Now', label: 'Right now', icon: 'compass' },
   { key: 'Nearby', label: 'Map', icon: 'map' },
   { key: 'Radar', label: 'Radar', icon: 'radar' },
-  { key: 'DailyPulse', label: 'Tonight', icon: 'calendar' },
-  { key: 'Architect', label: 'Plan an outing', icon: 'spark' },
-  { key: 'Blueprints', label: 'Blueprints', icon: 'compass' },
+  { key: 'DailyPulse', label: 'Tonight', icon: 'ticket' },
+  { key: 'Architect', label: 'Plan an outing', icon: 'route' },
+  { key: 'Blueprints', label: 'Blueprints', icon: 'grid' },
 ];
 const MINE = [
   { key: 'Notifications', label: 'Notifications', icon: 'bell', badge: 'notif' },
@@ -45,7 +46,7 @@ const MINE = [
 ];
 const STORE = [{ key: 'Merch', label: 'Store', icon: 'bag' }];
 const ADMIN = [
-  { key: 'Manage', label: 'Manage', icon: 'shield' },
+  { key: 'Manage', label: 'Manage', icon: 'list' },
   { key: 'Inbox', label: 'Content review', icon: 'flag' },
   { key: 'MerchManager', label: 'Store manager', icon: 'edit' },
 ];
@@ -82,16 +83,16 @@ export function DesktopRail({ width, current, onNavigate }) {
         ]}
       >
         <View style={styles.iconBox}>
-          {TabIcon ? <TabIcon active={active} size={22} /> : <Icon name={e.icon} size={20} color={active ? colors.accent : colors.textLo} />}
+          {TabIcon ? <TabIcon active={active} size={22} /> : <Icon name={e.icon} size={20} color={active ? colors.onMark : colors.textLo} />}
           {badge && compact ? <View style={styles.dot} /> : null}
         </View>
         {compact ? (
-          <AppText variant="caption" color={active ? colors.accent : colors.textMute} numberOfLines={1} style={styles.compactLabel}>
+          <AppText variant="caption" color={active ? colors.onMark : colors.textMute} numberOfLines={1} style={styles.compactLabel}>
             {label.split(' ')[0]}
           </AppText>
         ) : (
           <>
-            <AppText variant="bodyMed" color={active ? colors.textHi : colors.textLo} numberOfLines={1} style={{ flex: 1 }}>{label}</AppText>
+            <AppText variant="bodyMed" color={active ? colors.onMark : colors.textHi} numberOfLines={1} style={{ flex: 1 }}>{label}</AppText>
             {badge ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{badge}</AppText></View> : null}
           </>
         )}
@@ -114,10 +115,11 @@ export function DesktopRail({ width, current, onNavigate }) {
       aria-label={navLabel('Main navigation')}
     >
       <View style={[styles.brand, compact && styles.brandCompact]}>
-        <AppText style={[styles.wordmark, compact && styles.wordmarkCompact]} accessibilityRole="header">
-          {compact ? 'P' : 'Purday'}
-        </AppText>
-        {!compact && market ? <AppText variant="caption" color={colors.textMute}>{language === 'en' ? marketLabel(market).toUpperCase() : marketLabel(market, language)}</AppText> : null}
+        <View style={styles.lockup}>
+          <BrandLogo variant="symbol" size="md" />
+          {compact ? null : <AppText style={styles.wordmark} accessibilityRole="header">PURDAY</AppText>}
+        </View>
+        {!compact && market ? <AppText variant="caption" color={colors.textMute}>{language === 'en' ? marketLabel(market) : marketLabel(market, language)}</AppText> : null}
       </View>
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         {section(null, SPACES, 'spaces')}
@@ -127,7 +129,7 @@ export function DesktopRail({ width, current, onNavigate }) {
         {isAdmin ? section('Admin', ADMIN, 'admin') : null}
         {!userId ? (
           <View style={styles.section}>
-            {item({ key: 'SignIn', label: 'Sign in', icon: 'send' }, 'auth')}
+            {item({ key: 'SignIn', label: 'Sign in', icon: 'user' }, 'auth')}
           </View>
         ) : null}
         <View style={styles.section}>
@@ -139,22 +141,23 @@ export function DesktopRail({ width, current, onNavigate }) {
 }
 
 const styles = StyleSheet.create({
-  rail: { backgroundColor: '#0E1626', borderEndWidth: 1, borderEndColor: colors.line, height: '100%' },
-  brand: { paddingHorizontal: 22, paddingTop: 26, paddingBottom: 18, gap: 2 },
+  rail: { backgroundColor: colors.bgFrame, borderEndWidth: 1, borderEndColor: colors.line, height: '100%' },
+  brand: { paddingHorizontal: 22, paddingTop: 26, paddingBottom: 18, gap: 6 },
   brandCompact: { paddingHorizontal: 0, alignItems: 'center' },
-  wordmark: { fontFamily: fonts.display, fontSize: 28, lineHeight: 32, color: colors.textHi, letterSpacing: -0.5 },
-  wordmarkCompact: { fontSize: 26, color: colors.accent },
+  lockup: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  // Set like the wordmark in the logo: wide capitals, wide spacing.
+  wordmark: { fontFamily: fonts.displaySemi, fontSize: 17, lineHeight: 24, color: colors.textHi, letterSpacing: 3.5 },
   scroll: { paddingBottom: 24 },
   section: { paddingHorizontal: 10, paddingTop: 6, gap: 2 },
-  sectionTitle: { paddingHorizontal: 12, paddingTop: 14, paddingBottom: 6, letterSpacing: 1.2 },
+  sectionTitle: { paddingHorizontal: 12, paddingTop: 14, paddingBottom: 4 },
   sep: { height: 1, backgroundColor: colors.line, marginHorizontal: 14, marginVertical: 10 },
-  item: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 42, paddingHorizontal: 12, borderRadius: 12, borderWidth: 1, borderColor: 'transparent' },
+  item: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 42, paddingHorizontal: 12, borderRadius: 3, borderWidth: 1, borderColor: 'transparent' },
   itemCompact: { flexDirection: 'column', gap: 2, paddingHorizontal: 0, paddingVertical: 8, minHeight: 56, justifyContent: 'center' },
-  itemHover: { backgroundColor: colors.bgElevated },
-  itemOn: { backgroundColor: 'rgba(232,137,74,0.12)', borderColor: 'rgba(232,137,74,0.28)' },
+  itemHover: { backgroundColor: colors.bgElevated2 },
+  itemOn: { backgroundColor: colors.mark, borderColor: colors.mark },
   itemFocus: { borderColor: colors.accent2 },
   iconBox: { width: 26, height: 24, alignItems: 'center', justifyContent: 'center' },
-  compactLabel: { fontSize: 10, letterSpacing: 0.3 },
+  compactLabel: { fontSize: 11 },
   badge: { minWidth: 22, height: 20, paddingHorizontal: 6, borderRadius: 10, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
   dot: { position: 'absolute', top: 0, end: 0, width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent },
 });

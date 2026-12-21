@@ -42,10 +42,12 @@ Four consequences that decide arguments:
    self-declared, manually configured, or invented to make a screen feel better.
 
 **The recognition test.** Someone sees Purday for five seconds, no logo. They should
-know it isn't Instagram. That comes from the combination of dark cinematic surfaces,
-editorial serif over clean sans, motion that only marks live things, and a feed that
-answers *"what's happening around me right now?"* If a new screen would be
-indistinguishable from a generic social app, it isn't finished.
+know it isn't Instagram, and it isn't a template. That comes from the combination of a
+limewashed ivory page with forest ink, a lime highlighter that marks only what is
+selected, new or about to happen, the calendar leaf that dates every event and outing,
+the route line that counts an outing's real stops, editorial lists instead of a wall of
+rounded cards, and motion that only marks live things. If a new screen would be
+indistinguishable from a generic app, it isn't finished.
 
 ### 1.1 The six pillars
 
@@ -230,22 +232,43 @@ A badge is a **claim**, and its worth is exactly its scarcity plus its enforceab
 
 ## 7. Motion principles
 
-> **Motion is a status light, not decoration.**
+> **Motion explains a change. It never decorates, and it never makes anyone wait.**
 
-- **Only present-tense things move.** Live breathes (1400 ms in/out). On-the-way drifts
-  sideways (2200 ms), as if travelling. Just-finished and memories are **completely
-  still**. So a glance down the feed reads the city's activity without reading a word.
-- **Motion stops by itself.** Because claims decay, a post stops animating when its claim
-  expires. Nothing pulses at you forever.
-- **Motion punctuates; it does not perform.** One moving element per screen region.
-  Marquees, carousels that scroll themselves, and parallax-for-its-own-sake are out — a
-  self-scrolling shelf was deliberately deleted during the Discover redesign.
-- **Earned moments get one gesture.** The verified stamp presses and settles
-  (`Easing.out(Easing.back)`), the like springs in on the way in and does nothing on the
-  way out — un-liking should not be celebrated.
-- **Durations** come from `motion` tokens: `fast 120` (state flips), `base 220`
-  (transitions), `slow 360` (entrances). Loops are longer and gentler.
-- **`useNativeDriver: true`**, always. Animate `opacity` and `transform` only.
+Source of truth: `lib/motion.js` (tokens) and `components/motion` (primitives).
+
+**Tokens.** `press 90` / `release 160` touch feedback · `fast 140` state flips · `enter 240`
+arrivals (screens, sheets, panels, list items) · `exit 170` departures · `emphasis 360` a
+confirmed result · `stagger 36` (max 6 items) · `breathe 1400` the live pulse. Curves:
+`enter` decelerates, `exit` accelerates, `standard` for movement within a screen,
+`settle` (≤ 6 % overshoot) only for a confirmed result. Distances 8 / 24 / 48 px.
+
+**Rules.**
+
+- Things arrive decelerating and leave faster than they came, so the screen clears.
+- Only present-tense things loop: LIVE breathes, nothing else pulses. Starting soon,
+  just added and few left are lime marks that stay still. Nothing flashes, spins or bounces.
+- Every animation runs after the action has happened and can be interrupted. Navigation
+  never waits for one.
+- One moving element per region. No parallax, no self-scrolling carousels, no marquees.
+- `useNativeDriver` (`ND`) wherever the platform has it; animate opacity and transform.
+  Width animations (the tab rail, vote bars) are the only JS-driven ones, and are short.
+
+**Signature moments (the only celebratory motion in the app, each earned by a real event).**
+
+- *A stop joins the route*: after Add to outing, the outing's real stop count is drawn and
+  the new stop travels along the line and lands lime (`RouteMark joined`).
+- *The group decides*: when everyone on an outing votes yes, "Everyone's in" lands once.
+  Vote bars grow to their new share; on phones the list re-ranks with a short move.
+- *Saved*: the bookmark settles when it fills; un-saving is quiet.
+- *Something new*: the unread count lands when it goes up, never when it goes down.
+- *Loading*: the route's stops fill one after another (`Spinner` → `RouteLoader`); it is
+  shown only while a request is actually in flight.
+
+**Primitives.** `Appear` (arrive once, staggered), `PressableScale` (single-target cards
+give to 0.97–0.98 under the finger), `usePop` (a confirmed change lands), `useBreath`
+(live), `FadeSwap` (list ↔ map, panel swaps), `SegmentedTabs` (the rail line slides).
+Screens push with a fade and a 12 px rise; tab changes on web are instant (inactive tabs
+must not stay focusable).
 
 ### Reduce Motion is absolute
 
@@ -257,65 +280,74 @@ Verify by turning it on: if anything still moves, it's a bug.
 
 ## 8. Typography system
 
-Two families, deliberately paired: **Fraunces** (editorial serif) for identity,
-**Inter** for everything you read. That contrast is a large part of not looking like a
-social app.
+Two families, chosen because both were drawn with their Arabic: **Alexandria** for
+titles (wide and geometric, like the PURDAY wordmark) and **IBM Plex Sans** with **IBM
+Plex Sans Arabic** for everything you read. A page that mixes French and Arabic still
+looks like one page.
 
 | Variant | Family | Size / line | Use |
 |---|---|---|---|
-| `display` | Fraunces Bold | 34 / 40 | Screen titles, hero |
-| `title` | Fraunces SemiBold | 24 / 30 | Section titles, card headlines |
-| `heading` | Fraunces SemiBold | 18 / 24 | Sub-sections, sheet titles |
-| `bodyLg` | Inter Regular | 17 / 26 | Long-form reading |
-| `body` | Inter Regular | 15 / 22 | Default |
-| `bodyMed` / `bodySemi` | Inter 500 / 600 | 15 / 22 | Emphasis in body |
-| `label` | Inter SemiBold | 13 / 18 | Buttons, metadata, chips |
-| `caption` | Inter Bold | 11 / 14, +0.5 tracking | Eyebrows, badges, timestamps |
-| `num` | Inter SemiBold, tabular | 14 | Any number that changes in place |
+| `display` | Alexandria Bold | 30 / 38 (44 / 54 on desktop heroes) | Screen titles, the lead story |
+| `title` | Alexandria SemiBold | 21 / 28 | Section titles |
+| `heading` | Alexandria SemiBold | 16 / 23 | Item titles, small section heads |
+| `bodyLg` | Plex Regular | 17 / 27 | Long-form reading |
+| `body` | Plex Regular | 15 / 23 | Default |
+| `bodyMed` / `bodySemi` | Plex 500 / 600 | 15 / 23 | Emphasis in body |
+| `label` | Plex SemiBold | 14 / 19 | Controls, values that matter |
+| `meta` | Plex Regular | 14 / 20 | Supporting text under a title |
+| `caption` | Plex SemiBold | 12 / 16 | Badges, timestamps |
+| `num` | Plex SemiBold, tabular | 15 | Any number that changes in place |
 
 Rules:
 
 - **Never** write `fontSize`/`fontFamily` ad hoc. Use `AppText variant=…`. Size overrides
   are allowed sparingly for hero type; families are not.
-- **Uppercase + tracking is for eyebrows only** (`caption`): PASSPORT, LIVE AROUND YOU,
-  CITIES EXPLORED. Never uppercase body copy.
-- **Weight is not a family.** Each weight is its own loaded TTF; `fontWeight` is a no-op.
-- **Arabic routes automatically** to IBM Plex Sans Arabic at matching weight via
-  `fontForVariant`. Never hardcode a Latin family where user content renders.
-- **Tabular numerals** for anything that ticks (timers, counters, clock columns) so digits
-  don't jitter.
+- **Sentence case everywhere.** No uppercase labels, no letter-spacing. The one exception
+  is the PURDAY wordmark, which is spaced like the logo. Section names are `heading` or
+  `title`, not small capitals.
+- **Supporting text is regular weight** (`meta`), so the title above it carries the row.
+- **Weight is not a family.** Each weight is its own loaded file; `fontWeight` is a no-op.
+- **Arabic routes automatically** at matching weight via `fontForVariant`, also when a
+  line mixes Arabic with Latin names. Never hardcode a Latin family where user content renders.
+- **Tabular numerals** for anything that ticks.
 
 ---
 
 ## 9. Color language
 
-Dark is the only theme, by design — a cinematic night surface that lets photography lead.
+From the city and the logo: Algiers is "la blanche", white walls among trees. The page is
+**limewashed ivory with forest ink**. Light is the default on the web; dark is a full
+second theme (Settings, or the device's choice) that keeps the same roles.
+`lib/theme/tokens.js` is the source.
 
-**Surfaces.** `bgBase #0B1220` (deep Mediterranean night-blue — blue, never grey) →
-`bgElevated #131C2E` → `bgElevated2 #1B2740`. **Elevation on dark reads as a border, not
-a shadow**: use `line #1F2A3C` hairlines, not drop shadows.
+| Role | Light | Dark |
+|---|---|---|
+| Page `bgBase` | `#FAF9F2` ivory | `#0F1611` |
+| Surface `bgElevated` (sheets, inputs) | `#FFFFFF` | `#182019` |
+| Pressed / placeholder `bgElevated2` | `#F0EFE3` | `#232D25` |
+| Hairline `line` / visible border `lineStrong` | `#DEDDCE` / `#8C9182` | `#2B362D` / `#6D7A6E` |
+| Text `textHi` / `textLo` / `textMute` | `#17221A` / `#4A564C` / `#626D62` | `#F3F3E9` / `#B4BEB2` / `#94A094` |
+| Primary `accent` (one action per screen) | `#1D4A31` forest | `#CBE94A` lime |
+| Secondary `accent2` (links) | `#546A12` olive | `#A9CF86` |
+| `success` · `warning` · `danger` · `info` | `#1E7340` · `#8A5300` · `#B3261E` · `#2A5D70` | `#6CCB8D` · `#E9B65A` · `#F2857C` · `#8FC1D4` |
 
-**Text.** `textHi #F2F4F8` (~15:1) → `textLo #9AA6B8` (~6.3:1) → `textMute #6B7890`
-(disabled/tertiary only — never for content someone must read).
+The same in both themes:
 
-**Accents, and the discipline around them.**
+- **`mark #CBE94A` lime is a highlighter, never a text colour.** It fills what is selected,
+  new or about to start, and always carries `onMark #14210F` forest text. Selected chips,
+  the active tab, the active rail item, "starts in 40 min", "Just added".
+- **`live #D42A47`** is the hot end of the logo's ribbon, and is used **only** for
+  something happening now (an event between its start and its known end, an outing that
+  was started). Never for errors, never for decoration.
+- **`forest #1D4A31`** is the one solid colour block: the Radar band, the Drop, the
+  Passport. One per screen region.
+- Over photography: `onPhoto` / `onPhotoLo` on a `glass` control or the scrim. Text on an
+  image never sits raw.
+- The logo keeps its own orange-to-violet gradient. Nothing in the interface copies it.
+- **Category colours** are natural pigments (`CATEGORY_COLORS`), used as a small key or a
+  photo fallback, never as large fills.
 
-- `accent #E8894A` — warm Algerian light. **One accent moment per screen.** It marks the
-  single most important action. Two primary buttons in view means one is wrong.
-- `accent2 #4FA3C7` — sea-blue. Links, secondary highlights, contextual actions.
-- `onAccent #0B1220` — always dark on a warm fill.
-
-**Semantic, non-negotiable.** `danger #E5605E` destructive · `success #4FBE8F` ·
-`star #F0B54A` ratings · **live green `#22C55E`** — reserved exclusively for verified
-liveness. It must never be used for generic success, or the Live badge stops meaning
-anything.
-
-**Over photography** use `glass` + `glassBorder` pills and the three-stop scrim
-(`scrimTop → scrimMid → scrimBottom`). Text on an image always sits on a scrim or a glass
-pill — never raw.
-
-**Category colours** come from `CATEGORY_COLORS`, used at low alpha for fills
-(`${tint}1A`) and mid alpha for borders (`${tint}88`).
+No glow, no drop shadows for decoration, no glass blur, no gradients except the photo scrim.
 
 ---
 
@@ -323,19 +355,38 @@ pill — never raw.
 
 ```
 space   xs 4 · sm 8 · md 12 · base 16 · lg 20 · xl 24 · xxl 32 · huge 48
-radius  sm 8 · md 12 · lg 16 · xl 22 · pill 999
+radius  sm 3 · md 6 · lg 6 · xl 8 · pill 999
 motion  fast 120 · base 220 · slow 360
 stroke  1.75  (every icon, no exceptions)
 ```
 
-- **`space.base` (16) is the screen gutter.** Everything aligns to it.
-- Prefer `gap` over margin chains.
-- **Radius by role**, not by whim: `sm` tags/badges · `md` inputs, rows, list cards ·
-  `lg` content cards, sheets · `xl` modals, feature cards · `pill` chips and buttons.
-- **No magic numbers for rhythm.** A raw number is acceptable only for a fixed physical
-  shape (a 76 px stamp circle, a 260 px cover) — never for spacing or corners.
-- Icons: `Icon`/`NavIcons` at `strokeW 1.75`. Sizes cluster at 13/15/18/20/22 — pick the
-  nearest, don't invent.
+- **Shape comes from the logo**, a square-cut ribbon that ends in a pin: corners are tight
+  (`sm` for photos, controls and badges; `md` for inputs and buttons). Full rounds (`pill`)
+  are only for things that are round: avatars, status dots, pins, the counter on a bell.
+- **Not everything is a card.** Group with hairlines, whitespace and headings. A boxed card
+  is for something that is truly a separate object.
+- **`space.base` (16) is the phone gutter**; desktop uses `useLayout().gutter`.
+- Prefer `gap` over margin chains. No magic numbers for rhythm.
+- Icons: `Icon`/`NavIcons` at `strokeW 1.75`. No emoji as icons in the interface.
+
+### Signature devices (each one shows a real value)
+
+- **Date slab** (`components/events/EventRow.js`): a calendar leaf on every event and
+  dated outing. Lime while it is live or starting soon, forest otherwise.
+- **Route mark** (`components/ui/RouteMark.js`): the logo's ribbon laid flat, one square
+  per stop ending in a pin. It counts real stops; it never decorates.
+- **Spot marks** on a Drop: one per allocated spot, filled as they are really claimed.
+
+### Event status (`lib/events/status.js`)
+
+Every status is computed from the row, and is absent when the fact is:
+`live` (started, with a known end not yet passed; no end time means "Started", never
+LIVE), `soon` (within 3 hours, with real minutes), `today`, `upcoming`, `ended`,
+`justAdded` (listed within 3 days and still to come). `exclusive`, `fewLeft` (20% or
+less of a real allocation) and `soldOut` exist only for Drops. `cancelled` / `postponed`
+render only if the event row carries that status; the `events` table has no such column
+today, so they never appear until a migration adds one. Only `live` moves, and only as a
+slow 1.4 s breath that stops under Reduce Motion.
 
 ---
 

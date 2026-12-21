@@ -18,7 +18,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
     <Modal visible={visible} animationType="slide" onRequestClose={onClose}>
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
         <View style={styles.topBar}>
-          <TouchableOpacity onPress={onClose} hitSlop={10}><AppText variant="label" color={colors.textLo} style={styles.close}>{t('common.cancel')}</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={onClose} hitSlop={10}><AppText variant="meta" color={colors.textLo} style={styles.close}>{t('common.cancel')}</AppText></TouchableOpacity>
           <AppText variant="heading">{t('coordination.addStop')}</AppText>
           <View style={{ width: 54 }} />
         </View>

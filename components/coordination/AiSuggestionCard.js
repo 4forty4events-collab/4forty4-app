@@ -3,7 +3,7 @@ import { View, TouchableOpacity, Pressable, Animated, ActivityIndicator, StyleSh
 import { useLocale } from '../../providers/LocaleProvider';
 import { formatVenueTitle } from '../../lib/format';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
 
 // Each recommendation slides in after the previous one — the "AI composing your day"
 // reveal. Collapses to an instant show under Reduce Motion.
@@ -45,12 +45,12 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
     return (
       <View style={styles.target}>
         <View style={[styles.thumb, isEvent ? styles.thumbEvent : styles.thumbVenue]}>
-          <AppText style={styles.thumbGlyph}>{isEvent ? '🎫' : '📍'}</AppText>
+          <Icon name={isEvent ? 'calendar' : 'pin'} size={20} color={colors.textMute} />
         </View>
         <Pressable style={styles.targetText} onPress={() => onOpen?.(node.kind, node.id)}>
           {slot ? <AppText variant="caption" color={colors.accent2} numberOfLines={1} style={styles.slot}>{slot}</AppText> : null}
           <AppText variant="bodySemi" numberOfLines={1}>{formatVenueTitle(node.title) ?? (isEvent ? t('misc.event') : t('misc.venue'))}</AppText>
-          {node.subtitle ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
+          {node.subtitle ? <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.targetSub}>{node.subtitle}</AppText> : null}
         </Pressable>
         <Pressable accessibilityRole="button" onPress={() => toggleSave(node)} hitSlop={6} style={styles.iconBtn} accessibilityLabel={on ? t('misc.unsave') : t('misc.save')}>
           <Icon name="heart" size={18} color={on ? colors.danger : colors.textMute} fill={on} />
@@ -70,7 +70,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
         <View style={styles.brandMark}><Icon name="spark" size={13} color="#fff" fill /></View>
         <AppText variant="bodySemi" color={colors.accent2}>{t('out.purdayAi')}</AppText>
       </View>
-      {p.for_title ? <AppText variant="caption" color={colors.textMute} style={styles.body}>ALTERNATIVE TO {String(p.for_title).toUpperCase()}</AppText> : null}
+      {p.for_title ? <AppText variant="meta" color={colors.textLo} style={styles.body}>{t('out.suggestedAlt', { s: p.for_title })}</AppText> : null}
       {message.body ? <AppText variant="body" color={colors.textLo} style={styles.body}>{message.body}</AppText> : null}
 
       {items ? (
@@ -94,15 +94,15 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
 }
 
 const styles = StyleSheet.create({
-  card: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: 'rgba(79,163,199,0.35)', borderRadius: radius.lg, padding: space.base, marginVertical: space.sm },
+  card: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: tint(colors.accent2, 0.35), borderRadius: radius.lg, padding: space.base, marginVertical: space.sm },
   header: { flexDirection: 'row', alignItems: 'center', gap: 7, marginBottom: 6 },
   brandMark: { width: 22, height: 22, borderRadius: 11, backgroundColor: colors.accent2, alignItems: 'center', justifyContent: 'center' },
   body: { marginBottom: space.md, lineHeight: 21 },
   timeline: { gap: space.sm, marginBottom: space.md },
   target: { flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated2, borderRadius: radius.md, padding: space.sm },
   thumb: { width: 44, height: 44, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center' },
-  thumbVenue: { backgroundColor: 'rgba(232,137,74,0.18)' },
-  thumbEvent: { backgroundColor: 'rgba(79,163,199,0.18)' },
+  thumbVenue: { backgroundColor: tint(colors.accent, 0.18) },
+  thumbEvent: { backgroundColor: tint(colors.accent2, 0.18) },
   thumbGlyph: { fontSize: 18 },
   targetText: { flex: 1 },
   slot: { marginBottom: 2 },

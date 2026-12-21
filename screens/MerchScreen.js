@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useSession } from '../providers/SessionProvider';
-import { AppText, colors, space, radius, fonts, useLayout, columnsFor } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, columnsFor, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { LookbookCard } from '../components/merch/LookbookCard';
 import { TipJarCard } from '../components/merch/TipJarCard';
@@ -110,16 +110,16 @@ const styles = StyleSheet.create({
   content: { paddingHorizontal: space.lg, paddingTop: space.md },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.lg },
 
-  brandKicker: { letterSpacing: 2.4, marginBottom: space.sm },
+  brandKicker: { marginBottom: space.sm },
   h1: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.textHi },
   h1sub: { fontFamily: fonts.display, fontSize: 40, lineHeight: 46, color: colors.accent },
   lede: { marginTop: space.base, lineHeight: 25 },
 
-  pledge: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: space.lg, backgroundColor: 'rgba(79,190,143,0.09)', borderWidth: 1, borderColor: 'rgba(79,190,143,0.3)', borderRadius: radius.md, paddingVertical: space.md, paddingHorizontal: space.base },
+  pledge: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: space.lg, backgroundColor: tint(colors.success, 0.09), borderWidth: 1, borderColor: tint(colors.success, 0.3), borderRadius: radius.md, paddingVertical: space.md, paddingHorizontal: space.base },
   pledgeDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.success },
   pledgeText: { flex: 1, lineHeight: 19 },
 
-  sectionLabel: { marginTop: space.huge, marginBottom: space.lg, letterSpacing: 2 },
+  sectionLabel: { marginTop: space.huge, marginBottom: space.lg },
 
   footer: { marginTop: space.sm, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, paddingTop: space.lg },
   footerHead: { letterSpacing: 0.3 },

@@ -19,7 +19,7 @@ import { CATEGORIES } from '../lib/categories';
 import { setVenueCurated } from '../lib/curation';
 import { uploadBlobToR2 } from '../lib/r2';
 import { AddGalleryPhotoSheet } from '../components/curation/AddGalleryPhotoSheet';
-import { colors, fonts } from '../lib/theme';
+import { colors, fonts, tint, radius } from '../lib/theme';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { Spinner } from '../components/ui/Spinner';
 
@@ -1037,13 +1037,13 @@ const styles = StyleSheet.create({
   multiline: { minHeight: 90, textAlignVertical: 'top' },
   row: { flexDirection: 'row', gap: 8 },
   wrapRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: 999, paddingVertical: 7, paddingHorizontal: 13, marginBottom: 8 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 13, marginBottom: 8 },
   chipActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   chipText: { fontSize: 13, fontFamily: fonts.bodySemi, color: colors.textLo },
   chipTextActive: { color: colors.onAccent },
   imagePicker: { borderWidth: 1, borderColor: colors.line, borderStyle: 'dashed', borderRadius: 10, padding: 20, alignItems: 'center', justifyContent: 'center', minHeight: 56 },
   imagePickerText: { fontSize: 14, fontFamily: fonts.bodySemi, color: colors.accent },
-  scrapedImageBtn: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 8, padding: 8, borderWidth: 1, borderColor: 'rgba(79,163,199,0.35)', backgroundColor: 'rgba(79,163,199,0.12)', borderRadius: 10 },
+  scrapedImageBtn: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 8, padding: 8, borderWidth: 1, borderColor: tint(colors.accent2, 0.35), backgroundColor: tint(colors.accent2, 0.12), borderRadius: 10 },
   scrapedThumb: { width: 44, height: 44, borderRadius: 8, backgroundColor: colors.bgElevated2 },
   scrapedImageText: { fontSize: 14, fontFamily: fonts.bodySemi, color: colors.accent2 },
   imageBlock: { gap: 8 },
@@ -1078,7 +1078,7 @@ const styles = StyleSheet.create({
   sectionHeading: { fontSize: 18, fontFamily: fonts.displaySemi, color: colors.textHi, marginTop: 16 },
   contactHint: { fontSize: 12, fontFamily: fonts.body, color: colors.textMute, marginTop: 4, lineHeight: 17 },
   flagsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginBottom: 12 },
-  flagBadge: { backgroundColor: 'rgba(240,181,74,0.14)', borderColor: 'rgba(240,181,74,0.4)', borderWidth: 1, borderRadius: 6, paddingVertical: 4, paddingHorizontal: 8 },
+  flagBadge: { backgroundColor: tint(colors.star, 0.14), borderColor: tint(colors.star, 0.4), borderWidth: 1, borderRadius: 6, paddingVertical: 4, paddingHorizontal: 8 },
   flagBadgeText: { fontSize: 11, fontFamily: fonts.bodySemi, color: colors.star },
   publishButton: { backgroundColor: colors.accent, padding: 16, borderRadius: 12, alignItems: 'center', marginTop: 28 },
   publishButtonText: { color: colors.onAccent, fontSize: 16, fontFamily: fonts.bodyBold },

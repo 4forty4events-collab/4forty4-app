@@ -34,11 +34,11 @@ export function AroundPlanPanel({ tripId, market, items, isMember, onOpen }) {
   return (
     <View style={styles.wrap}>
       <AppText variant="heading" accessibilityRole="header">{t('now.aroundTitle')}</AppText>
-      <AppText variant="label" color={colors.textLo}>{t('now.aroundSub')}</AppText>
+      <AppText variant="meta" color={colors.textLo}>{t('now.aroundSub')}</AppText>
       {groups.map((g) => (
         <View key={g.stop.id} style={styles.group}>
           <AppText variant="caption" color={colors.textMute} style={styles.groupHead}>
-            {(g.timed ? t('now.afterStop', { stop: g.stop.title, time: g.after }) : t('now.nearStop', { stop: g.stop.title })).toUpperCase()}
+            {g.timed ? t('now.afterStop', { stop: g.stop.title, time: g.after }) : t('now.nearStop', { stop: g.stop.title })}
           </AppText>
           {g.ideas.map((idea) => {
             const it = idea.item;
@@ -51,7 +51,7 @@ export function AroundPlanPanel({ tripId, market, items, isMember, onOpen }) {
                   <CoverImage uri={it.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other} />
                   <View style={{ flex: 1, minWidth: 0 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{it.title}</AppText>
-                    <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(it.category, t)} · {t('now.walk', { n: idea.walkMins })}</AppText>
+                    <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{catText(it.category, t)} · {t('now.walk', { n: idea.walkMins })}</AppText>
                     {status ? <AppText variant="label" color={colors.success} numberOfLines={1}>{status}</AppText> : null}
                   </View>
                 </Pressable>
@@ -84,6 +84,6 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   main: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md, minWidth: 0 },
   thumb: { width: 52, height: 52, borderRadius: radius.sm },
-  suggest: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 14 },
+  suggest: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 8, paddingHorizontal: 14 },
   suggestDone: { backgroundColor: 'transparent', borderWidth: 1, borderColor: colors.line },
 });

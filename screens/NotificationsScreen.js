@@ -1,20 +1,22 @@
 import React, { useCallback, useMemo, useState } from 'react';
+import { Chip } from '../components/ui/Chip';
+import { Icon } from '../components/ui/Icon';
 import { View, FlatList, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useNotifications, useMarkAllRead, useMarkRead, useActorProfiles } from '../lib/notifications/hooks';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space } from '../lib/theme';
+import { AppText, colors, space, radius } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
-const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite']);
+const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday']);
 const TYPE_ICON = {
-  event_reminder: '⏰', nearby_alert: '📍', recommendation: '✨', organizer_update: '📢',
-  radar_alert: '📡', registration_closing: '📅', date_approaching: '📅', feedback_prompt: '📝',
-  message: '💬', story_like: '❤️', new_follower: '👤', trip_invite: '🧭',
+  event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
+  radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
+  message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass', birthday: 'gift',
 };
 const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 
@@ -29,11 +31,11 @@ function relativeTime(iso, t) {
 }
 
 // The server writes these in English. When we know who acted, say it in the app's language.
-const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite' };
+const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite', birthday: 'ntf.birthday' };
 function wording(n, actor, t) {
   const key = n.type === 'message' && /request$/.test(n.title ?? '') ? 'ntf.request' : PERSON_KEYS[n.type];
   if (!key || !actor?.name) return { title: n.title, body: n.body };
-  return { title: t(key, { name: actor.name }), body: n.type === 'new_follower' || key === 'ntf.request' ? null : n.body };
+  return { title: t(key, { name: actor.name }), body: n.type === 'new_follower' || n.type === 'birthday' || key === 'ntf.request' ? null : n.body };
 }
 
 export default function NotificationsScreen({ navigation }) {
@@ -72,12 +74,12 @@ export default function NotificationsScreen({ navigation }) {
         {actor ? (
           <Avatar url={actor.avatarUrl} name={actor.name} size={40} />
         ) : (
-          <View style={styles.iconWrap}><AppText style={styles.icon}>{TYPE_ICON[n.type] ?? '🔔'}</AppText></View>
+          <View style={styles.iconWrap}><Icon name={TYPE_ICON[n.type] ?? 'bell'} size={20} color={colors.accent} /></View>
         )}
         <View style={styles.body}>
           <AppText variant="caption" color={colors.textMute}>{relativeTime(n.createdAt, t)}</AppText>
           <AppText variant="bodySemi" numberOfLines={2} style={styles.title}>{title}</AppText>
-          {body ? <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.text}>{body}</AppText> : null}
+          {body ? <AppText variant="meta" color={colors.textLo} numberOfLines={2} style={styles.text}>{body}</AppText> : null}
         </View>
         {!n.isRead ? <View style={styles.dot} /> : null}
       </TouchableOpacity>
@@ -90,7 +92,7 @@ export default function NotificationsScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
         <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('ppl.back')} onPress={() => navigation.goBack()} hitSlop={10}>
-          <AppText style={styles.back}>‹</AppText>
+          <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>
         <TouchableOpacity accessibilityRole="button" accessibilityState={{ disabled: markAll.isPending || allRead }} onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
@@ -98,12 +100,8 @@ export default function NotificationsScreen({ navigation }) {
         </TouchableOpacity>
       </View>
 
-      <View style={styles.tabs} role="tablist">
-        {TABS.map(([key, label]) => (
-          <Pressable key={key} accessibilityRole="tab" accessibilityState={{ selected: tab === key }} style={[styles.tab, tab === key && styles.tabOn]} onPress={() => setTab(key)}>
-            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(label)}</AppText>
-          </Pressable>
-        ))}
+      <View style={styles.tabs} >
+        {TABS.map(([key, label]) => <Chip key={key} label={t(label)} selected={tab === key} onPress={() => setTab(key)} />)}
       </View>
 
       {isLoading ? (
@@ -132,12 +130,10 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   back: { fontSize: 26, color: colors.textHi },
   tabs: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
-  tab: { paddingVertical: 7, paddingHorizontal: 16, borderRadius: 999, borderWidth: 1, borderColor: colors.line },
-  tabOn: { backgroundColor: colors.bgElevated, borderColor: colors.accent2 },
   content: { paddingVertical: space.sm },
   card: { flexDirection: 'row', alignItems: 'flex-start', gap: space.md, paddingVertical: space.base, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   cardUnread: { backgroundColor: colors.bgElevated },
-  iconWrap: { width: 40, height: 40, borderRadius: 20, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
+  iconWrap: { width: 40, height: 40, borderRadius: radius.sm, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
   icon: { fontSize: 20 },
   body: { flex: 1 },
   title: { marginTop: 3 },

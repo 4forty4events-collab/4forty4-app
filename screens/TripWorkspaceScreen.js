@@ -32,8 +32,10 @@ import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
-import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { intlLocale } from '../lib/i18n/intl';
+import { SurpriseBanner } from '../components/birthdays/SurpriseBanner';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { PeopleSheet } from '../components/coordination/PeopleSheet';
@@ -237,7 +239,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       onError: (e) => Alert.alert(t('out.err_end'), String(e?.message ?? e)),
     });
     const msg = t('out.endQ');
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) finish(); return; }
     Alert.alert(t('live.end'), msg, [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('live.end'), style: 'destructive', onPress: finish },
@@ -366,7 +367,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     const doIt = () => setStatus.mutate(next);
     if (next === 'active') { doIt(); return; }
     const msg = t('out.cancelQ');
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) doIt(); return; }
     Alert.alert(t('out.cancelOuting'), msg, [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('out.markCancelled'), style: 'destructive', onPress: doIt },
@@ -375,7 +375,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   const confirmDeletePlan = () => {
     const doDelete = () => adminDelete.mutate(tripId, { onSuccess: () => navigation.goBack() });
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(t('coordination.deletePlanConfirm'))) doDelete(); return; }
     Alert.alert(t('coordination.deletePlan'), t('coordination.deletePlanConfirm'), [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('coordination.deletePlan'), style: 'destructive', onPress: doDelete },
@@ -531,7 +530,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           {it.coverImageUrl ? (
             <Image source={{ uri: imageVariant(it.coverImageUrl, 'w800') }} style={styles.stopThumb} />
           ) : (
-            <View style={[styles.stopThumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{isEvent ? '🎫' : '📍'}</AppText></View>
+            <View style={[styles.stopThumb, styles.thumbFallback]}><Icon name={isEvent ? 'calendar' : 'pin'} size={20} color={colors.textMute} /></View>
           )}
           <View style={styles.itemText}>
             {it.note ? <AppText variant="caption" color={colors.accent2} numberOfLines={1}>{it.note}</AppText> : null}
@@ -631,7 +630,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             </View>
           ) : null}
           <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>
-          {m.pinnedAt ? <AppText variant="caption" color={mine ? colors.onAccent : colors.textMute}>📌 Pinned</AppText> : null}
+          {m.pinnedAt ? <AppText variant="caption" color={mine ? colors.onAccent : colors.textMute}>{t('coordination.pinned')}</AppText> : null}
         </Pressable>
         {m.reactions?.length ? (
           <View style={[styles.reactRow, mine && styles.reactRowMine]}>
@@ -718,7 +717,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             const showTimes = items.some((it) => it.startTime);
             return (
               <View key={day} style={styles.daySection}>
-                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{day}</AppText> : null}
+                {day !== '—' ? <AppText variant="heading" color={colors.accent2} style={styles.dayLabel}>{/^\d{4}-\d{2}-\d{2}$/.test(day) ? new Date(`${day}T12:00:00`).toLocaleDateString(intlLocale(), { weekday: 'long', day: 'numeric', month: 'long' }) : day}</AppText> : null}
                 {items.map((it, idx) => renderStop(it, items, idx, showTimes))}
               </View>
             );
@@ -728,7 +727,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
               {adminDelete.isPending
                 ? <ActivityIndicator accessibilityLabel={t('out.loading')} color={colors.danger} />
-                : <AppText variant="label" color={colors.danger}>🗑  {t('coordination.deletePlan')}</AppText>}
+                : <AppText variant="label" color={colors.danger}>{t('coordination.deletePlan')}</AppText>}
             </TouchableOpacity>
           ) : null}
         </ScrollView>
@@ -739,7 +738,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       {canEdit && friendCount === 0 ? (
         <View style={styles.togetherBox}>
           <AppText variant="bodySemi">{t('ppl.togetherTitle')}</AppText>
-          <AppText variant="label" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
           <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" style={styles.togetherBtn} hitSlop={4}>
             <AppText variant="label" color={colors.accent}>{t('ppl.addTitle')}</AppText>
           </Pressable>
@@ -780,7 +779,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={90}>
           {pinned ? (
             <View style={styles.pinnedBar}>
-              <AppText variant="caption" color={colors.accent2}>📌 PINNED</AppText>
+              <AppText variant="caption" color={colors.accent2}>{t('coordination.pinned')}</AppText>
               <AppText variant="body" color={colors.textHi} numberOfLines={2}>{pinned.body ?? '…'}</AppText>
             </View>
           ) : null}
@@ -862,7 +861,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       <SafeAreaView style={[styles.container, styles.unavailable]} edges={['top', 'left', 'right']}>
         <AppText variant="title" style={{ textAlign: 'center' }}>{t('out.unavailable')}</AppText>
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
-          {itinError ? "It couldn't be loaded. Check your connection and try again." : "It may have been cancelled, or you're no longer part of it."}
+          {itinError ? t('out.unavailLoad') : t('out.unavailGone')}
         </AppText>
         <Button label={t('pp.goOutings')} full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
       </SafeAreaView>
@@ -876,16 +875,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       <View style={styles.hero}>
         {heroCover
           ? <Image source={{ uri: imageVariant(heroCover, 'w1600') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
-          : <LinearGradient colors={['#3A2350', '#7A2A57', '#B8532E']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
-        <LinearGradient colors={['rgba(8,12,20,0.4)', 'rgba(8,12,20,0.1)', 'rgba(8,12,20,0.96)']} style={StyleSheet.absoluteFill} pointerEvents="none" />
+          : <LinearGradient colors={[colors.forest, colors.forest]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
+        <LinearGradient colors={[tint(colors.shade, 0.4), tint(colors.shade, 0.1), tint(colors.shade, 0.96)]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color="#fff" /></Pressable>
+          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
           {myParticipant ? (
             <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
-              <Icon name="spark" size={13} color="#fff" />
+              <Icon name="people" size={15} color={colors.onPhoto} />
               <AppText variant="caption" color="#fff">{(itin?.participants ?? []).length === 1 ? t('ppl.people1') : t('ppl.people', { n: (itin?.participants ?? []).length })}</AppText>
             </Pressable>
-          ) : friendCount ? <View style={styles.heroMembers}><Icon name="spark" size={13} color="#fff" /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
+          ) : friendCount ? <View style={styles.heroMembers}><Icon name="people" size={15} color={colors.onPhoto} /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
         </View>
         <View style={styles.heroBody}>
           {isCancelled ? (
@@ -904,72 +903,49 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       </View>
 
-      {/* Blueprint (public) card — owners share the outing as a cloneable blueprint. */}
-      {isOwner ? (
-        <View style={styles.blueprintCard}>
-          <View style={styles.blueprintIconWrap}><Icon name="spark" size={16} color={colors.accent} fill /></View>
-          <View style={{ flex: 1 }}>
-            <AppText variant="bodySemi">{t('coordination.publicBlueprint')}</AppText>
-            <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{isPublic ? t('out.publicClone') : t('coordination.publicHint')}</AppText>
-          </View>
-          <Switch accessibilityLabel={t('coordination.publicBlueprint')} value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
-        </View>
-      ) : isPublic ? (
-        <View style={styles.blueprintCard}>
-          <View style={styles.blueprintIconWrap}><Icon name="spark" size={16} color={colors.accent} fill /></View>
-          <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('out.publicBlueprint')}</AppText>
-        </View>
-      ) : null}
+      <SurpriseBanner trip={trip} isOwner={isOwner} />
 
-      {/* Outing meta — a real budget bar (owner-set target vs the stops' per-person
-          prices) and the owner's cancel switch. Hidden entirely when there's nothing
-          to show, so an outing with no budget never renders an empty bar. */}
-      {(budgetTotal > 0 || isOwner) ? (
-        <View style={styles.metaCard}>
+      {/* What the owner can do with the outing: start it, budget it, share it, cancel it. */}
+      {(budgetTotal > 0 || isOwner || isPublic) ? (
+        <View style={styles.controls}>
           {budgetTotal > 0 ? (
-            <>
+            <View style={styles.budget}>
               <View style={styles.metaTop}>
-                <AppText variant="caption" color={colors.textMute}>{t('out.budget')}</AppText>
-                <AppText variant="caption" color={overBudget ? colors.danger : colors.textLo}>
+                <AppText variant="label">{t('out.budget')}</AppText>
+                <AppText variant="meta" color={overBudget ? colors.danger : colors.textLo}>
                   {totals.isEstimate ? '~' : ''}{Math.round(spent)} / {Math.round(budgetTotal)} {trip?.currency ?? ''}
-                  {totals.unpriced ? ` · ${totals.unpriced} unpriced` : ''}
+                  {totals.unpriced ? ` · ${t('out.unpriced', { n: totals.unpriced })}` : ''}
                 </AppText>
               </View>
               <View style={styles.budgetTrack}>
                 <View style={[styles.budgetFill, { width: `${budgetPct}%` }, overBudget && styles.budgetOver]} />
               </View>
-            </>
+            </View>
           ) : null}
           {isOwner ? (
             <View style={styles.metaActions}>
-              <TouchableOpacity
-                style={styles.metaPill}
-                onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }}
-              >
-                <AppText variant="caption" color={colors.textLo}>{budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget')}</AppText>
-              </TouchableOpacity>
-              <TouchableOpacity style={styles.metaPill} onPress={confirmCancelOuting} disabled={setStatus.isPending}>
-                <AppText variant="caption" color={isCancelled ? colors.accent2 : colors.danger}>
-                  {isCancelled ? t('out.restore') : t('out.cancelOuting')}
-                </AppText>
-              </TouchableOpacity>
-              {/* Starting is only offered when there is actually something to start:
-                  not on a cancelled or already-finished outing, and not on an empty
-                  itinerary, where "live" would mean nothing. */}
+              {/* Starting is only offered when there is something to start. */}
               {!isCancelled && !isLive && !isCompleted && (itin?.items?.length ?? 0) > 0 ? (
-                <TouchableOpacity
-                  style={[styles.metaPill, styles.metaPillGo]}
-                  onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert(t('out.err_start'), String(e?.message ?? e)) })}
-                  disabled={startOuting.isPending}
-                  accessibilityRole="button"
-                  accessibilityLabel={t('out.startA11y')}
-                >
-                  <AppText variant="caption" color={colors.onAccent}>
-                    {startOuting.isPending ? t('out.starting') : t('out.start')}
-                  </AppText>
-                </TouchableOpacity>
+                <Button full={false} label={startOuting.isPending ? t('out.starting') : t('out.start')} onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert(t('out.err_start'), String(e?.message ?? e)) })} disabled={startOuting.isPending} />
               ) : null}
+              <Button full={false} variant="secondary" label={budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget')} onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }} />
+              <Pressable onPress={confirmCancelOuting} disabled={setStatus.isPending} accessibilityRole="button" style={styles.quietLink} hitSlop={6}>
+                <AppText variant="label" color={isCancelled ? colors.accent2 : colors.danger}>{isCancelled ? t('out.restore') : t('out.cancelOuting')}</AppText>
+              </Pressable>
             </View>
+          ) : null}
+          {isOwner && trip?.isSurprise ? (
+            <AppText variant="meta" color={colors.textLo} style={styles.shareRow}>{t('bd.noPublic')}</AppText>
+          ) : isOwner ? (
+            <View style={styles.shareRow}>
+              <View style={{ flex: 1 }}>
+                <AppText variant="label">{t('coordination.publicBlueprint')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{isPublic ? t('out.publicClone') : t('coordination.publicHint')}</AppText>
+              </View>
+              <Switch accessibilityLabel={t('coordination.publicBlueprint')} value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.lineStrong }} thumbColor={colors.bgElevated} />
+            </View>
+          ) : isPublic ? (
+            <AppText variant="meta" color={colors.textLo} style={styles.shareRow}>{t('out.publicBlueprint')}</AppText>
           ) : null}
         </View>
       ) : null}
@@ -1029,7 +1005,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       ) : null}
 
-      <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []}
+      <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []} exclude={trip?.isSurprise && trip?.honoreeId ? [trip.honoreeId] : undefined}
         userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); navigation.goBack(); }} />
       <OutingSummarySheet
         visible={summaryOpen}
@@ -1156,26 +1132,24 @@ const styles = StyleSheet.create({
   back: { fontSize: 28, color: colors.textHi },
   topTitle: { flex: 1, textAlign: 'center' },
 
-  hero: { height: 196, justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
+  hero: { height: 184, justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
   heroTop: { position: 'absolute', top: space.md, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  heroBtn: { width: 38, height: 38, borderRadius: 19, backgroundColor: 'rgba(11,18,32,0.5)', alignItems: 'center', justifyContent: 'center' },
-  togetherBox: { margin: space.base, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, gap: 4 },
+  heroBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.glass, alignItems: 'center', justifyContent: 'center' },
+  togetherBox: { margin: space.base, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, gap: 4 },
   togetherBtn: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },
-  heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.glass, borderRadius: radius.sm, minHeight: 36, paddingHorizontal: 12 },
   heroBody: { padding: space.base, gap: 3 },
   heroTitle: { fontSize: 30, lineHeight: 34 },
-  blueprintCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginHorizontal: space.base, marginTop: space.base, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
-  blueprintIconWrap: { width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(232,137,74,0.15)', alignItems: 'center', justifyContent: 'center' },
 
   tabsWrap: { padding: space.md },
   empty: { textAlign: 'center', marginTop: space.xxl },
   itinContent: { padding: space.base, paddingBottom: space.huge },
-  publicRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: space.base, marginBottom: space.base },
+  publicRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, marginBottom: space.base },
   publicHint: { marginTop: 2 },
   daySection: { marginBottom: space.lg },
   dayLabel: { marginBottom: space.sm },
   itemWrap: { borderRadius: radius.md, overflow: 'hidden', marginBottom: space.sm },
-  item: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingEnd: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
+  item: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, borderBottomWidth: 1, borderBottomColor: colors.line },
   itemMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
   thumb: { width: 46, height: 46, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   thumbFallback: { alignItems: 'center', justifyContent: 'center' },
@@ -1184,23 +1158,24 @@ const styles = StyleSheet.create({
   itemNote: { marginTop: 2 },
   itemControls: { flexDirection: 'row', alignItems: 'center', gap: space.base },
   ctrl: { fontSize: 15 },
-  addStopBtn: { borderWidth: 1.5, borderColor: colors.accent, borderStyle: 'dashed', borderRadius: radius.md, paddingVertical: 13, alignItems: 'center', marginBottom: space.base },
-  addExpBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, borderWidth: 1.5, borderColor: colors.accent, borderStyle: 'dashed', borderRadius: radius.md, paddingVertical: 14, marginBottom: space.lg },
+  addStopBtn: { borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, minHeight: 50, justifyContent: 'center', alignItems: 'center', marginBottom: space.base },
+  addExpBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, minHeight: 50, marginBottom: space.lg },
 
   heroCancelled: { alignSelf: 'flex-start', backgroundColor: colors.danger, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, marginBottom: 6 },
-  metaCard: { marginHorizontal: space.base, marginTop: space.base, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, gap: space.sm },
   metaTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   budgetTrack: { height: 7, borderRadius: 4, backgroundColor: colors.bgElevated2, overflow: 'hidden' },
   budgetFill: { height: '100%', borderRadius: 4, backgroundColor: colors.accent },
   budgetOver: { backgroundColor: colors.danger },
-  metaActions: { flexDirection: 'row', gap: space.sm },
-  heroLive: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', backgroundColor: colors.success, borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
-  heroDone: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.22)', borderRadius: radius.pill, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
-  metaPillGo: { backgroundColor: colors.accent, borderColor: colors.accent },
+  controls: { marginHorizontal: space.base, marginTop: space.base, gap: space.md },
+  budget: { gap: 6 },
+  metaActions: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm },
+  quietLink: { minHeight: 44, justifyContent: 'center', paddingHorizontal: space.sm },
+  shareRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  heroLive: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', backgroundColor: colors.live, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
+  heroDone: { alignSelf: 'flex-start', backgroundColor: 'rgba(255,255,255,0.22)', borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 10, marginBottom: 6 },
   stopSkipped: { textDecorationLine: 'line-through', color: colors.textMute },
   railDotCurrent: { backgroundColor: colors.accent, transform: [{ scale: 1.4 }] },
   railDotDone: { backgroundColor: colors.success },
-  metaPill: { borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, paddingVertical: 7, paddingHorizontal: 14 },
 
   // Vertical timeline: an optional clock column, then a rail (dot + connecting line)
   // beside each stop card.
@@ -1208,14 +1183,14 @@ const styles = StyleSheet.create({
   timeCol: { width: 46, paddingTop: 20, alignItems: 'flex-end', paddingEnd: space.xs },
   timeText: { fontVariant: ['tabular-nums'] },
   rail: { width: 22, alignItems: 'center' },
-  railDot: { width: 12, height: 12, borderRadius: 6, borderWidth: 3, borderColor: colors.accent, backgroundColor: colors.bgBase, marginTop: 24 },
-  railLine: { width: 2, flex: 1, backgroundColor: colors.line, marginTop: 2, marginBottom: -space.sm },
+  railDot: { width: 12, height: 12, borderRadius: 1, borderWidth: 3, borderColor: colors.accent, backgroundColor: colors.bgBase, marginTop: 24 },
+  railLine: { width: 2, flex: 1, backgroundColor: colors.accent, marginTop: 2, marginBottom: -space.sm },
   stopFlex: { flex: 1, marginBottom: space.sm, borderRadius: radius.md, overflow: 'hidden' },
-  stopCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.sm, paddingEnd: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },
+  stopCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, borderBottomWidth: 1, borderBottomColor: colors.line },
   stopMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
   stopThumb: { width: 56, height: 56, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   deletePlanBtn: { marginTop: space.sm, paddingVertical: space.base, alignItems: 'center', borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
-  editBackdrop: { flex: 1, justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.6)' },
+  editBackdrop: { flex: 1, justifyContent: 'center', backgroundColor: tint(colors.shade, 0.6) },
   editSheet: { marginHorizontal: space.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.lg },
   editVenue: { marginTop: 2, marginBottom: space.base },
   editInput: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgBase, paddingVertical: 11, paddingHorizontal: 14, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, marginBottom: space.sm },
@@ -1226,7 +1201,7 @@ const styles = StyleSheet.create({
   swipeDeleteText: { fontSize: 20 },
   systemMsg: { alignSelf: 'center', fontStyle: 'italic', textAlign: 'center', marginVertical: 6, paddingHorizontal: space.base },
   chatContent: { padding: space.base },
-  msgRow: { maxWidth: '82%', borderRadius: radius.lg, paddingVertical: 9, paddingHorizontal: 13, marginVertical: 4 },
+  msgRow: { maxWidth: '82%', borderRadius: radius.md, paddingVertical: 9, paddingHorizontal: 13, marginVertical: 4 },
   msgMine: { alignSelf: 'flex-end', backgroundColor: colors.accent },
   msgTheirs: { alignSelf: 'flex-start', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   msgAuthor: { marginBottom: 2 },
@@ -1237,7 +1212,7 @@ const styles = StyleSheet.create({
   quoteMine: { borderStartColor: colors.onAccent },
   reactRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 4, marginTop: -2, marginBottom: 2 },
   reactRowMine: { justifyContent: 'flex-end' },
-  reactChip: { minHeight: 32, minWidth: 32, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8, borderRadius: radius.pill, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  reactChip: { minHeight: 32, minWidth: 32, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 8, borderRadius: radius.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   reactChipMine: { borderColor: colors.accent },
   msgActions: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginVertical: 4, maxWidth: '92%' },
   seenBy: { marginTop: 2, marginBottom: 4 },
@@ -1246,12 +1221,12 @@ const styles = StyleSheet.create({
   chatClosed: { textAlign: 'center', padding: space.md, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
   hiddenComposer: { display: 'none' },
   composer: { flexDirection: 'row', alignItems: 'center', gap: space.sm, padding: space.md, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, backgroundColor: colors.bgBase },
-  composerInput: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 10, paddingHorizontal: space.base, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },
+  composerInput: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.sm, paddingVertical: 10, paddingHorizontal: space.base, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },
   sendBtn: { width: 44, height: 44, borderRadius: radius.pill, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
   plusBtn: { width: 40, height: 44, alignItems: 'center', justifyContent: 'center' },
   aiSparkBtn: { width: 44, height: 44, borderRadius: radius.pill, backgroundColor: colors.accent2, alignItems: 'center', justifyContent: 'center' },
   sendText: { fontSize: 18 },
-  askAiBtn: { height: 44, borderRadius: radius.pill, backgroundColor: colors.accent2, paddingHorizontal: 14, minWidth: 44, alignItems: 'center', justifyContent: 'center' },
+  askAiBtn: { height: 44, borderRadius: radius.sm, backgroundColor: colors.accent2, paddingHorizontal: 14, minWidth: 44, alignItems: 'center', justifyContent: 'center' },
   askAiInner: { flexDirection: 'row', alignItems: 'center', gap: 5 },
   composerDisabled: { opacity: 0.4 },
 });

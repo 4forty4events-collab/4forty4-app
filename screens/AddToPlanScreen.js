@@ -98,7 +98,7 @@ export default function AddToPlanScreen({ route, navigation }) {
           renderItem={({ item: plan }) => (
             <TouchableOpacity style={styles.planRow} onPress={() => add(plan)} activeOpacity={0.85}>
               <AppText variant="heading" style={styles.planName}>{plan.name || planTypeLabel(plan.plan_type)}</AppText>
-              <AppText variant="label" color={colors.textLo}>
+              <AppText variant="meta" color={colors.textLo}>
                 {plan.itemCount} item{plan.itemCount === 1 ? '' : 's'} · {plan.spent} / {plan.total_budget} {plan.currency}
               </AppText>
             </TouchableOpacity>

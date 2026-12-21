@@ -19,7 +19,7 @@ export function OfflineBanner({ savedAt, style }) {
   return (
     <View style={[styles.wrap, style]} role="status" aria-live="polite">
       <AppText variant="bodySemi" color={colors.textHi}>{t('off.copyTitle', { ago: agoText(savedAt, t) })}</AppText>
-      <AppText variant="label" color={colors.textLo}>{t('off.copyBody')}</AppText>
+      <AppText variant="meta" color={colors.textLo}>{t('off.copyBody')}</AppText>
     </View>
   );
 }

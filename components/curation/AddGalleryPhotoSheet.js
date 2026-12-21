@@ -3,7 +3,7 @@ import { Modal, View, Pressable, TextInput, StyleSheet } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { uploadBlobToR2 } from '../../lib/r2';
 import { compressForUpload } from '../../lib/image';
 import { Spinner } from '../ui/Spinner';
@@ -89,19 +89,19 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             {mode === 'choose' ? (
               <>
                 <Pressable onPress={pickFromDevice} disabled={busy} style={({ pressed }) => [styles.option, pressed && styles.optionPressed]}>
-                  <View style={styles.optIcon}><AppText style={styles.optEmoji}>📁</AppText></View>
+                  <View style={styles.optIcon}><Icon name="image" size={22} color={colors.accent} /></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Choose from Gallery / Device</AppText>
-                    <AppText variant="label" color={colors.textLo}>Pick a photo already on your phone.</AppText>
+                    <AppText variant="meta" color={colors.textLo}>Pick a photo already on your phone.</AppText>
                   </View>
                   <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
 
                 <Pressable onPress={() => { setMode('url'); setError(null); }} disabled={busy} style={({ pressed }) => [styles.option, pressed && styles.optionPressed]}>
-                  <View style={styles.optIcon}><AppText style={styles.optEmoji}>🔗</AppText></View>
+                  <View style={styles.optIcon}><Icon name="share" size={22} color={colors.accent} /></View>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi">Paste Web Image Link</AppText>
-                    <AppText variant="label" color={colors.textLo}>We fetch it and save it to your storage.</AppText>
+                    <AppText variant="meta" color={colors.textLo}>We fetch it and save it to your storage.</AppText>
                   </View>
                   <Icon name="forward" size={18} color={colors.textMute} />
                 </Pressable>
@@ -140,7 +140,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
             ) : null}
 
             {busy && mode === 'choose' ? (
-              <View style={styles.busyRow}><Spinner color={colors.accent} /><AppText variant="label" color={colors.textLo}>Uploading…</AppText></View>
+              <View style={styles.busyRow}><Spinner color={colors.accent} /><AppText variant="meta" color={colors.textLo}>Uploading…</AppText></View>
             ) : null}
 
             <View style={{ height: space.sm }} />
@@ -153,7 +153,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
 
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.68)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.68) },
   sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingHorizontal: space.lg, paddingTop: space.sm, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
 
@@ -171,7 +171,7 @@ const styles = StyleSheet.create({
   confirmPressed: { backgroundColor: colors.accentPress },
   confirmOff: { opacity: 0.6 },
 
-  errorBox: { marginTop: space.md, backgroundColor: 'rgba(229,96,94,0.1)', borderWidth: 1, borderColor: 'rgba(229,96,94,0.35)', borderRadius: radius.md, padding: space.md },
+  errorBox: { marginTop: space.md, backgroundColor: tint(colors.danger, 0.1), borderWidth: 1, borderColor: tint(colors.danger, 0.35), borderRadius: radius.md, padding: space.md },
   errorText: { lineHeight: 19 },
 
   busyRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, justifyContent: 'center', marginTop: space.md },

@@ -76,7 +76,7 @@ export function ExperienceMarkerCard({ item, onOpen }) {
         </View>
         <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
         {meta ? (
-          <AppText variant="label" color={colors.textLo} numberOfLines={1}>{meta}</AppText>
+          <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{meta}</AppText>
         ) : null}
         {item.hostName ? (
           <AppText variant="caption" color={colors.textMute} numberOfLines={1}>by {item.hostName}</AppText>

@@ -2,7 +2,7 @@ import React from 'react';
 import { View, TouchableOpacity, StyleSheet } from 'react-native';
 import { useGoogleAuth } from '../../lib/auth/useGoogleAuth';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { BrandLogo } from '../common/BrandLogo';
 import { Spinner } from '../ui/Spinner';
 
@@ -52,7 +52,7 @@ const styles = StyleSheet.create({
   subtitle: { textAlign: 'center', lineHeight: 22, paddingHorizontal: 6 },
   actions: { gap: space.base },
   googleBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.lg, paddingVertical: 16 },
-  googleG: { fontSize: 18, fontFamily: 'Inter_700Bold' },
+  googleG: { fontSize: 18, fontFamily: fonts.bodyBold },
   error: { lineHeight: 19 },
   guestBtn: { alignItems: 'center', paddingVertical: space.sm },
 });

@@ -28,7 +28,7 @@ export function FollowButton({ isFollowing, loading, onPress, style }) {
 }
 
 const styles = StyleSheet.create({
-  btn: { minWidth: 104, paddingVertical: 9, paddingHorizontal: space.base, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center', borderWidth: 1 },
+  btn: { minWidth: 104, paddingVertical: 9, paddingHorizontal: space.base, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center', borderWidth: 1 },
   follow: { backgroundColor: colors.accent, borderColor: colors.accent },
   following: { backgroundColor: 'transparent', borderColor: colors.line },
 });

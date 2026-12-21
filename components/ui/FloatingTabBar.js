@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { View, Text, Pressable, Animated, StyleSheet, Platform } from 'react-native';
+import { dur, ease, ND } from '../../lib/motion';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { colors, space, radius, fonts, useReducedMotion } from '../../lib/theme';
+import { colors, isDark, fonts, useReducedMotion } from '../../lib/theme';
 import { NAV_ICONS, ExploreIcon } from './NavIcons';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -16,12 +17,10 @@ const LABELS = {
   ProfileTab: 'You',        // friendly + modern, not stock "Profile"
 };
 
-const POD_PAD = 6; // pod inner padding; the capsule insets to this on all sides
+const MARK_W = 34; // the lime marker over the active tab
 
-// Custom floating navigation pod. A single fluid capsule (Animated.View) slides
-// between tabs and frames the active icon + label as one cohesive unit; inactive
-// labels sit muted so the active name shifts into sharp focus. Icon-set + names
-// are bespoke. Motion (capsule slide + icon glow) respects reduce-motion.
+// The phone's navigation: a solid bar on the bottom edge, so it never covers what you are
+// reading. A square-cut lime marker (the start of the logo's ribbon) slides to the active tab.
 export function FloatingTabBar({ state, navigation }) {
   const insets = useSafeAreaInsets();
   const { t, language } = useLocale();
@@ -30,23 +29,23 @@ export function FloatingTabBar({ state, navigation }) {
   const [podWidth, setPodWidth] = useState(0);
 
   const n = state.routes.length;
-  const tabW = podWidth ? (podWidth - POD_PAD * 2) / n : 0;
+  const tabW = podWidth ? podWidth / n : 0;
 
   // One shared value = the active index; the capsule's X is index × tabWidth.
   const anim = useRef(new Animated.Value(state.index)).current;
   useEffect(() => {
     if (reduced) { anim.setValue(state.index); return; }
-    Animated.spring(anim, { toValue: state.index, useNativeDriver: true, friction: 9, tension: 80 }).start();
+    Animated.timing(anim, { toValue: state.index, duration: dur.enter, easing: ease.standard, useNativeDriver: ND }).start();
   }, [state.index, reduced, anim]);
   // On web the pod itself mirrors for Arabic, so the capsule slides from the right.
   const rtl = Platform.OS === 'web' && language === 'ar';
   const translateX = Animated.multiply(anim, rtl ? -tabW : tabW);
 
   return (
-    <View style={[styles.wrap, { paddingBottom: Math.max(insets.bottom, 10) }]} pointerEvents="box-none">
+    <View style={[styles.wrap, { paddingBottom: insets.bottom }]} pointerEvents="box-none">
       <View style={styles.pod} onLayout={(e) => setPodWidth(e.nativeEvent.layout.width)}>
         {tabW > 0 && (
-          <Animated.View pointerEvents="none" style={[styles.capsule, { width: tabW, transform: [{ translateX }] }]} />
+          <Animated.View pointerEvents="none" style={[styles.track, { width: tabW, transform: [{ translateX }] }]}><View style={styles.mark} /></Animated.View>
         )}
 
         {state.routes.map((route, index) => {
@@ -66,8 +65,8 @@ export function FloatingTabBar({ state, navigation }) {
               aria-current={(focused) ? 'page' : undefined}
               accessibilityLabel={label}
             >
-              <View style={[styles.iconWrap, focused && styles.iconGlow]}>
-                <Icon active={focused} size={22} />
+              <View style={styles.iconWrap}>
+                <Icon active={focused} size={23} />
               </View>
               <Text numberOfLines={1} style={[styles.label, language === 'ar' && { fontFamily: fonts.arabicSemi, letterSpacing: 0 }, focused ? styles.labelOn : styles.labelOff]}>{label}</Text>
             </Pressable>
@@ -79,39 +78,13 @@ export function FloatingTabBar({ state, navigation }) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { backgroundColor: 'transparent', paddingHorizontal: space.base, paddingTop: space.sm },
-  // Frosted pill: translucent elevated fill + hairline glass border + soft lift.
-  pod: {
-    flexDirection: 'row',
-    backgroundColor: 'rgba(19,28,46,0.94)',
-    borderWidth: 1,
-    borderColor: colors.glassBorder,
-    borderRadius: radius.pill,
-    padding: POD_PAD,
-    shadowColor: '#000',
-    shadowOpacity: 0.4,
-    shadowRadius: 18,
-    shadowOffset: { width: 0, height: 10 },
-    elevation: 14,
-  },
-  // The sliding bubble — a warm accent-tinted capsule that frames icon + label.
-  capsule: {
-    position: 'absolute',
-    start: POD_PAD,
-    top: POD_PAD,
-    bottom: POD_PAD,
-    borderRadius: radius.pill,
-    backgroundColor: 'rgba(232,137,74,0.15)',
-    borderWidth: 1,
-    borderColor: 'rgba(232,137,74,0.32)',
-  },
-  tab: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 8, gap: 3 },
-  iconWrap: { width: 26, height: 24, alignItems: 'center', justifyContent: 'center' },
-  // Micro-glow on the selected icon (web/iOS; a graceful no-op on Android, where
-  // the dual-tone fill + capsule still carry the active state).
-  iconGlow: { shadowColor: colors.accent, shadowOpacity: 0.9, shadowRadius: 9, shadowOffset: { width: 0, height: 0 } },
-  // Micro-label: Inter, tiny + sharp, deliberate letter-spacing.
-  label: { fontFamily: fonts.bodySemi, fontSize: 10, letterSpacing: 0.5 },
-  labelOn: { color: colors.accent },
-  labelOff: { color: colors.textMute },
+  wrap: { backgroundColor: colors.bgBase, borderTopWidth: 1, borderTopColor: colors.line },
+  pod: { flexDirection: 'row' },
+  track: { position: 'absolute', start: 0, top: -1, alignItems: 'center' },
+  mark: { width: MARK_W, height: 4, backgroundColor: isDark ? colors.mark : colors.accent },
+  tab: { flex: 1, minHeight: 58, alignItems: 'center', justifyContent: 'center', paddingTop: 6, paddingBottom: 6, gap: 2 },
+  iconWrap: { width: 28, height: 25, alignItems: 'center', justifyContent: 'center' },
+  label: { fontFamily: fonts.bodySemi, fontSize: 12, lineHeight: 16 },
+  labelOn: { color: colors.textHi },
+  labelOff: { color: colors.textLo },
 });

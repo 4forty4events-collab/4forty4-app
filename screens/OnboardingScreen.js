@@ -5,7 +5,7 @@ import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { LIVE_MARKETS } from '../lib/markets';
 import { defaultCurrency } from '../lib/plans';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { BrandLogo } from '../components/common/BrandLogo';
 
@@ -80,6 +80,6 @@ const styles = StyleSheet.create({
   cardMeta: { marginTop: 2 },
   radio: { width: 24, height: 24, borderRadius: 12, borderWidth: 2, borderColor: colors.textMute, alignItems: 'center', justifyContent: 'center' },
   radioOn: { borderColor: colors.onAccent, backgroundColor: colors.onAccent },
-  radioTick: { fontSize: 14, fontFamily: 'Inter_700Bold' },
+  radioTick: { fontSize: 14, fontFamily: fonts.bodyBold },
   cta: { marginBottom: space.md },
 });

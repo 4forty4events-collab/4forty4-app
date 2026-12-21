@@ -8,7 +8,7 @@
 // Photos come straight from the listing. Nothing is added or invented.
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View, ScrollView, Pressable, Modal, StyleSheet, Platform, useWindowDimensions } from 'react-native';
-import { AppText, colors, radius, useLayout } from '../../lib/theme';
+import { AppText, colors, radius, useLayout, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -59,7 +59,7 @@ function NavButton({ dir, onPress, disabled, style, label }) {
       accessibilityLabel={label}
       style={({ hovered }) => [styles.navBtn, style, hovered && styles.navBtnHover, disabled && styles.navBtnOff]}
     >
-      <Icon name={dir === 'prev' ? 'chevronLeft' : 'chevronRight'} size={22} color={colors.textHi} />
+      <Icon name={dir === 'prev' ? 'chevronLeft' : 'chevronRight'} size={22} color={colors.onPhoto} />
     </Pressable>
   );
 }
@@ -68,7 +68,7 @@ function Counter({ page, total, style }) {
   if (total < 2) return null;
   return (
     <View style={[styles.counter, style]} pointerEvents="none" aria-live="polite">
-      <AppText variant="caption" color={colors.textHi}>{`${page + 1} / ${total}`}</AppText>
+      <AppText variant="caption" color={colors.onPhoto}>{`${page + 1} / ${total}`}</AppText>
     </View>
   );
 }
@@ -105,7 +105,7 @@ function Viewer({ photos, start, onClose, color, title }) {
           )}
         />
         <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel={t('place.closePhotos')} style={[styles.navBtn, styles.close]} hitSlop={8}>
-          <Icon name="close" size={22} color={colors.textHi} />
+          <Icon name="close" size={22} color={colors.onPhoto} />
         </Pressable>
         <Counter page={page} total={photos.length} style={styles.viewerCounter} />
         {photos.length > 1 ? (
@@ -120,9 +120,10 @@ function Viewer({ photos, start, onClose, color, title }) {
 }
 
 // photos: listing image URLs (first = hero). ratio: the hero's natural aspect ratio.
-export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
+export function HeroGallery({ photos, ratio, maxHeight, color, label, title, whole }) {
   const { t } = useLocale();
-  const { contentW: width, isDesktop } = useLayout();
+  const { contentW, gutter, isDesktop } = useLayout();
+  const width = isDesktop ? contentW - gutter * 2 : contentW;
   const [page, setPage] = useState(0);
   const [viewerAt, setViewerAt] = useState(null);
   const ref = useRef(null);
@@ -164,10 +165,10 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
         <Pressable onPress={() => open(0)} accessibilityRole="button" accessibilityLabel={photoLabel(0)}>
           <CoverImage
             uri={photos[0]}
-            style={{ width: '100%', aspectRatio: ratio, maxHeight }}
-            resizeMode="contain"
+            style={{ width: '100%', aspectRatio: whole ? ratio : Math.max(1.2, ratio), maxHeight }}
+            resizeMode={whole ? 'contain' : 'cover'}
             variant="w1600"
-                spinner
+            spinner
             fallbackColor={color}
             label={label}
           />
@@ -176,11 +177,6 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
 
       {many ? (
         <>
-          <View style={styles.dotsRow} pointerEvents="none">
-            {photos.slice(0, 10).map((_, i) => (
-              <View key={i} style={[styles.dot, i === page && styles.dotActive]} />
-            ))}
-          </View>
           <Counter page={page} total={photos.length} style={styles.heroCounter} />
           {isDesktop ? (
             <>
@@ -199,19 +195,16 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title }) {
 }
 
 const styles = StyleSheet.create({
-  dotsRow: { position: 'absolute', bottom: 16, left: 0, right: 0, flexDirection: 'row', justifyContent: 'center', gap: 6 },
-  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.5)' },
-  dotActive: { backgroundColor: '#fff', width: 7, height: 7, borderRadius: 3.5 },
   navBtn: {
-    width: 44, height: 44, borderRadius: radius.pill, backgroundColor: 'rgba(11,18,32,0.62)',
+    width: 44, height: 44, borderRadius: radius.pill, backgroundColor: tint(colors.shade, 0.62),
     borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center',
   },
-  navBtnHover: { backgroundColor: 'rgba(11,18,32,0.85)' },
+  navBtnHover: { backgroundColor: tint(colors.shade, 0.85) },
   navBtnOff: { opacity: 0.35 },
   side: { position: 'absolute', top: '50%', marginTop: -22 },
-  counter: { position: 'absolute', paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill, backgroundColor: 'rgba(11,18,32,0.62)' },
-  heroCounter: { right: 16, bottom: 56 },
-  viewer: { flex: 1, backgroundColor: '#05080F' },
+  counter: { position: 'absolute', paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill, backgroundColor: tint(colors.shade, 0.62) },
+  heroCounter: { right: 16, bottom: 14 },
+  viewer: { flex: 1, backgroundColor: colors.shade },
   close: { position: 'absolute', top: 16, right: 16 },
   viewerCounter: { top: 24, left: 16 },
 });

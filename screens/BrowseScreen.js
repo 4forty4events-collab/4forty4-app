@@ -399,7 +399,7 @@ export default function BrowseScreen({ navigation, route }) {
           ) : null}
           <View>
             <AppText variant="display" style={styles.title}>{t('feed.title')}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('feed.sub')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('feed.sub')}</AppText>
           </View>
         </View>
         <View style={styles.headerIcons}>
@@ -509,7 +509,7 @@ export default function BrowseScreen({ navigation, route }) {
   // empty state names the situation, then offers the one action that fixes it.
   const EmptyState = ({ glyph, title, line, cta, onCta }) => (
     <View style={styles.center}>
-      <AppText style={styles.emptyGlyph}>{glyph}</AppText>
+      <Icon name={glyph} size={36} color={colors.accent} />
       <AppText variant="title" style={styles.centerText}>{title}</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.centerText}>{line}</AppText>
       {cta ? (
@@ -525,7 +525,7 @@ export default function BrowseScreen({ navigation, route }) {
     <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
   ) : isFriends && !session ? (
     <EmptyState
-      glyph="🧭"
+      glyph="people"
       title={t('feed.e1t')}
       line={t('feed.e1l')}
       cta={t('feed.signIn')}
@@ -533,13 +533,13 @@ export default function BrowseScreen({ navigation, route }) {
     />
   ) : isFriends ? (
     <EmptyState
-      glyph="👣"
+      glyph="user"
       title={t('feed.e2t')}
       line={t('feed.e2l')}
     />
   ) : isLive ? (
     <EmptyState
-      glyph="🌍"
+      glyph="live"
       title={t('feed.e3t')}
       line={t('feed.e3l')}
       cta={t('feed.e3c')}
@@ -547,7 +547,7 @@ export default function BrowseScreen({ navigation, route }) {
     />
   ) : (
     <EmptyState
-      glyph="✨"
+      glyph="camera"
       title={t('feed.e4t')}
       line={t('feed.e4l')}
       cta={t('feed.e4c')}
@@ -681,7 +681,7 @@ const styles = StyleSheet.create({
   center: { paddingVertical: space.huge, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl, gap: space.sm },
   centerText: { textAlign: 'center' },
   emptyGlyph: { fontSize: 44, marginBottom: space.xs },
-  emptyCta: { marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 12, paddingHorizontal: 24 },
+  emptyCta: { marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 12, paddingHorizontal: 24 },
   footer: { paddingVertical: space.lg },
 
   fab: { position: 'absolute', end: space.base, bottom: space.xl, width: 58, height: 58, borderRadius: 29, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center', shadowColor: colors.accent, shadowOpacity: 0.5, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 10 },

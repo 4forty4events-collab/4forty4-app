@@ -5,7 +5,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useSession } from '../providers/SessionProvider';
 import { useThread, useSendMessage, useMarkThreadRead } from '../lib/social/hooks';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
@@ -34,7 +34,7 @@ export default function DmThreadScreen({ navigation, route }) {
   const markRead = useMarkThreadRead();
   // Opening from an experience seeds the obvious question, so the conversation starts
   // where it should — about the place, not "hey".
-  const [draft, setDraft] = useState(() => (origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
+  const [draft, setDraft] = useState(() => (route?.params?.draft ? String(route.params.draft) : origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
   const [locked, setLocked] = useState(null);
   const [safetyOpen, setSafetyOpen] = useState(false);
 
@@ -120,7 +120,7 @@ export default function DmThreadScreen({ navigation, route }) {
     <View style={[styles.row, item.mine ? styles.rowMine : styles.rowTheirs]}>
       <View style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
         {(item.storyId || item.postId) ? (
-          <AppText variant="caption" color={item.mine ? 'rgba(11,18,32,0.6)' : colors.textMute} style={styles.storyTag}>
+          <AppText variant="caption" color={item.mine ? tint(colors.shade, 0.6) : colors.textMute} style={styles.storyTag}>
             {item.postId ? t('dm.aboutExp') : t('dm.replyStory')}
           </AppText>
         ) : null}
@@ -164,7 +164,7 @@ export default function DmThreadScreen({ navigation, route }) {
         ) : messages.length === 0 ? (
           <View style={styles.center}>
             <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
-            <AppText variant="label" color={colors.textMute} style={styles.emptyText}>
+            <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>
               {origin?.placeName ? t('dm.askPlace') : t('dm.sayHello')}
             </AppText>
           </View>
@@ -207,7 +207,7 @@ export default function DmThreadScreen({ navigation, route }) {
 
         {mode === 'refused' ? (
           <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-            <AppText variant="label" color={colors.textLo} style={styles.refusedText}>
+            <AppText variant="meta" color={colors.textLo} style={styles.refusedText}>
               {perm?.reason === 'not_accepting'
                 ? t('dm.notAccepting')
                 : perm?.reason === 'no_shared_context'

@@ -17,11 +17,11 @@ import { useLocale } from '../../providers/LocaleProvider';
 
 export const PRESENCE_STATES = [
   // walking/driving are self-reported words like the rest — nothing measures speed.
-  { id: 'en_route', label: 'On my way', glyph: '🧭', color: colors.accent2 },
-  { id: 'walking', label: 'Walking over', glyph: '🚶', color: colors.accent2 },
-  { id: 'driving', label: 'Driving over', glyph: '🚗', color: colors.accent2 },
-  { id: 'arrived', label: 'I’m here', glyph: '📍', color: colors.success },
-  { id: 'running_late', label: 'Running late', glyph: '⏳', color: colors.accent },
+  { id: 'en_route', label: 'On my way', color: colors.accent2 },
+  { id: 'walking', label: 'Walking over', color: colors.accent2 },
+  { id: 'driving', label: 'Driving over', color: colors.accent2 },
+  { id: 'arrived', label: 'I’m here', color: colors.success },
+  { id: 'running_late', label: 'Running late', color: colors.accent },
 ];
 
 const BY_ID = Object.fromEntries(PRESENCE_STATES.map((s) => [s.id, s]));
@@ -58,7 +58,7 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
               accessibilityLabel={on ? t('pres.selected', { s: label(s.id) }) : label(s.id)}
             >
               <AppText variant="caption" color={on ? colors.onAccent : colors.textLo}>
-                {s.glyph}  {label(s.id)}
+                {label(s.id)}
               </AppText>
             </TouchableOpacity>
           );
@@ -72,7 +72,6 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
             const who = names[p.userId] ?? t('pres.someone');
             return (
               <AppText key={p.userId} variant="caption" color={colors.textLo} style={styles.otherLine}>
-                <AppText variant="caption" color={meta?.color ?? colors.textLo}>{meta?.glyph} </AppText>
                 {who} · {meta ? label(p.state) : p.state}
               </AppText>
             );
@@ -86,7 +85,7 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
 const styles = StyleSheet.create({
   wrap: { gap: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 12 },
+  chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 12 },
   hidden: { display: 'none' },
   others: { gap: 3 },
   otherLine: { lineHeight: 17 },

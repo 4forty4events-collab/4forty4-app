@@ -63,7 +63,7 @@ export default function MerchOrdersScreen({ navigation }) {
             <TouchableOpacity key={o.id} style={styles.card} onPress={() => setSelected(o)} activeOpacity={0.7}>
               {o.imageUrl
                 ? <Image source={{ uri: o.imageUrl }} style={styles.thumb} />
-                : <View style={[styles.thumb, styles.thumbFallback]}><AppText style={styles.thumbGlyph}>{o.kind === 'tip' ? '🙏' : '👕'}</AppText></View>}
+                : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={o.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}
               <View style={{ flex: 1 }}>
                 <View style={styles.cardTop}>
                   <AppText variant="bodySemi" numberOfLines={1} style={{ flex: 1 }}>{o.itemName}</AppText>
@@ -71,7 +71,7 @@ export default function MerchOrdersScreen({ navigation }) {
                     <AppText style={styles.statusPillText}>{ORDER_STATUS_LABEL[o.status] ?? o.status}</AppText>
                   </View>
                 </View>
-                <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
                   {[o.size ? `Size ${o.size}` : null, o.amountLabel, o.name].filter(Boolean).join(' · ')}
                 </AppText>
                 <AppText variant="caption" color={colors.textMute} numberOfLines={1} style={styles.cardMeta}>
@@ -96,7 +96,7 @@ const styles = StyleSheet.create({
 
   filterWrap: { height: 44 },
   filterRow: { paddingHorizontal: space.base, gap: space.sm, alignItems: 'center' },
-  filterChip: { paddingVertical: 7, paddingHorizontal: 14, borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  filterChip: { paddingVertical: 7, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   filterChipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
 
   list: { paddingHorizontal: space.base, paddingTop: space.sm },

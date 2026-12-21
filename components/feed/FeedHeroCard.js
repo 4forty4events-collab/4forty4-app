@@ -5,7 +5,7 @@ import { CATEGORY_COLORS } from '../../lib/categories';
 import { Avatar, timeAgo, VerifiedBadge, ExperiencePill } from '../social/PostCard';
 import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -56,10 +56,10 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
         </View>
 
         {/* Caption scrim, bottom */}
-        <LinearGradient colors={['rgba(11,18,32,0)', 'rgba(11,18,32,0.35)', 'rgba(11,18,32,0.94)']} style={styles.scrim}>
+        <LinearGradient colors={[tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.94)]} style={styles.scrim}>
           {where ? (
             <View style={styles.locRow}>
-              <Icon name="pin" size={13} color={colors.accent} fill />
+              <Icon name="pin" size={13} color={colors.mark} fill />
               <AppText variant="caption" color="rgba(255,255,255,0.9)" numberOfLines={1}>
                 {badge?.verified ? tr('feed.verifiedAt', { p: where }) : [where, place?.city].filter(Boolean).join(', ')}
               </AppText>
@@ -74,11 +74,11 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
       <View style={styles.actions}>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} aria-pressed={!!liked} accessibilityLabel={tr(liked ? 'feed.unlike' : 'feed.like')}>
           <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
-          <AppText variant="label" color={colors.textLo}>{likeCount}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{likeCount}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel={tr('feed.comments')}>
           <Icon name="comment" size={19} color={colors.textLo} />
-          <AppText variant="label" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
         </Pressable>
         <Pressable accessibilityRole="button" style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel={tr('feed.share')}>
           <Icon name="share" size={18} color={colors.textLo} />
@@ -106,7 +106,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
 
 const styles = StyleSheet.create({
   wrap: { marginBottom: space.lg },
-  card: { marginHorizontal: space.base, height: 260, borderRadius: radius.xl, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
+  card: { marginHorizontal: space.base, height: 260, borderRadius: radius.sm, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
   bg: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   top: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', gap: space.sm },
   topText: { flex: 1 },
@@ -117,7 +117,7 @@ const styles = StyleSheet.create({
   actions: { flexDirection: 'row', alignItems: 'center', gap: space.lg, paddingHorizontal: space.base, marginTop: space.md },
   action: { flexDirection: 'row', alignItems: 'center', gap: 5 },
   spacer: { flex: 1 },
-  saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderColor: colors.line, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 14 },
+  saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 14 },
   tags: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, marginTop: space.md },
   tag: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 10, backgroundColor: colors.bgElevated },
 });

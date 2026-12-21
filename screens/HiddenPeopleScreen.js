@@ -70,7 +70,7 @@ export default function HiddenPeopleScreen({ navigation }) {
         // is the most alarming possible lie this screen could tell.
         <View style={styles.center}>
           <AppText variant="bodySemi" color={colors.danger}>{t('near.broke')}</AppText>
-          <AppText variant="label" color={colors.textLo} style={styles.errBody} numberOfLines={3}>
+          <AppText variant="meta" color={colors.textLo} style={styles.errBody} numberOfLines={3}>
             {t('pp.tryAgain')}
           </AppText>
           <TouchableOpacity onPress={refetch} style={styles.retry} accessibilityRole="button">

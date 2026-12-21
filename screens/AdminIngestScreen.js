@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import {
   View, TextInput, ScrollView, TouchableOpacity, Alert, StyleSheet,
 } from 'react-native';
@@ -39,24 +40,24 @@ export default function AdminIngestScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">Ingest Reel · {market}</AppText>
           <View style={{ width: 24 }} />
         </View>
 
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
-          <AppText variant="label" color={colors.textLo} style={styles.intro}>Paste a viral local post. Hashtags become tags automatically; the caption feeds the curator's social intelligence.</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.intro}>Paste a viral local post. Hashtags become tags automatically; the caption feeds the curator's social intelligence.</AppText>
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>Instagram URL</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>Instagram URL</AppText>
           <TextInput style={styles.input} value={url} onChangeText={setUrl} placeholder="https://instagram.com/p/…" placeholderTextColor={colors.textMute} autoCapitalize="none" keyboardType="url" />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>Handle</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>Handle</AppText>
           <TextInput style={styles.input} value={handle} onChangeText={setHandle} placeholder="@account" placeholderTextColor={colors.textMute} autoCapitalize="none" />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>Location text</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>Location text</AppText>
           <TextInput style={styles.input} value={loc} onChangeText={setLoc} placeholder="El Achour, Algiers" placeholderTextColor={colors.textMute} />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>Caption</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>Caption</AppText>
           <TextInput style={[styles.input, styles.caption]} value={caption} onChangeText={setCaption} placeholder="Paste the full caption incl. #hashtags…" placeholderTextColor={colors.textMute} multiline maxLength={2000} />
 
           {lastId ? <AppText variant="label" color={colors.success} style={styles.ok}>✓ Last ingested: {lastId.slice(0, 8)}</AppText> : null}

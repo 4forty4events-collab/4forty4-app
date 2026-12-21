@@ -112,12 +112,12 @@ export default function NowScreen({ navigation, route }) {
   const header = (
     <View style={styles.head}>
       <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('ppl.back')} hitSlop={10} style={styles.back}>
-        <AppText variant="heading" color={colors.textLo}>‹</AppText>
+        <Icon name="back" size={24} color={colors.textHi} />
       </Pressable>
       <View style={{ flex: 1 }}>
         <View style={styles.clockRow}>
           <View style={styles.liveDot} />
-          <AppText variant="caption" color={colors.accent} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{t('now.title').toUpperCase()} · {clockAt(now)} · {city.toUpperCase()}</AppText>
+          <AppText variant="label" color={colors.textLo} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{clockAt(now)} · {city}</AppText>
         </View>
         <AppText variant="display" accessibilityRole="header" style={styles.h1}>{t('now.screenTitle')}</AppText>
         <AppText variant="body" color={colors.textLo}>{t('now.screenSub')}</AppText>
@@ -127,11 +127,11 @@ export default function NowScreen({ navigation, route }) {
 
   const controls = (
     <View style={styles.controls}>
-      <AppText variant="label" color={colors.textLo} style={styles.ctlLabel}>{t('now.howLong')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.ctlLabel}>{t('now.howLong')}</AppText>
       <View style={styles.chips}>
         {BUDGETS.map((b) => <Chip key={b} label={t('now.hours', { n: b / 60 })} selected={budget === b} onPress={() => setBudget(b)} />)}
       </View>
-      <AppText variant="label" color={colors.textLo} style={styles.ctlLabel}>{t('now.mood')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.ctlLabel}>{t('now.mood')}</AppText>
       <View style={styles.chips}>
         <Chip label={t('now.any')} selected={!mood} onPress={() => setMood(null)} />
         {MOODS.map((m) => <Chip key={m.key} label={t(`now.m_${m.key}`)} selected={mood === m.key} onPress={() => setMood(m.key)} />)}
@@ -151,7 +151,7 @@ export default function NowScreen({ navigation, route }) {
 
   let routeBody;
   if (pool.isLoading) {
-    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} accessibilityLabel={t('now.loading')} /><AppText variant="label" color={colors.textLo}>{t('now.loading')}</AppText></View>;
+    routeBody = <View style={styles.state}><ActivityIndicator color={colors.accent} accessibilityLabel={t('now.loading')} /><AppText variant="meta" color={colors.textLo}>{t('now.loading')}</AppText></View>;
   } else if (pool.isError) {
     routeBody = <View style={styles.state}><AppText variant="body" color={colors.textLo}>{t('now.error')}</AppText><Button label={t('now.retry')} variant="secondary" full={false} onPress={() => pool.refetch()} /></View>;
   } else if (!newStops.length) {
@@ -159,7 +159,7 @@ export default function NowScreen({ navigation, route }) {
   } else {
     routeBody = (
       <>
-        {anchorRow && !anchor ? <AppText variant="label" color={colors.textLo} style={styles.note}>{t('now.closedHere', { place: anchorRow.title })}</AppText> : null}
+        {anchorRow && !anchor ? <AppText variant="meta" color={colors.textLo} style={styles.note}>{t('now.closedHere', { place: anchorRow.title })}</AppText> : null}
         <RouteTimeline stops={stops} now={now} startLabel={startLabel} onPressItem={open} />
         <View style={[styles.actions, isDesktop && styles.actionsRow]}>
           {mapsUrl ? <Button label={t('now.walkInMaps')} onPress={() => Linking.openURL(mapsUrl)} full={!isDesktop} /> : null}
@@ -186,7 +186,7 @@ export default function NowScreen({ navigation, route }) {
   const openNowEl = picks.length ? (
     <View style={styles.section}>
       <AppText variant="title" accessibilityRole="header">{coords ? t('now.openNowNear') : t('now.openNowIn', { city })}</AppText>
-      <AppText variant="label" color={colors.textLo} style={styles.sub}>{t(`now.h_${mo.key}`)}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.sub}>{t(`now.h_${mo.key}`)}</AppText>
       <View style={styles.grid}>
         {picks.map((p) => (
           <Pressable key={p.item.id} onPress={() => open(p.item)} accessibilityRole="button"
@@ -197,7 +197,7 @@ export default function NowScreen({ navigation, route }) {
               <View style={styles.tileText}>
                 {p.forYou ? <ForYouTag /> : null}
                 <AppText variant="bodySemi" numberOfLines={1}>{p.item.title}</AppText>
-                <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <AppText variant="label" color={colors.success} numberOfLines={1}>{p.closesAt ? t('now.openUntil', { time: p.closesAt }) : t('now.openAllDay')}</AppText>
               </View>
             </View>
@@ -239,13 +239,13 @@ const styles = StyleSheet.create({
   head: { flexDirection: 'row', gap: space.sm, paddingTop: space.base },
   back: { paddingTop: 2, width: 28 },
   clockRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 6 },
-  liveDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent },
+  liveDot: { width: 8, height: 8, borderRadius: 1, backgroundColor: colors.mark, borderWidth: 1, borderColor: colors.accent },
   h1: { marginBottom: 6 },
   controls: { marginTop: space.lg },
   ctlLabel: { marginTop: space.md, marginBottom: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   tasteNote: { marginTop: space.md },
-  locBox: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.md, marginTop: space.lg, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  locBox: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.md, marginTop: space.lg, paddingVertical: space.md, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   locBtn: { paddingVertical: 8 },
   section: { marginTop: space.xl },
   sub: { marginTop: 2 },
@@ -262,5 +262,5 @@ const styles = StyleSheet.create({
   deskLeft: { flex: 5, maxWidth: 560 },
   deskLeftInner: { paddingBottom: space.huge },
   deskRight: { flex: 6 },
-  mapBox: { height: 420, borderRadius: radius.lg, overflow: 'hidden', marginTop: space.base, borderWidth: 1, borderColor: colors.line },
+  mapBox: { height: 420, borderRadius: radius.sm, overflow: 'hidden', marginTop: space.base, borderWidth: 1, borderColor: colors.line },
 });

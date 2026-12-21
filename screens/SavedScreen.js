@@ -1,3 +1,4 @@
+import { CollectionGlyph } from '../components/collections/CollectionGlyph';
 import React, { useCallback, useState } from 'react';
 import {
   View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet,
@@ -17,6 +18,7 @@ import { CoverImage } from '../components/ui/CoverImage';
 import { Button } from '../components/ui/Button';
 import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
+import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { SavedItemMenu } from '../components/saved/SavedItemMenu';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
@@ -44,16 +46,16 @@ function SavedTile({ item, onOpen, onMenu, width }) {
       <Scrim style={{ top: '40%' }} />
       <View style={styles.tilePillRow}>
         <View style={styles.kindPill}>
-          <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
+          <AppText variant="caption" color={colors.onPhoto}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
         </View>
         {onMenu ? (
           <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={t('sv.actions', { t: item.title })}>
-            <Icon name="more" size={18} color={colors.textHi} />
+            <Icon name="more" size={18} color={colors.onPhoto} />
           </Pressable>
         ) : null}
       </View>
       <View style={styles.tileCaption}>
-        <AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText>
+        <AppText variant="bodySemi" color={colors.onPhoto} numberOfLines={2}>{item.title}</AppText>
       </View>
     </Pressable>
   );
@@ -63,10 +65,10 @@ function CollectionCard({ collection, onPress }) {
   const { t, isRTL } = useLocale();
   return (
     <TouchableOpacity style={styles.colCard} onPress={onPress} accessibilityRole="button">
-      <AppText variant="display" style={styles.colEmoji}>{collection.emoji ?? '📁'}</AppText>
+      <CollectionGlyph value={collection.emoji} size={30} />
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi" numberOfLines={1}>{collection.is_pinned ? '★ ' : ''}{collection.name}</AppText>
-        <AppText variant="label" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
+        <AppText variant="meta" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
       </View>
       <Icon name="forward" size={18} color={colors.textMute} />
     </TouchableOpacity>
@@ -130,7 +132,7 @@ export default function SavedScreen({ navigation }) {
   // One line under the header: device saves for guests, or the result of the merge.
   const savedBanner = !session ? (
     <View style={styles.banner}>
-      <AppText variant="label" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
       <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
         <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
       </TouchableOpacity>
@@ -150,7 +152,7 @@ export default function SavedScreen({ navigation }) {
         <AppText variant="title">{t('sv.title')}</AppText>
         <View style={{ flexDirection: 'row', gap: space.sm }}>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Offline')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('off.title')}>
-          <Icon name="download" size={20} color={colors.textHi} />
+          <Icon name="offline" size={20} color={colors.textHi} />
         </TouchableOpacity>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Calendar')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('sv.calendar')}>
           <Icon name="calendar" size={20} color={colors.textHi} />
@@ -158,13 +160,7 @@ export default function SavedScreen({ navigation }) {
         </View>
       </View>
 
-      <View style={styles.segment}>
-        {TABS.map(({ key }) => (
-          <TouchableOpacity key={key} style={[styles.segmentItem, tab === key && styles.segmentItemActive]} onPress={() => setTab(key)} accessibilityRole="button" aria-pressed={tab === key}>
-            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(`sv.${key}`)}</AppText>
-          </TouchableOpacity>
-        ))}
-      </View>
+      <SegmentedTabs tabs={TABS.map(({ key }) => ({ id: key, label: t(`sv.${key}`) }))} value={tab} onChange={setTab} style={styles.segment} />
 
       {savedBanner}
       {isListTab ? <OfflineBanner savedAt={offlineAt} /> : null}
@@ -261,9 +257,7 @@ const styles = StyleSheet.create({
   centerText: { textAlign: 'center' },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.base, paddingBottom: space.sm },
   calendarBtn: { width: 40, height: 40, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
-  segment: { flexDirection: 'row', marginHorizontal: space.base, marginBottom: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, padding: 3 },
-  segmentItem: { flex: 1, paddingVertical: 8, alignItems: 'center', borderRadius: radius.sm },
-  segmentItemActive: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
+  segment: { marginHorizontal: space.base, marginBottom: space.sm },
   list: { flex: 1 },
   listContent: { padding: space.base, gap: space.md },
   column: { gap: space.md },
@@ -277,6 +271,6 @@ const styles = StyleSheet.create({
   tileFallback: { alignItems: 'center', justifyContent: 'center' },
   tilePillRow: { position: 'absolute', top: space.sm, left: space.sm, right: space.sm, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   kindPill: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  menuBtn: { width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  menuBtn: { width: 36, height: 36, borderRadius: 18, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
   tileCaption: { position: 'absolute', left: space.md, right: space.md, bottom: space.md },
 });

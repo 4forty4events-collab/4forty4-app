@@ -16,7 +16,9 @@ import { useFollowList } from '../../lib/social/hooks';
 import { useHiddenUserIds } from '../../lib/safety/hooks';
 import { addParticipant, removeParticipant } from '../../lib/coordination/coordinationRepository';
 
-export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft }) {
+const EMPTY = [];
+
+export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft, exclude = EMPTY }) {
   const { t } = useLocale();
   const qc = useQueryClient();
   const canAdd = myRole === 'owner' || myRole === 'editor';
@@ -32,8 +34,8 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const onTrip = useMemo(() => new Set(participants.map((p) => p.userId)), [participants]);
   const candidates = useMemo(() => {
     const h = hidden instanceof Set ? hidden : new Set(hidden ?? []);
-    return (followers.data ?? []).filter((f) => !onTrip.has(f.id) && !h.has(f.id));
-  }, [followers.data, hidden, onTrip]);
+    return (followers.data ?? []).filter((f) => !onTrip.has(f.id) && !h.has(f.id) && !exclude.includes(f.id));
+  }, [followers.data, hidden, onTrip, exclude]);
 
   const roleText = (r) => t(`ppl.role_${r}`);
   return (
@@ -52,7 +54,7 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
               </Pressable>
             ) : isOwner && p.role !== 'owner' ? (
               <Pressable onPress={() => remove.mutate(p.userId)} accessibilityRole="button" accessibilityLabel={t('ppl.removeA11y', { name: p.name ?? t('ppl.explorer') })} style={styles.action} hitSlop={6}>
-                <AppText variant="label" color={colors.textLo}>{t('ppl.remove')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{t('ppl.remove')}</AppText>
               </Pressable>
             ) : null}
           </View>
@@ -64,7 +66,7 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
           <AppText variant="bodySemi" accessibilityRole="header">{t('ppl.addTitle')}</AppText>
           <AppText variant="caption" color={colors.textLo} style={styles.note}>{t('ppl.addNote')}</AppText>
           {followers.isLoading ? <ActivityIndicator accessibilityLabel={t('ppl.loading')} color={colors.accent} /> : candidates.length === 0 ? (
-            <AppText variant="label" color={colors.textMute}>{(followers.data ?? []).length ? t('ppl.allAdded') : t('ppl.noFollowers')}</AppText>
+            <AppText variant="meta" color={colors.textMute}>{(followers.data ?? []).length ? t('ppl.allAdded') : t('ppl.noFollowers')}</AppText>
           ) : candidates.map((f) => (
             <View key={f.id} style={styles.row}>
               <Avatar url={f.avatar_url} name={f.full_name} size={36} />
@@ -88,5 +90,5 @@ const styles = StyleSheet.create({
   action: { minHeight: 36, justifyContent: 'center', paddingHorizontal: space.sm },
   addBox: { marginTop: space.lg, paddingTop: space.base, borderTopWidth: 1, borderColor: colors.line, gap: space.xs },
   note: { marginBottom: space.sm },
-  addBtn: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.base, minHeight: 34, justifyContent: 'center' },
+  addBtn: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.base, minHeight: 34, justifyContent: 'center' },
 });

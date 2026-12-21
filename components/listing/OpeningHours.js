@@ -3,7 +3,7 @@
 // cleanly, computed on the venue city's clock. Unknown is shown as unknown.
 import React, { useEffect, useState } from 'react';
 import { View, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space } from '../../lib/theme';
 import { hoursStatus, weekRows, marketNow, parseDayRange } from '../../lib/live/venueHours';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -25,33 +25,42 @@ function dayText(text, t) {
   return `${hhmm(r.open)}–${hhmm(r.close)}`;
 }
 
-export function OpeningHours({ hours, market }) {
-  const { t } = useLocale();
-  // Re-evaluate every minute so "closes in" stays true while the page is open.
+// Re-evaluated every minute, so "closes in" stays true while the page is open.
+function useHours(hours, market) {
   const [, setTick] = useState(0);
   useEffect(() => {
-    const id = setInterval(() => setTick((t) => t + 1), 60e3);
+    const id = setInterval(() => setTick((n) => n + 1), 60e3);
     return () => clearInterval(id);
   }, []);
   const now = marketNow(market);
-  const rows = weekRows(hours, now);
-  if (!rows.length) return null;
-  const st = hoursStatus(hours, now);
+  return { rows: weekRows(hours, now), st: hoursStatus(hours, now) };
+}
 
-  let line = null;
-  let tone = colors.textLo;
-  if (st?.open) {
-    tone = colors.success;
-    line = st.closesInMins != null ? t('place.openClosesIn', { span: span(st.closesInMins, t) }) : t('place.openNow');
-  } else if (st) {
-    tone = colors.textLo;
-    line = st.opensInMins != null ? t('place.closedOpensIn', { span: span(st.opensInMins, t) }) : t('place.closedNow');
-  }
+// "Open now, closes in 2 h": the first thing to know about a place. Silent when the source
+// gave no hours we can read.
+export function OpenLine({ hours, market, style }) {
+  const { t } = useLocale();
+  const { st } = useHours(hours, market);
+  if (!st) return null;
+  const line = st.open
+    ? (st.closesInMins != null ? t('place.openClosesIn', { span: span(st.closesInMins, t) }) : t('place.openNow'))
+    : (st.opensInMins != null ? t('place.closedOpensIn', { span: span(st.opensInMins, t) }) : t('place.closedNow'));
+  return (
+    <View style={[styles.line, style]}>
+      <View style={[styles.lamp, st.open ? styles.lampOn : null]} />
+      <AppText variant="bodySemi" color={st.open ? colors.success : colors.textLo}>{line}</AppText>
+    </View>
+  );
+}
+
+export function OpeningHours({ hours, market }) {
+  const { t } = useLocale();
+  const { rows } = useHours(hours, market);
+  if (!rows.length) return null;
 
   return (
     <View style={styles.block}>
-      <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('place.openingHours')}</AppText>
-      {line ? <AppText variant="bodySemi" color={tone} style={styles.status}>{line}</AppText> : null}
+      <AppText variant="heading" accessibilityRole="header" style={styles.label}>{t('place.openingHours')}</AppText>
       <View style={styles.table}>
         {rows.map((r) => (
           <View key={r.day} style={[styles.row, r.today && styles.today]}>
@@ -67,11 +76,13 @@ export function OpeningHours({ hours, market }) {
 }
 
 const styles = StyleSheet.create({
-  block: { marginTop: space.lg },
-  label: { marginBottom: 6, letterSpacing: 1 },
-  status: { marginBottom: space.sm },
-  table: { borderRadius: radius.md, overflow: 'hidden' },
-  row: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 6, paddingHorizontal: space.sm, gap: space.md },
-  today: { backgroundColor: colors.bgElevated },
+  block: { marginTop: space.xl },
+  label: { marginBottom: space.xs },
+  line: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  lamp: { width: 9, height: 9, borderRadius: 5, borderWidth: 2, borderColor: colors.lineStrong },
+  lampOn: { backgroundColor: colors.success, borderColor: colors.success },
+  table: { borderTopWidth: 1, borderTopColor: colors.line },
+  row: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 7, gap: space.md, borderBottomWidth: 1, borderBottomColor: colors.line },
+  today: { borderBottomColor: colors.textHi },
   day: { minWidth: 120 },
 });

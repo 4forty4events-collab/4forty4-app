@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Modal, View, Pressable, ScrollView, TextInput, Image, StyleSheet } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, TEXT_END, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, TEXT_END, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
@@ -29,12 +29,12 @@ function PaymentBlock({ p, primary }) {
       <View style={styles.lines}>
         {p.lines.map(([k, v]) => (
           <View key={k} style={styles.lineRow}>
-            <AppText variant="label" color={colors.textMute} style={styles.lineKey}>{k}</AppText>
+            <AppText variant="meta" color={colors.textMute} style={styles.lineKey}>{k}</AppText>
             <AppText variant="bodySemi" color={colors.textHi} style={styles.lineVal} selectable>{v}</AppText>
           </View>
         ))}
       </View>
-      <AppText variant="label" color={colors.textLo} style={styles.payNote}>{p.note}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.payNote}>{p.note}</AppText>
     </View>
   );
 }
@@ -130,7 +130,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                       <View style={styles.orderRow}>
                         <View style={{ flex: 1 }}>
                           <AppText variant="bodySemi" numberOfLines={2}>{order.title}</AppText>
-                          {order.subtitle ? <AppText variant="label" color={colors.textLo} style={styles.orderSub}>{order.subtitle}</AppText> : null}
+                          {order.subtitle ? <AppText variant="meta" color={colors.textLo} style={styles.orderSub}>{order.subtitle}</AppText> : null}
                         </View>
                         <View style={styles.orderPrice}><AppText style={styles.orderPriceText}>{order.priceLabel}</AppText></View>
                       </View>
@@ -202,7 +202,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                         {payLoading ? t('shop.payLoad') : payError ? t('shop.payErr') : t('shop.payOff', { method: primaryKey })}
                       </AppText>
                       {!payLoading ? (
-                        <AppText variant="label" color={colors.textLo}>
+                        <AppText variant="meta" color={colors.textLo}>
                           {t(payError ? 'shop.payErrB' : 'shop.payOffB')}
                         </AppText>
                       ) : null}
@@ -210,7 +210,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                   )}
                   {payment[otherKey] ? (
                     <>
-                      <AppText variant="label" color={colors.textMute} style={styles.alsoLabel}>{t('shop.also')}</AppText>
+                      <AppText variant="meta" color={colors.textMute} style={styles.alsoLabel}>{t('shop.also')}</AppText>
                       <PaymentBlock p={payment[otherKey]} />
                     </>
                   ) : null}
@@ -227,7 +227,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                   {saveFailed ? (
                     <View style={styles.notRecorded}>
                       <AppText variant="bodySemi" color={colors.danger}>{t('shop.fail')}</AppText>
-                      <AppText variant="label" color={colors.textLo}>{t('shop.failB')}</AppText>
+                      <AppText variant="meta" color={colors.textLo}>{t('shop.failB')}</AppText>
                     </View>
                   ) : null}
                   <Pressable
@@ -278,7 +278,7 @@ function ConfirmationView({ order, market, name, phone, address, size, isTip, on
       <View style={styles.summaryCard}>
         {rows.map(([k, v]) => (
           <View key={k} style={styles.summaryRow}>
-            <AppText variant="label" color={colors.textMute} style={styles.summaryKey}>{k}</AppText>
+            <AppText variant="meta" color={colors.textMute} style={styles.summaryKey}>{k}</AppText>
             <AppText variant="bodySemi" color={colors.textHi} style={styles.summaryVal} selectable>{v}</AppText>
           </View>
         ))}
@@ -295,17 +295,17 @@ function ConfirmationView({ order, market, name, phone, address, size, isTip, on
 
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.66)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.66) },
   sheet: { maxHeight: '90%', backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingTop: space.sm },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
   scroll: { paddingHorizontal: space.lg, paddingBottom: space.lg },
 
-  kicker: { letterSpacing: 1.6, marginTop: space.xs },
+  kicker: { marginTop: space.xs },
   title: { marginTop: 4, marginBottom: space.base },
 
   orderRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base },
   orderSub: { marginTop: 3 },
-  orderPrice: { backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 14 },
+  orderPrice: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 14 },
   orderPriceText: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.onAccent },
   orderThumbs: { gap: space.sm, paddingTop: space.md },
   orderThumb: { width: 72, height: 90, borderRadius: radius.md, backgroundColor: colors.bgElevated2 },
@@ -327,10 +327,10 @@ const styles = StyleSheet.create({
 
   notRecorded: { gap: 4, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
   payCard: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
-  payCardPrimary: { borderColor: colors.accent, backgroundColor: 'rgba(232,137,74,0.07)' },
+  payCardPrimary: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.07) },
   payHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   recommend: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  recommendText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
+  recommendText: { fontFamily: fonts.bodyBold, fontSize: 9, color: colors.onAccent },
   payTag: { marginTop: 3, letterSpacing: 0.5 },
   lines: { marginTop: space.md, gap: space.sm },
   lineRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.md },
@@ -340,8 +340,8 @@ const styles = StyleSheet.create({
 
   alsoLabel: { marginBottom: space.sm },
 
-  deliveryCard: { flexDirection: 'row', gap: space.md, backgroundColor: 'rgba(79,190,143,0.09)', borderWidth: 1, borderColor: 'rgba(79,190,143,0.32)', borderRadius: radius.lg, padding: space.base, marginTop: space.md },
-  deliveryIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(79,190,143,0.16)' },
+  deliveryCard: { flexDirection: 'row', gap: space.md, backgroundColor: tint(colors.success, 0.09), borderWidth: 1, borderColor: tint(colors.success, 0.32), borderRadius: radius.lg, padding: space.base, marginTop: space.md },
+  deliveryIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.success, 0.16) },
   deliveryEmoji: { fontSize: 20, lineHeight: 26 },
   deliveryText: { marginTop: 4, lineHeight: 19 },
 

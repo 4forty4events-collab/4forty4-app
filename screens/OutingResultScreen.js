@@ -33,7 +33,7 @@ function StopRow({ index, item, currency, onPress }) {
       <View style={styles.stopBody}>
         <AppText variant="caption" color={colors.accent2}>{slot.emoji} {t(`arch.s_${slot.key}`)}</AppText>
         <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
-        <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+        <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
           {catText(item.category, t)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? t('arch.priceNotListed') : item.plannerCost === 0 ? t('arch.free') : `~${item.plannerCost} ${currency}`}
         </AppText>
       </View>
@@ -136,11 +136,11 @@ export default function OutingResultScreen({ route, navigation }) {
                 {picks.length === 1 ? t('arch.summary1', { s: result.spent, b: overBudget, c: spec.currency }) : t('arch.summaryN', { n: picks.length, s: result.spent, b: overBudget, c: spec.currency })}
               </AppText>
               {picks.some((p) => p.priceKnown === false) ? (
-                <AppText variant="label" color={colors.textLo}>
+                <AppText variant="meta" color={colors.textLo}>
                   {t('arch.pricedOnly', { n: picks.filter((p) => p.priceKnown === false).length })}
                 </AppText>
               ) : null}
-              <AppText variant="label" color={colors.textLo}>
+              <AppText variant="meta" color={colors.textLo}>
                 {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
               </AppText>
             </View>
@@ -153,12 +153,12 @@ export default function OutingResultScreen({ route, navigation }) {
           </ScrollView>
 
           <View style={styles.actions}>
-            <Button label={t('arch.reshuffle')} icon="🎲" variant="secondary" onPress={compose} style={styles.actionBtn} />
+            <Button label={t('arch.reshuffle')} variant="secondary" onPress={compose} style={styles.actionBtn} />
             <Button label={saving ? t('arch.saving') : t('arch.save')} onPress={onSave} loading={saving} style={styles.actionBtn} />
           </View>
           <TouchableOpacity style={styles.shareRow} onPress={onShare} hitSlop={8} accessibilityRole="button">
             <Icon name="share" size={16} color={colors.textLo} />
-            <AppText variant="label" color={colors.textLo}>{t('arch.share')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('arch.share')}</AppText>
           </TouchableOpacity>
         </>
       )}

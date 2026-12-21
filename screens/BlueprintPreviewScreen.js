@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { CloneProgress } from '../components/coordination/CloneProgress';
 import { intlLocale } from '../lib/i18n/intl';
@@ -42,7 +43,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{t('coordination.blueprint')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -64,7 +65,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
                     : <View style={styles.itemDot} />}
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{it.title ?? it.kind}</AppText>
-                    {it.note ? <AppText variant="label" color={colors.textLo} style={styles.itemNote}>{it.note}</AppText> : null}
+                    {it.note ? <AppText variant="meta" color={colors.textLo} style={styles.itemNote}>{it.note}</AppText> : null}
                   </View>
                   {it.kind === 'custom' ? null : <AppText style={styles.chevron} color={colors.textMute}>›</AppText>}
                 </TouchableOpacity>
@@ -77,7 +78,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
       <View style={styles.footer}>
         {/* The room (chat, people) is private to the outing's members; strangers
             previewing a public day only get the copy action. */}
-        {isMember ? <Button label={`💬 ${t('coordination.openRoom')}`} variant="secondary" onPress={() => navigation.navigate('TripWorkspace', { tripId, title: title ?? itin?.trip?.title })} style={styles.footerBtn} /> : null}
+        {isMember ? <Button label={t('coordination.openRoom')} variant="secondary" onPress={() => navigation.navigate('TripWorkspace', { tripId, title: title ?? itin?.trip?.title })} style={styles.footerBtn} /> : null}
         <Button label={`⧉ ${t('coordination.cloneItinerary')}`} disabled={clone.isPending || !(itin?.items ?? []).length} onPress={onClone} style={styles.footerBtn} />
       </View>
       <CloneProgress visible={clone.isPending || cloneDone} title={title ?? itin?.trip?.title} done={cloneDone} />

@@ -29,7 +29,7 @@ export function TasteNote({ style }) {
   return (
     <View style={[styles.row, style]}>
       <Icon name="spark" size={14} color={enabled ? colors.accent2 : colors.textMute} fill={enabled} />
-      <AppText variant="label" color={colors.textLo} style={styles.text}>{text}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.text}>{text}</AppText>
       <Pressable onPress={() => setEnabled(!enabled)} accessibilityRole="button" hitSlop={8} style={styles.btn}>
         <AppText variant="label" color={colors.accent}>{enabled ? t('taste.showAll') : t('taste.tuneOn')}</AppText>
       </Pressable>
@@ -51,5 +51,5 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' },
   text: { flexShrink: 1 },
   btn: { minHeight: 24, justifyContent: 'center' },
-  tag: { flexDirection: 'row', alignItems: 'center', gap: 3, alignSelf: 'flex-start', paddingHorizontal: 6, paddingVertical: 2, borderRadius: radius.pill ?? 999, borderWidth: 1, borderColor: colors.accent2 },
+  tag: { flexDirection: 'row', alignItems: 'center', gap: 3, alignSelf: 'flex-start', paddingHorizontal: 6, paddingVertical: 2, borderRadius: radius.sm ?? 999, borderWidth: 1, borderColor: colors.accent2 },
 });

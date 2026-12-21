@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, Switch, Linking, Platform, useWindowDimensions, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, tint } from '../lib/theme';
 import { unit } from '../lib/i18n/intl';
 import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
@@ -133,11 +133,11 @@ export default function RadarScreen({ navigation }) {
   const header = (
     <View style={styles.header}>
       <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('radar.back')} style={styles.back}>
-        <AppText variant="title" color={colors.textHi}>‹</AppText>
+        <Icon name="back" size={24} color={colors.textHi} />
       </Pressable>
       <View style={{ flex: 1 }}>
         <AppText variant="title">{t('nav.radar')}</AppText>
-        <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+        <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
           {origin ? `${origin.isDevice ? t('radar.yourLocation') : origin.label === (MARKET_CENTRES[market] ?? MARKET_CENTRES.DZ).label ? centreName : origin.label}${origin.accuracy ? ` · ±${Math.round(origin.accuracy)} ${unit('m')}` : ''}` : t('radar.subtitle')}
           {catalog.at ? t('radar.scannedAgo', { age: ageT(catalog.at) }) : ''}
         </AppText>
@@ -174,7 +174,7 @@ export default function RadarScreen({ navigation }) {
   const locationNotice = primer ?? ((locationState === 'denied' || locationState === 'unavailable') && !origin ? (
     <View style={styles.notice}>
       <AppText variant="bodySemi">{locationState === 'denied' ? t('radar.locOff') : t('radar.locFail')}</AppText>
-      <AppText variant="label" color={colors.textLo}>
+      <AppText variant="meta" color={colors.textLo}>
         {t('radar.locWhy')}
       </AppText>
       <View style={styles.row}>
@@ -223,7 +223,7 @@ export default function RadarScreen({ navigation }) {
     <View style={styles.alerts}>
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi">{t('radar.alertsTitle')}</AppText>
-        <AppText variant="label" color={colors.textLo}>
+        <AppText variant="meta" color={colors.textLo}>
           {userId
             ? t('radar.alertsOn')
             : t('radar.alertsSignIn')}
@@ -255,7 +255,7 @@ export default function RadarScreen({ navigation }) {
         <View style={[styles.dot, { backgroundColor: dot }]} />
         <View style={{ flex: 1, gap: 2 }}>
           <AppText variant="bodySemi" numberOfLines={1}>{r.name}</AppText>
-          <AppText variant="label" color={colors.textLo} numberOfLines={1}>
+          <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
             {catLabel(r.category)}{r.kind === 'event' && r.venueName ? t('radar.atVenue', { venue: r.venueName }) : ''}{meta ? ` · ${meta}` : ''}
           </AppText>
           {status ? <AppText variant="label" color={statusColor}>{status}</AppText> : null}
@@ -283,7 +283,7 @@ export default function RadarScreen({ navigation }) {
           <Icon name="clock" size={20} color={colors.accent} />
           <View style={{ flex: 1 }}>
             <AppText variant="bodySemi">{t('now.radarPlan')}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('now.radarPlanSub')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('now.radarPlanSub')}</AppText>
           </View>
           <AppText variant="bodySemi" color={colors.accent}>→</AppText>
         </Pressable>
@@ -291,7 +291,7 @@ export default function RadarScreen({ navigation }) {
       {noResults ? (
         <View style={styles.notice}>
           <AppText variant="bodySemi">{t('radar.nothingWithin', { d: formatDistance(radiusM) })}</AppText>
-          <AppText variant="label" color={colors.textLo}>
+          <AppText variant="meta" color={colors.textLo}>
             {osm.status === 'unavailable'
               ? t('radar.osmDownEmpty')
               : t('radar.nothingMatch')}
@@ -305,7 +305,7 @@ export default function RadarScreen({ navigation }) {
       ) : null}
       {lanes.map((lane) => (
         <View key={lane.id} style={{ gap: space.xs }}>
-          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{t(`radar.lane_${lane.id}`).toUpperCase()} · {lane.items.length}</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.laneTitle}>{t(`radar.lane_${lane.id}`)} · {lane.items.length}</AppText>
           <View style={twoCol ? styles.grid : null}>
             {lane.items.slice(0, lane.id === 'osm' || lane.id === 'around' ? 26 : 12).map(resultRow)}
           </View>
@@ -317,7 +317,7 @@ export default function RadarScreen({ navigation }) {
   const selectedCard = selected ? (
     <Pressable onPress={() => open(selected)} style={styles.selected} accessibilityRole="button">
       <AppText variant="bodySemi" numberOfLines={1}>{selected.name}</AppText>
-      <AppText variant="label" color={colors.textLo}>
+      <AppText variant="meta" color={colors.textLo}>
         {catLabel(selected.category)} · {selected.approxLocation ? t('radar.approx') : selected.distanceText}{selected.walkMins ? ` · ${t('radar.minWalk', { n: selected.walkMins })}` : ''}
       </AppText>
       <AppText variant="caption" color={colors.textMute}>{L(selected.sourceInfo)}</AppText>
@@ -361,28 +361,28 @@ export default function RadarScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(232,137,74,0.45)', backgroundColor: 'rgba(232,137,74,0.07)' },
-  primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
-  primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, backgroundColor: colors.accent },
+  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, borderTopWidth: 2, borderTopColor: colors.accent, borderBottomWidth: 1, borderBottomColor: colors.line },
+  primer: { gap: space.sm, paddingVertical: space.base, borderTopWidth: 2, borderTopColor: colors.accent },
+  primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.sm, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },
   header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: colors.line },
   back: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
-  scanBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.accent, paddingHorizontal: 14, minHeight: 40, borderRadius: radius.pill },
+  scanBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.accent, paddingHorizontal: 14, minHeight: 40, borderRadius: radius.sm },
   wideRow: { flex: 1, flexDirection: 'row' },
   wideLeft: { width: 420, flexGrow: 0, borderEndWidth: 1, borderEndColor: colors.line },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.pill, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   chipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
   sources: { gap: 4 },
-  notice: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  notice: { gap: space.sm, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
   ghostBtn: { minHeight: 36, justifyContent: 'center' },
-  alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
-  laneTitle: { letterSpacing: 1, marginBottom: 2 },
+  alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  laneTitle: { marginBottom: 2 },
   result: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, paddingHorizontal: space.sm, borderRadius: radius.md, minHeight: 56 },
   resultOn: { backgroundColor: colors.bgElevated },
   resultHalf: { width: '49.5%' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
-  dot: { width: 10, height: 10, borderRadius: 5 },
+  dot: { width: 10, height: 10, borderRadius: 1 },
   selected: { padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated, gap: 2 },
 });

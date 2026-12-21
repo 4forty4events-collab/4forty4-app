@@ -42,7 +42,7 @@ export function ReviewsSection({ item, navigation }) {
         {summary ? (
           <View style={styles.summary}>
             <StarRating value={summary.avg} size={15} readonly />
-            <AppText variant="label" color={colors.textLo}>{summary.avg} · {t('community.reviewsCount', { count: summary.count })}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{summary.avg} · {t('community.reviewsCount', { count: summary.count })}</AppText>
           </View>
         ) : null}
       </View>

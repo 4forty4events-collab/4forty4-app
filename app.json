@@ -6,7 +6,7 @@
     "scheme": "fourty4",
     "orientation": "portrait",
     "icon": "./assets/brand/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.fourforty4events.app",
@@ -53,7 +53,7 @@
           "image": "./assets/brand/logo-symbol.png",
           "imageWidth": 132,
           "resizeMode": "contain",
-          "backgroundColor": "#0B1220"
+          "backgroundColor": "#FAF9F2"
         }
       ],
       [

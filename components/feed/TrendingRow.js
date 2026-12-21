@@ -4,7 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 
 const isVerified = (post) => post.author?.trustTier && post.author.trustTier !== 'standard';
 
@@ -32,7 +32,7 @@ function EventCard({ event, onOpen }) {
     <Pressable style={styles.card} onPress={() => onOpen?.(event)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <View style={styles.tagTL}><AppText variant="caption" color={colors.onAccent}>{t('feed.event')}</AppText></View>
-      <LinearGradient colors={['transparent', 'rgba(11,18,32,0.95)']} style={styles.footScrim}>
+      <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
         <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{event.title || t('feed.event')}</AppText>
         <AppText variant="caption" color="rgba(255,255,255,0.8)" numberOfLines={1}>{startsIn(event.startTime, t)}</AppText>
         <View style={styles.joinBtn}><AppText variant="label" color={colors.onAccent}>{t('feed.seeEvent')}</AppText></View>
@@ -51,7 +51,7 @@ function CarouselCard({ post, onOpen }) {
     <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <View style={styles.arrow}><Icon name="forward" size={18} color="#fff" /></View>
-      <LinearGradient colors={['rgba(11,18,32,0.55)', 'transparent', 'rgba(11,18,32,0.95)']} style={styles.fullScrim}>
+      <LinearGradient colors={[tint(colors.shade, 0.55), 'transparent', tint(colors.shade, 0.95)]} style={styles.fullScrim}>
         <View style={styles.byline}>
           <AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
@@ -76,7 +76,7 @@ function PhotoCard({ post, onOpen }) {
   return (
     <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
-      <LinearGradient colors={['transparent', 'rgba(11,18,32,0.95)']} style={styles.footScrim}>
+      <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
         <View style={styles.byline}>
           <Avatar url={post.author?.avatarUrl} name={post.author?.name} size={22} />
           <AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name, t)}</AppText>
@@ -116,7 +116,7 @@ const styles = StyleSheet.create({
   footScrim: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, gap: 5 },
   fullScrim: { ...StyleSheet.absoluteFillObject, padding: space.base, justifyContent: 'flex-start' },
   grow: { flex: 1 },
-  joinBtn: { alignSelf: 'flex-start', marginTop: 4, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 16 },
+  joinBtn: { alignSelf: 'flex-start', marginTop: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 16 },
   byline: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   metaRow: { flexDirection: 'row', gap: space.md, marginTop: 2 },
   meta: { flexDirection: 'row', alignItems: 'center', gap: 4 },

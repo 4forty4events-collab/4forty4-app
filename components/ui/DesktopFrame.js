@@ -45,7 +45,7 @@ export function DesktopFrame({ routeName, children }) {
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, alignItems: 'center', backgroundColor: '#0E1626' },
+  backdrop: { flex: 1, alignItems: 'center', backgroundColor: colors.bgFrame },
   column: {
     flex: 1, width: '100%', backgroundColor: colors.bgBase,
     borderLeftWidth: 1, borderRightWidth: 1, borderColor: colors.line,

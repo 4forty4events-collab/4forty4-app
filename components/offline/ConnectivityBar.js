@@ -2,7 +2,7 @@
 // actually kept on this device (or says nothing is, and how to fix that next time).
 import React, { useEffect, useState } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { AppText, colors, space } from '../../lib/theme';
+import { AppText, colors, space, fonts } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useSession } from '../../providers/SessionProvider';
@@ -41,6 +41,6 @@ export function ConnectivityBar({ current, onOpen }) {
 const styles = StyleSheet.create({
   bar: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, paddingVertical: space.sm, backgroundColor: colors.bgElevated, borderBottomWidth: 1, borderColor: colors.line },
   text: { flex: 1 },
-  strong: { fontFamily: 'Inter_600SemiBold' },
+  strong: { fontFamily: fonts.bodySemi },
   btn: { minHeight: 32, justifyContent: 'center' },
 });

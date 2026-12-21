@@ -24,7 +24,7 @@ const EMPTY = {
 function Field({ label, value, onChangeText, placeholder, kind, multiline }) {
   return (
     <View style={styles.field}>
-      <AppText variant="label" color={colors.textLo}>{label}</AppText>
+      <AppText variant="meta" color={colors.textLo}>{label}</AppText>
       <TextInput
         style={[styles.input, multiline && styles.inputMulti]}
         value={value}
@@ -190,10 +190,10 @@ export default function MerchManagerScreen({ navigation }) {
 
         <ScrollView style={styles.flex} contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
           <TouchableOpacity style={styles.ordersLink} onPress={() => navigation.navigate('MerchOrders')} activeOpacity={0.8}>
-            <AppText style={styles.ordersEmoji}>📦</AppText>
+            <Icon name="bag" size={22} color={colors.accent} />
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Customer orders</AppText>
-              <AppText variant="label" color={colors.textLo}>View, mark paid / shipped, edit or delete.</AppText>
+              <AppText variant="meta" color={colors.textLo}>View, mark paid / shipped, edit or delete.</AppText>
             </View>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
@@ -215,7 +215,7 @@ export default function MerchManagerScreen({ navigation }) {
           </View>
 
           <View style={styles.field}>
-            <AppText variant="label" color={colors.textLo}>SIZES</AppText>
+            <AppText variant="meta" color={colors.textLo}>SIZES</AppText>
             <AppText variant="caption" color={colors.textMute}>Tap to offer a size. Leave all off for one-size items (e.g. a cap).</AppText>
             <View style={styles.sizeRow}>
               {SIZES.map((code) => {
@@ -245,7 +245,7 @@ export default function MerchManagerScreen({ navigation }) {
           </View>
 
           <View style={styles.field}>
-            <AppText variant="label" color={colors.textLo}>IMAGES</AppText>
+            <AppText variant="meta" color={colors.textLo}>IMAGES</AppText>
             <AppText variant="caption" color={colors.textMute}>First image is the cover · swipeable gallery in the store · blank = gradient art</AppText>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.galleryRow} keyboardShouldPersistTaps="handled">
               {form.images.map((uri, idx) => (
@@ -269,7 +269,7 @@ export default function MerchManagerScreen({ navigation }) {
             </ScrollView>
           </View>
 
-          <AppText variant="label" color={colors.textLo} style={styles.themeLabel}>ART THEME</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.themeLabel}>ART THEME</AppText>
           <View style={styles.themeRow}>
             {THEME_KEYS.map((key) => (
               <TouchableOpacity key={key} onPress={() => set('theme')(key)} activeOpacity={0.85} style={styles.themeCell}>
@@ -285,21 +285,21 @@ export default function MerchManagerScreen({ navigation }) {
           <View style={styles.toggleRow}>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Featured drop</AppText>
-              <AppText variant="label" color={colors.textLo}>Taller card + strong glow. Use on one item.</AppText>
+              <AppText variant="meta" color={colors.textLo}>Taller card + strong glow. Use on one item.</AppText>
             </View>
             <Switch accessibilityLabel="Featured drop" value={form.featured} onValueChange={set('featured')} trackColor={{ true: colors.accent, false: colors.line }} thumbColor="#fff" />
           </View>
           <View style={styles.toggleRow}>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Active</AppText>
-              <AppText variant="label" color={colors.textLo}>Off = hidden from the store, not deleted.</AppText>
+              <AppText variant="meta" color={colors.textLo}>Off = hidden from the store, not deleted.</AppText>
             </View>
             <Switch accessibilityLabel="Active" value={form.active} onValueChange={set('active')} trackColor={{ true: colors.success, false: colors.line }} thumbColor="#fff" />
           </View>
           <View style={styles.toggleRow}>
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Feature on Discover</AppText>
-              <AppText variant="label" color={colors.textLo}>Show this as an ad card on the Discover page — everyone sees it.</AppText>
+              <AppText variant="meta" color={colors.textLo}>Show this as an ad card on the Discover page — everyone sees it.</AppText>
             </View>
             <Switch accessibilityLabel="Feature on Discover" value={form.promoted} onValueChange={set('promoted')} trackColor={{ true: colors.accent2, false: colors.line }} thumbColor="#fff" />
           </View>
@@ -311,7 +311,7 @@ export default function MerchManagerScreen({ navigation }) {
 
           <Button label={editing ? 'Save changes' : 'Add product'} onPress={save} loading={saving} icon={editing ? undefined : '＋'} style={styles.submit} />
           {editing ? (
-            <TouchableOpacity onPress={resetForm} style={styles.cancelEdit}><AppText variant="label" color={colors.textLo}>Cancel edit · new product</AppText></TouchableOpacity>
+            <TouchableOpacity onPress={resetForm} style={styles.cancelEdit}><AppText variant="meta" color={colors.textLo}>Cancel edit · new product</AppText></TouchableOpacity>
           ) : null}
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>CATALOG ({items.length})</AppText>
@@ -327,8 +327,8 @@ export default function MerchManagerScreen({ navigation }) {
                   : <View style={[styles.thumb, { backgroundColor: (THEMES[p.theme] ?? THEMES.ember).tint[0] }]} />}
                 <TouchableOpacity style={{ flex: 1 }} onPress={() => edit(p)} activeOpacity={0.7}>
                   <AppText variant="bodySemi" numberOfLines={1}>{p.name}</AppText>
-                  <AppText variant="label" color={colors.textLo} numberOfLines={1}>
-                    {[p.category, formatPrice(p.price, 'DZ'), formatPrice(p.price, 'ZW'), p.featured ? '★ featured' : null, p.promoted ? '📣 Discover' : null, p.soldOut ? 'SOLD OUT' : null, !p.active ? 'hidden' : null].filter(Boolean).join(' · ')}
+                  <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
+                    {[p.category, formatPrice(p.price, 'DZ'), formatPrice(p.price, 'ZW'), p.featured ? '★ featured' : null, p.promoted ? 'on Discover' : null, p.soldOut ? 'SOLD OUT' : null, !p.active ? 'hidden' : null].filter(Boolean).join(' · ')}
                   </AppText>
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => edit(p)} hitSlop={8} style={styles.rowBtn}><Icon name="edit" size={18} color={colors.textLo} /></TouchableOpacity>
@@ -338,7 +338,7 @@ export default function MerchManagerScreen({ navigation }) {
           )}
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>PAYMENT DETAILS</AppText>
-          <AppText variant="label" color={colors.textLo} style={styles.payHint}>
+          <AppText variant="meta" color={colors.textLo} style={styles.payHint}>
             Shown to buyers at checkout. These replace the built-in placeholders and go live instantly.
           </AppText>
           <PaymentEditor />
@@ -356,7 +356,7 @@ const styles = StyleSheet.create({
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.sm },
   body: { padding: space.base, paddingBottom: space.huge, gap: space.md },
 
-  sectionLabel: { marginTop: space.lg, marginBottom: space.xs, letterSpacing: 1.5 },
+  sectionLabel: { marginTop: space.lg, marginBottom: space.xs },
   payHint: { marginBottom: space.md, lineHeight: 18 },
   ordersLink: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.accent2, borderRadius: radius.md, padding: space.base, marginTop: space.xs },
   ordersEmoji: { fontSize: 20, lineHeight: 26 },
@@ -370,7 +370,7 @@ const styles = StyleSheet.create({
   thumbWrap: { width: 88, height: 112, borderRadius: radius.md, overflow: 'hidden', backgroundColor: colors.bgElevated2, borderWidth: 1, borderColor: colors.line },
   galleryThumb: { width: '100%', height: '100%' },
   coverBadge: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
-  coverBadgeText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
+  coverBadgeText: { fontFamily: fonts.bodyBold, fontSize: 9, color: colors.onAccent },
   coverSet: { position: 'absolute', start: 4, bottom: 4, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 2, paddingHorizontal: 6 },
   coverSetText: { fontFamily: fonts.bodySemi, fontSize: 9, color: colors.textHi },
   thumbDel: { position: 'absolute', top: 4, end: 4, width: 22, height: 22, borderRadius: 11, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center' },

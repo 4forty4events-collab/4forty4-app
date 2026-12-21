@@ -1,6 +1,7 @@
+import { CollectionGlyph } from './CollectionGlyph';
 import React, { useState } from 'react';
 import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, Alert, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
@@ -59,10 +60,10 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
               const active = inSet(c.id);
               return (
                 <TouchableOpacity style={styles.row} onPress={() => onToggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: active }} aria-checked={active}>
-                  <AppText variant="title" style={styles.rowEmoji}>{c.emoji ?? '📁'}</AppText>
+                  <CollectionGlyph value={c.emoji} size={24} />
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
-                    <AppText variant="label" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
+                    <AppText variant="meta" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
                   </View>
                   <View style={[styles.check, active && styles.checkActive]}>
                     {active && <Icon name="check" size={15} color={colors.onAccent} />}
@@ -81,7 +82,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
         ) : null}
 
         <TouchableOpacity style={styles.done} onPress={onClose} accessibilityRole="button">
-          <AppText variant="label" color={colors.textLo}>{t('sv.done')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('sv.done')}</AppText>
         </TouchableOpacity>
       </View>
 
@@ -96,7 +97,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   sub: { marginTop: 2, marginBottom: space.sm },

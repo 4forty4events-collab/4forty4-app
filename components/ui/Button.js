@@ -1,11 +1,12 @@
 import React from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
-import { AppText, colors, radius, space } from '../../lib/theme';
+import { AppText, colors, radius, space, tint } from '../../lib/theme';
 import { Spinner } from './Spinner';
+import { Icon } from './Icon';
 
-// The app's button. `variant`: primary (accent — the one bold moment), secondary
+// The app's button. `variant`: primary (one per screen), secondary
 // (outlined, quiet), ghost (text-only), danger. Press state dims/deepens; disabled
-// mutes. Full-width by default; pass style to constrain.
+// mutes. `icon` is a name from Icon.js. Full-width by default; pass style to constrain.
 export function Button({
   label, onPress, variant = 'primary', disabled, loading, icon, style, textColor, full = true,
 }) {
@@ -29,7 +30,7 @@ export function Button({
         <Spinner color={v.fg} />
       ) : (
         <View style={styles.row}>
-          {icon ? <AppText variant="bodySemi" color={textColor ?? v.fg} style={styles.icon}>{icon}</AppText> : null}
+          {icon ? <Icon name={icon} size={18} color={textColor ?? v.fg} /> : null}
           <AppText variant="label" color={textColor ?? v.fg} style={styles.label}>{label}</AppText>
         </View>
       )}
@@ -39,16 +40,16 @@ export function Button({
 
 const VARIANTS = {
   primary: { bg: colors.accent, bgPress: colors.accentPress, border: 'transparent', fg: colors.onAccent },
-  secondary: { bg: 'transparent', border: colors.line, fg: colors.textHi },
+  secondary: { bg: 'transparent', border: colors.lineStrong, fg: colors.textHi },
+  onForest: { bg: colors.mark, border: colors.mark, fg: colors.onMark }, // on a forest ground or a photo
   ghost: { bg: 'transparent', border: 'transparent', fg: colors.accent2 },
-  danger: { bg: 'transparent', border: 'rgba(229,96,94,0.4)', fg: colors.danger },
+  danger: { bg: 'transparent', border: tint(colors.danger, 0.4), fg: colors.danger },
 };
 
 const styles = StyleSheet.create({
-  base: { borderRadius: radius.md, borderWidth: 1, paddingVertical: 14, paddingHorizontal: space.lg, alignItems: 'center', justifyContent: 'center' },
+  base: { borderRadius: radius.md, borderWidth: 1, minHeight: 50, paddingVertical: 12, paddingHorizontal: space.lg, alignItems: 'center', justifyContent: 'center' },
   full: { alignSelf: 'stretch' },
   disabled: { opacity: 0.45 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
-  icon: { fontSize: 15 },
   label: { fontSize: 15 },
 });

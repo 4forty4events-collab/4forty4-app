@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Modal, Pressable, Animated, Easing, StyleSheet } from 'react-native';
 import { usePassport } from '../../lib/social/hooks';
-import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -16,7 +16,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 // There is deliberately no XP counter. Purday has no XP ledger to increment, and a
 // number that only exists to feel rewarding is the kind of thing this product doesn't
 // do. Level is real and derived; it moves when the underlying work does.
-const LIVE = '#22C55E';
+const LIVE = colors.live;
 
 export function VerifiedCelebration({ visible, userId, placeName, onDone }) {
   const { t } = useLocale();
@@ -103,20 +103,20 @@ export function VerifiedCelebration({ visible, userId, placeName, onDone }) {
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(6,10,18,0.82)', alignItems: 'center', justifyContent: 'center', padding: space.lg },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.82), alignItems: 'center', justifyContent: 'center', padding: space.lg },
   sheet: {
     width: '100%', maxWidth: 380, alignItems: 'center', padding: space.xl, gap: space.sm,
     borderRadius: radius.xl, backgroundColor: colors.bgElevated,
-    borderWidth: 1, borderColor: 'rgba(34,197,94,0.35)',
+    borderWidth: 1, borderColor: tint(colors.live, 0.35),
   },
   stamp: {
     width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center',
-    borderWidth: 3, borderColor: LIVE, backgroundColor: 'rgba(34,197,94,0.12)', marginBottom: space.xs,
+    borderWidth: 3, borderColor: LIVE, backgroundColor: tint(colors.live, 0.12), marginBottom: space.xs,
   },
   title: { fontSize: 22, textAlign: 'center' },
   body: { alignItems: 'center', gap: space.md, alignSelf: 'stretch' },
   line: { textAlign: 'center', lineHeight: 20 },
   statRow: { flexDirection: 'row', justifyContent: 'center', gap: space.xl, marginTop: space.xs },
   stat: { alignItems: 'center', gap: 1 },
-  doneBtn: { marginTop: space.xs, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 12, paddingHorizontal: 32 },
+  doneBtn: { marginTop: space.xs, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 12, paddingHorizontal: 32 },
 });

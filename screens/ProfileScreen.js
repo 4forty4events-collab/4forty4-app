@@ -14,13 +14,13 @@ import { CATEGORIES, CATEGORY_COLORS } from '../lib/categories';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { CreatorStats } from '../components/community/CreatorStats';
 import { RequestPlaceModal } from '../components/coordination/RequestPlaceModal';
-import { RadarShowcaseCard } from '../components/radar/RadarShowcaseCard';
+import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '../lib/profile/hooks';
 import { useFollowStats, usePassport } from '../lib/social/hooks';
 import { useMyTrips } from '../lib/coordination/hooks';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
-import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
@@ -153,7 +153,7 @@ export default function ProfileScreen({ navigation }) {
           </TouchableOpacity>
           <View style={styles.identity}>
             <AppText variant="title" numberOfLines={1}>{displayName}</AppText>
-            {profile?.email ? <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.email}>{profile.email}</AppText> : null}
+            {profile?.email ? <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.email}>{profile.email}</AppText> : null}
           </View>
           <TouchableOpacity style={styles.gearBtn} onPress={() => navigation.navigate('Settings')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('settings.title')}>
             <Icon name="settings" size={22} color={colors.textHi} />
@@ -169,7 +169,7 @@ export default function ProfileScreen({ navigation }) {
           ))}
         </View>
         {stats?.topCategory ? (
-          <AppText variant="label" color={colors.textLo} style={styles.topCat}>{t('profile.mostExplored')}: <AppText variant="label" color={colors.textHi}>{t(`now.c_${stats.topCategory}`)}</AppText></AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.topCat}>{t('profile.mostExplored')}: <AppText variant="label" color={colors.textHi}>{t(`now.c_${stats.topCategory}`)}</AppText></AppText>
         ) : null}
 
         {/* Your Passport and what exploring unlocks next. Same component the
@@ -182,14 +182,14 @@ export default function ProfileScreen({ navigation }) {
         <View style={styles.followRow}>
           <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })}>
             <AppText variant="bodySemi">{followStats?.followers ?? 0}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('pp.followers')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('pp.followers')}</AppText>
           </TouchableOpacity>
           <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })}>
             <AppText variant="bodySemi">{followStats?.following ?? 0}</AppText>
-            <AppText variant="label" color={colors.textLo}>{t('pp.following')}</AppText>
+            <AppText variant="meta" color={colors.textLo}>{t('pp.following')}</AppText>
           </TouchableOpacity>
           <TouchableOpacity style={[styles.followStat, styles.activityLink]} onPress={() => navigation.navigate('Activity')}>
-            <Icon name="spark" size={18} color={colors.accent2} />
+            <Icon name="people" size={18} color={colors.accent2} />
             <AppText variant="label" color={colors.accent2}>{t('pp.activity')}</AppText>
           </TouchableOpacity>
         </View>
@@ -201,7 +201,7 @@ export default function ProfileScreen({ navigation }) {
     <>
         {/* Flagship showcase — standalone asset card with breathing room above & below. */}
         <View style={styles.radarSlot}>
-          <RadarShowcaseCard onPress={() => navigation.navigate('Radar')} />
+          <RadarTeaserCard onPress={() => navigation.navigate('Radar')} />
         </View>
     </>
   );
@@ -210,25 +210,25 @@ export default function ProfileScreen({ navigation }) {
         {/* Operational actions — one grouped list with inset hairline separators. */}
         <View style={styles.actionCard}>
           <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('Merch')} activeOpacity={0.7}>
-            <AppText style={styles.actionIcon}>👑</AppText>
+            <Icon name="bag" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('pp.merch')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('OrganizerHub')} activeOpacity={0.7}>
-            <AppText style={styles.actionIcon}>🏪</AppText>
+            <Icon name="ticket" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('organizer.manageBusiness')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={() => setSuggestOpen(true)} activeOpacity={0.7}>
-            <AppText style={styles.actionIcon}>📍</AppText>
+            <Icon name="pin" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('coordination.suggestPlace')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={onInvite} activeOpacity={0.7}>
-            <AppText style={styles.actionIcon}>💌</AppText>
+            <Icon name="send" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('pp.invite')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
@@ -333,9 +333,9 @@ const styles = StyleSheet.create({
   gearBtn: { padding: 6 },
   gear: { fontSize: 24, color: colors.textHi },
 
-  statsRow: { flexDirection: 'row', gap: space.sm, marginBottom: space.sm },
+  statsRow: { flexDirection: 'row', gap: space.base, marginBottom: space.sm },
   passportWrap: { marginTop: space.lg, gap: space.md },
-  statTile: { flex: 1, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingVertical: space.base, alignItems: 'center' },
+  statTile: { flex: 1, paddingVertical: space.md, borderTopWidth: 2, borderTopColor: colors.textHi },
   statLabel: { marginTop: 3 },
   topCat: { marginTop: 6 },
   followRow: { flexDirection: 'row', alignItems: 'center', gap: space.xl, marginTop: space.md },
@@ -345,11 +345,10 @@ const styles = StyleSheet.create({
   radarSlot: { marginTop: space.xxl, marginBottom: space.xl },
 
   // Operational actions: one grouped card, light rows, inset hairline separators.
-  actionCard: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, overflow: 'hidden' },
-  actionRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 15, paddingHorizontal: space.base },
-  actionIcon: { fontSize: 18, lineHeight: 24, width: 22, textAlign: 'center' },
+  actionCard: { borderTopWidth: 1, borderColor: colors.line },
+  actionRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 54, borderBottomWidth: 1, borderBottomColor: colors.line },
   actionLabel: { flex: 1 },
-  actionDivider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginStart: space.base + 18 + space.md },
+  actionDivider: { height: 0 },
 
   sectionLabel: { marginTop: space.xxl, marginBottom: space.md },
   input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 12, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },
@@ -358,7 +357,7 @@ const styles = StyleSheet.create({
   pill: { paddingVertical: 8, paddingHorizontal: 15 },
   interestInputRow: { flexDirection: 'row', gap: space.sm, marginBottom: space.sm },
   addBtn: { paddingHorizontal: space.base },
-  tagChip: { backgroundColor: 'rgba(79,163,199,0.14)', borderWidth: 1, borderColor: 'rgba(79,163,199,0.35)', borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 13 },
+  tagChip: { borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 13 },
 
   saveBar: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, backgroundColor: colors.bgBase, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
 });

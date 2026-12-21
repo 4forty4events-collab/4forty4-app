@@ -61,7 +61,7 @@ export function TagPeopleSheet({ visible, onClose, postId }) {
                 accessibilityRole="button"
                 accessibilityLabel={t('feed.tCancelA11y', { n: item.name ?? t('feed.thisPerson') })}
               >
-                <AppText variant="label" color={colors.textLo}>{t(`feed.t_${item.tagStatus}`)} · {t('feed.cancel')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{t(`feed.t_${item.tagStatus}`)} · {t('feed.cancel')}</AppText>
               </TouchableOpacity>
             ) : (
               <AppText variant="label" color={st.tone === 'good' ? colors.success : colors.textMute}>
@@ -85,7 +85,7 @@ export function TagPeopleSheet({ visible, onClose, postId }) {
 
   return (
     <Sheet visible={visible} onClose={onClose} title={t('feed.tag')}>
-      <AppText variant="label" color={colors.textLo} style={styles.hint}>
+      <AppText variant="meta" color={colors.textLo} style={styles.hint}>
         {t('feed.tHint')}
       </AppText>
 
@@ -119,5 +119,5 @@ const styles = StyleSheet.create({
   list: { maxHeight: 360 },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm },
   rowBody: { flex: 1, gap: 2 },
-  addBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 12 },
+  addBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 12 },
 });

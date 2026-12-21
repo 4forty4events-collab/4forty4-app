@@ -7,7 +7,7 @@ import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useFocusEffect } from '@react-navigation/native';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
@@ -121,7 +121,7 @@ export default function InboxScreen({ navigation }) {
         {/* Pull */}
         <View style={styles.pullCard}>
           <AppText variant="heading">Pull from Instagram</AppText>
-          <AppText variant="label" color={colors.textLo} style={styles.pullHint}>
+          <AppText variant="meta" color={colors.textLo} style={styles.pullHint}>
             One profile URL per line. Re-pulling won't add posts you've already seen.
           </AppText>
 
@@ -175,7 +175,7 @@ export default function InboxScreen({ navigation }) {
                   <View style={styles.draftBadge}><AppText variant="caption" color={colors.textLo}>{d.market}</AppText></View>
                   {d.source === 'instagram' && <View style={styles.draftBadgeIg}><AppText variant="caption" color="#fff">IG</AppText></View>}
                 </View>
-                <AppText variant="label" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
+                <AppText variant="meta" color={colors.textLo} numberOfLines={3} style={styles.draftCaption}>{d.raw_caption}</AppText>
                 <View style={styles.draftActions}>
                   {busyId === d.id ? (
                     <Spinner color={colors.accent} />
@@ -223,5 +223,5 @@ const styles = StyleSheet.create({
   draftCaption: { lineHeight: 18 },
   draftActions: { flexDirection: 'row', gap: space.sm, marginTop: space.sm, alignItems: 'center' },
   approveBtn: { backgroundColor: colors.accent, paddingVertical: 8, paddingHorizontal: space.base, borderRadius: radius.sm },
-  deleteBtn: { paddingVertical: 8, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: 'rgba(229,96,94,0.4)' },
+  deleteBtn: { paddingVertical: 8, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: tint(colors.danger, 0.4) },
 });

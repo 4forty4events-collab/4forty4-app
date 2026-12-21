@@ -1,13 +1,14 @@
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText } from '../../lib/theme';
+import { AppText, tint, colors } from '../../lib/theme';
+import { Icon } from '../ui/Icon';
 
 // Trust-tier badge — a verification signal, visually distinct from the Community
 // achievement badges. Renders nothing for 'standard'/unknown. Dark-surface tints.
 const TIER = {
-  verified_citizen: { icon: '🛡', color: '#7CC6DD', bg: 'rgba(79,163,199,0.16)', border: 'rgba(79,163,199,0.4)' },
-  community_guide: { icon: '★', color: '#E7C061', bg: 'rgba(240,181,74,0.16)', border: 'rgba(240,181,74,0.4)' },
+  verified_citizen: { icon: 'shield', color: colors.info, bg: 'transparent', border: colors.info },
+  community_guide: { icon: 'star', color: colors.star, bg: 'transparent', border: colors.star },
 };
 
 export function TrustBadge({ tier, compact = false }) {
@@ -16,13 +17,13 @@ export function TrustBadge({ tier, compact = false }) {
   if (!cfg) return null;
   return (
     <View style={[styles.badge, { backgroundColor: cfg.bg, borderColor: cfg.border }]}>
-      <AppText style={styles.icon} color={cfg.color}>{cfg.icon}</AppText>
+      <Icon name={cfg.icon} size={12} color={cfg.color} fill={cfg.icon === 'star'} />
       {!compact ? <AppText variant="caption" color={cfg.color}>{t(`safety.tier_${tier}`)}</AppText> : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  badge: { flexDirection: 'row', alignItems: 'center', gap: 4, borderWidth: 1, borderRadius: 20, paddingVertical: 2, paddingHorizontal: 7 },
+  badge: { flexDirection: 'row', alignItems: 'center', gap: 4, borderWidth: 1, borderRadius: 3, paddingVertical: 2, paddingHorizontal: 6 },
   icon: { fontSize: 11 },
 });

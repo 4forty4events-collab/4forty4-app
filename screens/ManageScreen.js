@@ -15,7 +15,7 @@ import {
   setVenueCurated,
   VenueHasEventsError,
 } from '../lib/curation';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
@@ -190,7 +190,7 @@ export default function ManageScreen({ navigation }) {
           {item.kind === 'venue' && (
             item.lastCuratedAt ? (
               <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, false)}>
-                <AppText variant="label" color={colors.textLo}>Reopen</AppText>
+                <AppText variant="meta" color={colors.textLo}>Reopen</AppText>
               </TouchableOpacity>
             ) : (
               <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, true)}>
@@ -274,7 +274,7 @@ export default function ManageScreen({ navigation }) {
           <AppText variant="body" color={colors.textLo}>
             {tab === 'past' ? 'No past events yet.'
               : tab === 'events' ? 'No upcoming events.'
-              : curation === 'pending' ? 'Nothing left to curate. 🎉'
+              : curation === 'pending' ? 'Nothing left to curate.'
               : 'No venues match.'}
           </AppText>
         </View>
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   tab: { flex: 1, borderWidth: 1.5, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, paddingVertical: 9, alignItems: 'center' },
   tabActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   segmentRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },
-  segment: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.pill, paddingVertical: 7, alignItems: 'center' },
+  segment: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.sm, paddingVertical: 7, alignItems: 'center' },
   segmentActive: { backgroundColor: colors.accent, borderColor: colors.accent },
   skipBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.sm },
   filters: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingHorizontal: space.base, paddingBottom: space.sm },
@@ -318,5 +318,5 @@ const styles = StyleSheet.create({
   editBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
   featBtn: { justifyContent: 'center', paddingHorizontal: 4 },
   featBtnText: { fontSize: 20 },
-  deleteBtn: { backgroundColor: 'rgba(229,96,94,0.12)', borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
+  deleteBtn: { backgroundColor: tint(colors.danger, 0.12), borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
 });

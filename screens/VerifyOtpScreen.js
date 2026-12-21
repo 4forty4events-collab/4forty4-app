@@ -68,6 +68,6 @@ const styles = StyleSheet.create({
   container: { flex: 1, justifyContent: 'center', padding: space.xl, backgroundColor: colors.bgBase },
   title: { marginBottom: space.sm },
   subtitle: { marginBottom: space.xxl },
-  input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 16, fontSize: 24, fontFamily: fonts.body, color: colors.textHi, textAlign: 'center', letterSpacing: 8, marginBottom: space.lg },
+  input: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, padding: 16, fontSize: 24, fontFamily: fonts.body, color: colors.textHi, textAlign: 'center', marginBottom: space.lg },
   error: { marginTop: space.base, textAlign: 'center', lineHeight: 20 },
 });

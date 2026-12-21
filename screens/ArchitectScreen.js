@@ -62,26 +62,25 @@ export default function ArchitectScreen({ navigation }) {
 
       <ScrollView contentContainerStyle={styles.body}>
         <View style={styles.hero}>
-          <Icon name="spark" size={26} color={colors.accent2} fill />
           <AppText variant="display" style={styles.heroTitle}>{t('arch.hero')}</AppText>
           <AppText variant="body" color={colors.textLo}>{t('arch.heroSub')}</AppText>
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.who')}</AppText>
+        <AppText variant="heading" style={styles.label}>{t('arch.who')}</AppText>
         <View style={styles.wrap}>
           {WHO.map((w) => (
-            <Chip key={w.key} label={`${w.emoji} ${t(`arch.w_${w.key}`)}`} selected={who === w.key} onPress={() => setWho(who === w.key ? null : w.key)} />
+            <Chip key={w.key} label={t(`arch.w_${w.key}`)} selected={who === w.key} onPress={() => setWho(who === w.key ? null : w.key)} />
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.vibe')}</AppText>
+        <AppText variant="heading" style={styles.label}>{t('arch.vibe')}</AppText>
         <View style={styles.wrap}>
           {VIBES.map((v) => (
-            <Chip key={v.key} label={`${v.emoji} ${t(`arch.v_${v.key}`)}`} selected={vibe === v.key} onPress={() => setVibe(v.key)} />
+            <Chip key={v.key} label={t(`arch.v_${v.key}`)} selected={vibe === v.key} onPress={() => setVibe(v.key)} />
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.budgetLabel', { c: currency })}</AppText>
+        <AppText variant="heading" style={styles.label}>{t('arch.budgetLabel', { c: currency })}</AppText>
         <View style={styles.budgetInputRow}>
           <AppText variant="bodySemi" color={colors.textLo}>{currency}</AppText>
           <TextInput
@@ -93,7 +92,7 @@ export default function ArchitectScreen({ navigation }) {
             placeholderTextColor={colors.textMute}
             accessibilityLabel={t('arch.budgetA11y')}
           />
-          <AppText variant="caption" color={colors.textMute}>{t('arch.perPerson')}</AppText>
+          <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={{ flexShrink: 0 }}>{t('arch.perPerson')}</AppText>
         </View>
         <View style={styles.wrap}>
           {presets.map((b) => (
@@ -101,7 +100,7 @@ export default function ArchitectScreen({ navigation }) {
           ))}
         </View>
 
-        <AppText variant="caption" color={colors.textMute} style={styles.label}>{t('arch.when')}</AppText>
+        <AppText variant="heading" style={styles.label}>{t('arch.when')}</AppText>
         <View style={styles.wrap}>
           {WHEN.map((w) => (
             <Chip key={w.key} label={t(`arch.n_${w.key}`)} selected={when === w.key} onPress={() => setWhen(w.key)} />
@@ -119,7 +118,7 @@ export default function ArchitectScreen({ navigation }) {
       </ScrollView>
 
       <View style={styles.footer}>
-        <Button label={t('arch.go')} icon="✨" onPress={plan} />
+        <Button label={t('arch.go')} onPress={plan} />
       </View>
     </SafeAreaView>
   );
@@ -133,7 +132,7 @@ const styles = StyleSheet.create({
   heroTitle: { marginTop: space.xs },
   label: { marginTop: space.lg, marginBottom: space.sm },
   budgetInputRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginBottom: space.sm, paddingHorizontal: space.base, paddingVertical: 10, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
-  budgetInput: { flex: 1, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
+  budgetInput: { flex: 1, minWidth: 0, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   nearRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.lg, padding: space.base, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
   nearRowOn: { borderColor: colors.accent2 },

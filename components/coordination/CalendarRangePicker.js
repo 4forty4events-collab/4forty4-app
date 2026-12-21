@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
+import { Icon } from '../ui/Icon';
 import { Modal, View, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { Button } from '../ui/Button';
 
 // Localized labels mirror CalendarGrid so the two calendars read identically.
@@ -83,9 +84,9 @@ export function CalendarRangePicker({ visible, initialStart, initialEnd, onClose
         <AppText variant="bodySemi" style={styles.summary}>{summary}</AppText>
 
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><AppText style={styles.nav}>‹</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">{MONTHS[lang][cur.m]} {cur.y}</AppText>
-          <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><AppText style={styles.nav}>›</AppText></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
         </View>
 
         <View style={styles.weekRow}>
@@ -121,7 +122,7 @@ export function CalendarRangePicker({ visible, initialStart, initialEnd, onClose
 }
 
 const styles = StyleSheet.create({
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { position: 'absolute', left: space.base, right: space.base, top: '18%', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.xl, padding: space.base },
   summary: { textAlign: 'center', marginBottom: space.base },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.sm, marginBottom: space.md },
@@ -129,7 +130,7 @@ const styles = StyleSheet.create({
   weekRow: { flexDirection: 'row' },
   weekday: { flex: 1, textAlign: 'center', paddingVertical: 4 },
   cell: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 4, minHeight: 42 },
-  band: { position: 'absolute', top: 8, bottom: 8, left: 0, right: 0, backgroundColor: 'rgba(79,163,199,0.18)' },
+  band: { position: 'absolute', top: 8, bottom: 8, left: 0, right: 0, backgroundColor: tint(colors.accent2, 0.18) },
   dayCircle: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   dayCircleOn: { backgroundColor: colors.accent },
   footer: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: space.base },

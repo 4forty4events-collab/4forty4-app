@@ -62,7 +62,7 @@ export default function SupportScreen({ navigation }) {
                 <TextInput style={styles.input} value={subject} onChangeText={setSubject} placeholder={t('help.subject')} aria-label={t('help.subject')} placeholderTextColor={colors.textMute} returnKeyType="next" />
                 <TextInput style={[styles.input, styles.textarea]} value={message} onChangeText={setMessage} placeholder={t('help.msg')} aria-label={t('help.msg')} placeholderTextColor={colors.textMute} multiline textAlignVertical="top" />
                 <Button label={t('help.send')} onPress={send} />
-                <AppText variant="label" color={colors.textMute}>{t('help.orEmail', { email: SUPPORT_EMAIL })}</AppText>
+                <AppText variant="meta" color={colors.textMute}>{t('help.orEmail', { email: SUPPORT_EMAIL })}</AppText>
               </View>
             ) : (
               <AppText variant="body" color={colors.textLo}>{t('help.closed')}</AppText>

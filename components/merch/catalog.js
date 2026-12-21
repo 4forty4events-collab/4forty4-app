@@ -21,9 +21,9 @@ export const MARKETS = {
 export { PAYMENT, isPlaceholderValue, configuredPayment } from './paymentConfig';
 
 export const THEMES = {
-  ember: { tint: ['#F0A968', '#7A2E12'], glow: colors.accent },
-  sea: { tint: ['#5FB4D6', '#0E2338'], glow: colors.accent2 },
-  gold: { tint: ['#F3C368', '#5A3A0A'], glow: colors.star },
+  ember: { tint: ['#2F6B47', '#14331F'], glow: colors.accent },
+  sea: { tint: ['#6E8226', '#2A3310'], glow: colors.accent2 },
+  gold: { tint: ['#B5B49F', '#3B3C30'], glow: colors.star },
 };
 export const THEME_KEYS = ['ember', 'sea', 'gold'];
 export const THEME_LABELS = { ember: 'Ember', sea: 'Sea', gold: 'Gold' };

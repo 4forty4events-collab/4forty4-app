@@ -6,7 +6,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
 import { useCreateTrip } from '../../lib/coordination/hooks';
 import { CalendarRangePicker } from './CalendarRangePicker';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { Button } from '../ui/Button';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
@@ -39,10 +39,10 @@ export function CreateTripModal({ visible, onClose, userId, market, onCreated })
           <View style={styles.handle} />
           <AppText variant="title" style={styles.title}>{t('coordination.createTrip')}</AppText>
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.tripTitle')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.tripTitle')}</AppText>
           <TextInput style={styles.input} value={title} onChangeText={setTitle} placeholderTextColor={colors.textMute} />
 
-          <AppText variant="label" color={colors.textLo} style={styles.label}>{t('coordination.dates')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.dates')}</AppText>
           <TouchableOpacity style={styles.dateField} onPress={() => setPickerOpen(true)} activeOpacity={0.7}>
             <AppText variant="bodyMed" color={dateSummary ? colors.textHi : colors.textMute}>
               {dateSummary ?? t('coordination.selectDates')}
@@ -73,7 +73,7 @@ export function CreateTripModal({ visible, onClose, userId, market, onCreated })
 
 const styles = StyleSheet.create({
   fill: { flex: 1 },
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   title: { marginBottom: space.xs },

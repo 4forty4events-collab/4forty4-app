@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Icon } from '../components/ui/Icon';
 import {
   View, TextInput, ScrollView, TouchableOpacity, Image, Alert, StyleSheet,
 } from 'react-native';
@@ -17,7 +18,7 @@ import { Button } from '../components/ui/Button';
 function LabeledInput({ label, value, onChangeText, placeholder, keyboardType }) {
   return (
     <>
-      <AppText variant="label" color={colors.textLo} style={styles.label}>{label}</AppText>
+      <AppText variant="meta" color={colors.textLo} style={styles.label}>{label}</AppText>
       <TextInput
         style={styles.input}
         value={value}
@@ -82,7 +83,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
      <KeyboardAwareView style={styles.flex}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{existing ? t('organizer.manageBusiness') : t('organizer.onboardTitle')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -99,7 +100,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
         </TouchableOpacity>
 
         <LabeledInput label={t('organizer.name')} value={name} onChangeText={setName} placeholder="…" />
-        <AppText variant="label" color={colors.textLo} style={styles.label}>{t('organizer.description')}</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.description')}</AppText>
         <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={300} placeholderTextColor={colors.textMute} />
 
         <LabeledInput label={t('organizer.whatsapp')} value={contactWhatsapp} onChangeText={setWhatsapp} placeholder="213…" keyboardType="phone-pad" />

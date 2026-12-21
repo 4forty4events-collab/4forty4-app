@@ -1,38 +1,23 @@
 import React, { useRef, useState } from 'react';
-import { Animated, StyleSheet, Pressable } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
+import { Animated, StyleSheet, Pressable, View } from 'react-native';
 import { ExperienceCard } from './ExperienceCard';
-import { PosterCard } from './PosterCard';
 import { useReducedMotion, colors, space, useLayout } from '../../lib/theme';
 import { LtrBox, RtlCell, useShelfRtl } from '../ui/Direction';
 import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 
-// A static, Netflix-style horizontal row: manual swipe only, native momentum + snap, and a
-// subtle scroll-linked scale so the leading card sits a hair larger than its neighbours
-// (premium "focus" feel, not a moving belt). NO auto-scroll — motion on Discover is reserved
-// for the Featured hero. Cards are fully interactive; the scale runs on the native driver so
-// scrolling stays at 60fps, and it's disabled entirely under reduce-motion. Edges keep the
-// soft alpha dissolve so cards melt in/out rather than hard-clipping.
-//
-// `variant` swaps the card treatment (and its width) without changing any of the row
-// mechanics: `default` standard cards, `poster` tall Trending posters, `new` cards with a
-// NEW badge. STEP (snap + layout stride) derives from the variant's width.
-const GAP = 12;
+// A row of places you swipe. Nothing moves by itself, and the next card is cut by the screen
+// edge, which is what says "there is more". `poster` gives taller photos; `new` marks places
+// added to the catalogue recently.
+const GAP = 16;
 const LEAD = space.base;            // content inset so a resting card lines up with app margins
-const EDGE_FADE = 40;
-const FADE_SOLID = colors.bgBase;
-const FADE_MID = 'rgba(11,18,32,0.5)';
-const FADE_CLEAR = 'rgba(11,18,32,0)';
-const FADE_STOPS = [0, 0.5, 1];
-
 const VARIANTS = {
-  default: { width: 230, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={w > 260 ? 170 : undefined} onPress={onPress} /> },
-  poster: { width: 158, render: (item, onPress, w) => <PosterCard item={item} width={w} onPress={onPress} /> },
-  new: { width: 190, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={w > 220 ? 150 : undefined} onPress={onPress} badge="NEW" /> },
+  default: { width: 230, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={Math.round(w * 0.72)} onPress={onPress} /> },
+  poster: { width: 176, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={Math.round(w * 1.25)} onPress={onPress} /> },
+  new: { width: 190, render: (item, onPress, w) => <ExperienceCard item={item} width={w} imageHeight={Math.round(w * 0.8)} onPress={onPress} /> },
 };
 // Desktop: bigger cards (the screen can afford them) and the page gutter as the lead.
-const DESKTOP_W = { default: 300, poster: 210, new: 250 };
+const DESKTOP_W = { default: 300, poster: 230, new: 250 };
 
 export function ShelfRow({ data, onPressItem, variant = 'default' }) {
   const reduced = useReducedMotion();
@@ -71,20 +56,11 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
     listRef.current?.scrollToOffset({ offset: next, animated: !reduced });
   };
 
-  const renderItem = ({ item, index }) => {
-    // Card `index` settles at scrollX = index*STEP (its left at the app margin); it reads full
-    // size there and eases to 0.97 as it drifts half a slot away. Subtle, native-driven.
-    const scale = reduced
-      ? 1
-      : scrollX.interpolate({
-          inputRange: [(index - 1) * STEP, index * STEP, (index + 1) * STEP],
-          outputRange: [0.97, 1, 0.97],
-          extrapolate: 'clamp',
-        });
+  const renderItem = ({ item }) => {
     return (
-      <Animated.View style={[{ width: CARD_W }, rtl ? { marginLeft: GAP } : { marginRight: GAP }, { transform: [{ scale }] }]}>
+      <View style={[{ width: CARD_W }, rtl ? { marginLeft: GAP } : { marginRight: GAP }]}>
         <RtlCell>{spec.render(item, () => onPressItem?.(item), CARD_W)}</RtlCell>
-      </Animated.View>
+      </View>
     );
   };
 
@@ -108,22 +84,6 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
         initialNumToRender={3}
         maxToRenderPerBatch={3}
         windowSize={5}
-      />
-      <LinearGradient
-        pointerEvents="none"
-        colors={[FADE_SOLID, FADE_MID, FADE_CLEAR]}
-        locations={FADE_STOPS}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 0 }}
-        style={[styles.fade, styles.fadeLeft]}
-      />
-      <LinearGradient
-        pointerEvents="none"
-        colors={[FADE_CLEAR, FADE_MID, FADE_SOLID]}
-        locations={FADE_STOPS}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 0 }}
-        style={[styles.fade, styles.fadeRight]}
       />
       {isDesktop && data.length > 2 ? (
         <>
@@ -152,13 +112,9 @@ function PageButton({ side, label, disabled, onPress }) {
 
 const styles = StyleSheet.create({
   pageBtn: {
-    position: 'absolute', top: '40%', width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center',
-    backgroundColor: 'rgba(19,28,46,0.92)', borderWidth: 1, borderColor: colors.glassBorder,
+    position: 'absolute', top: '30%', width: 44, height: 44, borderRadius: 3, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.lineStrong,
   },
   pageBtnHover: { backgroundColor: colors.bgElevated2 },
   stage: { position: 'relative', paddingVertical: space.sm },
-  content: { paddingHorizontal: LEAD },
-  fade: { position: 'absolute', top: 0, bottom: 0, width: EDGE_FADE },
-  fadeLeft: { left: 0 },
-  fadeRight: { right: 0 },
 });

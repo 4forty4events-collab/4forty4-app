@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Modal, ActivityIndicator, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 
@@ -31,7 +31,7 @@ export function CloneProgress({ visible, title, done }) {
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(6,10,18,0.84)', alignItems: 'center', justifyContent: 'center', padding: space.lg },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.84), alignItems: 'center', justifyContent: 'center', padding: space.lg },
   sheet: {
     width: '100%', maxWidth: 360, padding: space.lg, gap: space.md, alignItems: 'center',
     borderRadius: radius.xl, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line,

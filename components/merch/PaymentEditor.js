@@ -83,7 +83,7 @@ export function PaymentEditor() {
           </AppText>
           {PAYMENT[method].fields.map((key) => (
             <View key={key} style={styles.field}>
-              <AppText variant="label" color={colors.textLo}>{key}{PAYMENT[method].required.includes(key) ? ' *' : ''}</AppText>
+              <AppText variant="meta" color={colors.textLo}>{key}{PAYMENT[method].required.includes(key) ? ' *' : ''}</AppText>
               <TextInput
                 style={styles.input}
                 value={vals[method][key] ?? ''}
@@ -96,7 +96,7 @@ export function PaymentEditor() {
             </View>
           ))}
           <View style={styles.field}>
-            <AppText variant="label" color={colors.textLo}>Note to buyer</AppText>
+            <AppText variant="meta" color={colors.textLo}>Note to buyer</AppText>
             <TextInput
               style={[styles.input, styles.multi]}
               value={notes[method] ?? ''}

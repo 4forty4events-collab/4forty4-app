@@ -217,8 +217,8 @@ export default function ComposeMomentScreen({ navigation, route }) {
               before it is published, not surprise anyone afterwards. */}
           {tripTitle ? (
             <View style={styles.tripRow}>
-              <Icon name="spark" size={14} color={colors.accent} />
-              <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.tripText}>
+              <Icon name="route" size={14} color={colors.accent} />
+              <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.tripText}>
                 {t('day.fromOuting', { title: tripTitle })}
               </AppText>
             </View>
@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
   content: { padding: space.lg },
 
   typeRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
-  typeChip: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 12 },
+  typeChip: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 8, paddingHorizontal: 12 },
   typeGlyph: { fontSize: 14 },
 
   photoRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.lg },

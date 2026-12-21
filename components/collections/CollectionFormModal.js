@@ -1,9 +1,10 @@
+import { CollectionGlyph, COLLECTION_ICONS } from './CollectionGlyph';
 import React, { useState, useEffect } from 'react';
 import { Modal, View, TextInput, TouchableOpacity, ScrollView, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
-const EMOJI = ['📍', '🌆', '🍽️', '☕', '🏖️', '🎶', '🌙', '🎨', '💐', '🥾', '🛍️', '❤️'];
+const EMOJI = COLLECTION_ICONS;
 
 // Create-or-rename a collection. One modal, two modes: pass `initial` (name/emoji)
 // to edit, omit to create. Keeps its own draft state so the parent just handles the
@@ -51,7 +52,7 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
               aria-pressed={emoji === e}
               style={[styles.emojiBtn, emoji === e && styles.emojiBtnActive]}
             >
-              <AppText variant="title">{e}</AppText>
+              <CollectionGlyph value={e} size={22} color={emoji === e ? colors.onMark : colors.accent} />
             </TouchableOpacity>
           ))}
         </ScrollView>
@@ -65,7 +66,7 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
           <AppText variant="bodySemi" color={colors.onAccent}>{editing ? t('sv.save') : t('sv.create')}</AppText>
         </TouchableOpacity>
         <TouchableOpacity style={styles.cancel} onPress={onClose} accessibilityRole="button">
-          <AppText variant="label" color={colors.textLo}>{t('sv.cancel')}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{t('sv.cancel')}</AppText>
         </TouchableOpacity>
       </KeyboardAvoidingView>
     </Modal>
@@ -73,13 +74,13 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   input: { marginTop: space.base, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14, paddingVertical: 12, color: colors.textHi, fontSize: 16 },
   emojiRow: { gap: space.sm, paddingVertical: space.base },
-  emojiBtn: { width: 46, height: 46, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
-  emojiBtnActive: { borderColor: colors.accent, backgroundColor: 'rgba(124,58,237,0.14)' },
+  emojiBtn: { width: 46, height: 46, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.lineStrong },
+  emojiBtnActive: { borderColor: colors.mark, backgroundColor: colors.mark },
   submit: { marginTop: space.sm, backgroundColor: colors.accent, borderRadius: radius.md, paddingVertical: 14, alignItems: 'center' },
   submitDisabled: { opacity: 0.5 },
   cancel: { marginTop: space.sm, paddingVertical: space.md, alignItems: 'center' },

@@ -94,7 +94,7 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
     <Sheet visible={visible} onClose={onClose}>
       <ScrollView style={styles.scroll} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
         <AppText variant="heading">{t('whatif.title')}</AppText>
-        <AppText variant="label" color={colors.textLo} style={styles.lead}>
+        <AppText variant="meta" color={colors.textLo} style={styles.lead}>
           {t('whatif.lead')}
         </AppText>
 

@@ -1,16 +1,13 @@
 import React from 'react';
+import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, Linking, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useSafetyContacts } from '../lib/safety/hooks';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 
-const CAT_ICON = {
-  police: '🚓', ambulance: '🚑', fire: '🚒', civil_protection: '🛟', emergency: '🆘',
-  embassy: '🏛', health: '⚕️', womens_helpline: '💜', child_helpline: '🧒', roadside: '🛠', other: '📞',
-};
 
 // Emergency directory: market-scoped safety numbers as prominent tap-to-call cards.
 export default function SafetyScreen({ navigation }) {
@@ -22,7 +19,7 @@ export default function SafetyScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><AppText style={styles.back}>‹</AppText></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{t('safety.title')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -36,10 +33,10 @@ export default function SafetyScreen({ navigation }) {
             <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('safety.noContacts')}</AppText>
           ) : contacts.map((c) => (
             <TouchableOpacity key={c.id} style={styles.card} onPress={() => call(c.phone)} activeOpacity={0.8}>
-              <AppText style={styles.icon}>{CAT_ICON[c.category] ?? '📞'}</AppText>
+              <Icon name={c.category === 'embassy' ? 'flag' : c.category === 'health' || c.category === 'ambulance' ? 'plus' : 'phone'} size={24} color={c.category === 'police' || c.category === 'ambulance' || c.category === 'fire' || c.category === 'emergency' ? colors.danger : colors.accent} />
               <View style={styles.body}>
                 <AppText variant="heading" numberOfLines={1}>{c.name}</AppText>
-                <AppText variant="label" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>
+                <AppText variant="meta" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>
               </View>
               <View style={styles.callPill}>
                 <AppText color="#fff" style={styles.callPhone}>{c.phone}</AppText>
@@ -68,6 +65,6 @@ const styles = StyleSheet.create({
   cat: { marginTop: 2 },
   callPill: { alignItems: 'center', backgroundColor: '#B42318', // deep red: white text 6.5:1 (danger token is 3.4:1)
     borderRadius: radius.md, paddingVertical: space.sm, paddingHorizontal: 14, minWidth: 66 },
-  callPhone: { fontSize: 18, fontFamily: 'Inter_700Bold' },
-  callHint: { fontSize: 9, fontFamily: 'Inter_700Bold', marginTop: 1 },
+  callPhone: { fontSize: 18, fontFamily: fonts.bodyBold },
+  callHint: { fontSize: 9, fontFamily: fonts.bodyBold, marginTop: 1 },
 });

@@ -77,7 +77,7 @@ export default function CreatePlanScreen({ route, navigation }) {
         <AppText variant="title" style={styles.title}>New plan</AppText>
 
         <AppText variant="caption" color={colors.textMute} style={styles.label}>PLAN TYPE</AppText>
-        <AppText variant="label" color={colors.textLo} style={styles.hint}>
+        <AppText variant="meta" color={colors.textLo} style={styles.hint}>
           Single Day plans only fit day outings; Multi-day plans only fit multi-day excursions. They never mix.
         </AppText>
         <View style={styles.row}>
@@ -126,12 +126,12 @@ export default function CreatePlanScreen({ route, navigation }) {
         />
 
         <Button label="✨ Auto-build my plan" loading={saving === 'auto'} disabled={!!saving} onPress={() => create('auto')} style={styles.autoButton} />
-        <AppText variant="label" color={colors.textLo} style={styles.autoHint}>
+        <AppText variant="meta" color={colors.textLo} style={styles.autoHint}>
           Let Purday fill the plan with a sensible set that fits your budget. You can tweak it after.
         </AppText>
 
         <Button label="Create empty plan" variant="secondary" loading={saving === 'manual'} disabled={!!saving} onPress={() => create('manual')} style={styles.createButton} />
-        <AppText variant="label" color={colors.textLo} style={styles.createHint}>Start blank and add listings yourself.</AppText>
+        <AppText variant="meta" color={colors.textLo} style={styles.createHint}>Start blank and add listings yourself.</AppText>
       </ScrollView>
       </KeyboardAwareView>
     </SafeAreaView>
