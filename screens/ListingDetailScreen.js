@@ -43,6 +43,8 @@ import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
+import { EnquirySheet } from '../components/enquiry/EnquirySheet';
+import { channelsFor } from '../lib/enquiryMessage';
 import { SaveMark } from '../components/ui/SaveMark';
 import { Icon } from '../components/ui/Icon';
 import { getGuestSaveList, setGuestSave } from '../lib/guestSaves';
@@ -236,6 +238,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const claim = useClaimVenue(session?.user?.id ?? null);
   const [claimedLocal, setClaimedLocal] = useState(false);
   const [shareNote, setShareNote] = useState(null); // 'Link copied' after a clipboard fallback
+  const [enquiryOpen, setEnquiryOpen] = useState(false); // booking introduction sheet
   const [reportOpen, setReportOpen] = useState(false);
   const passedItem = route.params?.item ?? null;
   const routeId = route.params?.id ?? null;
@@ -583,7 +586,13 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {hasContact && (
             <View style={styles.contactSection}>
-              <AppText variant="heading" accessibilityRole="header">{t('place.contact')}</AppText>
+              <AppText variant="heading" accessibilityRole="header">{t('enq.section')}</AppText>
+              {channelsFor(item).length ? (
+                <>
+                  <AppText variant="meta" color={colors.textLo}>{t('enq.sectionSub')}</AppText>
+                  <Button full={false} icon="send" label={t('enq.cta')} onPress={() => setEnquiryOpen(true)} style={{ alignSelf: 'flex-start' }} />
+                </>
+              ) : null}
               <View style={styles.contactRow}>
                 {item.contactPhone && <Button full={false} variant="secondary" icon="phone" label={t('place.call')} onPress={() => openLink(`tel:${item.contactPhone}`)} />}
                 {item.contactWhatsapp && <Button full={false} variant="secondary" icon="comment" label="WhatsApp" onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)} />}
@@ -815,6 +824,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         userId={session?.user?.id ?? null}
         item={item}
       />
+      <EnquirySheet visible={enquiryOpen} onClose={() => setEnquiryOpen(false)} item={item} />
     </SafeAreaView>
   );
 }

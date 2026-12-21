@@ -80,6 +80,7 @@ const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScre
 const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
 const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
 const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
+const EnquiriesScreen = lazyScreen(() => import('./screens/EnquiriesScreen'))
 const BlueprintsScreen = lazyScreen(() => import('./screens/BlueprintsScreen'))
 const DailyPulseScreen = lazyScreen(() => import('./screens/DailyPulseScreen'))
 const NowScreen = lazyScreen(() => import('./screens/NowScreen'))
@@ -214,6 +215,7 @@ const linking = {
       ComposeMoment: 'share',
       Notifications: 'notifications',
       Conversations: 'messages',
+      Enquiries: 'enquiries',
       Calendar: 'calendar',
       Settings: 'settings',
       HiddenPeople: 'settings/hidden',
@@ -231,7 +233,7 @@ const linking = {
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
   Architect: 'Plan an outing', DailyPulse: 'Tonight', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
-  Support: 'Help & support', Conversations: 'Messages', DmThread: 'Messages', HiddenPeople: 'Hidden people',
+  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
   ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',
@@ -348,6 +350,7 @@ function RootNavigator() {
         <Stack.Screen name="ComposeStory" component={ComposeStoryScreen} />
         <Stack.Screen name="DmThread" component={DmThreadScreen} />
         <Stack.Screen name="Conversations" component={ConversationsScreen} />
+        <Stack.Screen name="Enquiries" component={EnquiriesScreen} />
         <Stack.Screen name="Blueprints" component={BlueprintsScreen} />
         <Stack.Screen name="SignIn" component={SignInScreen} />
         <Stack.Screen name="Search" component={SearchScreen} />
