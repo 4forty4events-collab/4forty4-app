@@ -4,9 +4,10 @@
 // fails (offline, a dead link, a storage outage), or there is no photo, the frame shows
 // the place's category colour and name. Nothing pretends to be a photo.
 import React, { useEffect, useMemo, useState } from 'react';
-import { View, Image, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, Image, StyleSheet } from 'react-native';
 import { AppText, colors } from '../../lib/theme';
 import { imageSources } from '../../lib/images/variants';
+import { Spinner } from './Spinner';
 
 // variant: 'w800' for cards/thumbnails (default), 'w1600' for detail/hero images.
 // spinner: show a loading indicator until the photo arrives (heroes, full-screen viewer).
@@ -37,7 +38,7 @@ export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cov
       ) : null}
       {spinner && !loaded ? (
         <View style={[StyleSheet.absoluteFill, styles.center]} pointerEvents="none">
-          <ActivityIndicator color={colors.textLo} accessibilityLabel="" />
+          <Spinner color={colors.textLo} />
         </View>
       ) : null}
       <Image

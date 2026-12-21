@@ -28,6 +28,14 @@ function relativeTime(iso, t) {
   return t('notifications.daysAgo', { n: Math.floor(hr / 24) });
 }
 
+// The server writes these in English. When we know who acted, say it in the app's language.
+const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite' };
+function wording(n, actor, t) {
+  const key = n.type === 'message' && /request$/.test(n.title ?? '') ? 'ntf.request' : PERSON_KEYS[n.type];
+  if (!key || !actor?.name) return { title: n.title, body: n.body };
+  return { title: t(key, { name: actor.name }), body: n.type === 'new_follower' || key === 'ntf.request' ? null : n.body };
+}
+
 export default function NotificationsScreen({ navigation }) {
   const { session } = useSession();
   const { t } = useLocale();
@@ -58,8 +66,9 @@ export default function NotificationsScreen({ navigation }) {
 
   const renderItem = ({ item: n }) => {
     const actor = n.actorId ? actors[n.actorId] : null;
+    const { title, body } = wording(n, actor, t);
     return (
-      <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : `${t('pp.unread')}. `}${n.title}${n.body ? `. ${n.body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
+      <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : `${t('pp.unread')}. `}${title}${body ? `. ${body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
         {actor ? (
           <Avatar url={actor.avatarUrl} name={actor.name} size={40} />
         ) : (
@@ -67,8 +76,8 @@ export default function NotificationsScreen({ navigation }) {
         )}
         <View style={styles.body}>
           <AppText variant="caption" color={colors.textMute}>{relativeTime(n.createdAt, t)}</AppText>
-          <AppText variant="bodySemi" numberOfLines={2} style={styles.title}>{n.title}</AppText>
-          {n.body ? <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.text}>{n.body}</AppText> : null}
+          <AppText variant="bodySemi" numberOfLines={2} style={styles.title}>{title}</AppText>
+          {body ? <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.text}>{body}</AppText> : null}
         </View>
         {!n.isRead ? <View style={styles.dot} /> : null}
       </TouchableOpacity>

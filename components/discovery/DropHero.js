@@ -10,6 +10,7 @@ import { Icon } from '../ui/Icon';
 import { colors, space, radius, fonts, useReducedMotion, useLayout } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
 import { Spinner } from '../ui/Spinner';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // ── The 4Forty4 Drop hero ────────────────────────────────────────────────────────────
 // The most-anticipated slot of The Daily Pulse. Three lifecycles over ONE mounted card:
@@ -80,6 +81,7 @@ function NeonAura({ mode }) { // 'teaser' | 'live' | null
 
 // The LIVE badge blinks urgently — a hard, attention-grabbing on/off pulse (native driver).
 function LiveBadge() {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const a = useRef(new Animated.Value(1)).current;
   useEffect(() => {
@@ -93,13 +95,14 @@ function LiveBadge() {
   }, [reduced, a]);
   return (
     <Animated.View style={[styles.badgeGlass, styles.badgeLive, { opacity: a }]}>
-      <View style={styles.liveDot} /><Text style={styles.badgeTextLive}>LIVE NOW</Text>
+      <View style={styles.liveDot} /><Text style={styles.badgeTextLive}>{t('pp.liveNow')}</Text>
     </Animated.View>
   );
 }
 
 // The depleting 44-allocation meter — the bar shrinks as spots are claimed, live.
 function AllocationMeter({ remaining, allocation }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const w = useRef(new Animated.Value(remaining / allocation)).current;
   useEffect(() => {
@@ -113,7 +116,7 @@ function AllocationMeter({ remaining, allocation }) {
     <View style={styles.meterBlock}>
       <View style={styles.meterHeadRow}>
         <Text style={styles.meterCount}>{remaining}<Text style={styles.meterOf}> / {allocation} left</Text></Text>
-        {low && remaining > 0 && <Text style={styles.meterLow}>ALMOST GONE</Text>}
+        {low && remaining > 0 && <Text style={styles.meterLow}>{t('drop.low')}</Text>}
       </View>
       <View style={styles.meterTrack}>
         <Animated.View style={[styles.meterFillWrap, { width: pct }]}>
@@ -129,6 +132,7 @@ function AllocationMeter({ remaining, allocation }) {
 }
 
 export function DropHero({ state, onPressDetail, flush }) {
+  const { t } = useLocale();
   const { contentW: width, isDesktop } = useLayout();
   const reduced = useReducedMotion();
   const { drop, phase, msRemaining, remaining, claiming, claimResult, actionError, claim, remind, waitlist } = state;
@@ -163,7 +167,7 @@ export function DropHero({ state, onPressDetail, flush }) {
     <View style={styles.wrap}>
       <View style={[styles.kicker, flush && styles.flushX]}>
         <View style={styles.kickerDot} />
-        <Text style={styles.kickerText}>THE PURDAY DROP</Text>
+        <Text style={styles.kickerText}>{t('drop.kicker')}</Text>
       </View>
 
       <View style={[styles.card, { height }, flush && styles.flushX]}>
@@ -174,11 +178,11 @@ export function DropHero({ state, onPressDetail, flush }) {
         {/* Top ribbon — state badge */}
         <View style={styles.topRow}>
           {phase === 'teaser' && (
-            <View style={styles.badgeGlass}><Icon name="clock" size={13} color={colors.textHi} /><Text style={styles.badgeText}>DROPPING SOON</Text></View>
+            <View style={styles.badgeGlass}><Icon name="clock" size={13} color={colors.textHi} /><Text style={styles.badgeText}>{t('drop.soon')}</Text></View>
           )}
           {phase === 'live' && <LiveBadge />}
           {soldOut && (
-            <View style={[styles.badgeGlass, styles.badgeGone]}><Text style={styles.badgeTextGone}>SOLD OUT</Text></View>
+            <View style={[styles.badgeGlass, styles.badgeGone]}><Text style={styles.badgeTextGone}>{t('drop.sold')}</Text></View>
           )}
         </View>
 
@@ -203,7 +207,7 @@ export function DropHero({ state, onPressDetail, flush }) {
                   <LinearGradient colors={[colors.accent2, colors.accent]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.claimGrad}>
                     {claiming
                       ? <Spinner color={colors.onAccent} />
-                      : <Text style={styles.claimText}>CLAIM EXCLUSIVE ACCESS</Text>}
+                      : <Text style={styles.claimText}>{t('drop.claim')}</Text>}
                   </LinearGradient>
                 </Pressable>
               )}
@@ -219,11 +223,11 @@ export function DropHero({ state, onPressDetail, flush }) {
               {waitlisted ? (
                 <View style={styles.claimedPill}>
                   <Icon name="check" size={16} color={colors.onAccent} />
-                  <Text style={styles.claimedText}>On the priority list — we'll text you first.</Text>
+                  <Text style={styles.claimedText}>{t('drop.listed')}</Text>
                 </View>
               ) : (
                 <>
-                  <Text style={styles.waitLabel}>Priority SMS waitlist</Text>
+                  <Text style={styles.waitLabel}>{t('drop.wait')}</Text>
                   <View style={styles.waitRow}>
                     <TextInput
                       style={styles.waitInput}
@@ -257,8 +261,8 @@ export function DropHero({ state, onPressDetail, flush }) {
           />
           <View style={[StyleSheet.absoluteFill, styles.veilTint]} pointerEvents="none" />
           <View style={styles.veilInner}>
-            <View style={styles.lockRow}><Icon name="star" size={16} color={colors.star} fill /><Text style={styles.veilKicker}>UNLOCKS AT ZERO</Text></View>
-            <Text style={styles.veilTeaser} numberOfLines={2}>{drop.teaser ?? 'Something exclusive is about to drop.'}</Text>
+            <View style={styles.lockRow}><Icon name="star" size={16} color={colors.star} fill /><Text style={styles.veilKicker}>{t('drop.unlocks')}</Text></View>
+            <Text style={styles.veilTeaser} numberOfLines={2}>{drop.teaser ?? t('drop.teaser')}</Text>
             <View style={styles.clockRow}>
               {cd.d > 0 && <><TimeCell value={cd.d} label="DAYS" /><Text style={styles.colon}>:</Text></>}
               <TimeCell value={cd.h} label="HRS" /><Text style={styles.colon}>:</Text>
@@ -267,7 +271,7 @@ export function DropHero({ state, onPressDetail, flush }) {
             </View>
             <Pressable onPress={onRemind} disabled={reminded} style={({ pressed }) => [styles.remindBtn, pressed && styles.pressed, reminded && styles.remindDone]}>
               <Icon name={reminded ? 'check' : 'bell'} size={16} color={reminded ? colors.accent : colors.textHi} />
-              <Text style={[styles.remindText, reminded && styles.remindTextDone]}>{reminded ? 'We’ll remind you' : 'Remind me'}</Text>
+              <Text style={[styles.remindText, reminded && styles.remindTextDone]}>{reminded ? t('drop.reminded') : t('drop.remind')}</Text>
             </Pressable>
           </View>
         </Animated.View>

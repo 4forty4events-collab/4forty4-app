@@ -20,7 +20,7 @@ export function RadarShowcaseCard({ onPress }) {
         <RadarPulse size={58} />
       </View>
 
-      <AppText variant="title" style={styles.title}>Purday Radar</AppText>
+      <AppText variant="title" style={styles.title}>{t('drop.radar')}</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>
         {t('pp.radarSub')}
       </AppText>

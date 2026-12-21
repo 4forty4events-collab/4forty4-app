@@ -248,7 +248,7 @@ export default function ProfileScreen({ navigation }) {
         <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('profile.favoriteCategories')}</AppText>
         <View style={styles.wrapRow}>
           {CATEGORIES.map((c) => (
-            <Chip key={c} label={c} selected={favoriteCategories.includes(c)} tint={CATEGORY_COLORS[c]} onPress={() => toggle(setFav, favoriteCategories, c)} style={styles.pill} />
+            <Chip key={c} label={t(`now.c_${c}`)} selected={favoriteCategories.includes(c)} tint={CATEGORY_COLORS[c]} onPress={() => toggle(setFav, favoriteCategories, c)} style={styles.pill} />
           ))}
         </View>
 

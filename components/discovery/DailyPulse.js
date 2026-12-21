@@ -197,7 +197,7 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
   const header = (
     <View>
       <View style={styles.masthead}>
-        <Text style={styles.kicker}>THE DAILY PULSE</Text>
+        <Text style={styles.kicker}>{t('drop.pulse')}</Text>
         <Text style={styles.h1}>{t('pp.tonightIn', { city: t(market === 'ZW' ? 'pp.cityZW' : 'pp.cityDZ') })}</Text>
       </View>
       {/* The 4Forty4 Drop takes the hero slot when one is running; otherwise the boosted
@@ -207,7 +207,7 @@ export function DailyPulse({ market, cityLabel, onPressEvent }) {
       ) : spotlight ? (
         <SpotlightBillboard event={spotlight} onPress={onPressEvent} height={isDesktop ? Math.min(480, Math.round(width * 0.4)) : Math.round(width * 1.12)} />
       ) : null}
-      {stream.length > 0 ? <Text style={styles.streamLabel}>UPCOMING</Text> : null}
+      {stream.length > 0 ? <Text style={styles.streamLabel}>{t('drop.upcoming')}</Text> : null}
     </View>
   );
 

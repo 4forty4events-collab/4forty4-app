@@ -34,7 +34,7 @@ function SettingRow({ label, description, value, onValueChange }) {
 
 export default function SettingsScreen({ navigation }) {
   const { session } = useSession();
-  const { t, language, setLanguage } = useLocale();
+  const { t, language, setLanguage, chosenHere } = useLocale();
   const { market, setMarket } = useMarket();
   const userId = session?.user?.id ?? null;
   const { data: s, isLoading } = useSettings(userId);
@@ -44,12 +44,13 @@ export default function SettingsScreen({ navigation }) {
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState(null);
 
-  // Hydrate the render language from the saved preference (cross-device) once
-  // settings load. The switcher writes both context + DB, so they stay in sync.
+  // A new device takes the account's language. A language already picked on this device
+  // wins: the account defaults to English, so someone who chose Arabic before signing in
+  // would otherwise be switched to English just by opening Settings.
   useEffect(() => {
-    if (s?.appLanguage && s.appLanguage !== language) setLanguage(s.appLanguage);
+    if (chosenHere === false && s?.appLanguage && s.appLanguage !== language) setLanguage(s.appLanguage);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [s?.appLanguage]);
+  }, [s?.appLanguage, chosenHere]);
 
   const set = (key) => (value) => updateSettings.mutate({ [key]: value });
 
@@ -236,7 +237,7 @@ export default function SettingsScreen({ navigation }) {
 
           {/* About & Help — plain English for now; these two screens are not yet
               translated, so they deliberately don't go through t(). */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>ABOUT & HELP</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('drop.aboutHelp')}</AppText>
           <View style={styles.card}>
             <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('Support')}>
               <AppText variant="bodySemi">{t('pp.help')}</AppText>

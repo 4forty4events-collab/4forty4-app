@@ -31,6 +31,8 @@ export const LocaleContext = createContext(undefined);
 
 export function LocaleProvider({ children }) {
   const [language, setLang] = useState('en');
+  // null until storage is read; then whether someone picked a language on this device.
+  const [chosenHere, setChosenHere] = useState(null);
   // Dates and times follow the chosen language (set during render so the first paint matches).
   setIntlLanguage(language);
   // Web: tell assistive tech which language the page is in (screen readers pick the voice
@@ -43,12 +45,17 @@ export function LocaleProvider({ children }) {
   }, [language]);
 
   useEffect(() => {
-    AsyncStorage.getItem(STORAGE_KEY).then((v) => { if (v && STRINGS[v]) setLang(v); }).catch(() => {});
+    AsyncStorage.getItem(STORAGE_KEY).then((v) => {
+      const known = !!(v && STRINGS[v]);
+      if (known) setLang(v);
+      setChosenHere(known);
+    }).catch(() => setChosenHere(false));
   }, []);
 
   const setLanguage = useCallback((lang) => {
     if (!STRINGS[lang]) return;
     setLang(lang);
+    setChosenHere(true);
     AsyncStorage.setItem(STORAGE_KEY, lang).catch(() => {});
   }, []);
 
@@ -61,7 +68,7 @@ export function LocaleProvider({ children }) {
   );
 
   const isRTL = RTL_LANGUAGES.has(language);
-  const value = useMemo(() => ({ language, isRTL, setLanguage, t }), [language, isRTL, setLanguage, t]);
+  const value = useMemo(() => ({ language, isRTL, setLanguage, t, chosenHere }), [language, isRTL, setLanguage, t, chosenHere]);
 
   return (
     <LocaleContext.Provider value={value}>
