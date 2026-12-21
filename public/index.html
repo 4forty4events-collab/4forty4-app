@@ -5,51 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Purday</title>
     <meta name="description" content="Discover places and events, plan outings with friends, and see what's around you right now." />
-    <meta name="theme-color" content="#0B1220" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#FAF9F2" />
+    <meta name="color-scheme" content="light" />
+    <script>
+      // Light or dark before anything paints (same rule as lib/theme/scheme.js).
+      try { var C = localStorage.getItem('app.theme'); if (C === 'dark' || (C === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.querySelector('meta[name=theme-color]').content = '#0F1611'; document.querySelector('meta[name=color-scheme]').content = 'dark'; } } catch (e) {}
+    </script>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Purday" />
     <!-- Web fonts (scripts/web/make-webfonts.py): WOFF2, subset per script. Only the four faces
          the first frame waits for (App.js useWebFontsReady) are preloaded — preloading all six
          competed with the app bundle for bandwidth; the rest load via @font-face when used. Arabic faces are preloaded only
          when Arabic is the chosen language; otherwise they load if Arabic text needs them. -->
-    <link rel="preload" href="/fonts/Fraunces_700Bold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/Inter_500Medium.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/Inter_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/Alexandria_700Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/IBMPlexSans_400Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/IBMPlexSans_500Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/IBMPlexSans_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       try { if (localStorage.getItem('app.language') === 'ar') ['400Regular', '600SemiBold', '700Bold'].forEach(function (w) {
         var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous';
         l.href = '/fonts/IBMPlexSansArabic_' + w + '.woff2'; document.head.appendChild(l); }); } catch (e) {}
     </script>
     <style id="purday-fonts">
-      @font-face { font-family: 'Fraunces_600SemiBold'; src: url('/fonts/Fraunces_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
-      @font-face { font-family: 'Fraunces_700Bold'; src: url('/fonts/Fraunces_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
-      @font-face { font-family: 'Inter_400Regular'; src: url('/fonts/Inter_400Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
-      @font-face { font-family: 'Inter_500Medium'; src: url('/fonts/Inter_500Medium.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
-      @font-face { font-family: 'Inter_600SemiBold'; src: url('/fonts/Inter_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
-      @font-face { font-family: 'Inter_700Bold'; src: url('/fonts/Inter_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Alexandria_600SemiBold'; src: url('/fonts/Alexandria_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+      @font-face { font-family: 'Alexandria_700Bold'; src: url('/fonts/Alexandria_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+      @font-face { font-family: 'IBMPlexSans_400Regular'; src: url('/fonts/IBMPlexSans_400Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'IBMPlexSans_500Medium'; src: url('/fonts/IBMPlexSans_500Medium.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'IBMPlexSans_600SemiBold'; src: url('/fonts/IBMPlexSans_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'IBMPlexSans_700Bold'; src: url('/fonts/IBMPlexSans_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD; }
       @font-face { font-family: 'IBMPlexSansArabic_400Regular'; src: url('/fonts/IBMPlexSansArabic_400Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
       @font-face { font-family: 'IBMPlexSansArabic_600SemiBold'; src: url('/fonts/IBMPlexSansArabic_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
       @font-face { font-family: 'IBMPlexSansArabic_700Bold'; src: url('/fonts/IBMPlexSansArabic_700Bold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+2010-2027, U+FB50-FDFF, U+FE70-FEFF; }
     </style>
     <style id="expo-reset">
-      html, body { height: 100%; background: #0B1220; }
+      :root { --page: #FAF9F2; --ink: #17221A; --ink2: #4A564C; --track: #DEDDCE; --bar: #1D4A31; }
+      :root[data-theme=dark] { --page: #0F1611; --ink: #F3F3E9; --ink2: #B4BEB2; --track: #2B362D; --bar: #CBE94A; }
+      html, body { height: 100%; background: var(--page); }
       body { overflow: hidden; margin: 0; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
       #root { display: flex; height: 100%; flex: 1; }
       /* Boot screen: painted with the HTML, before any script runs. The app removes it
          (lib/boot.js) once its first real frame is ready. */
-      #boot { position: fixed; inset: 0; z-index: 2147483647; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: #0B1220; color: #E8EDF7; font: 500 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; transition: opacity .28s ease; }
+      #boot { position: fixed; inset: 0; z-index: 2147483647; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: var(--page); color: var(--ink); font: 500 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; transition: opacity .28s ease; }
       #boot.boot-done { opacity: 0; pointer-events: none; }
-      #boot img { width: 72px; height: 72px; border-radius: 18px; }
-      #boot .boot-name { font: 700 28px/1 Georgia, "Times New Roman", serif; letter-spacing: .2px; }
-      #boot .boot-line { color: #A3AFC6; }
-      #boot .boot-track { width: 160px; height: 3px; border-radius: 3px; background: #1C2741; overflow: hidden; }
-      #boot .boot-bar { width: 40%; height: 100%; border-radius: 3px; background: #E8894A; animation: boot-slide 1.3s ease-in-out infinite; }
+      #boot img { width: 72px; height: 72px; border-radius: 16px; }
+      #boot .boot-name { font: 700 26px/1 Alexandria_700Bold, system-ui, sans-serif; letter-spacing: .2px; }
+      #boot .boot-line { color: var(--ink2); }
+      #boot .boot-track { width: 160px; height: 3px; border-radius: 3px; background: var(--track); overflow: hidden; }
+      #boot .boot-bar { width: 40%; height: 100%; border-radius: 3px; background: var(--bar); animation: boot-slide 1.3s ease-in-out infinite; }
       @keyframes boot-slide { from { transform: translateX(-110%); } to { transform: translateX(260%); } }
       @media (prefers-reduced-motion: reduce) { #boot .boot-bar { animation: none; width: 100%; opacity: .55; } }
     </style>

@@ -22,7 +22,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
     <View style={styles.wrap}>
       <View style={[styles.header, { paddingHorizontal: gutter }]}>
         <View style={styles.headingBlock}>
-          <AppText variant="title" style={styles.title}>{title}</AppText>
+          <AppText variant="title" accessibilityRole="header">{title}</AppText>
           {subtitle ? <AppText variant="label" color={colors.textLo} style={styles.subtitle}>{subtitle}</AppText> : null}
         </View>
         {onSeeAll && data.length ? (
@@ -38,10 +38,9 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
 }
 
 const styles = StyleSheet.create({
-  wrap: { marginBottom: space.lg },
-  header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end', paddingHorizontal: space.base, marginBottom: space.sm },
+  wrap: { marginBottom: space.xxl },
+  header: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end', paddingHorizontal: space.base, marginBottom: space.md },
   headingBlock: { flex: 1 },
-  title: { fontSize: 20 },
   subtitle: { marginTop: 2 },
   seeAll: { marginStart: space.md },
 });

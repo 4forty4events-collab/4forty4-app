@@ -6,14 +6,14 @@ import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyOrganizers, useMyVenues, useMyEvents, useDeleteEvent } from '../lib/organizer/hooks';
 import { EventComposer } from '../components/organizer/EventComposer';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Spinner } from '../components/ui/Spinner';
 
 const VERIF = {
-  verified: ['verified', colors.success, 'rgba(79,190,143,0.14)'],
-  pending: ['pending', colors.star, 'rgba(240,181,74,0.14)'],
-  rejected: ['rejected', colors.danger, 'rgba(229,96,94,0.12)'],
+  verified: ['verified', colors.success, tint(colors.success, 0.14)],
+  pending: ['pending', colors.star, tint(colors.star, 0.14)],
+  rejected: ['rejected', colors.danger, tint(colors.danger, 0.12)],
   unverified: ['unverified', colors.textLo, colors.bgElevated2],
 };
 
@@ -135,7 +135,7 @@ const styles = StyleSheet.create({
   orgCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base },
   logo: { width: 52, height: 52, borderRadius: radius.md, backgroundColor: colors.bgElevated2 },
   logoFallback: { alignItems: 'center', justifyContent: 'center', backgroundColor: colors.accent },
-  logoInitial: { fontSize: 22, fontFamily: 'Fraunces_700Bold' },
+  logoInitial: { fontSize: 22, fontFamily: fonts.display },
   badge: { alignSelf: 'flex-start', borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8, marginTop: 5 },
   editBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
   sectionLabel: { marginTop: space.xl, marginBottom: space.sm },

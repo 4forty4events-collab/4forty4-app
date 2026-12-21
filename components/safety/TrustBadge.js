@@ -1,13 +1,13 @@
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText } from '../../lib/theme';
+import { AppText, tint, colors } from '../../lib/theme';
 
 // Trust-tier badge — a verification signal, visually distinct from the Community
 // achievement badges. Renders nothing for 'standard'/unknown. Dark-surface tints.
 const TIER = {
-  verified_citizen: { icon: '🛡', color: '#7CC6DD', bg: 'rgba(79,163,199,0.16)', border: 'rgba(79,163,199,0.4)' },
-  community_guide: { icon: '★', color: '#E7C061', bg: 'rgba(240,181,74,0.16)', border: 'rgba(240,181,74,0.4)' },
+  verified_citizen: { icon: '🛡', color: colors.info, bg: tint(colors.accent2, 0.16), border: tint(colors.accent2, 0.4) },
+  community_guide: { icon: '★', color: colors.star, bg: tint(colors.star, 0.16), border: tint(colors.star, 0.4) },
 };
 
 export function TrustBadge({ tier, compact = false }) {

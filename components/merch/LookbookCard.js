@@ -3,7 +3,7 @@ import { View, Pressable, Image, ScrollView, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Scrim } from '../ui/Scrim';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts, useLayout } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, tint } from '../../lib/theme';
 import { BRAND, formatPrice, availableSizes, isSoldOut } from './catalog';
 import { useLocale } from '../../providers/LocaleProvider';
 import { LtrBox } from '../ui/Direction';
@@ -66,7 +66,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
             </ScrollView></LtrBox>
           ) : null}
           <Scrim
-            colors={['transparent', 'rgba(11,18,32,0.35)', 'rgba(11,18,32,0.96)']}
+            colors={['transparent', tint(colors.shade, 0.35), tint(colors.shade, 0.96)]}
             locations={[0, 0.45, 1]}
           />
 
@@ -100,7 +100,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
               <View style={styles.sizeLine}>
                 <AppText variant="caption" color="rgba(255,255,255,0.6)">{t('shop.sizes')}</AppText>
                 {sizes.map((s) => (
-                  <View key={s} style={styles.sizePip}><AppText variant="caption" color={colors.textHi}>{s}</AppText></View>
+                  <View key={s} style={styles.sizePip}><AppText variant="caption" color={colors.onPhoto}>{s}</AppText></View>
                 ))}
               </View>
             ) : null}
@@ -112,11 +112,11 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
 
             <View style={styles.ctaRow}>
               {soldOut ? (
-                <AppText variant="label" color={colors.textMute}>{t('shop.sold')}</AppText>
+                <AppText variant="label" color={colors.onPhotoLo}>{t('shop.sold')}</AppText>
               ) : (
                 <>
-                  <AppText variant="label" color={colors.textHi}>{t('shop.view')}</AppText>
-                  <Icon name="chevronRight" size={18} color={colors.textHi} />
+                  <AppText variant="label" color={colors.onPhoto}>{t('shop.view')}</AppText>
+                  <Icon name="chevronRight" size={18} color={colors.onPhoto} />
                 </>
               )}
             </View>
@@ -139,7 +139,7 @@ const styles = StyleSheet.create({
 
   topRow: { position: 'absolute', top: space.base, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   catTag: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
-  catText: { fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 2, color: colors.textHi },
+  catText: { fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 2, color: colors.onPhoto },
   dropBadge: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 11 },
   dropText: { fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 1.6 },
   soldBadge: { backgroundColor: colors.danger, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },

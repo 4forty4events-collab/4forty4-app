@@ -3,7 +3,7 @@
 // the route starts from its door instead of pretending you're inside.
 import React, { useMemo } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { RouteTimeline } from './RouteTimeline';
 import { useMarketClock, useHoursVenues } from '../../lib/moment/hooks';
 import { buildChain, openFor, dwellFor, clockAt, momentOf } from '../../lib/moment/moment';
@@ -47,6 +47,6 @@ export function EveningFromHere({ item, onPressItem, onPlanMore }) {
 }
 
 const styles = StyleSheet.create({
-  wrap: { marginTop: space.xl, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: 'rgba(232,137,74,0.05)' },
+  wrap: { marginTop: space.xl, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: tint(colors.accent, 0.05) },
   more: { alignSelf: 'flex-start', paddingVertical: space.sm, marginTop: space.xs },
 });

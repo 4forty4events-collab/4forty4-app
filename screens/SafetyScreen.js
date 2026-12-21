@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useSafetyContacts } from '../lib/safety/hooks';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 
 const CAT_ICON = {
@@ -68,6 +68,6 @@ const styles = StyleSheet.create({
   cat: { marginTop: 2 },
   callPill: { alignItems: 'center', backgroundColor: '#B42318', // deep red: white text 6.5:1 (danger token is 3.4:1)
     borderRadius: radius.md, paddingVertical: space.sm, paddingHorizontal: 14, minWidth: 66 },
-  callPhone: { fontSize: 18, fontFamily: 'Inter_700Bold' },
-  callHint: { fontSize: 9, fontFamily: 'Inter_700Bold', marginTop: 1 },
+  callPhone: { fontSize: 18, fontFamily: fonts.bodyBold },
+  callHint: { fontSize: 9, fontFamily: fonts.bodyBold, marginTop: 1 },
 });

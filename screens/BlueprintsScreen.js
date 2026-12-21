@@ -8,13 +8,13 @@ import { useMarket } from '../providers/MarketProvider';
 import { useBlueprints, useRateBlueprint, useCloneBlueprint } from '../lib/coordination/hooks';
 import { CloneProgress } from '../components/coordination/CloneProgress';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { useLocale } from '../providers/LocaleProvider';
 import { errorText } from '../lib/i18n/errors';
 
-const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
-const SCRIM = ['rgba(8,12,20,0)', 'rgba(8,12,20,0.4)', 'rgba(8,12,20,0.93)'];
+const COVER_FALLBACK = [colors.forest, colors.forest];
+const SCRIM = [tint(colors.shade, 0), tint(colors.shade, 0.4), tint(colors.shade, 0.93)];
 
 function StarRow({ value, onRate }) {
   const { t } = useLocale();
@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
   back: { fontSize: 26, color: colors.textHi },
   content: { padding: space.base },
   card: { height: 200, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2, marginBottom: space.md, justifyContent: 'flex-end' },
-  creator: { position: 'absolute', top: space.md, start: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 4, paddingStart: 4, paddingEnd: 10 },
+  creator: { position: 'absolute', top: space.md, start: space.md, flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: tint(colors.shade, 0.5), borderRadius: radius.pill, paddingVertical: 4, paddingStart: 4, paddingEnd: 10 },
   body: { padding: space.base, gap: 6 },
   title: { fontSize: 20 },
   meta: {},

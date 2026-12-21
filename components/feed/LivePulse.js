@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { View, Pressable, Animated, Easing, StyleSheet } from 'react-native';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
 
 // Live Around You — the city's heartbeat, and the clearest statement of what Purday is.
 //
@@ -21,7 +21,7 @@ const GLYPHS = {
   wellness: '💆', culture: '🏛', entertainment: '🎬', education: '📚', meetup: '👥', other: '📍',
 };
 
-function LiveDot({ size = 9, color = '#22C55E' }) {
+function LiveDot({ size = 9, color = colors.live }) {
   const reduced = useReducedMotion();
   const v = useRef(new Animated.Value(0)).current;
 
@@ -92,7 +92,7 @@ const styles = StyleSheet.create({
   card: {
     marginHorizontal: space.base, marginBottom: space.lg, padding: space.base,
     borderRadius: radius.lg, backgroundColor: colors.bgElevated,
-    borderWidth: 1, borderColor: 'rgba(34,197,94,0.3)', gap: space.sm,
+    borderWidth: 1, borderColor: tint(colors.live, 0.3), gap: space.sm,
   },
   head: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   eyebrow: { letterSpacing: 1 },

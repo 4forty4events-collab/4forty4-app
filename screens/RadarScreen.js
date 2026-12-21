@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, Switch, Linking, Platform, useWindowDimensions, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, tint } from '../lib/theme';
 import { unit } from '../lib/i18n/intl';
 import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
@@ -361,7 +361,7 @@ export default function RadarScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(232,137,74,0.45)', backgroundColor: 'rgba(232,137,74,0.07)' },
+  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.accent, 0.45), backgroundColor: tint(colors.accent, 0.07) },
   primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
   primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.pill, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },

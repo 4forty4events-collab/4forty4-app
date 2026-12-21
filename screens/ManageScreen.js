@@ -15,7 +15,7 @@ import {
   setVenueCurated,
   VenueHasEventsError,
 } from '../lib/curation';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
@@ -318,5 +318,5 @@ const styles = StyleSheet.create({
   editBtn: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
   featBtn: { justifyContent: 'center', paddingHorizontal: 4 },
   featBtnText: { fontSize: 20 },
-  deleteBtn: { backgroundColor: 'rgba(229,96,94,0.12)', borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
+  deleteBtn: { backgroundColor: tint(colors.danger, 0.12), borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: space.md },
 });

@@ -10,7 +10,7 @@ export function StarRating({ value = 0, onChange, size = 18, readonly = false })
     <View style={styles.row}>
       {[1, 2, 3, 4, 5].map((n) => {
         const filled = n <= Math.round(value);
-        const star = <Icon name="star" size={size} fill={filled} color={filled ? colors.star : '#3A465C'} strokeWidth={1.6} />;
+        const star = <Icon name="star" size={size} fill={filled} color={filled ? colors.star : colors.lineStrong} strokeWidth={1.6} />;
         return readonly ? (
           <View key={n} style={styles.slot}>{star}</View>
         ) : (

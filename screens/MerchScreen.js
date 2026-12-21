@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useSession } from '../providers/SessionProvider';
-import { AppText, colors, space, radius, fonts, useLayout, columnsFor } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, columnsFor, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { LookbookCard } from '../components/merch/LookbookCard';
 import { TipJarCard } from '../components/merch/TipJarCard';
@@ -115,7 +115,7 @@ const styles = StyleSheet.create({
   h1sub: { fontFamily: fonts.display, fontSize: 40, lineHeight: 46, color: colors.accent },
   lede: { marginTop: space.base, lineHeight: 25 },
 
-  pledge: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: space.lg, backgroundColor: 'rgba(79,190,143,0.09)', borderWidth: 1, borderColor: 'rgba(79,190,143,0.3)', borderRadius: radius.md, paddingVertical: space.md, paddingHorizontal: space.base },
+  pledge: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: space.lg, backgroundColor: tint(colors.success, 0.09), borderWidth: 1, borderColor: tint(colors.success, 0.3), borderRadius: radius.md, paddingVertical: space.md, paddingHorizontal: space.base },
   pledgeDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.success },
   pledgeText: { flex: 1, lineHeight: 19 },
 

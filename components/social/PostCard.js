@@ -8,7 +8,7 @@ import { Icon } from '../ui/Icon';
 import { DayRibbon } from './DayRibbon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
-import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
 
 // Compact "time ago" — chronological context, not precise timestamps.
 export function timeAgo(iso, t) {
@@ -87,7 +87,7 @@ export function ExperiencePill({ badge, style }) {
       ]}
     >
       <AppText style={styles.expGlyph}>{badge.glyph}</AppText>
-      <AppText variant="caption" color={solid ? '#08130A' : badge.color}>{label}</AppText>
+      <AppText variant="caption" color={solid ? colors.onLive : badge.color}>{label}</AppText>
     </Animated.View>
   );
 }
@@ -201,12 +201,12 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           : <View style={[styles.image, { backgroundColor: accent }]} />}
         <ExperiencePill badge={badge} style={styles.expOnImage} />
         {photoUrls.length > 1 && (
-          <View style={styles.countPill}><AppText variant="caption" color={colors.textHi}>{`1/${photoUrls.length}`}</AppText></View>
+          <View style={styles.countPill}><AppText variant="caption" color={colors.onPhoto}>{`1/${photoUrls.length}`}</AppText></View>
         )}
         {where ? (
           <View style={styles.placePill}>
-            <Icon name="pin" size={12} color={colors.textHi} />
-            <AppText variant="caption" color={colors.textHi} numberOfLines={1} style={styles.placeText}>
+            <Icon name="pin" size={12} color={colors.onPhoto} />
+            <AppText variant="caption" color={colors.onPhoto} numberOfLines={1} style={styles.placeText}>
               {badge?.verified ? t('feed.verifiedAt', { p: where }) : [where, place?.city].filter(Boolean).join(', ')}
             </AppText>
           </View>
@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
   action: { flexDirection: 'row', alignItems: 'center', gap: 5 },
   spacer: { flex: 1 },
   openBtn: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 12 },
-  askBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.md, paddingVertical: 10, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(79,163,199,0.4)' },
+  askBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.md, paddingVertical: 10, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.accent2, 0.4) },
 
   tags: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, marginTop: space.md },
   tag: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },

@@ -16,7 +16,7 @@ import { View, Image, Pressable, StyleSheet } from 'react-native';
 // instead of riding in the main bundle every visitor downloads.
 let L = null;
 const loadLeaflet = () => (L ? Promise.resolve(L) : import('leaflet').then((m) => { L = m.default ?? m; return L; }));
-import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { AppText, colors, isDark, fonts, tint, space, radius, useReducedMotion } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
 import { unit } from '../../lib/i18n/intl';
@@ -38,12 +38,13 @@ function ensureCss() {
   document.head.appendChild(link);
   const st = document.createElement('style');
   st.textContent = [
-    '.purday-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.82) contrast(0.92) saturate(0.6); }',
-    '.purday-map { background: #0B1220; font-family: Inter_500Medium, system-ui, sans-serif; }',
-    '.purday-map .leaflet-control-attribution { background: rgba(11,18,32,0.75); color: #9AA6B8; }',
-    '.purday-map .leaflet-control-attribution a { color: #4FA3C7; }',
-    '.purday-map .leaflet-bar a { background: #131C2E; color: #F2F4F8; border-color: #1F2A3C; }',
-    '.purday-map .leaflet-bar a:hover { background: #1B2740; }',
+    // One OpenStreetMap style, toned to the page: softened by day, inverted at night.
+    `.purday-map .leaflet-tile-pane { filter: ${isDark ? 'invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.35)' : 'saturate(0.55) sepia(0.12) brightness(1.02)'}; }`,
+    `.purday-map { background: ${colors.bgElevated2}; font-family: ${fonts.bodyMed}, system-ui, sans-serif; }`,
+    `.purday-map .leaflet-control-attribution { background: ${tint(colors.bgBase, 0.9)}; color: ${colors.textLo}; }`,
+    `.purday-map .leaflet-control-attribution a { color: ${colors.accent}; }`,
+    `.purday-map .leaflet-bar a { background: ${colors.bgBase}; color: ${colors.textHi}; border-color: ${colors.line}; }`,
+    `.purday-map .leaflet-bar a:hover { background: ${colors.bgElevated2}; }`,
     '.purday-map .leaflet-interactive:focus { outline: none; }',
   ].join('\n');
   document.head.appendChild(st);
@@ -141,18 +142,18 @@ export function ExploreMap({
     if (!map || !group) return;
     group.clearLayers();
     if (center && !routeKey) {
-      L.circle([center.lat, center.lng], { radius: radiusM, color: '#4FA3C7', weight: 1, opacity: 0.5, fillOpacity: 0.04, interactive: false }).addTo(group);
+      L.circle([center.lat, center.lng], { radius: radiusM, color: colors.accent, weight: 1, opacity: 0.6, fillOpacity: 0.04, interactive: false }).addTo(group);
     }
-    if (center) L.circleMarker([center.lat, center.lng], { radius: 7, color: '#F2F4F8', weight: 3, fillColor: '#E8894A', fillOpacity: 1, interactive: false }).addTo(group);
+    if (center) L.circleMarker([center.lat, center.lng], { radius: 8, color: colors.onMark, weight: 3, fillColor: colors.mark, fillOpacity: 1, interactive: false }).addTo(group);
     if (routeKey) {
       const pts = (route ?? []).map((p) => [p.lat, p.lng]);
       if (center) pts.unshift([center.lat, center.lng]);
-      L.polyline(pts, { color: '#E8894A', weight: 3, opacity: 0.9, dashArray: '2 8', lineCap: 'round', interactive: false }).addTo(group);
+      L.polyline(pts, { color: colors.accent, weight: 4, opacity: 1, lineCap: 'round', interactive: false }).addTo(group);
       (route ?? []).forEach((p, i) => {
         L.marker([p.lat, p.lng], {
           interactive: false, keyboard: false,
           icon: L.divIcon({ className: '', iconSize: [24, 24], iconAnchor: [12, 30],
-            html: `<span style="display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:12px;background:#F2F4F8;color:#0B1220;font:700 12px Inter_700Bold,system-ui,sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.5)">${i + 1}</span>` }),
+            html: `<span style="display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:12px;background:${colors.mark};color:${colors.onMark};font:700 12px ${fonts.bodyBold},system-ui,sans-serif;border:2px solid ${colors.onMark}">${i + 1}</span>` }),
         }).addTo(group);
       });
     }
@@ -161,7 +162,7 @@ export function ExploreMap({
       const c = CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other;
       const isFocus = focusRef.current === `${it.kind}-${it.id}`;
       const m = L.circleMarker([it.latitude, it.longitude], {
-        radius: isFocus ? 11 : 7, color: isFocus ? '#F2F4F8' : '#0B1220', weight: isFocus ? 3 : 2, fillColor: c, fillOpacity: 0.95,
+        radius: isFocus ? 11 : 7, color: isFocus ? colors.textHi : colors.bgBase, weight: isFocus ? 3 : 2, fillColor: c, fillOpacity: 0.95,
       })
         .bindTooltip(it.title, { direction: 'top', offset: [0, -6] })
         .on('click', (e) => { L.DomEvent.stopPropagation(e); setSelected(it); setSelectedExp(null); selectCb.current?.(it); })
@@ -171,7 +172,7 @@ export function ExploreMap({
     for (const e of expPins) {
       const st = experienceStyle(e.kind);
       L.circleMarker([e.latitude, e.longitude], {
-        radius: e.isLive ? 11 : 9, color: st.color, weight: 3, fillColor: '#0B1220', fillOpacity: 1,
+        radius: e.isLive ? 11 : 9, color: st.color, weight: 3, fillColor: colors.bgBase, fillOpacity: 1,
       })
         .bindTooltip(`${st.label}: ${e.title}`, { direction: 'top', offset: [0, -8] })
         .on('click', (ev) => { L.DomEvent.stopPropagation(ev); setSelectedExp(e); setSelected(null); })
@@ -189,10 +190,10 @@ export function ExploreMap({
   useEffect(() => {
     const m = focusId ? markersRef.current.get(focusId) : null;
     if (!m) return undefined;
-    m.setStyle({ radius: 11, color: '#F2F4F8', weight: 3 });
+    m.setStyle({ radius: 11, color: colors.textHi, weight: 3 });
     m.setRadius?.(11);
     m.bringToFront();
-    return () => { m.setStyle({ color: '#0B1220', weight: 2 }); m.setRadius?.(7); };
+    return () => { m.setStyle({ color: colors.bgBase, weight: 2 }); m.setRadius?.(7); };
   }, [focusId, pins]);
 
   const recenter = () => {
@@ -212,7 +213,7 @@ export function ExploreMap({
       {liveNow > 0 ? (
         <View style={styles.livePill} pointerEvents="none">
           <View style={styles.liveDot} />
-          <AppText variant="caption" color={colors.textHi}>{t('ui.liveNearby', { n: liveNow })}</AppText>
+          <AppText variant="caption" color={colors.onLive}>{t('ui.liveNearby', { n: liveNow })}</AppText>
         </View>
       ) : null}
 
@@ -247,10 +248,10 @@ export function ExploreMap({
 
 const styles = StyleSheet.create({
   wrap: { flex: 1, overflow: 'hidden', backgroundColor: colors.bgBase },
-  recenter: { position: 'absolute', end: space.base, bottom: space.base + 92, zIndex: 500, width: 46, height: 46, borderRadius: 23, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  recenter: { position: 'absolute', end: space.base, bottom: space.base + 92, zIndex: 500, width: 46, height: 46, borderRadius: radius.sm, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.lineStrong, alignItems: 'center', justifyContent: 'center' },
   card: { position: 'absolute', zIndex: 600, left: space.base, right: space.base, bottom: space.base, maxWidth: 460, flexDirection: 'row', alignItems: 'center', gap: space.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.sm, paddingEnd: space.md },
   cardImg: { width: 64, height: 64, borderRadius: radius.md, backgroundColor: colors.bgBase },
   cardBody: { flex: 1, gap: 2 },
-  livePill: { position: 'absolute', zIndex: 500, top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
-  liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.success },
+  livePill: { position: 'absolute', zIndex: 500, top: space.base, alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.live, borderRadius: 3, paddingVertical: 5, paddingHorizontal: 10 },
+  liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.onLive },
 });

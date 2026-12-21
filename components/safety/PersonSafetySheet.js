@@ -119,7 +119,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
               return (
                 <TouchableOpacity key={r} style={[styles.chip, on && styles.chipOn]} onPress={() => setReason(r)}
                   accessibilityRole="button" aria-pressed={on}>
-                  <AppText variant="label" color={on ? '#fff' : colors.textLo}>{t(`safety.reason_${r}`)}</AppText>
+                  <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`safety.reason_${r}`)}</AppText>
                 </TouchableOpacity>
               );
             })}

@@ -12,25 +12,25 @@ import { useLocale } from '../providers/LocaleProvider';
 import { useMyTrips, useOutingEnrichment } from '../lib/coordination/hooks';
 import { CreateTripModal } from '../components/coordination/CreateTripModal';
 import { Avatar } from '../components/social/PostCard';
-import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { imageVariant } from '../lib/images/variants';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 
 // Cover fallback (no stop photo yet) + the AI planner card use the brand gradient.
-const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
-const AI_GRADIENT = ['#3B1E63', '#5A1E5E', '#241238'];
-const SCRIM = ['rgba(8,12,20,0)', 'rgba(8,12,20,0.35)', 'rgba(8,12,20,0.92)'];
+const COVER_FALLBACK = [colors.forest, colors.forest];
+const AI_GRADIENT = [colors.forest, colors.forest];
+const SCRIM = [tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.92)];
 
 const BADGE_TONE = {
   today: { backgroundColor: colors.accent, color: colors.onAccent },
-  tonight: { backgroundColor: 'rgba(124,77,215,0.92)', color: '#fff' },
-  soon: { backgroundColor: 'rgba(79,163,199,0.9)', color: '#fff' },
+  tonight: { backgroundColor: colors.mark, color: colors.onMark },
+  soon: { backgroundColor: colors.mark, color: colors.onMark },
   upcoming: { backgroundColor: 'rgba(255,255,255,0.16)', color: '#fff' },
   muted: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
   cancelled: { backgroundColor: colors.danger, color: '#fff' },
-  live: { backgroundColor: colors.success, color: '#fff' },
+  live: { backgroundColor: colors.live, color: colors.onLive },
   done: { backgroundColor: 'rgba(255,255,255,0.14)', color: 'rgba(255,255,255,0.85)' },
 };
 
@@ -307,7 +307,7 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: space.base },
 
   aiCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, borderRadius: radius.xl, overflow: 'hidden', padding: space.base, minHeight: 96, borderWidth: 1, borderColor: 'rgba(180,120,255,0.35)' },
-  aiGlow: { position: 'absolute', end: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'rgba(180,80,220,0.35)' },
+  aiGlow: { position: 'absolute', end: -40, top: -40, width: 160, height: 160, borderRadius: 80, backgroundColor: 'transparent' },
   aiSpark: { width: 44, height: 44, borderRadius: 22, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
   aiSub: { marginTop: 3, lineHeight: 18 },
 
@@ -321,7 +321,7 @@ const styles = StyleSheet.create({
   cardCancelled: { opacity: 0.62 },
   badgeRow: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   badge: { borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
-  blueprint: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(11,18,32,0.5)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.25)', borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
+  blueprint: { flexDirection: 'row', alignItems: 'center', backgroundColor: tint(colors.shade, 0.5), borderWidth: 1, borderColor: 'rgba(255,255,255,0.25)', borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 9 },
   coverEmoji: { position: 'absolute', top: space.lg, end: space.base, fontSize: 40, opacity: 0.9 },
   cardBody: { padding: space.base, gap: 5 },
   cardTitle: { fontSize: 20 },
@@ -332,6 +332,6 @@ const styles = StyleSheet.create({
   progOver: { backgroundColor: colors.danger },
   bottomRow: { flexDirection: 'row', alignItems: 'center', marginTop: 2 },
   stack: { flexDirection: 'row', alignItems: 'center' },
-  stackItem: { borderWidth: 2, borderColor: 'rgba(11,18,32,0.9)', borderRadius: 15 },
+  stackItem: { borderWidth: 2, borderColor: tint(colors.shade, 0.9), borderRadius: 15 },
   stackMore: { width: 30, height: 30, borderRadius: 15, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
 });

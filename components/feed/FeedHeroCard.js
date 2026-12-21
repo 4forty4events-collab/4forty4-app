@@ -5,7 +5,7 @@ import { CATEGORY_COLORS } from '../../lib/categories';
 import { Avatar, timeAgo, VerifiedBadge, ExperiencePill } from '../social/PostCard';
 import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -56,10 +56,10 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
         </View>
 
         {/* Caption scrim, bottom */}
-        <LinearGradient colors={['rgba(11,18,32,0)', 'rgba(11,18,32,0.35)', 'rgba(11,18,32,0.94)']} style={styles.scrim}>
+        <LinearGradient colors={[tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.94)]} style={styles.scrim}>
           {where ? (
             <View style={styles.locRow}>
-              <Icon name="pin" size={13} color={colors.accent} fill />
+              <Icon name="pin" size={13} color={colors.mark} fill />
               <AppText variant="caption" color="rgba(255,255,255,0.9)" numberOfLines={1}>
                 {badge?.verified ? tr('feed.verifiedAt', { p: where }) : [where, place?.city].filter(Boolean).join(', ')}
               </AppText>

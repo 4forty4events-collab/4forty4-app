@@ -15,20 +15,18 @@ export function RadarTeaserCard({ onPress, style }) {
       accessibilityLabel={tr('ui.radarA11y')}
       style={({ pressed }) => [styles.card, pressed && styles.pressed, style]}
     >
-      <AppText variant="caption" color={colors.textMute} style={styles.eyebrow}>{tr('ui.radarEyebrow')}</AppText>
-
       <View style={styles.row}>
-        <RadarPulse size={50} />
+        <RadarPulse size={56} color={colors.mark} />
 
         <View style={styles.body}>
-          <AppText variant="bodySemi" style={styles.title}>{tr('ui.radarTitle')}</AppText>
-          <AppText variant="label" color={colors.textLo} numberOfLines={2} style={styles.subtitle}>
+          <AppText variant="title" color={colors.onPhoto}>{tr('ui.radarTitle')}</AppText>
+          <AppText variant="label" color={colors.onPhotoLo}>
             {tr('ui.radarBody')}
           </AppText>
         </View>
 
-        <View style={styles.toggleWrap}>
-          <AppText variant="label" color={colors.accent}>{`${tr('ui.scan')} ›`}</AppText>
+        <View style={styles.go}>
+          <AppText variant="label" color={colors.onMark}>{tr('ui.scan')}</AppText>
         </View>
       </View>
     </Pressable>
@@ -36,27 +34,9 @@ export function RadarTeaserCard({ onPress, style }) {
 }
 
 const styles = StyleSheet.create({
-  card: {
-    marginHorizontal: space.base,
-    marginTop: space.xs,
-    marginBottom: space.lg,
-    padding: space.lg,
-    borderRadius: radius.xl,
-    borderWidth: 1,
-    borderColor: 'rgba(232,137,74,0.4)',
-    backgroundColor: colors.bgElevated,
-    // Ambient warm glow so it reads as a premium asset, not a flat button.
-    shadowColor: colors.accent,
-    shadowOpacity: 0.22,
-    shadowRadius: 20,
-    shadowOffset: { width: 0, height: 8 },
-    elevation: 5,
-  },
+  card: { marginHorizontal: space.base, marginBottom: space.xxl, paddingVertical: space.xl, paddingHorizontal: space.lg, borderRadius: radius.sm, backgroundColor: colors.forest },
   pressed: { opacity: 0.9 },
-  eyebrow: { letterSpacing: 1.2, marginBottom: space.md },
-  row: { flexDirection: 'row', alignItems: 'center', gap: space.md },
-  body: { flex: 1 },
-  title: { marginBottom: 3 },
-  subtitle: { lineHeight: 16 },
-  toggleWrap: { opacity: 0.9 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: space.base },
+  body: { flex: 1, gap: 2 },
+  go: { backgroundColor: colors.mark, borderRadius: radius.sm, minHeight: 40, justifyContent: 'center', paddingHorizontal: space.base },
 });

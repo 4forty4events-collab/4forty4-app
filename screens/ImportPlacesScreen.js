@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 
@@ -102,6 +102,6 @@ const styles = StyleSheet.create({
   wrapRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   importButton: { marginTop: space.xl },
   errorText: { marginTop: space.base, textAlign: 'center' },
-  resultBox: { marginTop: space.lg, padding: space.base, borderRadius: radius.md, backgroundColor: 'rgba(79,190,143,0.1)', borderWidth: 1, borderColor: 'rgba(79,190,143,0.35)' },
+  resultBox: { marginTop: space.lg, padding: space.base, borderRadius: radius.md, backgroundColor: tint(colors.success, 0.1), borderWidth: 1, borderColor: tint(colors.success, 0.35) },
   resultText: { marginBottom: 4 },
 });

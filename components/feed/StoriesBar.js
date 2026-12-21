@@ -5,7 +5,7 @@ import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space } from '../../lib/theme';
 
-const RING = ['#F2B441', '#E8894A']; // thin orange gradient = unviewed story
+const RING = [colors.mark, colors.mark]; // lime ring = a story you haven't opened
 
 function initialOf(name) {
   return (name || '?').trim().charAt(0).toUpperCase();

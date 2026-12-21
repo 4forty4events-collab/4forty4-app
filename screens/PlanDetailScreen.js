@@ -5,7 +5,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { fetchPlan, fetchPlanItems, removePlanItem, autoBuildPlan, priceEstimateFor } from '../lib/plans';
 import { FeedCard } from '../components/FeedCard';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Spinner } from '../components/ui/Spinner';
 
@@ -124,7 +124,7 @@ export default function PlanDetailScreen({ route, navigation }) {
 
       <AppText variant="title" style={styles.title}>{plan.name || planTypeLabel(plan.plan_type)}</AppText>
 
-      <View style={[styles.budgetCard, { borderColor: over ? 'rgba(229,96,94,0.4)' : 'rgba(79,190,143,0.4)' }]}>
+      <View style={[styles.budgetCard, { borderColor: over ? tint(colors.danger, 0.4) : tint(colors.success, 0.4) }]}>
         <View style={styles.budgetRow}>
           <AppText variant="body" color={colors.textLo}>Spent</AppText>
           <AppText variant="bodySemi">{spent} {plan.currency}</AppText>

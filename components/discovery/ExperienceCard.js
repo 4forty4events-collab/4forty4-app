@@ -1,16 +1,15 @@
 import React from 'react';
-import { View, Image, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
+import { View, Pressable, StyleSheet } from 'react-native';
 import { CoverImage } from '../ui/CoverImage';
-import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
+import { CATEGORY_COLORS } from '../../lib/categories';
+import { eventStatus } from '../../lib/events/status';
+import { DateSlab } from '../events/EventRow';
+import { EventStatus } from '../events/EventStatus';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { unit } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 
-// The canonical discovery card (dark). Renders any FeedItem (venue or event) and
-// adds the discovery-era signals: distance (from PostGIS) and rating (from Google).
-// Two layouts from one component: full-width in a vertical list, or a fixed-width
-// tile inside a horizontal Shelf (pass `width`). Presentation only.
 const MARKET_UTC_OFFSET_HOURS = { DZ: 1, ZW: 2 };
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -33,12 +32,12 @@ function formatDistance(m) {
   return `${(m / 1000).toFixed(m < 10000 ? 1 : 0)} ${unit('km')}`;
 }
 
-// Walkable distances read as time ("🚶 5 min", ~4.8 km/h) — friendlier than metres for the
-// "how far is this really" question; beyond a ~20-min walk we fall back to raw distance.
-function proximityLabel(m) {
+// Walkable distances read as time (~4.8 km/h), which answers "how far is that really";
+// beyond a 20-minute walk it's the distance.
+function proximityLabel(m, tr) {
   if (m == null) return null;
   const min = Math.round(m / 80);
-  if (min <= 20) return `🚶 ${Math.max(min, 1)} ${unit('min')}`;
+  if (min <= 20) return tr('now.walk', { n: Math.max(min, 1) });
   return formatDistance(m);
 }
 
@@ -57,26 +56,27 @@ function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k]))
   return null;
 }
 
-function ImageBlock({ item, height }) {
+function ImageBlock({ item, height, label }) {
   const uri = item.imageUrl || item.imageUrls?.[0];
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={item.category ?? 'other'} />;
+  return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={label} />;
 }
 
+// One card for a place or an event, used everywhere. The photo carries the card and the words
+// sit on the page under it: no box, no pills. An event wears its date slab and its status.
 export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip, badge, saved, onToggleSave, highlighted, onHover }) {
-  const { t: tr, language } = useLocale();
+  const { t: tr } = useLocale();
   const isEvent = item.kind === 'event';
-  const accent = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  const imgH = imageHeight ?? (width ? 120 : 170);
+  const imgH = imageHeight ?? (width ? 150 : 210);
   const price = priceLine(item, tr);
-  const distance = proximityLabel(item.distanceM);
-  const subtitle = isEvent
-    ? (item.venueName ? tr('ui.atPlace', { place: item.venueName }) : null)
-    : [item.city, item.address].filter(Boolean).join(' · ') || null;
+  const distance = proximityLabel(item.distanceM, tr);
+  const status = isEvent ? eventStatus(item) : null;
+  const where = isEvent ? item.venueName : (item.city || item.address || null);
+  const kind = item.category ? tr(`now.c_${item.category}`) : tr(isEvent ? 'place.kindEvent' : 'place.kindPlace');
 
   const card = (
     <Pressable
-      style={({ pressed }) => [styles.card, width ? { width } : styles.cardFull, highlighted && styles.cardHighlighted, pressed && { opacity: 0.85 }]}
+      style={({ pressed }) => [width ? { width } : styles.cardFull, pressed && { opacity: 0.8 }]}
       onPress={onPress}
       accessibilityRole="button"
       onHoverIn={onHover ? () => onHover(item) : undefined}
@@ -84,51 +84,33 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
       onFocus={onHover ? () => onHover(item) : undefined}
       onBlur={onHover ? () => onHover(null) : undefined}
     >
-      <View style={[styles.imageArea, { height: imgH }]}>
-        <ImageBlock item={item} height={imgH} />
-        {isEvent && item.startTime && (
-          <View style={styles.dateBadge}>
-            <AppText variant="caption" color={colors.textHi} numberOfLines={1}>{formatEventDate(item.startTime, item.market, language)}</AppText>
-          </View>
-        )}
-        {distance && (
-          <View style={styles.distanceBadge}>
-            <AppText variant="caption" color={colors.textHi}>{distance}</AppText>
-          </View>
-        )}
-        <View style={[styles.kindPill, onToggleSave && styles.kindPillShift]}>
-          <AppText variant="caption" color={colors.textHi}>{isEvent ? tr('place.kindEvent') : tr('place.kindPlace')}</AppText>
-        </View>
-        {badge && !onAddToTrip && (
-          <View style={styles.newBadge}><AppText variant="caption" color={colors.onAccent}>{badge}</AppText></View>
-        )}
-        {onAddToTrip && (
-          <Pressable style={styles.addTripBtn} onPress={() => onAddToTrip(item)} hitSlop={8}>
-            <AppText variant="caption" color={colors.onAccent}>{tr('ui.outingBtn')}</AppText>
+      <View style={[styles.imageArea, { height: imgH }, highlighted && styles.highlighted]}>
+        <ImageBlock item={item} height={imgH} label={kind} />
+        {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={status?.id === 'live' || status?.id === 'soon'} style={styles.slab} /> : null}
+        {badge && !onAddToTrip ? <View style={styles.badge}><AppText variant="caption" color={colors.onMark}>{badge}</AppText></View> : null}
+        {onAddToTrip ? (
+          <Pressable accessibilityRole="button" style={styles.addTrip} onPress={() => onAddToTrip(item)} hitSlop={8}>
+            <AppText variant="caption" color={colors.onPhoto}>{tr('ui.outingBtn')}</AppText>
           </Pressable>
-        )}
+        ) : null}
       </View>
-
-      <View style={styles.cardBody}>
-        <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
-        {subtitle && <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.subtitle}>{subtitle}</AppText>}
-
-        <View style={styles.metaRow}>
-          {item.category && (
-            <View style={[styles.smallChip, { borderColor: accent }]}>
-              <AppText variant="caption" color={categoryInk(item.category)}>{tr(`now.c_${item.category}`)}</AppText>
-            </View>
-          )}
-          {item.rating != null && (
-            <View style={styles.rating}>
-              <Icon name="star" size={13} fill color={colors.star} strokeWidth={1.3} />
-              <AppText variant="num" color={colors.textHi} style={styles.ratingNum}>{Number(item.rating).toFixed(1)}</AppText>
-              {item.reviewCount ? <AppText variant="caption" color={colors.textLo}>{` (${item.reviewCount})`}</AppText> : null}
-            </View>
-          )}
-        </View>
-
-        {price && <AppText variant="num" color={colors.accent} style={styles.priceLine}>{price}</AppText>}
+      <View style={styles.words}>
+        {status ? <EventStatus status={status} style={styles.status} /> : null}
+        <AppText variant="heading" numberOfLines={2}>{item.title}</AppText>
+        <AppText variant="label" color={colors.textLo} numberOfLines={1}>{[kind, where].filter(Boolean).join(' · ')}</AppText>
+        {item.rating != null || distance || price ? (
+          <View style={styles.facts}>
+            {item.rating != null ? (
+              <View style={styles.rating}>
+                <Icon name="star" size={13} fill color={colors.star} strokeWidth={1.3} />
+                <AppText variant="label">{Number(item.rating).toFixed(1)}</AppText>
+                {item.reviewCount ? <AppText variant="label" color={colors.textMute}>{`(${item.reviewCount})`}</AppText> : null}
+              </View>
+            ) : null}
+            {distance ? <AppText variant="label" color={colors.accent}>{distance}</AppText> : null}
+            {price ? <AppText variant="label">{price}</AppText> : null}
+          </View>
+        ) : null}
       </View>
     </Pressable>
   );
@@ -145,35 +127,26 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
         hitSlop={6}
         style={({ hovered, pressed }) => [styles.saveBtn, !width && styles.saveBtnFull, (hovered || pressed) && styles.saveBtnOn]}
       >
-        <Icon name="bookmark" size={17} fill={!!saved} color={saved ? colors.accent : colors.textHi} />
+        <Icon name="bookmark" size={17} fill={!!saved} color={saved ? colors.mark : colors.onPhoto} />
       </Pressable>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  card: { borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, overflow: 'hidden' },
-  cardFull: { marginHorizontal: space.base, marginBottom: space.base },
-  imageArea: { position: 'relative', backgroundColor: colors.bgElevated2 },
+  cardFull: { marginHorizontal: space.base, marginBottom: space.xl },
+  imageArea: { backgroundColor: colors.bgElevated2, borderRadius: radius.sm, overflow: 'hidden' },
+  highlighted: { outlineWidth: 3, outlineStyle: 'solid', outlineColor: colors.accent },
   image: { width: '100%' },
-  imagePlaceholder: { justifyContent: 'center', alignItems: 'center' },
-  dateBadge: { position: 'absolute', bottom: 8, start: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 4, paddingHorizontal: 8, maxWidth: '80%' },
-  distanceBadge: { position: 'absolute', bottom: 8, end: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  addTripBtn: { position: 'absolute', top: 8, start: 8, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
-  newBadge: { position: 'absolute', top: 8, start: 8, backgroundColor: colors.accent2, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  kindPillShift: { end: 52 },
-  cardHighlighted: { borderColor: colors.accent },
-  saveBtn: { position: 'absolute', top: 6, end: 6, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder },
-  // A full-width card has its own side margin; the button belongs on the card.
+  slab: { position: 'absolute', top: 0, start: 0, borderRadius: 0 },
+  badge: { position: 'absolute', bottom: 0, start: 0, backgroundColor: colors.mark, paddingVertical: 4, paddingHorizontal: space.sm },
+  addTrip: { position: 'absolute', bottom: space.sm, start: space.sm, minHeight: 32, justifyContent: 'center', backgroundColor: colors.glass, borderRadius: radius.sm, paddingHorizontal: 10 },
+  words: { paddingTop: 10, gap: 2 },
+  status: { marginBottom: 4 },
+  facts: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', columnGap: 12, rowGap: 2, marginTop: 2 },
+  rating: { flexDirection: 'row', alignItems: 'center', gap: 4 },
+  saveBtn: { position: 'absolute', top: 6, end: 6, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.glass },
+  // A full-width card has its own side margin; the button belongs on the photo.
   saveBtnFull: { end: 6 + space.base },
-  saveBtnOn: { backgroundColor: colors.bgElevated2 },
-  kindPill: { position: 'absolute', top: 8, end: 8, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  cardBody: { padding: space.md },
-  subtitle: { marginTop: 2, marginBottom: space.sm },
-  metaRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginTop: 2 },
-  smallChip: { borderWidth: 1, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  rating: { flexDirection: 'row', alignItems: 'center', gap: 2 },
-  star: { fontSize: 13 },
-  ratingNum: { fontSize: 13 },
-  priceLine: { fontSize: 14, marginTop: space.sm },
+  saveBtnOn: { backgroundColor: colors.shade },
 });

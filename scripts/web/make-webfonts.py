@@ -1,7 +1,7 @@
 """Build the web fonts in public/fonts from the same @expo-google-fonts TTFs the native app uses.
 
-WOFF2 + subset to the scripts each family actually renders: Inter and Fraunces carry Latin
-(English, French, punctuation, currency, arrows); IBM Plex Sans Arabic carries Arabic plus
+WOFF2 + subset to the scripts each family actually renders: IBM Plex Sans carries Latin
+(English, French, punctuation, currency, arrows); Alexandria (titles) Latin and Arabic; IBM Plex Sans Arabic Arabic plus
 basic Latin for digits and mixed text. Characters outside a face's range fall back to the
 system font through unicode-range, exactly as they did with the full TTFs (none of these
 families had Cyrillic/Greek/emoji the app uses).
@@ -19,13 +19,15 @@ OUT = os.path.join(ROOT, 'public', 'fonts')
 LATIN = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0100-017F,U+0300-036F,U+1E00-1EFF,U+2000-206F,U+20A0-20CF,U+2100-218F,U+2190-21FF,U+2212,U+2215,U+2713,U+FEFF,U+FFFD'
 ARABIC = 'U+0000-00FF,U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+2010-2027,U+FB50-FDFF,U+FE70-FEFF'
 
+BOTH = LATIN + ',' + ARABIC   # titles use one family for every language
+
 FACES = [
-    ('fraunces', '600SemiBold', 'Fraunces_600SemiBold', LATIN),
-    ('fraunces', '700Bold', 'Fraunces_700Bold', LATIN),
-    ('inter', '400Regular', 'Inter_400Regular', LATIN),
-    ('inter', '500Medium', 'Inter_500Medium', LATIN),
-    ('inter', '600SemiBold', 'Inter_600SemiBold', LATIN),
-    ('inter', '700Bold', 'Inter_700Bold', LATIN),
+    ('alexandria', '600SemiBold', 'Alexandria_600SemiBold', BOTH),
+    ('alexandria', '700Bold', 'Alexandria_700Bold', BOTH),
+    ('ibm-plex-sans', '400Regular', 'IBMPlexSans_400Regular', LATIN),
+    ('ibm-plex-sans', '500Medium', 'IBMPlexSans_500Medium', LATIN),
+    ('ibm-plex-sans', '600SemiBold', 'IBMPlexSans_600SemiBold', LATIN),
+    ('ibm-plex-sans', '700Bold', 'IBMPlexSans_700Bold', LATIN),
     ('ibm-plex-sans-arabic', '400Regular', 'IBMPlexSansArabic_400Regular', ARABIC),
     ('ibm-plex-sans-arabic', '600SemiBold', 'IBMPlexSansArabic_600SemiBold', ARABIC),
     ('ibm-plex-sans-arabic', '700Bold', 'IBMPlexSansArabic_700Bold', ARABIC),

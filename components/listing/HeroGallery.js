@@ -8,7 +8,7 @@
 // Photos come straight from the listing. Nothing is added or invented.
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View, ScrollView, Pressable, Modal, StyleSheet, Platform, useWindowDimensions } from 'react-native';
-import { AppText, colors, radius, useLayout } from '../../lib/theme';
+import { AppText, colors, radius, useLayout, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -59,7 +59,7 @@ function NavButton({ dir, onPress, disabled, style, label }) {
       accessibilityLabel={label}
       style={({ hovered }) => [styles.navBtn, style, hovered && styles.navBtnHover, disabled && styles.navBtnOff]}
     >
-      <Icon name={dir === 'prev' ? 'chevronLeft' : 'chevronRight'} size={22} color={colors.textHi} />
+      <Icon name={dir === 'prev' ? 'chevronLeft' : 'chevronRight'} size={22} color={colors.onPhoto} />
     </Pressable>
   );
 }
@@ -68,7 +68,7 @@ function Counter({ page, total, style }) {
   if (total < 2) return null;
   return (
     <View style={[styles.counter, style]} pointerEvents="none" aria-live="polite">
-      <AppText variant="caption" color={colors.textHi}>{`${page + 1} / ${total}`}</AppText>
+      <AppText variant="caption" color={colors.onPhoto}>{`${page + 1} / ${total}`}</AppText>
     </View>
   );
 }
@@ -105,7 +105,7 @@ function Viewer({ photos, start, onClose, color, title }) {
           )}
         />
         <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel={t('place.closePhotos')} style={[styles.navBtn, styles.close]} hitSlop={8}>
-          <Icon name="close" size={22} color={colors.textHi} />
+          <Icon name="close" size={22} color={colors.onPhoto} />
         </Pressable>
         <Counter page={page} total={photos.length} style={styles.viewerCounter} />
         {photos.length > 1 ? (
@@ -203,13 +203,13 @@ const styles = StyleSheet.create({
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.5)' },
   dotActive: { backgroundColor: '#fff', width: 7, height: 7, borderRadius: 3.5 },
   navBtn: {
-    width: 44, height: 44, borderRadius: radius.pill, backgroundColor: 'rgba(11,18,32,0.62)',
+    width: 44, height: 44, borderRadius: radius.pill, backgroundColor: tint(colors.shade, 0.62),
     borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center',
   },
-  navBtnHover: { backgroundColor: 'rgba(11,18,32,0.85)' },
+  navBtnHover: { backgroundColor: tint(colors.shade, 0.85) },
   navBtnOff: { opacity: 0.35 },
   side: { position: 'absolute', top: '50%', marginTop: -22 },
-  counter: { position: 'absolute', paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill, backgroundColor: 'rgba(11,18,32,0.62)' },
+  counter: { position: 'absolute', paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill, backgroundColor: tint(colors.shade, 0.62) },
   heroCounter: { right: 16, bottom: 56 },
   viewer: { flex: 1, backgroundColor: '#05080F' },
   close: { position: 'absolute', top: 16, right: 16 },

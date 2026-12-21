@@ -4,7 +4,7 @@ import {
   TouchableWithoutFeedback, Keyboard,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { AppText, colors, radius, space } from '../../lib/theme';
+import { AppText, colors, radius, space, tint } from '../../lib/theme';
 
 const IS_WEB = Platform.OS === 'web';
 
@@ -52,7 +52,7 @@ export function Sheet({ visible, onClose, title, children, avoidKeyboard = true 
 
 const styles = StyleSheet.create({
   fill: { flex: 1 },
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   title: { marginBottom: space.sm },

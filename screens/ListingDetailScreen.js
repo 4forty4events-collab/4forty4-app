@@ -32,7 +32,7 @@ import { useLocale } from '../providers/LocaleProvider';
 import { useMyOrganizers, useClaimVenue } from '../lib/organizer/hooks';
 import { ReportModal } from '../components/safety/ReportModal';
 import { supabase } from '../lib/supabase';
-import { AppText, colors, space, radius, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, tint } from '../lib/theme';
 import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
@@ -863,7 +863,7 @@ const styles = StyleSheet.create({
   overlayRight: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   glassRound: { width: 38, height: 38, borderRadius: radius.pill, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, justifyContent: 'center', alignItems: 'center' },
   glassChip: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 6, paddingHorizontal: 10 },
-  deleteChip: { borderColor: 'rgba(229,96,94,0.5)' },
+  deleteChip: { borderColor: tint(colors.danger, 0.5) },
   backGlyph: { fontSize: 26, lineHeight: 28, marginTop: -2 },
   saveIcon: { fontSize: 20, lineHeight: 22 },
 

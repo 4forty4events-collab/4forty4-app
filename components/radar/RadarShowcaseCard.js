@@ -1,7 +1,7 @@
 import React from 'react';
 import { Pressable, View, StyleSheet } from 'react-native';
 import { RadarPulse } from './RadarPulse';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -39,7 +39,7 @@ const styles = StyleSheet.create({
     padding: space.lg,
     backgroundColor: colors.bgElevated,
     borderWidth: 1,
-    borderColor: 'rgba(232,137,74,0.35)',
+    borderColor: tint(colors.accent, 0.35),
     // Ambient warm glow — the pulse reads as lighting its own card (iOS colored shadow;
     // Android falls back to a soft neutral elevation).
     shadowColor: colors.accent,

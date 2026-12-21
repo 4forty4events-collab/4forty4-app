@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { TIPS, formatAmount } from './catalog';
 
@@ -19,7 +19,7 @@ export function TipJarCard({ market, onContribute }) {
     <View style={styles.halo}>
       <View style={styles.card}>
         <LinearGradient
-          colors={['rgba(79,163,199,0.16)', 'rgba(232,137,74,0.10)']}
+          colors={[tint(colors.accent2, 0.16), tint(colors.accent, 0.1)]}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
           style={StyleSheet.absoluteFill}
@@ -70,14 +70,14 @@ const styles = StyleSheet.create({
   card: { borderRadius: radius.xl, overflow: 'hidden', borderWidth: 1, borderColor: colors.glassBorder, padding: space.lg, backgroundColor: colors.bgElevated },
 
   headRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
-  iconBadge: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(232,137,74,0.16)', borderWidth: 1, borderColor: 'rgba(232,137,74,0.4)' },
+  iconBadge: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.accent, 0.16), borderWidth: 1, borderColor: tint(colors.accent, 0.4) },
   kicker: { letterSpacing: 2 },
   title: { marginTop: 2 },
   blurb: { marginTop: space.md, lineHeight: 21 },
 
   tierRow: { flexDirection: 'row', gap: space.sm, marginTop: space.lg },
   tier: { flex: 1, alignItems: 'center', paddingVertical: 13, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase },
-  tierOn: { borderColor: colors.accent, backgroundColor: 'rgba(232,137,74,0.14)' },
+  tierOn: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.14) },
   tierText: { fontFamily: fonts.bodySemi, fontSize: 15, color: colors.textLo },
   tierTextOn: { color: colors.textHi },
 

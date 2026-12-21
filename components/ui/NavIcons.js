@@ -1,17 +1,15 @@
 import React from 'react';
 import Svg, { Path, Rect, Circle, G } from 'react-native-svg';
-import { colors, strokeW } from '../../lib/theme';
+import { colors, isDark, strokeW } from '../../lib/theme';
 
-// Proprietary nav iconography — bespoke geometric line art, not stock wireframe.
-// Uniform 1.75 stroke, round joins/caps. Inactive: low-opacity night-white line
-// art that blends into the frosted pod. Active: dual-tone (accent stroke + a soft
-// accent fill), with a spring neon dot rendered by the tab bar beneath it.
+// Navigation icons, drawn for Purday on the same 1.75 stroke as Icon.js. Active icons are
+// filled with the lime highlighter.
 const SW = strokeW;
-const INACTIVE = 'rgba(242,244,248,0.5)';
+const INACTIVE = colors.textLo;
 
 function tone(active) {
   return active
-    ? { stroke: colors.accent, fill: colors.accent, fillOpacity: 0.2, solid: colors.accent }
+    ? { stroke: colors.accent, fill: colors.mark, fillOpacity: isDark ? 0.25 : 1, solid: colors.accent }
     : { stroke: INACTIVE, fill: 'none', fillOpacity: 0, solid: 'none' };
 }
 

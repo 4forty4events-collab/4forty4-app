@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Modal, View, TextInput, TouchableOpacity, ScrollView, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
 const EMOJI = ['📍', '🌆', '🍽️', '☕', '🏖️', '🎶', '🌙', '🎨', '💐', '🥾', '🛍️', '❤️'];
@@ -73,13 +73,13 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   input: { marginTop: space.base, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14, paddingVertical: 12, color: colors.textHi, fontSize: 16 },
   emojiRow: { gap: space.sm, paddingVertical: space.base },
   emojiBtn: { width: 46, height: 46, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
-  emojiBtnActive: { borderColor: colors.accent, backgroundColor: 'rgba(124,58,237,0.14)' },
+  emojiBtnActive: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.12) },
   submit: { marginTop: space.sm, backgroundColor: colors.accent, borderRadius: radius.md, paddingVertical: 14, alignItems: 'center' },
   submitDisabled: { opacity: 0.5 },
   cancel: { marginTop: space.sm, paddingVertical: space.md, alignItems: 'center' },

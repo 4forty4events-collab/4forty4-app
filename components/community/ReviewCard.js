@@ -4,7 +4,7 @@ import { StarRating } from './StarRating';
 import { TrustBadge } from '../safety/TrustBadge';
 import { useLocale } from '../../providers/LocaleProvider';
 import { setHelpful } from '../../lib/community/communityRepository';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { PersonSafetySheet } from '../safety/PersonSafetySheet';
 
@@ -108,5 +108,5 @@ const styles = StyleSheet.create({
   photos: { marginTop: space.sm },
   photo: { width: 92, height: 92, borderRadius: radius.md, marginEnd: space.sm, backgroundColor: colors.bgElevated2 },
   helpfulBtn: { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', marginTop: space.md, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingVertical: 7, paddingHorizontal: space.md },
-  helpfulOn: { backgroundColor: 'rgba(79,190,143,0.14)', borderColor: 'rgba(79,190,143,0.4)' },
+  helpfulOn: { backgroundColor: tint(colors.success, 0.14), borderColor: tint(colors.success, 0.4) },
 });

@@ -4,6 +4,7 @@
 import React, { useMemo } from 'react';
 import { View, ScrollView, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
+import { Button } from '../ui/Button';
 import { CoverImage } from '../ui/CoverImage';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { useMarketClock, useHoursVenues } from '../../lib/moment/hooks';
@@ -30,12 +31,8 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
     <View style={styles.wrap}>
       <View style={[styles.head, { paddingHorizontal: gutter }]}>
         <View style={{ flex: 1 }}>
-          <View style={styles.kicker}>
-            <View style={styles.dot} />
-            <AppText variant="caption" color={colors.accent}>{t('now.title').toUpperCase()} · {clockAt(now)}</AppText>
-          </View>
           <AppText variant="title" accessibilityRole="header">{t(`now.h_${res.moment}`)}</AppText>
-          <AppText variant="label" color={colors.textLo}>{t('now.panelSub')}</AppText>
+          <AppText variant="label" color={colors.textLo}>{`${clockAt(now)} · ${t('now.panelSub')}`}</AppText>
         </View>
       </View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: gutter, gap: space.md }}>
@@ -47,11 +44,11 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
           return (
             <Pressable key={p.item.id} onPress={() => onPressItem(p.item)} accessibilityRole="button"
               accessibilityLabel={`${p.item.title}, ${catText(p.item.category, t)}, ${until}${p.walk ? `, ${t('now.walk', { n: p.walk })}` : ''}${p.forYou ? `, ${t('taste.tagA11y')}` : ''}`}
-              style={({ pressed }) => [styles.card, { width: cardW }, pressed && { opacity: 0.85 }]}>
+              style={({ pressed }) => [{ width: cardW }, pressed && { opacity: 0.85 }]}>
               <CoverImage uri={p.item.imageUrl} style={styles.img} fallbackColor={tint} />
               <View style={styles.body}>
                 {p.forYou ? <ForYouTag /> : null}
-                <AppText variant="bodySemi" numberOfLines={1}>{p.item.title}</AppText>
+                <AppText variant="heading" numberOfLines={1}>{p.item.title}</AppText>
                 <AppText variant="label" color={colors.textLo} numberOfLines={1}>{catText(p.item.category, t)}{p.walk ? ` · ${t('now.walk', { n: p.walk })}` : ''}</AppText>
                 <View style={styles.window} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
                   <View style={[styles.windowFill, { width: `${frac * 100}%` }]} />
@@ -63,23 +60,18 @@ export function RightNowPanel({ market, onPressItem, onPlan }) {
         })}
       </ScrollView>
       <View style={{ paddingHorizontal: gutter }}>
-        <Pressable onPress={onPlan} accessibilityRole="button" style={({ pressed }) => [styles.cta, pressed && { opacity: 0.85 }]}>
-          <AppText variant="bodySemi" color={colors.onAccent}>{t('now.planNext')}  →</AppText>
-        </Pressable>
+        <Button full={false} label={t('now.planNext')} onPress={onPlan} style={styles.cta} />
       </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  wrap: { marginBottom: space.xl },
+  wrap: { marginBottom: space.xxl },
   head: { flexDirection: 'row', alignItems: 'flex-end', marginBottom: space.md },
-  kicker: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 4 },
-  dot: { width: 7, height: 7, borderRadius: 4, backgroundColor: colors.accent },
-  card: { backgroundColor: colors.bgElevated, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, overflow: 'hidden' },
-  img: { width: '100%', height: 112 },
-  body: { padding: space.sm, gap: 3 },
+  img: { width: '100%', height: 132, borderRadius: radius.sm },
+  body: { paddingTop: 10, gap: 3 },
   window: { height: 3, borderRadius: 2, backgroundColor: colors.line, marginTop: 4, overflow: 'hidden' },
   windowFill: { height: 3, borderRadius: 2, backgroundColor: colors.success },
-  cta: { alignSelf: 'flex-start', marginTop: space.md, backgroundColor: colors.accent, paddingVertical: 10, paddingHorizontal: space.base, borderRadius: radius.pill },
+  cta: { alignSelf: 'flex-start', marginTop: space.base },
 });

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Modal, View, Pressable, ScrollView, TextInput, Image, Alert, StyleSheet } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { setMerchOrderStatus, updateMerchOrder, deleteMerchOrder } from '../../lib/merch/merchRepository';
 import { ORDER_STATUSES, ORDER_STATUS_LABEL, orderStatusColor, formatOrderDate } from './orderMeta';
 
@@ -121,7 +121,7 @@ export function OrderDetailSheet({ order, onClose, onChanged }) {
 
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.66)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.66) },
   sheet: { maxHeight: '90%', backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingTop: space.sm },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
   scroll: { paddingHorizontal: space.lg, paddingBottom: space.lg },
@@ -143,5 +143,5 @@ const styles = StyleSheet.create({
   save: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, marginTop: space.md, backgroundColor: colors.accent, borderRadius: radius.md, paddingVertical: 15 },
   savePressed: { backgroundColor: colors.accentPress },
   saveOff: { opacity: 0.5 },
-  delete: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, marginTop: space.md, paddingVertical: 13, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(229,96,94,0.4)' },
+  delete: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: space.sm, marginTop: space.md, paddingVertical: 13, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.danger, 0.4) },
 });

@@ -20,7 +20,7 @@ import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '.
 import { useFollowStats, usePassport } from '../lib/social/hooks';
 import { useMyTrips } from '../lib/coordination/hooks';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
-import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
@@ -358,7 +358,7 @@ const styles = StyleSheet.create({
   pill: { paddingVertical: 8, paddingHorizontal: 15 },
   interestInputRow: { flexDirection: 'row', gap: space.sm, marginBottom: space.sm },
   addBtn: { paddingHorizontal: space.base },
-  tagChip: { backgroundColor: 'rgba(79,163,199,0.14)', borderWidth: 1, borderColor: 'rgba(79,163,199,0.35)', borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 13 },
+  tagChip: { backgroundColor: tint(colors.accent2, 0.14), borderWidth: 1, borderColor: tint(colors.accent2, 0.35), borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: 13 },
 
   saveBar: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, backgroundColor: colors.bgBase, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
 });

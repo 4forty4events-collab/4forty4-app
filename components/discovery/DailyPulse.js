@@ -1,301 +1,76 @@
-import React, { useEffect, useRef, useState } from 'react';
-import {
-  View, Text, Image, Pressable, Animated, Easing, FlatList,
-  useWindowDimensions, StyleSheet,
-} from 'react-native';
-import { Scrim } from '../ui/Scrim';
+import React, { useEffect, useMemo, useState } from 'react';
+import { View, FlatList, Pressable, StyleSheet } from 'react-native';
 import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
-import { useDrops } from '../../lib/discovery/hooks/useDrops';
-import { colors, space, radius, fonts, useReducedMotion, useLayout, columnsFor } from '../../lib/theme';
-import { imageVariant } from '../../lib/images/variants';
-import { LtrBox } from '../ui/Direction';
-import { formatEventDate } from './ExperienceCard';
+import { eventDateParts } from '../../lib/events/status';
+import { intlLocale } from '../../lib/i18n/intl';
+import { AppText, colors, space, useLayout } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
+import { EventLead, EventRow } from '../events/EventRow';
+import { Button } from '../ui/Button';
 import { Spinner } from '../ui/Spinner';
 
-// ── "The Daily Pulse" ────────────────────────────────────────────────────────────
-// A luxury, living heartbeat of upcoming local culture. Two tiers: a full-bleed
-// Spotlight billboard (boosted event) with a kinetic marquee title, over a virtualized
-// magazine-cover stream. Glassmorphism uses the app's `glass` token (swap to expo-blur
-// for true blur — see PERF NOTES at the bottom). All motion honors reduce-motion.
-//
-// Near-black cinematic overlays are used locally for the billboard while the app's
-// accent (warm) / accent2 (sea-blue) / danger act as the "neon". Swap these for true
-// neons if you want to diverge harder from the house palette.
+// What's on: a programme, set by day. Events are read by date first, so this is a list with
+// calendar leaves, not another wall of photo cards.
+const MEASURE = 1080;
 
-const MARKET_OFFSET_H = { DZ: 1, ZW: 2 };
-function marketDate(ms, market) {
-  return new Date(ms + (MARKET_OFFSET_H[market] ?? 0) * 3600 * 1000);
-}
-// LIVE NOW while running; TONIGHT if it's today in the market's day; else the date.
-function eventStatus(startIso, endIso, market) {
-  const now = Date.now();
-  const start = new Date(startIso).getTime();
-  const end = endIso ? new Date(endIso).getTime() : start + 3 * 3600 * 1000;
-  if (now >= start && now <= end) return { key: 'pp.liveNow', tone: 'live' };
-  const dNow = marketDate(now, market);
-  const dStart = marketDate(start, market);
-  const sameDay =
-    dNow.getUTCFullYear() === dStart.getUTCFullYear() &&
-    dNow.getUTCMonth() === dStart.getUTCMonth() &&
-    dNow.getUTCDate() === dStart.getUTCDate();
-  if (sameDay && start >= now) return { key: 'pp.today', tone: 'soon' };
-  return { date: startIso, market, tone: 'date' };
-}
-
-// Performance-first image container. RN Image today; drop-in `expo-image` (Image +
-// contentFit="cover", recyclingKey) once installed — see PERF NOTES.
-function PosterImage({ uri, style }) {
-  if (!uri) return <View style={[style, styles.posterFallback]} />;
-  return <Image source={{ uri: imageVariant(uri, 'w1600') }} style={style} resizeMode="cover" progressiveRenderingEnabled />;
-}
-
-// Subtle scale-down on press — the premium tactile micro-interaction.
-function PressableScale({ onPress, children, style }) {
-  const s = useRef(new Animated.Value(1)).current;
-  return (
-    <Pressable
-      onPress={onPress}
-      onPressIn={() => Animated.spring(s, { toValue: 0.97, useNativeDriver: true, speed: 40, bounciness: 0 }).start()}
-      onPressOut={() => Animated.spring(s, { toValue: 1, useNativeDriver: true, speed: 30, bounciness: 6 }).start()}
-    >
-      <Animated.View style={[style, { transform: [{ scale: s }] }]}>{children}</Animated.View>
-    </Pressable>
-  );
-}
-
-// Glassmorphism tag. Uses the app glass token now; wrap in <BlurView> for true blur.
-function GlassTag({ label, style }) {
-  return (
-    <View style={[styles.glassTag, style]}>
-      <Text style={styles.glassTagText} numberOfLines={1}>{label}</Text>
-    </View>
-  );
-}
-
-function StatusBadge({ status, large }) {
+export function DailyPulse({ market, onPressEvent, onExplore }) {
   const { t, language } = useLocale();
-  const live = status.tone === 'live';
-  const soon = status.tone === 'soon';
-  return (
-    <View style={[styles.status, live && styles.statusLive, soon && styles.statusSoon, large && styles.statusLarge]}>
-      {live && <LiveDot />}
-      <Text style={[styles.statusText, live && styles.statusTextLive, soon && styles.statusTextSoon]}>{status.key ? t(status.key) : formatEventDate(status.date, status.market, language)}</Text>
-    </View>
-  );
-}
+  const { isDesktop, gutter } = useLayout();
+  const { spotlight, stream, loading, error, reload } = useDailyPulse(market);
+  // Statuses are about this minute, so re-read the clock while the screen is open.
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const id = setInterval(() => setNow(Date.now()), 30e3); return () => clearInterval(id); }, []);
 
-// Pulsing dot for LIVE NOW.
-function LiveDot() {
-  const reduced = useReducedMotion();
-  const a = useRef(new Animated.Value(1)).current;
-  useEffect(() => {
-    if (reduced) return undefined;
-    const loop = Animated.loop(
-      Animated.sequence([
-        Animated.timing(a, { toValue: 0.25, duration: 700, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-        Animated.timing(a, { toValue: 1, duration: 700, easing: Easing.inOut(Easing.ease), useNativeDriver: true }),
-      ]),
-    );
-    loop.start();
-    return () => loop.stop();
-  }, [reduced, a]);
-  return <Animated.View style={[styles.liveDot, { opacity: a }]} />;
-}
-
-// Kinetic marquee: if the title overflows, it scrolls continuously (two copies for a
-// seamless loop). Short titles or reduce-motion render statically.
-function MarqueeText({ text, style }) {
-  const reduced = useReducedMotion();
-  const [cw, setCw] = useState(0);
-  const [tw, setTw] = useState(0);
-  const x = useRef(new Animated.Value(0)).current;
-  const overflowing = tw > 0 && cw > 0 && tw > cw;
-  const GAP = 44;
-
-  useEffect(() => {
-    if (reduced || !overflowing) { x.setValue(0); return undefined; }
-    const distance = tw + GAP;
-    x.setValue(0);
-    const anim = Animated.loop(
-      Animated.timing(x, { toValue: -distance, duration: distance * 24, easing: Easing.linear, useNativeDriver: true }),
-    );
-    anim.start();
-    return () => anim.stop();
-  }, [reduced, overflowing, tw, x]);
-
-  return (
-    <View style={styles.marqueeWrap} onLayout={(e) => setCw(e.nativeEvent.layout.width)}><LtrBox>
-      {overflowing ? (
-        <Animated.View style={[styles.marqueeRow, { transform: [{ translateX: x }] }]}>
-          <Text style={[style, { paddingEnd: GAP }]} onLayout={(e) => setTw(e.nativeEvent.layout.width)}>{text}</Text>
-          <Text style={[style, { paddingEnd: GAP }]}>{text}</Text>
-        </Animated.View>
-      ) : (
-        <Text style={style} numberOfLines={1} onLayout={(e) => setTw(e.nativeEvent.layout.width)}>{text}</Text>
-      )}
-    </LtrBox></View>
-  );
-}
-
-// Tier 1 — the full-bleed Spotlight billboard.
-function SpotlightBillboard({ event, onPress, height }) {
-  const { t, language } = useLocale();
-  const status = eventStatus(event.startTime, event.endTime, event.market);
-  const meta = [event.venueName, formatEventDate(event.startTime, event.market, language)].filter(Boolean).join('   ·   ');
-  return (
-    <PressableScale onPress={() => onPress?.(event)} style={[styles.billboard, { height }]}>
-      <PosterImage uri={event.imageUrl} style={StyleSheet.absoluteFill} />
-      <Scrim colors={['transparent', 'rgba(0,0,0,0.35)', 'rgba(0,0,0,0.94)']} locations={[0, 0.5, 1]} />
-      <View style={styles.billboardTop}>
-        <View style={styles.spotlightTag}><Text style={styles.spotlightTagText}>◆  {t('pp.spotlight')}</Text></View>
-        <StatusBadge status={status} large />
-      </View>
-      <View style={styles.billboardBottom}>
-        {event.category ? <GlassTag label={t(`now.c_${event.category}`)} /> : null}
-        <MarqueeText text={event.title} style={styles.billboardTitle} />
-        <Text style={styles.billboardMeta} numberOfLines={1}>{meta}</Text>
-      </View>
-    </PressableScale>
-  );
-}
-
-// Tier 2 — a magazine-cover stream card.
-function PulseCard({ event, onPress, width }) {
-  const { t, language } = useLocale();
-  const status = eventStatus(event.startTime, event.endTime, event.market);
-  const meta = [event.venueName, formatEventDate(event.startTime, event.market, language)].filter(Boolean).join('   ·   ');
-  return (
-    <PressableScale onPress={() => onPress?.(event)} style={[styles.card, width ? { width, marginHorizontal: 0, marginBottom: 0, height: Math.round(width * 0.72) } : null]}>
-      <PosterImage uri={event.imageUrl} style={styles.cardPoster} />
-      <Scrim colors={['transparent', 'rgba(0,0,0,0.45)', 'rgba(0,0,0,0.9)']} locations={[0, 0.45, 1]} />
-      <View style={styles.cardTop}>
-        <StatusBadge status={status} />
-        {event.isFeatured ? <View style={styles.boostTag}><Text style={styles.boostText}>★ {t('pp.featured')}</Text></View> : null}
-      </View>
-      <View style={styles.cardBottom}>
-        {event.category ? <GlassTag label={t(`now.c_${event.category}`)} style={styles.cardCatTag} /> : null}
-        <Text style={styles.cardTitle} numberOfLines={2}>{event.title}</Text>
-        <Text style={styles.cardMeta} numberOfLines={1}>{meta}</Text>
-      </View>
-    </PressableScale>
-  );
-}
-
-export function DailyPulse({ market, cityLabel, onPressEvent }) {
-  const { t } = useLocale();
-  const { contentW: width, isDesktop, gutter } = useLayout();
-  const { spotlight, stream, loading } = useDailyPulse(market);
-  // Desktop: the stream becomes a poster grid and the billboard a banner.
-  const inner = width - gutter * 2;
-  const cols = isDesktop ? columnsFor(inner, 300, space.base, 4) : 1;
-  const cellW = cols > 1 ? Math.floor((inner - space.base * (cols - 1)) / cols) : undefined;
-  const { drops } = useDrops(market);
-  const hasDrop = drops.length > 0;
-
-  const header = (
-    <View>
-      <View style={styles.masthead}>
-        <Text style={styles.kicker}>{t('drop.pulse')}</Text>
-        <Text style={styles.h1}>{t('pp.tonightIn', { city: t(market === 'ZW' ? 'pp.cityZW' : 'pp.cityDZ') })}</Text>
-      </View>
-      {/* The 4Forty4 Drop takes the hero slot when one is running; otherwise the boosted
-          Spotlight billboard leads. Never both, so the eye lands on a single anchor. */}
-      {hasDrop ? (
-        <InlineDrop market={market} />
-      ) : spotlight ? (
-        <SpotlightBillboard event={spotlight} onPress={onPressEvent} height={isDesktop ? Math.min(480, Math.round(width * 0.4)) : Math.round(width * 1.12)} />
-      ) : null}
-      {stream.length > 0 ? <Text style={styles.streamLabel}>{t('drop.upcoming')}</Text> : null}
-    </View>
-  );
+  // Day headings are rows of the list, so it stays virtualised.
+  const rows = useMemo(() => {
+    const out = [];
+    let last = null;
+    for (const e of stream) {
+      const p = eventDateParts(e.startTime, e.market, intlLocale(language));
+      if (p.key !== last) { out.push({ id: `day-${p.key}`, day: p.long }); last = p.key; }
+      out.push(e);
+    }
+    return out;
+  }, [stream, language]);
 
   return (
     <FlatList
       style={styles.screen}
-      data={stream}
-      key={`pulse-${cols}`}
-      numColumns={cols}
-      columnWrapperStyle={cols > 1 ? { gap: space.base, paddingHorizontal: gutter, marginBottom: space.base } : undefined}
+      data={rows}
       keyExtractor={(e) => e.id}
-      renderItem={({ item }) => <PulseCard event={item} onPress={onPressEvent} width={cellW} />}
-      ListHeaderComponent={header}
-      ListEmptyComponent={
-        loading
-          ? <Spinner color={colors.accent} style={styles.loader} />
-          : !spotlight
-            ? <Text style={styles.empty}>{t('pp.noEvents')}</Text>
-            : null
-      }
-      contentContainerStyle={styles.list}
-      keyboardShouldPersistTaps="handled"
-      automaticallyAdjustKeyboardInsets
-      showsVerticalScrollIndicator={false}
-      // Perf: virtualization tuned for heavy poster graphics.
-      initialNumToRender={3}
-      maxToRenderPerBatch={4}
+      renderItem={({ item }) => (item.day
+        ? <AppText variant="heading" accessibilityRole="header" style={styles.day}>{item.day}</AppText>
+        : <EventRow event={item} onPress={onPressEvent} now={now} />)}
+      ListHeaderComponent={(
+        <View>
+          <AppText variant="display" accessibilityRole="header" style={styles.title}>{t('ev.title', { city: t(market === 'ZW' ? 'pp.cityZW' : 'pp.cityDZ') })}</AppText>
+          <InlineDrop market={market} />
+          {spotlight ? <EventLead event={spotlight} onPress={onPressEvent} wide={isDesktop} now={now} /> : null}
+        </View>
+      )}
+      ListEmptyComponent={loading ? <Spinner color={colors.accent} style={styles.loader} /> : !spotlight ? (
+        <View style={styles.empty}>
+          <AppText variant="title">{t(error ? 'ev.errTitle' : 'ev.emptyTitle')}</AppText>
+          <AppText variant="body" color={colors.textLo}>{t(error ? 'ev.errBody' : 'ev.emptyBody')}</AppText>
+          <View style={styles.emptyActions}>
+            <Button full={false} label={t(error ? 'shop.retry' : 'ev.emptyAction')} onPress={error ? reload : onExplore} />
+          </View>
+        </View>
+      ) : null}
+      contentContainerStyle={[styles.list, { paddingHorizontal: gutter }]}
+      initialNumToRender={8}
       windowSize={7}
-      removeClippedSubviews
     />
   );
 }
 
-const CARD_H = 220;
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bgBase },
-  list: { paddingBottom: space.huge },
+  list: { width: '100%', maxWidth: MEASURE, alignSelf: 'center', paddingBottom: space.huge * 2 },
+  title: { marginTop: space.sm, marginBottom: space.lg },
+  day: { marginTop: space.xl, paddingBottom: space.sm, borderBottomWidth: 2, borderBottomColor: colors.textHi },
   loader: { marginTop: space.xxl },
-  empty: { textAlign: 'center', marginTop: space.xxl, color: colors.textLo, fontFamily: fonts.body, fontSize: 15, paddingHorizontal: space.xl },
-
-  masthead: { paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.base },
-  kicker: { color: colors.accent, fontFamily: fonts.bodyBold, fontSize: 12, letterSpacing: 3 },
-  h1: { color: colors.textHi, fontFamily: fonts.display, fontSize: 30, lineHeight: 36, marginTop: 4 },
-
-  // Spotlight billboard
-  billboard: { marginHorizontal: space.base, borderRadius: radius.xl, overflow: 'hidden', backgroundColor: colors.bgElevated2, justifyContent: 'space-between' },
-  billboardTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', padding: space.base },
-  spotlightTag: {
-    backgroundColor: colors.accent, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12,
-    shadowColor: colors.accent, shadowOpacity: 0.6, shadowRadius: 12, shadowOffset: { width: 0, height: 0 }, elevation: 8,
-  },
-  spotlightTagText: { color: colors.onAccent, fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 1.5 },
-  billboardBottom: { padding: space.lg, gap: space.sm },
-  billboardTitle: { color: '#fff', fontFamily: fonts.display, fontSize: 32, lineHeight: 38 },
-  billboardMeta: { color: 'rgba(255,255,255,0.82)', fontFamily: fonts.bodySemi, fontSize: 14 },
-
-  marqueeWrap: { overflow: 'hidden' },
-  marqueeRow: { flexDirection: 'row' },
-
-  // Stream cards
-  streamLabel: { color: colors.textMute, fontFamily: fonts.bodyBold, fontSize: 12, letterSpacing: 2.5, marginTop: space.xl, marginBottom: space.md, marginHorizontal: space.base },
-  card: { height: CARD_H, marginHorizontal: space.base, marginBottom: space.base, borderRadius: radius.lg, overflow: 'hidden', backgroundColor: colors.bgElevated2, justifyContent: 'space-between' },
-  cardPoster: { ...StyleSheet.absoluteFillObject, width: undefined, height: undefined },
-  posterFallback: { backgroundColor: colors.bgElevated2 },
-  cardTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', padding: space.md },
-  cardBottom: { padding: space.base, gap: 6 },
-  cardCatTag: { marginBottom: 2 },
-  cardTitle: { color: '#fff', fontFamily: fonts.display, fontSize: 20, lineHeight: 24 },
-  cardMeta: { color: 'rgba(255,255,255,0.8)', fontFamily: fonts.bodySemi, fontSize: 13 },
-
-  // Glass tag (glassmorphism-lite; upgrade to expo-blur BlurView)
-  glassTag: { alignSelf: 'flex-start', backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12, overflow: 'hidden' },
-  glassTagText: { color: colors.textHi, fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 1.5 },
-
-  // Status badges — the "neon"
-  status: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.pill, paddingVertical: 5, paddingHorizontal: 10 },
-  statusLarge: { paddingVertical: 7, paddingHorizontal: 13 },
-  statusText: { color: colors.textHi, fontFamily: fonts.bodyBold, fontSize: 11, letterSpacing: 1.2 },
-  statusSoon: { backgroundColor: colors.accent, borderColor: colors.accent },
-  statusTextSoon: { color: colors.onAccent },
-  statusLive: {
-    backgroundColor: colors.danger, borderColor: colors.danger,
-    shadowColor: colors.danger, shadowOpacity: 0.7, shadowRadius: 12, shadowOffset: { width: 0, height: 0 }, elevation: 8,
-  },
-  statusTextLive: { color: '#fff' },
-  liveDot: { width: 7, height: 7, borderRadius: 4, backgroundColor: '#fff' },
-
-  // Boosted ribbon
-  boostTag: { backgroundColor: 'rgba(240,181,74,0.18)', borderWidth: 1, borderColor: colors.star, borderRadius: radius.pill, paddingVertical: 5, paddingHorizontal: 10 },
-  boostText: { color: colors.star, fontFamily: fonts.bodyBold, fontSize: 10, letterSpacing: 1.2 },
+  empty: { gap: space.sm, paddingVertical: space.xl, maxWidth: 480 },
+  emptyActions: { flexDirection: 'row', marginTop: space.md },
 });

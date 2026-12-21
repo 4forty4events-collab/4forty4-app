@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Modal, View, Pressable, ScrollView, TextInput, Image, StyleSheet } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, TEXT_END, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, TEXT_END, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
@@ -295,7 +295,7 @@ function ConfirmationView({ order, market, name, phone, address, size, isTip, on
 
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.66)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.66) },
   sheet: { maxHeight: '90%', backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingTop: space.sm },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
   scroll: { paddingHorizontal: space.lg, paddingBottom: space.lg },
@@ -327,7 +327,7 @@ const styles = StyleSheet.create({
 
   notRecorded: { gap: 4, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
   payCard: { backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.base, marginBottom: space.md },
-  payCardPrimary: { borderColor: colors.accent, backgroundColor: 'rgba(232,137,74,0.07)' },
+  payCardPrimary: { borderColor: colors.accent, backgroundColor: tint(colors.accent, 0.07) },
   payHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   recommend: { backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
   recommendText: { fontFamily: fonts.bodyBold, fontSize: 9, letterSpacing: 1, color: colors.onAccent },
@@ -340,8 +340,8 @@ const styles = StyleSheet.create({
 
   alsoLabel: { marginBottom: space.sm },
 
-  deliveryCard: { flexDirection: 'row', gap: space.md, backgroundColor: 'rgba(79,190,143,0.09)', borderWidth: 1, borderColor: 'rgba(79,190,143,0.32)', borderRadius: radius.lg, padding: space.base, marginTop: space.md },
-  deliveryIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(79,190,143,0.16)' },
+  deliveryCard: { flexDirection: 'row', gap: space.md, backgroundColor: tint(colors.success, 0.09), borderWidth: 1, borderColor: tint(colors.success, 0.32), borderRadius: radius.lg, padding: space.base, marginTop: space.md },
+  deliveryIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.success, 0.16) },
   deliveryEmoji: { fontSize: 20, lineHeight: 26 },
   deliveryText: { marginTop: 4, lineHeight: 19 },
 

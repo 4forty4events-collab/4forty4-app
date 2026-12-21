@@ -5,7 +5,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useSession } from '../providers/SessionProvider';
 import { useThread, useSendMessage, useMarkThreadRead } from '../lib/social/hooks';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
@@ -120,7 +120,7 @@ export default function DmThreadScreen({ navigation, route }) {
     <View style={[styles.row, item.mine ? styles.rowMine : styles.rowTheirs]}>
       <View style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
         {(item.storyId || item.postId) ? (
-          <AppText variant="caption" color={item.mine ? 'rgba(11,18,32,0.6)' : colors.textMute} style={styles.storyTag}>
+          <AppText variant="caption" color={item.mine ? tint(colors.shade, 0.6) : colors.textMute} style={styles.storyTag}>
             {item.postId ? t('dm.aboutExp') : t('dm.replyStory')}
           </AppText>
         ) : null}

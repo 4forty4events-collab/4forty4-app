@@ -5,7 +5,7 @@
 // the place's category colour and name. Nothing pretends to be a photo.
 import React, { useEffect, useMemo, useState } from 'react';
 import { View, Image, StyleSheet } from 'react-native';
-import { AppText, colors } from '../../lib/theme';
+import { AppText, colors, tint } from '../../lib/theme';
 import { imageSources } from '../../lib/images/variants';
 import { Spinner } from './Spinner';
 
@@ -56,6 +56,6 @@ export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cov
 const styles = StyleSheet.create({
   fallback: { alignItems: 'center', justifyContent: 'center' },
   frame: { overflow: 'hidden', backgroundColor: colors.bgElevated },
-  dim: { backgroundColor: 'rgba(11,18,32,0.55)' },
+  dim: { backgroundColor: tint(colors.shade, 0.55) },
   center: { alignItems: 'center', justifyContent: 'center' },
 });

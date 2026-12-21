@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 
 function handleOf(name, t) {
   return `@${(name || t('feed.someone')).replace(/\s+/g, '')}`;
@@ -64,5 +64,5 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', gap: 4, height: 150 },
   tileWrap: { flex: 1, borderRadius: radius.md, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
   tile: { width: '100%', height: '100%' },
-  moreOverlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(11,18,32,0.55)', alignItems: 'center', justifyContent: 'center' },
+  moreOverlay: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.55), alignItems: 'center', justifyContent: 'center' },
 });

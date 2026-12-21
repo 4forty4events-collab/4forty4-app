@@ -1,6 +1,6 @@
 import React, { memo } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { AppText, colors, radius } from '../../lib/theme';
+import { AppText, colors, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
 // Stop badges. Every one reflects a real field (see stopBadges in lib/planit/scenario):
@@ -9,11 +9,11 @@ import { useLocale } from '../../providers/LocaleProvider';
 // backups, a role badge opens the role picker. Nothing here is decorative.
 
 const TONE = {
-  success: { bg: 'rgba(79,190,143,0.14)', fg: colors.success },
-  accent: { bg: 'rgba(232,137,74,0.16)', fg: colors.accent },
-  accent2: { bg: 'rgba(79,163,199,0.16)', fg: colors.accent2 },
-  info: { bg: 'rgba(79,163,199,0.10)', fg: colors.accent2 },
-  mute: { bg: 'rgba(154,166,184,0.10)', fg: colors.textLo },
+  success: { bg: tint(colors.success, 0.14), fg: colors.success },
+  accent: { bg: tint(colors.accent, 0.16), fg: colors.accent },
+  accent2: { bg: tint(colors.accent2, 0.16), fg: colors.accent2 },
+  info: { bg: tint(colors.accent2, 0.1), fg: colors.accent2 },
+  mute: { bg: tint(colors.textLo, 0.1), fg: colors.textLo },
 };
 
 export const StopBadges = memo(function StopBadges({ badges, onAction }) {

@@ -6,7 +6,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
@@ -397,8 +397,8 @@ const styles = StyleSheet.create({
   areaToggle: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.md, paddingVertical: 12, paddingHorizontal: space.base },
   primaryBtn: { marginTop: space.xl },
   statusBanner: { marginTop: space.md, marginBottom: space.xs, padding: space.md, borderRadius: radius.md },
-  statusOk: { backgroundColor: 'rgba(79,163,199,0.14)' },
-  statusError: { backgroundColor: 'rgba(229,96,94,0.12)' },
+  statusOk: { backgroundColor: tint(colors.accent2, 0.14) },
+  statusError: { backgroundColor: tint(colors.danger, 0.12) },
   runBox: { marginTop: space.base, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   runStatus: { marginBottom: space.base, letterSpacing: 0.5 },
   barLabel: { marginBottom: 6 },

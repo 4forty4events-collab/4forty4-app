@@ -3,7 +3,7 @@ import { Modal, View, Pressable, TextInput, StyleSheet } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { Icon } from '../ui/Icon';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { uploadBlobToR2 } from '../../lib/r2';
 import { compressForUpload } from '../../lib/image';
 import { Spinner } from '../ui/Spinner';
@@ -153,7 +153,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
 
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.68)' },
+  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.68) },
   sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingHorizontal: space.lg, paddingTop: space.sm, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
 
@@ -171,7 +171,7 @@ const styles = StyleSheet.create({
   confirmPressed: { backgroundColor: colors.accentPress },
   confirmOff: { opacity: 0.6 },
 
-  errorBox: { marginTop: space.md, backgroundColor: 'rgba(229,96,94,0.1)', borderWidth: 1, borderColor: 'rgba(229,96,94,0.35)', borderRadius: radius.md, padding: space.md },
+  errorBox: { marginTop: space.md, backgroundColor: tint(colors.danger, 0.1), borderWidth: 1, borderColor: tint(colors.danger, 0.35), borderRadius: radius.md, padding: space.md },
   errorText: { lineHeight: 19 },
 
   busyRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, justifyContent: 'center', marginTop: space.md },

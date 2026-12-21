@@ -7,7 +7,7 @@ import { Avatar, timeAgo } from './PostCard';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
-import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 
 // Comments for a moment — a bottom sheet with the thread + a composer. Reads/writes the
 // post_comments table (comment_count is trigger-maintained). Own comments are deletable.
@@ -92,7 +92,7 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
 
 const styles = StyleSheet.create({
   fill: { flex: 1 },
-  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)' },
+  backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
   sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingTop: space.md, paddingBottom: space.base, maxHeight: '82%' },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
   title: { paddingHorizontal: space.base, marginBottom: space.sm },

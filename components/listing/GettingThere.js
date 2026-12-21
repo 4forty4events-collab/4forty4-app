@@ -12,7 +12,7 @@
 // works offline, nothing is sent anywhere.
 import React, { useState } from 'react';
 import { View, Pressable, StyleSheet, Linking, Modal, ScrollView, Platform } from 'react-native';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocation } from '../../providers/LocationProvider';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
@@ -33,7 +33,7 @@ const CAN_COPY = Platform.OS === 'web' && typeof navigator !== 'undefined' && !!
 async function copyText(text) {
   try { await navigator.clipboard.writeText(text); return true; } catch { return false; }
 }
-const INK = '#0B1220';
+const INK = '#17221A';
 
 export function directionsUrl({ lat, lng, query }, mode) {
   const dest = lat != null && lng != null ? `${lat},${lng}` : encodeURIComponent(query ?? '');
@@ -131,10 +131,10 @@ const styles = StyleSheet.create({
   cardBg: { backgroundColor: '#FFFFFF' },
   card: { flexGrow: 1, justifyContent: 'center', padding: 28, gap: 14, maxWidth: 760, width: '100%', alignSelf: 'center' },
   cardAsk: { color: INK, fontSize: 30, lineHeight: 46, textAlign: 'right', writingDirection: 'rtl', fontFamily: 'IBMPlexSansArabic_600SemiBold' },
-  cardAskFr: { color: INK, fontSize: 22, lineHeight: 30, fontFamily: 'Inter_500Medium' },
-  cardRule: { height: 2, backgroundColor: '#D5DAE3', marginVertical: 6 },
-  cardPlace: { color: INK, fontSize: 40, lineHeight: 48, fontFamily: 'Fraunces_700Bold' },
-  cardAddress: { color: INK, fontSize: 24, lineHeight: 32, fontFamily: 'Inter_400Regular' },
+  cardAskFr: { color: INK, fontSize: 22, lineHeight: 30, fontFamily: fonts.bodyMed },
+  cardRule: { height: 2, backgroundColor: '#DEDDCE', marginVertical: 6 },
+  cardPlace: { color: INK, fontSize: 40, lineHeight: 48, fontFamily: fonts.display },
+  cardAddress: { color: INK, fontSize: 24, lineHeight: 32, fontFamily: fonts.body },
   cardClose: { alignSelf: 'flex-start', marginTop: 18, minHeight: 48, paddingHorizontal: 22, borderRadius: 999, borderWidth: 2, borderColor: INK, justifyContent: 'center' },
-  cardCloseText: { color: INK, fontSize: 18, fontFamily: 'Inter_600SemiBold' },
+  cardCloseText: { color: INK, fontSize: 18, fontFamily: fonts.bodySemi },
 });

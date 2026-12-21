@@ -7,7 +7,7 @@ import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useFocusEffect } from '@react-navigation/native';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
@@ -223,5 +223,5 @@ const styles = StyleSheet.create({
   draftCaption: { lineHeight: 18 },
   draftActions: { flexDirection: 'row', gap: space.sm, marginTop: space.sm, alignItems: 'center' },
   approveBtn: { backgroundColor: colors.accent, paddingVertical: 8, paddingHorizontal: space.base, borderRadius: radius.sm },
-  deleteBtn: { paddingVertical: 8, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: 'rgba(229,96,94,0.4)' },
+  deleteBtn: { paddingVertical: 8, paddingHorizontal: 14, borderRadius: radius.sm, borderWidth: 1, borderColor: tint(colors.danger, 0.4) },
 });

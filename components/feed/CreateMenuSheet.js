@@ -13,7 +13,7 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 // place-scoped ones (Review/Question) still route through Search to pick a place first;
 // Place opens the suggest-a-missing-place form; Event → OrganizerHub. The parent owns routing via onSelect.
 const OPTIONS = [
-  { key: 'live', icon: 'pin', accent: '#22C55E' },
+  { key: 'live', icon: 'pin', accent: colors.live },
   { key: 'on_the_way', icon: 'send' },
   { key: 'memory', icon: 'image' },
   { key: 'review', icon: 'star' },

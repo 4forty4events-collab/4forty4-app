@@ -2,7 +2,7 @@ import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { categoryLabel, CATEGORY_COLORS } from '../../lib/categories';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
 // The Passport — what a Purday profile is instead of a follower count. ("Explorer"
@@ -17,8 +17,8 @@ import { useLocale } from '../../providers/LocaleProvider';
 // The one number that carries weight is verified experiences: those were confirmed by
 // the server at the moment of posting and cannot be self-declared.
 
-const PASSPORT_GRADIENT = ['#16233C', '#1B2740', '#101A2C'];
-const LIVE_GREEN = '#22C55E';   // the same green the verified badge uses — earned status
+const PASSPORT_GRADIENT = [colors.forest, colors.forest];
+const LIVE_GREEN = colors.live;   // the same green the verified badge uses — earned status
 
 // Screen readers get "12 verified experiences", not a bare number floating next to a
 // truncated label.
@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
   // something collected rather than a list of tags.
   stamps: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 2 },
   stamp: {
-    borderWidth: 1.5, borderStyle: 'dashed', borderColor: 'rgba(232,137,74,0.55)',
+    borderWidth: 1.5, borderStyle: 'dashed', borderColor: tint(colors.accent, 0.55),
     borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10,
     transform: [{ rotate: '-2deg' }], maxWidth: 150,
   },

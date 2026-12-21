@@ -1,5 +1,5 @@
 import React, { useCallback, useMemo, useState } from 'react';
-import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, ScrollView, Pressable, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { useMarket } from '../providers/MarketProvider';
@@ -141,7 +141,6 @@ export default function BrowseShelvesScreen({ navigation }) {
   const newestQuery = useMemo(() => discoveryService.newest({ market }), [market]);
   const weekendQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
   const featuredQuery = useMemo(() => discoveryService.featured({ market }), [market]);
-  const topRatedQuery = useMemo(() => discoveryService.topRated({ market }), [market]);
   const gemsQuery = useMemo(() => discoveryService.hiddenGems({ market }), [market]);
   const todayQuery = useMemo(() => discoveryService.today({ market }), [market]);
   const season = useMemo(() => getSeason(market), [market]);
@@ -168,20 +167,14 @@ export default function BrowseShelvesScreen({ navigation }) {
   // hide it so the list's "Couldn't load places" + Retry sits right under the controls.
   const { isError: feedDown, items: feedItems } = useDiscovery(activeQuery);
   const catalogUnreachable = feedDown && !(feedItems?.length);
-  const { isDesktop, gutter, contentW } = useLayout();
-  // Desktop masthead: the spotlight takes ~56% of the width, the controls the rest.
-  const heroW = Math.round(Math.min(contentW, 1500) * 0.56);
+  const { isDesktop, gutter } = useLayout();
 
-  // User-facing shortcuts. Admin gets Add Place; everyone else gets Saved in that slot.
-  // The AI planner has its own prominent pill in the greeting row, so it's not repeated
-  // here; the Map card is the single map entry point now that the Map tab is gone.
-  const quickActions = [
-    isAdmin
-      ? { icon: 'plus', label: 'Add Place', onPress: () => navigation.navigate('ParseListingTest') }
-      : { icon: 'bookmark', label: t('discover.quickSaved'), onPress: () => navigation.navigate('SavedTab') },
-    { icon: 'directions', label: t('discover.quickOutings'), onPress: () => navigation.navigate('TripsTab') },
-    { icon: 'calendar', label: t('discover.quickEvents'), onPress: () => navigation.navigate('DailyPulse') },
-    { icon: 'pin', label: t('discover.quickMap'), onPress: () => navigation.navigate('Nearby', { initialView: 'map' }) },
+  // Four ways in, each said as the thing you came to do.
+  const actions = [
+    { key: 'goNow', icon: 'clock', go: () => navigation.navigate('Now') },
+    { key: 'whatsOn', icon: 'calendar', go: () => navigation.navigate('DailyPulse') },
+    { key: 'plan', icon: 'directions', go: () => navigation.navigate('Architect') },
+    { key: 'map', icon: 'pin', go: () => navigation.navigate('Nearby', { initialView: 'map' }) },
   ];
 
   // Header pieces, composed differently per form factor: phones stack them in one
@@ -195,9 +188,8 @@ export default function BrowseShelvesScreen({ navigation }) {
         {/* Brand mark sits with the country control so the bar stays a two-child
             space-between; the mark is the fixed anchor, the country label shrinks. */}
         <View style={styles.topBarLeft}>
-          <BrandLogo variant="symbol" size="md" />
+          {isDesktop ? null : <BrandLogo variant="symbol" size="md" />}
           <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={() => setCountryOpen(true)} activeOpacity={0.7} accessibilityLabel={t('discover.exploringA11y', { country: place.country })}>
-            <AppText variant="label" style={styles.flag}>{place.flag}</AppText>
             <AppText variant="label" color={colors.textHi}>{place.country}</AppText>
             <AppText variant="caption" color={colors.textLo}>· {place.city}</AppText>
             <Icon name="chevronDown" size={14} color={colors.textLo} />
@@ -207,7 +199,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel={t('discover.notifications')}>
             <Icon name="bell" size={20} color={colors.textHi} />
             {unread > 0 && (
-              <View style={styles.badge}><AppText variant="caption" color="#fff">{unread > 99 ? '99+' : unread}</AppText></View>
+              <View style={styles.badge}><AppText variant="caption" color={colors.onLive}>{unread > 99 ? '99+' : unread}</AppText></View>
             )}
           </TouchableOpacity>
         )}
@@ -216,35 +208,16 @@ export default function BrowseShelvesScreen({ navigation }) {
     </>
   );
   const greetEl = (
-    <>
-      {/* Greeting + the AI shortcut. */}
-      <View style={styles.greetRow}>
-        <View style={styles.greetText}>
-          <AppText variant="display" style={styles.greeting}>{t(part.greeting)}{firstName ? `, ${firstName}` : ''}{'\u00A0'}👋</AppText>
-          <AppText variant="body" color={colors.textLo}>{t(part.subtitle)}</AppText>
-        </View>
-        <TouchableOpacity accessibilityRole="button" style={styles.aiPill} onPress={() => navigation.navigate('Architect')} activeOpacity={0.85} accessibilityLabel={t('discover.planA11y')}>
-          <Icon name="spark" size={15} color={colors.accent} fill />
-          <AppText variant="label" color={colors.accent}>{t('discover.plan')}</AppText>
-        </TouchableOpacity>
-      </View>
-
-    </>
+    <View style={styles.greet}>
+      <AppText variant="body" color={colors.textLo}>{t(part.greeting)}{firstName ? `, ${firstName}` : ''}</AppText>
+      <AppText variant="display" accessibilityRole="header" style={isDesktop && styles.headlineDesk}>{`${t(`home.${part.key}`)}, ${place.city}`}</AppText>
+    </View>
   );
   const searchEl = (
-    <>
-      {/* Search. */}
-      <View style={styles.searchRow}>
-        <TouchableOpacity style={styles.searchBox} onPress={() => navigation.navigate('Search')} activeOpacity={0.7}>
-          <Icon name="search" size={17} color={colors.textMute} />
-          <AppText variant="body" color={colors.textMute}>{t('discover.searchPh')}</AppText>
-        </TouchableOpacity>
-        <TouchableOpacity accessibilityRole="button" style={styles.iconBtn} onPress={() => navigation.navigate('Search')} activeOpacity={0.7} accessibilityLabel={t('discover.filters')}>
-          <Icon name="settings" size={19} color={colors.textHi} />
-        </TouchableOpacity>
-      </View>
-
-    </>
+    <TouchableOpacity accessibilityRole="button" style={styles.searchBox} onPress={() => navigation.navigate('Search')} activeOpacity={0.7}>
+      <Icon name="search" size={19} color={colors.textHi} />
+      <AppText variant="body" color={colors.textLo} style={{ flex: 1 }} numberOfLines={1}>{t('home.search')}</AppText>
+    </TouchableOpacity>
   );
   const chipsEl = (
     <>
@@ -259,18 +232,17 @@ export default function BrowseShelvesScreen({ navigation }) {
     </>
   );
   const quickEl = (
-    <>
-      {/* Quick actions. */}
-      <View style={styles.quickRow}>
-        {quickActions.map((qa) => (
-          <TouchableOpacity key={qa.label} style={styles.quickCard} onPress={qa.onPress} activeOpacity={0.85}>
-            <Icon name={qa.icon} size={23} color={colors.accent} />
-            <AppText variant="label" color={colors.textHi} style={styles.quickLabel}>{qa.label}</AppText>
-          </TouchableOpacity>
-        ))}
-      </View>
-
-    </>
+    <View style={[styles.actions, isDesktop && styles.actionsDesk]}>
+      {actions.map((a) => (
+        <Pressable key={a.key} onPress={a.go} accessibilityRole="button" style={({ pressed, hovered }) => [styles.action, isDesktop && styles.actionDesk, (pressed || hovered) && styles.actionOn]}>
+          <Icon name={a.icon} size={22} color={colors.accent} />
+          <View style={styles.actionWords}>
+            <AppText variant="heading">{t(`home.${a.key}`)}</AppText>
+            <AppText variant="label" color={colors.textLo}>{t(`home.${a.key}B`)}</AppText>
+          </View>
+        </Pressable>
+      ))}
+    </View>
   );
   const adminEl = (
     <>
@@ -297,19 +269,9 @@ export default function BrowseShelvesScreen({ navigation }) {
 
     </>
   );
-  const featuredEl = isAll && !catalogUnreachable ? (
-    <>
-          {/* Featured Today — today's live events (falls back to featured venues). */}
-          <View style={styles.sectionHead}>
-            <AppText variant="title" style={styles.sectionTitle}>{t('discover.featuredToday')}</AppText>
-            <TouchableOpacity onPress={() => navigation.navigate('DailyPulse')} hitSlop={8}>
-              <AppText variant="label" color={colors.accent2}>{t('discover.seeAll')}</AppText>
-            </TouchableOpacity>
-          </View>
-          <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} containerWidth={isDesktop ? heroW : undefined} maxHeight={isDesktop ? 400 : undefined} />
-
-    </>
-  ) : null;
+  const featuredEl = isAll && !catalogUnreachable
+    ? <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} wide={isDesktop} />
+    : null;
 
   // First visit (guest, nothing chosen yet): a welcome with three real entry points
   // instead of the old country gate. Any choice, or "Got it", remembers the visit.
@@ -328,16 +290,18 @@ export default function BrowseShelvesScreen({ navigation }) {
   const listHeader = (
     <View style={styles.hero}>
       {isDesktop ? (
-        <View style={[styles.masthead, { paddingHorizontal: gutter - space.base }]}>
-          <View style={styles.mastLeft}>
-            {topBarEl}{welcomeEl ?? greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
-            {isAll ? <RadarTeaserCard onPress={() => navigation.navigate('Radar')} style={{ marginTop: space.sm }} /> : null}
+        <View style={{ paddingHorizontal: gutter - space.base }}>
+          {topBarEl}
+          <View style={styles.masthead}>
+            <View style={{ flex: 1 }}>{welcomeEl ?? greetEl}</View>
+            {welcomeEl ? null : <View style={styles.mastSearch}>{searchEl}</View>}
           </View>
-          {featuredEl ? <View style={{ width: heroW }}>{featuredEl}</View> : null}
+          {welcomeEl ? searchEl : quickEl}{adminEl}{chipsEl}
+          <View style={{ paddingHorizontal: space.base }}>{featuredEl}</View>
         </View>
       ) : (
         <>
-          {topBarEl}{welcomeEl ?? greetEl}{searchEl}{chipsEl}{quickEl}{adminEl}
+          {topBarEl}{welcomeEl ?? greetEl}{searchEl}{welcomeEl ? null : quickEl}{adminEl}{chipsEl}
           {featuredEl}
         </>
       )}
@@ -346,31 +310,11 @@ export default function BrowseShelvesScreen({ navigation }) {
           Left out when the catalog can't be reached: every shelf would be an empty frame. */}
       {isAll && !catalogUnreachable && (
         <>
-          {/* People you may want to explore WITH — each card states why, when we know.
-              Falls back to recently-active members when the graph has nothing to go on. */}
-          <TravelersRow
-            travelers={explorers}
-            viewerId={userId}
-            title={explorersAreReasoned ? t('discover.exploreWith') : t('discover.travelersNearby')}
-            subtitle={explorersAreReasoned ? t('discover.shareSomething') : t('discover.activeIn', { country: place.country })}
-            onOpenProfile={(id) => navigation.navigate('PublicProfile', { userId: id })}
-            onRequireAuth={() => navigation.navigate('SignIn')}
-          />
-
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
         <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} />
-        <Shelf
-          title={t('discover.dailyPulse')}
-          subtitle={t('discover.happeningTonight')}
-          query={weekendQuery}
-          onPressItem={onPressItem}
-          onSeeAll={() => navigation.navigate('DailyPulse')}
-        />
-
-        <LazyShelf estHeight={260}><InlineDrop market={market} /></LazyShelf>
-        <LazyShelf><Shelf title={t('discover.premium')} subtitle={t('discover.premiumSub')} query={topRatedQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf estHeight={220}><MerchPromoCard market={market} onPress={() => navigation.navigate('Merch')} /></LazyShelf>
+        <Shelf title={t('home.comingUp')} query={weekendQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('DailyPulse')} />
+        <LazyShelf estHeight={260}><View style={{ paddingHorizontal: gutter }}><InlineDrop market={market} /></View></LazyShelf>
 
         {/* For you: guests and members, from what they really save, plan and open (lib/taste). */}
         <LazyShelf><TasteShelf market={market} coords={coords} onPressItem={onPressItem} /></LazyShelf>
@@ -380,10 +324,10 @@ export default function BrowseShelvesScreen({ navigation }) {
           </LazyShelf>
         )}
 
-        {/* Trending — tall Netflix-style posters. */}
-        <LazyShelf estHeight={320}><Shelf title={t('discover.trendingWeekend')} subtitle={t('discover.popularNow')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
+        {/* Rating weighed by how many people gave it, so that is what the title says. */}
+        <LazyShelf estHeight={320}><Shelf title={t('home.loved')} subtitle={t('home.lovedB')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
-        {!isDesktop ? <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf> : null}
+        <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
 
         <LazyShelf><Shelf title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
@@ -391,18 +335,26 @@ export default function BrowseShelvesScreen({ navigation }) {
         {/* Recently Added — compact cards with a NEW badge. */}
         <LazyShelf estHeight={240}><Shelf title={t('discover.recentlyAdded')} subtitle={t('discover.justAdded')} query={newestQuery} variant="new" onPressItem={onPressItem} /></LazyShelf>
 
-        {/* Explore by Vibe — mood collections replacing the old category rail. */}
-        <LazyShelf estHeight={150}>
-          <View style={styles.vibeWrap}>
-            <View style={styles.sectionHead}>
-              <AppText variant="title" style={styles.sectionTitle}>{t('discover.byVibe')}</AppText>
-            </View>
-            <VibeCollections onPick={(category) => navigation.navigate('Feed', { category })} />
+        <LazyShelf estHeight={320}>
+          <View style={styles.block}>
+            <AppText variant="title" accessibilityRole="header" style={[styles.blockTitle, { paddingHorizontal: gutter }]}>{t('home.byKind')}</AppText>
+            <VibeCollections market={market} onPick={(category) => navigation.navigate('Search', { category })} />
           </View>
         </LazyShelf>
 
+          {/* People you may want to explore WITH — each card states why, when we know.
+              Falls back to recently-active members when the graph has nothing to go on. */}
+          <TravelersRow
+            travelers={explorers}
+            viewerId={userId}
+            title={explorersAreReasoned ? t('discover.exploreWith') : t('home.people')}
+            subtitle={explorersAreReasoned ? t('discover.shareSomething') : t('home.peopleB', { country: place.country })}
+            onOpenProfile={(id) => navigation.navigate('PublicProfile', { userId: id })}
+            onRequireAuth={() => navigation.navigate('SignIn')}
+          />
         <LazyShelf estHeight={220}><BlueprintShelf navigation={navigation} /></LazyShelf>
-        <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('discover.allExperiences')}</AppText>
+        <LazyShelf estHeight={140}><MerchPromoCard market={market} onPress={() => navigation.navigate('Merch')} /></LazyShelf>
+        <AppText variant="title" accessibilityRole="header" style={[styles.blockTitle, { paddingHorizontal: gutter }]}>{t('home.allPlaces', { city: place.city })}</AppText>
       </View>
         </>
       )}
@@ -451,45 +403,40 @@ export default function BrowseShelvesScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
   hero: { paddingTop: space.sm },
-  masthead: { flexDirection: 'row', alignItems: 'flex-start', gap: space.lg, paddingTop: space.lg, marginBottom: space.xl },
-  mastLeft: { flex: 1, minWidth: 0, paddingTop: space.sm },
+  masthead: { flexDirection: 'row', alignItems: 'flex-end', gap: space.xxl, marginBottom: space.lg },
+  mastSearch: { width: 420 },
+  headlineDesk: { fontSize: 44, lineHeight: 54, letterSpacing: -1.2 },
 
-  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, marginBottom: space.md },
+  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, marginBottom: space.md, minHeight: 44 },
   topBarLeft: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexShrink: 1 },
-  locBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, paddingVertical: 6, paddingEnd: 4, flexShrink: 1 },
-  flag: { fontSize: 16 },
-  countryRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 12 },
+  locBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, minHeight: 44, paddingEnd: 4, flexShrink: 1 },
+  countryRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 52, borderBottomWidth: 1, borderBottomColor: colors.line },
   countryFlag: { fontSize: 24 },
   countryLabel: { flex: 1 },
-  bellBtn: { width: 42, height: 42, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
-  badge: { position: 'absolute', top: 4, end: 4, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: colors.danger, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
+  bellBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  badge: { position: 'absolute', top: 2, end: 0, minWidth: 18, height: 18, borderRadius: 9, backgroundColor: colors.live, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
 
-  greetRow: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: space.md, paddingHorizontal: space.base, marginBottom: space.base },
-  greetText: { flex: 1 },
-  greeting: { fontSize: 30, lineHeight: 36, marginBottom: 2 },
-  aiPill: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.accent, borderRadius: radius.pill, paddingVertical: 8, paddingHorizontal: 14 },
+  greet: { paddingHorizontal: space.base, marginBottom: space.base, gap: 2 },
+  searchBox: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginHorizontal: space.base, marginBottom: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, paddingHorizontal: space.base, minHeight: 52 },
 
-  searchRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, marginBottom: space.md },
-  searchBox: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14, paddingVertical: 12 },
-  iconBtn: { width: 48, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
+  // Two columns of plain rows on a phone, one ruled line of four on a desktop.
+  actions: { flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: space.base, columnGap: space.base, marginBottom: space.lg },
+  actionsDesk: { flexWrap: 'nowrap', columnGap: space.xl, marginBottom: space.xl },
+  action: { flexGrow: 1, flexBasis: '45%', flexDirection: 'row', gap: space.md, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: colors.line },
+  actionDesk: { flexBasis: 0, borderTopWidth: 2, paddingVertical: space.base },
+  actionOn: { borderTopColor: colors.accent },
+  actionWords: { flex: 1, minWidth: 0 },
 
-  chipScroll: { flexGrow: 0, marginBottom: space.md },
+  chipScroll: { flexGrow: 0, marginBottom: space.xl },
   chipScrollContent: { paddingHorizontal: space.base, gap: space.sm, alignItems: 'center' },
 
-  quickRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, marginBottom: space.lg },
-  quickCard: { flex: 1, height: 84, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center', gap: 8 },
-  quickLabel: { textAlign: 'center' },
-
   adminWrap: { marginBottom: space.md },
-  adminToggle: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', marginHorizontal: space.base, marginBottom: space.sm, paddingVertical: 6, paddingHorizontal: space.md, borderRadius: radius.pill, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
-  adminBar: { flexGrow: 0, height: 36 },
+  adminToggle: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', marginHorizontal: space.base, marginBottom: space.sm, minHeight: 36 },
+  adminBar: { flexGrow: 0, height: 40 },
   adminBarContent: { paddingHorizontal: space.base, gap: space.sm, alignItems: 'center' },
-  adminChip: { paddingVertical: 6, paddingHorizontal: space.md, borderRadius: radius.sm, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  adminChip: { paddingVertical: 8, paddingHorizontal: space.md, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
 
-  sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, marginBottom: space.sm },
-  sectionTitle: { fontSize: 20 },
-  vibeWrap: { marginBottom: space.lg },
-
-  shelves: { marginTop: space.lg },
-  sectionLabel: { paddingHorizontal: space.base, marginTop: space.xs, marginBottom: space.xs },
+  shelves: { marginTop: space.xxl },
+  block: { marginBottom: space.xxl },
+  blockTitle: { marginBottom: space.sm },
 });

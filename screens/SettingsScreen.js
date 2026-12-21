@@ -12,7 +12,7 @@ import { useSettings, useUpdateSettings } from '../lib/profile/hooks';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { SUPPORTED_LANGUAGES } from '../lib/i18n/strings';
 import { MARKETS } from '../lib/markets';
-import { AppText, colors, space, radius } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { unregisterPushToken } from '../lib/notifications/push';
 import { webBase } from '../lib/share';
@@ -301,12 +301,12 @@ const styles = StyleSheet.create({
   marketRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 11 },
   flag: { fontSize: 20 },
   marketLabel: { flex: 1 },
-  soon: { backgroundColor: 'rgba(240,181,74,0.14)', paddingVertical: 3, paddingHorizontal: 8, borderRadius: 6, overflow: 'hidden' },
+  soon: { backgroundColor: tint(colors.star, 0.14), paddingVertical: 3, paddingHorizontal: 8, borderRadius: 6, overflow: 'hidden' },
   check: { fontSize: 17 },
 
   accountRow: { paddingVertical: 15, paddingHorizontal: 14 },
-  dangerBtn: { marginTop: space.xl, paddingVertical: 14, borderRadius: radius.md, borderWidth: 1, borderColor: 'rgba(229,96,94,0.4)', alignItems: 'center' },
-  confirmBox: { marginTop: space.xl, backgroundColor: 'rgba(229,96,94,0.1)', borderWidth: 1, borderColor: 'rgba(229,96,94,0.35)', borderRadius: radius.lg, padding: space.base },
+  dangerBtn: { marginTop: space.xl, paddingVertical: 14, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.danger, 0.4), alignItems: 'center' },
+  confirmBox: { marginTop: space.xl, backgroundColor: tint(colors.danger, 0.1), borderWidth: 1, borderColor: tint(colors.danger, 0.35), borderRadius: radius.lg, padding: space.base },
   confirmTitle: { marginBottom: 6 },
   confirmBody: { lineHeight: 19, marginBottom: space.md },
   confirmError: { marginBottom: space.sm },

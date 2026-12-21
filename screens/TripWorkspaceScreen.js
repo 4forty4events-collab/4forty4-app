@@ -32,7 +32,7 @@ import { AiSuggestionCard } from '../components/coordination/AiSuggestionCard';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
-import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
@@ -876,8 +876,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       <View style={styles.hero}>
         {heroCover
           ? <Image source={{ uri: imageVariant(heroCover, 'w1600') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
-          : <LinearGradient colors={['#3A2350', '#7A2A57', '#B8532E']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
-        <LinearGradient colors={['rgba(8,12,20,0.4)', 'rgba(8,12,20,0.1)', 'rgba(8,12,20,0.96)']} style={StyleSheet.absoluteFill} pointerEvents="none" />
+          : <LinearGradient colors={[colors.forest, colors.forest]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
+        <LinearGradient colors={[tint(colors.shade, 0.4), tint(colors.shade, 0.1), tint(colors.shade, 0.96)]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
           <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color="#fff" /></Pressable>
           {myParticipant ? (
@@ -1158,14 +1158,14 @@ const styles = StyleSheet.create({
 
   hero: { height: 196, justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
   heroTop: { position: 'absolute', top: space.md, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  heroBtn: { width: 38, height: 38, borderRadius: 19, backgroundColor: 'rgba(11,18,32,0.5)', alignItems: 'center', justifyContent: 'center' },
+  heroBtn: { width: 38, height: 38, borderRadius: 19, backgroundColor: tint(colors.shade, 0.5), alignItems: 'center', justifyContent: 'center' },
   togetherBox: { margin: space.base, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, gap: 4 },
   togetherBtn: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },
-  heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(11,18,32,0.5)', borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
+  heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: tint(colors.shade, 0.5), borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 },
   heroBody: { padding: space.base, gap: 3 },
   heroTitle: { fontSize: 30, lineHeight: 34 },
   blueprintCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginHorizontal: space.base, marginTop: space.base, padding: space.base, borderRadius: radius.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
-  blueprintIconWrap: { width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(232,137,74,0.15)', alignItems: 'center', justifyContent: 'center' },
+  blueprintIconWrap: { width: 34, height: 34, borderRadius: 17, backgroundColor: tint(colors.accent, 0.15), alignItems: 'center', justifyContent: 'center' },
 
   tabsWrap: { padding: space.md },
   empty: { textAlign: 'center', marginTop: space.xxl },
@@ -1215,7 +1215,7 @@ const styles = StyleSheet.create({
   stopMain: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md },
   stopThumb: { width: 56, height: 56, borderRadius: radius.sm, backgroundColor: colors.bgElevated2 },
   deletePlanBtn: { marginTop: space.sm, paddingVertical: space.base, alignItems: 'center', borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
-  editBackdrop: { flex: 1, justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.6)' },
+  editBackdrop: { flex: 1, justifyContent: 'center', backgroundColor: tint(colors.shade, 0.6) },
   editSheet: { marginHorizontal: space.lg, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.lg, padding: space.lg },
   editVenue: { marginTop: 2, marginBottom: space.base },
   editInput: { borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgBase, paddingVertical: 11, paddingHorizontal: 14, fontSize: 15, fontFamily: fonts.body, color: colors.textHi, marginBottom: space.sm },

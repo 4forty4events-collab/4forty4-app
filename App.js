@@ -5,8 +5,8 @@ import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { dismissBootScreen } from './lib/boot'
 import { GestureRoot } from './components/ui/GestureRoot'
-import { NavigationContainer, DarkTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
-import { fontAssets, colors, useReducedMotion, useLayout } from './lib/theme'
+import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
+import { fontAssets, colors, isDark, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
@@ -162,9 +162,9 @@ function cinematicInterpolator({ current }) {
 
 // Dark navigation theme so screen backgrounds/transitions never flash white.
 const navTheme = {
-  ...DarkTheme,
+  ...(isDark ? DarkTheme : DefaultTheme),
   colors: {
-    ...DarkTheme.colors,
+    ...(isDark ? DarkTheme : DefaultTheme).colors,
     background: colors.bgBase,
     card: colors.bgBase,
     text: colors.textHi,
@@ -253,7 +253,7 @@ if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getEle
   const el = document.createElement('style')
   el.id = 'purday-a11y'
   el.textContent = [
-    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 6px; }`,
+    `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 4px; }`,
     '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }',
   ].join('\n')
   document.head.appendChild(el)
@@ -410,7 +410,7 @@ function useWebFontsReady() {
     const finish = () => { if (!done) { done = true; setReady(true) } }
     let ar = false
     try { ar = window.localStorage.getItem('app.language') === 'ar' } catch {}
-    const faces = ['16px Inter_400Regular', '16px Inter_500Medium', '16px Inter_600SemiBold', '16px Fraunces_700Bold',
+    const faces = ['16px IBMPlexSans_400Regular', '16px IBMPlexSans_500Medium', '16px IBMPlexSans_600SemiBold', '16px Alexandria_700Bold',
       ...(ar ? ['16px IBMPlexSansArabic_400Regular', '16px IBMPlexSansArabic_600SemiBold'] : [])]
     const timer = setTimeout(finish, WEB_FONT_CAP_MS)
     if (typeof document !== 'undefined' && document.fonts?.load) Promise.all(faces.map((f) => document.fonts.load(f))).then(finish, finish)

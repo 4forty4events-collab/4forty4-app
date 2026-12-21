@@ -2,7 +2,7 @@ import React from 'react';
 import { View, StyleSheet } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useCreatorStats, useUserBadges } from '../../lib/community/hooks';
-import { AppText, colors, space, radius } from '../../lib/theme';
+import { AppText, colors, space, radius, tint } from '../../lib/theme';
 
 const BADGE_ICON = {
   verified_visitor: '✓', verified_creator: '★', top_reviewer: '🏆', local_expert: '📍', organizer: '🎫',
@@ -64,6 +64,6 @@ const styles = StyleSheet.create({
   inlineLabel: { marginTop: 2 },
   inlineDivider: { width: StyleSheet.hairlineWidth, height: 22, backgroundColor: colors.line },
   badgeWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.xs },
-  badge: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: 'rgba(240,181,74,0.14)', borderWidth: 1, borderColor: 'rgba(240,181,74,0.4)', borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md },
+  badge: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: tint(colors.star, 0.14), borderWidth: 1, borderColor: tint(colors.star, 0.4), borderRadius: radius.pill, paddingVertical: 7, paddingHorizontal: space.md },
   badgeIcon: { fontSize: 14 },
 });
