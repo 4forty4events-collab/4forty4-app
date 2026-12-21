@@ -63,6 +63,27 @@ create trigger trip_participants_guard_insert
   before insert on public.trip_participants
   for each row execute function public.guard_trip_participant_insert();
 
+-- 1b. Close the way round it: the "participants owner update" policy lets an organiser
+--     UPDATE a row, including user_id, which would swap a member for someone who never
+--     followed them. A participant row now always stays with its person and outing.
+--     Role changes are unaffected. The app never updates these two columns.
+create or replace function public.guard_trip_participant_identity() returns trigger
+language plpgsql set search_path = public as $$
+begin
+  if auth.uid() is not null
+     and (new.user_id is distinct from old.user_id or new.trip_id is distinct from old.trip_id) then
+    raise exception 'A participant can''t be changed to someone else.' using errcode = '42501';
+  end if;
+  return new;
+end $$;
+
+revoke all on function public.guard_trip_participant_identity() from public, anon, authenticated;
+
+drop trigger if exists trip_participants_guard_identity on public.trip_participants;
+create trigger trip_participants_guard_identity
+  before update of user_id, trip_id on public.trip_participants
+  for each row execute function public.guard_trip_participant_identity();
+
 -- 2. The invite RPC: roles consistent with the owner-only update policy -------------
 create or replace function public.add_trip_participant(p_trip uuid, p_user uuid, p_role text default 'viewer')
 returns void
