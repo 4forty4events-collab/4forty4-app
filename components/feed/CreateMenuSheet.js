@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { Sheet } from '../ui/Sheet';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
 // The create menu behind the Feed FAB.
@@ -9,32 +10,32 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 // Stage 5A reframed this around WHEN an experience is happening rather than what medium
 // it's in: the top three entries open the composer pre-set to an experience type (Live
 // Now is the one the app can verify), replacing the old generic Photo/Video pair. The
-// place-scoped ones (Review/Question/Place) still route through Search to pick a place
-// first; Event → OrganizerHub. The parent owns routing via onSelect.
+// place-scoped ones (Review/Question) still route through Search to pick a place first;
+// Place opens the suggest-a-missing-place form; Event → OrganizerHub. The parent owns routing via onSelect.
 const OPTIONS = [
-  { key: 'live', label: 'Live Now', icon: 'pin', hint: 'I’m here right now', accent: '#22C55E' },
-  { key: 'on_the_way', label: 'On My Way', icon: 'send', hint: 'Heading somewhere' },
-  { key: 'memory', label: 'Memory', icon: 'image', hint: 'Something from before' },
-  { key: 'review', label: 'Review', icon: 'star', hint: 'Rate a place' },
-  { key: 'event', label: 'Event', icon: 'calendar', hint: 'Host something' },
-  { key: 'place', label: 'Place', icon: 'pin', hint: 'Add a spot' },
-  { key: 'question', label: 'Question', icon: 'comment', hint: 'Ask locals' },
+  { key: 'live', icon: 'pin', accent: '#22C55E' },
+  { key: 'on_the_way', icon: 'send' },
+  { key: 'memory', icon: 'image' },
+  { key: 'review', icon: 'star' },
+  { key: 'event', icon: 'calendar' },
+  { key: 'place', icon: 'pin' },
+  { key: 'question', icon: 'comment' },
 ];
 
 export function CreateMenuSheet({ visible, onClose, onSelect }) {
+  const { t } = useLocale();
   return (
-    <Sheet visible={visible} onClose={onClose} title="Create" avoidKeyboard={false}>
+    <Sheet visible={visible} onClose={onClose} title={t('feed.create')} avoidKeyboard={false}>
       <View style={styles.grid}>
         {OPTIONS.map((o) => (
           <Pressable accessibilityRole="button"
             key={o.key}
             style={styles.tile}
             onPress={() => { onClose?.(); onSelect?.(o.key); }}
-            accessibilityLabel={o.label}
           >
             <View style={styles.iconCircle}><Icon name={o.icon} size={22} color={o.accent ?? colors.accent} /></View>
-            <AppText variant="bodySemi" color={colors.textHi}>{o.label}</AppText>
-            <AppText variant="caption" color={colors.textMute}>{o.hint}</AppText>
+            <AppText variant="bodySemi" color={colors.textHi}>{t(`feed.c_${o.key}`)}</AppText>
+            <AppText variant="caption" color={colors.textMute}>{t(`feed.c_${o.key}_h`)}</AppText>
           </Pressable>
         ))}
       </View>

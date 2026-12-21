@@ -11,6 +11,7 @@ import { Sheet } from '../ui/Sheet';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Avatar } from '../social/PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { useFollowList } from '../../lib/social/hooks';
 import { useHiddenUserIds } from '../../lib/safety/hooks';
 import { addParticipant, removeParticipant } from '../../lib/coordination/coordinationRepository';
@@ -25,8 +26,8 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const [err, setErr] = useState(null);
   const refresh = () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] });
 
-  const add = useMutation({ mutationFn: (uid) => addParticipant(tripId, uid, 'editor'), onSuccess: refresh, onError: (e) => setErr(String(e?.message ?? e)) });
-  const remove = useMutation({ mutationFn: (uid) => removeParticipant(tripId, uid), onSuccess: (_d, uid) => { refresh(); if (uid === userId) onLeft?.(); }, onError: (e) => setErr(String(e?.message ?? e)) });
+  const add = useMutation({ mutationFn: (uid) => addParticipant(tripId, uid, 'editor'), onSuccess: refresh, onError: (e) => setErr(errorText(e, t)) });
+  const remove = useMutation({ mutationFn: (uid) => removeParticipant(tripId, uid), onSuccess: (_d, uid) => { refresh(); if (uid === userId) onLeft?.(); }, onError: (e) => setErr(errorText(e, t)) });
 
   const onTrip = useMemo(() => new Set(participants.map((p) => p.userId)), [participants]);
   const candidates = useMemo(() => {

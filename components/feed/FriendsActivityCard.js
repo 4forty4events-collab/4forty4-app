@@ -1,10 +1,11 @@
 import React from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
-function handleOf(name) {
-  return `@${(name || 'someone').replace(/\s+/g, '')}`;
+function handleOf(name, t) {
+  return `@${(name || t('feed.someone')).replace(/\s+/g, '')}`;
 }
 
 // A structured friends-activity card built from a real photo post: header (who + where +
@@ -12,6 +13,7 @@ function handleOf(name) {
 // there are extra photos). Rendered only when a multi-photo post exists; otherwise the
 // screen falls back to the plain ActivityRow list.
 export function FriendsActivityCard({ post, onOpenProfile, onOpenPost }) {
+  const { t } = useLocale();
   if (!post) return null;
   const { author, place, body, photoUrls = [] } = post;
   const grid = photoUrls.slice(0, 3);
@@ -21,24 +23,24 @@ export function FriendsActivityCard({ post, onOpenProfile, onOpenPost }) {
   return (
     <View style={styles.card}>
       <View style={styles.header}>
-        <Pressable onPress={() => onOpenProfile?.(author?.id)} hitSlop={6}>
+        <Pressable onPress={() => onOpenProfile?.(author?.id)} hitSlop={6} accessibilityRole="button" accessibilityLabel={t('feed.profileOf', { n: author?.name || t('ui.traveler') })}>
           <Avatar url={author?.avatarUrl} name={author?.name} size={40} />
         </Pressable>
         <View style={styles.headerText}>
           <View style={styles.nameRow}>
-            <AppText variant="bodySemi">{handleOf(author?.name)}</AppText>
+            <AppText variant="bodySemi">{handleOf(author?.name, t)}</AppText>
             {author?.trustTier && author.trustTier !== 'standard' ? <VerifiedBadge size={13} /> : null}
-            <AppText color={colors.textLo}>{where ? 'visited' : 'shared a moment'}</AppText>
+            <AppText color={colors.textLo}>{where ? t('feed.sharedAt') : t('feed.shared')}</AppText>
             {where ? <AppText variant="bodySemi" color={colors.accent}>{where}</AppText> : null}
           </View>
-          <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt)}</AppText>
+          <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt, t)}</AppText>
         </View>
       </View>
 
       {body ? <AppText variant="body" color={colors.textHi} numberOfLines={2} style={styles.body}>{body}</AppText> : null}
 
       {grid.length ? (
-        <Pressable style={styles.grid} onPress={() => onOpenPost?.(post)}>
+        <Pressable style={styles.grid} onPress={() => onOpenPost?.(post)} accessibilityRole="button" accessibilityLabel={where ?? body ?? t('feed.aMoment')}>
           {grid.map((uri, i) => (
             <View key={i} style={styles.tileWrap}>
               <Image source={{ uri }} style={styles.tile} />

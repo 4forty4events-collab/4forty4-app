@@ -3,6 +3,7 @@
 // from rows people entered (trip_expenses); nothing is estimated or invented.
 import React, { useMemo, useState } from 'react';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { View, ScrollView, Pressable, TextInput, StyleSheet, Alert, Platform } from 'react-native';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
@@ -43,7 +44,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
   }
 
   const confirmDelete = (e) => {
-    const go = () => del.mutate(e.id, { onError: (err) => Alert.alert(tr('money.couldNotDelete'), String(err?.message ?? err)) });
+    const go = () => del.mutate(e.id, { onError: (err) => Alert.alert(tr('money.couldNotDelete'), errorText(err, tr)) });
     if (Platform.OS === 'web') { go(); return; }
     Alert.alert(tr('money.deleteQ'), `${e.title} · ${money(e.amountMinor, e.currency)}`, [
       { text: tr('money.cancel'), style: 'cancel' },
@@ -71,7 +72,7 @@ export function TripMoneyPanel({ tripId, participants, currency, userId, canEdit
 
       <Button label={tr('money.add')} onPress={() => setAddOpen(true)} />
 
-      {error ? <AppText variant="body" color={colors.danger}>{tr('money.loadErr', { e: String(error.message ?? error) })}</AppText> : null}
+      {error ? <AppText variant="body" color={colors.danger}>{tr('money.loadErr', { e: errorText(error, tr) })}</AppText> : null}
       {isLoading ? <AppText variant="body" color={colors.textLo}>{tr('money.loading')}</AppText> : null}
 
       {transfers.length ? (
@@ -177,7 +178,7 @@ function AddExpenseSheet({ visible, onClose, tripId, participants, currency, use
       { title, amountMinor, currency, paidBy, splitAmong: splitIds },
       {
         onSuccess: () => { reset(); onClose(); },
-        onError: (e) => Alert.alert(tr('money.couldNotSave'), String(e?.message ?? e)),
+        onError: (e) => Alert.alert(tr('money.couldNotSave'), errorText(e, tr)),
       },
     );
   };

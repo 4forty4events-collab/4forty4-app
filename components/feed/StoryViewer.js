@@ -2,7 +2,8 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Modal, View, Image, Pressable, TextInput, KeyboardAvoidingView, Platform, StyleSheet, Animated } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Avatar } from '../social/PostCard';
+import { Avatar, timeAgo } from '../social/PostCard';
+import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 
@@ -25,6 +26,7 @@ export function StoryViewer({ stories, index, onClose, likedIds, onToggleLike, o
 
 // Split out so all playback state resets naturally each time the viewer opens.
 function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onReply, onManagePerson }) {
+  const { t, isRTL } = useLocale();
   const reduced = useReducedMotion();
   const insets = useSafeAreaInsets();
   const [i, setI] = useState(startIndex);
@@ -103,7 +105,7 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
           onLongPress={pause}
           onPressOut={resume}
           delayLongPress={200}
-          accessibilityLabel="Previous story"
+          accessibilityLabel={t('feed.stPrev')}
         />
         <Pressable accessibilityRole="button"
           style={styles.zoneFwd}
@@ -111,7 +113,7 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
           onLongPress={pause}
           onPressOut={resume}
           delayLongPress={200}
-          accessibilityLabel="Next story"
+          accessibilityLabel={t('feed.stNext')}
         />
       </View>
 
@@ -131,9 +133,9 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
         </View>
         <View style={styles.who}>
           <Avatar url={story.avatarUrl} name={story.name} size={34} />
-          <AppText variant="bodySemi" color="#fff">{story.name || 'Traveler'}</AppText>
+          <AppText variant="bodySemi" color="#fff">{story.name || t('ui.traveler')}</AppText>
           <View style={styles.grow} />
-          <AppText variant="caption" color="rgba(255,255,255,0.75)">now</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.75)">{timeAgo(story.createdAt, t)}</AppText>
           {/* Reporting a story has to be reachable from INSIDE the viewer: it is a
               full-screen takeover, and a 24h story can be gone before you back out to
               find the control anywhere else. Closes the viewer first so the sheet is
@@ -143,12 +145,12 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
               onPress={() => { const a = { id: story.authorId, name: story.name }; closeRef.current?.(); onManagePerson(a); }}
               hitSlop={12}
               accessibilityRole="button"
-              accessibilityLabel="Mute, block or report this person"
+              accessibilityLabel={t('feed.manage', { n: story.name || t('feed.thisPerson') })}
             >
               <Icon name="more" size={20} color="#fff" />
             </Pressable>
           ) : null}
-          <Pressable accessibilityRole="button" onPress={() => closeRef.current?.()} hitSlop={12} accessibilityLabel="Close stories">
+          <Pressable accessibilityRole="button" onPress={() => closeRef.current?.()} hitSlop={12} accessibilityLabel={t('feed.stClose')}>
             <Icon name="close" size={22} color="#fff" />
           </Pressable>
         </View>
@@ -164,10 +166,11 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={styles.replyDock}>
         <View style={[styles.replyRow, { paddingBottom: space.md + insets.bottom }]}>
           <TextInput
-            style={styles.replyInput}
+            style={[styles.replyInput, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
             value={replyText}
             onChangeText={setReplyText}
-            placeholder={`Reply to ${story.name || 'their story'}…`}
+            placeholder={t('feed.stReplyTo', { n: story.name || t('ui.traveler') })}
+            accessibilityLabel={t('feed.stReplyTo', { n: story.name || t('ui.traveler') })}
             placeholderTextColor="rgba(255,255,255,0.65)"
             onFocus={pause}
             onBlur={resume}
@@ -176,11 +179,11 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
             blurOnSubmit
           />
           {replyText.trim() ? (
-            <Pressable accessibilityRole="button" onPress={submitReply} hitSlop={8} style={styles.replyAction} accessibilityLabel="Send reply">
+            <Pressable accessibilityRole="button" onPress={submitReply} hitSlop={8} style={styles.replyAction} accessibilityLabel={t('feed.stSend')}>
               <Icon name="send" size={20} color="#fff" />
             </Pressable>
           ) : (
-            <Pressable accessibilityRole="button" onPress={() => onToggleLike?.(story.id, !liked)} hitSlop={8} style={styles.replyAction} accessibilityLabel={liked ? 'Unlike story' : 'Like story'}>
+            <Pressable accessibilityRole="button" onPress={() => onToggleLike?.(story.id, !liked)} hitSlop={8} style={styles.replyAction} aria-pressed={liked} accessibilityLabel={liked ? t('feed.stUnlike') : t('feed.stLike')}>
               <Icon name="heart" size={26} color={liked ? colors.danger : '#fff'} fill={liked} />
             </Pressable>
           )}

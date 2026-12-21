@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
+import { CATEGORY_COLORS } from '../../lib/categories';
 import { Avatar, timeAgo, VerifiedBadge, ExperiencePill } from '../social/PostCard';
 import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
@@ -14,10 +14,10 @@ import { useLocale } from '../../providers/LocaleProvider';
 const TAG_COLORS = [colors.textLo, colors.accent2, colors.success, colors.accent];
 
 // Derive a couple of hashtag-style tags: the place category + any #tags in the body.
-function tagsFor(post) {
+function tagsFor(post, t) {
   const out = [];
-  if (post.place?.category) out.push(categoryLabel(post.place.category));
-  const hash = (post.body || '').match(/#(\w+)/g);
+  if (post.place?.category) out.push(t(`now.c_${post.place.category}`));
+  const hash = (post.body || '').match(/#([\p{L}\p{N}_]+)/gu);
   if (hash) hash.slice(0, 3).forEach((h) => out.push(h.replace('#', '')));
   return out.slice(0, 4);
 }
@@ -33,13 +33,13 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
   const accent = place?.category ? (CATEGORY_COLORS[place.category] ?? CATEGORY_COLORS.other) : colors.accent;
   const verified = author?.trustTier && author.trustTier !== 'standard';
   const likeCount = (post.helpfulCount ?? 0) + (liked ? 1 : 0);
-  const tags = tagsFor(post);
+  const tags = tagsFor(post, tr);
   const badge = experienceBadge(post);
   const where = placeLabel(post) ?? place?.name ?? null;
 
   return (
     <View style={styles.wrap}>
-      <Pressable style={styles.card} onPress={() => onOpenPlace?.(place)} accessibilityRole="button">
+      <Pressable style={styles.card} onPress={place?.id ? () => onOpenPlace?.(place) : undefined} disabled={!place?.id} accessibilityRole={place?.id ? 'button' : undefined}>
         {uri ? <Image source={{ uri: imageVariant(uri, 'w1600') }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
 
         {/* Author, top */}
@@ -47,10 +47,10 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
           <Avatar url={author?.avatarUrl} name={author?.name} size={34} />
           <View style={styles.topText}>
             <View style={styles.nameRow}>
-              <AppText variant="label" color="#fff" numberOfLines={1}>@{(author?.name || 'someone').replace(/\s+/g, '')}</AppText>
+              <AppText variant="label" color="#fff" numberOfLines={1}>@{(author?.name || tr('feed.someone')).replace(/\s+/g, '')}</AppText>
               {verified ? <VerifiedBadge /> : null}
             </View>
-            <AppText variant="caption" color="rgba(255,255,255,0.8)">{timeAgo(post.createdAt)}</AppText>
+            <AppText variant="caption" color="rgba(255,255,255,0.8)">{timeAgo(post.createdAt, tr)}</AppText>
           </View>
           <ExperiencePill badge={badge} />
         </View>
@@ -61,26 +61,26 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
             <View style={styles.locRow}>
               <Icon name="pin" size={13} color={colors.accent} fill />
               <AppText variant="caption" color="rgba(255,255,255,0.9)" numberOfLines={1}>
-                {badge?.verified ? `Verified at ${where}` : [where, place?.city].filter(Boolean).join(', ')}
+                {badge?.verified ? tr('feed.verifiedAt', { p: where }) : [where, place?.city].filter(Boolean).join(', ')}
               </AppText>
             </View>
           ) : null}
           {body ? <AppText variant="heading" color="#fff" numberOfLines={2} style={styles.title}>{body}</AppText> : null}
-          {place?.category ? <AppText variant="label" color="rgba(255,255,255,0.75)" numberOfLines={1}>{categoryLabel(place.category)}</AppText> : null}
+          {place?.category ? <AppText variant="label" color="rgba(255,255,255,0.75)" numberOfLines={1}>{tr(`now.c_${place.category}`)}</AppText> : null}
         </LinearGradient>
       </Pressable>
 
       {/* Engagement */}
       <View style={styles.actions}>
-        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} accessibilityLabel="Like">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onToggleLike?.(post, !liked)} hitSlop={6} aria-pressed={!!liked} accessibilityLabel={tr(liked ? 'feed.unlike' : 'feed.like')}>
           <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
           <AppText variant="label" color={colors.textLo}>{likeCount}</AppText>
         </Pressable>
-        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel="Comments">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={6} accessibilityLabel={tr('feed.comments')}>
           <Icon name="comment" size={19} color={colors.textLo} />
           <AppText variant="label" color={colors.textLo}>{post.commentCount ?? 0}</AppText>
         </Pressable>
-        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel="Share">
+        <Pressable accessibilityRole="button" style={styles.action} onPress={() => onShare?.(post)} hitSlop={6} accessibilityLabel={tr('feed.share')}>
           <Icon name="share" size={18} color={colors.textLo} />
         </Pressable>
         <View style={styles.spacer} />

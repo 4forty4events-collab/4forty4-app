@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy policy · Purday</title>
-<meta name="description" content="What Purday collects, why, who it is shared with, how long it is kept, and how to delete it." />
+<meta name="description" content="What Purday collects, why, who it is shared with, how long it is kept, and how to delete it. In English, French and Arabic." />
 <meta name="theme-color" content="#0B1220" />
 <link rel="icon" href="/favicon.ico" />
 <style>
@@ -18,32 +18,49 @@
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
-  header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: .2px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  header a.home { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; letter-spacing: .2px; }
+  nav.langs { display: flex; gap: 6px; }
+  nav.langs a { color: var(--muted); text-decoration: none; padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; min-height: 32px; display: inline-flex; align-items: center; }
+  nav.langs a[aria-current="true"] { color: var(--text); border-color: var(--accent); }
+  nav.langs a:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.15; margin: 28px 0 6px; }
   h2 { font-size: 20px; margin: 36px 0 8px; }
   h3 { font-size: 16px; margin: 22px 0 4px; }
   p, li { color: var(--text); }
   .muted { color: var(--muted); }
   a { color: var(--accent); }
-  ul { padding-left: 20px; }
+  ul { padding-inline-start: 20px; }
   li { margin: 4px 0; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-top: 1px solid var(--line); }
+  th, td { text-align: start; vertical-align: top; padding: 10px 8px; border-top: 1px solid var(--line); }
   th { color: var(--muted); font-weight: 600; }
   .table-wrap { overflow-x: auto; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+  article[lang="ar"] { font-size: 17px; line-height: 1.8; }
+  .js article[hidden] { display: none; }
+  .ltr { direction: ltr; unicode-bidi: isolate; }
 </style>
 </head>
 <body>
 <main>
-  <header><a href="/">Purday</a></header>
+  <header>
+    <a class="home" href="/">Purday</a>
+    <nav class="langs" aria-label="Language / Langue / اللغة">
+      <a href="?lang=en" data-lang="en" hreflang="en" lang="en">English</a>
+      <a href="?lang=fr" data-lang="fr" hreflang="fr" lang="fr">Français</a>
+      <a href="?lang=ar" data-lang="ar" hreflang="ar" lang="ar">العربية</a>
+    </nav>
+  </header>
 
+<!-- ======================================================================= EN -->
+<article lang="en" dir="ltr" id="en">
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated 15 December 2026</p>
+  <p class="muted">Last updated 16 December 2026</p>
 
   <div class="card">
-    <p><strong>The short version.</strong> Purday collects what it needs to find places, plan outings with friends and keep the community safe. We don't show ads, we don't sell your data, and the app has no third-party analytics or tracking. Your location is stored only if you switch on Radar alerts, and then for no more than 7 days after its last update. You can delete your account in Settings at any time.</p>
+    <p><strong>The short version.</strong> Purday collects what it needs to find places, plan outings with friends and keep the community safe. We don't show ads, we don't sell your data, and the app's own code contains no third-party analytics or tracking. On purday.app, our hosting provider Cloudflare adds its own analytics script; see <a href="#en-analytics">Website analytics</a>. Your location is stored only if you switch on Radar alerts, and then for no more than 7 days after its last update. You can delete your account in Settings at any time.</p>
   </div>
 
   <h2>Who we are</h2>
@@ -56,7 +73,7 @@
 
   <h3>Location</h3>
   <ul>
-    <li><strong>Finding places near you</strong> (Discover, Nearby, the map): your device's position is sent with the search so we can return nearby places. It is not saved.</li>
+    <li><strong>Finding places near you</strong> (Discover, Search, Nearby, the map): your device's position is sent with the search so we can return nearby places. It is not saved.</li>
     <li><strong>Radar alerts</strong>: if you switch on Radar alerts, then while the app is open your position is checked against nearby places and events, and your last position is stored so the alerts work. Purday never tracks you in the background. A stored position is deleted automatically 7 days after its last update, and switching Radar alerts off stops updates. Your position is never shown to other users.</li>
     <li><strong>Checking in on an outing, and live posts</strong>: your position is sent once so the server can confirm you are at the place. We keep the result (for example "checked in"), not the coordinates.</li>
     <li><strong>Radar's map data</strong>: your device asks OpenStreetMap's public servers for places in the area around you. Those servers see your device's internet address and the area requested. See <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" rel="noopener">their privacy policy</a>.</li>
@@ -64,6 +81,8 @@
 
   <h3>Outings</h3>
   <p>For outings you create or join, we store the title, dates, stops, budget, the people on it and their roles. We also store the outing chat: messages, replies, reactions, pins, who has read what, and the status word you choose to share (such as "on my way"). This is visible to the people on that outing.</p>
+  <p><strong>Adding people</strong>: you can add someone to an outing only if they follow you. They are notified and can leave at any time.</p>
+  <p><strong>Public outings</strong>: if you make an outing public, or choose "Share the route too" when posting about it, its title, dates, stops (with their times and notes) and your name as its creator become visible to everyone, and anyone can copy the day into an outing of their own. The other people on the outing and its chat stay private.</p>
   <p><strong>Expenses</strong>: amounts, descriptions, who paid and how a cost is split, so the group can see who owes whom. Purday only keeps the record; it never moves money and never asks for card or bank details.</p>
   <p><strong>Ask AI</strong>: when you tap Ask AI in an outing chat, your request and the last six chat messages (the text only, without names) are sent to OpenRouter. OpenRouter passes them to Anthropic's Claude model, which writes the reply. Ordinary messages are never sent to an AI.</p>
 
@@ -71,7 +90,14 @@
   <p>Reviews, ratings, photos, moments, stories, comments, likes, questions and answers, follows, collections and direct messages. Public posts are visible to other users; direct messages are visible to the two people in the conversation. Photos are stored at long, unguessable web addresses, and anyone who has a photo's address can open it.</p>
 
   <h3>Activity in the app</h3>
-  <p>The places you view, save or add to an outing, and how long you look at feed posts. We use this to fill "For you" and "Recently viewed", to rank the feed, and to show your own travel stats. It is linked to your account and is never shared with advertisers.</p>
+  <p>If you're signed in: the places you view, save or add to an outing, and how long you look at feed posts. We use this to fill "For you" and "Recently viewed", to suggest places that match what you actually save and visit, to rank the feed, and to show your own travel stats. It is linked to your account and is never shared with advertisers.</p>
+  <p>If you use Purday without signing in, the places you open and save are remembered only in your browser on that device, to make the same suggestions. They are not sent to us. Suggestions always say why they were made, and you can switch them off.</p>
+
+  <h3>Copies kept on your device</h3>
+  <p>If you use "Available offline", a copy of your saved places and upcoming outings (their stops and the people on them) and up to 20 photos is kept in your browser on that device, so you can open them without a connection. You can remove it on that screen at any time, and it is deleted when you sign out.</p>
+
+  <h3 id="en-analytics">Website analytics (purday.app)</h3>
+  <p>Our hosting provider, Cloudflare, adds its Web Analytics script to pages served at purday.app. When a page loads, it sends Cloudflare the page's address, how long the page took to load and display, and basic browser details. Cloudflare uses this to give us visitor counts and loading performance. The script doesn't set cookies, and its report contains no account information. As with any web request, Cloudflare receives your device's internet address when the report is sent. This script is not part of the app's code.</p>
 
   <h3>Notifications</h3>
   <p>The notifications we create for you (for example "added you to an outing"). If you allow push notifications, we also store your device's push token and platform so we can deliver them. Outing invites, event reminders, nearby and Radar alerts, recommendations and organizer updates can each be switched off in Settings.</p>
@@ -88,7 +114,7 @@
   <h2>What we don't do</h2>
   <ul>
     <li>No advertising, and no selling or renting of personal data.</li>
-    <li>No third-party analytics, advertising or tracking code in the app.</li>
+    <li>No third-party analytics, advertising or tracking code in the app's own code. (The Cloudflare script described under <a href="#en-analytics">Website analytics</a> is added by our hosting provider on purday.app.)</li>
     <li>No card payments, so no card details are ever collected.</li>
   </ul>
 
@@ -97,7 +123,7 @@
   <table>
     <tr><th>Provider</th><th>What for</th></tr>
     <tr><td>Supabase</td><td>Database and sign-in. Data is hosted in the EU (Frankfurt, Germany).</td></tr>
-    <tr><td>Cloudflare</td><td>Storing photos; hosting this website.</td></tr>
+    <tr><td>Cloudflare</td><td>Storing photos; hosting this website; on purday.app, Web Analytics (page loads and loading performance).</td></tr>
     <tr><td>Google</td><td>Sign-in.</td></tr>
     <tr><td>Expo, Google Firebase Cloud Messaging, Apple Push Notification service</td><td>Delivering push notifications to your device.</td></tr>
     <tr><td>OpenRouter and Anthropic</td><td>Writing Ask AI replies, only when you use Ask AI.</td></tr>
@@ -111,13 +137,15 @@
     <li>Account, outings, posts and activity: until you delete them or your account.</li>
     <li>Radar position: deleted 7 days after its last update.</li>
     <li>Notifications you've been sent about an outing are deleted when you leave it or it is deleted.</li>
+    <li>Copies kept on your device: until you remove them or sign out.</li>
     <li>Store orders: as long as needed to complete the order and keep basic records.</li>
   </ul>
 
   <h2>Your choices</h2>
   <ul>
-    <li>Edit your profile and switch notifications, Radar and personalised suggestions on or off in Settings.</li>
+    <li>Edit your profile and switch notifications, Radar and personalised suggestions on or off in Settings. Without an account, personalised suggestions can be switched off where they appear.</li>
     <li>Make your profile private, and choose who may tag you or send you message requests.</li>
+    <li>Keep an outing private, or make it public; leave any outing you were added to.</li>
     <li><strong>Delete your account</strong> in Settings. This deletes your account and the data linked to it. Photos you uploaded may remain at their web addresses; email us and we will remove them.</li>
     <li>To ask for a copy of your data, a correction, or deletion of something specific, email <a href="mailto:hello@purday.app">hello@purday.app</a>.</li>
   </ul>
@@ -128,9 +156,247 @@
   <h2>Changes</h2>
   <p>If this policy changes, we will update the date at the top of this page, and tell you in the app when a change matters.</p>
 
-  <footer>
-    <p><a href="/">Back to Purday</a></p>
-  </footer>
+  <footer><p><a href="/">Back to Purday</a></p></footer>
+</article>
+
+<!-- ======================================================================= FR -->
+<article lang="fr" dir="ltr" id="fr">
+  <h1>Politique de confidentialité</h1>
+  <p class="muted">Dernière mise à jour : 16 décembre 2026</p>
+
+  <div class="card">
+    <p><strong>En bref.</strong> Purday collecte ce dont il a besoin pour trouver des lieux, organiser des sorties entre amis et assurer la sécurité de la communauté. Nous n'affichons pas de publicité, nous ne vendons pas vos données, et le code de l'application ne contient aucun outil d'analyse ou de suivi tiers. Sur purday.app, notre hébergeur Cloudflare ajoute son propre script d'analyse ; voir <a href="#fr-analytics">Statistiques du site</a>. Votre position n'est enregistrée que si vous activez les alertes Radar, et au maximum 7 jours après sa dernière mise à jour. Vous pouvez supprimer votre compte à tout moment dans les Paramètres.</p>
+  </div>
+
+  <h2>Qui sommes-nous</h2>
+  <p>Purday est une application pour découvrir des lieux et organiser des sorties, en commençant par Alger. Pour toute question sur cette politique ou vos données : <a href="mailto:hello@purday.app">hello@purday.app</a>.</p>
+
+  <h2>Ce que nous collectons et pourquoi</h2>
+
+  <h3>Votre compte (connexion Google)</h3>
+  <p>Lorsque vous vous connectez avec Google, nous recevons votre nom, votre adresse e-mail, votre photo de profil et un identifiant de compte Google. Nous les utilisons pour créer votre compte et afficher votre nom et votre photo aux personnes avec qui vous interagissez. Tout ce que vous ajoutez à votre profil (bio, ville, centres d'intérêt, langues, photo de profil) y est enregistré. Nous ne voyons jamais votre mot de passe Google.</p>
+
+  <h3>Position</h3>
+  <ul>
+    <li><strong>Trouver des lieux près de vous</strong> (Découvrir, Recherche, À proximité, la carte) : la position de votre appareil est envoyée avec la recherche afin de renvoyer les lieux proches. Elle n'est pas enregistrée.</li>
+    <li><strong>Alertes Radar</strong> : si vous activez les alertes Radar, pendant que l'application est ouverte, votre position est comparée aux lieux et événements proches, et votre dernière position est enregistrée pour que les alertes fonctionnent. Purday ne vous suit jamais en arrière-plan. Une position enregistrée est supprimée automatiquement 7 jours après sa dernière mise à jour, et désactiver les alertes Radar arrête les mises à jour. Votre position n'est jamais montrée aux autres utilisateurs.</li>
+    <li><strong>Pointer à une étape d'une sortie, et publications en direct</strong> : votre position est envoyée une fois pour que le serveur confirme que vous êtes sur place. Nous gardons le résultat (par exemple « arrivé »), pas les coordonnées.</li>
+    <li><strong>Données cartographiques du Radar</strong> : votre appareil interroge les serveurs publics d'OpenStreetMap pour les lieux autour de vous. Ces serveurs voient l'adresse internet de votre appareil et la zone demandée. Voir <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" rel="noopener" hreflang="en">leur politique de confidentialité</a> (en anglais).</li>
+  </ul>
+
+  <h3>Sorties</h3>
+  <p>Pour les sorties que vous créez ou rejoignez, nous enregistrons le titre, les dates, les étapes, le budget, les participants et leurs rôles. Nous enregistrons aussi la discussion de la sortie : messages, réponses, réactions, épingles, qui a lu quoi, et le statut que vous choisissez de partager (comme « en route »). Ces informations sont visibles par les participants de la sortie.</p>
+  <p><strong>Ajouter des personnes</strong> : vous ne pouvez ajouter quelqu'un à une sortie que s'il vous suit. Il en est prévenu et peut la quitter à tout moment.</p>
+  <p><strong>Sorties publiques</strong> : si vous rendez une sortie publique, ou choisissez « Partager aussi l'itinéraire » en publiant à son sujet, son titre, ses dates, ses étapes (avec leurs horaires et leurs notes) et votre nom en tant que créateur deviennent visibles par tous, et chacun peut copier la journée dans sa propre sortie. Les autres participants et la discussion restent privés.</p>
+  <p><strong>Dépenses</strong> : montants, descriptions, qui a payé et comment une dépense est partagée, pour que le groupe sache qui doit quoi à qui. Purday ne fait que garder la trace ; il ne déplace jamais d'argent et ne demande jamais de carte ni de coordonnées bancaires.</p>
+  <p><strong>Demander à l'IA</strong> : lorsque vous touchez « Demander à l'IA » dans la discussion d'une sortie, votre demande et les six derniers messages (le texte seulement, sans les noms) sont envoyés à OpenRouter. OpenRouter les transmet au modèle Claude d'Anthropic, qui rédige la réponse. Les messages ordinaires ne sont jamais envoyés à une IA.</p>
+
+  <h3>Ce que vous publiez</h3>
+  <p>Avis, notes, photos, moments, stories, commentaires, mentions j'aime, questions et réponses, abonnements, collections et messages privés. Les publications publiques sont visibles par les autres utilisateurs ; les messages privés sont visibles par les deux personnes de la conversation. Les photos sont stockées à des adresses web longues et impossibles à deviner, et toute personne qui possède l'adresse d'une photo peut l'ouvrir.</p>
+
+  <h3>Activité dans l'application</h3>
+  <p>Si vous êtes connecté : les lieux que vous consultez, enregistrez ou ajoutez à une sortie, et le temps passé sur les publications du fil. Nous nous en servons pour remplir « Pour vous » et « Vus récemment », pour suggérer des lieux qui correspondent à ce que vous enregistrez et visitez réellement, pour classer le fil et pour afficher vos statistiques de voyage. Ces données sont liées à votre compte et ne sont jamais partagées avec des annonceurs.</p>
+  <p>Si vous utilisez Purday sans vous connecter, les lieux que vous ouvrez et enregistrez sont mémorisés uniquement dans votre navigateur, sur cet appareil, pour faire les mêmes suggestions. Ils ne nous sont pas envoyés. Les suggestions indiquent toujours pourquoi elles sont faites, et vous pouvez les désactiver.</p>
+
+  <h3>Copies conservées sur votre appareil</h3>
+  <p>Si vous utilisez « Disponible hors ligne », une copie de vos lieux enregistrés et de vos sorties à venir (leurs étapes et leurs participants) ainsi que jusqu'à 20 photos est conservée dans votre navigateur, sur cet appareil, pour que vous puissiez les ouvrir sans connexion. Vous pouvez la supprimer à tout moment depuis cet écran, et elle est effacée lorsque vous vous déconnectez.</p>
+
+  <h3 id="fr-analytics">Statistiques du site (purday.app)</h3>
+  <p>Notre hébergeur, Cloudflare, ajoute son script Web Analytics aux pages servies sur purday.app. Au chargement d'une page, il envoie à Cloudflare l'adresse de la page, le temps qu'elle a mis à se charger et à s'afficher, et des informations de base sur le navigateur. Cloudflare s'en sert pour nous fournir le nombre de visites et les performances de chargement. Le script ne dépose pas de cookies et son envoi ne contient aucune information de compte. Comme pour toute requête web, Cloudflare reçoit l'adresse internet de votre appareil lors de l'envoi. Ce script ne fait pas partie du code de l'application.</p>
+
+  <h3>Notifications</h3>
+  <p>Les notifications que nous créons pour vous (par exemple « vous a ajouté à une sortie »). Si vous autorisez les notifications push, nous enregistrons aussi le jeton push et la plateforme de votre appareil pour pouvoir vous les envoyer. Les invitations aux sorties, rappels d'événements, alertes de proximité et Radar, recommandations et nouvelles des organisateurs peuvent chacun être désactivés dans les Paramètres.</p>
+
+  <h3>Sécurité</h3>
+  <p>Les signalements que vous faites et les personnes que vous bloquez. Les signalements sont examinés par l'équipe de Purday. Les mises en sourdine sont conservées uniquement sur votre appareil.</p>
+
+  <h3>Commandes en boutique et listes d'attente</h3>
+  <p>Si vous commandez dans la boutique Purday, nous collectons votre nom, votre numéro de téléphone et, pour les articles à livrer, une adresse, afin d'organiser le paiement et la livraison. Le paiement se fait directement par virement bancaire ou mobile ; Purday ne traite jamais de cartes. Si vous rejoignez une liste d'attente, nous enregistrons le numéro que vous nous donnez pour vous prévenir de l'ouverture. Ces informations ne sont pas liées à votre compte Purday.</p>
+
+  <h3>Assistance</h3>
+  <p>Si vous nous écrivez, nous conservons l'e-mail pour y répondre.</p>
+
+  <h2>Ce que nous ne faisons pas</h2>
+  <ul>
+    <li>Pas de publicité, et aucune vente ni location de données personnelles.</li>
+    <li>Aucun code tiers d'analyse, de publicité ou de suivi dans le code de l'application. (Le script Cloudflare décrit dans <a href="#fr-analytics">Statistiques du site</a> est ajouté par notre hébergeur sur purday.app.)</li>
+    <li>Pas de paiement par carte, donc aucune donnée de carte n'est collectée.</li>
+  </ul>
+
+  <h2>Qui traite les données pour nous</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Prestataire</th><th>Pour quoi</th></tr>
+    <tr><td>Supabase</td><td>Base de données et connexion. Données hébergées dans l'UE (Francfort, Allemagne).</td></tr>
+    <tr><td>Cloudflare</td><td>Stockage des photos ; hébergement de ce site ; sur purday.app, Web Analytics (chargements de pages et performances de chargement).</td></tr>
+    <tr><td>Google</td><td>Connexion.</td></tr>
+    <tr><td>Expo, Google Firebase Cloud Messaging, Apple Push Notification service</td><td>Envoi des notifications push sur votre appareil.</td></tr>
+    <tr><td>OpenRouter et Anthropic</td><td>Rédaction des réponses de « Demander à l'IA », uniquement quand vous l'utilisez.</td></tr>
+    <tr><td>OpenStreetMap (serveurs Overpass)</td><td>Données cartographiques du Radar, demandées directement par votre appareil.</td></tr>
+  </table>
+  </div>
+  <p>Certains de ces prestataires traitent des données hors d'Algérie, notamment dans l'Union européenne et aux États-Unis.</p>
+
+  <h2>Durée de conservation</h2>
+  <ul>
+    <li>Compte, sorties, publications et activité : jusqu'à ce que vous les supprimiez, ou supprimiez votre compte.</li>
+    <li>Position Radar : supprimée 7 jours après sa dernière mise à jour.</li>
+    <li>Les notifications reçues au sujet d'une sortie sont supprimées lorsque vous la quittez ou qu'elle est supprimée.</li>
+    <li>Copies conservées sur votre appareil : jusqu'à ce que vous les supprimiez ou vous déconnectiez.</li>
+    <li>Commandes en boutique : le temps nécessaire pour finaliser la commande et conserver un registre de base.</li>
+  </ul>
+
+  <h2>Vos choix</h2>
+  <ul>
+    <li>Modifiez votre profil et activez ou désactivez les notifications, le Radar et les suggestions personnalisées dans les Paramètres. Sans compte, les suggestions personnalisées peuvent être désactivées là où elles apparaissent.</li>
+    <li>Rendez votre profil privé, et choisissez qui peut vous identifier ou vous envoyer des demandes de message.</li>
+    <li>Gardez une sortie privée ou rendez-la publique ; quittez toute sortie à laquelle on vous a ajouté.</li>
+    <li><strong>Supprimez votre compte</strong> dans les Paramètres. Cela supprime votre compte et les données qui y sont liées. Les photos que vous avez envoyées peuvent rester accessibles à leur adresse web ; écrivez-nous et nous les retirerons.</li>
+    <li>Pour demander une copie de vos données, une correction ou la suppression d'un élément précis, écrivez à <a href="mailto:hello@purday.app">hello@purday.app</a>.</li>
+  </ul>
+
+  <h2>Enfants</h2>
+  <p>Purday n'est pas destiné aux enfants. Ne l'utilisez pas si vous n'avez pas l'âge requis pour consentir au traitement de vos données là où vous vivez.</p>
+
+  <h2>Modifications</h2>
+  <p>Si cette politique change, nous mettrons à jour la date en haut de cette page et vous préviendrons dans l'application lorsqu'un changement est important.</p>
+
+  <footer><p><a href="/">Retour à Purday</a></p></footer>
+</article>
+
+<!-- ======================================================================= AR -->
+<article lang="ar" dir="rtl" id="ar">
+  <h1>سياسة الخصوصية</h1>
+  <p class="muted">آخر تحديث: 16 ديسمبر 2026</p>
+
+  <div class="card">
+    <p><strong>باختصار.</strong> يجمع Purday ما يحتاجه للعثور على الأماكن وتنظيم النزهات مع الأصدقاء والحفاظ على أمان المجتمع. لا نعرض إعلانات، ولا نبيع بياناتك، ولا تحتوي شيفرة التطبيق نفسها على أي أدوات تحليل أو تتبّع من أطراف أخرى. على <span class="ltr">purday.app</span> يضيف مزوّد الاستضافة Cloudflare نص التحليلات الخاص به؛ انظر <a href="#ar-analytics">إحصاءات الموقع</a>. لا يُحفظ موقعك إلا إذا فعّلت تنبيهات الرادار، ولمدة لا تتجاوز 7 أيام بعد آخر تحديث له. يمكنك حذف حسابك من الإعدادات في أي وقت.</p>
+  </div>
+
+  <h2>من نحن</h2>
+  <p>Purday تطبيق لاكتشاف الأماكن وتنظيم النزهات، يبدأ من الجزائر العاصمة. للأسئلة حول هذه السياسة أو بياناتك: <a href="mailto:hello@purday.app" class="ltr">hello@purday.app</a>.</p>
+
+  <h2>ما نجمعه ولماذا</h2>
+
+  <h3>حسابك (تسجيل الدخول عبر Google)</h3>
+  <p>عند تسجيل الدخول عبر Google نتلقى اسمك وبريدك الإلكتروني وصورة ملفك ومعرّف حساب Google. نستخدمها لإنشاء حسابك ولعرض اسمك وصورتك لمن تتفاعل معهم. كل ما تضيفه إلى ملفك (نبذة، مدينة، اهتمامات، لغات، صورة) يُحفظ معه. لا نرى كلمة مرور Google أبدًا.</p>
+
+  <h3>الموقع</h3>
+  <ul>
+    <li><strong>العثور على أماكن قريبة منك</strong> (اكتشف، البحث، القريب منك، الخريطة): يُرسل موقع جهازك مع البحث لنعيد لك الأماكن القريبة. لا يُحفظ.</li>
+    <li><strong>تنبيهات الرادار</strong>: إذا فعّلت تنبيهات الرادار، فأثناء فتح التطبيق يُقارن موقعك بالأماكن والفعاليات القريبة، ويُحفظ آخر موقع لك كي تعمل التنبيهات. لا يتتبعك Purday في الخلفية أبدًا. يُحذف الموقع المحفوظ تلقائيًا بعد 7 أيام من آخر تحديث، وإيقاف تنبيهات الرادار يوقف التحديثات. لا يُعرض موقعك على المستخدمين الآخرين أبدًا.</li>
+    <li><strong>تسجيل الوصول في نزهة، والمنشورات المباشرة</strong>: يُرسل موقعك مرة واحدة ليتأكد الخادم أنك في المكان. نحتفظ بالنتيجة (مثل «تم تسجيل الوصول») لا بالإحداثيات.</li>
+    <li><strong>بيانات خريطة الرادار</strong>: يطلب جهازك من خوادم OpenStreetMap العامة الأماكن في المنطقة المحيطة بك. ترى تلك الخوادم عنوان الإنترنت لجهازك والمنطقة المطلوبة. انظر <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" rel="noopener" hreflang="en">سياسة الخصوصية الخاصة بهم</a> (بالإنجليزية).</li>
+  </ul>
+
+  <h3>النزهات</h3>
+  <p>للنزهات التي تنشئها أو تنضم إليها نحفظ العنوان والتواريخ والمحطات والميزانية والمشاركين وأدوارهم. ونحفظ أيضًا محادثة النزهة: الرسائل والردود والتفاعلات والتثبيتات ومن قرأ ماذا، وكلمة الحالة التي تختار مشاركتها (مثل «في الطريق»). هذه المعلومات مرئية للمشاركين في تلك النزهة.</p>
+  <p><strong>إضافة أشخاص</strong>: لا يمكنك إضافة شخص إلى نزهة إلا إذا كان يتابعك. يصله إشعار ويمكنه المغادرة متى شاء.</p>
+  <p><strong>النزهات العامة</strong>: إذا جعلت نزهة عامة، أو اخترت «شارك المسار أيضًا» عند النشر عنها، يصبح عنوانها وتواريخها ومحطاتها (بأوقاتها وملاحظاتها) واسمك بصفتك منشئها مرئية للجميع، ويمكن لأي شخص نسخ اليوم إلى نزهة خاصة به. يبقى المشاركون الآخرون والمحادثة خاصّين.</p>
+  <p><strong>المصاريف</strong>: المبالغ والأوصاف ومن دفع وكيف تُقسم التكلفة، ليعرف الفريق من يدين لمن. يحتفظ Purday بالسجل فقط؛ لا يحوّل أموالًا أبدًا ولا يطلب بيانات بطاقة أو حساب مصرفي.</p>
+  <p><strong>اسأل الذكاء الاصطناعي</strong>: عند الضغط على «اسأل الذكاء الاصطناعي» في محادثة نزهة، يُرسل طلبك وآخر ست رسائل (النص فقط، دون الأسماء) إلى OpenRouter، الذي يمررها إلى نموذج Claude من Anthropic ليكتب الرد. لا تُرسل الرسائل العادية إلى أي ذكاء اصطناعي.</p>
+
+  <h3>ما تنشره</h3>
+  <p>المراجعات والتقييمات والصور واللحظات والقصص والتعليقات والإعجابات والأسئلة والأجوبة والمتابعات والمجموعات والرسائل الخاصة. المنشورات العامة مرئية للمستخدمين الآخرين؛ والرسائل الخاصة مرئية لطرفي المحادثة فقط. تُخزّن الصور على عناوين ويب طويلة يصعب تخمينها، ويمكن لأي شخص لديه عنوان صورة أن يفتحها.</p>
+
+  <h3>النشاط في التطبيق</h3>
+  <p>إذا كنت مسجّل الدخول: الأماكن التي تشاهدها أو تحفظها أو تضيفها إلى نزهة، والمدة التي تقضيها في مشاهدة منشورات الخلاصة. نستخدم ذلك لملء «لك» و«شوهد مؤخرًا»، ولاقتراح أماكن تناسب ما تحفظه وتزوره فعلًا، ولترتيب الخلاصة، ولعرض إحصاءات رحلاتك. ترتبط هذه البيانات بحسابك ولا تُشارك أبدًا مع المعلنين.</p>
+  <p>إذا استخدمت Purday دون تسجيل الدخول، تُحفظ الأماكن التي تفتحها وتحفظها في متصفحك على ذلك الجهاز فقط، لتقديم الاقتراحات نفسها. لا تُرسل إلينا. تذكر الاقتراحات دائمًا سببها، ويمكنك إيقافها.</p>
+
+  <h3>نسخ محفوظة على جهازك</h3>
+  <p>إذا استخدمت «متاح دون اتصال»، تُحفظ نسخة من أماكنك المحفوظة ونزهاتك القادمة (محطاتها والمشاركون فيها) وما يصل إلى 20 صورة في متصفحك على ذلك الجهاز، لتفتحها دون اتصال. يمكنك حذفها من تلك الشاشة في أي وقت، وتُحذف عند تسجيل الخروج.</p>
+
+  <h3 id="ar-analytics">إحصاءات الموقع (<span class="ltr">purday.app</span>)</h3>
+  <p>يضيف مزوّد الاستضافة Cloudflare نص Web Analytics إلى الصفحات المقدَّمة على <span class="ltr">purday.app</span>. عند تحميل صفحة، يرسل إلى Cloudflare عنوان الصفحة، والوقت الذي استغرقته للتحميل والظهور، ومعلومات أساسية عن المتصفح. تستخدم Cloudflare ذلك لتزويدنا بعدد الزيارات وأداء التحميل. لا يضع النص ملفات تعريف الارتباط (كوكيز)، ولا يحتوي تقريره على أي معلومات عن الحساب. وكما في أي طلب ويب، تتلقى Cloudflare عنوان الإنترنت لجهازك عند إرسال التقرير. هذا النص ليس جزءًا من شيفرة التطبيق.</p>
+
+  <h3>الإشعارات</h3>
+  <p>الإشعارات التي ننشئها لك (مثل «أضافك إلى نزهة»). إذا سمحت بالإشعارات الفورية، نحفظ أيضًا رمز الإشعارات ونوع منصة جهازك لنتمكن من إيصالها. يمكن إيقاف دعوات النزهات وتذكيرات الفعاليات وتنبيهات القرب والرادار والتوصيات وأخبار المنظمين كلٌّ على حدة من الإعدادات.</p>
+
+  <h3>الأمان</h3>
+  <p>البلاغات التي تقدمها والأشخاص الذين تحظرهم. يراجع فريق Purday البلاغات. يُحفظ الكتم على جهازك فقط.</p>
+
+  <h3>طلبات المتجر وقوائم الانتظار</h3>
+  <p>إذا طلبت من متجر Purday، نجمع اسمك ورقم هاتفك، وعنوانًا للمنتجات التي تحتاج توصيلًا، لترتيب الدفع والتوصيل. يتم الدفع مباشرة بتحويل مصرفي أو عبر الهاتف المحمول؛ لا يعالج Purday البطاقات أبدًا. إذا انضممت إلى قائمة انتظار، نحفظ الرقم الذي تعطينا إياه لإبلاغك عند الافتتاح. هذه السجلات غير مرتبطة بحسابك في Purday.</p>
+
+  <h3>الدعم</h3>
+  <p>إذا راسلتنا، نحتفظ بالرسالة للرد عليها.</p>
+
+  <h2>ما لا نفعله</h2>
+  <ul>
+    <li>لا إعلانات، ولا بيع أو تأجير للبيانات الشخصية.</li>
+    <li>لا توجد شيفرة تحليل أو إعلان أو تتبّع من أطراف أخرى في شيفرة التطبيق نفسها. (نص Cloudflare الموصوف في <a href="#ar-analytics">إحصاءات الموقع</a> يضيفه مزوّد الاستضافة على <span class="ltr">purday.app</span>.)</li>
+    <li>لا دفع بالبطاقات، لذا لا تُجمع أي بيانات بطاقات.</li>
+  </ul>
+
+  <h2>من يعالج البيانات لصالحنا</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>المزوّد</th><th>الغرض</th></tr>
+    <tr><td>Supabase</td><td>قاعدة البيانات وتسجيل الدخول. البيانات مستضافة في الاتحاد الأوروبي (فرانكفورت، ألمانيا).</td></tr>
+    <tr><td>Cloudflare</td><td>تخزين الصور؛ استضافة هذا الموقع؛ وعلى <span class="ltr">purday.app</span>، إحصاءات Web Analytics (تحميل الصفحات وأداء التحميل).</td></tr>
+    <tr><td>Google</td><td>تسجيل الدخول.</td></tr>
+    <tr><td>Expo، Google Firebase Cloud Messaging، Apple Push Notification service</td><td>إيصال الإشعارات الفورية إلى جهازك.</td></tr>
+    <tr><td>OpenRouter وAnthropic</td><td>كتابة ردود «اسأل الذكاء الاصطناعي»، فقط عند استخدامها.</td></tr>
+    <tr><td>OpenStreetMap (خوادم Overpass)</td><td>بيانات خريطة الرادار، يطلبها جهازك مباشرة.</td></tr>
+  </table>
+  </div>
+  <p>يعالج بعض هؤلاء المزوّدين البيانات خارج الجزائر، بما في ذلك في الاتحاد الأوروبي والولايات المتحدة.</p>
+
+  <h2>مدة الاحتفاظ</h2>
+  <ul>
+    <li>الحساب والنزهات والمنشورات والنشاط: حتى تحذفها أو تحذف حسابك.</li>
+    <li>موقع الرادار: يُحذف بعد 7 أيام من آخر تحديث.</li>
+    <li>الإشعارات المتعلقة بنزهة تُحذف عند مغادرتها أو حذفها.</li>
+    <li>النسخ المحفوظة على جهازك: حتى تحذفها أو تسجّل الخروج.</li>
+    <li>طلبات المتجر: المدة اللازمة لإتمام الطلب والاحتفاظ بسجل أساسي.</li>
+  </ul>
+
+  <h2>خياراتك</h2>
+  <ul>
+    <li>عدّل ملفك، وشغّل أو أوقف الإشعارات والرادار والاقتراحات المخصصة من الإعدادات. دون حساب، يمكن إيقاف الاقتراحات المخصصة حيث تظهر.</li>
+    <li>اجعل ملفك خاصًا، واختر من يمكنه الإشارة إليك أو إرسال طلبات رسائل إليك.</li>
+    <li>أبقِ النزهة خاصة أو اجعلها عامة؛ وغادر أي نزهة أُضفت إليها.</li>
+    <li><strong>احذف حسابك</strong> من الإعدادات. يحذف ذلك حسابك والبيانات المرتبطة به. قد تبقى الصور التي رفعتها على عناوينها؛ راسلنا وسنزيلها.</li>
+    <li>لطلب نسخة من بياناتك أو تصحيحها أو حذف شيء محدد، راسل <a href="mailto:hello@purday.app" class="ltr">hello@purday.app</a>.</li>
+  </ul>
+
+  <h2>الأطفال</h2>
+  <p>Purday غير موجّه للأطفال. يُرجى عدم استخدامه إذا كنت دون السن التي يمكنك فيها الموافقة على معالجة بياناتك حيث تعيش.</p>
+
+  <h2>التغييرات</h2>
+  <p>إذا تغيّرت هذه السياسة، سنحدّث التاريخ أعلى هذه الصفحة، ونخبرك داخل التطبيق عندما يكون التغيير مهمًا.</p>
+
+  <footer><p><a href="/">العودة إلى Purday</a></p></footer>
+</article>
 </main>
+<script>
+  // One language at a time: ?lang= wins, then the app's saved language, then the browser.
+  // Without JavaScript all three versions stay visible, one after another.
+  (function () {
+    var langs = ['en', 'fr', 'ar'];
+    var pick = null;
+    try { pick = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (langs.indexOf(pick) < 0) { try { pick = localStorage.getItem('app.language'); } catch (e) {} }
+    if (langs.indexOf(pick) < 0) { pick = ((navigator.language || 'en').slice(0, 2)); }
+    if (langs.indexOf(pick) < 0) { pick = 'en'; }
+    document.documentElement.classList.add('js');
+    function show(l) {
+      langs.forEach(function (x) { document.getElementById(x).hidden = x !== l; });
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      document.title = { en: 'Privacy policy · Purday', fr: 'Politique de confidentialité · Purday', ar: 'سياسة الخصوصية · Purday' }[l];
+      [].forEach.call(document.querySelectorAll('nav.langs a'), function (a) { a.setAttribute('aria-current', a.getAttribute('data-lang') === l ? 'true' : 'false'); });
+    }
+    show(pick);
+    [].forEach.call(document.querySelectorAll('nav.langs a'), function (a) {
+      a.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var l = a.getAttribute('data-lang');
+        show(l);
+        try { history.replaceState(null, '', '?lang=' + l); } catch (e) {}
+      });
+    });
+  })();
+</script>
 </body>
 </html>

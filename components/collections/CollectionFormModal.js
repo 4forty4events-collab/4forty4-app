@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Modal, View, TextInput, TouchableOpacity, ScrollView, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 
 const EMOJI = ['📍', '🌆', '🍽️', '☕', '🏖️', '🎶', '🌙', '🎨', '💐', '🥾', '🛍️', '❤️'];
 
@@ -8,6 +9,7 @@ const EMOJI = ['📍', '🌆', '🍽️', '☕', '🏖️', '🎶', '🌙', '�
 // to edit, omit to create. Keeps its own draft state so the parent just handles the
 // submit. Emoji is optional flavor — a small curated set, no keyboard picker.
 export function CollectionFormModal({ visible, initial, submitting, onSubmit, onClose }) {
+  const { t, isRTL } = useLocale();
   const editing = !!initial;
   const [name, setName] = useState('');
   const [emoji, setEmoji] = useState(EMOJI[0]);
@@ -26,14 +28,15 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
       <TouchableOpacity style={styles.backdrop} activeOpacity={1} onPress={onClose} />
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={styles.sheet}>
         <View style={styles.handle} />
-        <AppText variant="title">{editing ? 'Rename collection' : 'New collection'}</AppText>
+        <AppText variant="title">{editing ? t('sv.rename') : t('sv.newCol')}</AppText>
 
         <TextInput
           value={name}
           onChangeText={setName}
-          placeholder="e.g. Weekend in Algiers"
+          placeholder={t('sv.namePh')}
+          accessibilityLabel={t('sv.nameA11y')}
           placeholderTextColor={colors.textMute}
-          style={styles.input}
+          style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
           maxLength={60}
           autoFocus
         />
@@ -43,6 +46,9 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
             <TouchableOpacity
               key={e}
               onPress={() => setEmoji(e)}
+              accessibilityRole="button"
+              accessibilityLabel={t('sv.icon', { e })}
+              aria-pressed={emoji === e}
               style={[styles.emojiBtn, emoji === e && styles.emojiBtnActive]}
             >
               <AppText variant="title">{e}</AppText>
@@ -53,12 +59,13 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
         <TouchableOpacity
           style={[styles.submit, !canSubmit && styles.submitDisabled]}
           disabled={!canSubmit}
+          accessibilityRole="button"
           onPress={() => onSubmit({ name: name.trim(), emoji })}
         >
-          <AppText variant="bodySemi" color={colors.onAccent}>{editing ? 'Save' : 'Create'}</AppText>
+          <AppText variant="bodySemi" color={colors.onAccent}>{editing ? t('sv.save') : t('sv.create')}</AppText>
         </TouchableOpacity>
-        <TouchableOpacity style={styles.cancel} onPress={onClose}>
-          <AppText variant="label" color={colors.textLo}>Cancel</AppText>
+        <TouchableOpacity style={styles.cancel} onPress={onClose} accessibilityRole="button">
+          <AppText variant="label" color={colors.textLo}>{t('sv.cancel')}</AppText>
         </TouchableOpacity>
       </KeyboardAvoidingView>
     </Modal>

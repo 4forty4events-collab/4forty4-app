@@ -9,6 +9,7 @@ import { blobFromUri, uploadBlobToR2 } from '../lib/r2';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
+import { webBase } from '../lib/share';
 import { CATEGORIES, CATEGORY_COLORS } from '../lib/categories';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { CreatorStats } from '../components/community/CreatorStats';
@@ -78,7 +79,7 @@ export default function ProfileScreen({ navigation }) {
   };
 
   const onInvite = () => Share.share({
-    message: 'Join me on 4forty4 — discover the best places and events around you. https://4forty4.app',
+    message: t('profile.inviteMsg', { url: webBase() }),
   }).catch(() => {});
 
   const [bio, setBio] = useState('');

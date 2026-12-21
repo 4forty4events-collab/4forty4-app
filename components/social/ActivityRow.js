@@ -2,32 +2,34 @@ import React from 'react';
 import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { Avatar, timeAgo } from './PostCard';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
 const VERB_ICON = { reviewed: 'star', shared_collection: 'bookmark', followed: 'heart' };
 
-function phrase(a) {
-  if (a.verb === 'reviewed') return { verb: 'reviewed', obj: a.target_title };
-  if (a.verb === 'shared_collection') return { verb: 'shared a collection', obj: a.target_title };
-  return { verb: 'started following', obj: a.subject_name };
+function phrase(a, t) {
+  if (a.verb === 'reviewed') return { verb: t('feed.v_reviewed'), obj: a.target_title };
+  if (a.verb === 'shared_collection') return { verb: t('feed.v_collection'), obj: a.target_title };
+  return { verb: t('feed.v_followed'), obj: a.subject_name };
 }
 
 // One friend-activity line — what someone you follow just did (review / shared collection /
 // follow). Taps deep-link to the thing (or the actor's profile). Same shape as ActivityScreen.
 export function ActivityRow({ activity, onOpen, onOpenActor }) {
-  const p = phrase(activity);
+  const { t } = useLocale();
+  const p = phrase(activity, t);
   return (
     <Pressable style={styles.row} onPress={() => onOpen(activity)}>
-      <Pressable onPress={() => onOpenActor(activity.actor_id)} hitSlop={6}>
+      <Pressable onPress={() => onOpenActor(activity.actor_id)} hitSlop={6} accessibilityRole="button" accessibilityLabel={t('feed.profileOf', { n: activity.actor_name || t('ui.traveler') })}>
         <Avatar url={activity.actor_avatar} name={activity.actor_name} size={42} />
       </Pressable>
       <View style={styles.body}>
         <AppText variant="body" numberOfLines={2}>
-          <AppText variant="bodySemi">{activity.actor_name || 'Someone'}</AppText>
+          <AppText variant="bodySemi">{activity.actor_name || t('feed.someone')}</AppText>
           {` ${p.verb} `}
           {p.obj ? <AppText variant="bodySemi">{p.obj}</AppText> : null}
         </AppText>
-        <AppText variant="caption" color={colors.textMute}>{timeAgo(activity.created_at)}</AppText>
+        <AppText variant="caption" color={colors.textMute}>{timeAgo(activity.created_at, t)}</AppText>
       </View>
       {activity.target_image
         ? <Image source={{ uri: activity.target_image }} style={styles.thumb} />

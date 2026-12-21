@@ -3,6 +3,7 @@ import { View, Modal, Pressable, Animated, Easing, StyleSheet } from 'react-nati
 import { usePassport } from '../../lib/social/hooks';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 
 // The moment a Live claim is confirmed — the one thing in Purday you can genuinely earn.
 //
@@ -18,6 +19,7 @@ import { Icon } from '../ui/Icon';
 const LIVE = '#22C55E';
 
 export function VerifiedCelebration({ visible, userId, placeName, onDone }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const { data: passport } = usePassport(userId);
   const stamp = useRef(new Animated.Value(0)).current;
@@ -52,18 +54,18 @@ export function VerifiedCelebration({ visible, userId, placeName, onDone }) {
 
   return (
     <Modal visible transparent animationType="fade" onRequestClose={onDone}>
-      <Pressable style={styles.backdrop} onPress={onDone} accessibilityRole="button" accessibilityLabel="Dismiss">
+      <Pressable style={styles.backdrop} onPress={onDone} accessibilityRole="button" accessibilityLabel={t('mom.close')}>
         <View style={styles.sheet}>
           <Animated.View style={[styles.stamp, stampStyle]}>
             <Icon name="check" size={30} color={LIVE} strokeWidth={2.6} />
           </Animated.View>
 
-          <AppText variant="title" color={colors.textHi} style={styles.title}>Experience verified</AppText>
+          <AppText variant="title" color={colors.textHi} style={styles.title}>{t('mom.verifiedTitle')}</AppText>
 
           <Animated.View style={[styles.body, bodyStyle]}>
             {placeName ? (
               <AppText variant="body" color={colors.textLo} style={styles.line}>
-                We confirmed you at <AppText variant="bodySemi" color={colors.textHi}>{placeName}</AppText>.
+                {t('mom.verifiedAt', { place: placeName })}
               </AppText>
             ) : null}
 
@@ -71,27 +73,27 @@ export function VerifiedCelebration({ visible, userId, placeName, onDone }) {
               <View style={styles.statRow}>
                 <View style={styles.stat}>
                   <AppText variant="title" color={colors.accent}>{passport.level}</AppText>
-                  <AppText variant="caption" color={colors.textMute}>Explorer level</AppText>
+                  <AppText variant="caption" color={colors.textMute}>{t('mom.vLevel')}</AppText>
                 </View>
                 <View style={styles.stat}>
                   <AppText variant="title" color={LIVE}>{passport.verified}</AppText>
-                  <AppText variant="caption" color={colors.textMute}>Verified</AppText>
+                  <AppText variant="caption" color={colors.textMute}>{t('mom.vVerified')}</AppText>
                 </View>
                 {passport.cities?.length ? (
                   <View style={styles.stat}>
                     <AppText variant="title" color={colors.accent2}>{passport.cities.length}</AppText>
-                    <AppText variant="caption" color={colors.textMute}>Cities</AppText>
+                    <AppText variant="caption" color={colors.textMute}>{t('mom.vCities')}</AppText>
                   </View>
                 ) : null}
               </View>
             ) : null}
 
             <AppText variant="caption" color={colors.textLo} style={styles.line}>
-              Passport updated. Explorers nearby can discover this while it’s live.
+              {t('mom.vNote')}
             </AppText>
 
             <Pressable style={styles.doneBtn} onPress={onDone} accessibilityRole="button">
-              <AppText variant="label" color={colors.onAccent}>Done</AppText>
+              <AppText variant="label" color={colors.onAccent}>{t('mom.done')}</AppText>
             </Pressable>
           </Animated.View>
         </View>

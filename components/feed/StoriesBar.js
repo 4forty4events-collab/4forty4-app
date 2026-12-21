@@ -2,6 +2,7 @@ import React from 'react';
 import { View, ScrollView, Pressable, Image, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space } from '../../lib/theme';
 
 const RING = ['#F2B441', '#E8894A']; // thin orange gradient = unviewed story
@@ -26,22 +27,23 @@ function StoryAvatar({ url, name, ring = true, size = 62 }) {
   );
 }
 
-// Horizontal stories row: "Your story" (opens the composer) + people you follow with
-// unviewed orange rings + an "Add story" button. The parent decides what a tap means:
+// Horizontal stories row: "Your story" (opens the composer) + people, ringed only when
+// they have a story to watch. The parent decides what a tap means:
 // a story author plays their stories in the viewer, anyone else opens their profile.
 export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
+  const { t } = useLocale();
   // Real people only. With nobody yet, the row is just "Your story" — no invented handles.
   const list = people ?? [];
 
   return (
     <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.scroll} contentContainerStyle={styles.content}>
       {/* Your story */}
-      <Pressable accessibilityRole="button" style={styles.item} onPress={onAddStory} accessibilityLabel="Add to your story">
+      <Pressable accessibilityRole="button" style={styles.item} onPress={onAddStory} accessibilityLabel={t('feed.addStory')}>
         <View>
           <StoryAvatar url={me?.avatarUrl} name={me?.name} ring={false} />
           <View style={styles.plusBadge}><Icon name="plus" size={13} color={colors.onAccent} /></View>
         </View>
-        <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>Your story</AppText>
+        <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>{t('feed.yourStory')}</AppText>
       </Pressable>
 
       {list.map((p) => (
@@ -49,18 +51,13 @@ export function StoriesBar({ me, people, onOpenStory, onAddStory }) {
           key={p.id}
           style={styles.item}
           onPress={() => onOpenStory?.(p)}
-          accessibilityLabel={`${p.name || 'Traveler'}'s story`}
+          accessibilityLabel={t(p.stories?.length ? 'feed.storyOf' : 'feed.profileOf', { n: p.name || t('ui.traveler') })}
         >
-          <StoryAvatar url={p.avatarUrl} name={p.name} />
-          <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>{p.name || 'Traveler'}</AppText>
+          {/* The ring means "has a story to watch"; people without one get a plain border. */}
+          <StoryAvatar url={p.avatarUrl} name={p.name} ring={!!p.stories?.length} />
+          <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>{p.name || t('ui.traveler')}</AppText>
         </Pressable>
       ))}
-
-      {/* Add story button */}
-      <Pressable accessibilityRole="button" style={styles.item} onPress={onAddStory} accessibilityLabel="Add story">
-        <View style={styles.addCircle}><Icon name="plus" size={22} color={colors.accent} /></View>
-        <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.label}>Add story</AppText>
-      </Pressable>
     </ScrollView>
   );
 }

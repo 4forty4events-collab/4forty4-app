@@ -14,20 +14,23 @@ import {
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
 import { imageVariant } from '../lib/images/variants';
 import { shareContent, collectionLink } from '../lib/share';
+import { useLocale } from '../providers/LocaleProvider';
+import { errorText } from '../lib/i18n/errors';
 
 function Tile({ item, onOpen, onRemove }) {
+  const { t } = useLocale();
   const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (
-    <Pressable style={styles.tile} onPress={onOpen}>
+    <Pressable style={styles.tile} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
         <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
-          <AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText>
+          <AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
         </View>
       )}
       <Scrim style={{ top: '40%' }} />
-      <TouchableOpacity accessibilityRole="button" style={styles.remove} onPress={onRemove} hitSlop={8} accessibilityLabel="Remove from collection">
+      <TouchableOpacity accessibilityRole="button" style={styles.remove} onPress={onRemove} hitSlop={8} accessibilityLabel={t('sv.removeFrom', { t: item.title })}>
         <Icon name="close" size={15} color={colors.textHi} />
       </TouchableOpacity>
       <View style={styles.tileCaption}>
@@ -41,6 +44,7 @@ function Tile({ item, onOpen, onRemove }) {
 // and per-tile removal. Reads the live collection meta from the cache (so a rename
 // or count change reflects immediately) and falls back to the route param.
 export default function CollectionDetailScreen({ route, navigation }) {
+  const { t, isRTL } = useLocale();
   const { session } = useSession();
   const userId = session?.user?.id ?? null;
   const passed = route.params?.collection;
@@ -61,74 +65,82 @@ export default function CollectionDetailScreen({ route, navigation }) {
 
   const onOpen = (item) => navigation.navigate('ListingDetail', { item });
 
-  // Ensure the collection is public (mints a slug the first time), then open the
-  // share sheet with the link.
-  const onShare = async () => {
+  // Sharing makes the collection public (and mints its link the first time), so a private
+  // one asks first; once public, the share sheet opens straight away.
+  const onShare = () => {
+    if (meta?.is_public) { doShare(); return; }
+    Alert.alert(t('sv.shareQ'), t('sv.shareBody'), [
+      { text: t('sv.cancel'), style: 'cancel' },
+      { text: t('sv.shareGo'), onPress: doShare },
+    ]);
+  };
+  const doShare = async () => {
     try {
       let slug = meta?.share_slug;
       if (!meta?.is_public || !slug) {
         slug = await setPublic.mutateAsync({ id: collectionId, isPublic: true });
       }
       if (slug) {
-        const r = await shareContent({ title: meta?.name, text: `My "${meta?.name}" collection on Purday`, url: collectionLink(slug) });
-        if (r === 'copied') Alert.alert('Link copied', 'The collection link is on your clipboard.');
+        const r = await shareContent({ title: meta?.name, text: t('sv.shareText', { n: meta?.name }), url: collectionLink(slug) });
+        if (r === 'copied') Alert.alert(t('sv.copiedT'), t('sv.copied'));
       }
     } catch (e) {
-      Alert.alert('Could not share', String(e?.message ?? e));
+      Alert.alert(t('sv.shareErr'), errorText(e, t));
     }
   };
 
-  const onMakePrivate = () => setPublic.mutate({ id: collectionId, isPublic: false });
+  const fail = (e) => Alert.alert(t('sv.changeErr'), errorText(e, t));
+  const onMakePrivate = () => setPublic.mutate({ id: collectionId, isPublic: false }, { onError: fail });
 
   const onRemove = (item) =>
-    toggleItem.mutate({ collectionId, kind: item.kind, id: item.id, add: false });
+    toggleItem.mutate({ collectionId, kind: item.kind, id: item.id, add: false }, { onError: fail });
 
   const onDelete = () => {
-    Alert.alert('Delete collection?', `"${meta?.name}" will be removed. Your saved places stay in Saved.`, [
-      { text: 'Cancel', style: 'cancel' },
-      { text: 'Delete', style: 'destructive', onPress: () => del.mutate(collectionId, { onSuccess: () => navigation.goBack() }) },
+    Alert.alert(t('sv.delQ'), t('sv.delBody', { n: meta?.name }), [
+      { text: t('sv.cancel'), style: 'cancel' },
+      { text: t('sv.del'), style: 'destructive', onPress: () => del.mutate(collectionId, { onSuccess: () => navigation.goBack(), onError: fail }) },
     ]);
   };
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
+          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
         </TouchableOpacity>
         <View style={styles.headActions}>
-          <TouchableOpacity onPress={onShare} hitSlop={8} style={styles.headBtn} disabled={setPublic.isPending}>
+          <TouchableOpacity onPress={onShare} hitSlop={8} style={styles.headBtn} disabled={setPublic.isPending} accessibilityRole="button" accessibilityLabel={t('sv.share')}>
             <Icon name="share" size={19} color={meta?.is_public ? colors.accent2 : colors.textHi} />
           </TouchableOpacity>
-          <TouchableOpacity onPress={() => setPinned.mutate({ id: collectionId, pinned: !meta?.is_pinned })} hitSlop={8} style={styles.headBtn}>
+          <TouchableOpacity onPress={() => setPinned.mutate({ id: collectionId, pinned: !meta?.is_pinned }, { onError: fail })} hitSlop={8} style={styles.headBtn} accessibilityRole="button" accessibilityLabel={t(meta?.is_pinned ? 'sv.unpinCol' : 'sv.pinCol')}>
             <Icon name="bookmark" size={19} color={meta?.is_pinned ? colors.accent : colors.textHi} fill={!!meta?.is_pinned} />
           </TouchableOpacity>
-          <TouchableOpacity onPress={() => setEditOpen(true)} hitSlop={8} style={styles.headBtn}>
+          <TouchableOpacity onPress={() => setEditOpen(true)} hitSlop={8} style={styles.headBtn} accessibilityRole="button" accessibilityLabel={t('sv.rename')}>
             <Icon name="edit" size={19} color={colors.textHi} />
           </TouchableOpacity>
-          <TouchableOpacity onPress={onDelete} hitSlop={8} style={styles.headBtn}>
+          <TouchableOpacity onPress={onDelete} hitSlop={8} style={styles.headBtn} accessibilityRole="button" accessibilityLabel={t('sv.del')}>
             <Icon name="trash" size={19} color={colors.danger} />
           </TouchableOpacity>
         </View>
       </View>
 
       <View style={styles.titleBlock}>
-        <AppText variant="display">{meta?.emoji ? `${meta.emoji} ` : ''}{meta?.name ?? 'Collection'}</AppText>
+        <AppText variant="display">{meta?.emoji ? `${meta.emoji} ` : ''}{meta?.name ?? t('sv.collection')}</AppText>
         <View style={styles.metaLine}>
-          <AppText variant="label" color={colors.textLo}>{items.length} {items.length === 1 ? 'place' : 'places'}</AppText>
+          <AppText variant="label" color={colors.textLo}>{items.length === 1 ? t('sv.place1') : t('sv.placeN', { n: items.length })}</AppText>
           {meta?.is_public && (
-            <TouchableOpacity onPress={onMakePrivate} hitSlop={6}>
-              <AppText variant="label" color={colors.accent2}>· 🌐 Shared · Make private</AppText>
+            <TouchableOpacity onPress={onMakePrivate} hitSlop={6} accessibilityRole="button">
+              <AppText variant="label" color={colors.accent2}>· 🌐 {t('sv.shared')} · {t('sv.makePrivate')}</AppText>
             </TouchableOpacity>
           )}
         </View>
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
       ) : items.length === 0 ? (
         <View style={styles.center}>
-          <AppText variant="body" color={colors.textLo} style={styles.centerText}>Nothing here yet. Add places from any listing’s “Save to collection”.</AppText>
+          <AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('sv.empty')}</AppText>
         </View>
       ) : (
         <FlatList
@@ -146,7 +158,7 @@ export default function CollectionDetailScreen({ route, navigation }) {
         visible={editOpen}
         initial={meta}
         submitting={rename.isPending}
-        onSubmit={(data) => rename.mutate({ id: collectionId, ...data }, { onSuccess: () => setEditOpen(false) })}
+        onSubmit={(data) => rename.mutate({ id: collectionId, ...data }, { onSuccess: () => setEditOpen(false), onError: fail })}
         onClose={() => setEditOpen(false)}
       />
     </SafeAreaView>

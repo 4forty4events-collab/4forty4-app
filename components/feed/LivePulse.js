@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Pressable, Animated, Easing, StyleSheet } from 'react-native';
-import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
+import { CATEGORY_COLORS } from '../../lib/categories';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 
 // Live Around You — the city's heartbeat, and the clearest statement of what Purday is.
@@ -51,22 +52,24 @@ function LiveDot({ size = 9, color = '#22C55E' }) {
 }
 
 export function LivePulse({ pulse, onPress }) {
+  const { t } = useLocale();
   const total = pulse?.total ?? 0;
   if (!total) return null;
 
   const rows = (pulse.rows ?? []).filter((r) => r.n > 0).slice(0, 6);
-  const a11y = `Live around you: ${total} ${total === 1 ? 'experience' : 'experiences'} happening now. `
-    + rows.map((r) => `${r.n} ${categoryLabel(r.category)}`).join(', ');
+  const happening = total === 1 ? t('feed.exp1') : t('feed.expN', { n: total });
+  const a11y = `${happening}. `
+    + rows.map((r) => `${r.n} ${t(`now.c_${r.category}`)}`).join(', ');
 
   return (
     <Pressable style={styles.card} onPress={onPress} accessible accessibilityRole="button" accessibilityLabel={a11y}>
       <View style={styles.head}>
         <LiveDot />
-        <AppText variant="caption" color="#22C55E" style={styles.eyebrow}>LIVE AROUND YOU</AppText>
+        <AppText variant="caption" color="#22C55E" style={styles.eyebrow}>{t('feed.liveAround')}</AppText>
       </View>
 
       <AppText variant="title" color={colors.textHi} style={styles.count}>
-        {total} {total === 1 ? 'experience' : 'experiences'} happening now
+        {happening}
       </AppText>
 
       <View style={styles.rows}>
@@ -76,7 +79,7 @@ export function LivePulse({ pulse, onPress }) {
             <View key={r.category} style={[styles.pill, { borderColor: `${tint}66` }]}>
               <AppText style={styles.glyph}>{GLYPHS[r.category] ?? GLYPHS.other}</AppText>
               <AppText variant="caption" color={colors.textHi}>{r.n}</AppText>
-              <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{categoryLabel(r.category)}</AppText>
+              <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{t(`now.c_${r.category}`)}</AppText>
             </View>
           );
         })}

@@ -8,6 +8,8 @@ import { AppText, colors, space, radius, fonts, useReducedMotion } from '../lib/
 import { Icon } from '../components/ui/Icon';
 import { BrandLogo } from '../components/common/BrandLogo';
 import { supabase } from '../lib/supabase';
+import { webBase } from '../lib/share';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Owner mark for the footer. Uses the light-text variant — the charcoal "4FORTY4"
 // recolored to near-white, red star + "EVENTS" preserved — so it reads on the dark
@@ -15,10 +17,8 @@ import { supabase } from '../lib/supabase';
 // reason BrandLogo is (core <Image> hangs on Metro-served assets in Expo Go iOS).
 const EVENTS_LOGO = require('../assets/brand/events-logo-light.png');
 
-// Legal destinations. PLACEHOLDER URLs — repoint these at the real pages once the
-// marketing site publishes them; the rows are already wired.
-const TERMS_URL = 'https://4forty4.app/terms';
-const PRIVACY_URL = 'https://4forty4.app/privacy';
+// Legal: the privacy policy is a real page (public/privacy.html, EN/FR/AR). There is no
+// terms page yet, so no Terms row: a link to a page that doesn't exist helps nobody.
 
 // About-only surface palette — one notch deeper than the global tokens so the
 // cards lift off the page with a soft shadow instead of a flat hairline.
@@ -172,6 +172,7 @@ export default function AboutScreen({ navigation }) {
   const { version, build } = versionInfo();
   const year = new Date().getFullYear();
   const reduced = useReducedMotion();
+  const { language } = useLocale();
   const vibe = useMemo(() => VIBES[Math.floor(Math.random() * VIBES.length)], []);
   const apiStatus = useApiStatus();
   const status = STATUS_META[apiStatus];
@@ -258,9 +259,7 @@ export default function AboutScreen({ navigation }) {
         <Reveal reduced={reduced} delay={260}>
           <SectionLabel emoji="📜">LEGAL</SectionLabel>
           <View style={styles.card}>
-            <LinkRow label="Terms of Service" description="The rules for using Purday" onPress={() => Linking.openURL(TERMS_URL)} />
-            <View style={styles.divider} />
-            <LinkRow label="Privacy Policy" description="What we collect, and why" onPress={() => Linking.openURL(PRIVACY_URL)} />
+            <LinkRow label="Privacy Policy" description="What we collect, and why" onPress={() => Linking.openURL(`${Platform.OS === 'web' ? '' : webBase()}/privacy?lang=${language}`)} />
           </View>
         </Reveal>
 

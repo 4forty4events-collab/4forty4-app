@@ -38,6 +38,9 @@ import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { FeedSidebar } from '../components/feed/FeedSidebar';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
+import { useLocale } from '../providers/LocaleProvider';
+import { errorText } from '../lib/i18n/errors';
+import { RequestPlaceModal } from '../components/coordination/RequestPlaceModal';
 import { shareContent, placeLink } from '../lib/share';
 
 // The pills. The first six are social/discovery modes; the rest map to catalogue
@@ -45,13 +48,13 @@ import { shareContent, placeLink } from '../lib/share';
 // it's the whole premise; "For You" mixes real user moments with recommendations and
 // friend activity; "Friends" is the follow activity feed; the rest are listing queries.
 const PILLS = [
-  { key: 'live', label: '🟢 Live' },
-  { key: 'foryou', label: 'For You' },
-  { key: 'trending', label: 'Trending' },
-  { key: 'friends', label: 'Friends' },
-  { key: 'nearby', label: 'Nearby' },
-  { key: 'weekend', label: 'This Weekend' },
-  { key: 'restaurant', label: 'Food' },
+  { key: 'live' },
+  { key: 'foryou' },
+  { key: 'trending' },
+  { key: 'friends' },
+  { key: 'nearby' },
+  { key: 'weekend' },
+  { key: 'restaurant' },
 ];
 
 // Feed — the social surface: "what are people experiencing right now?" Reached from the
@@ -59,6 +62,7 @@ const PILLS = [
 // reviews-with-photos become posts, useForYou drives Recommended, the follow graph drives
 // Friends activity, and listing cards fill in when a query has no user moments yet.
 export default function BrowseScreen({ navigation, route }) {
+  const { t, isRTL } = useLocale();
   const { market } = useMarket();
   const { isDesktop } = useLayout();
   const { session } = useSession();
@@ -73,6 +77,7 @@ export default function BrowseScreen({ navigation, route }) {
   const [reportPost, setReportPost] = useState(null);   // open report sheet for this post
   const [managePerson, setManagePerson] = useState(null); // mute/block/report this post's author
   const [tagPost, setTagPost] = useState(null);           // author tagging people in their own post
+  const [suggestOpen, setSuggestOpen] = useState(false); // suggest-a-missing-place form
   const [createOpen, setCreateOpen] = useState(false);  // FAB create menu
   const [openStories, setOpenStories] = useState(null); // the selected author's story set (array), or null
   const [storyLikes, setStoryLikes] = useState(() => new Set()); // story ids I've liked, for the open set
@@ -127,6 +132,7 @@ export default function BrowseScreen({ navigation, route }) {
 
   // People for the stories row: who you follow, falling back to recently-active travelers.
   const followList = useFollowList(userId, 'following');
+  const followingIds = useMemo(() => new Set((followList.data ?? []).map((p) => p.id)), [followList.data]);
   const travelers = useActiveTravelers(market, userId);
   const people = useMemo(() => {
     const src = (followList.data?.length ? followList.data : travelers.data) ?? [];
@@ -163,18 +169,21 @@ export default function BrowseScreen({ navigation, route }) {
     if (posts.length === 0) return { hero: null, carousel: null, trendingPosts: [], friendsPost: null, recent: [] };
     const key = (p) => `${p.source}-${p.id}`;
     const used = new Set();
-    const withPhoto = posts.filter((p) => p.photoUrls?.length);
-    const hero = withPhoto[0] ?? posts[0];
+    // A post that carries its day keeps the full card, where the route and "Try this day"
+    // live; the photo slots have no room for either.
+    const withPhoto = posts.filter((p) => p.photoUrls?.length && !(p.tripId && daysByTrip?.has(p.tripId)));
+    const hero = withPhoto[0] ?? null;
     if (hero) used.add(key(hero));
     const carousel = withPhoto.find((p) => !used.has(key(p)) && p.photoUrls.length > 1) ?? null;
     if (carousel) used.add(key(carousel));
     const trendingPosts = withPhoto.filter((p) => !used.has(key(p))).slice(0, 6);
     trendingPosts.forEach((p) => used.add(key(p)));
-    const friendsPost = withPhoto.find((p) => !used.has(key(p)) && p.photoUrls.length >= 2) ?? null;
+    // Only someone the viewer follows may appear under "Friends' activity".
+    const friendsPost = withPhoto.find((p) => !used.has(key(p)) && p.photoUrls.length >= 2 && followingIds.has(p.ownerId ?? p.author?.id)) ?? null;
     if (friendsPost) used.add(key(friendsPost));
     const recent = posts.filter((p) => !used.has(key(p)));
     return { hero, carousel, trendingPosts, friendsPost, recent };
-  }, [pill, posts]);
+  }, [pill, posts, daysByTrip, followingIds]);
 
   // Seed like state from the server once posts arrive (keyed by `${source}-${id}` so review
   // "helpful" and post likes never collide). Reviews use helpful-reactions; posts use likes.
@@ -219,8 +228,8 @@ export default function BrowseScreen({ navigation, route }) {
   }, [userId, requireAuth]);
 
   const onDeletePost = useCallback((post) => {
-    del.mutate(post.id, { onError: (e) => Alert.alert('Could not delete', String(e?.message ?? e)) });
-  }, [del]);
+    del.mutate(post.id, { onError: (e) => Alert.alert(t('feed.delErr'), errorText(e, t)) });
+  }, [del, t]);
 
   const onReport = useCallback((post) => {
     if (!requireAuth()) return;
@@ -237,12 +246,12 @@ export default function BrowseScreen({ navigation, route }) {
   }, [requireAuth, userId]);
 
   const onShare = useCallback((post) => {
-    const where = post.place ? ` at ${post.place.name}` : '';
+    const b = post.body ? `“${post.body}”` : t('feed.aMoment');
     shareContent({
-      text: `${post.body ? `"${post.body}"` : 'A spot'}${where}, on Purday`,
+      text: post.place ? t('feed.shareAt', { b, p: post.place.name }) : t('feed.shareOn', { b }),
       url: post.place ? placeLink(post.place.kind, post.place.id) : null,
     });
-  }, []);
+  }, [t]);
 
   // "Ask about this experience" — the ONLY way a new conversation starts in Purday.
   // Opens a thread that carries the post as its origin, which is what lets the server
@@ -252,10 +261,10 @@ export default function BrowseScreen({ navigation, route }) {
     if (!post?.ownerId || post.ownerId === userId) return; // nothing to ask yourself
     navigation.navigate('DmThread', {
       otherUserId: post.ownerId,
-      otherName: post.author?.name ?? 'Explorer',
+      otherName: post.author?.name ?? t('feed.explorer'),
       origin: { postId: post.id, placeName: post.placeLabel ?? post.place?.name ?? null },
     });
-  }, [navigation, requireAuth, userId]);
+  }, [navigation, requireAuth, userId, t]);
 
   const onOpenActor = useCallback((actorId) => {
     if (!actorId) return;
@@ -296,10 +305,10 @@ export default function BrowseScreen({ navigation, route }) {
     sendMessage({ senderId: userId, recipientId: authorId, body: text, storyId })
       .then(() => {
         setOpenStories(null);
-        navigation.navigate('DmThread', { otherUserId: authorId, otherName: author?.name ?? 'Chat' });
+        navigation.navigate('DmThread', { otherUserId: authorId, otherName: author?.name ?? t('feed.explorer') });
       })
-      .catch((e) => Alert.alert('Could not send', String(e?.message ?? e)));
-  }, [userId, navigation, storyPeople]);
+      .catch((e) => Alert.alert(t('feed.sendErr'), errorText(e, t)));
+  }, [userId, navigation, storyPeople, t]);
   const onOpenActivity = useCallback((a) => {
     if (a.verb === 'followed' && a.subject_id) navigation.navigate('PublicProfile', { userId: a.subject_id });
     else if (a.verb === 'shared_collection' && a.collection_id) navigation.navigate('PublicCollection', { collection: { id: a.collection_id, name: a.target_title, emoji: null } });
@@ -328,7 +337,8 @@ export default function BrowseScreen({ navigation, route }) {
       case 'on_the_way':
       case 'memory': navigation.navigate('ComposeMoment', { experienceType: key }); break;
       case 'event': navigation.navigate('OrganizerHub'); break;
-      default: navigation.navigate('Search'); break; // review / question / place
+      case 'place': setSuggestOpen(true); break;
+      default: navigation.navigate('Search'); break; // review / question: pick the place first
     }
   }, [navigation]);
 
@@ -383,39 +393,39 @@ export default function BrowseScreen({ navigation, route }) {
       <View style={styles.titleRow}>
         <View style={styles.titleLeft}>
           {navigation.canGoBack() && !isDesktop ? (
-            <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel="Back">
-              <Icon name="chevronLeft" size={24} color={colors.textHi} />
+            <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel={t('feed.back')}>
+              <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={24} color={colors.textHi} />
             </Pressable>
           ) : null}
           <View>
-            <AppText variant="display" style={styles.title}>Feed</AppText>
-            <AppText variant="label" color={colors.textLo}>See what people are experiencing</AppText>
+            <AppText variant="display" style={styles.title}>{t('feed.title')}</AppText>
+            <AppText variant="label" color={colors.textLo}>{t('feed.sub')}</AppText>
           </View>
         </View>
         <View style={styles.headerIcons}>
           {session ? (
             <>
-              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel="Notifications">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel={t('feed.notifs')}>
                 <Icon name="bell" size={19} color={colors.textHi} />
               </Pressable>
-              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel="Messages">
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel={t('feed.messages')}>
                 <Icon name="comment" size={19} color={colors.textHi} />
               </Pressable>
             </>
           ) : (
-            <Pressable style={styles.iconRound} onPress={() => navigation.navigate('SignIn')} hitSlop={6}>
-              <AppText variant="label" color={colors.textHi}>Sign in</AppText>
+            <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('SignIn')} hitSlop={6}>
+              <AppText variant="label" color={colors.textHi}>{t('feed.signIn')}</AppText>
             </Pressable>
           )}
         </View>
       </View>
 
       <View style={styles.searchRow}>
-        <Pressable style={styles.searchBox} onPress={() => navigation.navigate('Search')}>
+        <Pressable accessibilityRole="button" style={styles.searchBox} onPress={() => navigation.navigate('Search')}>
           <Icon name="search" size={17} color={colors.textMute} />
-          <AppText variant="body" color={colors.textMute}>Search posts, places, people…</AppText>
+          <AppText variant="body" color={colors.textMute}>{t('feed.search')}</AppText>
         </Pressable>
-        <Pressable accessibilityRole="button" style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel="Filters">
+        <Pressable accessibilityRole="button" style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel={t('feed.filters')}>
           <Icon name="settings" size={19} color={colors.textHi} />
         </Pressable>
       </View>
@@ -433,13 +443,13 @@ export default function BrowseScreen({ navigation, route }) {
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.pills} contentContainerStyle={styles.pillsContent}>
         {PILLS.map((p) => (
-          <Chip key={p.key} label={p.label} selected={pill === p.key} onPress={() => setPill(p.key)} />
+          <Chip key={p.key} label={t(`feed.p_${p.key}`)} selected={pill === p.key} onPress={() => setPill(p.key)} />
         ))}
       </ScrollView>
 
       {isForYou && feed.hero ? (
         <View style={styles.section}>
-          <View style={styles.sectionHead}><AppText variant="title" style={styles.sectionTitle}>Recommended for you</AppText></View>
+          <View style={styles.sectionHead}><AppText variant="title" style={styles.sectionTitle}>{t('feed.hero')}</AppText></View>
           <FeedHeroCard
             post={feed.hero}
             liked={!!likedMap[heroLikeKey]}
@@ -456,8 +466,8 @@ export default function BrowseScreen({ navigation, route }) {
       {isForYou && (trendingEvent || feed.carousel || feed.trendingPosts.length > 0) ? (
         <View style={styles.section}>
           <View style={styles.sectionHead}>
-            <AppText variant="title" style={styles.sectionTitle}>Trending today</AppText>
-            <Pressable onPress={() => setPill('trending')} hitSlop={8}><AppText variant="label" color={colors.accent}>See more</AppText></Pressable>
+            <AppText variant="title" style={styles.sectionTitle}>{t('feed.moreMoments')}</AppText>
+            
           </View>
           <TrendingRow
             event={trendingEvent}
@@ -472,9 +482,9 @@ export default function BrowseScreen({ navigation, route }) {
       {isForYou && (feed.friendsPost || activityRows.length > 0) ? (
         <View style={styles.section}>
           <View style={styles.sectionHead}>
-            <AppText variant="title" style={styles.sectionTitle}>Friends activity</AppText>
+            <AppText variant="title" style={styles.sectionTitle}>{t('feed.friends')}</AppText>
             <Pressable onPress={() => navigation.navigate('Activity')} hitSlop={8}>
-              <AppText variant="label" color={colors.accent2}>See all</AppText>
+              <AppText variant="label" color={colors.accent2}>{t('feed.all')}</AppText>
             </Pressable>
           </View>
           {feed.friendsPost ? (
@@ -487,9 +497,9 @@ export default function BrowseScreen({ navigation, route }) {
         </View>
       ) : null}
 
-      {renderKind === 'post' ? (
+      {renderKind === 'post' && (isLive || feed.recent.length > 0) ? (
         <View style={styles.sectionHead}>
-          <AppText variant="title" style={styles.sectionTitle}>{isLive ? 'Happening now' : 'Recent moments'}</AppText>
+          <AppText variant="title" style={styles.sectionTitle}>{isLive ? t('feed.happening') : t('feed.recent')}</AppText>
         </View>
       ) : null}
     </View>
@@ -510,38 +520,37 @@ export default function BrowseScreen({ navigation, route }) {
     </View>
   );
 
-  const empty = loading ? (
-    <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+  // Every post may already be in the slots above; then there is nothing missing to report.
+  const empty = !loading && isForYou && posts.length > 0 ? null : loading ? (
+    <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
   ) : isFriends && !session ? (
     <EmptyState
       glyph="🧭"
-      title="Sign in to see friends"
-      line="Follow people and see what they discover."
-      cta="Sign in"
+      title={t('feed.e1t')}
+      line={t('feed.e1l')}
+      cta={t('feed.signIn')}
       onCta={() => navigation.navigate('SignIn')}
     />
   ) : isFriends ? (
     <EmptyState
       glyph="👣"
-      title="No one to follow yet"
-      line="Follow a few explorers and their outings will show up here."
-      cta="Find explorers"
-      onCta={() => navigation.navigate('Search')}
+      title={t('feed.e2t')}
+      line={t('feed.e2l')}
     />
   ) : isLive ? (
     <EmptyState
       glyph="🌍"
-      title="Nobody is exploring nearby right now"
-      line="Be the first to leave today's story."
-      cta="Start an outing"
+      title={t('feed.e3t')}
+      line={t('feed.e3l')}
+      cta={t('feed.e3c')}
       onCta={() => navigation.navigate(userId ? 'Architect' : 'SignIn')}
     />
   ) : (
     <EmptyState
       glyph="✨"
-      title="Nothing here yet"
-      line="Share where you are and the feed starts with you."
-      cta="Share your experience"
+      title={t('feed.e4t')}
+      line={t('feed.e4l')}
+      cta={t('feed.e4c')}
       onCta={() => (userId ? setCreateOpen(true) : navigation.navigate('SignIn'))}
     />
   );
@@ -560,7 +569,7 @@ export default function BrowseScreen({ navigation, route }) {
         renderItem={renderItem}
         ListHeaderComponent={header}
         ListEmptyComponent={empty}
-        ListFooterComponent={(isFetchingNextPage || activity.isFetchingNextPage) ? <ActivityIndicator accessibilityLabel="Loading" style={styles.footer} color={colors.textLo} /> : <View style={{ height: space.xl }} />}
+        ListFooterComponent={(isFetchingNextPage || activity.isFetchingNextPage) ? <ActivityIndicator accessibilityLabel={t('err.loading')} style={styles.footer} color={colors.textLo} /> : <View style={{ height: space.xl }} />}
         onEndReached={onEndReached}
         onEndReachedThreshold={0.6}
         viewabilityConfigCallbackPairs={dwellPairs}
@@ -596,13 +605,14 @@ export default function BrowseScreen({ navigation, route }) {
         style={styles.fab}
         onPress={() => (userId ? setCreateOpen(true) : navigation.navigate('SignIn'))}
         accessibilityRole="button"
-        accessibilityLabel="Create"
+        accessibilityLabel={t('feed.create')}
       >
         <Icon name="plus" size={26} color={colors.onAccent} />
       </Pressable>}
 
       <GuestSaveToast visible={guestNote} onSignIn={() => { dismissNote(); navigation.navigate('SignIn'); }} />
 
+      <RequestPlaceModal visible={suggestOpen} onClose={() => setSuggestOpen(false)} userId={userId} market={market} />
       <CreateMenuSheet visible={createOpen} onClose={() => setCreateOpen(false)} onSelect={onCreateSelect} />
       <StoryViewer
         stories={openStories ?? []}

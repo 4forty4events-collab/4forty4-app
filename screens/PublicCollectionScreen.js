@@ -6,12 +6,15 @@ import { useCollectionItems, useCollectionBySlug } from '../lib/collections/hook
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Scrim } from '../components/ui/Scrim';
+import { imageVariant } from '../lib/images/variants';
+import { useLocale } from '../providers/LocaleProvider';
 
 // Read-only view of someone's SHARED collection (RLS lets non-owners read public
 // collections + their items). No edit affordances — that's the difference from the
 // owner's CollectionDetailScreen. Reached in-app with a `collection` object, or via
 // an inbound deep link (fourty4://c/<slug>) that carries just a `slug` to resolve.
 export default function PublicCollectionScreen({ route, navigation }) {
+  const { t, isRTL } = useLocale();
   const passed = route.params?.collection;
   const slug = route.params?.slug;
   const { data: bySlug, isLoading: slugLoading } = useCollectionBySlug(passed ? null : slug);
@@ -23,9 +26,9 @@ export default function PublicCollectionScreen({ route, navigation }) {
   if (slug && !passed && !slugLoading && !c) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <AppText variant="title">Collection unavailable</AppText>
-        <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center' }}>This collection is private or no longer shared.</AppText>
-        <TouchableOpacity onPress={() => navigation.goBack()}><AppText variant="label" color={colors.accent2}>Go back</AppText></TouchableOpacity>
+        <AppText variant="title">{t('sv.unavT')}</AppText>
+        <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center' }}>{t('sv.unav')}</AppText>
+        <TouchableOpacity onPress={() => navigation.goBack()}><AppText variant="label" color={colors.accent2}>{t('sv.goBack')}</AppText></TouchableOpacity>
       </SafeAreaView>
     );
   }
@@ -33,17 +36,17 @@ export default function PublicCollectionScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
-          <Icon name="chevronLeft" size={22} color={colors.textHi} />
+        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
+          <Icon name={isRTL ? 'chevronRight' : 'chevronLeft'} size={22} color={colors.textHi} />
         </TouchableOpacity>
-        <AppText variant="heading" numberOfLines={1} style={styles.title}>{c?.emoji ? `${c.emoji} ` : ''}{c?.name ?? 'Collection'}</AppText>
+        <AppText variant="heading" numberOfLines={1} style={styles.title}>{c?.emoji ? `${c.emoji} ` : ''}{c?.name ?? t('sv.collection')}</AppText>
         <View style={{ width: 22 }} />
       </View>
 
       {isLoading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
       ) : items.length === 0 ? (
-        <View style={styles.center}><AppText variant="body" color={colors.textLo}>This collection is empty.</AppText></View>
+        <View style={styles.center}><AppText variant="body" color={colors.textLo}>{t('sv.pubEmpty')}</AppText></View>
       ) : (
         <FlatList
           data={items}
@@ -54,10 +57,10 @@ export default function PublicCollectionScreen({ route, navigation }) {
           renderItem={({ item }) => {
             const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
             return (
-              <Pressable style={styles.tile} onPress={() => navigation.navigate('ListingDetail', { item })}>
+              <Pressable style={styles.tile} onPress={() => navigation.navigate('ListingDetail', { item })} accessibilityRole="link" accessibilityLabel={item.title}>
                 {item.imageUrl
-                  ? <Image source={{ uri: item.imageUrl }} style={styles.tileImage} />
-                  : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText></View>}
+                  ? <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
+                  : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText></View>}
                 <Scrim style={{ top: '40%' }} />
                 <View style={styles.tileCaption}><AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText></View>
               </Pressable>

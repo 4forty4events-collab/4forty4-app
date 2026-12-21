@@ -245,7 +245,7 @@ export default function SettingsScreen({ navigation }) {
               <AppText variant="bodySemi">About Purday</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
-            <TouchableOpacity accessibilityRole="link" style={styles.accountRow} onPress={() => Linking.openURL(Platform.OS === 'web' ? '/privacy' : `${webBase()}/privacy`)}>
+            <TouchableOpacity accessibilityRole="link" style={styles.accountRow} onPress={() => Linking.openURL(`${Platform.OS === 'web' ? '' : webBase()}/privacy?lang=${language}`)}>
               <AppText variant="bodySemi">Privacy policy</AppText>
             </TouchableOpacity>
           </View>

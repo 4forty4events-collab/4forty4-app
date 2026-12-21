@@ -1,6 +1,6 @@
 import React, { useCallback, useState } from 'react';
 import {
-  View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet,
+  View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -21,11 +21,12 @@ import { SavedItemMenu } from '../components/saved/SavedItemMenu';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
 import { useLocale } from '../providers/LocaleProvider';
+import { errorText } from '../lib/i18n/errors';
 
 const TABS = [
-  { key: 'favorite', label: 'Favorites' },
-  { key: 'wishlist', label: 'Wishlist' },
-  { key: 'collections', label: 'Collections' },
+  { key: 'favorite' },
+  { key: 'wishlist' },
+  { key: 'collections' },
 ];
 
 function SavedTile({ item, onOpen, onMenu, width }) {
@@ -34,10 +35,10 @@ function SavedTile({ item, onOpen, onMenu, width }) {
   return (
     <Pressable style={[styles.tile, width ? { width, flex: 0 } : null]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
-        <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={item.category ?? 'place'} />
+        <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
-          <AppText variant="label" color="#FFFFFF">{item.category ?? 'place'}</AppText>
+          <AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
         </View>
       )}
       <Scrim style={{ top: '40%' }} />
@@ -46,7 +47,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
           <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
         </View>
         {onMenu ? (
-          <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={`Actions for ${item.title}`}>
+          <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={t('sv.actions', { t: item.title })}>
             <Icon name="more" size={18} color={colors.textHi} />
           </Pressable>
         ) : null}
@@ -59,14 +60,15 @@ function SavedTile({ item, onOpen, onMenu, width }) {
 }
 
 function CollectionCard({ collection, onPress }) {
+  const { t, isRTL } = useLocale();
   return (
-    <TouchableOpacity style={styles.colCard} onPress={onPress}>
+    <TouchableOpacity style={styles.colCard} onPress={onPress} accessibilityRole="button">
       <AppText variant="display" style={styles.colEmoji}>{collection.emoji ?? '📁'}</AppText>
       <View style={{ flex: 1 }}>
         <AppText variant="bodySemi" numberOfLines={1}>{collection.is_pinned ? '★ ' : ''}{collection.name}</AppText>
-        <AppText variant="label" color={colors.textLo}>{collection.count} {collection.count === 1 ? 'place' : 'places'}</AppText>
+        <AppText variant="label" color={colors.textLo}>{collection.count === 1 ? t('sv.place1') : t('sv.placeN', { n: collection.count })}</AppText>
       </View>
-      <Icon name="chevronRight" size={18} color={colors.textMute} />
+      <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={18} color={colors.textMute} />
     </TouchableOpacity>
   );
 }
@@ -112,11 +114,11 @@ export default function SavedScreen({ navigation }) {
     } catch (e) {
       const snap = await readSnapshot(uid, `saved.${tab}`);
       if (snap) { setItems(snap.data); setOfflineAt(snap.savedAt); }
-      else setError(e.message ?? 'Could not load your saves');
+      else setError(errorText(e, t) || t('sv.loadErr'));
     } finally {
       setLoading(false);
     }
-  }, [session, sessionLoading, tab, isListTab]);
+  }, [session, sessionLoading, tab, isListTab, t]);
 
   useFocusEffect(useCallback(() => { load(); }, [load]));
 
@@ -145,21 +147,21 @@ export default function SavedScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
-        <AppText variant="title">Saved</AppText>
+        <AppText variant="title">{t('sv.title')}</AppText>
         <View style={{ flexDirection: 'row', gap: space.sm }}>
         <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Offline')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('off.title')}>
           <Icon name="download" size={20} color={colors.textHi} />
         </TouchableOpacity>
-        <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Calendar')} hitSlop={8}>
+        <TouchableOpacity style={styles.calendarBtn} onPress={() => navigation.navigate('Calendar')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('sv.calendar')}>
           <Icon name="calendar" size={20} color={colors.textHi} />
         </TouchableOpacity>
         </View>
       </View>
 
       <View style={styles.segment}>
-        {TABS.map((t) => (
-          <TouchableOpacity key={t.key} style={[styles.segmentItem, tab === t.key && styles.segmentItemActive]} onPress={() => setTab(t.key)}>
-            <AppText variant="label" color={tab === t.key ? colors.textHi : colors.textLo}>{t.label}</AppText>
+        {TABS.map(({ key }) => (
+          <TouchableOpacity key={key} style={[styles.segmentItem, tab === key && styles.segmentItemActive]} onPress={() => setTab(key)} accessibilityRole="button" aria-pressed={tab === key}>
+            <AppText variant="label" color={tab === key ? colors.textHi : colors.textLo}>{t(`sv.${key}`)}</AppText>
           </TouchableOpacity>
         ))}
       </View>
@@ -174,7 +176,7 @@ export default function SavedScreen({ navigation }) {
         </View>
       ) : tab === 'collections' ? (
         colLoading ? (
-          <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+          <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
         ) : (
           <FlatList
             key="collections"
@@ -183,13 +185,13 @@ export default function SavedScreen({ navigation }) {
             keyExtractor={(c) => c.id}
             contentContainerStyle={styles.colListContent}
             ListHeaderComponent={
-              <TouchableOpacity style={styles.newCol} onPress={() => setCreateOpen(true)}>
+              <TouchableOpacity style={styles.newCol} onPress={() => setCreateOpen(true)} accessibilityRole="button">
                 <Icon name="plus" size={18} color={colors.accent} />
-                <AppText variant="bodySemi" color={colors.accent}>New collection</AppText>
+                <AppText variant="bodySemi" color={colors.accent}>{t('sv.newCol')}</AppText>
               </TouchableOpacity>
             }
             ListEmptyComponent={
-              <AppText variant="body" color={colors.textLo} style={styles.colEmpty}>Group places into lists like “Date night” or “Weekend in Algiers”.</AppText>
+              <AppText variant="body" color={colors.textLo} style={styles.colEmpty}>{t('sv.colEmpty')}</AppText>
             }
             renderItem={({ item: c }) => (
               <CollectionCard collection={c} onPress={() => navigation.navigate('CollectionDetail', { collection: c })} />
@@ -197,11 +199,11 @@ export default function SavedScreen({ navigation }) {
           />
         )
       ) : loading ? (
-        <View style={styles.center}><ActivityIndicator accessibilityLabel="Loading" size="large" color={colors.accent} /></View>
+        <View style={styles.center}><ActivityIndicator accessibilityLabel={t('err.loading')} size="large" color={colors.accent} /></View>
       ) : error ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error}</AppText>
-          <Button label="Retry" variant="secondary" full={false} onPress={load} />
+          <Button label={t('sv.retry')} variant="secondary" full={false} onPress={load} />
         </View>
       ) : items.length === 0 ? (
         <View style={styles.center}>
@@ -245,7 +247,7 @@ export default function SavedScreen({ navigation }) {
       <CollectionFormModal
         visible={createOpen}
         submitting={createCollection.isPending}
-        onSubmit={(data) => createCollection.mutate(data, { onSuccess: () => setCreateOpen(false) })}
+        onSubmit={(data) => createCollection.mutate(data, { onSuccess: () => setCreateOpen(false), onError: (e) => Alert.alert(t('sv.changeErr'), errorText(e, t)) })}
         onClose={() => setCreateOpen(false)}
       />
     </SafeAreaView>

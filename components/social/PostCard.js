@@ -1,23 +1,25 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Image, Pressable, Animated, Easing, Alert, StyleSheet } from 'react-native';
 import { Image as ExpoImage } from 'expo-image';
-import { CATEGORY_COLORS, categoryLabel, categoryInk } from '../../lib/categories';
+import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { experienceBadge, placeLabel, resolveExperience } from '../../lib/social/experiences';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
 import { Icon } from '../ui/Icon';
 import { DayRibbon } from './DayRibbon';
+import { useLocale } from '../../providers/LocaleProvider';
+import { intlLocale } from '../../lib/i18n/intl';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 
 // Compact "time ago" — chronological context, not precise timestamps.
-export function timeAgo(iso) {
+export function timeAgo(iso, t) {
   if (!iso) return '';
   const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
-  if (s < 60) return 'just now';
-  const m = Math.floor(s / 60); if (m < 60) return `${m}m ago`;
-  const h = Math.floor(m / 60); if (h < 24) return `${h}h ago`;
-  const d = Math.floor(h / 24); if (d < 7) return `${d}d ago`;
-  const w = Math.floor(d / 7); if (w < 5) return `${w}w ago`;
-  return new Date(iso).toLocaleDateString();
+  if (s < 60) return t('feed.now');
+  const m = Math.floor(s / 60); if (m < 60) return t('feed.m', { n: m });
+  const h = Math.floor(m / 60); if (h < 24) return t('feed.h', { n: h });
+  const d = Math.floor(h / 24); if (d < 7) return t('feed.d', { n: d });
+  const w = Math.floor(d / 7); if (w < 5) return t('feed.w', { n: w });
+  return new Date(iso).toLocaleDateString(intlLocale());
 }
 
 export function Avatar({ url, name, size = 38 }) {
@@ -46,6 +48,7 @@ export function VerifiedBadge({ size = 15 }) {
 // (resolveExperience), a post stops animating on its own once its claim expires; nothing
 // keeps pulsing at you a day later.
 export function ExperiencePill({ badge, style }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const v = useRef(new Animated.Value(0)).current;
   const animated = !!badge && (badge.key === 'live' || badge.key === 'on_the_way');
@@ -64,6 +67,7 @@ export function ExperiencePill({ badge, style }) {
 
   if (!badge) return null;
   const solid = badge.key === 'live' && badge.verified;
+  const label = t(solid ? 'exp.live_verified' : `exp.${badge.key}`);
 
   // Live breathes in place; on-the-way slides a couple of points, like something moving.
   const motion = !animated || reduced ? {} : badge.key === 'live'
@@ -73,9 +77,8 @@ export function ExperiencePill({ badge, style }) {
   return (
     <Animated.View
       accessible
-      // The glyph is decorative; the words carry the meaning. "Live verified" reads as
-      // the claim it is, rather than "green circle, LIVE VERIFIED".
-      accessibilityLabel={solid ? 'Live now, location verified' : badge.label.toLowerCase()}
+      // The glyph is decorative; the words carry the meaning.
+      accessibilityLabel={label}
       style={[
         styles.expPill,
         solid ? { backgroundColor: badge.color, borderColor: badge.color } : { borderColor: `${badge.color}99` },
@@ -84,7 +87,7 @@ export function ExperiencePill({ badge, style }) {
       ]}
     >
       <AppText style={styles.expGlyph}>{badge.glyph}</AppText>
-      <AppText variant="caption" color={solid ? '#08130A' : badge.color}>{badge.label}</AppText>
+      <AppText variant="caption" color={solid ? '#08130A' : badge.color}>{label}</AppText>
     </Animated.View>
   );
 }
@@ -92,6 +95,7 @@ export function ExperiencePill({ badge, style }) {
 // A heart that fills rather than blinks. One spring on the way in, nothing on the way
 // out — un-liking shouldn't be celebrated.
 function LikeButton({ liked, count, onPress }) {
+  const { t } = useLocale();
   const reduced = useReducedMotion();
   const v = useRef(new Animated.Value(1)).current;
   const first = useRef(true);
@@ -104,7 +108,7 @@ function LikeButton({ liked, count, onPress }) {
   }, [liked, reduced, v]);
 
   return (
-    <Pressable style={styles.action} onPress={onPress} hitSlop={10} accessibilityRole="button" accessibilityLabel={liked ? 'Unlike' : 'Like'}>
+    <Pressable style={styles.action} onPress={onPress} hitSlop={10} accessibilityRole="button" aria-pressed={!!liked} accessibilityLabel={liked ? t('feed.unlike') : t('feed.like')}>
       <Animated.View style={{ transform: [{ scale: v }] }}>
         <Icon name="heart" size={20} fill={liked} color={liked ? colors.danger : colors.textLo} />
       </Animated.View>
@@ -117,6 +121,7 @@ function LikeButton({ liked, count, onPress }) {
 // how far, when — before it ever gets to the caption. That ordering is the difference
 // between "someone posted a photo" and "something is happening near me".
 function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onManagePerson, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk, onTagPeople, taggedPeople, day, onTryDay }) {
+  const { t } = useLocale();
   const { author, place, body, photoUrls = [], rating, helpfulCount = 0 } = post;
   const uri = photoUrls[0];
   const likeCount = helpfulCount + (liked ? 1 : 0);
@@ -135,7 +140,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
   const context = [
     where,
     distance,
-    timeAgo(post.createdAt),
+    timeAgo(post.createdAt, t),
   ].filter(Boolean).join('  ·  ');
 
   return (
@@ -144,10 +149,10 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         <Avatar url={author?.avatarUrl} name={author?.name} />
         <View style={styles.headerText}>
           <View style={styles.nameRow}>
-            <AppText variant="bodySemi" numberOfLines={1}>{author?.name || 'Someone'}</AppText>
+            <AppText variant="bodySemi" numberOfLines={1}>{author?.name || t('feed.someone')}</AppText>
             {verified ? <VerifiedBadge /> : null}
           </View>
-          <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt)}</AppText>
+          <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt, t)}</AppText>
         </View>
         {/* The menu now shows on review-posts too, not just moments. It used to be
             gated on source === 'post' because Report targets a `posts` row and a
@@ -157,24 +162,24 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         <Pressable
           hitSlop={10}
           accessibilityRole="button"
-          accessibilityLabel="Post options"
+          accessibilityLabel={t('feed.options')}
           onPress={() => (canDelete
-            ? Alert.alert('Your experience', null, [
+            ? Alert.alert(t('feed.yours'), null, [
                 ...(post.source === 'post' && onTagPeople
-                  ? [{ text: 'Tag people', onPress: () => onTagPeople(post) }]
+                  ? [{ text: t('feed.tag'), onPress: () => onTagPeople(post) }]
                   : []),
-                { text: 'Delete', style: 'destructive', onPress: () => onDelete?.(post) },
-                { text: 'Cancel', style: 'cancel' },
+                { text: t('feed.del'), style: 'destructive', onPress: () => onDelete?.(post) },
+                { text: t('feed.cancel'), style: 'cancel' },
               ])
-            : Alert.alert('Experience', null, [
+            : Alert.alert(t('feed.post'), null, [
                 // Reporting the CONTENT only applies to a real posts row.
                 ...(post.source === 'post'
-                  ? [{ text: 'Report this post', style: 'destructive', onPress: () => onReport?.(post) }]
+                  ? [{ text: t('feed.report'), style: 'destructive', onPress: () => onReport?.(post) }]
                   : []),
-                { text: 'Mute, block or report ' + (post.author?.name || 'this person'),
+                { text: t('feed.manage', { n: post.author?.name || t('feed.thisPerson') }),
                   style: 'destructive',
                   onPress: () => onManagePerson?.(post) },
-                { text: 'Cancel', style: 'cancel' },
+                { text: t('feed.cancel'), style: 'cancel' },
               ]))}
         >
           <Icon name="more" size={18} color={colors.textLo} />
@@ -202,7 +207,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           <View style={styles.placePill}>
             <Icon name="pin" size={12} color={colors.textHi} />
             <AppText variant="caption" color={colors.textHi} numberOfLines={1} style={styles.placeText}>
-              {badge?.verified ? `Verified at ${where}` : [where, place?.city].filter(Boolean).join(', ')}
+              {badge?.verified ? t('feed.verifiedAt', { p: where }) : [where, place?.city].filter(Boolean).join(', ')}
             </AppText>
           </View>
         ) : null}
@@ -213,7 +218,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         <View style={styles.contextRow}>
           <AppText variant="caption" color={colors.textLo} numberOfLines={1} style={styles.contextText}>{context}</AppText>
           {walk && expKey !== 'memory' ? (
-            <AppText variant="caption" color={colors.accent2}>{walk} min walk</AppText>
+            <AppText variant="caption" color={colors.accent2}>{t('feed.walk', { n: walk })}</AppText>
           ) : null}
         </View>
       ) : null}
@@ -225,7 +230,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           gate. The parent supplies the list; a card with no tags renders nothing. */}
       {taggedPeople?.length ? (
         <AppText variant="label" color={colors.textLo} numberOfLines={1} style={styles.withRow}>
-          with {taggedPeople.map((t) => t.name ?? 'an explorer').join(', ')}
+          {t('feed.with', { n: taggedPeople.map((p) => p.name ?? t('feed.explorer')).join(', ') })}
         </AppText>
       ) : null}
 
@@ -235,24 +240,25 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
       <View style={styles.actions}>
         <LikeButton liked={liked} count={likeCount} onPress={() => onToggleLike(post, !liked)} />
         {post.source === 'post' ? (
-          <Pressable style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Comments">
+          <Pressable style={styles.action} onPress={() => onOpenComments?.(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('feed.comments')}>
             <Icon name="comment" size={19} color={colors.textLo} />
             {post.commentCount > 0 ? <AppText variant="label" color={colors.textLo}>{post.commentCount}</AppText> : null}
           </Pressable>
         ) : null}
-        <Pressable style={styles.action} onPress={() => onShare(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Share">
+        <Pressable style={styles.action} onPress={() => onShare(post)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('feed.share')}>
           <Icon name="share" size={18} color={colors.textLo} />
         </Pressable>
-        <Pressable style={styles.action} onPress={() => onToggleSave(place, !saved)} hitSlop={10} accessibilityRole="button" accessibilityState={{ selected: !!saved }} aria-pressed={!!saved} accessibilityLabel={saved ? 'Remove from saved' : 'Save this place'}>
+        {/* Saving and going need a place; a post without one gets neither control. */}
+        {place?.id ? <Pressable style={styles.action} onPress={() => onToggleSave(place, !saved)} hitSlop={10} accessibilityRole="button" accessibilityState={{ selected: !!saved }} aria-pressed={!!saved} accessibilityLabel={t(saved ? 'feed.unsave' : 'feed.save', { p: place.title ?? place.name ?? where })}>
           <Icon name="bookmark" size={19} fill={saved} color={saved ? colors.accent : colors.textLo} />
-        </Pressable>
+        </Pressable> : null}
         <View style={styles.spacer} />
         {/* "Can I go there?" — the recreate affordance. A post is not an itinerary, so this
             opens the place rather than pretending a single stop can be cloned. */}
-        <Pressable style={styles.openBtn} onPress={() => onOpenPlace(place)} accessibilityRole="button" accessibilityLabel="Open this place">
+        {place?.id ? <Pressable style={styles.openBtn} onPress={() => onOpenPlace(place)} accessibilityRole="button">
           <Icon name="pin" size={14} color={colors.onAccent} />
-          <AppText variant="label" color={colors.onAccent}>Take me there</AppText>
-        </Pressable>
+          <AppText variant="label" color={colors.onAccent}>{t('feed.open')}</AppText>
+        </Pressable> : null}
       </View>
 
       {/* "Ask about this" — how conversations START in Purday. Not a Message button on a
@@ -260,10 +266,10 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           thread carries that origin. Only on real posts (review-posts live in another
           table) and never on your own. */}
       {onAsk && post.source === 'post' ? (
-        <Pressable style={styles.askBtn} onPress={() => onAsk(post)} accessibilityRole="button" accessibilityLabel="Ask about this experience">
+        <Pressable style={styles.askBtn} onPress={() => onAsk(post)} accessibilityRole="button">
           <Icon name="comment" size={14} color={colors.accent2} />
           <AppText variant="label" color={colors.accent2}>
-            {expKey === 'live' ? 'Ask how it is right now' : 'Ask about this experience'}
+            {expKey === 'live' ? t('feed.askNow') : t('feed.ask')}
           </AppText>
         </Pressable>
       ) : null}
@@ -271,7 +277,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
       {(place?.category || rating != null) ? (
         <View style={styles.tags}>
           {place?.category ? (
-            <View style={[styles.tag, { borderColor: accent }]}><AppText variant="caption" color={categoryInk(place.category)}>{categoryLabel(place.category)}</AppText></View>
+            <View style={[styles.tag, { borderColor: accent }]}><AppText variant="caption" color={categoryInk(place.category)}>{t(`now.c_${place.category}`)}</AppText></View>
           ) : null}
           {rating != null ? (
             <View style={styles.tag}><AppText variant="caption" color={colors.star}>{`★ ${Number(rating).toFixed(1)}`}</AppText></View>

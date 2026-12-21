@@ -3,37 +3,39 @@ import { View, ScrollView, Image, Pressable, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
 
 const isVerified = (post) => post.author?.trustTier && post.author.trustTier !== 'standard';
 
 const CARD_W = 264;
 
-function startsIn(iso) {
-  if (!iso) return 'Upcoming';
+function startsIn(iso, t) {
+  if (!iso) return t('feed.evUp');
   const diff = (new Date(iso).getTime() - Date.now()) / 1000;
-  if (diff <= 0) return 'Happening now';
+  if (diff <= 0) return t('feed.evNow');
   const h = Math.floor(diff / 3600);
-  if (h < 1) return `Starts in ${Math.max(1, Math.floor(diff / 60))} min`;
-  if (h < 24) return `Starts in ${h}h`;
-  return `Starts in ${Math.floor(h / 24)}d`;
+  if (h < 1) return t('feed.evM', { n: Math.max(1, Math.floor(diff / 60)) });
+  if (h < 24) return t('feed.evH', { n: h });
+  return t('feed.evD', { n: Math.floor(h / 24) });
 }
 
-function handleOf(name) {
-  return `@${(name || 'someone').replace(/\s+/g, '')}`;
+function handleOf(name, t) {
+  return `@${(name || t('feed.someone')).replace(/\s+/g, '')}`;
 }
 
-// EVENT — real upcoming event. Solid Join CTA.
+// EVENT — real upcoming event. The button opens its page (there is no in-app joining).
 function EventCard({ event, onOpen }) {
+  const { t } = useLocale();
   const uri = event.imageUrl;
   return (
-    <Pressable style={styles.card} onPress={() => onOpen?.(event)}>
+    <Pressable style={styles.card} onPress={() => onOpen?.(event)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
-      <View style={styles.tagTL}><AppText variant="caption" color={colors.onAccent}>EVENT</AppText></View>
+      <View style={styles.tagTL}><AppText variant="caption" color={colors.onAccent}>{t('feed.event')}</AppText></View>
       <LinearGradient colors={['transparent', 'rgba(11,18,32,0.95)']} style={styles.footScrim}>
-        <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{event.title || 'Event'}</AppText>
-        <AppText variant="caption" color="rgba(255,255,255,0.8)" numberOfLines={1}>{startsIn(event.startTime)}</AppText>
-        <View style={styles.joinBtn}><AppText variant="label" color={colors.onAccent}>Join Event</AppText></View>
+        <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{event.title || t('feed.event')}</AppText>
+        <AppText variant="caption" color="rgba(255,255,255,0.8)" numberOfLines={1}>{startsIn(event.startTime, t)}</AppText>
+        <View style={styles.joinBtn}><AppText variant="label" color={colors.onAccent}>{t('feed.seeEvent')}</AppText></View>
       </LinearGradient>
     </Pressable>
   );
@@ -42,17 +44,18 @@ function EventCard({ event, onOpen }) {
 // CAROUSEL — a real post with multiple photos. Pagination dots + arrow helper hint the
 // gallery; tapping opens the post's place.
 function CarouselCard({ post, onOpen }) {
+  const { t } = useLocale();
   const uri = post.photoUrls[0];
   const n = post.photoUrls.length;
   return (
-    <Pressable style={styles.card} onPress={() => onOpen?.(post)}>
+    <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <View style={styles.arrow}><Icon name="chevronRight" size={18} color="#fff" /></View>
       <LinearGradient colors={['rgba(11,18,32,0.55)', 'transparent', 'rgba(11,18,32,0.95)']} style={styles.fullScrim}>
         <View style={styles.byline}>
-          <AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
-          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
         </View>
         <View style={styles.grow} />
         <View style={styles.dots}>
@@ -60,7 +63,7 @@ function CarouselCard({ post, onOpen }) {
             <View key={i} style={[styles.dot, i === 0 && styles.dotOn]} />
           ))}
         </View>
-        <AppText variant="bodySemi" color="#fff" numberOfLines={2}>{post.body || 'A little gallery'}</AppText>
+        <AppText variant="bodySemi" color="#fff" numberOfLines={2}>{post.body || t('feed.aMoment')}</AppText>
       </LinearGradient>
     </Pressable>
   );
@@ -68,18 +71,19 @@ function CarouselCard({ post, onOpen }) {
 
 // PHOTO — a standard single-photo post, compact.
 function PhotoCard({ post, onOpen }) {
+  const { t } = useLocale();
   const uri = post.photoUrls[0];
   return (
-    <Pressable style={styles.card} onPress={() => onOpen?.(post)}>
+    <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
       {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <LinearGradient colors={['transparent', 'rgba(11,18,32,0.95)']} style={styles.footScrim}>
         <View style={styles.byline}>
           <Avatar url={post.author?.avatarUrl} name={post.author?.name} size={22} />
-          <AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name, t)}</AppText>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
-          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
         </View>
-        <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{post.body || 'A moment'}</AppText>
+        <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{post.body || t('feed.aMoment')}</AppText>
         <View style={styles.metaRow}>
           <View style={styles.meta}><Icon name="heart" size={13} color="rgba(255,255,255,0.85)" /><AppText variant="caption" color="rgba(255,255,255,0.85)">{post.helpfulCount ?? 0}</AppText></View>
           <View style={styles.meta}><Icon name="comment" size={13} color="rgba(255,255,255,0.85)" /><AppText variant="caption" color="rgba(255,255,255,0.85)">{post.commentCount ?? 0}</AppText></View>

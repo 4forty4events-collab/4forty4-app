@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
-import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, StyleSheet } from 'react-native';
+import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { useCollections, useItemCollections, useToggleCollectionItem, useCreateCollection } from '../../lib/collections/hooks';
 import { CollectionFormModal } from './CollectionFormModal';
 
@@ -10,6 +12,7 @@ import { CollectionFormModal } from './CollectionFormModal';
 // A "New collection" row opens the form and, on create, drops the item straight in
 // — the common one-shot flow (make a list AND add to it in a single gesture).
 export function AddToCollectionSheet({ visible, onClose, userId, item }) {
+  const { t } = useLocale();
   const kind = item?.kind;
   const id = item?.id;
   const { data: collections = [], isLoading } = useCollections(userId);
@@ -20,15 +23,18 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
 
   const inSet = (cid) => !!memberIds?.has(cid);
 
+  const fail = (e) => Alert.alert(t('sv.changeErr'), errorText(e, t));
   const onToggle = (cid) => {
     if (!id) return;
-    toggle.mutate({ collectionId: cid, kind, id, add: !inSet(cid) });
+    toggle.mutate({ collectionId: cid, kind, id, add: !inSet(cid) }, { onError: fail });
   };
 
   const onCreate = async ({ name, emoji }) => {
-    const created = await createCollection.mutateAsync({ name, emoji });
-    setFormOpen(false);
-    if (created?.id && id) toggle.mutate({ collectionId: created.id, kind, id, add: true });
+    try {
+      const created = await createCollection.mutateAsync({ name, emoji });
+      setFormOpen(false);
+      if (created?.id && id) toggle.mutate({ collectionId: created.id, kind, id, add: true }, { onError: fail });
+    } catch (e) { fail(e); }
   };
 
   return (
@@ -36,27 +42,27 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
       <TouchableOpacity style={styles.backdrop} activeOpacity={1} onPress={onClose} />
       <View style={styles.sheet}>
         <View style={styles.handle} />
-        <AppText variant="title">Save to collection</AppText>
+        <AppText variant="title">{t('sv.saveTo')}</AppText>
         {item?.title ? <AppText variant="body" color={colors.textLo} numberOfLines={1} style={styles.sub}>{item.title}</AppText> : null}
 
         {!userId ? (
-          <AppText variant="body" color={colors.textLo} style={styles.empty}>Sign in to build collections.</AppText>
+          <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('sv.signIn')}</AppText>
         ) : isLoading ? (
-          <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={{ marginVertical: 24 }} />
+          <ActivityIndicator accessibilityLabel={t('err.loading')} color={colors.accent} style={{ marginVertical: 24 }} />
         ) : (
           <FlatList
             data={collections}
             keyExtractor={(c) => c.id}
             style={{ maxHeight: 340 }}
-            ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>No collections yet — create your first below.</AppText>}
+            ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>{t('sv.noneYet')}</AppText>}
             renderItem={({ item: c }) => {
               const active = inSet(c.id);
               return (
-                <TouchableOpacity style={styles.row} onPress={() => onToggle(c.id)}>
+                <TouchableOpacity style={styles.row} onPress={() => onToggle(c.id)} accessibilityRole="checkbox" accessibilityState={{ checked: active }} aria-checked={active}>
                   <AppText variant="title" style={styles.rowEmoji}>{c.emoji ?? '📁'}</AppText>
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>
-                    <AppText variant="label" color={colors.textLo}>{c.count} {c.count === 1 ? 'place' : 'places'}</AppText>
+                    <AppText variant="label" color={colors.textLo}>{c.count === 1 ? t('sv.place1') : t('sv.placeN', { n: c.count })}</AppText>
                   </View>
                   <View style={[styles.check, active && styles.checkActive]}>
                     {active && <Icon name="check" size={15} color={colors.onAccent} />}
@@ -67,13 +73,15 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
           />
         )}
 
-        <TouchableOpacity style={styles.newRow} onPress={() => setFormOpen(true)}>
-          <Icon name="plus" size={18} color={colors.accent} />
-          <AppText variant="bodySemi" color={colors.accent}>New collection</AppText>
-        </TouchableOpacity>
+        {userId ? (
+          <TouchableOpacity style={styles.newRow} onPress={() => setFormOpen(true)} accessibilityRole="button">
+            <Icon name="plus" size={18} color={colors.accent} />
+            <AppText variant="bodySemi" color={colors.accent}>{t('sv.newCol')}</AppText>
+          </TouchableOpacity>
+        ) : null}
 
-        <TouchableOpacity style={styles.done} onPress={onClose}>
-          <AppText variant="label" color={colors.textLo}>Done</AppText>
+        <TouchableOpacity style={styles.done} onPress={onClose} accessibilityRole="button">
+          <AppText variant="label" color={colors.textLo}>{t('sv.done')}</AppText>
         </TouchableOpacity>
       </View>
 

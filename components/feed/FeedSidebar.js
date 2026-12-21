@@ -10,6 +10,7 @@ import { Button } from '../ui/Button';
 import { useActiveTravelers } from '../../lib/social/hooks';
 import { discoveryService } from '../../lib/discovery/services/discoveryService';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
+import { useLocale } from '../../providers/LocaleProvider';
 import { formatEventDate } from '../discovery/ExperienceCard';
 
 function Card({ title, children, action }) {
@@ -25,21 +26,22 @@ function Card({ title, children, action }) {
 }
 
 export function FeedSidebar({ navigation, userId, market, onCreate }) {
+  const { t, isRTL } = useLocale();
   const { data: people = [] } = useActiveTravelers(market, userId);
   const tonightQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
   const { items: events = [] } = useDiscovery(tonightQuery, { staleTime: 120_000 });
 
   return (
     <ScrollView style={styles.col} contentContainerStyle={styles.colContent} showsVerticalScrollIndicator={false}>
-      <Card title="Share where you are">
-        <AppText variant="body" color={colors.textLo}>A photo and a line about a place helps the next person decide.</AppText>
-        <Button label={userId ? 'Post a moment' : 'Sign in to post'} onPress={onCreate} />
+      <Card title={t('feed.sideT')}>
+        <AppText variant="body" color={colors.textLo}>{t('feed.sideB')}</AppText>
+        <Button label={userId ? t('feed.postMoment') : t('feed.signPost')} onPress={onCreate} />
       </Card>
 
       {events.length ? (
         <Card
-          title="Coming up"
-          action={<Pressable onPress={() => navigation.navigate('DailyPulse')} hitSlop={8} accessibilityRole="link"><AppText variant="label" color={colors.accent2}>All events</AppText></Pressable>}
+          title={t('feed.coming')}
+          action={<Pressable onPress={() => navigation.navigate('DailyPulse')} hitSlop={8} accessibilityRole="link"><AppText variant="label" color={colors.accent2}>{t('feed.allEvents')}</AppText></Pressable>}
         >
           {events.slice(0, 4).map((e) => (
             <Pressable
@@ -61,27 +63,27 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
       ) : null}
 
       {people.length ? (
-        <Card title="Active in your city">
+        <Card title={t('feed.active')}>
           {people.slice(0, 6).map((p) => (
             <Pressable
               key={p.id}
               onPress={() => navigation.navigate('PublicProfile', { userId: p.id })}
               accessibilityRole="link"
-              accessibilityLabel={`${p.full_name || 'Traveler'} profile`}
+              accessibilityLabel={t('feed.profileOf', { n: p.full_name || t('ui.traveler') })}
               style={({ hovered }) => [styles.row, hovered && styles.rowHover]}
             >
               {p.avatar_url
                 ? <Image source={{ uri: p.avatar_url }} style={styles.avatar} />
                 : <View style={[styles.avatar, styles.avatarFallback]}><AppText variant="label">{(p.full_name || 'T').slice(0, 1).toUpperCase()}</AppText></View>}
-              <AppText variant="bodyMed" numberOfLines={1} style={{ flex: 1 }}>{p.full_name || 'Traveler'}</AppText>
-              <Icon name="chevronRight" size={16} color={colors.textMute} />
+              <AppText variant="bodyMed" numberOfLines={1} style={{ flex: 1 }}>{p.full_name || t('ui.traveler')}</AppText>
+              <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textMute} />
             </Pressable>
           ))}
         </Card>
       ) : null}
 
       <View style={styles.links}>
-        {[['Community safety', 'Safety'], ['Help & support', 'Support'], ['About Purday', 'About']].map(([label, route]) => (
+        {[[t('feed.safety'), 'Safety'], [t('feed.help'), 'Support'], [t('feed.about'), 'About']].map(([label, route]) => (
           <Pressable key={route} onPress={() => navigation.navigate(route)} accessibilityRole="link" hitSlop={6}>
             <AppText variant="label" color={colors.textMute}>{label}</AppText>
           </Pressable>

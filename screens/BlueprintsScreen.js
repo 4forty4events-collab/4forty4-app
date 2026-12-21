@@ -11,6 +11,7 @@ import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { useLocale } from '../providers/LocaleProvider';
+import { errorText } from '../lib/i18n/errors';
 
 const COVER_FALLBACK = ['#3A2350', '#7A2A57', '#B8532E'];
 const SCRIM = ['rgba(8,12,20,0)', 'rgba(8,12,20,0.4)', 'rgba(8,12,20,0.93)'];
@@ -50,11 +51,8 @@ export default function BlueprintsScreen({ navigation }) {
     rate.mutate({ tripId, stars });
   };
 
-  // Cloning gets a staged progress sheet rather than a spinner — it's the moment a
-  // stranger's perfect day becomes yours, and it should feel like it's being built.
-  // The steps are the real phases of the work (see CloneProgress); the sheet stays up
-  // until the server actually answers, and holds a beat on "done" so the completion
-  // registers before the workspace slides in.
+  // While clone_trip runs: a loading sheet (see CloneProgress). The tick shows only once
+  // the server has returned the new outing, then the workspace opens.
   const onClone = (bp) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
     Alert.alert(t('bp.cloneQ'), t('bp.cloneBody', { t: bp.title }), [
@@ -75,7 +73,7 @@ export default function BlueprintsScreen({ navigation }) {
             },
             onError: (e) => {
               setCloningId(null); setCloneDone(false);
-              Alert.alert(t('bp.cloneErr'), String(e?.message ?? e));
+              Alert.alert(t('bp.cloneErr'), errorText(e, t));
             },
           });
         },

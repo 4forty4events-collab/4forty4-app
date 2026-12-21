@@ -11,12 +11,15 @@ import { useCreateStory } from '../lib/social/hooks';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
+import { useLocale } from '../providers/LocaleProvider';
+import { errorText } from '../lib/i18n/errors';
 
 // Story builder — ONE photo + optional caption, posted as an ephemeral Story (24h),
 // NOT a feed post (that separation is the whole point of Stage 2). The photo uploads
 // to R2 as soon as it's picked, so "Share" only writes the tiny stories row. The
 // preview is full-bleed on black, mirroring how the viewer renders it.
 export default function ComposeStoryScreen({ navigation }) {
+  const { t, isRTL } = useLocale();
   const { session } = useSession();
   const { market } = useMarket();
   const userId = session?.user?.id ?? null;
@@ -29,7 +32,7 @@ export default function ComposeStoryScreen({ navigation }) {
 
   const pick = async () => {
     const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (!perm.granted) { Alert.alert('Permission needed', 'Allow photo access to add a story.'); return; }
+    if (!perm.granted) { Alert.alert(t('mom.permTitle'), t('mom.permBody')); return; }
     const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.9 });
     if (res.canceled) return;
     const asset = res.assets[0];
@@ -42,7 +45,7 @@ export default function ComposeStoryScreen({ navigation }) {
       const url = await uploadBlobToR2(blob, 'image/jpeg');
       setMediaUrl(url);
     } catch (e) {
-      Alert.alert('Upload failed', String(e.message ?? e));
+      Alert.alert(t('mom.uploadFail'), errorText(e, t));
       setUri(null);
     } finally {
       setUploading(false);
@@ -51,12 +54,12 @@ export default function ComposeStoryScreen({ navigation }) {
 
   const share = () => {
     if (!userId) { navigation.navigate('SignIn'); return; }
-    if (!mediaUrl) { Alert.alert('Add a photo', 'A story needs a photo.'); return; }
+    if (!mediaUrl) { Alert.alert(t('mom.storyNeedT'), t('mom.storyNeed')); return; }
     create.mutate(
       { userId, mediaUrl, caption, market },
       {
         onSuccess: () => navigation.goBack(),
-        onError: (e) => Alert.alert('Could not post', String(e.message ?? e)),
+        onError: (e) => Alert.alert(t('mom.storyFail'), errorText(e, t)),
       },
     );
   };
@@ -65,8 +68,8 @@ export default function ComposeStoryScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right', 'bottom']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10}><Icon name="close" size={22} color="#fff" /></Pressable>
-          <AppText variant="heading" color="#fff">New story</AppText>
+          <Pressable onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color="#fff" /></Pressable>
+          <AppText variant="heading" color="#fff">{t('mom.storyTitle')}</AppText>
           <View style={{ width: 22 }} />
         </View>
 
@@ -75,7 +78,7 @@ export default function ComposeStoryScreen({ navigation }) {
             <>
               <Image source={{ uri }} style={StyleSheet.absoluteFill} blurRadius={24} resizeMode="cover" />
               <Image source={{ uri }} style={StyleSheet.absoluteFill} resizeMode="contain" />
-              {uploading ? <View style={styles.stageOverlay}><ActivityIndicator accessibilityLabel="Loading" color="#fff" /></View> : null}
+              {uploading ? <View style={styles.stageOverlay}><ActivityIndicator accessibilityLabel={t('err.loading')} color="#fff" /></View> : null}
               {caption ? (
                 <View style={styles.captionPreview} pointerEvents="none">
                   <AppText variant="body" color="#fff" style={styles.captionPreviewText}>{caption}</AppText>
@@ -83,11 +86,11 @@ export default function ComposeStoryScreen({ navigation }) {
               ) : null}
             </>
           ) : (
-            <Pressable style={styles.pickArea} onPress={pick} disabled={uploading}>
-              {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : (
+            <Pressable accessibilityRole="button" style={styles.pickArea} onPress={pick} disabled={uploading}>
+              {uploading ? <ActivityIndicator accessibilityLabel={t('err.loading')} color={colors.accent} /> : (
                 <>
                   <Icon name="image" size={40} color={colors.textLo} />
-                  <AppText variant="body" color={colors.textLo} style={styles.pickHint}>Tap to pick a photo</AppText>
+                  <AppText variant="body" color={colors.textLo} style={styles.pickHint}>{t('mom.storyPick')}</AppText>
                 </>
               )}
             </Pressable>
@@ -96,10 +99,11 @@ export default function ComposeStoryScreen({ navigation }) {
 
         {uri ? (
           <TextInput
-            style={styles.caption}
+            style={[styles.caption, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
             value={caption}
             onChangeText={setCaption}
-            placeholder="Add a caption (optional)"
+            placeholder={t('mom.storyCap')}
+            accessibilityLabel={t('mom.storyCap')}
             placeholderTextColor="rgba(255,255,255,0.55)"
             maxLength={200}
           />
@@ -107,9 +111,9 @@ export default function ComposeStoryScreen({ navigation }) {
 
         <View style={styles.footer}>
           {uri
-            ? <Pressable onPress={pick} disabled={uploading} hitSlop={8}><AppText variant="label" color={colors.textLo}>Replace photo</AppText></Pressable>
+            ? <Pressable onPress={pick} disabled={uploading} hitSlop={8}><AppText variant="label" color={colors.textLo}>{t('mom.storyReplace')}</AppText></Pressable>
             : <View />}
-          <Button label="Share to story" full={false} loading={create.isPending} disabled={!mediaUrl || uploading} onPress={share} />
+          <Button label={t('mom.storyShare')} full={false} loading={create.isPending} disabled={!mediaUrl || uploading} onPress={share} />
         </View>
       </KeyboardAwareView>
     </SafeAreaView>

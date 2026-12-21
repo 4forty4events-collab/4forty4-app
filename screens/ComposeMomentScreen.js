@@ -19,6 +19,7 @@ import { VerifiedCelebration } from '../components/social/VerifiedCelebration';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
+import { errorText } from '../lib/i18n/errors';
 
 const MAX_PHOTOS = 4;
 
@@ -46,7 +47,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
   // the end-of-outing summary is that missing entry point.
   const tripId = route?.params?.tripId ?? null;
   const tripTitle = route?.params?.tripTitle ?? null;
-  const { t } = useLocale();
+  const { t, isRTL } = useLocale();
   // Owners of a private outing may also share its route: the post then shows the day and
   // anyone can copy it (it becomes a public blueprint). Off by default, never implied.
   const tripMeta = useQuery({
@@ -74,7 +75,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
   const addPhoto = async () => {
     if (photoUrls.length >= MAX_PHOTOS) return;
     const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (!perm.granted) { Alert.alert('Permission needed', 'Allow photo access to add a photo.'); return; }
+    if (!perm.granted) { Alert.alert(t('mom.permTitle'), t('mom.permBody')); return; }
     const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.9 });
     if (res.canceled) return;
     const asset = res.assets[0];
@@ -85,7 +86,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
       const url = await uploadBlobToR2(blob, 'image/jpeg');
       setPhotoUrls((p) => [...p, url]);
     } catch (e) {
-      Alert.alert('Upload failed', String(e.message ?? e));
+      Alert.alert(t('mom.uploadFail'), errorText(e, t));
     } finally {
       setUploading(false);
     }
@@ -104,7 +105,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
 
   const submit = async () => {
     if (!userId) { navigation.navigate('SignIn'); return; }
-    if (!hasContent) { Alert.alert('Add something', 'Share a photo or a few words.'); return; }
+    if (!hasContent) { Alert.alert(t('mom.needTitle'), t('mom.needBody')); return; }
     if (needsPlace) { setPickerOpen(true); return; }
 
     // Last chance to get a fix — without one, a live claim can only be a memory.
@@ -125,9 +126,9 @@ export default function ComposeMomentScreen({ navigation, route }) {
           // Say plainly when the claim was downgraded — never silently.
           if (type === 'live' && res?.verification !== 'verified') {
             Alert.alert(
-              'Shared as a Memory',
-              `We couldn’t confirm you’re at ${place?.name ?? 'this place'} right now, so this went up without the Live badge. It’s still on the feed.`,
-              [{ text: 'OK', onPress: () => navigation.goBack() }],
+              t('mom.downTitle'),
+              t('mom.downBody', { place: place?.name ?? t('mom.thisPlace') }),
+              [{ text: t('mom.ok'), onPress: () => navigation.goBack() }],
             );
             return;
           }
@@ -136,7 +137,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
           if (res?.verification === 'verified') { setVerifiedResult(res); return; }
           navigation.goBack();
         },
-        onError: (e) => Alert.alert('Could not share', String(e.message ?? e)),
+        onError: (e) => Alert.alert(t('mom.shareFail'), errorText(e, t)),
       },
     );
   };
@@ -144,11 +145,11 @@ export default function ComposeMomentScreen({ navigation, route }) {
   // What the user is promised before posting, stated in terms they can act on.
   const verificationHint = () => {
     if (type !== 'live') return null;
-    if (!place) return 'Pick the place you’re at to go live.';
-    if (locStatus === 'denied') return 'Location is off, so this will post as a Memory. Turn it on to earn the Live badge.';
-    if (locating || (!coords && locStatus === 'requesting')) return 'Getting your location…';
-    if (!coords) return 'We’ll check your location when you post.';
-    return `We’ll confirm you’re at ${place.name} — verified posts get the green Live badge.`;
+    if (!place) return t('mom.hPick');
+    if (locStatus === 'denied') return t('mom.hDenied');
+    if (locating || (!coords && locStatus === 'requesting')) return t('mom.hLocating');
+    if (!coords) return t('mom.hWill');
+    return t('mom.hConfirm', { place: place.name });
   };
   const hint = verificationHint();
 
@@ -156,8 +157,8 @@ export default function ComposeMomentScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
-          <AppText variant="heading">Share Your Experience</AppText>
+          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
+          <AppText variant="heading">{t('mom.title')}</AppText>
           <View style={{ width: 22 }} />
         </View>
 
@@ -176,35 +177,36 @@ export default function ComposeMomentScreen({ navigation, route }) {
                   aria-pressed={on}
                 >
                   <AppText style={styles.typeGlyph}>{m.glyph}</AppText>
-                  <AppText variant="label" color={on ? m.color : colors.textLo}>{m.label}</AppText>
+                  <AppText variant="label" color={on ? m.color : colors.textLo}>{t(`exp.${id}`)}</AppText>
                 </Pressable>
               );
             })}
           </View>
-          <AppText variant="caption" color={colors.textMute} style={styles.hint}>{meta.hint}</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.hint}>{t(`exp.${type}_hint`)}</AppText>
 
           <View style={styles.photoRow}>
             {photoUrls.map((uri, i) => (
               <View key={uri} style={styles.photoBox}>
                 <Image source={{ uri }} style={styles.photo} />
-                <TouchableOpacity style={styles.photoRemove} onPress={() => setPhotoUrls(photoUrls.filter((_, j) => j !== i))}>
+                <TouchableOpacity style={styles.photoRemove} onPress={() => setPhotoUrls(photoUrls.filter((_, j) => j !== i))} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.removePhoto', { n: i + 1 })}>
                   <Icon name="close" size={13} color="#fff" />
                 </TouchableOpacity>
               </View>
             ))}
             {photoUrls.length < MAX_PHOTOS && (
-              <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
-                {uploading ? <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /> : <Icon name="plus" size={26} color={colors.textLo} />}
+              <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading} accessibilityRole="button" accessibilityLabel={t('mom.addPhoto')}>
+                {uploading ? <ActivityIndicator accessibilityLabel={t('err.loading')} color={colors.accent} /> : <Icon name="plus" size={26} color={colors.textLo} />}
               </TouchableOpacity>
             )}
           </View>
-          <AppText variant="caption" color={colors.textMute} style={styles.hint}>Up to {MAX_PHOTOS} photos — optional</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.hint}>{t('mom.upTo', { n: MAX_PHOTOS })}</AppText>
 
           <TextInput
-            style={styles.input}
+            style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
             value={body}
             onChangeText={setBody}
-            placeholder={type === 'on_the_way' ? 'Where are you heading?' : 'What’s the experience like?'}
+            placeholder={type === 'on_the_way' ? t('mom.phWay') : t('mom.phBody')}
+            accessibilityLabel={type === 'on_the_way' ? t('mom.phWay') : t('mom.phBody')}
             placeholderTextColor={colors.textMute}
             multiline
             maxLength={1000}
@@ -236,17 +238,17 @@ export default function ComposeMomentScreen({ navigation, route }) {
           ) : null}
 
           {/* The place. Required for the present-tense types, optional otherwise. */}
-          <Pressable style={styles.placeRow} onPress={() => setPickerOpen(true)}>
+          <Pressable accessibilityRole="button" style={styles.placeRow} onPress={() => setPickerOpen(true)}>
             <Icon name="pin" size={15} color={place ? colors.accent2 : colors.textMute} />
             <AppText variant="label" color={place ? colors.textHi : colors.textMute} numberOfLines={1} style={styles.placeText}>
-              {place ? place.name : meta.requiresPlace ? 'Pick the place — required' : 'Tag a place (optional)'}
+              {place ? place.name : meta.requiresPlace ? t('mom.placeReq') : t('mom.placeOpt')}
             </AppText>
             {place ? (
-              <Pressable accessibilityRole="button" onPress={() => setPlace(null)} hitSlop={8} accessibilityLabel="Clear place">
+              <Pressable accessibilityRole="button" onPress={() => setPlace(null)} hitSlop={8} accessibilityLabel={t('mom.clearPlace')}>
                 <Icon name="close" size={15} color={colors.textLo} />
               </Pressable>
             ) : (
-              <Icon name="chevronRight" size={16} color={colors.textMute} />
+              <Icon name={isRTL ? 'chevronLeft' : 'chevronRight'} size={16} color={colors.textMute} />
             )}
           </Pressable>
 
@@ -260,7 +262,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
 
         <View style={styles.footer}>
           <Button
-            label={needsPlace ? 'Pick a place' : 'Share'}
+            label={needsPlace ? t('mom.pick') : t('mom.share')}
             loading={create.isPending || locating}
             disabled={!hasContent || uploading}
             onPress={submit}

@@ -3,6 +3,7 @@ import {
   Modal, View, TextInput, TouchableOpacity, Alert, StyleSheet, Pressable,
 } from 'react-native';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { useCreateTrip } from '../../lib/coordination/hooks';
 import { CalendarRangePicker } from './CalendarRangePicker';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
@@ -24,7 +25,7 @@ export function CreateTripModal({ visible, onClose, userId, market, onCreated })
     if (!title.trim()) return;
     create.mutate(
       { title: title.trim(), market, startDate: start || null, endDate: end || null },
-      { onSuccess: (trip) => { close(); onCreated?.(trip); }, onError: (e) => Alert.alert('Error', String(e.message ?? e)) },
+      { onSuccess: (trip) => { close(); onCreated?.(trip); }, onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) },
     );
   };
 

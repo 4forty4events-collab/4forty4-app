@@ -4,6 +4,7 @@ import {
 } from 'react-native';
 import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { useLocation } from '../../providers/LocationProvider';
 import { CATEGORIES } from '../../lib/categories';
 import { useRequestPlace } from '../../lib/coordination/hooks';
@@ -32,7 +33,7 @@ export function RequestPlaceModal({ visible, onClose, userId, market }) {
     if (!name.trim()) return;
     request.mutate(
       { name, description, suggestedCategory: category, lat: loc?.lat, lng: loc?.lng, market },
-      { onSuccess: () => { close(); Alert.alert(t('coordination.requestThanks')); }, onError: (e) => Alert.alert('Error', String(e.message ?? e)) },
+      { onSuccess: () => { close(); Alert.alert(t('coordination.requestThanks')); }, onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) },
     );
   };
 

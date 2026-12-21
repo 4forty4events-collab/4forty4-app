@@ -6,6 +6,7 @@ import { Chip } from '../ui/Chip';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { conflictText } from '../../lib/planit/scenario';
 import {
   applyOps, comparePlans, shiftOps, budgetCapOps, orderPlan, isActiveStop,
@@ -81,7 +82,7 @@ export function WhatIfSheet({ visible, onClose, tripId, items, alternativesByIte
     apply.mutate({ baseVersion, ops }, {
       onSuccess: () => { setChanges([]); onClose?.(); },
       onError: (e) => {
-        Alert.alert(e?.code === 'STALE' ? t('whatif.stale') : t('whatif.applyErr'), String(e?.message ?? e));
+        Alert.alert(e?.code === 'STALE' ? t('whatif.stale') : t('whatif.applyErr'), errorText(e, t));
         if (e?.code === 'STALE') { setChanges([]); setBaseVersion(null); version.refetch(); }
       },
     });

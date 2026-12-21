@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { Modal, View, TouchableOpacity, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { setSavePinned, setSaveList, removeSave } from '../../lib/saves';
 
 // Per-item actions for a saved tile (bottom sheet): pin to top, move between
@@ -9,6 +11,7 @@ import { setSavePinned, setSaveList, removeSave } from '../../lib/saves';
 // calls onChanged() so the list reloads; "Add to collection" is delegated upward
 // (the sheet lives at screen level so it can stack over this one cleanly).
 export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged, onAddToCollection }) {
+  const { t } = useLocale();
   const [busy, setBusy] = useState(false);
   if (!item) return null;
 
@@ -20,9 +23,7 @@ export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged,
       onChanged?.();
       onClose?.();
     } catch (e) {
-      // e.g. Pin/Move write against a column that doesn't exist until the pending
-      // collections migration is applied — surface it instead of crashing.
-      Alert.alert('Not available yet', String(e?.message ?? e));
+      Alert.alert(t('sv.changeErr'), errorText(e, t));
     } finally {
       setBusy(false);
     }
@@ -30,10 +31,10 @@ export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged,
 
   const pinned = !!item.savedPinned;
   const otherList = list === 'wishlist' ? 'favorite' : 'wishlist';
-  const otherLabel = otherList === 'wishlist' ? 'Move to Wishlist' : 'Move to Favorites';
+  const otherLabel = otherList === 'wishlist' ? t('sv.toWishlist') : t('sv.toFavorite');
 
   const Row = ({ icon, label, onPress, danger }) => (
-    <TouchableOpacity style={styles.row} onPress={onPress} disabled={busy}>
+    <TouchableOpacity style={styles.row} onPress={onPress} disabled={busy} accessibilityRole="button">
       <Icon name={icon} size={19} color={danger ? colors.danger : colors.textHi} />
       <AppText variant="body" color={danger ? colors.danger : colors.textHi}>{label}</AppText>
     </TouchableOpacity>
@@ -45,15 +46,15 @@ export function SavedItemMenu({ visible, onClose, userId, item, list, onChanged,
       <View style={styles.sheet}>
         <View style={styles.handle} />
         <AppText variant="bodySemi" numberOfLines={1} style={styles.title}>{item.title}</AppText>
-        {busy && <ActivityIndicator accessibilityLabel="Loading" color={colors.accent} style={styles.busy} />}
+        {busy && <ActivityIndicator accessibilityLabel={t('err.loading')} color={colors.accent} style={styles.busy} />}
 
-        <Row icon="bookmark" label={pinned ? 'Unpin' : 'Pin to top'} onPress={() => run(() => setSavePinned(userId, item.kind, item.id, !pinned))} />
+        <Row icon="bookmark" label={pinned ? t('sv.unpin') : t('sv.pin')} onPress={() => run(() => setSavePinned(userId, item.kind, item.id, !pinned))} />
         <Row icon="heart" label={otherLabel} onPress={() => run(() => setSaveList(userId, item.kind, item.id, otherList))} />
-        <Row icon="plus" label="Add to collection…" onPress={() => { onClose?.(); onAddToCollection?.(item); }} />
-        <Row icon="trash" label="Remove from saved" danger onPress={() => run(() => removeSave(userId, item.kind, item.id))} />
+        <Row icon="plus" label={t('sv.addTo')} onPress={() => { onClose?.(); onAddToCollection?.(item); }} />
+        <Row icon="trash" label={t('sv.remove')} danger onPress={() => run(() => removeSave(userId, item.kind, item.id))} />
 
-        <TouchableOpacity style={styles.cancel} onPress={onClose}>
-          <AppText variant="label" color={colors.textLo}>Cancel</AppText>
+        <TouchableOpacity style={styles.cancel} onPress={onClose} accessibilityRole="button">
+          <AppText variant="label" color={colors.textLo}>{t('sv.cancel')}</AppText>
         </TouchableOpacity>
       </View>
     </Modal>

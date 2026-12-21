@@ -9,7 +9,7 @@ import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { StopBadges } from './StopBadges';
 import {
-  ROLES, ROLE_LABEL, ROLE_HINT, stopBadges, stopCost, switchImpact, toMins, ASK_OPTIONS,
+  ROLES, ROLE_LABEL, stopBadges, stopCost, switchImpact, toMins, ASK_OPTIONS,
 } from '../../lib/planit/scenario';
 import { ALT_MODES, listingAsStop } from '../../lib/planit/planitRepository';
 import {
@@ -23,6 +23,7 @@ import { navigateToStop, callVenue, openLink } from '../../lib/live/navigate';
 import { todayHoursText, hoursStatus } from '../../lib/live/venueHours';
 import { CustomPlaceForm } from './CustomPlaceForm';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 
 // One stop, everything you can do about it, without leaving the itinerary.
 //
@@ -57,7 +58,7 @@ export function StopSheet({
   onOpenDetail, onAskAi, onCapture, isLive, tripId, initialPage = 'main', onRemove,
 }) {
   const { t, isRTL } = useLocale();
-  const fail = (k) => (e) => Alert.alert(t(`stop.err_${k}`), String(e?.message ?? e));
+  const fail = (k) => (e) => Alert.alert(t(`stop.err_${k}`), errorText(e, t));
   const [page, setPage] = useState(initialPage);
   const [mode, setMode] = useState('similar');
   const [pending, setPending] = useState(null);       // { alt?, listing? } for Quick Switch

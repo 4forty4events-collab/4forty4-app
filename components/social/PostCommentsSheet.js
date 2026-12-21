@@ -5,11 +5,14 @@ import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { usePostComments, useAddComment, useDeleteComment } from '../../lib/social/hooks';
 import { Avatar, timeAgo } from './PostCard';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 
 // Comments for a moment — a bottom sheet with the thread + a composer. Reads/writes the
 // post_comments table (comment_count is trigger-maintained). Own comments are deletable.
 export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAuth }) {
+  const { t, isRTL } = useLocale();
   const postId = visible ? post?.id : null;
   const { data: comments = [], isLoading } = usePostComments(postId);
   const add = useAddComment(post?.id);
@@ -23,13 +26,13 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
     if (!body) return;
     add.mutate({ userId, body }, {
       onSuccess: () => setText(''),
-      onError: (e) => Alert.alert('Could not comment', String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('feed.cErr'), errorText(e, t)),
     });
   };
 
-  const confirmDelete = (c) => Alert.alert('Delete comment?', null, [
-    { text: 'Delete', style: 'destructive', onPress: () => del.mutate(c.id) },
-    { text: 'Cancel', style: 'cancel' },
+  const confirmDelete = (c) => Alert.alert(t('feed.cDelQ'), null, [
+    { text: t('feed.del'), style: 'destructive', onPress: () => del.mutate(c.id) },
+    { text: t('feed.cancel'), style: 'cancel' },
   ]);
 
   return (
@@ -38,7 +41,7 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
         <Pressable style={styles.backdrop} onPress={onClose} />
         <View style={[styles.sheet, { paddingBottom: space.base + insets.bottom }]}>
           <View style={styles.handle} />
-          <AppText variant="title" style={styles.title}>Comments</AppText>
+          <AppText variant="title" style={styles.title}>{t('feed.comments')}</AppText>
 
           <FlatList
             data={comments}
@@ -47,18 +50,18 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
             keyboardShouldPersistTaps="handled"
             ListEmptyComponent={
               isLoading
-                ? <View style={styles.empty}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>
-                : <View style={styles.empty}><AppText variant="body" color={colors.textLo}>No comments yet — be the first.</AppText></View>
+                ? <View style={styles.empty}><ActivityIndicator accessibilityLabel={t('err.loading')} color={colors.accent} /></View>
+                : <View style={styles.empty}><AppText variant="body" color={colors.textLo}>{t('feed.cNone')}</AppText></View>
             }
             renderItem={({ item: c }) => (
               <View style={styles.row}>
                 <Avatar url={c.author?.avatarUrl} name={c.author?.name} size={34} />
                 <View style={styles.rowBody}>
-                  <AppText variant="body"><AppText variant="bodySemi">{c.author?.name || 'Someone'}</AppText>{`  ${c.body}`}</AppText>
-                  <AppText variant="caption" color={colors.textMute}>{timeAgo(c.createdAt)}</AppText>
+                  <AppText variant="body"><AppText variant="bodySemi">{c.author?.name || t('feed.someone')}</AppText>{`  ${c.body}`}</AppText>
+                  <AppText variant="caption" color={colors.textMute}>{timeAgo(c.createdAt, t)}</AppText>
                 </View>
                 {c.userId === userId ? (
-                  <Pressable onPress={() => confirmDelete(c)} hitSlop={8}><Icon name="trash" size={15} color={colors.textMute} /></Pressable>
+                  <Pressable onPress={() => confirmDelete(c)} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('feed.cDel')}><Icon name="trash" size={15} color={colors.textMute} /></Pressable>
                 ) : null}
               </View>
             )}
@@ -66,18 +69,19 @@ export function PostCommentsSheet({ visible, onClose, post, userId, onRequireAut
 
           <View style={styles.composer}>
             <TextInput
-              style={styles.input}
+              style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
               value={text}
               onChangeText={setText}
-              placeholder={userId ? 'Add a comment…' : 'Sign in to comment'}
+              placeholder={userId ? t('feed.cAdd') : t('feed.cSign')}
+              accessibilityLabel={userId ? t('feed.cAdd') : t('feed.cSign')}
               placeholderTextColor={colors.textMute}
               editable={!!userId}
               onFocus={() => { if (!userId) onRequireAuth?.(); }}
               maxLength={500}
               multiline
             />
-            <Pressable style={[styles.send, (!text.trim() || add.isPending) && styles.sendOff]} onPress={submit} disabled={!text.trim() || add.isPending}>
-              {add.isPending ? <ActivityIndicator accessibilityLabel="Loading" size="small" color={colors.onAccent} /> : <Icon name="send" size={18} color={colors.onAccent} />}
+            <Pressable style={[styles.send, (!text.trim() || add.isPending) && styles.sendOff]} onPress={submit} disabled={!text.trim() || add.isPending} accessibilityRole="button" accessibilityLabel={t('feed.cSend')}>
+              {add.isPending ? <ActivityIndicator accessibilityLabel={t('err.loading')} size="small" color={colors.onAccent} /> : <Icon name="send" size={18} color={colors.onAccent} />}
             </Pressable>
           </View>
         </View>
