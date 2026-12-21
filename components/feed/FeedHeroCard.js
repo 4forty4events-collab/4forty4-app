@@ -106,7 +106,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
 
 const styles = StyleSheet.create({
   wrap: { marginBottom: space.lg },
-  card: { marginHorizontal: space.base, height: 260, borderRadius: radius.xl, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
+  card: { marginHorizontal: space.base, height: 260, borderRadius: radius.sm, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
   bg: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   top: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', gap: space.sm },
   topText: { flex: 1 },

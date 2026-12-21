@@ -45,16 +45,16 @@ function SavedTile({ item, onOpen, onMenu, width }) {
       <Scrim style={{ top: '40%' }} />
       <View style={styles.tilePillRow}>
         <View style={styles.kindPill}>
-          <AppText variant="caption" color={colors.textHi}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
+          <AppText variant="caption" color={colors.onPhoto}>{item.savedPinned ? '★ ' : ''}{item.kind === 'event' ? t('place.kindEvent') : t('place.kindPlace')}</AppText>
         </View>
         {onMenu ? (
           <Pressable accessibilityRole="button" style={styles.menuBtn} onPress={onMenu} hitSlop={6} accessibilityLabel={t('sv.actions', { t: item.title })}>
-            <Icon name="more" size={18} color={colors.textHi} />
+            <Icon name="more" size={18} color={colors.onPhoto} />
           </Pressable>
         ) : null}
       </View>
       <View style={styles.tileCaption}>
-        <AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText>
+        <AppText variant="bodySemi" color={colors.onPhoto} numberOfLines={2}>{item.title}</AppText>
       </View>
     </Pressable>
   );
@@ -270,6 +270,6 @@ const styles = StyleSheet.create({
   tileFallback: { alignItems: 'center', justifyContent: 'center' },
   tilePillRow: { position: 'absolute', top: space.sm, left: space.sm, right: space.sm, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   kindPill: { backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, borderRadius: radius.sm, paddingVertical: 3, paddingHorizontal: 8 },
-  menuBtn: { width: 30, height: 30, borderRadius: 15, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
+  menuBtn: { width: 36, height: 36, borderRadius: 18, backgroundColor: colors.glass, borderWidth: 1, borderColor: colors.glassBorder, alignItems: 'center', justifyContent: 'center' },
   tileCaption: { position: 'absolute', left: space.md, right: space.md, bottom: space.md },
 });

@@ -92,7 +92,7 @@ export default function ArchitectScreen({ navigation }) {
             placeholderTextColor={colors.textMute}
             accessibilityLabel={t('arch.budgetA11y')}
           />
-          <AppText variant="caption" color={colors.textMute}>{t('arch.perPerson')}</AppText>
+          <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={{ flexShrink: 0 }}>{t('arch.perPerson')}</AppText>
         </View>
         <View style={styles.wrap}>
           {presets.map((b) => (
@@ -132,7 +132,7 @@ const styles = StyleSheet.create({
   heroTitle: { marginTop: space.xs },
   label: { marginTop: space.lg, marginBottom: space.sm },
   budgetInputRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginBottom: space.sm, paddingHorizontal: space.base, paddingVertical: 10, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
-  budgetInput: { flex: 1, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
+  budgetInput: { flex: 1, minWidth: 0, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   nearRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.lg, padding: space.base, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
   nearRowOn: { borderColor: colors.accent2 },

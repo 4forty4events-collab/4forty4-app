@@ -334,7 +334,7 @@ No glow, no drop shadows for decoration, no glass blur, no gradients except the 
 
 ```
 space   xs 4 · sm 8 · md 12 · base 16 · lg 20 · xl 24 · xxl 32 · huge 48
-radius  sm 3 · md 6 · lg 8 · xl 14 · pill 999
+radius  sm 3 · md 6 · lg 6 · xl 8 · pill 999
 motion  fast 120 · base 220 · slow 360
 stroke  1.75  (every icon, no exceptions)
 ```

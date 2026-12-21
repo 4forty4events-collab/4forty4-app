@@ -927,7 +927,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               {!isCancelled && !isLive && !isCompleted && (itin?.items?.length ?? 0) > 0 ? (
                 <Button full={false} label={startOuting.isPending ? t('out.starting') : t('out.start')} onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert(t('out.err_start'), String(e?.message ?? e)) })} disabled={startOuting.isPending} />
               ) : null}
-              <Button full={false} variant="secondary" label={budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget').replace(/^\W+/, '')} onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }} />
+              <Button full={false} variant="secondary" label={budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget')} onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }} />
               <Pressable onPress={confirmCancelOuting} disabled={setStatus.isPending} accessibilityRole="button" style={styles.quietLink} hitSlop={6}>
                 <AppText variant="label" color={isCancelled ? colors.accent2 : colors.danger}>{isCancelled ? t('out.restore') : t('out.cancelOuting')}</AppText>
               </Pressable>
