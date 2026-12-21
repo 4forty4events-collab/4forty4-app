@@ -173,7 +173,7 @@ export function DropHero({ state, onPressDetail, flush }) {
       <View style={[styles.card, { height }, flush && styles.flushX]}>
         <Poster uri={drop.coverImageUrl} muted={soldOut} />
         <Scrim colors={['transparent', 'rgba(0,0,0,0.4)', 'rgba(0,0,0,0.96)']} locations={[0, 0.45, 1]} />
-        <NeonAura mode={soldOut ? null : phase} />
+        <NeonAura mode={soldOut || phase === 'ended' ? null : phase} />
 
         {/* Top ribbon — state badge */}
         <View style={styles.topRow}>
@@ -181,6 +181,9 @@ export function DropHero({ state, onPressDetail, flush }) {
             <View style={styles.badgeGlass}><Icon name="clock" size={13} color={colors.textHi} /><Text style={styles.badgeText}>{t('drop.soon')}</Text></View>
           )}
           {phase === 'live' && <LiveBadge />}
+          {phase === 'ended' && (
+            <View style={[styles.badgeGlass, styles.badgeGone]}><Text style={styles.badgeTextGone}>{t('drop.ended')}</Text></View>
+          )}
           {soldOut && (
             <View style={[styles.badgeGlass, styles.badgeGone]}><Text style={styles.badgeTextGone}>{t('drop.sold')}</Text></View>
           )}
