@@ -862,7 +862,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       <SafeAreaView style={[styles.container, styles.unavailable]} edges={['top', 'left', 'right']}>
         <AppText variant="title" style={{ textAlign: 'center' }}>{t('out.unavailable')}</AppText>
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
-          {itinError ? "It couldn't be loaded. Check your connection and try again." : "It may have been cancelled, or you're no longer part of it."}
+          {itinError ? t('out.unavailLoad') : t('out.unavailGone')}
         </AppText>
         <Button label={t('pp.goOutings')} full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
       </SafeAreaView>

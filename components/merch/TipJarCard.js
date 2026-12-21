@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -18,12 +17,6 @@ export function TipJarCard({ market, onContribute }) {
   return (
     <View style={styles.halo}>
       <View style={styles.card}>
-        <LinearGradient
-          colors={[tint(colors.accent2, 0.16), tint(colors.accent, 0.1)]}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 1 }}
-          style={StyleSheet.absoluteFill}
-        />
         <View style={styles.headRow}>
           <View style={styles.iconBadge}><Icon name="heart" size={18} color={colors.accent} fill /></View>
           <View style={{ flex: 1 }}>
@@ -66,11 +59,11 @@ export function TipJarCard({ market, onContribute }) {
 }
 
 const styles = StyleSheet.create({
-  halo: { borderRadius: radius.xl, shadowColor: colors.accent2, shadowOpacity: 0.28, shadowRadius: 22, shadowOffset: { width: 0, height: 8 }, elevation: 8, backgroundColor: colors.bgElevated, marginBottom: space.xl },
-  card: { borderRadius: radius.xl, overflow: 'hidden', borderWidth: 1, borderColor: colors.glassBorder, padding: space.lg, backgroundColor: colors.bgElevated },
+  halo: { marginBottom: space.xl },
+  card: { borderRadius: radius.sm, overflow: 'hidden', borderWidth: 1, borderColor: colors.line, padding: space.lg, backgroundColor: colors.bgElevated },
 
   headRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
-  iconBadge: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.accent, 0.16), borderWidth: 1, borderColor: tint(colors.accent, 0.4) },
+  iconBadge: { width: 42, height: 42, borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center', backgroundColor: tint(colors.accent, 0.16), borderWidth: 1, borderColor: tint(colors.accent, 0.4) },
   kicker: {},
   title: { marginTop: 2 },
   blurb: { marginTop: space.md, lineHeight: 21 },

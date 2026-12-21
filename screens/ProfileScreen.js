@@ -14,7 +14,7 @@ import { CATEGORIES, CATEGORY_COLORS } from '../lib/categories';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { CreatorStats } from '../components/community/CreatorStats';
 import { RequestPlaceModal } from '../components/coordination/RequestPlaceModal';
-import { RadarShowcaseCard } from '../components/radar/RadarShowcaseCard';
+import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useProfile, useUpdateProfile, useUpdateAvatar, useTravelStats } from '../lib/profile/hooks';
 import { useFollowStats, usePassport } from '../lib/social/hooks';
@@ -201,7 +201,7 @@ export default function ProfileScreen({ navigation }) {
     <>
         {/* Flagship showcase — standalone asset card with breathing room above & below. */}
         <View style={styles.radarSlot}>
-          <RadarShowcaseCard onPress={() => navigation.navigate('Radar')} />
+          <RadarTeaserCard onPress={() => navigation.navigate('Radar')} />
         </View>
     </>
   );
