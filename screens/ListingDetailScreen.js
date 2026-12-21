@@ -349,11 +349,13 @@ export default function ListingDetailScreen({ route, navigation }) {
   const isEvent = item.kind === 'event';
   const isFavorite = saveList === 'favorite';
   const isWishlist = saveList === 'wishlist';
-  const price = priceLine(item);
+  const priceRaw = priceLine(item);
+  const price = priceRaw === 'Free' ? t('ui.free') : priceRaw;
   const status = isEvent ? eventStatus(item) : null;
   const kindName = t(item.category ? `now.c_${item.category}` : isEvent ? 'place.kindEvent' : 'place.kindPlace');
   // Tags that only repeat the category add nothing.
-  const kindLine = [kindName, ...(item.tags ?? []).filter((x) => ![kindName.toLowerCase(), item.category].includes(String(x).toLowerCase()))].join(' · ');
+  const tagLabel = (x) => { const k = `tag.${x}`; const v = t(k); return v === k ? x : v; }; // raw tag words translated where known
+  const kindLine = [kindName, ...(item.tags ?? []).filter((x) => ![kindName.toLowerCase(), item.category].includes(String(x).toLowerCase())).map(tagLabel)].join(' · ');
 
   const canEdit = !!profile?.is_admin;
   const onEdit = () => navigation.navigate('ReviewListing', { mode: 'edit', item });
