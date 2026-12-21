@@ -207,6 +207,7 @@ export function ExploreMap({
         ref={hostRef}
         dir="ltr"
         style={StyleSheet.absoluteFill}
+        role="region"
         accessibilityLabel={t('ui.mapA11y', { n: pins.length })}
       />
 

@@ -193,7 +193,7 @@ t('chat tab renders replies, a missing reply target, pins, reactions and AI card
   const out = text(render('chat'));
   assert.match(out, /Friend: Hi/);
   assert.match(out, /Replying to an earlier message/);
-  assert.match(out, /PINNED/);
+  assert.match(out, /Pinned/);
   assert.match(out, /Seen by Friend/);
 });
 

@@ -78,7 +78,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
       <View style={styles.footer}>
         {/* The room (chat, people) is private to the outing's members; strangers
             previewing a public day only get the copy action. */}
-        {isMember ? <Button label={`💬 ${t('coordination.openRoom')}`} variant="secondary" onPress={() => navigation.navigate('TripWorkspace', { tripId, title: title ?? itin?.trip?.title })} style={styles.footerBtn} /> : null}
+        {isMember ? <Button label={t('coordination.openRoom')} variant="secondary" onPress={() => navigation.navigate('TripWorkspace', { tripId, title: title ?? itin?.trip?.title })} style={styles.footerBtn} /> : null}
         <Button label={`⧉ ${t('coordination.cloneItinerary')}`} disabled={clone.isPending || !(itin?.items ?? []).length} onPress={onClone} style={styles.footerBtn} />
       </View>
       <CloneProgress visible={clone.isPending || cloneDone} title={title ?? itin?.trip?.title} done={cloneDone} />

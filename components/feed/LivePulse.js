@@ -14,12 +14,6 @@ import { AppText, colors, space, radius, useReducedMotion, tint } from '../../li
 // Deliberately NOT rendered when the count is zero: a "0 experiences happening now" card
 // every morning would train people to ignore the panel entirely.
 
-// One glyph per category, so the breakdown scans without reading.
-const GLYPHS = {
-  restaurant: '🍽', cafe: '☕', nightlife: '🍸', music_event: '🎵', festival: '🎪',
-  sports: '⚽', outdoor: '⛰', tourism: '🗺', hotel: '🏨', shopping: '🛍',
-  wellness: '💆', culture: '🏛', entertainment: '🎬', education: '📚', meetup: '👥', other: '📍',
-};
 
 function LiveDot({ size = 9, color = colors.live }) {
   const reduced = useReducedMotion();
@@ -77,7 +71,7 @@ export function LivePulse({ pulse, onPress }) {
           const tint = CATEGORY_COLORS[r.category] ?? CATEGORY_COLORS.other;
           return (
             <View key={r.category} style={[styles.pill, { borderColor: `${tint}66` }]}>
-              <AppText style={styles.glyph}>{GLYPHS[r.category] ?? GLYPHS.other}</AppText>
+              <View style={[styles.key, { backgroundColor: tint }]} />
               <AppText variant="caption" color={colors.textHi}>{r.n}</AppText>
               <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{t(`now.c_${r.category}`)}</AppText>
             </View>
@@ -101,5 +95,5 @@ const styles = StyleSheet.create({
   halo: { position: 'absolute' },
   rows: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: 2 },
   pill: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderRadius: radius.sm, paddingVertical: 5, paddingHorizontal: 10 },
-  glyph: { fontSize: 12 },
+  key: { width: 8, height: 8, borderRadius: 1 },
 });

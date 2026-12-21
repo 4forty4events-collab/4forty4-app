@@ -14,9 +14,9 @@ import { Spinner } from '../components/ui/Spinner';
 // and whether a row renders an actor avatar.
 const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite']);
 const TYPE_ICON = {
-  event_reminder: '⏰', nearby_alert: '📍', recommendation: '✨', organizer_update: '📢',
-  radar_alert: '📡', registration_closing: '📅', date_approaching: '📅', feedback_prompt: '📝',
-  message: '💬', story_like: '❤️', new_follower: '👤', trip_invite: '🧭',
+  event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
+  radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
+  message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass',
 };
 const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 
@@ -74,7 +74,7 @@ export default function NotificationsScreen({ navigation }) {
         {actor ? (
           <Avatar url={actor.avatarUrl} name={actor.name} size={40} />
         ) : (
-          <View style={styles.iconWrap}><AppText style={styles.icon}>{TYPE_ICON[n.type] ?? '🔔'}</AppText></View>
+          <View style={styles.iconWrap}><Icon name={TYPE_ICON[n.type] ?? 'bell'} size={20} color={colors.accent} /></View>
         )}
         <View style={styles.body}>
           <AppText variant="caption" color={colors.textMute}>{relativeTime(n.createdAt, t)}</AppText>
@@ -133,7 +133,7 @@ const styles = StyleSheet.create({
   content: { paddingVertical: space.sm },
   card: { flexDirection: 'row', alignItems: 'flex-start', gap: space.md, paddingVertical: space.base, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   cardUnread: { backgroundColor: colors.bgElevated },
-  iconWrap: { width: 40, height: 40, borderRadius: 20, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
+  iconWrap: { width: 40, height: 40, borderRadius: radius.sm, backgroundColor: colors.bgElevated2, alignItems: 'center', justifyContent: 'center' },
   icon: { fontSize: 20 },
   body: { flex: 1 },
   title: { marginTop: 3 },

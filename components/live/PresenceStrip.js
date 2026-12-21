@@ -58,7 +58,7 @@ export function PresenceStrip({ presence = [], mine, onSetPresence, busy, names 
               accessibilityLabel={on ? t('pres.selected', { s: label(s.id) }) : label(s.id)}
             >
               <AppText variant="caption" color={on ? colors.onAccent : colors.textLo}>
-                {s.glyph}  {label(s.id)}
+                {label(s.id)}
               </AppText>
             </TouchableOpacity>
           );

@@ -361,8 +361,8 @@ export default function RadarScreen({ navigation }) {
 }
 
 const styles = StyleSheet.create({
-  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.accent, 0.45), backgroundColor: tint(colors.accent, 0.07) },
-  primer: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated },
+  planCard: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, borderTopWidth: 2, borderTopColor: colors.accent, borderBottomWidth: 1, borderBottomColor: colors.line },
+  primer: { gap: space.sm, paddingVertical: space.base, borderTopWidth: 2, borderTopColor: colors.accent },
   primerBtn: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 44, paddingHorizontal: space.base, borderRadius: radius.sm, backgroundColor: colors.accent },
   container: { flex: 1, backgroundColor: colors.bgBase },
   header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: 1, borderBottomColor: colors.line },
@@ -374,15 +374,15 @@ const styles = StyleSheet.create({
   chip: { minHeight: 36, paddingHorizontal: 14, justifyContent: 'center', borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   chipOn: { backgroundColor: colors.accent, borderColor: colors.accent },
   sources: { gap: 4 },
-  notice: { gap: space.sm, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  notice: { gap: space.sm, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md },
   ghostBtn: { minHeight: 36, justifyContent: 'center' },
-  alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   laneTitle: { marginBottom: 2 },
   result: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, paddingHorizontal: space.sm, borderRadius: radius.md, minHeight: 56 },
   resultOn: { backgroundColor: colors.bgElevated },
   resultHalf: { width: '49.5%' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
-  dot: { width: 10, height: 10, borderRadius: 5 },
+  dot: { width: 10, height: 10, borderRadius: 1 },
   selected: { padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated, gap: 2 },
 });

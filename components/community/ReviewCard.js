@@ -87,7 +87,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
       ) : null}
 
       <TouchableOpacity style={[styles.helpfulBtn, reacted && styles.helpfulOn]} onPress={toggleHelpful} disabled={!userId}>
-        <AppText variant="label" color={reacted ? colors.success : colors.textLo}>👍 {t('community.helpful')}{count ? ` · ${count}` : ''}</AppText>
+        <AppText variant="label" color={reacted ? colors.accent : colors.textLo}>{reacted ? '✓ ' : ''}{t('community.helpful')}{count ? ` · ${count}` : ''}</AppText>
       </TouchableOpacity>
     </View>
   );

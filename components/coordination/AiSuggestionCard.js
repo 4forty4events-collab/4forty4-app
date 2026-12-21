@@ -45,7 +45,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
     return (
       <View style={styles.target}>
         <View style={[styles.thumb, isEvent ? styles.thumbEvent : styles.thumbVenue]}>
-          <AppText style={styles.thumbGlyph}>{isEvent ? '🎫' : '📍'}</AppText>
+          <Icon name={isEvent ? 'calendar' : 'pin'} size={20} color={colors.textMute} />
         </View>
         <Pressable style={styles.targetText} onPress={() => onOpen?.(node.kind, node.id)}>
           {slot ? <AppText variant="caption" color={colors.accent2} numberOfLines={1} style={styles.slot}>{slot}</AppText> : null}

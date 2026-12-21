@@ -8,10 +8,6 @@ import { useSafetyContacts } from '../lib/safety/hooks';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 
-const CAT_ICON = {
-  police: '🚓', ambulance: '🚑', fire: '🚒', civil_protection: '🛟', emergency: '🆘',
-  embassy: '🏛', health: '⚕️', womens_helpline: '💜', child_helpline: '🧒', roadside: '🛠', other: '📞',
-};
 
 // Emergency directory: market-scoped safety numbers as prominent tap-to-call cards.
 export default function SafetyScreen({ navigation }) {
@@ -37,7 +33,7 @@ export default function SafetyScreen({ navigation }) {
             <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('safety.noContacts')}</AppText>
           ) : contacts.map((c) => (
             <TouchableOpacity key={c.id} style={styles.card} onPress={() => call(c.phone)} activeOpacity={0.8}>
-              <AppText style={styles.icon}>{CAT_ICON[c.category] ?? '📞'}</AppText>
+              <Icon name={c.category === 'embassy' ? 'flag' : c.category === 'health' || c.category === 'ambulance' ? 'plus' : 'phone'} size={24} color={c.category === 'police' || c.category === 'ambulance' || c.category === 'fire' || c.category === 'emergency' ? colors.danger : colors.accent} />
               <View style={styles.body}>
                 <AppText variant="heading" numberOfLines={1}>{c.name}</AppText>
                 <AppText variant="meta" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>

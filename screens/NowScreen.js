@@ -117,7 +117,7 @@ export default function NowScreen({ navigation, route }) {
       <View style={{ flex: 1 }}>
         <View style={styles.clockRow}>
           <View style={styles.liveDot} />
-          <AppText variant="caption" color={colors.accent} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{t('now.title')} · {clockAt(now)} · {city.toUpperCase()}</AppText>
+          <AppText variant="label" color={colors.textLo} accessibilityLabel={t('now.a11yClock', { time: clockAt(now) })}>{clockAt(now)} · {city}</AppText>
         </View>
         <AppText variant="display" accessibilityRole="header" style={styles.h1}>{t('now.screenTitle')}</AppText>
         <AppText variant="body" color={colors.textLo}>{t('now.screenSub')}</AppText>
@@ -239,13 +239,13 @@ const styles = StyleSheet.create({
   head: { flexDirection: 'row', gap: space.sm, paddingTop: space.base },
   back: { paddingTop: 2, width: 28 },
   clockRow: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 6 },
-  liveDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.accent },
+  liveDot: { width: 8, height: 8, borderRadius: 1, backgroundColor: colors.mark, borderWidth: 1, borderColor: colors.accent },
   h1: { marginBottom: 6 },
   controls: { marginTop: space.lg },
   ctlLabel: { marginTop: space.md, marginBottom: space.sm },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   tasteNote: { marginTop: space.md },
-  locBox: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.md, marginTop: space.lg, padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
+  locBox: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: space.md, marginTop: space.lg, paddingVertical: space.md, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   locBtn: { paddingVertical: 8 },
   section: { marginTop: space.xl },
   sub: { marginTop: 2 },
@@ -262,5 +262,5 @@ const styles = StyleSheet.create({
   deskLeft: { flex: 5, maxWidth: 560 },
   deskLeftInner: { paddingBottom: space.huge },
   deskRight: { flex: 6 },
-  mapBox: { height: 420, borderRadius: radius.lg, overflow: 'hidden', marginTop: space.base, borderWidth: 1, borderColor: colors.line },
+  mapBox: { height: 420, borderRadius: radius.sm, overflow: 'hidden', marginTop: space.base, borderWidth: 1, borderColor: colors.line },
 });
