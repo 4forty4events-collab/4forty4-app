@@ -34,7 +34,7 @@ export default function DmThreadScreen({ navigation, route }) {
   const markRead = useMarkThreadRead();
   // Opening from an experience seeds the obvious question, so the conversation starts
   // where it should — about the place, not "hey".
-  const [draft, setDraft] = useState(() => (origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
+  const [draft, setDraft] = useState(() => (route?.params?.draft ? String(route.params.draft) : origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
   const [locked, setLocked] = useState(null);
   const [safetyOpen, setSafetyOpen] = useState(false);
 

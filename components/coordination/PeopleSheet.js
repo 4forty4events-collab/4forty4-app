@@ -16,7 +16,9 @@ import { useFollowList } from '../../lib/social/hooks';
 import { useHiddenUserIds } from '../../lib/safety/hooks';
 import { addParticipant, removeParticipant } from '../../lib/coordination/coordinationRepository';
 
-export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft }) {
+const EMPTY = [];
+
+export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft, exclude = EMPTY }) {
   const { t } = useLocale();
   const qc = useQueryClient();
   const canAdd = myRole === 'owner' || myRole === 'editor';
@@ -32,8 +34,8 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const onTrip = useMemo(() => new Set(participants.map((p) => p.userId)), [participants]);
   const candidates = useMemo(() => {
     const h = hidden instanceof Set ? hidden : new Set(hidden ?? []);
-    return (followers.data ?? []).filter((f) => !onTrip.has(f.id) && !h.has(f.id));
-  }, [followers.data, hidden, onTrip]);
+    return (followers.data ?? []).filter((f) => !onTrip.has(f.id) && !h.has(f.id) && !exclude.includes(f.id));
+  }, [followers.data, hidden, onTrip, exclude]);
 
   const roleText = (r) => t(`ppl.role_${r}`);
   return (

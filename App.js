@@ -22,6 +22,8 @@ import { FloatingTabBar } from './components/ui/FloatingTabBar'
 import { DesktopRail } from './components/ui/DesktopRail'
 import { DesktopFrame } from './components/ui/DesktopFrame'
 import { usePushNotifications } from './lib/notifications/usePushNotifications'
+import { useBirthdayReminders } from './lib/birthdays'
+import { useSession } from './providers/SessionProvider'
 import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
 import ListingDetailScreen from './screens/ListingDetailScreen'
@@ -290,6 +292,8 @@ function RootNavigator() {
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
   usePushNotifications(navigationRef)
+  // Today's friend birthdays become notifications, once per friend per year (no-op until the migration exists).
+  useBirthdayReminders(useSession().session?.user?.id ?? null)
   // Radar alerts: foreground proximity checks for signed-in users who opted in on this device.
   useRadarAlerts()
   // Reduce-motion: no card animation at all. Otherwise the cinematic fade+rise.

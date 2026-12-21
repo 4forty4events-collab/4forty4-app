@@ -17,6 +17,9 @@ import { Button } from '../components/ui/Button';
 import { unregisterPushToken } from '../lib/notifications/push';
 import { webBase } from '../lib/share';
 import { Spinner } from '../components/ui/Spinner';
+import { Icon } from '../components/ui/Icon';
+import { BirthdaySettings } from '../components/birthdays/BirthdaySettings';
+import { themeChoice, setThemeChoice } from '../lib/theme';
 
 // Hoisted (not defined inside render) so toggling one Switch doesn't remount all
 // the others.
@@ -27,7 +30,7 @@ function SettingRow({ label, description, value, onValueChange }) {
         <AppText variant="bodySemi">{label}</AppText>
         {description ? <AppText variant="meta" color={colors.textLo} style={styles.rowDesc}>{description}</AppText> : null}
       </View>
-      <Switch accessibilityLabel={label} value={!!value} onValueChange={onValueChange} trackColor={{ true: colors.accent, false: colors.bgElevated2 }} thumbColor="#fff" />
+      <Switch accessibilityLabel={label} value={!!value} onValueChange={onValueChange} trackColor={{ true: colors.accent, false: colors.lineStrong }} thumbColor={colors.bgElevated} />
     </View>
   );
 }
@@ -92,7 +95,7 @@ export default function SettingsScreen({ navigation }) {
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content}>
           {/* Preferences: language + country */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('settings.preferences')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.preferences')}</AppText>
           <View style={styles.card}>
             <View style={styles.prefBlock}>
               <AppText variant="bodySemi">{t('settings.language')}</AppText>
@@ -101,7 +104,7 @@ export default function SettingsScreen({ navigation }) {
                   const on = language === l.code;
                   return (
                     <TouchableOpacity key={l.code} style={[styles.seg, on && styles.segOn]} onPress={() => changeLanguage(l.code)}>
-                      <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{l.label}</AppText>
+                      <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{l.label}</AppText>
                     </TouchableOpacity>
                   );
                 })}
@@ -127,7 +130,7 @@ export default function SettingsScreen({ navigation }) {
                       accessibilityRole="button"
                       aria-pressed={on}
                     >
-                      <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
+                      <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
                     </TouchableOpacity>
                   );
                 })}
@@ -152,15 +155,40 @@ export default function SettingsScreen({ navigation }) {
                     <AppText variant="bodyMed" color={m.live ? colors.textHi : colors.textMute} style={styles.marketLabel}>{m.label}</AppText>
                     {!m.live
                       ? <AppText variant="caption" color={colors.star} style={styles.soon}>{t('common.comingSoon')}</AppText>
-                      : selected ? <AppText style={styles.check} color={colors.success}>✓</AppText> : null}
+                      : selected ? <Icon name="check" size={20} color={colors.accent} /> : null}
                   </TouchableOpacity>
                 );
               })}
             </View>
           </View>
 
+          {/* Appearance: web only, where the theme is chosen; phones follow the device. */}
+          {Platform.OS === 'web' ? (
+            <>
+              <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.appearance')}</AppText>
+              <View style={styles.card}>
+                <View style={styles.prefBlock}>
+                  <AppText variant="meta" color={colors.textLo}>{t('settings.appearanceDesc')}</AppText>
+                  <View style={styles.segRow}>
+                    {[['light', 'sun'], ['dark', 'moon'], ['system', 'settings']].map(([k, ic]) => {
+                      const on = themeChoice() === k;
+                      return (
+                        <TouchableOpacity key={k} style={[styles.seg, on && styles.segOn]} onPress={() => setThemeChoice(k)} accessibilityRole="button" aria-pressed={on}>
+                          <Icon name={ic} size={16} color={on ? colors.onMark : colors.textLo} fill={on && k !== 'system'} />
+                          <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{t(`settings.theme_${k}`)}</AppText>
+                        </TouchableOpacity>
+                      );
+                    })}
+                  </View>
+                </View>
+              </View>
+            </>
+          ) : null}
+
+          {userId ? <BirthdaySettings userId={userId} Row={SettingRow} sectionStyle={styles.sectionLabel} groupStyle={styles.card} dividerStyle={styles.divider} /> : null}
+
           {/* Privacy */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('settings.privacy')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.privacy')}</AppText>
           <View style={styles.card}>
             <SettingRow label={t('settings.publicProfile')} description={t('settings.publicProfileDesc')}
               value={s.profileVisibility === 'public'}
@@ -186,7 +214,7 @@ export default function SettingsScreen({ navigation }) {
                       accessibilityRole="button"
                       aria-pressed={on}
                     >
-                      <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`settings.tags_${k}`)}</AppText>
+                      <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{t(`settings.tags_${k}`)}</AppText>
                     </TouchableOpacity>
                   );
                 })}
@@ -197,7 +225,7 @@ export default function SettingsScreen({ navigation }) {
           </View>
 
           {/* Notifications */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('settings.notifications')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.notifications')}</AppText>
           <View style={styles.card}>
             <SettingRow label={t('settings.eventReminders')} description={t('settings.eventRemindersDesc')} value={s.notifyEventReminders} onValueChange={set('notifyEventReminders')} />
             <View style={styles.divider} />
@@ -215,7 +243,7 @@ export default function SettingsScreen({ navigation }) {
           </View>
 
           {/* Safety & Support */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('safety.title')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('safety.title')}</AppText>
           <View style={styles.card}>
             <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('Safety')}>
               <AppText variant="bodySemi">{t('safety.directory')}</AppText>
@@ -236,7 +264,7 @@ export default function SettingsScreen({ navigation }) {
           </View>
 
           {/* About & Help */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('drop.aboutHelp')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('drop.aboutHelp')}</AppText>
           <View style={styles.card}>
             <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('Support')}>
               <AppText variant="bodySemi">{t('pp.help')}</AppText>
@@ -252,7 +280,7 @@ export default function SettingsScreen({ navigation }) {
           </View>
 
           {/* Account */}
-          <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('settings.account')}</AppText>
+          <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.account')}</AppText>
           <View style={styles.card}>
             <TouchableOpacity style={styles.accountRow} onPress={signOut}>
               <AppText variant="bodySemi">{t('settings.signOut')}</AppText>
@@ -287,17 +315,17 @@ const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm },
   content: { padding: space.base, paddingBottom: space.huge },
-  sectionLabel: { marginTop: space.lg, marginBottom: space.sm },
-  card: { backgroundColor: colors.bgElevated, borderRadius: radius.lg, borderWidth: 1, borderColor: colors.line, overflow: 'hidden' },
-  row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14, paddingHorizontal: 14, gap: space.md },
+  sectionLabel: { marginTop: space.xxl, marginBottom: space.xs },
+  card: { borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
+  row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14, gap: space.md },
   rowText: { flex: 1 },
   rowDesc: { marginTop: 2, lineHeight: 16 },
-  divider: { height: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginStart: 14 },
+  divider: { height: 1, backgroundColor: colors.line },
 
-  prefBlock: { paddingVertical: 14, paddingHorizontal: 14 },
+  prefBlock: { paddingVertical: 14 },
   segRow: { flexDirection: 'row', gap: space.sm, marginTop: space.sm },
-  seg: { flex: 1, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgBase, borderRadius: radius.md, paddingVertical: 9, alignItems: 'center' },
-  segOn: { backgroundColor: colors.accent, borderColor: colors.accent },
+  seg: { flex: 1, flexDirection: 'row', gap: 6, justifyContent: 'center', borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, minHeight: 44, alignItems: 'center' },
+  segOn: { backgroundColor: colors.mark, borderColor: colors.mark },
   marketRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 11 },
   flag: { fontSize: 20 },
   marketLabel: { flex: 1 },

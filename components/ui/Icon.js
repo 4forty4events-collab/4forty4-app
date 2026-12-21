@@ -241,6 +241,13 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
         <Path d="M11 3.5 L12.8 9.2 L18.5 11 L12.8 12.8 L11 18.5 L9.2 12.8 L3.5 11 L9.2 9.2 Z" {...S} fill={F} />
         <Path d="M18 15.5 L18.8 17.2 L20.5 18 L18.8 18.8 L18 20.5 L17.2 18.8 L15.5 18 L17.2 17.2 Z" fill={color} />
       </G>);
+    case 'gift': // an occasion: a box tied square
+      return svg(<G>
+        <Rect x={4} y={9} width={16} height={4} {...S} fill={F} />
+        <Path d="M5.5 13 V20.5 H18.5 V13" {...S} />
+        <Path d="M12 9 V20.5" {...S} stroke={fill ? colors.bgBase : color} />
+        <Path d="M12 9 L8.6 5.6 A2 2 0 0 1 11.4 3.6 Z M12 9 L15.4 5.6 A2 2 0 0 0 12.6 3.6 Z" {...S} />
+      </G>);
     case 'wallet': // Money: what the group spent
       return svg(<G>
         <Path d="M4 7 H18 V19 H4 Z" {...S} />
@@ -322,5 +329,5 @@ export const ICON_NAMES = [
   'bookmark', 'heart', 'star', 'grid', 'list',
   'user', 'people', 'comment', 'send', 'share', 'bell', 'phone', 'mic',
   'edit', 'trash', 'camera', 'image', 'search', 'settings', 'flag',
-  'spark', 'wallet', 'bag', 'shield', 'offline', 'lock', 'eye', 'sun', 'moon', 'filter', 'info', 'warning', 'help', 'logout', 'code',
+  'spark', 'gift', 'wallet', 'bag', 'shield', 'offline', 'lock', 'eye', 'sun', 'moon', 'filter', 'info', 'warning', 'help', 'logout', 'code',
 ];

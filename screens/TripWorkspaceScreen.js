@@ -34,6 +34,7 @@ import { TripMoneyPanel } from '../components/coordination/TripMoneyPanel';
 import { appendSortOrder } from '../components/coordination/AddToTripSheet';
 import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { SurpriseBanner } from '../components/birthdays/SurpriseBanner';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { PeopleSheet } from '../components/coordination/PeopleSheet';
@@ -237,7 +238,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       onError: (e) => Alert.alert(t('out.err_end'), String(e?.message ?? e)),
     });
     const msg = t('out.endQ');
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) finish(); return; }
     Alert.alert(t('live.end'), msg, [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('live.end'), style: 'destructive', onPress: finish },
@@ -366,7 +366,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     const doIt = () => setStatus.mutate(next);
     if (next === 'active') { doIt(); return; }
     const msg = t('out.cancelQ');
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(msg)) doIt(); return; }
     Alert.alert(t('out.cancelOuting'), msg, [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('out.markCancelled'), style: 'destructive', onPress: doIt },
@@ -375,7 +374,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   const confirmDeletePlan = () => {
     const doDelete = () => adminDelete.mutate(tripId, { onSuccess: () => navigation.goBack() });
-    if (Platform.OS === 'web') { if (typeof window === 'undefined' || window.confirm(t('coordination.deletePlanConfirm'))) doDelete(); return; }
     Alert.alert(t('coordination.deletePlan'), t('coordination.deletePlanConfirm'), [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('coordination.deletePlan'), style: 'destructive', onPress: doDelete },
@@ -904,6 +902,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       </View>
 
+      <SurpriseBanner trip={trip} isOwner={isOwner} />
+
       {/* What the owner can do with the outing: start it, budget it, share it, cancel it. */}
       {(budgetTotal > 0 || isOwner || isPublic) ? (
         <View style={styles.controls}>
@@ -933,7 +933,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               </Pressable>
             </View>
           ) : null}
-          {isOwner ? (
+          {isOwner && trip?.isSurprise ? (
+            <AppText variant="meta" color={colors.textLo} style={styles.shareRow}>{t('bd.noPublic')}</AppText>
+          ) : isOwner ? (
             <View style={styles.shareRow}>
               <View style={{ flex: 1 }}>
                 <AppText variant="label">{t('coordination.publicBlueprint')}</AppText>
@@ -1002,7 +1004,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       ) : null}
 
-      <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []}
+      <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []} exclude={trip?.isSurprise && trip?.honoreeId ? [trip.honoreeId] : undefined}
         userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); navigation.goBack(); }} />
       <OutingSummarySheet
         visible={summaryOpen}

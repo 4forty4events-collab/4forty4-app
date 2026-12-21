@@ -12,11 +12,11 @@ import { Spinner } from '../components/ui/Spinner';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
-const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite']);
+const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday']);
 const TYPE_ICON = {
   event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
   radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
-  message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass',
+  message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass', birthday: 'gift',
 };
 const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 
@@ -31,11 +31,11 @@ function relativeTime(iso, t) {
 }
 
 // The server writes these in English. When we know who acted, say it in the app's language.
-const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite' };
+const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite', birthday: 'ntf.birthday' };
 function wording(n, actor, t) {
   const key = n.type === 'message' && /request$/.test(n.title ?? '') ? 'ntf.request' : PERSON_KEYS[n.type];
   if (!key || !actor?.name) return { title: n.title, body: n.body };
-  return { title: t(key, { name: actor.name }), body: n.type === 'new_follower' || key === 'ntf.request' ? null : n.body };
+  return { title: t(key, { name: actor.name }), body: n.type === 'new_follower' || n.type === 'birthday' || key === 'ntf.request' ? null : n.body };
 }
 
 export default function NotificationsScreen({ navigation }) {

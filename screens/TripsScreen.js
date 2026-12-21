@@ -14,6 +14,7 @@ import { CoverImage } from '../components/ui/CoverImage';
 import { RouteMark } from '../components/ui/RouteMark';
 import { DateSlab } from '../components/events/EventRow';
 import { Appear } from '../components/motion';
+import { BirthdaysAhead } from '../components/birthdays/BirthdaysAhead';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
@@ -244,6 +245,8 @@ export default function TripsScreen({ navigation }) {
     </>
   );
 
+  const birthdays = userId ? <BirthdaysAhead userId={userId} market={market} navigation={navigation} /> : null;
+
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xxl }, frame]} showsVerticalScrollIndicator={false}>
@@ -254,7 +257,7 @@ export default function TripsScreen({ navigation }) {
           {userId ? <Button full={false} icon="plus" label={t('out.newOuting')} onPress={() => setCreateOpen(true)} /> : null}
         </View>
         <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
-        {cards.length ? <>{list}{starts}</> : <>{starts}{list}</>}
+        {cards.length ? <>{list}{birthdays}{starts}</> : <>{starts}{birthdays}{list}</>}
       </ScrollView>
 
       <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={openTrip} />
