@@ -55,3 +55,6 @@ docs/image-optimisation/rollback.sql
 
 # Local Cloudflare tooling state
 .wrangler/
+
+# Destination discovery engine: local data (Google Maps content is discovery-only, never committed)
+tools/discovery/data/

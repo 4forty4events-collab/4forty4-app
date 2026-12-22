@@ -1,0 +1,107 @@
+{
+  "_note": "Search terms per Purday category. priority 1 runs across every cell first, then 2, then 3. lang is the language of the term (the scraper itself always asks Google for French output). 'purday' is the app category the results are expected to map to; the real category still comes from each listing.",
+  "categories": [
+    { "id": "restaurant", "purday": "restaurant", "terms": [
+      { "t": "restaurant", "lang": "fr", "p": 1 },
+      { "t": "مطعم", "lang": "ar", "p": 2 },
+      { "t": "restaurant traditionnel", "lang": "fr", "p": 2 },
+      { "t": "fast food", "lang": "fr", "p": 2 },
+      { "t": "pizzeria", "lang": "fr", "p": 2 },
+      { "t": "restaurant de poisson", "lang": "fr", "p": 2 },
+      { "t": "grillades", "lang": "fr", "p": 3 },
+      { "t": "pâtisserie", "lang": "fr", "p": 2 },
+      { "t": "boulangerie", "lang": "fr", "p": 3 },
+      { "t": "glacier", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "cafe", "purday": "cafe", "terms": [
+      { "t": "café", "lang": "fr", "p": 1 },
+      { "t": "salon de thé", "lang": "fr", "p": 1 },
+      { "t": "مقهى", "lang": "ar", "p": 2 },
+      { "t": "coffee shop", "lang": "en", "p": 2 },
+      { "t": "cafétéria", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "stay", "purday": "hotel", "terms": [
+      { "t": "hôtel", "lang": "fr", "p": 1 },
+      { "t": "فندق", "lang": "ar", "p": 2 },
+      { "t": "auberge de jeunesse", "lang": "fr", "p": 2 },
+      { "t": "résidence touristique", "lang": "fr", "p": 2 },
+      { "t": "maison d'hôtes", "lang": "fr", "p": 2 },
+      { "t": "appartement meublé location courte durée", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "travel_agency", "purday": "tourism", "terms": [
+      { "t": "agence de voyage", "lang": "fr", "p": 1 },
+      { "t": "وكالة سياحة وأسفار", "lang": "ar", "p": 1 },
+      { "t": "agence de tourisme", "lang": "fr", "p": 2 },
+      { "t": "omra hajj agence", "lang": "fr", "p": 2 },
+      { "t": "travel agency", "lang": "en", "p": 3 },
+      { "t": "location de voiture", "lang": "fr", "p": 2 }
+    ]},
+    { "id": "attraction", "purday": "culture", "terms": [
+      { "t": "attraction touristique", "lang": "fr", "p": 1 },
+      { "t": "musée", "lang": "fr", "p": 1 },
+      { "t": "monument historique", "lang": "fr", "p": 1 },
+      { "t": "mosquée", "lang": "fr", "p": 2 },
+      { "t": "galerie d'art", "lang": "fr", "p": 2 },
+      { "t": "معلم سياحي", "lang": "ar", "p": 2 },
+      { "t": "point de vue panoramique", "lang": "fr", "p": 2 },
+      { "t": "centre culturel", "lang": "fr", "p": 2 },
+      { "t": "théâtre", "lang": "fr", "p": 2 },
+      { "t": "cinéma", "lang": "fr", "p": 2 },
+      { "t": "bibliothèque", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "outdoor", "purday": "outdoor", "terms": [
+      { "t": "plage", "lang": "fr", "p": 1 },
+      { "t": "parc", "lang": "fr", "p": 1 },
+      { "t": "jardin public", "lang": "fr", "p": 2 },
+      { "t": "forêt", "lang": "fr", "p": 2 },
+      { "t": "شاطئ", "lang": "ar", "p": 2 },
+      { "t": "port de plaisance", "lang": "fr", "p": 2 },
+      { "t": "aire de pique-nique", "lang": "fr", "p": 3 },
+      { "t": "randonnée", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "entertainment", "purday": "entertainment", "terms": [
+      { "t": "parc d'attractions", "lang": "fr", "p": 1 },
+      { "t": "escape game", "lang": "fr", "p": 2 },
+      { "t": "bowling", "lang": "fr", "p": 2 },
+      { "t": "salle de jeux", "lang": "fr", "p": 2 },
+      { "t": "karting", "lang": "fr", "p": 3 },
+      { "t": "aquarium zoo", "lang": "fr", "p": 2 },
+      { "t": "parc aquatique piscine", "lang": "fr", "p": 2 },
+      { "t": "laser game paintball", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "sports_wellness", "purday": "wellness", "terms": [
+      { "t": "salle de sport", "lang": "fr", "p": 2 },
+      { "t": "hammam", "lang": "fr", "p": 2 },
+      { "t": "spa", "lang": "fr", "p": 2 },
+      { "t": "centre équestre", "lang": "fr", "p": 3 },
+      { "t": "club de plongée", "lang": "fr", "p": 3 },
+      { "t": "stade complexe sportif", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "shopping", "purday": "shopping", "terms": [
+      { "t": "centre commercial", "lang": "fr", "p": 1 },
+      { "t": "marché", "lang": "fr", "p": 2 },
+      { "t": "artisanat souvenirs", "lang": "fr", "p": 2 },
+      { "t": "supermarché", "lang": "fr", "p": 3 },
+      { "t": "librairie", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "nightlife", "purday": "nightlife", "terms": [
+      { "t": "lounge", "lang": "fr", "p": 2 },
+      { "t": "salle des fêtes", "lang": "fr", "p": 3 }
+    ]},
+    { "id": "transport", "purday": "other", "terms": [
+      { "t": "gare routière", "lang": "fr", "p": 2 },
+      { "t": "gare ferroviaire", "lang": "fr", "p": 2 },
+      { "t": "station de métro", "lang": "fr", "p": 2 },
+      { "t": "station de taxi", "lang": "fr", "p": 3 },
+      { "t": "téléphérique", "lang": "fr", "p": 2 }
+    ]},
+    { "id": "services", "purday": "other", "terms": [
+      { "t": "pharmacie", "lang": "fr", "p": 3 },
+      { "t": "hôpital clinique", "lang": "fr", "p": 3 },
+      { "t": "bureau de change", "lang": "fr", "p": 3 },
+      { "t": "distributeur automatique banque", "lang": "fr", "p": 3 },
+      { "t": "bureau de poste", "lang": "fr", "p": 3 },
+      { "t": "station service", "lang": "fr", "p": 3 }
+    ]}
+  ]
+}

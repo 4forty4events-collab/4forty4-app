@@ -1,0 +1,58 @@
+// node scripts/discovery.test.mjs: pure parts of the destination discovery engine, with
+// cases taken from the real Algiers runs of 2026-12-22.
+import { nameSimilarity, nameKey, phoneKey, classifyUrl, addPlaceWords, weakName } from '../tools/discovery/lib/normalize.mjs';
+import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/lib/geo.mjs';
+import { validateCoords, matchOne, verdictOf, GeoIndex } from '../tools/discovery/lib/quality.mjs';
+import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
+import { groupOf } from '../tools/discovery/lib/categories.mjs';
+
+let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
+addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
+
+// names
+ok('same restaurant, different wording', nameSimilarity('Restaurant festif Les Twins.', 'RESTAURANT TWINS') >= 0.9);
+ok('café vs sports complex sharing a surname is weak', nameSimilarity('Café Ghermoul', 'Sports Complex Ahmed Ghermoul') < 0.95);
+ok('"Alger" alone is not evidence', nameSimilarity('Alger', 'Alger center') <= 0.6 && weakName('Café Alger Centre'));
+ok('place word does not make a match', nameSimilarity('Alger Tours', 'Taylor Burgers&Drink’s Alger') < 0.7);
+ok('Arabic folding: alef and taa marbuta', nameKey('مطعم الأصالة') === nameKey('مطعم الاصاله'));
+ok('accents ignored', nameSimilarity('Hôtel Essafir', 'Hotel Essafir') >= 0.95);
+ok('neighbourhood name ignored', nameKey('Pizzeria Kouba Napoli') === 'napoli');
+// phones and links
+ok('0-prefixed mobile', phoneKey('0661 81 06 22') === '+213661810622');
+ok('+213 with leading 0', phoneKey('+213 (0) 21 63 12 34') === '+21321631234');
+ok('too short is null', phoneKey('12 34') === null);
+ok('facebook web. prefix', classifyUrl('https://web.facebook.com/AlgeriaTours16').kind === 'facebook');
+ok('own site', classifyUrl('http://www.dunevoyages.com/').kind === 'website');
+// geometry
+const c = { lat: 36.75, lng: 3.05 }; const kids = splitCircle(c, 2000);
+let worst = 0; for (let a = 0; a < 360; a += 3) for (const r of [0, 0.5, 1]) { const q = { lat: c.lat + Math.sin(a * Math.PI / 180) * 2000 * r / 111320, lng: c.lng + Math.cos(a * Math.PI / 180) * 2000 * r / (111320 * Math.cos(c.lat * Math.PI / 180)) }; worst = Math.max(worst, Math.min(...kids.map((k) => metres(k, q) - k.r))); }
+ok('split circles cover the parent', worst <= 0.5, worst);
+const square = { type: 'Polygon', coordinates: [[[3, 36.7], [3.1, 36.7], [3.1, 36.8], [3, 36.8], [3, 36.7]]] };
+ok('point in polygon', inGeometry({ lat: 36.75, lng: 3.05 }, square) && !inGeometry({ lat: 36.85, lng: 3.05 }, square));
+const hc = hexCircles(square, 2500); ok('hex grid covers a 9x11 km square with a handful of circles', hc.length >= 4 && hc.length <= 20, hc.length);
+// coordinates
+ok('placeholder point: 15 listings, no street addresses', validateCoords({ lat: 36.753848, lng: 3.058715, address: 'Q335+GFP, Alger' }, { geometry: square, centres: [], sharedCount: 15, sharedPlusOnly: 12 }).flag === 'placeholder_point');
+ok('plus-code address alone is fine', validateCoords({ lat: 36.75, lng: 3.05, address: 'Q367+5QC, Alger Centre' }, { geometry: square, centres: [], sharedCount: 1, sharedPlusOnly: 1 }).flag === 'ok');
+ok('on a search centre', validateCoords({ lat: 36.75, lng: 3.05 }, { geometry: square, centres: [{ lat: 36.75005, lng: 3.05 }], sharedCount: 1 }).flag === 'search_centre');
+ok('far outside the province', validateCoords({ lat: 36.9, lng: 3.05 }, { geometry: square, centres: [], sharedCount: 1 }).flag === 'outside_region');
+// matching
+const cat = [{ venue_id: 'v1', name: 'Sofitel Algiers Hamma Garden', category: 'hotel', lat: 36.746, lng: 3.07, phone_key: '+21321685210' },
+  { venue_id: 'v2', name: 'RESTAURANT TWINS', category: 'restaurant', lat: 36.76, lng: 3.05, phone_key: null }];
+const idx = new GeoIndex(cat); const byPhone = new Map(cat.filter((v) => v.phone_key).map((v) => [v.phone_key, [v]]));
+ok('restaurant inside a hotel sharing its phone: review, not merge', verdictOf(matchOne({ place_id: 'x', name: 'EL MORDJANE', category: 'Restaurant', lat: 36.7461, lng: 3.0701, phone_key: '+21321685210', coord_flag: 'ok' }, idx, new Map(), byPhone)) === 'possible');
+ok('same name 5 m away: duplicate', verdictOf(matchOne({ place_id: 'y', name: 'Restaurant festif Les Twins.', category: 'Restaurant', lat: 36.76004, lng: 3.05, coord_flag: 'ok' }, idx, new Map(), new Map())) === 'duplicate');
+ok('placeholder location never name-matches', matchOne({ place_id: 'z', name: 'RESTAURANT TWINS', category: 'Restaurant', lat: 36.76, lng: 3.05, coord_flag: 'placeholder_point' }, idx, new Map(), new Map()) === null);
+ok('category groups', groupOf('Agence de voyages') === 'agency' && groupOf('Salon de thé') === 'food' && groupOf('École des beaux-arts') === 'education');
+// enrichment parsing
+const html = `<html><head><title>Dune Voyages</title><meta name="description" content="Agence de voyages à Alger"><script type="application/ld+json">{"@type":"TravelAgency","telephone":"+213 21 00 00 00","openingHours":"Su-Th 09:00-17:00"}</script></head>
+<body><a href="mailto:contact@dunevoyages.com">mail</a><a href="https://www.facebook.com/dunevoyages">fb</a><a href="/catalogue.pdf">Catalogue</a><a href="/nos-offres">Nos offres</a>
+<h3>Timimoun, entre ciel et dunes</h3><p>5 jours / 4 nuits</p><p>62 000 DZD</p><h3>Contact</h3><p>Tel 0550 12 34 56</p></body></html>`;
+const pg = parsePage(html, 'https://www.dunevoyages.com/');
+ok('page: email, phone, social, pdf, internal offer link', pg.emails.has('contact@dunevoyages.com') && pg.phones.has('+213550123456') && [...pg.socials][0]?.includes('facebook.com/dunevoyages') && [...pg.pdf][0]?.endsWith('/catalogue.pdf') && pg.internal.some((l) => /nos-offres/.test(l.url)));
+ok('page: structured opening hours kept', pg.jsonld.some((x) => x.openingHours));
+const offers = offersFrom(pg, 'https://www.dunevoyages.com/');
+ok('offer: title, destination, price and duration from the page', offers.length === 1 && offers[0].destination === 'Timimoun' && offers[0].price_value === 62000 && /4 nuits|5 jours/.test(offers[0].dates_text ?? ''), JSON.stringify(offers));
+ok('booking-engine search page prices are dynamic, not packages', offersFrom(pg, 'https://x.dz/hotel?du=2026-12-25')[0]?.kind === 'dynamic_price');
+ok('a price with no trip words nearby is not an offer', offersFrom(parsePage('<p>Livraison gratuite dès 5 000 DA</p>', 'https://a.dz/'), 'https://a.dz/').length === 0);
+
+console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);
