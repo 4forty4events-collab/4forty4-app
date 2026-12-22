@@ -49,24 +49,26 @@ export async function report(db, regionId = 'algiers', log = console.log) {
   R.agencies = {
     google: agencies.length, withPhone: agencies.filter((a) => a.phone).length, withOwnWebsite: agencies.filter((a) => a.website_kind === 'website').length,
     withSocialOnly: agencies.filter((a) => a.website && a.website_kind !== 'website').length,
-    sitesRead: enrOf(agIds).filter((e) => e.status === 'ok').length, sitesFailed: enrOf(agIds).filter((e) => !['ok', 'link_only'].includes(e.status)).length,
+    sitesRead: enrOf(agIds).filter((e) => e.status === 'ok').length, sitesFailed: enrOf(agIds).filter((e) => !['ok', 'link_only', 'dead_domain'].includes(e.status)).length, deadDomains: enrOf(agIds).filter((e) => e.status === 'dead_domain').length,
+    staleOffers: offers.filter((o) => o.kind === 'possibly_stale').length, dynamicPrices: offers.filter((o) => o.kind === 'dynamic_price').length,
     emailsFound: enrOf(agIds).reduce((n, e) => n + JSON.parse(e.emails || '[]').length, 0),
-    agenciesWithOffers: new Set(offers.filter((o) => o.kind !== 'dynamic_price').map((o) => o.place_id)).size,
-    publishedOffers: offers.filter((o) => o.kind !== 'dynamic_price').length,
-    destinations: Object.entries(offers.filter((o) => o.destination && o.kind !== 'dynamic_price').reduce((m, o) => { const k = o.destination; const v = m[k] ?? { n: 0, min: Infinity, max: 0, agencies: new Set() }; v.n++; if (o.currency === 'DZD') { v.min = Math.min(v.min, o.price_value); v.max = Math.max(v.max, o.price_value); } v.agencies.add(o.name); m[k] = v; return m; }, {}))
+    agenciesWithOffers: new Set(offers.filter((o) => o.kind === 'published').map((o) => o.place_id)).size,
+    publishedOffers: offers.filter((o) => o.kind === 'published').length,
+    destinations: Object.entries(offers.filter((o) => o.destination && o.kind === 'published').reduce((m, o) => { const k = o.destination; const v = m[k] ?? { n: 0, min: Infinity, max: 0, agencies: new Set() }; v.n++; if (o.currency === 'DZD') { v.min = Math.min(v.min, o.price_value); v.max = Math.max(v.max, o.price_value); } v.agencies.add(o.name); m[k] = v; return m; }, {}))
       .map(([d, v]) => ({ destination: d, offers: v.n, agencies: v.agencies.size, dzd_from: Number.isFinite(v.min) ? v.min : null, dzd_to: v.max || null })).sort((a, b) => b.offers - a.offers).slice(0, 25),
     overtureTravel: one(`select count(*) n, sum(confidence >= 0.7) conf, sum(websites != '[]') web, sum(phones != '[]') ph from overture_places where region_id = ? and category in ('travel_agency','travel_service','tour_operator')`, regionId),
     overtureOnly: (() => {
       const e = q(`select status, emails from enrichment where place_id like 'ovt:%'`);
       const o = q(`select place_id, kind from agency_offers where place_id like 'ovt:%'`);
       return { sitesTried: e.length, sitesRead: e.filter((x) => x.status === 'ok').length, withEmail: e.filter((x) => JSON.parse(x.emails || '[]').length).length,
-        agenciesWithOffers: new Set(o.filter((x) => x.kind !== 'dynamic_price').map((x) => x.place_id)).size, publishedOffers: o.filter((x) => x.kind !== 'dynamic_price').length };
+        agenciesWithOffers: new Set(o.filter((x) => x.kind === 'published').map((x) => x.place_id)).size, publishedOffers: o.filter((x) => x.kind === 'published').length };
     })(),
     osmTravel: one(`select count(*) n from osm_places where region_id = ? and category in ('travel_agent','travel_agency')`, regionId).n,
   };
   R.enrichment = {
     tried: enr.length, ok: enr.filter((e) => e.status === 'ok').length, rendered: enr.filter((e) => e.kind === 'website_rendered').length,
-    socialLinkOnly: enr.filter((e) => e.status === 'link_only').length, failed: enr.filter((e) => !['ok', 'link_only'].includes(e.status)).length,
+    socialLinkOnly: enr.filter((e) => e.status === 'link_only').length, deadDomain: enr.filter((e) => e.status === 'dead_domain').length,
+    robotsDisallow: enr.filter((e) => e.status === 'robots_disallow').length, failed: enr.filter((e) => !['ok', 'link_only', 'dead_domain', 'robots_disallow'].includes(e.status)).length,
     withEmail: enr.filter((e) => JSON.parse(e.emails || '[]').length).length, withPhone: enr.filter((e) => JSON.parse(e.phones || '[]').length).length,
     withSocial: enr.filter((e) => JSON.parse(e.socials || '[]').length).length, withMenuLink: enr.filter((e) => JSON.parse(e.menu_links || '[]').length).length,
     withPdf: enr.filter((e) => JSON.parse(e.pdf_links || '[]').length).length, withPrices: enr.filter((e) => JSON.parse(e.price_mentions || '[]').length).length,
@@ -113,7 +115,7 @@ export async function report(db, regionId = 'algiers', log = console.log) {
   md.push('### Completeness', '', '| Field | Places | Share |', '|---|---|---|', ...['phone', 'website_any', 'website_own', 'website_social', 'hours', 'rating', 'reviews_10plus', 'description', 'price_range', 'thumbnail'].map((k) => `| ${k} | ${c[k]} | ${pct(c[k], c.base)} |`), '');
   const a = R.agencies;
   md.push('## Travel agencies', '', `| | |`, '|---|---|', `| Agencies found on Google | ${a.google} |`, `| with a phone | ${a.withPhone} |`, `| with their own website | ${a.withOwnWebsite} |`, `| with only a social page | ${a.withSocialOnly} |`,
-    `| Websites read | ${a.sitesRead} (failed ${a.sitesFailed}) |`, `| Emails found on their sites | ${a.emailsFound} |`, `| Agencies with published offers | ${a.agenciesWithOffers} |`, `| Published offers (price + trip on the page) | ${a.publishedOffers} |`,
+    `| Websites read | ${a.sitesRead} (failed ${a.sitesFailed}; domain no longer exists ${a.deadDomains}) |`, `| Emails found on their sites | ${a.emailsFound} |`, `| Agencies with published offers | ${a.agenciesWithOffers} |`, `| Published offers (price + trip on the page) | ${a.publishedOffers} (plus ${a.staleOffers} on pages dated 2024 or earlier, ${a.dynamicPrices} booking-engine prices: excluded) |`,
     `| Travel businesses in Overture | ${a.overtureTravel?.n ?? 0} (confidence ≥0.7: ${a.overtureTravel?.conf ?? 0}, website ${a.overtureTravel?.web ?? 0}, phone ${a.overtureTravel?.ph ?? 0}) |`, `| Travel agents in OpenStreetMap | ${a.osmTravel} |`,
     `| Overture-only agency websites read | ${a.overtureOnly.sitesRead} of ${a.overtureOnly.sitesTried} (emails on ${a.overtureOnly.withEmail}; ${a.overtureOnly.publishedOffers} published offers from ${a.overtureOnly.agenciesWithOffers} agencies) |`, '');
   if (a.destinations.length) md.push('| Destination | Offers | Agencies | From (DZD) | To (DZD) |', '|---|---|---|---|---|', ...a.destinations.map((d) => `| ${d.destination} | ${d.offers} | ${d.agencies} | ${d.dzd_from ?? '–'} | ${d.dzd_to ?? '–'} |`), '');

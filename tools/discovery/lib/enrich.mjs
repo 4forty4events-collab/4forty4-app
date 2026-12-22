@@ -97,6 +97,7 @@ export function parsePage(html, baseUrl) {
 
 // Offer candidates on an agency page: each price with the nearest line above that names a
 // destination or reads like a title. Only text that is on the page; nothing inferred.
+const OLD_YEAR = /\b(?:19\d\d|20[01]\d|202[0-4])\b/;
 export function offersFrom(page, url) {
   const seen = new Set(); const out = [];
   const TRIP = /voyage|s[ée]jour|circuit|omra|umrah|hajj|excursion|croisi[èe]re|package|forfait|رحلة|عمرة/i;
@@ -114,7 +115,9 @@ export function offersFrom(page, url) {
     const key = `${title}|${p.text}`; if (seen.has(key)) continue; seen.add(key);
     const window = p.above.concat(p.after).join(' · ');
     out.push({ url, title: title.slice(0, 160), destination: dest, price_text: p.text, price_value: p.value, currency: p.currency,
-      dates_text: (window.match(DATES) ?? [])[0] ?? null, snippet: window.slice(0, 400), kind: dynamic ? 'dynamic_price' : 'published' });
+      // A year of 2024 or earlier in the title or beside the price: probably an old page left online.
+      dates_text: (window.match(DATES) ?? [])[0] ?? null, snippet: window.slice(0, 400),
+      kind: dynamic ? 'dynamic_price' : OLD_YEAR.test(`${title} ${p.above.slice(-2).join(' ')} ${p.after.slice(0, 2).join(' ')}`) ? 'possibly_stale' : 'published' });
   }
   return out;
 }
@@ -184,7 +187,10 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
       stats.ok++; stats.emails += emails.length;
       log(`enrich ${r.name}: ${pages.length} page(s), ${emails.length} email, ${phones.length} phone, ${socials.length} social, ${prices.length} price mention(s)`);
     } catch (e) {
-      insE.run(r.place_id, r.website, 'website', 'error', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, String(e.message).slice(0, 200)); stats.failed++;
+      // ENOTFOUND: the listed domain no longer resolves; a fact about the listing, not a crawl error.
+      const code = e.cause?.code ?? null; const dead = code === 'ENOTFOUND';
+      insE.run(r.place_id, r.website, 'website', dead ? 'dead_domain' : 'error', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, `${e.message}${code ? ` (${code})` : ''}`.slice(0, 200));
+      dead ? (stats.dead = (stats.dead ?? 0) + 1) : stats.failed++;
     }
     await new Promise((s) => setTimeout(s, 1000));
   }

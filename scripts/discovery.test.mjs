@@ -53,6 +53,8 @@ ok('page: structured opening hours kept', pg.jsonld.some((x) => x.openingHours))
 const offers = offersFrom(pg, 'https://www.dunevoyages.com/');
 ok('offer: title, destination, price and duration from the page', offers.length === 1 && offers[0].destination === 'Timimoun' && offers[0].price_value === 62000 && /4 nuits|5 jours/.test(offers[0].dates_text ?? ''), JSON.stringify(offers));
 ok('booking-engine search page prices are dynamic, not packages', offersFrom(pg, 'https://x.dz/hotel?du=2026-12-25')[0]?.kind === 'dynamic_price');
+ok('an offer on a page dated 2016 is possibly stale, not published', offersFrom(parsePage('<h3>Istanbul La Magnifique (2016)</h3><p>122000DA</p>', 'https://a.dz/'), 'https://a.dz/')[0]?.kind === 'possibly_stale');
+ok('a 2026 offer stays published', offersFrom(parsePage('<h3>Voyage Organisé Doha 2026</h3><p>265 000 DA</p>', 'https://a.dz/'), 'https://a.dz/')[0]?.kind === 'published');
 ok('a price with no trip words nearby is not an offer', offersFrom(parsePage('<p>Livraison gratuite dès 5 000 DA</p>', 'https://a.dz/'), 'https://a.dz/').length === 0);
 
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);
