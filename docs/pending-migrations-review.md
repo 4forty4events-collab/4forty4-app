@@ -1,3 +1,7 @@
+> **Status 2026-12-22:** all six migrations in this document are APPLIED to production and recorded
+> in the migration history (1-3 earlier today; then 5, 6 and 4, in that order, after approval).
+> Migration 6 was corrected before applying: `organizers.owner_id`, not `user_id`.
+
 # Three migrations for review (none applied)
 
 Production facts below were read on 2026-12-21: 2 accounts, 9 outings (1 public), 9 participants
@@ -127,3 +131,35 @@ stored birthdays and birthday reminders (that is the point of a rollback); outin
 
 **App.** The interface for this ships on the design branch and stays hidden until this is
 applied: it checks for the functions and shows nothing if they're missing.
+
+## 5. 20261222140000_retire_remaining_seed_content (FOR REVIEW, NOT APPLIED)
+
+Status of 1-3: applied to production on 2026-12-21 and recorded in the migration history.
+Migration 4 (birthdays) remains pending, separate.
+
+Scope by exact id: 4 notifications (incl. "TravelWithZ started following you"), collection
+"Date night in Algiers" + 4 items, budget plan "Weekend in Algiers" + 3 items, 4 seeded saves,
+6 seed-set featured flags (venues kept). Merch products, the 3 other owner notifications, the
+4 other saves, the 8 later-featured venues and all venue rows are out of scope.
+
+Dependencies found (2026-12-22): only the 4 collection items and 3 budget items (both seeded,
+deleted explicitly). activity.collection_id: 0 rows. No other foreign key points at these rows.
+
+Production dry run (whole block raised at the end, so it rolled back): would leave
+notifications 10 -> 6, collections 1 -> 0, budget_plans 9 -> 8, saved_items 8 -> 4,
+featured venues 14 -> 8, venues 1374 unchanged, retired_demo_rows 20 -> 43 (23 archived).
+Live counts re-read afterwards were unchanged.
+
+### Update 2026-12-22 to migration 4 (still NOT applied)
+
+Adds create_celebration_outing(): the open version of a birthday outing (the person it is for
+is on it from the start and gets the ordinary invitation). Rollback drops it too.
+In-memory tests: 60/60 alone, 60/60 together with the (now applied) invite rule, rollback 55/55.
+
+## 6. 20261222150000_enquiries (FOR REVIEW, NOT APPLIED)
+
+Keeps "Write an enquiry" history in the account (today it is kept on the device; the app
+switches by itself once this exists). Owner-only table; only status can change after
+sending; no 'confirmed' is ever written by Purday; venue owners get enquiry_count(venue), a
+number only. Deleting a venue keeps the person's history (venue_id becomes null); deleting
+an account deletes its enquiries. In-memory test 16/16 incl. rollback.
