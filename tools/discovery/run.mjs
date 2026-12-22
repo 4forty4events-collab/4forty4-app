@@ -11,6 +11,7 @@
 //   node run.mjs enrich [--limit 200] [--agencies]   official websites: contacts, menus, PDFs, offers
 //   node run.mjs report <region>                     coverage report (data/reports)
 //   node run.mjs status                              queue and totals
+//   node run.mjs resplit [--split-at 60]             split dense searches already done
 //   node run.mjs auto [--minutes 120]                discover -> validate -> match -> enrich -> report
 //
 // Stop a running job loop by creating data/STOP.
@@ -130,7 +131,10 @@ function freeGb(dir) { try { const s = fs.statfsSync(dir); return (s.bavail * s.
 
 async function discover() {
   const minutes = Number(opt('minutes', 60)); const parallel = Number(opt('parallel', 2)); const maxP = Number(opt('max-priority', 3));
-  const region = opt('region', null); const depth = Number(opt('depth', 10)); const maxLevel = Number(opt('max-level', 2));
+  const region = opt('region', null); const depth = Number(opt('depth', 10)); const maxLevel = Number(opt('max-level', 4));
+  // Measured 2026-12-22: a 2.5 km search returning 143 restaurants missed 61% of what four
+  // smaller searches found inside the same circle, so Google stops far below 200. Split at 60.
+  const splitAt = Number(opt('split-at', 60));
   if (!fs.existsSync(BIN)) throw new Error(`scraper binary not found at ${BIN}`);
   db.prepare("update jobs set status = 'pending' where status = 'running'").run();
   const until = Date.now() + minutes * 60e3; const stopFile = path.join(DATA, 'STOP');
@@ -159,18 +163,9 @@ async function discover() {
       }
       failsInRow = 0;
       const fresh = storeResults(j, r.records, j.region_id);
-      const capped = r.records.length >= BATCH * depth * 0.9 ? 1 : 0;
+      const capped = r.records.length >= splitAt ? 1 : 0;
       finish.run('done', r.records.length, fresh, capped, r.errors.length ? r.errors.join(' | ').slice(0, 300) : null, r.ms, j.id);
-      if (capped && j.level < maxLevel) {
-        tx(db, () => {
-          const ic = db.prepare('insert into cells(region_id, lat, lng, radius_m, level, parent_id, commune) values (?,?,?,?,?,?,(select commune from cells where id = ?))');
-          const ij = db.prepare('insert or ignore into jobs(cell_id, keyword_id, priority) values (?,?,?)');
-          for (const k of splitCircle({ lat: j.lat, lng: j.lng }, j.radius_m)) {
-            const id = ic.run(j.region_id, k.lat, k.lng, k.r, j.level + 1, j.cell_id, j.cell_id).lastInsertRowid;
-            ij.run(id, j.keyword_id, db.prepare('select priority from jobs where id = ?').get(j.id).priority + 1);
-          }
-        });
-      }
+      if (capped && j.level < maxLevel) split(j);
       done++; newTotal += fresh;
       log(`w${w} job ${j.id} "${j.term}" L${j.level} cell ${j.cell_id}: ${r.records.length} results, ${fresh} new${capped ? ', CAPPED -> split' : ''} (${(r.ms / 1000).toFixed(1)} s)`);
       await new Promise((s) => setTimeout(s, 1500 + Math.random() * 1500)); // polite spacing
@@ -179,6 +174,31 @@ async function discover() {
   await Promise.all(Array.from({ length: parallel }, (_, i) => worker(i + 1)));
   db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify({ jobs: done, new_places: newTotal }), runId);
   log(`discover finished: ${done} jobs, ${newTotal} new places`);
+}
+
+// Child cells (reused across keywords: a cell is shared by every keyword that splits there)
+// and one child job per child for the keyword that hit the ceiling.
+function split(j) {
+  tx(db, () => {
+    const findChild = db.prepare('select id from cells where parent_id = ? and abs(lat - ?) < 1e-7 and abs(lng - ?) < 1e-7');
+    const ic = db.prepare('insert into cells(region_id, lat, lng, radius_m, level, parent_id, commune) values (?,?,?,?,?,?,(select commune from cells where id = ?))');
+    const ij = db.prepare('insert or ignore into jobs(cell_id, keyword_id, priority) values (?,?,?)');
+    const pr = db.prepare('select priority from jobs where id = ?').get(j.id).priority;
+    for (const k of splitCircle({ lat: j.lat, lng: j.lng }, j.radius_m)) {
+      const id = findChild.get(j.cell_id, k.lat, k.lng)?.id ?? ic.run(j.region_id, k.lat, k.lng, k.r, j.level + 1, j.cell_id, j.cell_id).lastInsertRowid;
+      ij.run(id, j.keyword_id, pr + 1);
+    }
+  });
+}
+
+// Apply the split rule to searches already done (after changing --split-at).
+function resplit() {
+  const splitAt = Number(opt('split-at', 60)); const maxLevel = Number(opt('max-level', 4));
+  const rows = db.prepare(`select j.id, j.keyword_id, c.id cell_id, c.lat, c.lng, c.radius_m, c.level, c.region_id from jobs j join cells c on c.id = j.cell_id
+    where j.status = 'done' and j.results >= ? and c.level < ?
+      and not exists (select 1 from cells ch join jobs cj on cj.cell_id = ch.id where ch.parent_id = c.id and cj.keyword_id = j.keyword_id)`).all(splitAt, maxLevel);
+  for (const j of rows) { split(j); db.prepare('update jobs set capped = 1 where id = ?').run(j.id); }
+  log(`resplit: ${rows.length} searches at or above ${splitAt} results split into ${rows.length * 4} smaller searches`);
 }
 
 // ---------------------------------------------------------------- validate / catalog / match
@@ -256,7 +276,7 @@ function status() {
 
 const handlers = {
   init: () => init(pos[0]),
-  discover, validate, catalog, match, status,
+  discover, validate, catalog, match, status, resplit,
   osm: async () => (await import('./lib/supplementary.mjs')).osm(db, pos[0], log),
   overture: async () => (await import('./lib/supplementary.mjs')).overture(db, pos[0], log),
   enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), log }),
@@ -264,6 +284,9 @@ const handlers = {
   auto: async () => {
     await discover(); validate();
     try { await catalog(); } catch (e) { log(`catalog skipped: ${e.message}`); }
+    const sup = await import('./lib/supplementary.mjs'); const reg = opt('region', 'algiers');
+    try { await sup.overture(db, reg, log); } catch (e) { log(`overture skipped: ${e.message}`); }
+    try { await sup.osm(db, reg, log); } catch (e) { log(`osm skipped: ${e.message}`); }
     try { match(); } catch (e) { log(`match skipped: ${e.message}`); }
     await (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('enrich-limit', 100)), log });
     await (await import('./lib/report.mjs')).report(db, opt('region', 'algiers'), log);
