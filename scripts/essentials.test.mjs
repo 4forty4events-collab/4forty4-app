@@ -15,7 +15,9 @@ const els = [
   { type: 'way', id: 5, center: { lat: 36.7802, lon: 3.0602 }, tags: { amenity: 'parking' } },
   { type: 'node', id: 6, lat: 36.80, lon: 3.06, tags: { amenity: 'atm', name: 'Too far' } },
 ];
+els.push({ type: 'node', id: 7, lat: 36.7803, lon: 3.06, tags: { railway: 'station', station: 'subway', name: 'Place des Martyrs' } }, { type: 'node', id: 8, lat: 36.7806, lon: 3.06, tags: { amenity: 'bus_station', name: 'Place des Martyrs' } });
 const g = groupEssentials(els, at.lat, at.lng);
+ok('the same name twice in one kind is one row, the nearest', g.filter((x) => x.name === 'Place des Martyrs').map((x) => x.id).join() === 'node/7');
 ok('two nearest per kind, nearest first', g.filter((x) => x.kind === 'pharmacy').map((x) => x.name).join() === 'Pharmacie A,Pharmacie B');
 ok('an unnamed shop is not listed', !g.some((x) => x.kind === 'groceries'));
 ok('unnamed parking is listed (way centre used)', g.some((x) => x.kind === 'parking' && x.id === 'way/5'));

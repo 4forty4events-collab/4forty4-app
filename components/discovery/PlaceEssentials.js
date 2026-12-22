@@ -48,7 +48,7 @@ export function PlaceEssentials({ place }) {
                   <View style={{ flex: 1, minWidth: 0 }}>
                     <AppText variant="bodyMed" numberOfLines={1}>{x.name ?? x.brand ?? t(`ess.k_${x.kind}`)}</AppText>
                     <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
-                      {t(`ess.k_${x.kind}`)}{x.hours ? ` · ${x.hours}` : ''}
+                      {[x.name || x.brand ? t(`ess.k_${x.kind}`) : null, x.hours].filter(Boolean).join(' · ') || t('ess.unnamed')}
                     </AppText>
                   </View>
                   <AppText variant="meta" color={colors.textLo}>{w ? t('ess.walk', { n: w }) : formatDistance(x.m)}</AppText>
