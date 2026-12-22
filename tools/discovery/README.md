@@ -43,3 +43,14 @@ powershell -File schedule.ps1             # nightly task (not registered by defa
   and `missing` are never treated as real locations.
 * Social pages (Facebook / Instagram) are kept as links; their content needs a login and is not
   scraped.
+
+## Benchmarks (measured 2026-12-22, Algiers)
+
+| Approach | Result |
+|---|---|
+| gosom fast mode, depth 10, 2.5 km | up to ~190 unique per search in ~15 s; dense areas stop well below that (see splitting) |
+| gosom full (browser) mode, same 20 agencies | ~40 s scraping + a one-off ~1.2 GB browser download. Same phone/website/hours fill as fast mode. Adds only 5 review texts, the rating histogram and Google thumbnails (all Google content, not publishable). No descriptions, prices, emails or photo galleries. **Not used.** |
+| Facebook / Instagram pages | Facebook answers anonymous requests with HTTP 400; Instagram serves an empty app shell. Kept as links. |
+| Other GitHub scrapers | omkarcloud: closed desktop app with a monthly quota. Mahanaicoach kit: AGPL, Python, its own claims only. userisaziz: Electron app built on anti-detection browser fingerprinting (not used on principle). jinef-john: HTTP-only, needs an unvetted TLS-impersonation package. None adds data gosom lacks; their grid / resume / email features are covered here. |
+| Overture Maps 2026-12-16.0 | 27,715 places in Algiers in ~2.5 min; open licences per record (mostly CDLA-Permissive) |
+| OpenStreetMap (Overpass) | 3,311 named places in Algiers; public servers are often overloaded, tiles are cached and retried |

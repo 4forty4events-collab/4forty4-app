@@ -180,7 +180,7 @@ async function discover() {
       finish.run('done', r.records.length, fresh, capped, r.errors.length ? r.errors.join(' | ').slice(0, 300) : null, r.ms, j.id);
       if (capped && !saturated && j.level < maxLevel) split(j);
       done++; newTotal += fresh;
-      log(`w${w} job ${j.id} "${j.term}" L${j.level} cell ${j.cell_id}: ${r.records.length} results, ${fresh} new${capped ? (saturated ? ', full but saturated (no split)' : ', CAPPED -> split') : ''} (${(r.ms / 1000).toFixed(1)} s)`);
+      log(`w${w} job ${j.id} "${j.term}" L${j.level} cell ${j.cell_id}: ${r.records.length} results, ${fresh} new${capped ? (saturated ? ', full but saturated (no split)' : j.level >= maxLevel ? ', full at smallest circle (no split)' : ', CAPPED -> split') : ''} (${(r.ms / 1000).toFixed(1)} s)`);
       await new Promise((s) => setTimeout(s, 1500 + Math.random() * 1500)); // polite spacing
     }
   };
