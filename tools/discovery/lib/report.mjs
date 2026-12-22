@@ -3,6 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA } from './db.mjs';
 import { groupOf, GROUPS } from './categories.mjs';
+import { LOCATED } from './quality.mjs';
+import { inGeometry } from './geo.mjs';
 
 const dirSize = (d) => { let n = 0; if (!fs.existsSync(d)) return 0; for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); n += e.isDirectory() ? dirSize(p) : fs.statSync(p).size; } return n; };
 const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : '–');
@@ -33,7 +35,7 @@ export async function report(db, regionId = 'algiers', log = console.log) {
   R.catalogue.catalogueRefound = one("select count(distinct venue_id) n from matches where verdict = 'duplicate'").n;
   R.catalogue.notYetRefound = q(`select category, count(*) n from catalog where venue_id not in (select venue_id from matches where verdict='duplicate' and venue_id is not null) group by 1 order by 2 desc`);
   R.catalogue.internalDuplicatePairs = one('select count(*) n from internal_dupes').n;
-  const located = P.filter((p) => p.coord_flag === 'ok' || p.coord_flag === 'shared_point');
+  const located = P.filter((p) => LOCATED.has(p.coord_flag));
   R.completeness = {
     base: P.length,
     phone: count((p) => p.phone), website_any: count((p) => p.website), website_own: count((p) => p.website_kind === 'website'),
@@ -91,6 +93,27 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     from communes c where c.region_id = ? order by places desc`, regionId);
   R.emptyCells = q(`select c.id, round(c.lat,4) lat, round(c.lng,4) lng, c.commune, count(*) done_jobs from cells c join jobs j on j.cell_id = c.id
     where c.region_id = ? and j.status = 'done' group by c.id having sum(j.results) = 0 and count(*) >= 5`, regionId);
+  // Catalogue venues whose coordinates sit on a Google placeholder point (shown at a fake spot today).
+  const phPts = q(`select distinct lat, lng from places where region_id = ? and coord_flag = 'placeholder_point'`, regionId);
+  R.cataloguePlaceholders = q('select venue_id, name, category, lat, lng from catalog where lat is not null')
+    .filter((v) => phPts.some((p) => Math.hypot((v.lat - p.lat) * 111320, (v.lng - p.lng) * 89500) < 3))
+    .map((v) => ({ venue_id: v.venue_id, name: v.name, category: v.category }));
+
+  // Category coverage by commune. Yardstick: Overture places (confidence >= 0.5) of the same kind in
+  // the same commune. Overture is incomplete too, so a low ratio marks a likely gap, not a measurement.
+  const KINDS = ['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping'];
+  const comms = q('select name, geometry from communes where region_id = ?', regionId).map((c) => ({ name: c.name, g: JSON.parse(c.geometry) }));
+  const communeAt = (p) => comms.find((c) => inGeometry(p, c.g))?.name ?? null;
+  const cov = new Map(); const cell = (c, k) => { const key = `${c}|${k}`; if (!cov.has(key)) cov.set(key, { google: 0, overture: 0 }); return cov.get(key); };
+  for (const p of P) { if (!LOCATED.has(p.coord_flag)) continue; const k = groupOf(p.category); if (KINDS.includes(k)) cell(p.commune ?? '(none)', k).google++; }
+  for (const o of q(`select lat, lng, category from overture_places where region_id = ? and confidence >= 0.5 and category is not null`, regionId)) {
+    const k = groupOf(o.category.replace(/_/g, ' ')); if (KINDS.includes(k)) cell(communeAt(o) ?? '(none)', k).overture++;
+  }
+  R.kindTotals = KINDS.map((k) => { let g = 0, o = 0; for (const [key, v] of cov) if (key.endsWith(`|${k}`)) { g += v.google; o += v.overture; } return { kind: k, google: g, overture: o }; });
+  R.gaps = [...cov].map(([key, v]) => { const [commune, kind] = key.split('|'); return { commune, kind, ...v }; })
+    .filter((x) => x.overture >= 5 && x.google < x.overture * 0.5 && x.commune !== '(none)').sort((a, b) => (b.overture - b.google) - (a.overture - a.google)).slice(0, 40);
+  R.communeKinds = comms.map((c) => ({ commune: c.name, ...Object.fromEntries(KINDS.map((k) => [k, cov.get(`${c.name}|${k}`)?.google ?? 0])) }));
+
   const dbFile = path.join(DATA, 'discovery.sqlite');
   R.storage = { db: fs.existsSync(dbFile) ? fs.statSync(dbFile).size : 0, dataDir: dirSize(DATA), freeGb: (() => { try { const s = fs.statfsSync(DATA); return +(s.bavail * s.bsize / 1e9).toFixed(1); } catch { return null; } })() };
   const remaining = (jt.total ?? 0) - (jt.done ?? 0);
@@ -111,7 +134,10 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     '| Kind | Places |', '|---|---|', ...Object.entries(R.groups).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).map(([g, n]) => `| ${g} | ${n} |`), '');
   md.push('### Against the production catalogue', '', `| | |`, '|---|---|', `| Already in the catalogue (duplicates) | ${R.catalogue.duplicate} |`, `| Possible matches, need review | ${R.catalogue.possible} |`,
     `| New (not in the catalogue) | ${R.catalogue.new} |`, `| Catalogue venues re-found by the grid | ${R.catalogue.catalogueRefound} of ${cat} |`, `| Likely duplicate listings within Google | ${R.catalogue.internalDuplicatePairs} pairs |`, '');
-  md.push('### Coordinates', '', '| Check | Places |', '|---|---|', ...Object.entries(R.coords).map(([k, n]) => `| ${k} | ${n} |`), '');
+  const FLAG_TEXT = { ok: 'genuine point', shared_point: 'genuine, several tenants on one building point', boundary_edge: 'genuine, just outside the simplified province outline (coast); review',
+    placeholder_point: 'Google placeholder (no known position): excluded from maps', search_centre: 'Google returned our search point: excluded from maps', outside_region: 'more than 5 km outside the province: excluded', missing: 'no coordinates: excluded' };
+  md.push('### Coordinates', '', `Every discovery has exactly one flag; the rows add up to ${P.length}.`, '', '| Check | Places | Meaning |', '|---|---|---|', ...Object.entries(R.coords).sort((a, b) => b[1] - a[1]).map(([k, n]) => `| ${k} | ${n} | ${FLAG_TEXT[k] ?? ''} |`),
+    `| **shown on a map** | **${located.length}** | ok + shared_point + boundary_edge |`, '');
   md.push('### Completeness', '', '| Field | Places | Share |', '|---|---|---|', ...['phone', 'website_any', 'website_own', 'website_social', 'hours', 'rating', 'reviews_10plus', 'description', 'price_range', 'thumbnail'].map((k) => `| ${k} | ${c[k]} | ${pct(c[k], c.base)} |`), '');
   const a = R.agencies;
   md.push('## Travel agencies', '', `| | |`, '|---|---|', `| Agencies found on Google | ${a.google} |`, `| with a phone | ${a.withPhone} |`, `| with their own website | ${a.withOwnWebsite} |`, `| with only a social page | ${a.withSocialOnly} |`,
@@ -127,6 +153,13 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     'Confident Overture places the grid has not found (candidates for more keywords):', '', '| Overture category | Places |', '|---|---|', ...s.overtureUnlinkedConfident.map((r) => `| ${r.category} | ${r.n} |`), '');
   md.push('## Geography', '', '| Commune | Base cells | Places | Searches done |', '|---|---|---|---|', ...R.communes.map((r) => `| ${r.commune} | ${r.cells} | ${r.places} | ${r.jobs_done}/${r.jobs} |`), '');
   if (R.emptyCells.length) md.push(`Cells with no results after 5+ searches (sea, farmland or gaps): ${R.emptyCells.map((x) => `${x.commune} (${x.lat}, ${x.lng})`).join('; ')}`, '');
+  md.push('## Category coverage', '', 'Located Google discoveries per kind, against Overture places of the same kind (confidence ≥ 0.5). Overture is incomplete as well: a ratio is a pointer to gaps, not a measured completeness.', '',
+    '| Kind | Google (located) | Overture | Google ÷ Overture |', '|---|---|---|---|', ...R.kindTotals.map((k) => `| ${k.kind} | ${k.google} | ${k.overture} | ${k.overture ? (k.google / k.overture).toFixed(2) : '–'} |`), '',
+    '### Likely gaps (commune × kind where Google has under half of Overture)', '', '| Commune | Kind | Google | Overture |', '|---|---|---|---|', ...R.gaps.map((g) => `| ${g.commune} | ${g.kind} | ${g.google} | ${g.overture} |`), '',
+    '### Kinds per commune (located Google discoveries)', '', `| Commune | ${['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping'].join(' | ')} |`, `|---|${'---|'.repeat(9)}`,
+    ...R.communeKinds.sort((a, b) => a.commune.localeCompare(b.commune)).map((r) => `| ${r.commune} | ${['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping'].map((k) => r[k]).join(' | ')} |`), '');
+  md.push('## Catalogue venues on Google placeholder points', '', `${R.cataloguePlaceholders.length} production venues have coordinates equal to a point where Google parks listings it cannot place. They are probably shown at a wrong spot in the app today. Review list (no production change made):`, '',
+    ...R.cataloguePlaceholders.map((v) => `- ${v.name} (${v.category}) \`${v.venue_id}\``), '');
   md.push('## Storage and processing', '', `Database ${mb(R.storage.db)}, data folder ${mb(R.storage.dataDir)}, ${R.storage.freeGb} GB free.`, '',
     `ESTIMATE: ${R.estimates.avgSecondsPerSearch ?? '–'} s per search; ${remaining} searches left ≈ ${R.estimates.hoursAt2Workers ?? '–'} h with 2 workers; ~${R.estimates.bytesPerPlace ?? '–'} bytes per place in the database.`, '');
   const mdFile = path.join(out, `${regionId}-${stamp}.md`);

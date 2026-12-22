@@ -5,6 +5,7 @@ import { RIGHTS } from './db.mjs';
 import { classifyUrl, phoneKey } from './normalize.mjs';
 import { groupOf } from './categories.mjs';
 import { render, looksEmpty } from './render.mjs';
+import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
 
 const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
 const MAX_BYTES = 2_000_000;
@@ -145,6 +146,7 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
     on conflict(place_id, source, source_ref) do update set retrieved_at = excluded.retrieved_at, fields = excluded.fields`);
   const stats = { sites: 0, ok: 0, blocked: 0, failed: 0, social: 0, emails: 0, offers: 0 };
   for (const r of rows) {
+    await memoryGate(log, 'enrichment ');
     const c = classifyUrl(r.website);
     if (c.kind !== 'website') {
       // Social profiles: keep the link as a channel; their pages need a login, so no scraping.
@@ -158,7 +160,7 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
       const home = await get(c.url);
       if (home.status >= 400 || !home.text) { insE.run(r.place_id, r.website, 'website', 'http_error', home.status, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 1, home.type); stats.failed++; continue; }
       let homeHtml = home.text; let rendered = false;
-      if (looksEmpty(homeHtml)) { const h = await render(home.url); if (h && !looksEmpty(h)) { homeHtml = h; rendered = true; } }
+      if (looksEmpty(homeHtml) && freeMb() > 1500) { const h = await render(home.url); if (h && !looksEmpty(h)) { homeHtml = h; rendered = true; } }
       const pages = [parsePage(homeHtml, home.url)];
       const isAgency = groupOf(r.category) === 'agency' || /voyage|tour|travel/i.test(r.name);
       if (isAgency) {
@@ -194,6 +196,7 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
     }
     await new Promise((s) => setTimeout(s, 1000));
   }
+  stats.min_free_mb = memStats.minFreeMb; stats.memory_pauses = memStats.pauses;
   log(`enrich: ${JSON.stringify(stats)}`);
   return stats;
 }

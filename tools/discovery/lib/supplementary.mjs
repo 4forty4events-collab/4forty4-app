@@ -20,7 +20,7 @@ function region(db, id) {
 // Link supplementary rows to Google discoveries: same name nearby, or same phone.
 function linkTo(db, source, rows, log) {
   addPlaceWords(db.prepare('select name from communes').all().map((c) => c.name));
-  const places = db.prepare("select place_id, name, lat, lng, phone_key from places where coord_flag in ('ok','shared_point')").all();
+  const places = db.prepare("select place_id, name, lat, lng, phone_key from places where coord_flag in ('ok','shared_point','boundary_edge')").all();
   const idx = new GeoIndex(places); const byPhone = new Map(places.filter((p) => p.phone_key).map((p) => [p.phone_key, p]));
   const ins = db.prepare('insert or replace into links(place_id, source, ref, score, distance_m) values (?,?,?,?,?)');
   let linked = 0; const unlinked = [];

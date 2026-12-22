@@ -19,10 +19,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { openDb, tx, DATA, ROOT, RIGHTS } from './lib/db.mjs';
+import { memoryGate, stats as memStats, freeMb } from './lib/resources.mjs';
 import { hexCircles, splitCircle, inGeometry, centroidOf, metres } from './lib/geo.mjs';
 import { searchPoint, BIN, BATCH } from './lib/gosom.mjs';
 import { phoneKey, classifyUrl, addPlaceWords } from './lib/normalize.mjs';
-import { validateCoords, GeoIndex, matchOne, verdictOf, internalDupes, PLUS_ONLY } from './lib/quality.mjs';
+import { validateCoords, GeoIndex, matchOne, verdictOf, internalDupes, PLUS_ONLY, communeFromAddress, LOCATED } from './lib/quality.mjs';
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -152,6 +153,8 @@ async function discover() {
   const worker = async (w) => {
     while (Date.now() < until && !fs.existsSync(stopFile)) {
       if (freeGb(DATA) < 5) { log('stop: less than 5 GB free on the data drive'); return; }
+      await memoryGate(log, `w${w} `, () => fs.existsSync(stopFile));
+      if (fs.existsSync(stopFile)) { log('stop file found'); return; }
       const j = region ? claim.get((maxP + 1) * 1e6, region) : claim.get((maxP + 1) * 1e6);
       if (!j) return;
       mark.run(j.id);
@@ -185,8 +188,8 @@ async function discover() {
     }
   };
   await Promise.all(Array.from({ length: parallel }, (_, i) => worker(i + 1)));
-  db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify({ jobs: done, new_places: newTotal }), runId);
-  log(`discover finished: ${done} jobs, ${newTotal} new places`);
+  db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify({ jobs: done, new_places: newTotal, min_free_mb: memStats.minFreeMb, memory_pauses: memStats.pauses, paused_s: Math.round(memStats.pausedMs / 1000) }), runId);
+  log(`discover finished: ${done} jobs, ${newTotal} new places; lowest free memory ${memStats.minFreeMb} MB, ${memStats.pauses} memory pause(s)`);
 }
 
 // Child cells (reused across keywords: a cell is shared by every keyword that splits there)
@@ -231,13 +234,16 @@ function validate() {
     shared.set(r.k, (shared.get(r.k) ?? 0) + 1); if (PLUS_ONLY.test(r.address ?? '')) sharedPc.set(r.k, (sharedPc.get(r.k) ?? 0) + 1);
   }
   const communes = db.prepare('select region_id, name, geometry, lat, lng from communes').all().map((c) => ({ ...c, geometry: JSON.parse(c.geometry) }));
-  const up = db.prepare('update places set coord_flag = ?, coord_note = ?, commune = coalesce(?, commune) where place_id = ?');
+  const up = db.prepare('update places set coord_flag = ?, coord_note = ?, commune = ? where place_id = ?');
   const counts = {};
   tx(db, () => {
     for (const p of db.prepare('select place_id, lat, lng, address, region_id from places').all()) {
       const v = validateCoords(p, { geometry: geoms.get(p.region_id), centres: centres.get(p.place_id) ?? [], sharedCount: p.lat == null ? 0 : shared.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0, sharedPlusOnly: p.lat == null ? 0 : sharedPc.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0 });
-      const commune = v.flag === 'ok' || v.flag === 'shared_point' ? communeOf(p, communes.filter((c) => c.region_id === p.region_id)) : null;
-      up.run(v.flag, v.note, commune, p.place_id);
+      const located = LOCATED.has(v.flag);
+      const regionCommunes = communes.filter((c) => c.region_id === p.region_id);
+      // located: commune from the point. Placeholder / search-centre: only what the address says.
+      const commune = located ? communeOf(p, regionCommunes) : communeFromAddress(p.address, regionCommunes.map((c) => c.name));
+      up.run(v.flag, located || !commune ? v.note : `${v.note}; commune from address: ${commune}`, commune, p.place_id);
       counts[v.flag] = (counts[v.flag] ?? 0) + 1;
     }
   });

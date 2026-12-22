@@ -2,7 +2,7 @@
 // cases taken from the real Algiers runs of 2026-12-22.
 import { nameSimilarity, nameKey, phoneKey, classifyUrl, addPlaceWords, weakName } from '../tools/discovery/lib/normalize.mjs';
 import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/lib/geo.mjs';
-import { validateCoords, matchOne, verdictOf, GeoIndex } from '../tools/discovery/lib/quality.mjs';
+import { validateCoords, matchOne, verdictOf, GeoIndex, communeFromAddress } from '../tools/discovery/lib/quality.mjs';
 import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
 import { groupOf } from '../tools/discovery/lib/categories.mjs';
 
@@ -33,7 +33,11 @@ const hc = hexCircles(square, 2500); ok('hex grid covers a 9x11 km square with a
 // coordinates
 ok('placeholder point: 15 listings, no street addresses', validateCoords({ lat: 36.753848, lng: 3.058715, address: 'Q335+GFP, Alger' }, { geometry: square, centres: [], sharedCount: 15, sharedPlusOnly: 12 }).flag === 'placeholder_point');
 ok('plus-code address alone is fine', validateCoords({ lat: 36.75, lng: 3.05, address: 'Q367+5QC, Alger Centre' }, { geometry: square, centres: [], sharedCount: 1, sharedPlusOnly: 1 }).flag === 'ok');
-ok('on a search centre', validateCoords({ lat: 36.75, lng: 3.05 }, { geometry: square, centres: [{ lat: 36.75005, lng: 3.05 }], sharedCount: 1 }).flag === 'search_centre');
+ok('exactly on a search centre', validateCoords({ lat: 36.75, lng: 3.05 }, { geometry: square, centres: [{ lat: 36.750008, lng: 3.05 }], sharedCount: 1 }).flag === 'search_centre');
+ok('10 m from a centre with only a plus code: search centre', validateCoords({ lat: 36.75, lng: 3.05, address: 'P2QQ+Q6P, Alger' }, { geometry: square, centres: [{ lat: 36.75009, lng: 3.05 }], sharedCount: 1 }).flag === 'search_centre');
+ok('10 m from a centre with a street address (Les Twins): genuine', validateCoords({ lat: 36.75, lng: 3.05, address: '76 Rue Mohamed Belouizdad' }, { geometry: square, centres: [{ lat: 36.75009, lng: 3.05 }], sharedCount: 1 }).flag === 'ok');
+ok('3.4 km past a simplified coastline: boundary edge, still located', validateCoords({ lat: 36.8305, lng: 3.05 }, { geometry: square, centres: [], sharedCount: 1 }).flag === 'boundary_edge');
+ok('commune from address, alias and Arabic', communeFromAddress('Q335+GFP, Alger Centre 16000', ['Kouba']) === 'Alger Centre' && communeFromAddress('حي 5 جويلية، باب الوادي', []) === 'Bab Al Wadi' && communeFromAddress('Cité X, Bir Mourad Raïs', ['Bir Mourad Rais', 'Rais Hamidou']) === 'Bir Mourad Rais');
 ok('far outside the province', validateCoords({ lat: 36.9, lng: 3.05 }, { geometry: square, centres: [], sharedCount: 1 }).flag === 'outside_region');
 // matching
 const cat = [{ venue_id: 'v1', name: 'Sofitel Algiers Hamma Garden', category: 'hotel', lat: 36.746, lng: 3.07, phone_key: '+21321685210' },

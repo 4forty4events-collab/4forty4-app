@@ -28,15 +28,44 @@ export class GeoIndex {
 //   placeholder_point  3+ unrelated listings on exactly one point, 2+ of them with no street
 //                    address (only a plus code): Google's stand-in for "somewhere in Alger".
 //                    Seen at 36.753848,3.058715 with 15 listings. Never shown as located.
+// Flags whose coordinates are a genuine location (the only ones ever shown on a map).
+export const LOCATED = new Set(['ok', 'shared_point', 'boundary_edge']);
 export const PLUS_ONLY = /^[23456789CFGHJMPQRVWX]{4}\+[23456789CFGHJMPQRVWX]{2,3}\b/;
+// Commune named in an address (for listings whose pin is a placeholder). geoBoundaries ADM3
+// spells some communes differently and has no Alger Centre, hence the aliases.
+const COMMUNE_ALIASES = {
+  'alger centre': 'Alger Centre', 'alger-centre': 'Alger Centre', 'الجزائر الوسطى': 'Alger Centre',
+  'bab el oued': 'Bab Al Wadi', 'باب الوادي': 'Bab Al Wadi', 'bordj el kiffan': 'Burj Al Kifan', 'bordj el kifan': 'Burj Al Kifan', 'برج الكيفان': 'Burj Al Kifan',
+  'mohammadia': 'Al Muhammadiyya', 'mohamadia': 'Al Muhammadiyya', 'المحمدية': 'Al Muhammadiyya', 'bologhine': 'Bulughin', 'بولوغين': 'Bulughin',
+  'gue de constantine': 'Djasr Kasentina', 'جسر قسنطينة': 'Djasr Kasentina', 'dar el beida': 'Dar El Beïda', 'الدار البيضاء': 'Dar El Beïda',
+  'dely brahim': 'Dély Brahim', 'دالي ابراهيم': 'Dély Brahim', 'les eucalyptus': 'Eucalyptus', 'mohamed belouizdad': 'Belouizdad', 'belcourt': 'Belouizdad',
+  'القبة': 'Kouba', 'القصبة': 'Casbah', 'حسين داي': 'Hussein Dey', 'الحراش': 'El Harrach', 'باب الزوار': 'Bab Ezzouar', 'الأبيار': 'El Biar', 'حيدرة': 'Hydra',
+  'بئر مراد رايس': 'Bir Mourad Rais', 'بئر خادم': 'Birkhadem', 'الشراقة': 'Cheraga', 'بن عكنون': 'Ben Aknoun', 'سيدي امحمد': "Sidi M'Hamed", 'المرادية': 'El Mouradia',
+  'زرالدة': 'Zeralda', 'اسطاوالي': 'Staoueli', 'الرويبة': 'Rouiba', 'رغاية': 'Reghaia', 'براقي': 'Baraki', 'الدويرة': 'Douera', 'درارية': 'Draria', 'بوزريعة': 'Bouzareah',
+};
+const fold = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’`]/g, "'");
+export function communeFromAddress(address, communeNames) {
+  if (!address) return null; const a = fold(address);
+  for (const [k, v] of Object.entries(COMMUNE_ALIASES)) if (a.includes(fold(k))) return v;
+  // longest names first so "Bir Mourad Rais" wins over shorter overlaps
+  for (const n of [...communeNames].sort((x, y) => y.length - x.length)) if (a.includes(fold(n))) return n;
+  return null;
+}
+
+// search_centre: Google returned the point we searched from (it does this for listings it cannot
+// place). With thousands of split circles, 15 m catches real places too, so: < 2 m always, or
+// < 15 m when the address is only a plus code.
+// boundary_edge: up to 5 km outside the province outline; the coastline in the boundary data is
+// simplified (the reclaimed Sablettes seafront lies outside it). Located, but listed for review.
 export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOnly = 0 }) {
   if (p.lat == null || p.lng == null) return { flag: 'missing', note: 'no coordinates' };
   const near = centres.map((c) => metres(p, c)).sort((a, b) => a - b)[0];
-  if (near != null && near < 15) return { flag: 'search_centre', note: `${near.toFixed(1)} m from a search centre; address "${(p.address ?? '').slice(0, 40)}"` };
+  if (near != null && (near < 2 || (near < 15 && PLUS_ONLY.test(p.address ?? '')))) return { flag: 'search_centre', note: `${near.toFixed(1)} m from a search centre; address "${(p.address ?? '').slice(0, 40)}"` };
   if (sharedCount >= 3 && sharedPlusOnly >= 2) return { flag: 'placeholder_point', note: `${sharedCount} listings on this exact point, ${sharedPlusOnly} without a street address` };
   if (geometry && !inGeometry(p, geometry)) {
     const d = distanceToBoundary(p, geometry);
-    if (d > 500) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary` };
+    if (d > 5000) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary` };
+    if (d > 500) return { flag: 'boundary_edge', note: `${Math.round(d)} m outside the boundary outline (coast or edge); check` };
   }
   if (sharedCount >= 4) return { flag: 'shared_point', note: `${sharedCount} listings on this exact point` };
   return { flag: 'ok', note: null };
@@ -46,7 +75,7 @@ export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOn
 // 'duplicate'; 'possible' goes to review, never auto-merged.
 export function matchOne(p, index, byGpid, byPhone) {
   if (byGpid.has(p.place_id)) return { venue: byGpid.get(p.place_id), method: 'google_place_id', score: 1, d: 0 };
-  const located = p.coord_flag === 'ok' || p.coord_flag === 'shared_point';
+  const located = LOCATED.has(p.coord_flag);
   const pg = groupOf(p.category);
   // name-only matches need compatible kinds; an unclassified place ('other') against a known
   // catalogue kind counts as different, so it goes to review instead of merging
