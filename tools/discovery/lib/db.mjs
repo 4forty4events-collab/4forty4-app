@@ -79,7 +79,9 @@ export function openDb(file = path.join(DATA, 'discovery.sqlite')) {
   return db;
 }
 
+// begin immediate: take the write lock up front, so a second process waits (busy_timeout)
+// instead of failing on a read-to-write upgrade.
 export function tx(db, fn) {
-  db.exec('begin');
+  db.exec('begin immediate');
   try { const r = fn(); db.exec('commit'); return r; } catch (e) { db.exec('rollback'); throw e; }
 }

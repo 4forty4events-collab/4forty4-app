@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Purday destination discovery engine. Local, resumable, no production writes.
 //
-//   node run.mjs init <region> [--radius 2500]      boundary, communes, grid cells, keyword jobs
+//   node run.mjs init <region> [--radius 2500] [--park]  boundary, communes, grid, jobs (--park: held)
+//   node run.mjs activate <region>                   release a parked region's jobs
 //   node run.mjs discover [--minutes 60] [--parallel 2] [--max-priority 3] [--region algiers]
 //   node run.mjs validate                            coordinate checks on every place
 //   node run.mjs catalog                             read the production catalogue (read-only)
@@ -76,8 +77,11 @@ async function init(regionId) {
     // one job per (level-0 cell, keyword); order: keyword priority, then distance from the centre
     const cells = db.prepare('select id from cells where region_id = ? and level = 0 order by id').all(regionId);
     const kws = db.prepare('select id, priority from keywords').all();
-    const ij = db.prepare('insert or ignore into jobs(cell_id, keyword_id, priority) values (?,?,?)');
-    cells.forEach((c, rank) => { for (const k of kws) ij.run(c.id, k.id, k.priority * 1e6 + rank * 100); });
+    // --park: prepare the queue without letting a running `discover` pick it up (status 'parked');
+    // `node run.mjs activate <region>` releases it.
+    const ij = db.prepare('insert or ignore into jobs(cell_id, keyword_id, priority, status, error) values (?,?,?,?,?)');
+    const park = !!opt('park', false);
+    cells.forEach((c, rank) => { for (const k of kws) ij.run(c.id, k.id, k.priority * 1e6 + rank * 100, park ? 'skipped' : 'pending', park ? 'parked' : null); });
   });
   const st = db.prepare('select (select count(*) from cells where region_id = ?) cells, (select count(*) from communes where region_id = ?) communes, (select count(*) from keywords) keywords, (select count(*) from jobs j join cells c on c.id = j.cell_id where c.region_id = ?) jobs').get(regionId, regionId, regionId);
   log(`init ${regionId}: radius ${radius} m, ${st.cells} cells, ${st.communes} communes, ${st.keywords} keywords, ${st.jobs} jobs`);
@@ -162,12 +166,21 @@ async function discover() {
         continue;
       }
       failsInRow = 0;
-      const fresh = storeResults(j, r.records, j.region_id);
+      let fresh = null;
+      for (let attempt = 0; fresh === null && attempt < 5; attempt++) {
+        try { fresh = storeResults(j, r.records, j.region_id); } catch (e) {
+          log(`w${w} job ${j.id}: store failed (${e.message}), retrying`); await new Promise((s) => setTimeout(s, 5000 * (attempt + 1)));
+        }
+      }
+      if (fresh === null) { finish.run('pending', 0, 0, 0, 'store failed', r.ms, j.id); continue; }
+      // Saturation guard (level 2 and deeper): when under 10% of a full result list is new, the
+      // area is already covered by neighbouring searches and splitting again only repeats them.
       const capped = r.records.length >= splitAt ? 1 : 0;
+      const saturated = j.level >= 2 && fresh / Math.max(1, r.records.length) < 0.1;
       finish.run('done', r.records.length, fresh, capped, r.errors.length ? r.errors.join(' | ').slice(0, 300) : null, r.ms, j.id);
-      if (capped && j.level < maxLevel) split(j);
+      if (capped && !saturated && j.level < maxLevel) split(j);
       done++; newTotal += fresh;
-      log(`w${w} job ${j.id} "${j.term}" L${j.level} cell ${j.cell_id}: ${r.records.length} results, ${fresh} new${capped ? ', CAPPED -> split' : ''} (${(r.ms / 1000).toFixed(1)} s)`);
+      log(`w${w} job ${j.id} "${j.term}" L${j.level} cell ${j.cell_id}: ${r.records.length} results, ${fresh} new${capped ? (saturated ? ', full but saturated (no split)' : ', CAPPED -> split') : ''} (${(r.ms / 1000).toFixed(1)} s)`);
       await new Promise((s) => setTimeout(s, 1500 + Math.random() * 1500)); // polite spacing
     }
   };
@@ -199,6 +212,11 @@ function resplit() {
       and not exists (select 1 from cells ch join jobs cj on cj.cell_id = ch.id where ch.parent_id = c.id and cj.keyword_id = j.keyword_id)`).all(splitAt, maxLevel);
   for (const j of rows) { split(j); db.prepare('update jobs set capped = 1 where id = ?').run(j.id); }
   log(`resplit: ${rows.length} searches at or above ${splitAt} results split into ${rows.length * 4} smaller searches`);
+}
+
+function activate(regionId) {
+  const n = db.prepare(`update jobs set status = 'pending', error = null where status = 'skipped' and error = 'parked' and cell_id in (select id from cells where region_id = ?)`).run(regionId).changes;
+  log(`activate ${regionId}: ${n} parked jobs released`);
 }
 
 // ---------------------------------------------------------------- validate / catalog / match
@@ -276,10 +294,10 @@ function status() {
 
 const handlers = {
   init: () => init(pos[0]),
-  discover, validate, catalog, match, status, resplit,
+  discover, validate, catalog, match, status, resplit, activate: () => activate(argv[1]),
   osm: async () => (await import('./lib/supplementary.mjs')).osm(db, pos[0], log),
   overture: async () => (await import('./lib/supplementary.mjs')).overture(db, pos[0], log),
-  enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), log }),
+  enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), log }),
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
   auto: async () => {
     await discover(); validate();

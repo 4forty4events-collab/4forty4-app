@@ -122,8 +122,14 @@ export function offersFrom(page, url) {
 const pick = (arr, n) => [...arr].slice(0, n);
 const OFFER_LINK = /voyage|offre|promo|circuit|s[ée]jour|omra|hajj|umrah|destination|excursion|package|forfait|tour|national|international|h[ôo]tel|nos-|catalogue|رحلات|عروض|عمرة/i;
 
-export async function enrich(db, { limit = 200, agencies = false, log = console.log } = {}) {
-  const rows = db.prepare(`select p.place_id, p.name, p.category, p.website, p.website_kind from places p
+export async function enrich(db, { limit = 200, agencies = false, overture = false, log = console.log } = {}) {
+  // --overture: travel businesses known only to Overture (not linked to a Google discovery),
+  // enriched from their own website. Keyed 'ovt:<overture id>' so they never mix with places.
+  const rows = overture ? db.prepare(`select 'ovt:' || o.id place_id, o.name, 'Agence de voyages' category, json_extract(o.websites, '$[0]') website, null website_kind
+      from overture_places o where o.category in ('travel_agency','tour_operator','travel_service') and o.websites != '[]'
+        and not exists (select 1 from links l where l.source = 'overture' and l.ref = o.id)
+        and not exists (select 1 from enrichment e where e.place_id = 'ovt:' || o.id)
+      order by o.confidence desc limit ?`).all(limit) : db.prepare(`select p.place_id, p.name, p.category, p.website, p.website_kind from places p
     where p.website is not null and p.website != '' and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website)
     order by case when p.category like '%voyage%' or p.category like '%touris%' then 0 else 1 end, p.review_count desc nulls last limit ?`).all(agencies ? limit * 3 : limit)
     .filter((r) => !agencies || groupOf(r.category) === 'agency').slice(0, limit);

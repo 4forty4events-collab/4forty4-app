@@ -56,6 +56,12 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     destinations: Object.entries(offers.filter((o) => o.destination && o.kind !== 'dynamic_price').reduce((m, o) => { const k = o.destination; const v = m[k] ?? { n: 0, min: Infinity, max: 0, agencies: new Set() }; v.n++; if (o.currency === 'DZD') { v.min = Math.min(v.min, o.price_value); v.max = Math.max(v.max, o.price_value); } v.agencies.add(o.name); m[k] = v; return m; }, {}))
       .map(([d, v]) => ({ destination: d, offers: v.n, agencies: v.agencies.size, dzd_from: Number.isFinite(v.min) ? v.min : null, dzd_to: v.max || null })).sort((a, b) => b.offers - a.offers).slice(0, 25),
     overtureTravel: one(`select count(*) n, sum(confidence >= 0.7) conf, sum(websites != '[]') web, sum(phones != '[]') ph from overture_places where region_id = ? and category in ('travel_agency','travel_service','tour_operator')`, regionId),
+    overtureOnly: (() => {
+      const e = q(`select status, emails from enrichment where place_id like 'ovt:%'`);
+      const o = q(`select place_id, kind from agency_offers where place_id like 'ovt:%'`);
+      return { sitesTried: e.length, sitesRead: e.filter((x) => x.status === 'ok').length, withEmail: e.filter((x) => JSON.parse(x.emails || '[]').length).length,
+        agenciesWithOffers: new Set(o.filter((x) => x.kind !== 'dynamic_price').map((x) => x.place_id)).size, publishedOffers: o.filter((x) => x.kind !== 'dynamic_price').length };
+    })(),
     osmTravel: one(`select count(*) n from osm_places where region_id = ? and category in ('travel_agent','travel_agency')`, regionId).n,
   };
   R.enrichment = {
@@ -108,7 +114,8 @@ export async function report(db, regionId = 'algiers', log = console.log) {
   const a = R.agencies;
   md.push('## Travel agencies', '', `| | |`, '|---|---|', `| Agencies found on Google | ${a.google} |`, `| with a phone | ${a.withPhone} |`, `| with their own website | ${a.withOwnWebsite} |`, `| with only a social page | ${a.withSocialOnly} |`,
     `| Websites read | ${a.sitesRead} (failed ${a.sitesFailed}) |`, `| Emails found on their sites | ${a.emailsFound} |`, `| Agencies with published offers | ${a.agenciesWithOffers} |`, `| Published offers (price + trip on the page) | ${a.publishedOffers} |`,
-    `| Travel businesses in Overture | ${a.overtureTravel?.n ?? 0} (confidence ≥0.7: ${a.overtureTravel?.conf ?? 0}, website ${a.overtureTravel?.web ?? 0}, phone ${a.overtureTravel?.ph ?? 0}) |`, `| Travel agents in OpenStreetMap | ${a.osmTravel} |`, '');
+    `| Travel businesses in Overture | ${a.overtureTravel?.n ?? 0} (confidence ≥0.7: ${a.overtureTravel?.conf ?? 0}, website ${a.overtureTravel?.web ?? 0}, phone ${a.overtureTravel?.ph ?? 0}) |`, `| Travel agents in OpenStreetMap | ${a.osmTravel} |`,
+    `| Overture-only agency websites read | ${a.overtureOnly.sitesRead} of ${a.overtureOnly.sitesTried} (emails on ${a.overtureOnly.withEmail}; ${a.overtureOnly.publishedOffers} published offers from ${a.overtureOnly.agenciesWithOffers} agencies) |`, '');
   if (a.destinations.length) md.push('| Destination | Offers | Agencies | From (DZD) | To (DZD) |', '|---|---|---|---|---|', ...a.destinations.map((d) => `| ${d.destination} | ${d.offers} | ${d.agencies} | ${d.dzd_from ?? '–'} | ${d.dzd_to ?? '–'} |`), '');
   const e = R.enrichment;
   md.push('## Website enrichment', '', `| | |`, '|---|---|', ...Object.entries(e).map(([k, v]) => `| ${k} | ${v} |`), '');
