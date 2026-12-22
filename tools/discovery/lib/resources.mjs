@@ -2,8 +2,8 @@
 // memory is under PAUSE_MB, wait (logging once a minute) until it is back over RESUME_MB.
 // Progress is already saved per job, so a pause loses nothing. Thresholds via env.
 import os from 'node:os';
-export const PAUSE_MB = Number(process.env.DISCOVERY_PAUSE_MB ?? 900);
-export const RESUME_MB = Number(process.env.DISCOVERY_RESUME_MB ?? 1300);
+export const PAUSE_MB = Number(process.env.DISCOVERY_PAUSE_MB ?? 1100);
+export const RESUME_MB = Number(process.env.DISCOVERY_RESUME_MB ?? 1600);
 export const freeMb = () => Math.round(os.freemem() / 1048576);
 export const stats = { minFreeMb: Infinity, pauses: 0, pausedMs: 0 };
 export async function memoryGate(log, label = '', shouldStop = () => false) {
