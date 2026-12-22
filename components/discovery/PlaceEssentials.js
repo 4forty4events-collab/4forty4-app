@@ -14,7 +14,7 @@ const ICON = { transit: 'bus', pharmacy: 'plus', cash: 'wallet', parking: 'car',
 export function PlaceEssentials({ place }) {
   const { t } = useLocale();
   const [open, setOpen] = useState(false);
-  const { data, isLoading } = useEssentials(place, open);
+  const { data, isLoading, isFetching, refetch } = useEssentials(place, open);
   if (typeof place?.lat !== 'number' || typeof place?.lng !== 'number') return null;
   const go = (x) => Linking.openURL(Platform.OS === 'ios' ? `maps:?daddr=${x.lat},${x.lng}&dirflg=w` : `https://www.google.com/maps/dir/?api=1&destination=${x.lat},${x.lng}&travelmode=walking`).catch(() => {});
 
@@ -30,7 +30,12 @@ export function PlaceEssentials({ place }) {
       </Pressable>
       {open ? (
         isLoading ? <AppText variant="meta" color={colors.textLo} role="status">{t('ess.loading')}</AppText>
-        : data?.status === 'unavailable' ? <AppText variant="meta" color={colors.textLo} role="status">{t('ess.unavailable')}</AppText>
+        : data?.status === 'unavailable' ? (
+          <View style={styles.retry}>
+            <AppText variant="meta" color={colors.textLo} role="status" style={{ flex: 1 }}>{isFetching ? t('ess.loading') : t('ess.unavailable')}</AppText>
+            {!isFetching ? <Pressable onPress={() => refetch()} accessibilityRole="button" style={styles.retryBtn}><AppText variant="label" color={colors.accent}>{t('ess.retry')}</AppText></Pressable> : null}
+          </View>
+        )
         : !data?.items?.length ? <AppText variant="meta" color={colors.textLo}>{t('ess.none')}</AppText>
         : (
           <View>
@@ -61,5 +66,7 @@ export function PlaceEssentials({ place }) {
 const styles = StyleSheet.create({
   wrap: { borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, paddingVertical: space.sm, marginTop: space.lg },
   head: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 48 },
+  retry: { flexDirection: 'row', alignItems: 'center', gap: space.md },
+  retryBtn: { minHeight: 44, justifyContent: 'center', paddingHorizontal: space.sm },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 10, borderTopWidth: 1, borderTopColor: colors.line },
 });
