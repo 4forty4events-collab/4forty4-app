@@ -43,6 +43,9 @@ import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
 import { Button } from '../components/ui/Button';
+import { EnquirySheet } from '../components/enquiry/EnquirySheet';
+import { PlaceEssentials } from '../components/discovery/PlaceEssentials';
+import { channelsFor } from '../lib/enquiryMessage';
 import { SaveMark } from '../components/ui/SaveMark';
 import { Icon } from '../components/ui/Icon';
 import { getGuestSaveList, setGuestSave } from '../lib/guestSaves';
@@ -236,6 +239,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const claim = useClaimVenue(session?.user?.id ?? null);
   const [claimedLocal, setClaimedLocal] = useState(false);
   const [shareNote, setShareNote] = useState(null); // 'Link copied' after a clipboard fallback
+  const [enquiryOpen, setEnquiryOpen] = useState(false); // booking introduction sheet
   const [reportOpen, setReportOpen] = useState(false);
   const passedItem = route.params?.item ?? null;
   const routeId = route.params?.id ?? null;
@@ -345,11 +349,13 @@ export default function ListingDetailScreen({ route, navigation }) {
   const isEvent = item.kind === 'event';
   const isFavorite = saveList === 'favorite';
   const isWishlist = saveList === 'wishlist';
-  const price = priceLine(item);
+  const priceRaw = priceLine(item);
+  const price = priceRaw === 'Free' ? t('ui.free') : priceRaw;
   const status = isEvent ? eventStatus(item) : null;
   const kindName = t(item.category ? `now.c_${item.category}` : isEvent ? 'place.kindEvent' : 'place.kindPlace');
   // Tags that only repeat the category add nothing.
-  const kindLine = [kindName, ...(item.tags ?? []).filter((x) => ![kindName.toLowerCase(), item.category].includes(String(x).toLowerCase()))].join(' · ');
+  const tagLabel = (x) => { const k = `tag.${x}`; const v = t(k); return v === k ? x : v; }; // raw tag words translated where known
+  const kindLine = [kindName, ...(item.tags ?? []).filter((x) => ![kindName.toLowerCase(), item.category].includes(String(x).toLowerCase())).map(tagLabel)].join(' · ');
 
   const canEdit = !!profile?.is_admin;
   const onEdit = () => navigation.navigate('ReviewListing', { mode: 'edit', item });
@@ -583,7 +589,13 @@ export default function ListingDetailScreen({ route, navigation }) {
 
           {hasContact && (
             <View style={styles.contactSection}>
-              <AppText variant="heading" accessibilityRole="header">{t('place.contact')}</AppText>
+              <AppText variant="heading" accessibilityRole="header">{t('enq.section')}</AppText>
+              {channelsFor(item).length ? (
+                <>
+                  <AppText variant="meta" color={colors.textLo}>{t('enq.sectionSub')}</AppText>
+                  <Button full={false} icon="send" label={t('enq.cta')} onPress={() => setEnquiryOpen(true)} style={{ alignSelf: 'flex-start' }} />
+                </>
+              ) : null}
               <View style={styles.contactRow}>
                 {item.contactPhone && <Button full={false} variant="secondary" icon="phone" label={t('place.call')} onPress={() => openLink(`tel:${item.contactPhone}`)} />}
                 {item.contactWhatsapp && <Button full={false} variant="secondary" icon="comment" label="WhatsApp" onPress={() => openLink(`https://wa.me/${item.contactWhatsapp}`)} />}
@@ -611,6 +623,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           )}
 
       <GettingThere item={item} style={isDesktop ? null : styles.blockBtn} />
+      {!isEvent ? <PlaceEssentials place={{ id: item.id, lat: item.latitude, lng: item.longitude }} /> : null}
     </>
   );
 
@@ -815,6 +828,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         userId={session?.user?.id ?? null}
         item={item}
       />
+      <EnquirySheet visible={enquiryOpen} onClose={() => setEnquiryOpen(false)} item={item} />
     </SafeAreaView>
   );
 }

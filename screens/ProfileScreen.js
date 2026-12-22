@@ -209,6 +209,12 @@ export default function ProfileScreen({ navigation }) {
     <>
         {/* Operational actions — one grouped list with inset hairline separators. */}
         <View style={styles.actionCard}>
+          <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('Enquiries')} activeOpacity={0.7} accessibilityRole="link">
+            <Icon name="comment" size={20} color={colors.accent} />
+            <AppText variant="bodyMed" style={styles.actionLabel}>{t('enq.history')}</AppText>
+            <Icon name="forward" size={18} color={colors.textMute} />
+          </TouchableOpacity>
+          <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('Merch')} activeOpacity={0.7}>
             <Icon name="bag" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('pp.merch')}</AppText>
