@@ -303,7 +303,12 @@ const handlers = {
   discover, validate, catalog, match, status, resplit, activate: () => activate(argv[1]),
   osm: async () => (await import('./lib/supplementary.mjs')).osm(db, pos[0], log),
   overture: async () => (await import('./lib/supplementary.mjs')).overture(db, pos[0], log),
-  enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), parallel: Number(opt('parallel', 1)), stopFile: path.join(ROOT, 'data', 'STOP'), log }),
+  enrich: async () => {
+    const runId = db.prepare('insert into runs(command) values (?)').run(`enrich ${argv.slice(1).join(' ')}`).lastInsertRowid;
+    const st = await (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), parallel: Number(opt('parallel', 1)), stopFile: path.join(ROOT, 'data', 'STOP'), log });
+    db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify(st), runId);
+    return st;
+  },
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
   auto: async () => {
     await discover(); validate();

@@ -114,6 +114,8 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     .filter((x) => x.overture >= 5 && x.google < x.overture * 0.5 && x.commune !== '(none)').sort((a, b) => (b.overture - b.google) - (a.overture - a.google)).slice(0, 40);
   R.communeKinds = comms.map((c) => ({ commune: c.name, ...Object.fromEntries(KINDS.map((k) => [k, cov.get(`${c.name}|${k}`)?.google ?? 0])) }));
 
+  R.runs = q(`select id, command, started_at, finished_at, round((julianday(finished_at) - julianday(started_at)) * 24, 2) hours, stats from runs where finished_at is not null and (command like 'discover%' or command like 'enrich%') order by id`)
+    .map((r) => ({ ...r, stats: JSON.parse(r.stats ?? '{}') }));
   const dbFile = path.join(DATA, 'discovery.sqlite');
   R.storage = { db: fs.existsSync(dbFile) ? fs.statSync(dbFile).size : 0, dataDir: dirSize(DATA), freeGb: (() => { try { const s = fs.statfsSync(DATA); return +(s.bavail * s.bsize / 1e9).toFixed(1); } catch { return null; } })() };
   const remaining = (jt.total ?? 0) - (jt.done ?? 0);
@@ -134,8 +136,8 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     '| Kind | Places |', '|---|---|', ...Object.entries(R.groups).filter(([, n]) => n).sort((a, b) => b[1] - a[1]).map(([g, n]) => `| ${g} | ${n} |`), '');
   md.push('### Against the production catalogue', '', `| | |`, '|---|---|', `| Already in the catalogue (duplicates) | ${R.catalogue.duplicate} |`, `| Possible matches, need review | ${R.catalogue.possible} |`,
     `| New (not in the catalogue) | ${R.catalogue.new} |`, `| Catalogue venues re-found by the grid | ${R.catalogue.catalogueRefound} of ${cat} |`, `| Likely duplicate listings within Google | ${R.catalogue.internalDuplicatePairs} pairs |`, '');
-  const FLAG_TEXT = { ok: 'genuine point', shared_point: 'genuine, several tenants on one building point', boundary_edge: 'genuine, just outside the simplified province outline (coast); review',
-    placeholder_point: 'Google placeholder (no known position): excluded from maps', search_centre: 'Google returned our search point: excluded from maps', outside_region: 'more than 5 km outside the province: excluded', missing: 'no coordinates: excluded' };
+  const FLAG_TEXT = { ok: 'genuine point', shared_point: 'genuine, several tenants on one building point', boundary_edge: 'genuine, 0.5-5 km past the simplified outline (coast) and the address names an Algiers commune; review',
+    placeholder_point: 'Google placeholder (no known position): excluded from maps', search_centre: 'Google returned our search point: excluded from maps', outside_region: 'in a neighbouring province (over 5 km out, or 0.5-5 km out with an address naming another town): kept, excluded from maps', missing: 'no coordinates: excluded' };
   md.push('### Coordinates', '', `Every discovery has exactly one flag; the rows add up to ${P.length}.`, '', '| Check | Places | Meaning |', '|---|---|---|', ...Object.entries(R.coords).sort((a, b) => b[1] - a[1]).map(([k, n]) => `| ${k} | ${n} | ${FLAG_TEXT[k] ?? ''} |`),
     `| **shown on a map** | **${located.length}** | ok + shared_point + boundary_edge |`, '');
   md.push('### Completeness', '', '| Field | Places | Share |', '|---|---|---|', ...['phone', 'website_any', 'website_own', 'website_social', 'hours', 'rating', 'reviews_10plus', 'description', 'price_range', 'thumbnail'].map((k) => `| ${k} | ${c[k]} | ${pct(c[k], c.base)} |`), '');
@@ -160,6 +162,10 @@ export async function report(db, regionId = 'algiers', log = console.log) {
     ...R.communeKinds.sort((a, b) => a.commune.localeCompare(b.commune)).map((r) => `| ${r.commune} | ${['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping'].map((k) => r[k]).join(' | ')} |`), '');
   md.push('## Catalogue venues on Google placeholder points', '', `${R.cataloguePlaceholders.length} production venues have coordinates equal to a point where Google parks listings it cannot place. They are probably shown at a wrong spot in the app today. Review list (no production change made):`, '',
     ...R.cataloguePlaceholders.map((v) => `- ${v.name} (${v.category}) \`${v.venue_id}\``), '');
+  const dr = R.runs.filter((r) => r.command.startsWith('discover'));
+  md.push('## Processing runs (measured)', '', `Discovery: ${dr.length} recorded runs, ${dr.reduce((n, r) => n + (r.hours ?? 0), 0).toFixed(1)} h of running, ${dr.reduce((n, r) => n + (r.stats.jobs ?? 0), 0)} searches, lowest free memory ${Math.min(...dr.map((r) => r.stats.min_free_mb ?? Infinity).filter(Number.isFinite))} MB, ${dr.reduce((n, r) => n + (r.stats.memory_pauses ?? 0), 0)} memory pauses. Runs stopped from outside (low-memory kills) record no finish and are not in this table.`, '',
+    '| Run | Started (UTC) | Hours | Searches / sites | New places | Lowest free MB | Memory pauses |', '|---|---|---|---|---|---|---|',
+    ...R.runs.map((r) => `| ${r.command.split(' ')[0]} #${r.id} | ${r.started_at} | ${r.hours} | ${r.stats.jobs ?? r.stats.done ?? '–'} | ${r.stats.new_places ?? '–'} | ${r.stats.min_free_mb ?? '–'} | ${r.stats.memory_pauses ?? 0} |`), '');
   md.push('## Storage and processing', '', `Database ${mb(R.storage.db)}, data folder ${mb(R.storage.dataDir)}, ${R.storage.freeGb} GB free.`, '',
     `ESTIMATE: ${R.estimates.avgSecondsPerSearch ?? '–'} s per search; ${remaining} searches left ≈ ${R.estimates.hoursAt2Workers ?? '–'} h with 2 workers; ~${R.estimates.bytesPerPlace ?? '–'} bytes per place in the database.`, '');
   const mdFile = path.join(out, `${regionId}-${stamp}.md`);

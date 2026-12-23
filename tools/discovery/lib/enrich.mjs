@@ -90,6 +90,9 @@ export function parsePage(html, baseUrl) {
       const num = (m[1].match(/\d/) ? m[1] : m[2]).replace(/[ .  ]/g, '');
       const cur = (/€|eur/i.test(m[0]) ? 'EUR' : 'DZD');
       const value = Number(num); if (!value || value < 100 || value > 50_000_000) continue;
+      // "Hurghada 2026" then "DA 2026": a year next to a currency word, not a price.
+      if (value >= 1990 && value <= 2035 && new RegExp(`\\b${value}\\b`).test(l.replace(m[0], ''))) continue;
+      if (value >= 2020 && value <= 2035 && /^\D*\d{4}\D*$/.test(m[0])) continue;
       const ctx = lines.slice(Math.max(0, i - 3), i + 2).join(' · ').slice(0, 400);
       out.prices.push({ text: m[0].trim(), value, currency: cur, line: l.slice(0, 200), context: ctx, above: lines.slice(Math.max(0, i - 3), i + 1).map((x) => x.slice(0, 200)), after: lines.slice(i + 1, i + 3).map((x) => x.slice(0, 120)) });
     }
