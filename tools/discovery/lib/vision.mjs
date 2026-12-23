@@ -12,9 +12,10 @@ import { spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { DATA, ROOT, tx } from './db.mjs';
-import { rowsFromOcr, factsFrom } from './extract.mjs';
+import { rowsFromOcr, factsFrom, mergeArabic } from './extract.mjs';
 import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
 import { loadSharp } from './visual.mjs';
+import { typeFromCategory, plausible } from './taxonomy.mjs';
 
 // Photo versus graphic: CLIP zero-shot proved unreliable for this on a hand-checked sample (a plain
 // hotel bedroom scored "logo"), so it comes from pixels: graphics have few colours and large flat
@@ -63,6 +64,9 @@ export const CONTENT = {
   nightlife: ['a dimly lit lounge or nightclub', 'activity', 'nightlife'],
   banquet: ['a decorated wedding or banquet hall', 'service', 'event_hosting'],
   conference: ['a conference or meeting room', 'facility', 'meeting_rooms'],
+  boardroom: ['a boardroom with one long table and office chairs', 'facility', 'meeting_rooms'],
+  suite_lounge: ['a hotel suite sitting room with armchairs or a dining table', 'facility', 'guest_rooms'],
+  collage: ['a collage grid of several different photos', 'place', 'collage'],
   shop: ['shelves of products in a shop', 'activity', 'shopping'],
   museum: ['museum exhibits or an art gallery', 'activity', 'museum_visit'],
   monument: ['a historic monument or old architecture', 'experience', 'heritage'],
@@ -81,6 +85,20 @@ export const CONTENT = {
   logo: ['a logo or brand emblem', 'place', 'logo'],
 };
 const CONTENT_MIN = 0.30;
+// Hand-check of 20 analysed images (2026-12-23): every wrong offering came from a teaser card under
+// 600 px (a chain's brand library: Bali rice terraces, a European ibis, a stock boardroom), every
+// right one from a gallery photo of 700 px or more. Small images keep their labels but are not
+// evidence of what the place has.
+export const EVIDENCE_PX = 600;
+export const MARGIN = 0.1; // the top label must lead the next by this much to count
+export function imageOfferings(content, { width = 0, height = 0, placeKind = null } = {}) {
+  if (Math.max(width, height) < EVIDENCE_PX) return [];
+  const top = content.filter((x) => x.s >= CONTENT_MIN);
+  if (!top.length || top[0].k === 'collage') return [];
+  if ((content[0]?.s ?? 0) - (content[1]?.s ?? 0) < MARGIN && top.length < 2) return [];
+  return top.slice(0, 2).map((x) => ({ k: x.k, s: x.s, def: CONTENT[x.k] }))
+    .filter(({ def: [, type, key] }) => type !== 'place' && (!placeKind || plausible(placeKind, type, key)));
+}
 
 let clf = null;
 async function classifier() {
@@ -125,10 +143,25 @@ export function ocrBatch(files) {
   return res;
 }
 
+// Arabic: RapidOCR (PP-OCRv5 Arabic recogniser, ONNX, CPU) in its own venv, data/ml/pyocr. Optional:
+// without it Arabic text is simply not read, and the report says so.
+const AR_PY = path.join(DATA, 'ml', 'pyocr', 'Scripts', 'python.exe');
+export const arabicOcrAvailable = () => fs.existsSync(AR_PY);
+export function arOcrBatch(files) {
+  const res = new Map(); if (!files.length || !arabicOcrAvailable()) return res;
+  const dir = path.join(DATA, 'tmp', 'ocr'); fs.mkdirSync(dir, { recursive: true });
+  const list = path.join(dir, `ar-list-${process.pid}.txt`); const out = path.join(dir, `ar-out-${process.pid}.jsonl`);
+  fs.writeFileSync(list, files.join('\n'), 'utf8'); if (fs.existsSync(out)) fs.rmSync(out);
+  const script = path.join(ROOT, 'ocr_ar.py');
+  spawnSync(AR_PY, [script, list, out], { windowsHide: true, timeout: 900000, cwd: path.dirname(script) });
+  if (fs.existsSync(out)) for (const l of fs.readFileSync(out, 'utf8').split('\n').filter(Boolean)) { try { const j = JSON.parse(l); res.set(j.path, j); } catch { /* bad line */ } }
+  return res;
+}
+
 const TEXT_HINT = /menu|carte|tarif|prix|price|affiche|flyer|poster|promo|offre|brochure|programme|catalogue|planning|horaire/i;
 
 export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null, log = console.log } = {}) {
-  const rows = db.prepare("select id, place_id, url, alt, file from images where status = 'downloaded' and analysed_at is null order by id limit ?").all(limit);
+  const rows = db.prepare("select i.id, i.place_id, i.url, i.alt, i.file, i.width, i.height, p.category from images i join places p using(place_id) where i.status = 'downloaded' and i.analysed_at is null order by i.id limit ?").all(limit);
   log(`vision: ${rows.length} images to analyse`);
   const t0 = Date.now(); await classifier(); log(`vision: CLIP loaded in ${Date.now() - t0} ms, ${freeMb()} MB free`);
   const up = db.prepare("update images set kind = ?, kind_score = ?, labels = ?, analysed_at = datetime('now') where id = ?");
@@ -151,27 +184,33 @@ export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null
     // OCR: images that are text by nature, or whose name/alt says so.
     const toOcr = results.filter(({ r, c }) => ocrAll || c.kind !== 'photo' || c.content.some((x) => x.k === 'printed_text' && x.s >= 0.2) || TEXT_HINT.test(`${r.url} ${r.alt ?? ''}`));
     const ocr = toOcr.length ? ocrBatch(toOcr.map((x) => x.file)) : new Map();
+    const ar = toOcr.length ? arOcrBatch(toOcr.map((x) => x.file)) : new Map();
     tx(db, () => {
       for (const { r, file, c } of results) {
-        const o = ocr.get(file);
-        const rowsT = o?.text ? rowsFromOcr(o.lines ?? []) : []; const ex = rowsT.length ? factsFrom(rowsT) : { facts: [], freshness: 'undated', latestYear: null };
+        const ow = ocr.get(file); const oa = ar.get(file);
+        const arRows = oa ? mergeArabic(oa.lines, ow?.lines) : [];
+        if (arRows.length) stats.arabic = (stats.arabic ?? 0) + 1;
+        const o = ow || oa ? { text: [ow?.text ?? '', ...arRows].filter(Boolean).join('\n'), lines: ow?.lines ?? [] } : null;
+        const rowsT = [...(ow?.text ? rowsFromOcr(ow.lines ?? []) : []), ...arRows]; const ex = rowsT.length ? factsFrom(rowsT) : { facts: [], freshness: 'undated', latestYear: null };
         const chars = (o?.text ?? '').replace(/\s/g, '').length;
         const kind = finalKind(c.kind, chars, ex.facts);
         const stock = STOCK.test(r.url);
-        up.run(kind, c.content[0].s, JSON.stringify({ pixels: c.pixels, pixelKind: c.kind, content: c.content, ocrChars: chars, stock }), r.id);
+        // Content labels mean something only on photographs; on logos and graphics CLIP guesses wildly.
+        const content = ['photo', 'uncertain'].includes(kind) ? c.content : c.content.filter((x) => ['printed_text', 'logo', 'collage'].includes(x.k));
+        up.run(kind, c.content[0].s, JSON.stringify({ pixels: c.pixels, pixelKind: c.kind, content, ocrChars: chars, stock, evidence: Math.max(r.width ?? 0, r.height ?? 0) >= EVIDENCE_PX }), r.id);
         stats.analysed++; stats.byKind[kind] = (stats.byKind[kind] ?? 0) + 1;
         if (kind === 'photo' && !stock) {
           stats.photos++;
-          for (const x of c.content.filter((x) => x.s >= CONTENT_MIN).slice(0, 2)) {
-            const [label, type, key] = CONTENT[x.k];
-            if (type === 'place') continue; // building / people / mosque say little about offerings
+          const t = typeFromCategory(r.category); const placeKind = t?.kind ?? null;
+          for (const { s: score, def: [label, type, key] } of imageOfferings(c.content, { width: r.width, height: r.height, placeKind })) {
+            const x = { s: score };
             insOff.run(r.place_id, type, key, label, 'observed', 'image_clip', JSON.stringify({ image: r.url, score: x.s }), +(x.s * 0.8).toFixed(2)); stats.offerings++;
           }
         }
         if (o) {
           stats.ocr++;
           if (o.text && chars >= 12) {
-            stats.withText++; upOcr.run(o.text.slice(0, 4000), 'fr-FR', r.id);
+            stats.withText++; upOcr.run(o.text.slice(0, 4000), arRows.length ? 'fr-FR+ar' : 'fr-FR', r.id);
             const { facts, freshness, latestYear } = ex;
             for (const f of facts) { insX.run(r.place_id, 'image_ocr', r.url, f.kind, f.value, f.price_value ?? null, f.currency ?? null, f.context ?? null, f.confidence); stats.facts++; }
             for (const f of facts.filter((f) => f.kind === 'package')) {

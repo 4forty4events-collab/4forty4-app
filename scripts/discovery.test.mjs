@@ -5,10 +5,10 @@ import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/
 import { validateCoords, matchOne, verdictOf, GeoIndex, communeFromAddress } from '../tools/discovery/lib/quality.mjs';
 import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
 import { groupOf } from '../tools/discovery/lib/categories.mjs';
-import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate } from '../tools/discovery/lib/extract.mjs';
+import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic } from '../tools/discovery/lib/extract.mjs';
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
-import { pixelKind, finalKind, STOCK } from '../tools/discovery/lib/vision.mjs';
+import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/lib/vision.mjs';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
 addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
@@ -100,4 +100,15 @@ ok('stock agencies are recognised', STOCK.test('https://x/GettyImages-483097950.
 const today = new Date(Date.UTC(2026, 11, 23));
 ok('French dates parse', parseDate('Concert le 31 décembre 2026')?.toISOString().slice(0, 10) === '2026-12-31' && parseDate('Soirée 05/01/2027')?.toISOString().slice(0, 10) === '2027-01-05');
 ok('upcoming events kept, past events flagged', (() => { const e = eventsIn(['Réveillon du nouvel an 31 décembre 2026', 'Exposition 12 mars 2025', 'Menu du jour'], today); return e.length === 2 && e[0].upcoming && !e[1].upcoming; })());
+// Arabic text and image evidence (hand-checked sample, 2026-12-23)
+ok('prices in Arabic dinars are read', moneyIn('بيتزا مارغريتا 800 دج')[0]?.value === 800 && moneyIn('1500 DAB').length === 0);
+const arRows = mergeArabic([{ text: 'بيتزا مار غريتا 8٥٥ دج', x: 870, y: 100, h: 35 }, { text: 'عمرة رمضان بسعردج', x: 870, y: 250, h: 35 }, { text: 'EL-DJAZAiR', x: 600, y: 400, h: 30 }],
+  [{ text: 'e 800 EDE JU I', x: 559, y: 102, h: 33 }, { text: '285000', x: 362, y: 252, h: 29 }]);
+ok('Arabic words take the digits Windows OCR read on the same line', arRows[0] === 'بيتزا مار غريتا 800 دج' && arRows[1] === 'عمرة رمضان بسعر 285000 دج' && arRows.length === 2);
+ok('an Arabic menu line becomes a menu item, an Umrah line a package', (() => { const f = factsFrom(arRows).facts; return f.some((x) => x.kind === 'menu_item' && x.price_value === 800) && f.some((x) => x.kind === 'package' && x.price_value === 285000); })());
+const pool = [{ k: 'swimming_pool', s: 0.66 }, { k: 'terrace', s: 0.27 }];
+ok('a gallery photo is evidence', imageOfferings(pool, { width: 1920, height: 1280, placeKind: 'stay' }).length === 1);
+ok('a teaser card under 600 px is not evidence', imageOfferings([{ k: 'nature', s: 0.30 }, { k: 'garden_park', s: 0.1 }], { width: 436, height: 290, placeKind: 'stay' }).length === 0);
+ok('a collage is not evidence of one facility', imageOfferings([{ k: 'collage', s: 0.5 }, { k: 'spa', s: 0.3 }], { width: 800, height: 800 }).length === 0);
+ok('a café photo cannot give a café a pool', imageOfferings(pool, { width: 1920, height: 1280, placeKind: 'food' }).length === 0);
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

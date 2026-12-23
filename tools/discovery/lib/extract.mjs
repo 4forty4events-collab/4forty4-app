@@ -4,11 +4,11 @@ import { DEST_RE, DATES, OLD_YEAR } from './enrich.mjs';
 import { phoneKey } from './normalize.mjs';
 
 // Menu prices are often 2-4 digits ("350 DA"); package prices 5-7 ("185 000 DA").
-const MONEY = /(?:(\d{1,3}(?:[ .  ]\d{3})+|\d{2,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|€|EUR|euros?)\b)|(?:\b(DA|DZD|€)\s*(\d{1,3}(?:[ .  ]\d{3})+|\d{2,7}))/gi;
+const MONEY = /(?:(\d{1,3}(?:[ .  ]\d{3})+|\d{2,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|دينار|€|EUR|euros?)(?![A-Za-z\u0600-\u06FF]))|(?:\b(DA|DZD|€)\s*(\d{1,3}(?:[ .  ]\d{3})+|\d{2,7}))/gi;
 const PHONE = /(?:\+213|00213|\b0)[\s.-]?[5-7](?:[\s.-]?\d){8}\b|(?:\+213|00213|\b0)[\s.-]?[2-4]\d(?:[\s.-]?\d){6,7}\b/g;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
-const TRIP = /voyage|s[ée]jour|circuit|omra|umrah|hajj|excursion|croisi[èe]re|package|forfait|vol\b|h[ôo]tel|nuit|night|رحلة|عمرة/i;
-const MENU_WORD = /menu|carte|entr[ée]es?|plats?|desserts?|boissons?|pizzas?|sandwich|burger|tacos|salade|grillade|poisson|viande|caf[ée]|th[ée]|jus|cr[êe]pe|glace|petit[- ]d[ée]jeuner|formule/i;
+const TRIP = /voyage|s[ée]jour|circuit|omra|umrah|hajj|excursion|croisi[èe]re|package|forfait|vol\b|h[ôo]tel|nuit|night|رحلة|رحلات|عمرة|حج|سياحة|سفر|إقامة|اقامة|فندق|ليال|طيران/i;
+const MENU_WORD = /menu|carte|entr[ée]es?|plats?|desserts?|boissons?|pizzas?|sandwich|burger|tacos|salade|grillade|poisson|viande|caf[ée]|th[ée]|jus|cr[êe]pe|glace|petit[- ]d[ée]jeuner|formule|قائمة|طعام|بيتزا|شاورما|سندويش|مشويات|سمك|حلويات|قهوة|عصير|طبق|وجبة|مثلجات/i;
 const YEAR = /\b(20[12]\d)\b/;
 
 export function moneyIn(line) {
@@ -80,5 +80,25 @@ export function eventsIn(lines, today = new Date()) {
     const d = parseDate(l) ?? parseDate(ctx); if (!d || isNaN(d)) return;
     out.push({ title: l.slice(0, 140), date: d.toISOString().slice(0, 10), upcoming: d.getTime() >= t0, context: ctx.slice(0, 300) });
   });
+  return out;
+}
+
+// Arabic OCR (RapidOCR) reads Arabic words well but garbles digits inside Arabic lines; Windows OCR
+// (French) reads the digits but not the words. Join them by line: each Arabic line takes the numbers
+// Windows OCR found at the same height, and its own digits are dropped.
+export function mergeArabic(arLines, winLines) {
+  const AR = /[\u0600-\u06FF]/;
+  const out = [];
+  for (const a of arLines ?? []) {
+    if (!AR.test(a.text)) continue; // Latin text is Windows OCR's job
+    const words = a.text.replace(/[0-9\u0660-\u0669\u06F0-\u06F9]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const mid = a.y + (a.h ?? 0) / 2;
+    const nums = (winLines ?? []).filter((w) => Math.abs((w.y + (w.h ?? 0) / 2) - mid) <= Math.max(a.h ?? 0, w.h ?? 0) * 0.6)
+      .flatMap((w) => w.text.match(/\d{1,3}(?:[ .]\d{3})+|\d{2,}/g) ?? []);
+    // Logical order is "price currency": put the numbers before a trailing دج (OCR often glues it on).
+    const cur = words.match(/\s*(دج|د\.ج|دينار)$/);
+    const stem = cur ? words.slice(0, cur.index).trim() : words;
+    out.push([stem, ...nums, cur && nums.length ? cur[1] : cur ? cur[1] : ''].join(' ').replace(/\s+/g, ' ').trim());
+  }
   return out;
 }
