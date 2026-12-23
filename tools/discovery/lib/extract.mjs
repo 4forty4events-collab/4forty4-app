@@ -109,8 +109,11 @@ const AR_MONTHS = { 'يناير': 1, 'جانفي': 1, 'فبراير': 2, 'فيف
 export function latestDate(text) {
   const ds = [];
   for (const m of text.matchAll(/\b(\d{1,2})[/.-](\d{1,2})[/.-](20[2-3]\d)\b/g)) if (+m[2] >= 1 && +m[2] <= 12 && +m[1] >= 1 && +m[1] <= 31) ds.push(Date.UTC(+m[3], +m[2] - 1, +m[1]));
-  for (const m of text.matchAll(/\b(\d{1,2})(?:er)?\s+(janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\s+(20[2-3]\d)\b/gi)) {
-    const k = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); const mo = MONTHS[k]; if (mo) ds.push(Date.UTC(+m[3], mo - 1, +m[1]));
+  // Full and abbreviated French months ("7 avr. 2025", "23 déc. 2026").
+  for (const m of text.matchAll(/\b(\d{1,2})(?:er)?\s+(janv(?:ier)?|f[ée]vr?(?:ier)?|mars|avr(?:il)?|mai|juin|juil(?:let)?|ao[uû]t|sept(?:embre)?|oct(?:obre)?|nov(?:embre)?|d[ée]c(?:embre)?)\.?\s+(20[2-3]\d)\b/gi)) {
+    const k = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const mo = MONTHS[k] ?? Object.entries(MONTHS).find(([name]) => name.startsWith(k.slice(0, k === 'juin' || k === 'juil' ? 4 : 3)) && (k.slice(0, 3) !== 'jui' || name.slice(0, 4) === k.slice(0, 4)))?.[1];
+    if (mo) ds.push(Date.UTC(+m[3], mo - 1, +m[1]));
   }
   for (const m of text.matchAll(/(\d{1,2})(?:\s*(?:و|-|،|,)\s*(\d{1,2}))*\s+([\u0600-\u06FF]+)\s+(20[2-3]\d)/g)) {
     const mo = AR_MONTHS[m[3]]; if (mo) ds.push(Date.UTC(+m[4], mo - 1, Math.max(+m[1], +(m[2] ?? 0))));

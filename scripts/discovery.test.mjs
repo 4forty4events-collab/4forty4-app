@@ -9,6 +9,9 @@ import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic, offe
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
 import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/lib/vision.mjs';
+import { destinationOf, priceBasis, salePrice } from '../tools/discovery/lib/packages.mjs';
+import { namesAgree, kindsAgree, isDestination, photoStatus, tierOf, setPlaceWords } from '../tools/discovery/lib/dataset.mjs';
+import { latestDate } from '../tools/discovery/lib/extract.mjs';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
 addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
@@ -92,7 +95,8 @@ ok('a café footer cannot give a café a pool', !plausible('food', 'facility', '
 ok('trade words do not make two pharmacies one', tokenOverlap('PHARMACIE A. MISRAOUI', 'Pharmacie BECIRI Khaled') === 0);
 ok('same distinctive name overlaps fully', tokenOverlap('Ricordi Burgers', 'Ricordi food') === 1);
 // images
-ok('flat, few-colour image is a graphic', pixelKind({ flat: 0.49, colours: 1076 }) === 'graphic');
+ok('flat, few-colour image is a graphic', pixelKind({ flat: 0.49, colours: 1076, top5: 0.6 }) === 'graphic' && pixelKind({ flat: 0.483, colours: 384, top5: 0.739 }) === 'graphic');
+ok('black-and-white and hazy photos are photos, not graphics', pixelKind({ flat: 0.091, colours: 148, top5: 0.305 }) === 'photo' && pixelKind({ flat: 0.038, colours: 386, top5: 0.138 }) === 'photo' && pixelKind({ flat: 0.121, colours: 32, top5: 0.303 }) === 'photo' && pixelKind({ flat: 0.046, colours: 96, top5: 0.399 }) !== 'photo');
 ok('dark real photo with some flat areas is a photo', pixelKind({ flat: 0.225, colours: 605 }) === 'photo');
 ok('text-heavy graphic with a package is a poster', finalKind('graphic', 200, [{ kind: 'package' }]) === 'poster');
 ok('stock agencies are recognised', STOCK.test('https://x/GettyImages-483097950.jpg') && !STOCK.test('https://hotel.dz/piscine.jpg'));
@@ -114,4 +118,18 @@ ok('a collage is not evidence of one facility', imageOfferings([{ k: 'collage', 
 ok('adverts whose departures have all passed are expired', (() => { const T = new Date(Date.UTC(2026, 11, 23)); return offerKind('du 10/07 au 20/07/2026 du 19/08 au 29/08/2026', 'current_year', T) === 'expired' && offerKind('رحلات 19 و 21 ديسمبر 2026', 'current_year', T) === 'expired' && offerKind('Départ 12 mars 2027', 'undated', T) === 'published' && offerKind('Istanbul 185 000 DA', 'undated', T) === 'undated_advert'; })());
 ok('a casino advert or 3D render is not evidence', imageOfferings([{ k: 'casino', s: 0.5 }, { k: 'hotel_lobby', s: 0.34 }], { width: 1280, height: 714, placeKind: 'stay' }).length === 0 && imageOfferings([{ k: 'karting', s: 0.7 }, { k: 'football', s: 0.1 }], { width: 960, height: 717, placeKind: 'entertainment' })[0]?.def[2] === 'karting');
 ok('a café photo cannot give a café a pool', imageOfferings(pool, { width: 1920, height: 1280, placeKind: 'food' }).length === 0);
+
+// travel packages (real agency pages, 2026-12-23)
+ok('sale price: the second price after a struck-through one', salePrice('Découvrir Sharm El Sheikh · 250.000 DA 210.000 DA · -24% · Mode', '250.000 DA') === 210000 && salePrice('Istanbul 129.000 da par personne', '129.000 da') === null);
+ok('price basis is read from the words beside the price', priceBasis('Tarif du Voyage : 129.000 da par personne en Chambre double /triple') === 'per_person_double_or_triple' && priceBasis('-Tarif Chambre SINGLE : 167.000 da') === 'single_room' && priceBasis('Tarif Enfant entre 2 et 12 ans : 109.000 da') === 'child' && priceBasis('Bébé de 0 à 2 ans : 26000DA') === 'infant' && priceBasis('Istanbul 185 000 DA') === null);
+ok('destinations in French, English and Arabic', destinationOf('عمرة سبتمبر')?.country === 'Saudi Arabia' && destinationOf('Séjour Découverte Istanbul & Bosphore')?.label === 'Istanbul' && destinationOf('BOOM TUNISIE VACANCES')?.country === 'Tunisia' && destinationOf('رحلة الى جانت')?.domestic === true && destinationOf('Package Tous les packages') === null);
+ok('abbreviated French months are dates', latestDate('7 avr. 2025 — VOYAGE')?.toISOString().slice(0, 10) === '2025-04-07' && latestDate('3 juil 2026')?.getUTCMonth() === 6 && latestDate('2 juin 2027')?.getUTCMonth() === 5);
+// destination dataset (hand-checked samples of publication_ready, 2026-12-23)
+setPlaceWords(['zeralda', 'kouba', 'cheraga']);
+ok('names agree on distinctive words, not on commune or trade words', namesAgree('Tamarix Voyages', 'Tamarix voyage') === true && namesAgree('LORA FOOD', 'Lora') === true && namesAgree("O'kebab Zeralda", 'Golden piece Zeralda') === false && namesAgree('Centre Commercial Café Nadri', 'Centre Commercial Ouarsen El Fath') === false && namesAgree('Bellanta', 'Tortilla´s') === false);
+ok('numbered branches are different places; other scripts need a person', namesAgree('النكهة الشامية 2', 'النكهة الشامية 1 one') === false && namesAgree('RESTAURANT EL WAHA EL CHAMIA', 'مطعم الواحة الشامية') === 'script');
+ok('a café cannot borrow a mosque, cinema or school record', !kindsAgree('food', 'place_of_worship', 'مسجد الفجر') && !kindsAgree('food', 'cinema', "Cinema l'Atlas") && !kindsAgree('agency', 'education', 'Nour Formation') && !kindsAgree('food', 'oral_and_maxillofacial_surgery', 'Cabinet Dentaire') && kindsAgree('agency', 'travel_service', 'Azur voyages') && kindsAgree('food', 'pizza_restaurant', 'Pizza Nova'));
+ok('wedding halls, car hire, groceries and stationers are not destinations', !isDestination('food', 'restaurant', 'Salle de dîner Yasmine قاعة الأفراح') && !isDestination('agency', 'car_rental', 'Car Rapide') && !isDestination('shopping', 'market', 'Supérette Al Baraka') && !isDestination('shopping', 'bookshop', 'Papeterie Atlas') && isDestination('food', 'restaurant', 'Le Belvédère') && isDestination('shopping', 'shopping_mall', 'NORD MALL') && !isDestination('shopping', 'shopping_mall', 'LUMA STORE ALGER'));
+ok('photos never decide qualification; availability is its own field', photoStatus([]).photo_availability === 'none' && photoStatus([{ kind: 'graphic', width: 800, height: 600 }]).photo_availability === 'other_visual' && photoStatus([{ kind: 'photo', width: 1280, height: 853 }]).photo_availability === 'own_site_photo' && photoStatus([{ kind: 'photo', width: 1280, height: 853, shared: true }]).photo_availability === 'other_visual');
+ok('tiers', tierOf({ status: 'verified', located: true, blockers: [] }) === 'publication_ready' && tierOf({ status: 'verified', located: true, blockers: ['x'] }) === 'verified' && tierOf({ status: 'needs_review', located: false, proposed_position: null, blockers: [] }) === 'unlocated' && tierOf({ status: 'needs_review', located: false, proposed_position: {}, blockers: [] }) === 'needs_review' && tierOf({ status: 'outside_region', located: true, blockers: [] }) === 'outside_algiers');
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

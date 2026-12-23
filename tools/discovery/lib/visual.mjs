@@ -153,3 +153,22 @@ export async function visualCrawl(db, { limit = 100, parallel = 2, stopFile = nu
   log(`visual: ${JSON.stringify(stats)}`);
   return stats;
 }
+
+// One more attempt for image downloads that failed transiently (5xx, timeout, reset) on hosts that
+// served other images fine. Hosts that never served an image are left alone; each image is retried
+// once only (marked "retried" in error), so dead sources are not hit repeatedly.
+export async function retryImages(db, { log = console.log } = {}) {
+  const host = (u) => { try { return new URL(u).hostname; } catch { return '?'; } };
+  const okHosts = new Set(db.prepare("select url from images where status = 'downloaded'").all().map((r) => host(r.url)));
+  const rows = db.prepare(`select id, url from images where ((status = 'http_error' and error like 'HTTP 5%') or (status = 'error' and error not like '%locked%'))
+    and coalesce(error, '') not like '%retried%'`).all().filter((r) => okHosts.has(host(r.url)));
+  const up = db.prepare('update images set status = ?, sha1 = ?, width = ?, height = ?, bytes = ?, file = ?, error = ?, fetched_at = ? where id = ?');
+  const st = { tried: rows.length, downloaded: 0, failed: 0 };
+  for (const r of rows) {
+    let d; try { d = await downloadImage(r.url); } catch (e) { d = { status: 'error', error: String(e.message ?? e).slice(0, 100) }; }
+    if (d.status === 'downloaded') st.downloaded++; else st.failed++;
+    up.run(d.status, d.sha1 ?? null, d.width ?? null, d.height ?? null, d.bytes ?? null, d.file ?? null, d.status === 'downloaded' ? null : `${d.error ?? d.status} (retried)`, new Date().toISOString(), r.id);
+  }
+  log(`retry-images: ${JSON.stringify(st)}`);
+  return st;
+}

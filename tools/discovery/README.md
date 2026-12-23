@@ -20,6 +20,22 @@ node run.mjs auto --minutes 240           # all of the above in order
 powershell -File schedule.ps1             # nightly task (not registered by default)
 ```
 
+Catalogue intelligence and the destination dataset (run one at a time; each pauses below
+1,100 MB free memory and resumes above 1,600 MB):
+
+```
+node run.mjs visual / vision / covers / docs   # own-site images, local CLIP + OCR, catalogue covers, PDFs
+node run.mjs covers --timeout 60000 --gap 1500 # retry covers slowly (Purday's own R2 originals are large)
+node run.mjs retry                       # failed websites: one site per host first, max 3 attempts
+node run.mjs retry-images                # transient image failures on healthy hosts, once only
+node run.mjs rekind                      # re-derive photo / graphic from stored pixel stats after a rule change
+node run.mjs relabel / offers            # rerun photo content labels; re-judge stored offers (expiry, minimum price)
+node run.mjs audit                       # verification, proposals, offerings; applies data/review/decisions.json
+node run.mjs packages                    # agency_packages: deduplicated travel packages with price basis
+node run.mjs dataset                     # data/exports/<tier>.jsonl + all_places.csv + summary.json
+node run.mjs readiness                   # data/reports/readiness-<date>.md
+```
+
 ## How discovery works
 
 * **Grid:** overlapping circles of 2.5 km over the province polygon. Each (circle, search term)
@@ -44,6 +60,30 @@ powershell -File schedule.ps1             # nightly task (not registered by defa
 * Social pages (Facebook / Instagram) are kept as links; their content needs a login and is not
   scraped.
 
+## Destination dataset
+
+`node run.mjs dataset` puts every discovered place in exactly one tier: `publication_ready`,
+`verified`, `partially_verified`, `needs_review`, `unlocated`, `outside_algiers`, `duplicate`,
+`in_catalogue`. Each record carries the value from every source per field, the source a field
+may be published from, verification status and confidence, blockers, offerings, packages and the
+usage rights of each source.
+
+* **Publication-ready** = verified by two or more sources, located, in Algiers, a destination
+  kind, not a duplicate, not in the catalogue, and its name and position carried by Overture or
+  OSM. The open-data record's name must share a distinctive word (commune and trade words do not
+  count; numbered branches must match) and its category must be compatible. A café never borrows
+  a mosque's position, and a wedding hall is not an outing.
+* **Photographs never decide qualification.** `photo_availability` is a separate field:
+  `own_site_photo` (on the place's own website; what it shows and the right to republish are
+  unchecked), `other_visual` (logo, flyer, menu, small or shared image), `none`. No stock,
+  AI-generated or other-establishment images fill gaps.
+* **Reviewed decisions** live in `data/review/decisions.json` (local: they name real
+  businesses). Each one overrides the automatic verdict for its subject (duplicate pairs,
+  catalogue matches, catalogue categories, moved pins), and its proposal is stored with status
+  `reviewed`, the reviewer and the date.
+* Nothing here writes to production. Import needs approval, a loader that stores only open-data
+  and first-party fields with their licences, and a person signing off each record.
+
 ## Benchmarks (measured 2026-12-22, Algiers)
 
 | Approach | Result |
@@ -54,3 +94,5 @@ powershell -File schedule.ps1             # nightly task (not registered by defa
 | Other GitHub scrapers | omkarcloud: closed desktop app with a monthly quota. Mahanaicoach kit: AGPL, Python, its own claims only. userisaziz: Electron app built on anti-detection browser fingerprinting (not used on principle). jinef-john: HTTP-only, needs an unvetted TLS-impersonation package. None adds data gosom lacks; their grid / resume / email features are covered here. |
 | Overture Maps 2026-12-16.0 | 27,715 places in Algiers in ~2.5 min; open licences per record (mostly CDLA-Permissive) |
 | OpenStreetMap (Overpass) | 3,311 named places in Algiers; public servers are often overloaded, tiles are cached and retried |
+| Arabic OCR 2x upscale (2026-12-23, 25 images) | mean confidence 0.901 -> 0.908, +3 lines, -25 characters: not adopted |
+| Photo vs graphic (2026-12-23) | 16 of 27 catalogue covers called graphics were black-and-white, hazy or night photographs; rule now uses flat area plus palette concentration |

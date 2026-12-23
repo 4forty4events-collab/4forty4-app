@@ -32,7 +32,16 @@ export async function pixelStats(file) {
   const top = [...counts.values()].sort((x, y) => y - x);
   return { colours: counts.size, top5: +(top.slice(0, 5).reduce((x, y) => x + y, 0) / n).toFixed(3), flat: +(flat / n).toFixed(3) };
 }
-export const pixelKind = (p) => (p.flat > 0.30 || p.colours < 400 ? 'graphic' : p.flat < 0.25 && p.colours > 500 ? 'photo' : 'uncertain');
+// Revised 2026-12-23 after viewing the 27 catalogue covers it called graphics: black-and-white and
+// hazy photographs have few colours but almost no exactly-flat areas (sensor noise), while logos and
+// illustrations have large flat fills dominated by a handful of colours (top5 = share of the 5 most
+// common colours).
+export const pixelKind = (p) => {
+  const top5 = p.top5 ?? 0;
+  if (p.flat > 0.6 || (p.flat > 0.30 && top5 > 0.4) || (p.colours < 400 && p.flat >= 0.25 && top5 > 0.3)) return 'graphic';
+  if (p.flat < 0.25 && (p.colours > 500 || top5 < 0.35)) return 'photo'; // a smooth gradient pattern has few colours AND a concentrated palette
+  return 'uncertain';
+};
 export const STOCK = /getty ?images|gettyimages|shutterstock|istock|unsplash|pexels|adobe ?stock|depositphotos|freepik|123rf|dreamstime|pixabay/i;
 // What a photograph shows -> the offering it is evidence for (type, key).
 export const CONTENT = {
@@ -237,7 +246,7 @@ export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null
 
 // Catalogue covers (our own R2 photos, read-only): what each cover shows, and whether it is a
 // photograph at all. Findings go to verification notes and proposals, never to production.
-export async function catalogueCovers(db, { log = console.log } = {}) {
+export async function catalogueCovers(db, { log = console.log, timeoutMs = 20000, gapMs = 0 } = {}) {
   const rows = db.prepare("select venue_id, name, category, cover_url from catalog where cover_url is not null and cover_url != ''").all();
   log(`covers: ${rows.length} catalogue covers`);
   const dir = path.join(DATA, 'images', 'covers'); fs.mkdirSync(dir, { recursive: true });
@@ -253,7 +262,8 @@ export async function catalogueCovers(db, { log = console.log } = {}) {
     const file = path.join(dir, `${v.venue_id}.jpg`);
     try {
       if (!fs.existsSync(file)) {
-        const r = await fetch(v.cover_url, { signal: AbortSignal.timeout(20000) });
+        if (gapMs) await new Promise((ok) => setTimeout(ok, gapMs));
+        const r = await fetch(v.cover_url, { signal: AbortSignal.timeout(timeoutMs) });
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         await s(Buffer.from(await r.arrayBuffer())).rotate().resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).flatten({ background: '#ffffff' }).jpeg({ quality: 82 }).toFile(file);
       }
@@ -331,5 +341,29 @@ export function refreshOffers(db, { log = console.log } = {}) {
     }
   });
   log(`offers: ${JSON.stringify(st)}`);
+  return st;
+}
+
+// Re-derive photo / graphic / uncertain from stored pixel statistics after the rule changes, for
+// images whose kind came from pixels alone (OCR-decided kinds stay). Images that become photographs
+// are queued for content labelling (relabel); images that stop being photographs lose image offerings.
+export function rekind(db, { log = console.log } = {}) {
+  const st = { checked: 0, changed: 0, toPhoto: 0, fromPhoto: 0 };
+  const up = db.prepare('update images set kind = ?, labels = ? where id = ?');
+  const delOff = db.prepare("delete from offerings where source = 'image_clip' and place_id = ? and json_extract(evidence, '$.image') = ?");
+  tx(db, () => {
+    for (const r of db.prepare("select id, place_id, url, kind, labels from images where kind in ('photo', 'graphic', 'uncertain') and labels is not null").all()) {
+      const l = JSON.parse(r.labels); if (!l.pixels) continue; st.checked++;
+      const k = pixelKind(l.pixels); if (k === r.kind) continue;
+      st.changed++; l.pixelKind = k;
+      if (k === 'photo' || k === 'uncertain') { l.relabelled = 0; if (r.kind === 'graphic') st.toPhoto++; }
+      if (r.kind === 'photo' && k !== 'photo') { delOff.run(r.place_id, r.url); st.fromPhoto++; }
+      up.run(k, JSON.stringify(l), r.id);
+    }
+  });
+  // Catalogue covers (report file): same rule.
+  const f = path.join(DATA, 'reports', 'catalogue-covers.json');
+  try { const a = JSON.parse(fs.readFileSync(f, 'utf8')); let c = 0; for (const x of a) if (x.pixels) { const k = pixelKind(x.pixels); if (k !== x.kind) { x.kind_v1 = x.kind_v1 ?? x.kind; x.kind = k; c++; } } fs.writeFileSync(f, JSON.stringify(a, null, 1)); st.coversChanged = c; } catch { /* no covers yet */ }
+  log(`rekind: ${JSON.stringify(st)}`);
   return st;
 }

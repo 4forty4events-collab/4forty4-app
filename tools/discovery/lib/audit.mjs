@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA, tx } from './db.mjs';
 import { metres, inGeometry } from './geo.mjs';
-import { nameSimilarity, weakName, domainKey, addPlaceWords, tokens } from './normalize.mjs';
+import { nameSimilarity, weakName, domainKey, addPlaceWords, tokens, phoneKey } from './normalize.mjs';
 import { LOCATED, communeFromAddress } from './quality.mjs';
 import { eventsIn } from './extract.mjs';
 import { typeFromCategory, typeFromName, kindOfType, OFFERINGS, ABOUT_MAP, offeringsInText, plausible, fold } from './taxonomy.mjs';
@@ -18,7 +18,7 @@ const NAME_KIND = { hotel: 'stay', restaurant: 'food', pizzeria: 'food', cafe: '
 const COMPATIBLE = new Set(['stay|food', 'food|stay', 'events|food', 'food|events', 'food|nightlife', 'nightlife|food', 'culture|outdoor', 'outdoor|culture',
   'entertainment|sport_wellness', 'sport_wellness|entertainment', 'shopping|food', 'food|shopping', 'agency|services', 'services|agency', 'stay|sport_wellness', 'sport_wellness|stay',
   'entertainment|food', 'food|entertainment', 'stay|events', 'events|stay', 'outdoor|sport_wellness', 'sport_wellness|outdoor', 'entertainment|outdoor', 'outdoor|entertainment', 'culture|entertainment', 'entertainment|culture']);
-const compatible = (a, b) => a === b || COMPATIBLE.has(`${a}|${b}`);
+export const compatible = (a, b) => a === b || COMPATIBLE.has(`${a}|${b}`);
 // Purday catalogue categories -> kinds they may hold.
 const CAT_KINDS = { restaurant: ['food'], cafe: ['food'], hotel: ['stay'], culture: ['culture'], outdoor: ['outdoor'], entertainment: ['entertainment', 'events'],
   wellness: ['sport_wellness'], sports: ['sport_wellness'], nightlife: ['nightlife', 'events'], shopping: ['shopping'], tourism: ['agency', 'outdoor', 'culture', 'stay'], other: null };
@@ -62,13 +62,20 @@ export async function audit(db, { log = console.log } = {}) {
   // A photo reused by 3+ places (chain template, stock) says nothing about any one of them.
   db.exec(`delete from offerings where source = 'image_clip' and json_extract(evidence, '$.image') in
     (select url from images where sha1 in (select sha1 from images where sha1 is not null and status = 'downloaded' group by sha1 having count(distinct place_id) >= 3))`);
-  db.exec("delete from proposals where status = 'proposed'");
+  db.exec("delete from proposals where status in ('proposed', 'reviewed')");
+  // Reviewed decisions (data/review/decisions.json, local: they name real businesses). Each one
+  // overrides the automatic verdict for its subject and is recorded with reviewer and date.
+  const DEC = new Map(); try { for (const x of JSON.parse(fs.readFileSync(path.join(DATA, 'review', 'decisions.json'), 'utf8'))) DEC.set(`${x.subject}|${x.field}`, x); } catch { /* none yet */ }
+  const decided = (subject, field) => DEC.get(`${subject}|${field}`);
+  const revNote = (x) => `reviewed ${x.reviewed_at} by ${x.reviewer}: ${x.note}`;
+  const sameVenue = new Map();
   db.exec('delete from verification');
   const insOff = db.prepare(`insert into offerings(place_id, type, key, label, status, source, evidence, confidence) values (?,?,?,?,?,?,?,?)
     on conflict(place_id, key, source) do update set confidence = max(confidence, excluded.confidence)`);
   const insProp = db.prepare('insert or ignore into proposals(subject, field, current_value, proposed_value, reason, evidence, confidence) values (?,?,?,?,?,?,?)');
   const insVer = db.prepare('insert or replace into verification(subject, status, place_type, purday_kind, confidence, sources, conflicts, notes) values (?,?,?,?,?,?,?,?)');
-  const prop = (subject, field, cur, next, reason, evidence, conf) => insProp.run(subject, field, cur == null ? null : String(cur), next == null ? null : String(next), reason, JSON.stringify(evidence), conf);
+  const insPropR = db.prepare("insert or ignore into proposals(subject, field, current_value, proposed_value, reason, evidence, confidence, status) values (?,?,?,?,?,?,?,'reviewed')");
+  const prop = (subject, field, cur, next, reason, evidence, conf, reviewed = false) => (reviewed ? insPropR : insProp).run(subject, field, cur == null ? null : String(cur), next == null ? null : String(next), reason, JSON.stringify(evidence), conf);
   const addOff = (pid, key, status, source, evidence, conf) => { const o = OFFERINGS[key]; if (!o) return; insOff.run(pid, o[0], key, o[1], status, source, evidence, conf); };
 
   // ---------- 1. Classification + offerings for every place ----------
@@ -162,12 +169,15 @@ export async function audit(db, { log = console.log } = {}) {
       else if (ov >= 0.66 && s >= 0.9 && (dist ?? 999) < 60) { verdict = 'duplicate'; conf = 0.7; reason = `mostly the same distinctive name ${Math.round(dist)} m apart`; }
       else if (ov < 0.5) { verdict = 'distinct'; conf = 0.7; reason = `different distinctive names (${Math.round(ov * 100)}% shared words): neighbours, not one business`; }
       else { verdict = 'review'; conf = 0.5; reason = 'inconclusive'; }
+      const rv = decided(`pair:${a.place_id}|${b.place_id}`, 'dedupe');
+      if (rv) { verdict = rv.decision === 'needs_review' ? 'review' : rv.decision; conf = rv.confidence; reason = revNote(rv); D.reviewed = (D.reviewed ?? 0) + 1; }
       const score = (p) => (LOCATED.has(p.coord_flag) ? 4 : 0) + Math.log10((p.review_count ?? 0) + 1) + (p.website ? 1 : 0) + (p.phone_key ? 0.5 : 0);
       const [keep, drop] = score(a) >= score(b) ? [a, b] : [b, a];
       const ev = { a: { id: a.place_id, name: a.name, category: a.category, reviews: a.review_count, phone: !!a.phone_key }, b: { id: b.place_id, name: b.name, category: b.category, reviews: b.review_count }, distance_m: dist == null ? null : Math.round(dist), name_similarity: +s.toFixed(2), method: d.method };
-      if (verdict === 'duplicate') { prop(`place:${drop.place_id}`, 'duplicate_of', null, keep.place_id, reason, ev, conf); dupOf.set(drop.place_id, keep.place_id); D.duplicate++; }
-      else if (verdict === 'distinct') { prop(`pair:${a.place_id}|${b.place_id}`, 'dedupe', 'possible duplicate', 'distinct', reason, ev, conf); D.distinct++; }
-      else { prop(`pair:${a.place_id}|${b.place_id}`, 'dedupe', 'possible duplicate', 'needs_review', reason, ev, conf); D.review++; }
+      if (rv) ev.reviewed = { by: rv.reviewer, at: rv.reviewed_at, decision: rv.decision };
+      if (verdict === 'duplicate') { prop(`place:${drop.place_id}`, 'duplicate_of', null, keep.place_id, reason, ev, conf, !!rv); dupOf.set(drop.place_id, keep.place_id); D.duplicate++; }
+      else if (verdict === 'distinct') { prop(`pair:${a.place_id}|${b.place_id}`, 'dedupe', 'possible duplicate', 'distinct', reason, ev, conf, !!rv); D.distinct++; }
+      else { prop(`pair:${a.place_id}|${b.place_id}`, 'dedupe', 'possible duplicate', 'needs_review', reason, ev, conf, !!rv); D.review++; }
     }
   });
   stats.duplicates = D; log(`audit: duplicates ${JSON.stringify(D)}`);
@@ -191,9 +201,12 @@ export async function audit(db, { log = console.log } = {}) {
       else if (!kindOk) { verdict = 'different'; conf = 0.7; reason = `different kind of place (${p.category} vs catalogue ${v.category}) sharing a name nearby: a separate establishment (e.g. a hotel's restaurant, a café named after a square)`; }
       else if (s < 0.5) { verdict = 'different'; conf = 0.7; reason = `names differ (${s.toFixed(2)})`; }
       else { verdict = 'needs_review'; conf = 0.5; reason = `name ${s.toFixed(2)} at ${d == null ? '?' : Math.round(d)} m`; }
+      const rv = decided(`place:${p.place_id}`, 'catalogue_match');
+      if (rv) { verdict = rv.decision; conf = rv.confidence; reason = revNote(rv); M.reviewed = (M.reviewed ?? 0) + 1; }
+      if (verdict === 'same') sameVenue.set(p.place_id, v.venue_id);
       M[verdict === 'needs_review' ? 'review' : verdict]++;
       prop(`place:${p.place_id}`, 'catalogue_match', `possible venue:${v.venue_id}`, verdict === 'same' ? `venue:${v.venue_id}` : verdict === 'different' ? 'new (not this venue)' : 'needs_review', reason,
-        { place: { name: p.name, category: p.category, phone: !!p.phone_key }, venue: { id: v.venue_id, name: v.name, category: v.category }, name_similarity: +s.toFixed(2), distance_m: d == null ? null : Math.round(d) }, conf);
+        { place: { name: p.name, category: p.category, phone: !!p.phone_key }, venue: { id: v.venue_id, name: v.name, category: v.category }, name_similarity: +s.toFixed(2), distance_m: d == null ? null : Math.round(d), ...(rv ? { reviewed: { by: rv.reviewer, at: rv.reviewed_at } } : {}) }, conf, !!rv);
     }
   });
   stats.possibleMatches = M; log(`audit: possible matches ${JSON.stringify(M)}`);
@@ -202,7 +215,7 @@ export async function audit(db, { log = console.log } = {}) {
   const regions = new Map(db.prepare('select id, geometry from regions').all().map((r) => [r.id, JSON.parse(r.geometry)]));
   const placeholderPts = new Set(db.prepare("select printf('%.6f,%.6f', lat, lng) k from places where coord_flag = 'placeholder_point'").all().map((r) => r.k));
   const located = P.filter((p) => LOCATED.has(p.coord_flag));
-  const ovAll = db.prepare('select id, name, category, lat, lng, confidence from overture_places').all();
+  const ovAll = db.prepare('select id, name, category, lat, lng, confidence, phones, websites from overture_places').all();
   const osmAll = db.prepare('select osm_id, name, category, lat, lng from osm_places').all();
   const dupByVenue = new Map(); for (const p of P) if (p.verdict === 'duplicate' && p.venue_id) (dupByVenue.get(p.venue_id) ?? dupByVenue.set(p.venue_id, []).get(p.venue_id)).push(p);
   let covers = []; try { covers = JSON.parse(fs.readFileSync(path.join(DATA, 'reports', 'catalogue-covers.json'), 'utf8')); } catch { /* covers not analysed yet */ }
@@ -247,14 +260,19 @@ export async function audit(db, { log = console.log } = {}) {
             V.weakMatch = (V.weakMatch ?? 0) + 1;
             prop(subj, 'catalogue_match_quality', `matched by name to ${best.name} (${best.category})`, 'recheck', `matched only by name to a different kind of place (${best.category}); the catalogue category may be right`, { place_id: best.place_id, method: best.mmethod }, 0.6);
           } else V.categoryMismatch++;
-          if (/google_place_id|phone/.test(best.mmethod ?? '')) prop(subj, 'category', v.category, pi.kind, `catalogue category ${v.category} does not match what the establishment is (${best.category}${pi.evidence.overture ? `; Overture: ${pi.evidence.overture}` : ''})`, { google: best.category, place_type: pi.type, overture: pi.evidence.overture, website_title: pi.evidence.website_title }, pi.evidence.overture ? 0.75 : 0.65);
+          const rvk = decided(subj, 'category');
+          if (rvk) { V.categoryReviewed = (V.categoryReviewed ?? 0) + 1; V['category_' + rvk.decision] = (V['category_' + rvk.decision] ?? 0) + 1;
+            prop(subj, 'category', v.category, rvk.decision === 'change' ? rvk.value : rvk.decision === 'keep' ? v.category : `${rvk.decision} (${rvk.value})`, revNote(rvk), { automatic: pi.kind, google: best.category, reviewed: { by: rvk.reviewer, at: rvk.reviewed_at, decision: rvk.decision } }, rvk.confidence, true); }
+          else if (/google_place_id|phone/.test(best.mmethod ?? '')) prop(subj, 'category', v.category, pi.kind, `catalogue category ${v.category} does not match what the establishment is (${best.category}${pi.evidence.overture ? `; Overture: ${pi.evidence.overture}` : ''})`, { google: best.category, place_type: pi.type, overture: pi.evidence.overture, website_title: pi.evidence.website_title }, pi.evidence.overture ? 0.75 : 0.65);
         }
         if (!onPh && best.lat != null && v.lat != null && LOCATED.has(best.coord_flag) && /google_place_id|phone/.test(best.mmethod ?? '')) {
           const d = metres(best, v);
           if (d > 250) {
             const indep = [ovt.get(best.place_id), osm.get(best.place_id)].filter((x) => x && metres(x, best) < 120);
             V.moved++; conflicts.push(`catalogue position ${Math.round(d)} m from the matched Google listing`);
-            prop(subj, 'coordinates', `${v.lat},${v.lng}`, `${best.lat.toFixed(6)},${best.lng.toFixed(6)}`, `catalogue pin is ${Math.round(d)} m from the same business on Google (${best.mmethod})${indep.length ? `; ${indep.length} independent source(s) agree with Google` : '; Google only: confirm independently before changing'}`,
+            const rvc = decided(subj, 'coordinates');
+            if (rvc) { V.movedReviewed = (V.movedReviewed ?? 0) + 1; prop(subj, 'coordinates', `${v.lat},${v.lng}`, `${v.lat},${v.lng} (keep; Google ${best.lat.toFixed(6)},${best.lng.toFixed(6)})`, revNote(rvc), { distance_m: Math.round(d), place_id: best.place_id, independent: indep.length, reviewed: { by: rvc.reviewer, at: rvc.reviewed_at } }, rvc.confidence, true); }
+            else prop(subj, 'coordinates', `${v.lat},${v.lng}`, `${best.lat.toFixed(6)},${best.lng.toFixed(6)}`, `catalogue pin is ${Math.round(d)} m from the same business on Google (${best.mmethod})${indep.length ? `; ${indep.length} independent source(s) agree with Google` : '; Google only: confirm independently before changing'}`,
               { distance_m: Math.round(d), place_id: best.place_id, independent: indep.length }, indep.length ? 0.8 : 0.55);
           }
         }
@@ -273,7 +291,17 @@ export async function audit(db, { log = console.log } = {}) {
   stats.catalogue = V; log(`audit: catalogue ${JSON.stringify(V)}`);
 
   // ---------- 5. Locations: placeholders, search centres, neighbouring provinces ----------
-  const L = { placeholder: 0, searchCentre: 0, resolvedFromIndependent: 0, unresolved: 0, neighbouring: 0, tipaza: 0, blida: 0, boumerdes: 0, neighbourUnknown: 0 };
+  // Phone and website indexes over Overture: an unlocated Google listing whose phone or own domain is
+  // listed by exactly one Overture place (one spot) gets that spot, if the names are compatible.
+  const ovByPhone = new Map(); const ovByDomain = new Map();
+  const PLATFORM = /facebook|instagram|linktr|google|wa\.me|whatsapp|tiktok|youtube|twitter|x\.com|ouedkniss|jumia|booking|tripadvisor|yassir|heetch|blogspot|wixsite|business\.site/;
+  const jarr = (v) => { try { const a = JSON.parse(v ?? '[]'); return Array.isArray(a) ? a : [a]; } catch { return v ? [v] : []; } };
+  for (const o of ovAll) {
+    for (const ph of jarr(o.phones)) { const k = phoneKey(ph); if (k) (ovByPhone.get(k) ?? ovByPhone.set(k, []).get(k)).push(o); }
+    for (const w of jarr(o.websites)) { const k = domainKey(w); if (k && !PLATFORM.test(k)) (ovByDomain.get(k) ?? ovByDomain.set(k, []).get(k)).push(o); }
+  }
+  const oneSpot = (rows) => rows.length && rows.every((r) => metres(r, rows[0]) < 80) ? rows[0] : null;
+  const L = { placeholder: 0, searchCentre: 0, resolvedFromIndependent: 0, byPhone: 0, byDomain: 0, unresolved: 0, neighbouring: 0, tipaza: 0, blida: 0, boumerdes: 0, neighbourUnknown: 0 };
   const communes = db.prepare("select name, geometry from communes where region_id = 'algiers'").all().map((c) => ({ ...c, geometry: JSON.parse(c.geometry) }));
   const comByName = new Map(communes.map((c) => [c.name, c]));
   // name index for Overture / OSM: first distinctive token -> rows
@@ -290,11 +318,31 @@ export async function audit(db, { log = console.log } = {}) {
           if (seen.has(r.src + r.id)) continue; seen.add(r.src + r.id);
           const s = nameSimilarity(p.name, r.name); if (s < 0.85 || tokenOverlap(p.name, r.name) < 0.66) continue;
           if (area ? !inGeometry(r, area) : !inGeometry(r, regions.get('algiers'))) continue;
+          if (metres(r, p) < 300) { L.copiedPlaceholder = (L.copiedPlaceholder ?? 0) + 1; continue; } // same spot as Google's placeholder: not independent
           cands.push({ ...r, s });
         }
         cands.sort((a, b) => b.s - a.s);
         const best = cands[0]; const unique = best && (!cands[1] || cands[1].s < best.s - 0.08 || metres(cands[1], best) < 80);
-        if (best && unique) {
+        // Phone / own-domain match (works for generic names too: the number identifies the business).
+        let byKey = null;
+        if (!(best && unique)) {
+          const pk = p.phone_key ?? phoneKey(p.phone); const dk = p.website ? domainKey(p.website) : null;
+          for (const [how, rows] of [['phone', pk ? ovByPhone.get(pk) : null], ['domain', dk && !PLATFORM.test(dk) ? ovByDomain.get(dk) : null]]) {
+            const o = rows && oneSpot(rows); if (!o) continue;
+            if (area ? !inGeometry(o, area) : !inGeometry(o, regions.get('algiers'))) continue;
+            if (metres(o, p) < 300) continue; // Overture copied the same placeholder spot: not independent
+            const s = nameSimilarity(p.name, o.name);
+            const AR = /[\u0600-\u06FF]/; const crossScript = AR.test(p.name) !== AR.test(o.name);
+            if (s < 0.5 && tokenOverlap(p.name, o.name) === 0 && !(how === 'phone' && crossScript)) continue;
+            byKey = { ...o, src: 'overture', s, how, crossScript: crossScript && s < 0.5 }; break;
+          }
+        }
+        if (byKey) {
+          L.resolvedFromIndependent++; L[byKey.how === 'phone' ? 'byPhone' : 'byDomain']++;
+          prop(`place:${p.place_id}`, 'coordinates', `${p.lat},${p.lng} (${p.coord_flag})`, `${byKey.lat.toFixed(6)},${byKey.lng.toFixed(6)}`, `Google gives no real position; Overture lists the same ${byKey.how} for "${byKey.name}" (name ${byKey.s.toFixed(2)}) at one spot${commune ? ` inside ${commune}` : ' inside Algiers'}`,
+            { source: 'overture', ref: byKey.id, match: byKey.how, cross_script: byKey.crossScript, category: byKey.category, confidence: byKey.confidence ?? null, commune }, byKey.crossScript ? 0.6 : byKey.s >= 0.8 ? 0.8 : 0.7);
+          placeInfo.get(p.place_id)?.notes.push(`position proposed from overture (${byKey.how})`);
+        } else if (best && unique) {
           L.resolvedFromIndependent++;
           prop(`place:${p.place_id}`, 'coordinates', `${p.lat},${p.lng} (${p.coord_flag})`, `${best.lat.toFixed(6)},${best.lng.toFixed(6)}`, `Google gives no real position; ${best.src} lists "${best.name}" (name ${best.s.toFixed(2)})${commune ? ` inside ${commune}, the commune in the address` : ' inside Algiers'}`,
             { source: best.src, ref: best.id, category: best.category, confidence: best.confidence ?? null, commune }, best.src === 'overture' && (best.confidence ?? 0) >= 0.7 ? 0.8 : 0.7);
@@ -323,6 +371,7 @@ export async function audit(db, { log = console.log } = {}) {
       if (e?.status === 'dead_domain') notes.push('listed website domain no longer exists');
       let status, conf;
       if (dupOf.has(p.place_id)) { status = 'duplicate'; conf = 0.8; notes.push(`duplicate of place:${dupOf.get(p.place_id)}`); }
+      else if (sameVenue.has(p.place_id)) { status = 'in_catalogue'; conf = 0.7; notes.push(`reviewed: same establishment as venue:${sameVenue.get(p.place_id)}`); }
       else if (p.verdict === 'duplicate') { status = 'in_catalogue'; conf = 0.85; notes.push(`already in the catalogue as venue:${p.venue_id}`); }
       else if (p.coord_flag === 'outside_region') { status = 'outside_region'; conf = 0.9; }
       else if (pi.status === 'misclassified') { status = 'misclassified'; conf = 0.75; }

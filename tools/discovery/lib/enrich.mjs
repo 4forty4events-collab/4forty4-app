@@ -227,6 +227,15 @@ export async function retryFailures(db, { parallel = 2, stopFile = null, log = c
     where coalesce(e.attempts, 1) < 3 and (e.status = 'error' and (e.error like '%TIMEOUT%' or e.error like '%ECONNRESET%' or e.error like '%EAI_AGAIN%' or e.error like '%aborted%' or e.error like '%SOCKET%' or e.error = 'fetch failed')
       or e.status = 'http_error' and (e.http_status is null or e.http_status in (408, 425, 429) or e.http_status >= 500))`).all();
   log(`retry: ${rows.length} recoverable failures`);
-  const st = await enrich(db, { rows, limit: rows.length, parallel, stopFile, timeoutMs: 30000, log });
-  return { retried: rows.length, ...st };
+  // One site per host first: a host that is down is contacted once, not once per listing on it.
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+  const byHost = new Map(); for (const r of rows) { const h = host(r.website); if (!byHost.has(h)) byHost.set(h, []); byHost.get(h).push(r); }
+  const probes = [...byHost.values()].map((g) => g[0]);
+  const st1 = await enrich(db, { rows: probes, limit: probes.length, parallel, stopFile, timeoutMs: 30000, log });
+  const okStatus = db.prepare('select status from enrichment where place_id = ? and url = ?');
+  const rest = []; let downHosts = 0;
+  for (const [, g] of byHost) { const s = okStatus.get(g[0].place_id, g[0].website)?.status; if (s === 'ok' || s === 'link_only') rest.push(...g.slice(1)); else if (g.length > 1) downHosts++; }
+  log(`retry: ${probes.length} hosts probed; ${rest.length} more listings on hosts that answered; ${downHosts} multi-listing hosts still down (not contacted again)`);
+  const st2 = rest.length ? await enrich(db, { rows: rest, limit: rest.length, parallel, stopFile, timeoutMs: 30000, log }) : {};
+  return { retried: probes.length + rest.length, hosts: probes.length, skippedOnDownHosts: rows.length - probes.length - rest.length, first: st1, rest: st2 };
 }
