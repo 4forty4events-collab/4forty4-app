@@ -1,0 +1,217 @@
+// Image understanding, all local and free:
+//  - CLIP (Xenova/clip-vit-base-patch32, quantised, via transformers.js in data/ml) labels each
+//    downloaded image twice: what sort of image it is (photo, illustration, logo, menu, poster...)
+//    and what it shows (pool, room, dish, beach...). Zero-shot: scores are relative, so a label is
+//    kept only above a threshold, and photo content only for images that are photographs.
+//  - Windows OCR (lib/ocr.ps1, French/English) reads text-bearing images; extract.mjs turns the
+//    text into menu items, prices, packages, dates and contacts.
+// Nothing here asserts a facility is operating: a photo is evidence that it existed when shot.
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { DATA, ROOT, tx } from './db.mjs';
+import { rowsFromOcr, factsFrom } from './extract.mjs';
+import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
+import { loadSharp } from './visual.mjs';
+
+// Photo versus graphic: CLIP zero-shot proved unreliable for this on a hand-checked sample (a plain
+// hotel bedroom scored "logo"), so it comes from pixels: graphics have few colours and large flat
+// areas. Calibrated on hand-checked images: graphic if flat > 0.30 or < 400 colours; photo if
+// flat < 0.25 and > 500 colours; otherwise uncertain. Text-heavy is decided by OCR, not CLIP.
+export async function pixelStats(file) {
+  const { data, info } = await loadSharp()(file).resize(160, 160, { fit: 'inside' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  const n = info.width * info.height; const counts = new Map(); let flat = 0;
+  for (let i = 0; i < data.length; i += 3) {
+    const k = (data[i] >> 3) << 10 | (data[i + 1] >> 3) << 5 | (data[i + 2] >> 3); counts.set(k, (counts.get(k) ?? 0) + 1);
+    if (i >= 3 && data[i] === data[i - 3] && data[i + 1] === data[i - 2] && data[i + 2] === data[i - 1]) flat++;
+  }
+  const top = [...counts.values()].sort((x, y) => y - x);
+  return { colours: counts.size, top5: +(top.slice(0, 5).reduce((x, y) => x + y, 0) / n).toFixed(3), flat: +(flat / n).toFixed(3) };
+}
+export const pixelKind = (p) => (p.flat > 0.30 || p.colours < 400 ? 'graphic' : p.flat < 0.25 && p.colours > 500 ? 'photo' : 'uncertain');
+export const STOCK = /getty ?images|gettyimages|shutterstock|istock|unsplash|pexels|adobe ?stock|depositphotos|freepik|123rf|dreamstime|pixabay/i;
+// What a photograph shows -> the offering it is evidence for (type, key).
+export const CONTENT = {
+  swimming_pool: ['a swimming pool', 'facility', 'swimming_pool'],
+  hotel_room: ['a hotel bedroom with a bed', 'facility', 'guest_rooms'],
+  hotel_lobby: ['a hotel lobby or reception desk', 'facility', 'reception'],
+  restaurant_dining: ['a restaurant dining room with tables', 'facility', 'restaurant_on_site'],
+  food_dish: ['a plate of cooked food', 'food', 'meals'],
+  pizza: ['a pizza', 'food', 'pizza'],
+  grilled_meat: ['grilled meat or kebab', 'food', 'grill'],
+  seafood: ['seafood or fish dish', 'food', 'seafood'],
+  pastries: ['pastries, cakes or desserts', 'food', 'pastries_desserts'],
+  coffee_drinks: ['coffee, tea or drinks in cups and glasses', 'food', 'coffee_drinks'],
+  ice_cream: ['ice cream', 'food', 'ice_cream'],
+  fast_food: ['a burger, sandwich or fries', 'food', 'fast_food'],
+  terrace: ['an outdoor terrace with tables and chairs', 'facility', 'terrace'],
+  beach: ['a sandy beach by the sea', 'activity', 'beach'],
+  sea_view: ['a view over the sea', 'experience', 'sea_view'],
+  garden_park: ['a garden or park with trees and lawns', 'facility', 'garden'],
+  nature: ['mountains, forest or countryside', 'activity', 'nature_outing'],
+  building: ['the outside of a building', 'place', 'building_exterior'],
+  spa: ['a spa, massage room or hammam', 'facility', 'spa'],
+  gym: ['a gym with fitness machines', 'facility', 'gym'],
+  football: ['a football pitch', 'activity', 'football'],
+  tennis_padel: ['a tennis or padel court', 'activity', 'tennis_padel'],
+  playground: ['a children\'s playground', 'facility', 'kids_play'],
+  amusement: ['amusement park rides', 'activity', 'amusement_rides'],
+  bowling_games: ['a bowling alley or arcade games', 'activity', 'bowling_arcade'],
+  cinema_stage: ['a cinema or theatre auditorium with seats', 'activity', 'shows_screenings'],
+  nightlife: ['a dimly lit lounge or nightclub', 'activity', 'nightlife'],
+  banquet: ['a decorated wedding or banquet hall', 'service', 'event_hosting'],
+  conference: ['a conference or meeting room', 'facility', 'meeting_rooms'],
+  shop: ['shelves of products in a shop', 'activity', 'shopping'],
+  museum: ['museum exhibits or an art gallery', 'activity', 'museum_visit'],
+  monument: ['a historic monument or old architecture', 'experience', 'heritage'],
+  mosque: ['a mosque', 'place', 'mosque'],
+  city_aerial: ['an aerial view of a city', 'place', 'city_view'],
+  airplane: ['an airplane or airport', 'service', 'flights'],
+  coach_bus: ['a tourist coach or bus', 'service', 'transport'],
+  car: ['a car', 'service', 'car_rental'],
+  boat: ['a boat or marina', 'activity', 'boat_trip'],
+  horse: ['horse riding', 'activity', 'horse_riding'],
+  diving: ['scuba diving or snorkelling under water', 'activity', 'diving'],
+  desert: ['desert sand dunes', 'experience', 'desert_trip'],
+  mecca: ['the Kaaba in Mecca or pilgrims', 'package', 'omra_hajj'],
+  people_group: ['a group of people posing', 'place', 'people'],
+  printed_text: ['a printed menu, price list or poster with text', 'place', 'text'],
+  logo: ['a logo or brand emblem', 'place', 'logo'],
+};
+const CONTENT_MIN = 0.30;
+
+let clf = null;
+async function classifier() {
+  if (clf) return clf;
+  const require = createRequire(path.join(DATA, 'ml', 'package.json'));
+  const t = await import(pathToFileURL(require.resolve('@huggingface/transformers')).href);
+  t.env.cacheDir = path.join(DATA, 'ml', 'models');
+  clf = await t.pipeline('zero-shot-image-classification', 'Xenova/clip-vit-base-patch32', { dtype: 'q8' });
+  return clf;
+}
+
+export async function classifyImage(file) {
+  const c = await classifier();
+  const cont = await c(file, Object.values(CONTENT).map((x) => x[0]));
+  const contOf = Object.fromEntries(Object.entries(CONTENT).map(([k, v]) => [v[0], k]));
+  const cTop = cont.map((x) => ({ k: contOf[x.label], s: +x.score.toFixed(3) }));
+  const px = await pixelStats(file);
+  return { kind: pixelKind(px), pixels: px, content: cTop.slice(0, 3) };
+}
+
+// Final kind once OCR is known: text-bearing images become menu / poster / document.
+export function finalKind(pxKind, ocrChars, facts) {
+  if (ocrChars >= 60) {
+    const menuItems = facts.filter((f) => f.kind === 'menu_item').length; const pk = facts.filter((f) => f.kind === 'package').length;
+    if (pk >= 1 || (facts.some((f) => f.kind === 'destination') && facts.some((f) => f.kind === 'price' || f.kind === 'date'))) return 'poster';
+    if (menuItems >= 2) return 'menu';
+    if (ocrChars >= 600 && pxKind !== 'photo') return 'document';
+    if (pxKind !== 'photo') return 'text_graphic';
+  }
+  return pxKind;
+}
+
+// OCR a batch of image files with Windows OCR. Returns Map(file -> {text, lines, error}).
+export function ocrBatch(files) {
+  const dir = path.join(DATA, 'tmp', 'ocr'); fs.mkdirSync(dir, { recursive: true });
+  const list = path.join(dir, `list-${process.pid}.txt`); const out = path.join(dir, `out-${process.pid}.jsonl`);
+  fs.writeFileSync(list, files.join('\n'), 'utf8'); if (fs.existsSync(out)) fs.rmSync(out);
+  const script = path.join(path.dirname(fileURLToPath(import.meta.url)), 'ocr.ps1');
+  spawnSync('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', script, list, out, 'fr-FR'], { windowsHide: true, timeout: 600000 });
+  const res = new Map();
+  if (fs.existsSync(out)) for (const l of fs.readFileSync(out, 'utf8').split('\n').filter(Boolean)) { try { const j = JSON.parse(l.replace(/^﻿/, '')); res.set(j.path, j); } catch { /* bad line */ } }
+  return res;
+}
+
+const TEXT_HINT = /menu|carte|tarif|prix|price|affiche|flyer|poster|promo|offre|brochure|programme|catalogue|planning|horaire/i;
+
+export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null, log = console.log } = {}) {
+  const rows = db.prepare("select id, place_id, url, alt, file from images where status = 'downloaded' and analysed_at is null order by id limit ?").all(limit);
+  log(`vision: ${rows.length} images to analyse`);
+  const t0 = Date.now(); await classifier(); log(`vision: CLIP loaded in ${Date.now() - t0} ms, ${freeMb()} MB free`);
+  const up = db.prepare("update images set kind = ?, kind_score = ?, labels = ?, analysed_at = datetime('now') where id = ?");
+  const upOcr = db.prepare('update images set ocr_text = ?, ocr_lang = ? where id = ?');
+  const insOff = db.prepare(`insert into offerings(place_id, type, key, label, status, source, evidence, confidence) values (?,?,?,?,?,?,?,?)
+    on conflict(place_id, key, source) do update set confidence = max(confidence, excluded.confidence), evidence = excluded.evidence`);
+  const insX = db.prepare('insert or ignore into extracted(place_id, source_kind, source_ref, kind, value, price_value, currency, context, confidence) values (?,?,?,?,?,?,?,?,?)');
+  const insOffer = db.prepare("insert or ignore into agency_offers(place_id, url, title, destination, price_text, price_value, currency, dates_text, snippet, kind, retrieved_at, source) values (?,?,?,?,?,?,?,?,?,?,datetime('now'),'image_ocr')");
+  const stats = { analysed: 0, photos: 0, byKind: {}, ocr: 0, withText: 0, facts: 0, offerings: 0, errors: 0 };
+  const stopped = () => !!stopFile && fs.existsSync(stopFile);
+  const BATCH = 40;
+  for (let i = 0; i < rows.length; i += BATCH) {
+    if (stopped()) { log('vision: STOP file found, stopping'); break; }
+    await memoryGate(log, 'vision ', stopped);
+    const batch = rows.slice(i, i + BATCH); const results = [];
+    for (const r of batch) {
+      const file = path.join(DATA, r.file);
+      try { const c = await classifyImage(file); results.push({ r, file, c }); } catch (e) { stats.errors++; up.run('error', null, JSON.stringify({ error: e.message.slice(0, 120) }), r.id); }
+    }
+    // OCR: images that are text by nature, or whose name/alt says so.
+    const toOcr = results.filter(({ r, c }) => ocrAll || c.kind !== 'photo' || c.content.some((x) => x.k === 'printed_text' && x.s >= 0.2) || TEXT_HINT.test(`${r.url} ${r.alt ?? ''}`));
+    const ocr = toOcr.length ? ocrBatch(toOcr.map((x) => x.file)) : new Map();
+    tx(db, () => {
+      for (const { r, file, c } of results) {
+        const o = ocr.get(file);
+        const rowsT = o?.text ? rowsFromOcr(o.lines ?? []) : []; const ex = rowsT.length ? factsFrom(rowsT) : { facts: [], freshness: 'undated', latestYear: null };
+        const chars = (o?.text ?? '').replace(/\s/g, '').length;
+        const kind = finalKind(c.kind, chars, ex.facts);
+        const stock = STOCK.test(r.url);
+        up.run(kind, c.content[0].s, JSON.stringify({ pixels: c.pixels, pixelKind: c.kind, content: c.content, ocrChars: chars, stock }), r.id);
+        stats.analysed++; stats.byKind[kind] = (stats.byKind[kind] ?? 0) + 1;
+        if (kind === 'photo' && !stock) {
+          stats.photos++;
+          for (const x of c.content.filter((x) => x.s >= CONTENT_MIN).slice(0, 2)) {
+            const [label, type, key] = CONTENT[x.k];
+            if (type === 'place') continue; // building / people / mosque say little about offerings
+            insOff.run(r.place_id, type, key, label, 'observed', 'image_clip', JSON.stringify({ image: r.url, score: x.s }), +(x.s * 0.8).toFixed(2)); stats.offerings++;
+          }
+        }
+        if (o) {
+          stats.ocr++;
+          if (o.text && chars >= 12) {
+            stats.withText++; upOcr.run(o.text.slice(0, 4000), 'fr-FR', r.id);
+            const { facts, freshness, latestYear } = ex;
+            for (const f of facts) { insX.run(r.place_id, 'image_ocr', r.url, f.kind, f.value, f.price_value ?? null, f.currency ?? null, f.context ?? null, f.confidence); stats.facts++; }
+            for (const f of facts.filter((f) => f.kind === 'package')) {
+              // An image advert without a current-year date is never counted as a current offer.
+              const kind = freshness === 'current_year' ? 'published' : freshness === 'stale' ? 'possibly_stale' : freshness === 'last_year' ? 'last_year' : 'undated_advert';
+              insOffer.run(r.place_id, r.url, f.value.slice(0, 160), (f.value.split(' — ')[0] || null), f.value.split(' — ')[1] ?? null, f.price_value, f.currency, latestYear ? String(latestYear) : null, f.context, kind);
+            }
+          } else upOcr.run('', 'fr-FR', r.id);
+        }
+      }
+    });
+    log(`vision: ${Math.min(i + BATCH, rows.length)}/${rows.length} analysed, ${stats.withText} with text, ${freeMb()} MB free`);
+  }
+  stats.seconds = Math.round((Date.now() - t0) / 1000); stats.min_free_mb = memStats.minFreeMb; stats.memory_pauses = memStats.pauses;
+  log(`vision: ${JSON.stringify(stats)}`);
+  return stats;
+}
+
+// Catalogue covers (our own R2 photos, read-only): what each cover shows, and whether it is a
+// photograph at all. Findings go to verification notes and proposals, never to production.
+export async function catalogueCovers(db, { log = console.log } = {}) {
+  const rows = db.prepare("select venue_id, name, category, cover_url from catalog where cover_url is not null and cover_url != ''").all();
+  log(`covers: ${rows.length} catalogue covers`);
+  const dir = path.join(DATA, 'images', 'covers'); fs.mkdirSync(dir, { recursive: true });
+  const s = loadSharp(); const out = []; const stats = { covers: rows.length, analysed: 0, failed: 0, byKind: {} };
+  for (const v of rows) {
+    await memoryGate(log, 'covers ');
+    const file = path.join(dir, `${v.venue_id}.jpg`);
+    try {
+      if (!fs.existsSync(file)) {
+        const r = await fetch(v.cover_url, { signal: AbortSignal.timeout(20000) });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        await s(Buffer.from(await r.arrayBuffer())).rotate().resize({ width: 800, height: 800, fit: 'inside', withoutEnlargement: true }).flatten({ background: '#ffffff' }).jpeg({ quality: 82 }).toFile(file);
+      }
+      const c = await classifyImage(file);
+      out.push({ ...v, ...c, stock: STOCK.test(v.cover_url) }); stats.analysed++; stats.byKind[c.kind] = (stats.byKind[c.kind] ?? 0) + 1;
+    } catch (e) { stats.failed++; out.push({ ...v, error: e.message }); }
+    if (stats.analysed % 100 === 0) log(`covers: ${stats.analysed}/${rows.length}`);
+  }
+  fs.writeFileSync(path.join(DATA, 'reports', 'catalogue-covers.json'), JSON.stringify(out, null, 1));
+  log(`covers: ${JSON.stringify(stats)}`);
+  return stats;
+}

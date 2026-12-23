@@ -263,8 +263,8 @@ async function catalog() {
   }
   tx(db, () => {
     db.exec('delete from catalog');
-    const ins = db.prepare('insert into catalog(venue_id, google_place_id, name, category, lat, lng, phone_key, address, source, has_cover, synced_at) values (?,?,?,?,?,?,?,?,?,?,?)');
-    for (const v of rows) ins.run(v.id, v.google_place_id, v.name, v.category, v.latitude, v.longitude, phoneKey(v.contact_phone), v.address, v.source, v.cover_image_url ? 1 : 0, now());
+    const ins = db.prepare('insert into catalog(venue_id, google_place_id, name, category, lat, lng, phone_key, address, source, has_cover, synced_at, cover_url) values (?,?,?,?,?,?,?,?,?,?,?,?)');
+    for (const v of rows) ins.run(v.id, v.google_place_id, v.name, v.category, v.latitude, v.longitude, phoneKey(v.contact_phone), v.address, v.source, v.cover_image_url ? 1 : 0, now(), v.cover_image_url ?? null);
   });
   log(`catalog: ${rows.length} venues read (read-only, anon key)`);
 }
@@ -298,6 +298,13 @@ function status() {
     (select count(*) from agency_offers) offers`).get());
 }
 
+const STOP = path.join(ROOT, 'data', 'STOP');
+async function recorded(fn) {
+  const runId = db.prepare('insert into runs(command) values (?)').run(argv.join(' ')).lastInsertRowid;
+  const st = await fn();
+  db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify(st ?? {}), runId);
+  return st;
+}
 const handlers = {
   init: () => init(pos[0]),
   discover, validate, catalog, match, status, resplit, activate: () => activate(argv[1]),
@@ -310,6 +317,15 @@ const handlers = {
     return st;
   },
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
+  // Catalogue intelligence (local only). Each long command is recorded in runs.
+  visual: () => recorded(async () => (await import('./lib/visual.mjs')).visualCrawl(db, { limit: Number(opt('limit', 100)), parallel: Number(opt('parallel', 2)), stopFile: STOP, log })),
+  vision: () => recorded(async () => (await import('./lib/vision.mjs')).analyse(db, { limit: Number(opt('limit', 500)), ocrAll: !!opt('ocr-all', false), stopFile: STOP, log })),
+  docs: () => recorded(async () => (await import('./lib/documents.mjs')).documents(db, { limit: Number(opt('limit', 200)), stopFile: STOP, log })),
+  retry: () => recorded(async () => (await import('./lib/enrich.mjs')).retryFailures(db, { parallel: Number(opt('parallel', 2)), stopFile: STOP, log })),
+  covers: () => recorded(async () => (await import('./lib/vision.mjs')).catalogueCovers(db, { log })),
+  audit: () => recorded(async () => (await import('./lib/audit.mjs')).audit(db, { log })),
+  agencies: () => recorded(async () => (await import('./lib/agencies.mjs')).agencyIntel(db, { log })),
+  intel: async () => (await import('./lib/intel-report.mjs')).intelReport(db, log),
   auto: async () => {
     await discover(); validate();
     try { await catalog(); } catch (e) { log(`catalog skipped: ${e.message}`); }

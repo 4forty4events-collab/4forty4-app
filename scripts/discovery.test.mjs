@@ -5,6 +5,10 @@ import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/
 import { validateCoords, matchOne, verdictOf, GeoIndex, communeFromAddress } from '../tools/discovery/lib/quality.mjs';
 import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
 import { groupOf } from '../tools/discovery/lib/categories.mjs';
+import { moneyIn, rowsFromOcr, factsFrom } from '../tools/discovery/lib/extract.mjs';
+import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
+import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
+import { pixelKind, finalKind, STOCK } from '../tools/discovery/lib/vision.mjs';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
 addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
@@ -65,5 +69,32 @@ ok('a year beside DA is not a price', offersFrom(parsePage('<h3>Hurghada 2026</h
 ok('a real price beside a year is kept', offersFrom(parsePage('<h3>Hurghada 2026</h3><p>Sejour 2026 : 185000 DA</p>', 'https://a.dz/'), 'https://a.dz/')[0]?.price_value === 185000);
 ok('a 2026 offer stays published', offersFrom(parsePage('<h3>Voyage Organisé Doha 2026</h3><p>265 000 DA</p>', 'https://a.dz/'), 'https://a.dz/')[0]?.kind === 'published');
 ok('a price with no trip words nearby is not an offer', offersFrom(parsePage('<p>Livraison gratuite dès 5 000 DA</p>', 'https://a.dz/'), 'https://a.dz/').length === 0);
+
+// catalogue intelligence: extraction from OCR / PDF text
+ok('menu prices of 3 digits are read', moneyIn('Pizza Margherita ..... 800 DA')[0]?.value === 800);
+ok('a year beside DA is not a price', moneyIn('Hurghada 2026 DA 2026').length === 0);
+ok('OCR words on one baseline join into a row', rowsFromOcr([{ text: 'Pizza Margherita', x: 30, y: 118, h: 37 }, { text: '800 DA', x: 406, y: 120, h: 29 }, { text: 'MENU', x: 30, y: 38, h: 29 }]).join('|') === 'MENU|Pizza Margherita 800 DA');
+const fx = factsFrom(['MENU DU JOUR', 'Pizza Margherita 800 DA', 'Chawarma poulet 450 DA', 'Tel: 0550 12 34 56']);
+ok('menu rows become menu items', fx.facts.filter((x) => x.kind === 'menu_item').length === 2 && fx.facts.some((x) => x.kind === 'phone'));
+const tx2 = factsFrom(['OMRA RAMADAN 2026', 'Hôtel 5 étoiles 15 nuits', '285 000 DA', 'Départ 12 mars 2026']);
+ok('a dated trip advert becomes a package, current year', tx2.facts.some((x) => x.kind === 'package' && x.price_value === 285000) && tx2.freshness === 'current_year');
+ok('an advert without a year is undated, never current', factsFrom(['Istanbul 7 nuits', '185 000 DA']).freshness === 'undated');
+ok('an advert dated 2023 is stale', factsFrom(['Istanbul 2023', '185 000 DA']).freshness === 'stale');
+// taxonomy
+ok('Club de sport is a sports place, not transport', typeFromCategory('Club de sport')?.kind === 'sport_wellness');
+ok('Arabic hotel category', typeFromCategory('فندق')?.type === 'hotel');
+ok('Salle des fêtes is an events venue', typeFromCategory('Salle des fêtes')?.kind === 'events');
+ok('Restauration rapide is fast food', typeFromCategory('Restauration rapide')?.type === 'fast_food');
+ok('strong name word', typeFromName('Hôtel Nelson') === 'hotel' && typeFromName('Nelson') === null);
+ok('hotel text yields pool, spa, restaurant', ['swimming_pool', 'spa', 'restaurant_on_site'].every((k) => offeringsInText('Piscine extérieure, spa et deux restaurants').some((o) => o.key === k)));
+ok('a café footer cannot give a café a pool', !plausible('food', 'facility', 'swimming_pool') && plausible('stay', 'facility', 'swimming_pool'));
+// duplicates
+ok('trade words do not make two pharmacies one', tokenOverlap('PHARMACIE A. MISRAOUI', 'Pharmacie BECIRI Khaled') === 0);
+ok('same distinctive name overlaps fully', tokenOverlap('Ricordi Burgers', 'Ricordi food') === 1);
+// images
+ok('flat, few-colour image is a graphic', pixelKind({ flat: 0.49, colours: 1076 }) === 'graphic');
+ok('dark real photo with some flat areas is a photo', pixelKind({ flat: 0.225, colours: 605 }) === 'photo');
+ok('text-heavy graphic with a package is a poster', finalKind('graphic', 200, [{ kind: 'package' }]) === 'poster');
+ok('stock agencies are recognised', STOCK.test('https://x/GettyImages-483097950.jpg') && !STOCK.test('https://hotel.dz/piscine.jpg'));
 
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

@@ -15,6 +15,7 @@ export const RIGHTS = {
   overture: 'Overture Maps places: CDLA-Permissive-2.0 (some sources ODbL); publishable with attribution',
   website: 'facts published by the business itself (contact, hours, prices, offers): publishable as facts with a link; photos and text not copied without permission',
   social: 'public social profile link only; content not copied',
+  images: 'third-party images: downloaded only to analyse them (what the place shows, text in the image); never published or re-hosted without the owner\'s permission',
   geoboundaries: 'geoBoundaries ADM1 ODbL 1.0 / ADM3 CC BY-SA 2.0: boundaries for coverage only',
 };
 
@@ -65,6 +66,41 @@ create table if not exists enrichment (
 create table if not exists agency_offers (
   id integer primary key, place_id text not null, url text not null, title text, destination text, price_text text,
   price_value real, currency text, dates_text text, snippet text, kind text, retrieved_at text, unique(place_id, url, title, price_text));
+-- Catalogue intelligence (local only; nothing here is written to production).
+-- pages: text of a fetched web page, so classification and offerings can be re-derived without refetching.
+create table if not exists pages (
+  url text primary key, place_id text not null, fetched_at text not null, http_status integer, title text, text text, links text, images text);
+create index if not exists pages_place on pages(place_id);
+-- images: every image candidate found for a place, its provenance and what analysis found in it.
+create table if not exists images (
+  id integer primary key, place_id text not null, url text not null, source text not null, page_url text, alt text,
+  status text default 'found', file text, sha1 text, width integer, height integer, bytes integer, fetched_at text,
+  kind text, kind_score real, labels text, ocr_text text, ocr_lang text, analysed_at text, error text, unique(place_id, url));
+create index if not exists images_status on images(status);
+-- offerings: what people can do / get at a place. One establishment, many offerings.
+-- type: activity | experience | service | facility | food | stay | package | event
+-- status: stated (the business says so) | observed (seen in a photo) | listed (a directory says so) | advertised (promotion, may be stale)
+create table if not exists offerings (
+  id integer primary key, place_id text not null, type text not null, key text not null, label text,
+  status text not null, source text not null, evidence text, confidence real, first_seen text default (datetime('now')),
+  unique(place_id, key, source));
+-- verification: one row per place (or catalogue venue, as 'venue:<id>'): current verdict and why.
+create table if not exists verification (
+  subject text primary key, status text not null, place_type text, purday_kind text, confidence real,
+  sources text, conflicts text, notes text, verified_at text default (datetime('now')));
+-- proposals: audit trail of proposed corrections. Never applied to production by this tool.
+create table if not exists proposals (
+  id integer primary key, subject text not null, field text not null, current_value text, proposed_value text,
+  reason text not null, evidence text, confidence real, status text default 'proposed', created_at text default (datetime('now')),
+  unique(subject, field, proposed_value));
+create table if not exists documents (
+  id integer primary key, place_id text not null, url text not null, kind text, status text, file text, pages integer,
+  text text, ocr integer default 0, fetched_at text, error text, unique(place_id, url));
+-- extracted: facts read from an image (OCR), a PDF or a page: menu items, prices, packages, dates, contacts.
+create table if not exists extracted (
+  id integer primary key, place_id text not null, source_kind text not null, source_ref text not null, kind text not null,
+  value text not null, price_value real, currency text, context text, confidence real, created_at text default (datetime('now')),
+  unique(place_id, source_ref, kind, value));
 create table if not exists runs (id integer primary key, command text, started_at text default (datetime('now')), finished_at text, stats text);
 `;
 
@@ -73,7 +109,7 @@ export function openDb(file = path.join(DATA, 'discovery.sqlite')) {
   const db = new DatabaseSync(file);
   db.exec(SCHEMA);
   // additive column upgrades for databases created by an earlier version
-  for (const [t, c, type] of [['agency_offers', 'kind', 'text']]) {
+  for (const [t, c, type] of [['agency_offers', 'kind', 'text'], ['enrichment', 'attempts', 'integer default 1'], ['catalog', 'cover_url', 'text'], ['agency_offers', 'source', 'text']]) {
     if (!db.prepare(`select 1 from pragma_table_info('${t}') where name = ?`).get(c)) db.exec(`alter table ${t} add column ${c} ${type}`);
   }
   return db;

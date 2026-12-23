@@ -12,7 +12,7 @@ const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
 const MAX_BYTES = 2_000_000;
 const robotsCache = new Map();
 
-async function get(url, { timeoutMs = 15000 } = {}) {
+export async function get(url, { timeoutMs = 15000 } = {}) {
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     const r = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml,application/pdf;q=0.8,*/*;q=0.5', 'accept-language': 'fr,ar;q=0.8,en;q=0.6' }, redirect: 'follow', signal: ctrl.signal });
@@ -24,7 +24,7 @@ async function get(url, { timeoutMs = 15000 } = {}) {
   } finally { clearTimeout(t); }
 }
 
-async function allowed(url) {
+export async function allowed(url) {
   const u = new URL(url); const key = u.origin;
   if (!robotsCache.has(key)) {
     let rules = [];
@@ -44,19 +44,19 @@ async function allowed(url) {
   return !robotsCache.get(key).some((p) => u.pathname.startsWith(p));
 }
 
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
-const textOf = (html) => decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<br\s*\/?>|<\/(p|div|li|h\d|tr|td|section|article)>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/[ \t ]+/g, ' ').replace(/\n\s*/g, '\n');
+export const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+export const textOf = (html) => decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<br\s*\/?>|<\/(p|div|li|h\d|tr|td|section|article)>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/[ \t ]+/g, ' ').replace(/\n\s*/g, '\n');
 
-const PRICE = /(\d{1,3}(?:[ .  ]\d{3})+|\d{4,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|€|EUR|euros?)\b/gi;
-const PRICE_BEFORE = /(DA|DZD|€)\s*(\d{1,3}(?:[ . ]\d{3})+|\d{4,7})/gi;
+export const PRICE = /(\d{1,3}(?:[ .  ]\d{3})+|\d{4,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|€|EUR|euros?)\b/gi;
+export const PRICE_BEFORE = /(DA|DZD|€)\s*(\d{1,3}(?:[ . ]\d{3})+|\d{4,7})/gi;
 export const DESTINATIONS = ['Omra', 'Umrah', 'Hajj', 'Istanbul', 'Turquie', 'Antalya', 'Bodrum', 'Cappadoce', 'Tunisie', 'Hammamet', 'Sousse', 'Djerba', 'Tabarka', 'Monastir', 'Mahdia', 'Nabeul',
   'Dubaï', 'Dubai', 'Abu Dhabi', 'Émirats', 'Qatar', 'Doha', 'Malaisie', 'Kuala Lumpur', 'Langkawi', 'Thaïlande', 'Phuket', 'Bangkok', 'Bali', 'Indonésie', 'Maldives', 'Zanzibar',
   'Égypte', 'Egypte', 'Caire', 'Charm el-Cheikh', 'Sharm', 'Hurghada', 'Louxor', 'Maroc', 'Marrakech', 'Agadir', 'Espagne', 'Barcelone', 'Madrid', 'France', 'Paris', 'Italie', 'Rome',
   'Azerbaïdjan', 'Bakou', 'Baku', 'Géorgie', 'Tbilissi', 'Ouzbékistan', 'Russie', 'Moscou', 'Arabie saoudite', 'La Mecque', 'Médine', 'Jordanie', 'Liban', 'Chine', 'Japon', 'Kenya',
   'Djanet', 'Tamanrasset', 'Taghit', 'Timimoun', 'Ghardaïa', 'Ghardaia', 'Béni Abbès', 'Sahara', 'Hoggar', 'Tassili', 'Béjaïa', 'Bejaia', 'Jijel', 'Oran', 'Annaba', 'Constantine',
   'Tlemcen', 'Tikjda', 'Tipaza', 'Cherchell', 'Biskra', 'El Kala', 'Skikda', 'Tizi Ouzou', 'Boumerdès'];
-const DEST_RE = new RegExp(`\\b(${DESTINATIONS.map((d) => d.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
-const DATES = /\b(du\s+\d{1,2}(?:\s+\w+)?\s+au\s+\d{1,2}\s+\w+(?:\s+\d{4})?|\d{1,2}[/.-]\d{1,2}(?:[/.-]\d{2,4})?|\d{1,2}\s+(?:janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)(?:\s+\d{4})?|\d+\s*(?:jours|nuits|days|nights|ليال|أيام))\b/i;
+export const DEST_RE = new RegExp(`\\b(${DESTINATIONS.map((d) => d.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
+export const DATES = /\b(du\s+\d{1,2}(?:\s+\w+)?\s+au\s+\d{1,2}\s+\w+(?:\s+\d{4})?|\d{1,2}[/.-]\d{1,2}(?:[/.-]\d{2,4})?|\d{1,2}\s+(?:janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)(?:\s+\d{4})?|\d+\s*(?:jours|nuits|days|nights|ليال|أيام))\b/i;
 
 export function parsePage(html, baseUrl) {
   const out = { title: null, description: null, ogImage: null, emails: new Set(), phones: new Set(), socials: new Set(), whatsapp: new Set(), menu: new Set(), pdf: new Set(), internal: [], prices: [], jsonld: [] };
@@ -81,7 +81,7 @@ export function parsePage(html, baseUrl) {
     if (/menu|carte|men[uú]|قائمة|tarif|prix|price/i.test(href + ' ' + label)) out.menu.add(u.href);
     if (u.hostname === base.hostname) out.internal.push({ url: u.href.split('#')[0], label });
   }
-  const text = textOf(html);
+  const text = textOf(html); out.text = text.slice(0, 30000);
   for (const e of text.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) ?? []) if (!/\.(png|jpe?g|gif|webp|svg)$/i.test(e) && !/example\.|sentry|wixpress|domain\./i.test(e)) out.emails.add(e.toLowerCase());
   for (const p of text.match(/(?:\+213|00213|\b0)[\s.-]?[2-7](?:[\s.-]?\d){7,8}\b/g) ?? []) { const k = phoneKey(p); if (k) out.phones.add(k); }
   const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -102,7 +102,7 @@ export function parsePage(html, baseUrl) {
 
 // Offer candidates on an agency page: each price with the nearest line above that names a
 // destination or reads like a title. Only text that is on the page; nothing inferred.
-const OLD_YEAR = /\b(?:19\d\d|20[01]\d|202[0-4])\b/;
+export const OLD_YEAR = /\b(?:19\d\d|20[01]\d|202[0-4])\b/;
 export function offersFrom(page, url) {
   const seen = new Set(); const out = [];
   const TRIP = /voyage|s[ée]jour|circuit|omra|umrah|hajj|excursion|croisi[èe]re|package|forfait|رحلة|عمرة/i;
@@ -130,17 +130,17 @@ export function offersFrom(page, url) {
 const pick = (arr, n) => [...arr].slice(0, n);
 const OFFER_LINK = /voyage|offre|promo|circuit|s[ée]jour|omra|hajj|umrah|destination|excursion|package|forfait|tour|national|international|h[ôo]tel|nos-|catalogue|رحلات|عروض|عمرة/i;
 
-export async function enrich(db, { limit = 200, agencies = false, overture = false, parallel = 1, stopFile = null, log = console.log } = {}) {
+export async function enrich(db, { limit = 200, agencies = false, overture = false, parallel = 1, stopFile = null, rows: given = null, timeoutMs = 15000, log = console.log } = {}) {
   // --overture: travel businesses known only to Overture (not linked to a Google discovery),
   // enriched from their own website. Keyed 'ovt:<overture id>' so they never mix with places.
-  const rows = overture ? db.prepare(`select 'ovt:' || o.id place_id, o.name, 'Agence de voyages' category, json_extract(o.websites, '$[0]') website, null website_kind
+  const rows = given ?? (overture ? db.prepare(`select 'ovt:' || o.id place_id, o.name, 'Agence de voyages' category, json_extract(o.websites, '$[0]') website, null website_kind
       from overture_places o where o.category in ('travel_agency','tour_operator','travel_service') and o.websites != '[]'
         and not exists (select 1 from links l where l.source = 'overture' and l.ref = o.id)
         and not exists (select 1 from enrichment e where e.place_id = 'ovt:' || o.id)
       order by o.confidence desc limit ?`).all(limit) : db.prepare(`select p.place_id, p.name, p.category, p.website, p.website_kind from places p
     where p.website is not null and p.website != '' and p.coord_flag != 'outside_region' and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website)
     order by case when p.category like '%voyage%' or p.category like '%touris%' then 0 else 1 end, p.review_count desc nulls last limit ?`).all(agencies ? limit * 3 : limit)
-    .filter((r) => !agencies || groupOf(r.category) === 'agency').slice(0, limit);
+    .filter((r) => !agencies || groupOf(r.category) === 'agency').slice(0, limit));
   const insE = db.prepare(`insert into enrichment(place_id, url, kind, status, http_status, fetched_at, title, description, emails, phones, socials, menu_links, pdf_links, price_mentions, og_image, jsonld, pages, error)
     values (?,?,?,?,?,datetime('now'),?,?,?,?,?,?,?,?,?,?,?,?) on conflict(place_id, url) do update set status = excluded.status, http_status = excluded.http_status, fetched_at = excluded.fetched_at,
     title = excluded.title, description = excluded.description, emails = excluded.emails, phones = excluded.phones, socials = excluded.socials, menu_links = excluded.menu_links,
@@ -162,7 +162,7 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
     stats.sites++;
     try {
       if (!(await allowed(c.url))) { insE.run(r.place_id, r.website, 'website', 'robots_disallow', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, null); stats.blocked++; return; }
-      const home = await get(c.url);
+      const home = await get(c.url, { timeoutMs });
       if (home.status >= 400 || !home.text) { insE.run(r.place_id, r.website, 'website', 'http_error', home.status, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 1, home.type); stats.failed++; return; }
       let homeHtml = home.text; let rendered = false;
       if (looksEmpty(homeHtml) && freeMb() > 1500) { const h = await render(home.url); if (h && !looksEmpty(h)) { homeHtml = h; rendered = true; } }
@@ -217,4 +217,17 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
   stats.min_free_mb = memStats.minFreeMb; stats.memory_pauses = memStats.pauses;
   log(`enrich: ${JSON.stringify(stats)}`);
   return stats;
+}
+
+// Retry failures that can be temporary (timeouts, resets, DNS hiccups, 429/5xx), at most 3 attempts
+// in all, with a longer timeout. Dead domains and robots refusals are final and never retried.
+export async function retryFailures(db, { parallel = 2, stopFile = null, log = console.log } = {}) {
+  const rows = db.prepare(`select p.place_id, p.name, p.category, e.url website, p.website_kind from enrichment e join places p on p.place_id = e.place_id
+    where coalesce(e.attempts, 1) < 3 and (e.status = 'error' and (e.error like '%TIMEOUT%' or e.error like '%ECONNRESET%' or e.error like '%EAI_AGAIN%' or e.error like '%aborted%' or e.error like '%SOCKET%' or e.error = 'fetch failed')
+      or e.status = 'http_error' and (e.http_status is null or e.http_status in (408, 425, 429) or e.http_status >= 500))`).all();
+  log(`retry: ${rows.length} recoverable failures`);
+  const bump = db.prepare('update enrichment set attempts = coalesce(attempts, 1) + 1 where place_id = ? and url = ?');
+  for (const r of rows) bump.run(r.place_id, r.website);
+  const st = await enrich(db, { rows, limit: rows.length, parallel, stopFile, timeoutMs: 30000, log });
+  return { retried: rows.length, ...st };
 }
