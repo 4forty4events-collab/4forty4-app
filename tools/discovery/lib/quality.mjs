@@ -55,9 +55,13 @@ export function communeFromAddress(address, communeNames) {
 // search_centre: Google returned the point we searched from (it does this for listings it cannot
 // place). With thousands of split circles, 15 m catches real places too, so: < 2 m always, or
 // < 15 m when the address is only a plus code.
-// boundary_edge: up to 5 km outside the province outline; the coastline in the boundary data is
-// simplified (the reclaimed Sablettes seafront lies outside it). Located, but listed for review.
-export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOnly = 0 }) {
+// boundary_edge: up to 5 km outside the province outline AND the address names a commune of the
+// province (or the province itself): the coastline in the boundary data is simplified (the
+// reclaimed Sablettes seafront lies outside it). Located, but listed for review. A place 0.5-5 km
+// outside whose address names somewhere else (Boudouaou, Kolea, Boufarik...) is in the
+// neighbouring province: outside_region.
+export const NAMES_PROVINCE = /\b(alger|algiers)\b|الجزائر العاصمة|ولاية الجزائر/;
+export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOnly = 0, communeNames = null }) {
   if (p.lat == null || p.lng == null) return { flag: 'missing', note: 'no coordinates' };
   const near = centres.map((c) => metres(p, c)).sort((a, b) => a - b)[0];
   if (near != null && (near < 2 || (near < 15 && PLUS_ONLY.test(p.address ?? '')))) return { flag: 'search_centre', note: `${near.toFixed(1)} m from a search centre; address "${(p.address ?? '').slice(0, 40)}"` };
@@ -65,7 +69,11 @@ export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOn
   if (geometry && !inGeometry(p, geometry)) {
     const d = distanceToBoundary(p, geometry);
     if (d > 5000) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary` };
-    if (d > 500) return { flag: 'boundary_edge', note: `${Math.round(d)} m outside the boundary outline (coast or edge); check` };
+    if (d > 500) {
+      const named = communeNames ? communeFromAddress(p.address, communeNames) ?? (NAMES_PROVINCE.test(fold(p.address ?? '')) ? 'province' : null) : 'unchecked';
+      if (!named) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary; address names no commune of the province ("${(p.address ?? '').slice(0, 40)}")` };
+      return { flag: 'boundary_edge', note: `${Math.round(d)} m outside the boundary outline (coast or edge), address names ${named}; check` };
+    }
   }
   if (sharedCount >= 4) return { flag: 'shared_point', note: `${sharedCount} listings on this exact point` };
   return { flag: 'ok', note: null };

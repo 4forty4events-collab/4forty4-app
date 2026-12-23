@@ -38,6 +38,9 @@ ok('10 m from a centre with only a plus code: search centre', validateCoords({ l
 ok('10 m from a centre with a street address (Les Twins): genuine', validateCoords({ lat: 36.75, lng: 3.05, address: '76 Rue Mohamed Belouizdad' }, { geometry: square, centres: [{ lat: 36.75009, lng: 3.05 }], sharedCount: 1 }).flag === 'ok');
 ok('3.4 km past a simplified coastline: boundary edge, still located', validateCoords({ lat: 36.8305, lng: 3.05 }, { geometry: square, centres: [], sharedCount: 1 }).flag === 'boundary_edge');
 ok('commune from address, alias and Arabic', communeFromAddress('Q335+GFP, Alger Centre 16000', ['Kouba']) === 'Alger Centre' && communeFromAddress('حي 5 جويلية، باب الوادي', []) === 'Bab Al Wadi' && communeFromAddress('Cité X, Bir Mourad Raïs', ['Bir Mourad Rais', 'Rais Hamidou']) === 'Bir Mourad Rais');
+ok('2 km outside, address names an Algiers commune: boundary edge', validateCoords({ lat: 36.8305, lng: 3.05, address: 'Les Sablettes, Hussein Dey' }, { geometry: square, centres: [], sharedCount: 1, communeNames: ['Hussein Dey', 'Kouba'] }).flag === 'boundary_edge');
+ok('2 km outside, address names a neighbouring town: outside region', validateCoords({ lat: 36.8305, lng: 3.05, address: 'P9GW+MPM, Unnamed Road, Boudouaou' }, { geometry: square, centres: [], sharedCount: 1, communeNames: ['Hussein Dey', 'Kouba'] }).flag === 'outside_region');
+ok('"Algerie" is not the province', validateCoords({ lat: 36.8305, lng: 3.05, address: 'Koléa, Algérie' }, { geometry: square, centres: [], sharedCount: 1, communeNames: ['Hussein Dey'] }).flag === 'outside_region');
 ok('far outside the province', validateCoords({ lat: 36.9, lng: 3.05 }, { geometry: square, centres: [], sharedCount: 1 }).flag === 'outside_region');
 // matching
 const cat = [{ venue_id: 'v1', name: 'Sofitel Algiers Hamma Garden', category: 'hotel', lat: 36.746, lng: 3.07, phone_key: '+21321685210' },

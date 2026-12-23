@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 // Secondary enrichment from businesses' own public websites. Reads at most a few pages per
 // site, honours robots.txt, records the page each fact came from. Facebook / Instagram pages
 // are recorded as links; their content sits behind a login and is not scraped.
@@ -126,7 +127,7 @@ export function offersFrom(page, url) {
 const pick = (arr, n) => [...arr].slice(0, n);
 const OFFER_LINK = /voyage|offre|promo|circuit|s[ée]jour|omra|hajj|umrah|destination|excursion|package|forfait|tour|national|international|h[ôo]tel|nos-|catalogue|رحلات|عروض|عمرة/i;
 
-export async function enrich(db, { limit = 200, agencies = false, overture = false, log = console.log } = {}) {
+export async function enrich(db, { limit = 200, agencies = false, overture = false, parallel = 1, stopFile = null, log = console.log } = {}) {
   // --overture: travel businesses known only to Overture (not linked to a Google discovery),
   // enriched from their own website. Keyed 'ovt:<overture id>' so they never mix with places.
   const rows = overture ? db.prepare(`select 'ovt:' || o.id place_id, o.name, 'Agence de voyages' category, json_extract(o.websites, '$[0]') website, null website_kind
@@ -134,7 +135,7 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
         and not exists (select 1 from links l where l.source = 'overture' and l.ref = o.id)
         and not exists (select 1 from enrichment e where e.place_id = 'ovt:' || o.id)
       order by o.confidence desc limit ?`).all(limit) : db.prepare(`select p.place_id, p.name, p.category, p.website, p.website_kind from places p
-    where p.website is not null and p.website != '' and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website)
+    where p.website is not null and p.website != '' and p.coord_flag != 'outside_region' and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website)
     order by case when p.category like '%voyage%' or p.category like '%touris%' then 0 else 1 end, p.review_count desc nulls last limit ?`).all(agencies ? limit * 3 : limit)
     .filter((r) => !agencies || groupOf(r.category) === 'agency').slice(0, limit);
   const insE = db.prepare(`insert into enrichment(place_id, url, kind, status, http_status, fetched_at, title, description, emails, phones, socials, menu_links, pdf_links, price_mentions, og_image, jsonld, pages, error)
@@ -145,20 +146,21 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
   const insS = db.prepare(`insert into sources(place_id, source, source_ref, retrieved_at, rights, confidence, fields) values (?,?,?,datetime('now'),?,?,?)
     on conflict(place_id, source, source_ref) do update set retrieved_at = excluded.retrieved_at, fields = excluded.fields`);
   const stats = { sites: 0, ok: 0, blocked: 0, failed: 0, social: 0, emails: 0, offers: 0 };
-  for (const r of rows) {
-    await memoryGate(log, 'enrichment ');
+  const stopped = () => !!stopFile && fs.existsSync(stopFile);
+  let cursor = 0;
+  const one = async (r) => {
     const c = classifyUrl(r.website);
     if (c.kind !== 'website') {
       // Social profiles: keep the link as a channel; their pages need a login, so no scraping.
       insE.run(r.place_id, r.website, c.kind, 'link_only', null, null, null, '[]', '[]', JSON.stringify([c.url]), '[]', '[]', '[]', null, '[]', 0, null);
       insS.run(r.place_id, 'social', c.url, RIGHTS.social, 0.7, JSON.stringify([c.kind]));
-      stats.social++; continue;
+      stats.social++; return;
     }
     stats.sites++;
     try {
-      if (!(await allowed(c.url))) { insE.run(r.place_id, r.website, 'website', 'robots_disallow', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, null); stats.blocked++; continue; }
+      if (!(await allowed(c.url))) { insE.run(r.place_id, r.website, 'website', 'robots_disallow', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, null); stats.blocked++; return; }
       const home = await get(c.url);
-      if (home.status >= 400 || !home.text) { insE.run(r.place_id, r.website, 'website', 'http_error', home.status, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 1, home.type); stats.failed++; continue; }
+      if (home.status >= 400 || !home.text) { insE.run(r.place_id, r.website, 'website', 'http_error', home.status, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 1, home.type); stats.failed++; return; }
       let homeHtml = home.text; let rendered = false;
       if (looksEmpty(homeHtml) && freeMb() > 1500) { const h = await render(home.url); if (h && !looksEmpty(h)) { homeHtml = h; rendered = true; } }
       const pages = [parsePage(homeHtml, home.url)];
@@ -194,8 +196,21 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
       insE.run(r.place_id, r.website, 'website', dead ? 'dead_domain' : 'error', null, null, null, '[]', '[]', '[]', '[]', '[]', '[]', null, '[]', 0, `${e.message}${code ? ` (${code})` : ''}`.slice(0, 200));
       dead ? (stats.dead = (stats.dead ?? 0) + 1) : stats.failed++;
     }
-    await new Promise((s) => setTimeout(s, 1000));
-  }
+  };
+  // Each worker takes the next site; different sites, so politeness per host is unchanged.
+  const worker = async () => {
+    while (cursor < rows.length) {
+      if (stopped()) { log('enrich: STOP file found, stopping'); return; }
+      await memoryGate(log, 'enrichment ', stopped);
+      if (stopped()) return;
+      const r = rows[cursor++];
+      await one(r);
+      stats.done = (stats.done ?? 0) + 1;
+      if (stats.done % 100 === 0) log(`enrich: ${stats.done}/${rows.length} done, ${freeMb()} MB free`);
+      await new Promise((s) => setTimeout(s, 1000));
+    }
+  };
+  await Promise.all(Array.from({ length: Math.max(1, parallel) }, worker));
   stats.min_free_mb = memStats.minFreeMb; stats.memory_pauses = memStats.pauses;
   log(`enrich: ${JSON.stringify(stats)}`);
   return stats;

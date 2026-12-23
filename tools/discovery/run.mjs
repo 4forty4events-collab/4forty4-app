@@ -238,9 +238,9 @@ function validate() {
   const counts = {};
   tx(db, () => {
     for (const p of db.prepare('select place_id, lat, lng, address, region_id from places').all()) {
-      const v = validateCoords(p, { geometry: geoms.get(p.region_id), centres: centres.get(p.place_id) ?? [], sharedCount: p.lat == null ? 0 : shared.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0, sharedPlusOnly: p.lat == null ? 0 : sharedPc.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0 });
-      const located = LOCATED.has(v.flag);
       const regionCommunes = communes.filter((c) => c.region_id === p.region_id);
+      const v = validateCoords(p, { communeNames: regionCommunes.map((c) => c.name), geometry: geoms.get(p.region_id), centres: centres.get(p.place_id) ?? [], sharedCount: p.lat == null ? 0 : shared.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0, sharedPlusOnly: p.lat == null ? 0 : sharedPc.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0 });
+      const located = LOCATED.has(v.flag);
       // located: commune from the point. Placeholder / search-centre: only what the address says.
       const commune = located ? communeOf(p, regionCommunes) : communeFromAddress(p.address, regionCommunes.map((c) => c.name));
       up.run(v.flag, located || !commune ? v.note : `${v.note}; commune from address: ${commune}`, commune, p.place_id);
@@ -303,7 +303,7 @@ const handlers = {
   discover, validate, catalog, match, status, resplit, activate: () => activate(argv[1]),
   osm: async () => (await import('./lib/supplementary.mjs')).osm(db, pos[0], log),
   overture: async () => (await import('./lib/supplementary.mjs')).overture(db, pos[0], log),
-  enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), log }),
+  enrich: async () => (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), parallel: Number(opt('parallel', 1)), stopFile: path.join(ROOT, 'data', 'STOP'), log }),
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
   auto: async () => {
     await discover(); validate();
