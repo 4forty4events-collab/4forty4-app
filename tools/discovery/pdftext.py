@@ -1,5 +1,5 @@
 # Text of a PDF (menus, brochures, catalogues) with PyMuPDF. Pages with almost no text layer are
-# rendered to PNG so Windows OCR can read them. Usage: python -I pdftext.py <pdf> <png_dir> [max_pages]
+# rendered to PNG so Windows OCR can read them. Usage: python pdftext.py <pdf> <png_dir> [max_pages]
 # Prints one JSON object: {"pages": n, "text": [...per page...], "scanned": [png paths]}
 import json, os, sys
 import pymupdf
@@ -23,4 +23,5 @@ try:
             res["scanned"].append(png)
 except Exception as e:  # noqa: BLE001
     res["error"] = str(e)[:200]
-print(json.dumps(res, ensure_ascii=False))
+# ASCII-escaped JSON: the Windows console code page cannot encode every character a PDF holds.
+print(json.dumps(res, ensure_ascii=True))
