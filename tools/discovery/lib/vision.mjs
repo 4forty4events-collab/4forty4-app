@@ -15,7 +15,8 @@ import { DATA, ROOT, tx } from './db.mjs';
 import { rowsFromOcr, factsFrom, mergeArabic, offerKind, MIN_PACKAGE_DZD } from './extract.mjs';
 import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
 import { loadSharp } from './visual.mjs';
-import { typeFromCategory, plausible } from './taxonomy.mjs';
+import { typeFromCategory, plausible, OFFERINGS } from './taxonomy.mjs';
+const niceLabel = (key, prompt) => OFFERINGS[key]?.[1] ?? prompt.replace(/^an? /, '').replace(/^./, (c) => c.toUpperCase());
 
 // Photo versus graphic: CLIP zero-shot proved unreliable for this on a hand-checked sample (a plain
 // hotel bedroom scored "logo"), so it comes from pixels: graphics have few colours and large flat
@@ -209,7 +210,7 @@ export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null
           const t = typeFromCategory(r.category); const placeKind = t?.kind ?? null;
           for (const { s: score, def: [label, type, key] } of imageOfferings(c.content, { width: r.width, height: r.height, placeKind })) {
             const x = { s: score };
-            insOff.run(r.place_id, type, key, label, 'observed', 'image_clip', JSON.stringify({ image: r.url, score: x.s }), +(x.s * 0.8).toFixed(2)); stats.offerings++;
+            insOff.run(r.place_id, type, key, niceLabel(key, label), 'observed', 'image_clip', JSON.stringify({ image: r.url, score: x.s }), +(x.s * 0.8).toFixed(2)); stats.offerings++;
           }
         }
         if (o) {
@@ -298,7 +299,7 @@ export async function relabel(db, { stopFile = null, log = console.log } = {}) {
         if (l.stock) continue;
         const t = typeFromCategory(r.category);
         for (const { s, def: [label, type, key] } of imageOfferings(content, { width: r.width, height: r.height, placeKind: t?.kind ?? null })) {
-          insOff.run(r.place_id, type, key, label, 'observed', 'image_clip', JSON.stringify({ image: r.url, score: s }), +(s * 0.8).toFixed(2)); stats.offerings++;
+          insOff.run(r.place_id, type, key, niceLabel(key, label), 'observed', 'image_clip', JSON.stringify({ image: r.url, score: s }), +(s * 0.8).toFixed(2)); stats.offerings++;
         }
       }
     });

@@ -204,7 +204,9 @@ export const ABOUT_MAP = [
 // Which offerings are plausible for which kind, for website text (keeps a café footer mentioning
 // "piscine municipale" from giving the café a pool). Images and Google categories are not filtered.
 export const PLAUSIBLE = {
-  stay: null, // hotels can have anything
+  // Hotels have almost anything on site, but trips and heritage on their pages describe the area or
+  // a partner agency, not what the hotel sells (found in the 2026-12-23 review of multi-offering hotels).
+  stay: ['food', 'facility', 'service', 'activity', 'stay', 'event', 'experience:sea_view', 'experience:panoramic_view', 'experience:live_entertainment', 'experience:traditional_hammam', 'experience:guided_tour'],
   food: ['food', 'service', 'facility:terrace', 'facility:garden', 'facility:parking', 'experience:sea_view', 'experience:panoramic_view', 'experience:live_entertainment', 'activity:kids_play', 'activity:shows', 'facility:prayer_room'],
   agency: ['package', 'service', 'experience:guided_tour', 'experience:desert_trip', 'activity:boat_trip', 'activity:hiking', 'activity:camping'],
   culture: ['activity', 'experience', 'service', 'facility:garden', 'facility:parking', 'facility:terrace'],
