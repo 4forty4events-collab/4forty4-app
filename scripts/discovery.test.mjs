@@ -12,6 +12,7 @@ import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/
 import { destinationOf, priceBasis, salePrice } from '../tools/discovery/lib/packages.mjs';
 import { namesAgree, kindsAgree, isDestination, photoStatus, tierOf, setPlaceWords } from '../tools/discovery/lib/dataset.mjs';
 import { latestDate } from '../tools/discovery/lib/extract.mjs';
+import { catalogueCategory, batchSql, parseCliJson } from '../tools/discovery/lib/publish.mjs';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
 addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
@@ -132,4 +133,9 @@ ok('a café cannot borrow a mosque, cinema or school record', !kindsAgree('food'
 ok('wedding halls, car hire, groceries and stationers are not destinations', !isDestination('food', 'restaurant', 'Salle de dîner Yasmine قاعة الأفراح') && !isDestination('agency', 'car_rental', 'Car Rapide') && !isDestination('shopping', 'market', 'Supérette Al Baraka') && !isDestination('shopping', 'bookshop', 'Papeterie Atlas') && isDestination('food', 'restaurant', 'Le Belvédère') && isDestination('shopping', 'shopping_mall', 'NORD MALL') && !isDestination('shopping', 'shopping_mall', 'LUMA STORE ALGER'));
 ok('photos never decide qualification; availability is its own field', photoStatus([]).photo_availability === 'none' && photoStatus([{ kind: 'graphic', width: 800, height: 600 }]).photo_availability === 'other_visual' && photoStatus([{ kind: 'photo', width: 1280, height: 853 }]).photo_availability === 'own_site_photo' && photoStatus([{ kind: 'photo', width: 1280, height: 853, shared: true }]).photo_availability === 'other_visual');
 ok('tiers', tierOf({ status: 'verified', located: true, blockers: [] }) === 'publication_ready' && tierOf({ status: 'verified', located: true, blockers: ['x'] }) === 'verified' && tierOf({ status: 'needs_review', located: false, proposed_position: null, blockers: [] }) === 'unlocated' && tierOf({ status: 'needs_review', located: false, proposed_position: {}, blockers: [] }) === 'needs_review' && tierOf({ status: 'outside_region', located: true, blockers: [] }) === 'outside_algiers');
+
+// production import (tools/discovery/lib/publish.mjs)
+ok('catalogue categories from discovery types; agencies are not venues', catalogueCategory('food', 'pastry_shop') === 'cafe' && catalogueCategory('food', 'pizzeria') === 'restaurant' && catalogueCategory('sport_wellness', 'spa_hammam') === 'wellness' && catalogueCategory('sport_wellness', 'gym') === 'sports' && catalogueCategory('stay', 'hostel') === 'hotel' && catalogueCategory('agency', 'travel_agency') === null);
+ok('import SQL never updates or deletes, skips existing ids and near duplicates, escapes quotes', (() => { const s = batchSql([{ gid: 'g1', name: "L'Olivier", raw_category: 'restaurant', lat: 36.7, lng: 3.05, address: null, phone: null, website: null, instagram: null, attributions: [] }], 'b1'); return !/\bupdate\b|\bdelete\b/i.test(s) && /on conflict \(google_place_id\) do nothing/.test(s) && /st_dwithin\(/.test(s) && /L''Olivier/.test(s) && /category <> 'other'/.test(s); })());
+ok('CLI JSON is read through its login line and update notice', parseCliJson('Initialising login role...\n{"rows":[{"gid":"a"}]}\nA new version of Supabase CLI is available').rows[0].gid === 'a');
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

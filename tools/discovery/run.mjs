@@ -329,6 +329,7 @@ const handlers = {
   packages: () => recorded(async () => (await import('./lib/packages.mjs')).buildPackages(db, { log })),
   dataset: () => recorded(async () => (await import('./lib/dataset.mjs')).buildDataset(db, { log })),
   readiness: () => recorded(async () => (await import('./lib/dataset.mjs')).readinessReport(db, { log })),
+  publish: () => recorded(async () => (await import('./lib/publish.mjs')).publish(db, { apply: !!opt('apply', false), log })),
   rekind: () => recorded(async () => (await import('./lib/vision.mjs')).rekind(db, { log })),
   offers: () => recorded(async () => (await import('./lib/vision.mjs')).refreshOffers(db, { log })),
   agencies: () => recorded(async () => (await import('./lib/agencies.mjs')).agencyIntel(db, { log })),
