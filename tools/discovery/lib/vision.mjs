@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { DATA, ROOT, tx } from './db.mjs';
-import { rowsFromOcr, factsFrom, mergeArabic } from './extract.mjs';
+import { rowsFromOcr, factsFrom, mergeArabic, offerKind, MIN_PACKAGE_DZD } from './extract.mjs';
 import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
 import { loadSharp } from './visual.mjs';
 import { typeFromCategory, plausible } from './taxonomy.mjs';
@@ -67,6 +67,11 @@ export const CONTENT = {
   boardroom: ['a boardroom with one long table and office chairs', 'facility', 'meeting_rooms'],
   suite_lounge: ['a hotel suite sitting room with armchairs or a dining table', 'facility', 'guest_rooms'],
   collage: ['a collage grid of several different photos', 'place', 'collage'],
+  // Added after the second hand-check (karting shot read as bowling; a casino advert planted on a
+  // residence's hacked site read as a reception). 'place' entries never become offerings.
+  karting: ['go-karts racing on a karting track', 'activity', 'karting'],
+  casino: ['a casino or gambling scene with poker chips or slot machines', 'place', 'gambling_spam'],
+  render: ['a computer-generated 3D render', 'place', 'render'],
   shop: ['shelves of products in a shop', 'activity', 'shopping'],
   museum: ['museum exhibits or an art gallery', 'activity', 'museum_visit'],
   monument: ['a historic monument or old architecture', 'experience', 'heritage'],
@@ -94,7 +99,7 @@ export const MARGIN = 0.1; // the top label must lead the next by this much to c
 export function imageOfferings(content, { width = 0, height = 0, placeKind = null } = {}) {
   if (Math.max(width, height) < EVIDENCE_PX) return [];
   const top = content.filter((x) => x.s >= CONTENT_MIN);
-  if (!top.length || top[0].k === 'collage') return [];
+  if (!top.length || ['collage', 'casino', 'render'].includes(top[0].k)) return [];
   if ((content[0]?.s ?? 0) - (content[1]?.s ?? 0) < MARGIN && top.length < 2) return [];
   return top.slice(0, 2).map((x) => ({ k: x.k, s: x.s, def: CONTENT[x.k] }))
     .filter(({ def: [, type, key] }) => type !== 'place' && (!placeKind || plausible(placeKind, type, key)));
@@ -213,9 +218,9 @@ export async function analyse(db, { limit = 500, ocrAll = false, stopFile = null
             stats.withText++; upOcr.run(o.text.slice(0, 4000), arRows.length ? 'fr-FR+ar' : 'fr-FR', r.id);
             const { facts, freshness, latestYear } = ex;
             for (const f of facts) { insX.run(r.place_id, 'image_ocr', r.url, f.kind, f.value, f.price_value ?? null, f.currency ?? null, f.context ?? null, f.confidence); stats.facts++; }
-            for (const f of facts.filter((f) => f.kind === 'package')) {
-              // An image advert without a current-year date is never counted as a current offer.
-              const kind = freshness === 'current_year' ? 'published' : freshness === 'stale' ? 'possibly_stale' : freshness === 'last_year' ? 'last_year' : 'undated_advert';
+            for (const f of facts.filter((f) => f.kind === 'package' && (f.currency === 'EUR' || f.price_value >= MIN_PACKAGE_DZD))) {
+              // Departure dates all past -> expired; no date at all -> never counted as current.
+              const kind = offerKind(o.text, freshness);
               insOffer.run(r.place_id, r.url, f.value.slice(0, 160), (f.value.split(' — ')[0] || null), f.value.split(' — ')[1] ?? null, f.price_value, f.currency, latestYear ? String(latestYear) : null, f.context, kind);
             }
           } else upOcr.run('', 'fr-FR', r.id);
@@ -259,4 +264,71 @@ export async function catalogueCovers(db, { log = console.log } = {}) {
   save();
   log(`covers: ${JSON.stringify(stats)}`);
   return stats;
+}
+
+// Re-run only the content labels on analysed photographs (after the label list changes) and rebuild
+// their image offerings. Kinds, OCR and extracted facts are kept; resumable via labels.relabelled.
+export async function relabel(db, { stopFile = null, log = console.log } = {}) {
+  const rows = db.prepare(`select i.id, i.place_id, i.url, i.file, i.width, i.height, i.labels, p.category from images i join places p using(place_id)
+    where i.kind in ('photo', 'uncertain') and i.analysed_at is not null and coalesce(json_extract(i.labels, '$.relabelled'), 0) = 0`).all();
+  log(`relabel: ${rows.length} photographs`);
+  // A fresh pass rebuilds all image offerings; a resumed pass keeps what the first part already built.
+  if (!db.prepare("select 1 from images where json_extract(labels, '$.relabelled') = 1 limit 1").get()) db.exec("delete from offerings where source = 'image_clip'");
+  const c = await classifier(); const prompts = Object.values(CONTENT).map((x) => x[0]);
+  const contOf = Object.fromEntries(Object.entries(CONTENT).map(([k, v]) => [v[0], k]));
+  const up = db.prepare('update images set labels = ? where id = ?');
+  const insOff = db.prepare(`insert into offerings(place_id, type, key, label, status, source, evidence, confidence) values (?,?,?,?,?,?,?,?)
+    on conflict(place_id, key, source) do update set confidence = max(confidence, excluded.confidence)`);
+  const stats = { photos: rows.length, relabelled: 0, offerings: 0, spam: 0, failed: 0 };
+  for (let i = 0; i < rows.length; i += 40) {
+    if (stopFile && fs.existsSync(stopFile)) { log('relabel: STOP'); break; }
+    await memoryGate(log, 'relabel ');
+    const batch = rows.slice(i, i + 40); const done = [];
+    for (const r of batch) {
+      try {
+        const out = await c(path.join(DATA, r.file), prompts);
+        done.push({ r, content: out.map((x) => ({ k: contOf[x.label], s: +x.score.toFixed(3) })).slice(0, 3) });
+      } catch { stats.failed++; }
+    }
+    tx(db, () => {
+      for (const { r, content } of done) {
+        const l = JSON.parse(r.labels || '{}'); l.content = content; l.relabelled = 1; up.run(JSON.stringify(l), r.id);
+        stats.relabelled++;
+        if (['casino', 'render'].includes(content[0]?.k)) stats.spam++;
+        if (l.stock) continue;
+        const t = typeFromCategory(r.category);
+        for (const { s, def: [label, type, key] } of imageOfferings(content, { width: r.width, height: r.height, placeKind: t?.kind ?? null })) {
+          insOff.run(r.place_id, type, key, label, 'observed', 'image_clip', JSON.stringify({ image: r.url, score: s }), +(s * 0.8).toFixed(2)); stats.offerings++;
+        }
+      }
+    });
+    if ((i / 40) % 25 === 0) log(`relabel: ${Math.min(i + 40, rows.length)}/${rows.length}, ${freeMb()} MB free`);
+  }
+  log(`relabel: ${JSON.stringify(stats)}`);
+  return stats;
+}
+
+// Re-judge stored image/PDF adverts with the current rules (expiry from printed dates, minimum
+// package price) without re-reading the images. Nothing is deleted except sub-5,000 DA "packages",
+// which are OCR misreads (a 25 DA trip to Djerba).
+export function refreshOffers(db, { log = console.log } = {}) {
+  const st = { checked: 0, dropped: 0, byKind: {} };
+  const textOf = (o) => !o.source ? `${o.dates_text ?? ''} ${o.snippet ?? ''}` : o.source === 'pdf' ? db.prepare('select text from documents where place_id = ? and url = ?').get(o.place_id, o.url)?.text
+    : db.prepare('select ocr_text text from images where place_id = ? and url = ?').get(o.place_id, o.url)?.text;
+  tx(db, () => {
+    for (const o of db.prepare("select id, place_id, url, source, kind, price_value, currency, dates_text, snippet from agency_offers").all()) {
+      st.checked++;
+      if (!o.source) { // website offers: only dated departures can change the verdict (to expired)
+        if (offerKind(textOf(o), 'current_year') === 'expired' && o.kind !== 'expired') { db.prepare("update agency_offers set kind = 'expired' where id = ?").run(o.id); st.byKind.expired = (st.byKind.expired ?? 0) + 1; }
+        continue;
+      }
+      if (o.currency !== 'EUR' && (o.price_value ?? 0) < MIN_PACKAGE_DZD) { db.prepare('delete from agency_offers where id = ?').run(o.id); st.dropped++; continue; }
+      const text = textOf(o) ?? ''; const years = [...text.matchAll(/\b(20[12]\d)\b/g)].map((m) => +m[1]); const y = new Date().getFullYear();
+      const fr = !years.length ? 'undated' : Math.max(...years) >= y ? 'current_year' : Math.max(...years) === y - 1 ? 'last_year' : 'stale';
+      let k = offerKind(text, fr); if (o.source === 'pdf' && k === 'undated_advert') k = 'undated_document';
+      db.prepare('update agency_offers set kind = ? where id = ?').run(k, o.id); st.byKind[k] = (st.byKind[k] ?? 0) + 1;
+    }
+  });
+  log(`offers: ${JSON.stringify(st)}`);
+  return st;
 }

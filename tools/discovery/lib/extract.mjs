@@ -102,3 +102,27 @@ export function mergeArabic(arLines, winLines) {
   }
   return out;
 }
+
+// Latest full date printed in an advert (dd/mm/yyyy, "12 mars 2026", "19 و 21 ديسمبر 2026").
+const AR_MONTHS = { 'يناير': 1, 'جانفي': 1, 'فبراير': 2, 'فيفري': 2, 'مارس': 3, 'أبريل': 4, 'ابريل': 4, 'أفريل': 4, 'افريل': 4, 'ماي': 5, 'مايو': 5, 'يونيو': 6, 'جوان': 6,
+  'يوليو': 7, 'جويلية': 7, 'أغسطس': 8, 'اغسطس': 8, 'أوت': 8, 'اوت': 8, 'سبتمبر': 9, 'أكتوبر': 10, 'اكتوبر': 10, 'نوفمبر': 11, 'ديسمبر': 12 };
+export function latestDate(text) {
+  const ds = [];
+  for (const m of text.matchAll(/\b(\d{1,2})[/.-](\d{1,2})[/.-](20[2-3]\d)\b/g)) if (+m[2] >= 1 && +m[2] <= 12 && +m[1] >= 1 && +m[1] <= 31) ds.push(Date.UTC(+m[3], +m[2] - 1, +m[1]));
+  for (const m of text.matchAll(/\b(\d{1,2})(?:er)?\s+(janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre)\s+(20[2-3]\d)\b/gi)) {
+    const k = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); const mo = MONTHS[k]; if (mo) ds.push(Date.UTC(+m[3], mo - 1, +m[1]));
+  }
+  for (const m of text.matchAll(/(\d{1,2})(?:\s*(?:و|-|،|,)\s*(\d{1,2}))*\s+([\u0600-\u06FF]+)\s+(20[2-3]\d)/g)) {
+    const mo = AR_MONTHS[m[3]]; if (mo) ds.push(Date.UTC(+m[4], mo - 1, Math.max(+m[1], +(m[2] ?? 0))));
+  }
+  return ds.length ? new Date(Math.max(...ds)) : null;
+}
+// What an advert is, as of today: dated departures all in the past -> expired; otherwise by year.
+export function offerKind(text, freshness, today = new Date()) {
+  const d = latestDate(text);
+  const t0 = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  if (d && d.getTime() < t0) return 'expired';
+  if (d) return 'published';
+  return freshness === 'current_year' ? 'published' : freshness === 'stale' ? 'possibly_stale' : freshness === 'last_year' ? 'last_year' : 'undated_advert';
+}
+export const MIN_PACKAGE_DZD = 5000;

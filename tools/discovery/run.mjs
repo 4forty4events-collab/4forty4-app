@@ -324,6 +324,8 @@ const handlers = {
   retry: () => recorded(async () => (await import('./lib/enrich.mjs')).retryFailures(db, { parallel: Number(opt('parallel', 2)), stopFile: STOP, log })),
   covers: () => recorded(async () => (await import('./lib/vision.mjs')).catalogueCovers(db, { log })),
   audit: () => recorded(async () => (await import('./lib/audit.mjs')).audit(db, { log })),
+  relabel: () => recorded(async () => (await import('./lib/vision.mjs')).relabel(db, { stopFile: STOP, log })),
+  offers: () => recorded(async () => (await import('./lib/vision.mjs')).refreshOffers(db, { log })),
   agencies: () => recorded(async () => (await import('./lib/agencies.mjs')).agencyIntel(db, { log })),
   intel: async () => (await import('./lib/intel-report.mjs')).intelReport(db, log),
   auto: async () => {

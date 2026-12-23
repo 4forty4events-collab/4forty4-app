@@ -5,7 +5,7 @@ import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/
 import { validateCoords, matchOne, verdictOf, GeoIndex, communeFromAddress } from '../tools/discovery/lib/quality.mjs';
 import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
 import { groupOf } from '../tools/discovery/lib/categories.mjs';
-import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic } from '../tools/discovery/lib/extract.mjs';
+import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic, offerKind } from '../tools/discovery/lib/extract.mjs';
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
 import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/lib/vision.mjs';
@@ -111,5 +111,7 @@ const pool = [{ k: 'swimming_pool', s: 0.66 }, { k: 'terrace', s: 0.27 }];
 ok('a gallery photo is evidence', imageOfferings(pool, { width: 1920, height: 1280, placeKind: 'stay' }).length === 1);
 ok('a teaser card under 600 px is not evidence', imageOfferings([{ k: 'nature', s: 0.30 }, { k: 'garden_park', s: 0.1 }], { width: 436, height: 290, placeKind: 'stay' }).length === 0);
 ok('a collage is not evidence of one facility', imageOfferings([{ k: 'collage', s: 0.5 }, { k: 'spa', s: 0.3 }], { width: 800, height: 800 }).length === 0);
+ok('adverts whose departures have all passed are expired', (() => { const T = new Date(Date.UTC(2026, 11, 23)); return offerKind('du 10/07 au 20/07/2026 du 19/08 au 29/08/2026', 'current_year', T) === 'expired' && offerKind('رحلات 19 و 21 ديسمبر 2026', 'current_year', T) === 'expired' && offerKind('Départ 12 mars 2027', 'undated', T) === 'published' && offerKind('Istanbul 185 000 DA', 'undated', T) === 'undated_advert'; })());
+ok('a casino advert or 3D render is not evidence', imageOfferings([{ k: 'casino', s: 0.5 }, { k: 'hotel_lobby', s: 0.34 }], { width: 1280, height: 714, placeKind: 'stay' }).length === 0 && imageOfferings([{ k: 'karting', s: 0.7 }, { k: 'football', s: 0.1 }], { width: 960, height: 717, placeKind: 'entertainment' })[0]?.def[2] === 'karting');
 ok('a café photo cannot give a café a pool', imageOfferings(pool, { width: 1920, height: 1280, placeKind: 'food' }).length === 0);
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

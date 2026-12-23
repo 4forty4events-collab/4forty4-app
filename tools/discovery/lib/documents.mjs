@@ -7,7 +7,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { DATA, tx } from './db.mjs';
 import { allowed } from './enrich.mjs';
-import { factsFrom } from './extract.mjs';
+import { factsFrom, offerKind, MIN_PACKAGE_DZD } from './extract.mjs';
 import { ocrBatch } from './vision.mjs';
 import { memoryGate, stats as memStats } from './resources.mjs';
 import { groupOf } from './categories.mjs';
@@ -64,8 +64,8 @@ export async function documents(db, { limit = 200, stopFile = null, log = consol
       tx(db, () => {
         up.run('read', kind, path.relative(DATA, file), j.pages ?? null, text.slice(0, 20000), ocrPages, null, r.id);
         for (const f of facts) { insX.run(r.place_id, 'pdf', r.url, f.kind, f.value, f.price_value ?? null, f.currency ?? null, f.context ?? null, f.confidence); stats.facts++; }
-        for (const f of facts.filter((f) => f.kind === 'package')) {
-          const k = freshness === 'current_year' ? 'published' : freshness === 'stale' ? 'possibly_stale' : freshness === 'last_year' ? 'last_year' : 'undated_document';
+        for (const f of facts.filter((f) => f.kind === 'package' && (f.currency === 'EUR' || f.price_value >= MIN_PACKAGE_DZD))) {
+          const k0 = offerKind(text, freshness); const k = k0 === 'undated_advert' ? 'undated_document' : k0;
           insOffer.run(r.place_id, r.url, f.value.slice(0, 160), f.value.split(' — ')[0] || null, f.value.split(' — ')[1] ?? null, f.price_value, f.currency, latestYear ? String(latestYear) : null, f.context, k); stats.offers++;
         }
       });
