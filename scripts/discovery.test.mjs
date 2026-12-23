@@ -12,7 +12,10 @@ import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/
 import { destinationOf, priceBasis, salePrice } from '../tools/discovery/lib/packages.mjs';
 import { namesAgree, kindsAgree, isDestination, photoStatus, tierOf, setPlaceWords } from '../tools/discovery/lib/dataset.mjs';
 import { latestDate } from '../tools/discovery/lib/extract.mjs';
-import { catalogueCategory, batchSql, parseCliJson } from '../tools/discovery/lib/publish.mjs';
+import { catalogueCategory, batchSql, parseCliJson, agencyDescription } from '../tools/discovery/lib/publish.mjs';
+import { nameInText, FREE, NO_CREDIT } from '../tools/discovery/lib/images.mjs';
+import { SWEEP_TERMS, TENANT_TERMS } from '../tools/discovery/lib/sweep.mjs';
+import { DatabaseSync } from 'node:sqlite';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
 addPlaceWords(['Kouba', 'Hydra', 'Ben Aknoun', 'Bab El Oued']);
@@ -138,4 +141,20 @@ ok('tiers', tierOf({ status: 'verified', located: true, blockers: [] }) === 'pub
 ok('catalogue categories from discovery types; agencies are not venues', catalogueCategory('food', 'pastry_shop') === 'cafe' && catalogueCategory('food', 'pizzeria') === 'restaurant' && catalogueCategory('sport_wellness', 'spa_hammam') === 'wellness' && catalogueCategory('sport_wellness', 'gym') === 'sports' && catalogueCategory('stay', 'hostel') === 'hotel' && catalogueCategory('agency', 'travel_agency') === null);
 ok('import SQL never updates or deletes, skips existing ids and near duplicates, escapes quotes', (() => { const s = batchSql([{ gid: 'g1', name: "L'Olivier", raw_category: 'restaurant', lat: 36.7, lng: 3.05, address: null, phone: null, website: null, instagram: null, attributions: [] }], 'b1'); return !/\bupdate\b|\bdelete\b/i.test(s) && /on conflict \(google_place_id\) do nothing/.test(s) && /st_dwithin\(/.test(s) && /L''Olivier/.test(s) && /category <> 'other'/.test(s); })());
 ok('CLI JSON is read through its login line and update notice', parseCliJson('Initialising login role...\n{"rows":[{"gid":"a"}]}\nA new version of Supabase CLI is available').rows[0].gid === 'a');
+
+// Algiers sweep 2: agencies, Google tier, images, sweep terms
+ok('agency rows keep their tourism category through the loader and carry a description', (() => { const s = batchSql([{ gid: 'g2', name: 'Voyages Test', raw_category: 'tourism', lat: 36.7, lng: 3.05, address: null, phone: null, website: null, instagram: null, attributions: [], force_category: 'tourism', description: 'Travel agency. Offers published (checked 2026-12-23): Oran 9,000 DA.' }], 'b2'); return /coalesce\(c\.force_category, public\.resolve_category/.test(s) && /'tourism', 'Travel agency\. Offers/.test(s) && !/\bupdate\b|\bdelete\b/i.test(s); })());
+ok('agency description lists current priced offers only, with the basis and the check date', (() => {
+  const d = new DatabaseSync(':memory:'); d.exec('create table agency_packages (place_id text, destination text, price_dzd real, price_basis text, price_from integer, urls text, built_at text, freshness text, mentions integer)');
+  const i = d.prepare('insert into agency_packages values (?,?,?,?,?,?,?,?,?)');
+  i.run('a', 'Istanbul', 120000, 'per_person', 0, '["https://www.example-agency.dz/p"]', '2026-12-23 10:00', 'published', 3);
+  i.run('a', 'Oran', 9000, 'per_couple', 1, '["https://www.example-agency.dz/q"]', '2026-12-23 10:00', 'published', 1);
+  i.run('a', 'Paris', 300000, 'per_person', 0, '[]', '2026-12-23 10:00', 'expired', 9);
+  i.run('a', 'Tunis', 50000, 'hotel_rate_unit_not_stated', 0, '[]', '2026-12-23 10:00', 'published', 9);
+  const t = agencyDescription(d, 'a'); return agencyDescription(d, 'none') === null && /example-agency\.dz/.test(t) && /Istanbul 120,000 DA per person/.test(t) && /Oran from 9,000 DA per couple/.test(t) && !/Paris|Tunis/.test(t) && /checked 2026-12-23/.test(t);
+})());
+setPlaceWords(['kouba', 'hydra']);
+ok('a Commons file must name the venue: distinctive words, not trade or commune words', nameInText('Café Zephyr Hydra', 'Zephyr cafe terrace 2019') && !nameInText('Café Zephyr Hydra', 'Hydra street view cafe') && !nameInText('Restaurant', 'Restaurant at night'));
+ok('licences: CC0/PD need no credit, CC BY/BY-SA need credit, all-rights-reserved is not free', NO_CREDIT.test('CC0') && FREE.test('CC BY-SA 4.0') && !NO_CREDIT.test('CC BY-SA 4.0') && !FREE.test('All rights reserved'));
+ok('sweep terms cover activities, hidden gems, food, stays, nightlife and tours in French and Arabic', (() => { const g = new Map(SWEEP_TERMS.map(([k, , t]) => [k, t])); return ['sweep:activity', 'sweep:hidden', 'sweep:food', 'sweep:stay', 'sweep:night', 'sweep:tours'].every((k) => g.get(k)?.length) && [...g.values()].flat().some((t) => /[؀-ۿ]/.test(t)) && new Set([...g.values()].flat()).size === [...g.values()].flat().length && TENANT_TERMS.includes('lounge'); })());
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

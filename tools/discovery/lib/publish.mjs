@@ -21,7 +21,8 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { DATA } from './db.mjs';
 import { inGeometry } from './geo.mjs';
-import { phoneKey } from './normalize.mjs';
+import { phoneKey, nameSimilarity, tokens } from './normalize.mjs';
+import { isDestination, distinct, setPlaceWords } from './dataset.mjs';
 
 // Discovery place types -> the catalogue's canonical categories (lib/categories.js).
 const CAFE = new Set(['cafe', 'tea_room', 'ice_cream', 'juice_bar', 'pastry_shop', 'bakery']);
@@ -45,7 +46,7 @@ const num = (v) => (v == null || !Number.isFinite(+v) ? 'null' : String(+v));
 const j = (s, d = null) => { try { return s == null ? d : JSON.parse(s); } catch { return d; } };
 const SOCIAL = /facebook\.com|instagram\.com|tiktok\.com|twitter\.com|x\.com\/|linktr\.ee|wa\.me|whatsapp/i;
 
-export function buildCandidates(db, { log = console.log } = {}) {
+export function buildCandidates(db, { log = console.log, agencies = false } = {}) {
   const ready = fs.readFileSync(path.join(DATA, 'exports', 'publication_ready.jsonl'), 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l));
   const link = (src) => new Map(db.prepare(`select l.place_id, l.ref from links l where l.source = ?`).all(src).map((r) => [r.place_id, r.ref]));
   const ovtRef = link('overture'), osmRef = link('osm');
@@ -57,7 +58,8 @@ export function buildCandidates(db, { log = console.log } = {}) {
   const seen = new Set(); const out = [];
   for (const r of ready) {
     const kind = r.fields.category.purday_kind, type = r.fields.category.place_type;
-    const cat = catalogueCategory(kind, type);
+    const isAgency = agencies && kind === 'agency' && type === 'travel_agency';
+    const cat = isAgency ? 'tourism' : catalogueCategory(kind, type);
     if (!cat) { st.notVenueKind++; continue; }
     const src = r.fields.name.publishable_from; // overture | osm
     const ref = src === 'overture' ? ovtRef.get(r.place_id) : osmRef.get(r.place_id);
@@ -87,6 +89,7 @@ export function buildCandidates(db, { log = console.log } = {}) {
         ...(website ? [{ field: 'website', source: websiteSrc, ref: websiteSrc === 'overture' ? ref : website, licence: LICENCE[websiteSrc], at: websiteSrc === 'overture' ? o.retrieved_at : e.fetched_at }] : []),
       ],
       photo_availability: r.photos.photo_availability,
+      ...(isAgency ? { force_category: 'tourism', description: agencyDescription(db, r.place_id) } : {}),
     };
     out.push(rec); st.candidates++; if (phone) st.withPhone++; if (website) st.withWebsite++; if (commune) st.withCommune++;
     st.byCategory[cat] = (st.byCategory[cat] ?? 0) + 1;
@@ -97,11 +100,11 @@ export function buildCandidates(db, { log = console.log } = {}) {
 
 // One batch statement: inserts what is new, skips what exists, returns one row per candidate.
 export function batchSql(rows, batchId) {
-  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions))].join(', ')})`).join(',\n');
-  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs) as (values
+  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions)), q(r.force_category ?? null), q(r.description ?? null)].join(', ')})`).join(',\n');
+  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs, force_category, description) as (values
 ${vals}
 ), r as (
-  select c.*, public.resolve_category(c.raw_category, c.name) as category,
+  select c.*, coalesce(c.force_category, public.resolve_category(c.raw_category, c.name)) as category,
     exists (select 1 from public.venues e where e.google_place_id = c.gid) as id_exists,
     (select e.id from public.venues e
       where e.location is not null
@@ -111,9 +114,9 @@ ${vals}
   from c
 ), ins as (
   insert into public.venues (google_place_id, name, category, address, city, market, latitude, longitude,
-    contact_phone, website, contact_instagram, google_maps_url, source, is_stub, needs_review, tags)
+    contact_phone, website, contact_instagram, google_maps_url, source, is_stub, needs_review, tags, description)
   select gid, name, category, address, 'Algiers', 'DZ', lat, lng, phone, website, instagram,
-    'https://www.google.com/maps/place/?q=place_id:' || gid, 'discovery', false, false, '{}'
+    'https://www.google.com/maps/place/?q=place_id:' || gid, 'discovery', false, false, '{}', description
   from r where not id_exists and near_dup is null and category <> 'other'
   on conflict (google_place_id) do nothing
   returning id, google_place_id
@@ -145,9 +148,67 @@ export function parseCliJson(txt) {
   return JSON.parse(txt.slice(start, end + 1));
 }
 
-export function publish(db, { apply = false, batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = buildCandidates(db, { log });
-  const batchId = `discovery-algiers-${new Date().toISOString().slice(0, 10)}`;
+// What an agency publishes, in its own words' place: current packages from agency_packages
+// (destination, price, what the price covers), with the source domain and check date. Null when
+// nothing current was found: no description is invented.
+const BASIS = { per_person: 'per person', per_person_double: 'per person in a double room', per_person_triple: 'per person in a triple room', per_person_double_or_triple: 'per person in a double or triple room', per_person_quadruple: 'per person in a quadruple room', single_room: 'single room', child: 'child', infant: 'infant', per_couple: 'per couple' };
+export function agencyDescription(db, placeId) {
+  const rows = db.prepare("select destination, price_dzd, price_basis, price_from, urls, built_at from agency_packages where place_id = ? and freshness = 'published' and destination is not null and price_dzd is not null and price_basis is not 'hotel_rate_unit_not_stated' order by mentions desc, price_dzd").all(placeId);
+  if (!rows.length) return null;
+  const seen = new Set(); const parts = [];
+  for (const r of rows) { if (seen.has(r.destination)) continue; seen.add(r.destination); parts.push(`${r.destination}${r.price_from ? ' from' : ''} ${Math.round(r.price_dzd).toLocaleString('en-GB')} DA${r.price_basis && BASIS[r.price_basis] ? ` ${BASIS[r.price_basis]}` : ''}`); if (parts.length >= 6) break; }
+  let host = ''; try { host = new URL(JSON.parse(rows[0].urls)[0]).hostname.replace(/^www\./, ''); } catch { /* none */ }
+  return `Travel agency. Offers published${host ? ` on ${host}` : ''} (checked ${String(rows[0].built_at).slice(0, 10)}): ${parts.join('; ')}. Prices and dates can change; confirm with the agency.`;
+}
+
+// Tier 2: places Google lists with real activity (5+ reviews, or a phone and a review), located,
+// a destination, a distinctive name, not a duplicate and not in the catalogue. Published fields are
+// facts from the public listing (name, position, category, address, phone, website); no ratings,
+// reviews, photos or descriptions from Google. Source recorded as google_maps per field.
+export function buildGoogleCandidates(db, { log = console.log } = {}) {
+  setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
+  const P = new Map(db.prepare('select place_id, name, category, address, lat, lng, phone, phone_key, website, review_count, coord_flag, last_seen from places').all().map((r) => [r.place_id, r]));
+  const st = { checked: 0, notDestination: 0, notLocated: 0, weakEvidence: 0, genericName: 0, wholesale: 0, sameSpotDuplicate: 0, candidates: 0, agencies: 0, byCategory: {} };
+  const out = [];
+  for (const tier of ['verified', 'partially_verified', 'needs_review']) {
+    for (const l of fs.readFileSync(path.join(DATA, 'exports', `${tier}.jsonl`), 'utf8').split('\n')) {
+      if (!l) continue; const r = JSON.parse(l); const p = P.get(r.place_id); st.checked++;
+      const kind = r.fields.category.purday_kind, type = r.fields.category.place_type;
+      if (!isDestination(kind, type, p.name)) { st.notDestination++; continue; }
+      if (!['ok', 'shared_point'].includes(p.coord_flag)) { st.notLocated++; continue; }
+      const rv = p.review_count ?? 0; if (!(rv >= 5 || (p.phone_key && rv >= 1))) { st.weakEvidence++; continue; }
+      if (!distinct(p.name).size) { st.genericName++; continue; }
+      if (/en gros|grossiste|v[êe]tements|wholesale/i.test(p.category ?? '')) { st.wholesale++; continue; }
+      const isAgency = kind === 'agency' && type === 'travel_agency';
+      const cat = isAgency ? 'tourism' : catalogueCategory(kind, type); if (!cat) { st.notDestination++; continue; }
+      const site = p.website && !SOCIAL.test(p.website) ? p.website : null;
+      const insta = p.website && /instagram\.com\//i.test(p.website) ? p.website : null;
+      const ref = r.place_id; const at = p.last_seen;
+      const G = (field) => ({ field, source: 'google_maps', ref, licence: 'facts from a public Google Maps listing', at });
+      out.push({ gid: r.place_id, name: p.name.trim(), raw_category: cat, lat: +p.lat.toFixed(7), lng: +p.lng.toFixed(7), address: p.address ?? null,
+        phone: p.phone_key ?? null, website: site, instagram: insta, reviews: rv,
+        attributions: [G('name'), G('position'), { ...G('category'), ref: `${ref} (${p.category ?? 'uncategorised'}; mapped by Purday)` }, ...(p.address ? [G('address')] : []), ...(p.phone_key ? [G('phone')] : []), ...(site ? [G('website')] : [])],
+        ...(isAgency ? { force_category: 'tourism', description: agencyDescription(db, r.place_id) } : {}) });
+    }
+  }
+  // Same place listed twice by Google (within 80 m, similar names): keep the better-evidenced one.
+  out.sort((a, b) => b.reviews - a.reviews); const cell = (x) => `${Math.round(x.lat / 0.001)}|${Math.round(x.lng / 0.0012)}`; const grid = new Map(); const kept = [];
+  for (const c of out) {
+    const [gy, gx] = cell(c).split('|').map(Number); let dup = false;
+    for (let dy = -1; dy <= 1 && !dup; dy++) for (let dx = -1; dx <= 1 && !dup; dx++) for (const o of grid.get(`${gy + dy}|${gx + dx}`) ?? []) {
+      const m = Math.hypot((o.lat - c.lat) * 111320, (o.lng - c.lng) * 89600); if (m < 80 && nameSimilarity(o.name, c.name) >= 0.85) { dup = true; break; }
+    }
+    if (dup) { st.sameSpotDuplicate++; continue; }
+    (grid.get(cell(c)) ?? grid.set(cell(c), []).get(cell(c))).push(c); kept.push(c);
+    st.candidates++; if (c.force_category) st.agencies++; st.byCategory[c.raw_category] = (st.byCategory[c.raw_category] ?? 0) + 1;
+  }
+  log(`publish (google tier): ${JSON.stringify(st)}`);
+  return { candidates: kept, stats: st };
+}
+
+export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
+  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');
   const logFile = path.join(dir, 'log.jsonl');

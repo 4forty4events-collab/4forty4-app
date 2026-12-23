@@ -55,7 +55,7 @@ const TRADE = new Set(['commercial', 'centre', 'center', 'kebab', 'pizza', 'burg
   'شواي', 'مطعم', 'مقهى', 'كافيه', 'حلويات', 'بيتزا', 'وكالة', 'فندق', 'قاعة', 'سياحة', 'للسياحة', 'الأسفار', 'الاسفار', 'والأسفار', 'والاسفار', 'أسفار', 'اسفار', 'محل', 'مخبزة', 'دار']);
 let PLACE_WORDS = null;
 export function setPlaceWords(words) { PLACE_WORDS = new Set(words); }
-const distinct = (x) => new Set([...tokens(x)].filter((t) => t.length >= 3 && !TRADE.has(t) && !PLACE_WORDS?.has(t)));
+export const distinct = (x) => new Set([...tokens(x)].filter((t) => t.length >= 3 && !TRADE.has(t) && !PLACE_WORDS?.has(t)));
 export function namesAgree(a, b) {
   if (!a || !b) return false;
   const ar = (x) => /[\u0600-\u06FF]/.test(x), la = (x) => /[A-Za-z]/.test(x);

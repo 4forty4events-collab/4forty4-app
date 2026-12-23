@@ -93,6 +93,38 @@ usage rights of each source.
 * Nothing here writes to production. Import needs approval, a loader that stores only open-data
   and first-party fields with their licences, and a person signing off each record.
 
+## Algiers sweep 2 (complexes, activities, images, coverage)
+
+```
+node run.mjs sweep-init                 # 121 activity / food / stay / nightlife / hidden-gem / tour terms (FR, AR, EN) on a 7 km grid
+node run.mjs complexes                  # parents (hotels, malls, sports complexes, beaches, parks, 5+ places within 60 m) -> 350 m tenant cells
+node run.mjs discover --region algiers  # runs both, resumably, like the first grid
+node run.mjs tenants                    # links every place within 150 m of a complex in place_parents (never merges them)
+node run.mjs coverage [--gaps]          # commune x kind counts, recent saturation, thin pairs; --gaps queues 1.5 km gap searches
+node run.mjs image-gaps                 # register of catalogue venues without a cover + Wikidata / Commons candidates with licence
+node run.mjs publish --tier open+agencies --apply   # travel agencies as 'tourism' venues, description = current priced offers
+node run.mjs publish --tier google                   # dry run: Google-listed places with real activity (see below)
+```
+
+Tenants are separate businesses: a restaurant inside a hotel is its own place with its own Google
+id, linked to the parent, never merged into it. A place linked to a complex is a lead until its
+own listing confirms it (its own Google id, name and category).
+
+Agencies: published with category `tourism` (the junk rule in `resolve_category` would hide them),
+and a description built only from `agency_packages` rows that are current and priced: destination,
+price, what the price covers, the site it was read on and the check date. No package, no
+description.
+
+Google tier (dry run by default; publishing it needs the owner's go): destination, located, a
+distinctive name, 5+ reviews or a phone and a review, not wholesale, deduplicated within 80 m.
+Only facts from the public listing are published (name, position, category, address, phone,
+website), attributed `google_maps` per field. No ratings, reviews or photos.
+
+Images: a Google listing photo or a business's own-site photo is *found*, not *cleared*: neither is
+republished without the owner's permission. Only Commons/Wikidata files whose licence allows it
+(CC0, PD, CC BY, CC BY-SA, with the author credited) and whose title names the venue within 250 m
+(600 m outdoors) are candidates, and each is looked at before use.
+
 ## Benchmarks (measured 2026-12-22, Algiers)
 
 | Approach | Result |
