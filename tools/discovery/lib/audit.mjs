@@ -8,6 +8,7 @@ import { DATA, tx } from './db.mjs';
 import { metres, inGeometry } from './geo.mjs';
 import { nameSimilarity, weakName, domainKey, addPlaceWords, tokens } from './normalize.mjs';
 import { LOCATED, communeFromAddress } from './quality.mjs';
+import { eventsIn } from './extract.mjs';
 import { typeFromCategory, typeFromName, kindOfType, OFFERINGS, ABOUT_MAP, offeringsInText, plausible, fold } from './taxonomy.mjs';
 
 const NAME_KIND = { hotel: 'stay', restaurant: 'food', pizzeria: 'food', cafe: 'food', patisserie: 'food', travel_agency: 'agency', pharmacy_health: 'services', museum: 'culture',
@@ -57,7 +58,7 @@ export async function audit(db, { log = console.log } = {}) {
   const menuText = new Map(); for (const x of db.prepare("select place_id, group_concat(value, ' | ') v from extracted where kind = 'menu_item' group by place_id").all()) menuText.set(x.place_id, x.v);
 
   // Re-runnable: this audit owns these rows.
-  db.exec("delete from offerings where source in ('google_category','google_about','website_text','overture','osm','menu_ocr','pdf_text')");
+  db.exec("delete from offerings where source in ('google_category','google_about','website_text','overture','osm','menu_ocr','pdf_text','website_event')");
   // A photo reused by 3+ places (chain template, stock) says nothing about any one of them.
   db.exec(`delete from offerings where source = 'image_clip' and json_extract(evidence, '$.image') in
     (select url from images where sha1 in (select sha1 from images where sha1 is not null and status = 'downloaded' group by sha1 having count(distinct place_id) >= 3))`);
@@ -120,6 +121,14 @@ export async function audit(db, { log = console.log } = {}) {
       if (o) for (const f of offeringsInText(String(o.category ?? '').replace(/_/g, ' '))) addOff(p.place_id, f.key, 'listed', 'overture', JSON.stringify({ category: o.category }), 0.55);
       if (s) { const tg = JSON.parse(s.tags ?? '{}'); const t = ['cuisine', 'leisure', 'sport', 'amenity', 'tourism', 'shop'].map((k) => tg[k] ? `${k} ${tg[k]}` : '').join(' ').replace(/[_;]/g, ' ');
         for (const f of offeringsInText(t)) addOff(p.place_id, f.key, 'listed', 'osm', JSON.stringify({ tags: t.slice(0, 120) }), 0.6); }
+      if (txt && ['culture', 'entertainment', 'nightlife', 'events', 'stay', 'outdoor', 'food', 'sport_wellness', 'shopping'].includes(kind)) {
+        for (const ev of eventsIn(txt.split(/\n+/).map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean))) {
+          C.eventsSeen = (C.eventsSeen ?? 0) + 1;
+          if (!ev.upcoming) { C.eventsPast = (C.eventsPast ?? 0) + 1; continue; }
+          insOff.run(p.place_id, 'event', `event:${ev.date}:${fold(ev.title).replace(/[^a-z0-9]+/g, '-').slice(0, 40)}`, ev.title, 'advertised', 'website_event', JSON.stringify({ date: ev.date, context: ev.context }), 0.6);
+          C.eventsUpcoming = (C.eventsUpcoming ?? 0) + 1;
+        }
+      }
       const mt = menuText.get(p.place_id); if (mt) for (const f of offeringsInText(mt)) if (f.type === 'food') addOff(p.place_id, f.key, 'stated', 'menu_ocr', JSON.stringify({ items: mt.slice(0, 160) }), 0.7);
       placeInfo.set(p.place_id, { type, kind, status, conflicts, notes, evidence });
     }

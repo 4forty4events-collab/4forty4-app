@@ -10,6 +10,8 @@ import { allowed } from './enrich.mjs';
 import { factsFrom } from './extract.mjs';
 import { ocrBatch } from './vision.mjs';
 import { memoryGate, stats as memStats } from './resources.mjs';
+import { groupOf } from './categories.mjs';
+const RELEVANT = new Set(['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping']);
 
 const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
 const MAX = 15_000_000;
@@ -19,7 +21,9 @@ export async function documents(db, { limit = 200, stopFile = null, log = consol
   // Seed from enrichment's pdf links (homepages read earlier) as well as the visual crawl.
   const seed = db.prepare("insert or ignore into documents(place_id, url, status) values (?,?,'found')");
   tx(db, () => { for (const e of db.prepare("select place_id, pdf_links from enrichment where status = 'ok' and pdf_links != '[]'").all()) for (const u of JSON.parse(e.pdf_links)) seed.run(e.place_id, u); });
-  const rows = db.prepare("select id, place_id, url from documents where status = 'found' order by id limit ?").all(limit);
+  // Only places Purday cares about (banks' privacy policies and tender notices are not destinations).
+  const rows = db.prepare("select d.id, d.place_id, d.url, p.category from documents d join places p using(place_id) where d.status = 'found' order by d.id").all()
+    .filter((r) => RELEVANT.has(groupOf(r.category))).slice(0, limit);
   log(`docs: ${rows.length} PDFs to read`);
   const up = db.prepare("update documents set status = ?, kind = ?, file = ?, pages = ?, text = ?, ocr = ?, fetched_at = datetime('now'), error = ? where id = ?");
   const insX = db.prepare('insert or ignore into extracted(place_id, source_kind, source_ref, kind, value, price_value, currency, context, confidence) values (?,?,?,?,?,?,?,?,?)');
@@ -38,8 +42,9 @@ export async function documents(db, { limit = 200, stopFile = null, log = consol
       if (buf.length > MAX || buf.subarray(0, 4).toString() !== '%PDF') { up.run('not_pdf', null, null, null, null, 0, res.headers.get('content-type'), r.id); stats.failed++; continue; }
       const sha = crypto.createHash('sha1').update(buf).digest('hex'); const file = path.join(dir, `${sha}.pdf`);
       if (!fs.existsSync(file)) fs.writeFileSync(file, buf);
-      const out = spawnSync('python', ['-I', PY, file, pngDir, '20'], { encoding: 'utf8', windowsHide: true, timeout: 180000 });
-      const j = JSON.parse(out.stdout || '{}');
+      const out = spawnSync('python', [PY, file, pngDir, '20'], { encoding: 'utf8', windowsHide: true, timeout: 180000, cwd: path.dirname(PY) });
+      if (!out.stdout) throw new Error(`pdftext failed: ${(out.stderr || out.error?.message || 'no output').slice(0, 160)}`);
+      const j = JSON.parse(out.stdout);
       if (j.error) throw new Error(j.error);
       let text = (j.text ?? []).join('\n'); let ocrPages = 0;
       if (j.scanned?.length) {
@@ -51,7 +56,10 @@ export async function documents(db, { limit = 200, stopFile = null, log = consol
       const lines = text.split(/\n+/).map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean);
       const { facts, freshness, latestYear, menuish, tripish } = factsFrom(lines);
       const menuItems = facts.filter((f) => f.kind === 'menu_item').length; const packages = facts.filter((f) => f.kind === 'package').length;
-      const kind = packages >= 1 || (tripish && facts.some((f) => f.kind === 'destination')) ? 'brochure' : menuItems >= 3 || menuish ? 'menu' : 'document';
+      const legal = /cgu|cgv|conditions|politique|privacy|confidentialit|r[eè]glement|contrat|mentions|statuts|rapport|appel|instruction|guide|proc[ée]dure|formulaire|cahier/i.test(decodeURIComponent(r.url)) || /conditions g[ée]n[ée]rales|politique de confidentialit|article \d+/i.test(text.slice(0, 3000));
+      const priced = facts.filter((f) => ['price', 'menu_item', 'package'].includes(f.kind)).length;
+      const kind = legal ? 'legal_admin' : packages >= 2 || (tripish && facts.filter((f) => f.kind === 'destination').length >= 2 && priced >= 2) ? 'brochure' : menuItems >= 5 && menuish ? 'menu' : priced >= 5 ? 'price_list' : 'document';
+      if (kind === 'legal_admin') facts.length = 0;
       if (kind === 'menu') stats.menus++; if (kind === 'brochure') stats.brochures++;
       tx(db, () => {
         up.run('read', kind, path.relative(DATA, file), j.pages ?? null, text.slice(0, 20000), ocrPages, null, r.id);

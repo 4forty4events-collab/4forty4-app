@@ -59,3 +59,26 @@ export function factsFrom(rows, { year = new Date().getFullYear() } = {}) {
   const seen = new Set();
   return { facts: facts.filter((f) => { const k = `${f.kind}|${f.value}`; if (seen.has(k)) return false; seen.add(k); return true; }), freshness, latestYear: latest, menuish, tripish };
 }
+
+// Dated events on a venue's own pages: a line naming an event with a full date (day, month, year).
+// Upcoming only if the date is today or later; past events are reported, never offered.
+const MONTHS = { janvier: 1, fevrier: 2, février: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, août: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12, décembre: 12,
+  january: 1, february: 2, march: 3, april: 4, may: 5, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12 };
+const EVENT = /\b(concert|festival|spectacle|soir[ée]e|exposition|expo\b|gala|projection|tournoi|salon\b|foire|f[êe]te|show|conf[ée]rence|vernissage|atelier|workshop|match|r[ée]veillon|nouvel an)\b/i;
+export function parseDate(t) {
+  let m = t.match(/\b(\d{1,2})(?:er)?\s+(janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre|january|february|march|april|may|june|july|august|september|october|november|december)\s+(20[2-3]\d)\b/i);
+  if (m) return new Date(Date.UTC(+m[3], (MONTHS[m[2].toLowerCase()] ?? MONTHS[m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')]) - 1, +m[1]));
+  m = t.match(/\b(\d{1,2})[/.-](\d{1,2})[/.-](20[2-3]\d)\b/);
+  if (m && +m[2] >= 1 && +m[2] <= 12) return new Date(Date.UTC(+m[3], +m[2] - 1, +m[1]));
+  return null;
+}
+export function eventsIn(lines, today = new Date()) {
+  const out = []; const t0 = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  lines.forEach((l, i) => {
+    if (!EVENT.test(l)) return;
+    const ctx = [lines[i - 1] ?? '', l, lines[i + 1] ?? ''].join(' · ');
+    const d = parseDate(l) ?? parseDate(ctx); if (!d || isNaN(d)) return;
+    out.push({ title: l.slice(0, 140), date: d.toISOString().slice(0, 10), upcoming: d.getTime() >= t0, context: ctx.slice(0, 300) });
+  });
+  return out;
+}

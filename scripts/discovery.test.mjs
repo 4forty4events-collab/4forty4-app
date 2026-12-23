@@ -5,7 +5,7 @@ import { splitCircle, metres, inGeometry, hexCircles } from '../tools/discovery/
 import { validateCoords, matchOne, verdictOf, GeoIndex, communeFromAddress } from '../tools/discovery/lib/quality.mjs';
 import { parsePage, offersFrom } from '../tools/discovery/lib/enrich.mjs';
 import { groupOf } from '../tools/discovery/lib/categories.mjs';
-import { moneyIn, rowsFromOcr, factsFrom } from '../tools/discovery/lib/extract.mjs';
+import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate } from '../tools/discovery/lib/extract.mjs';
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
 import { pixelKind, finalKind, STOCK } from '../tools/discovery/lib/vision.mjs';
@@ -97,4 +97,7 @@ ok('dark real photo with some flat areas is a photo', pixelKind({ flat: 0.225, c
 ok('text-heavy graphic with a package is a poster', finalKind('graphic', 200, [{ kind: 'package' }]) === 'poster');
 ok('stock agencies are recognised', STOCK.test('https://x/GettyImages-483097950.jpg') && !STOCK.test('https://hotel.dz/piscine.jpg'));
 
+const today = new Date(Date.UTC(2026, 11, 23));
+ok('French dates parse', parseDate('Concert le 31 décembre 2026')?.toISOString().slice(0, 10) === '2026-12-31' && parseDate('Soirée 05/01/2027')?.toISOString().slice(0, 10) === '2027-01-05');
+ok('upcoming events kept, past events flagged', (() => { const e = eventsIn(['Réveillon du nouvel an 31 décembre 2026', 'Exposition 12 mars 2025', 'Menu du jour'], today); return e.length === 2 && e[0].upcoming && !e[1].upcoming; })());
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);
