@@ -34,7 +34,16 @@ node run.mjs audit                       # verification, proposals, offerings; a
 node run.mjs packages                    # agency_packages: deduplicated travel packages with price basis
 node run.mjs dataset                     # data/exports/<tier>.jsonl + all_places.csv + summary.json
 node run.mjs readiness                   # data/reports/readiness-<date>.md
+node run.mjs publish [--apply]           # PRODUCTION: insert publication-ready venues (approval needed)
 ```
+
+`publish` writes SQL batches to data/import/<batch>/ and, with `--apply`, runs them through
+`npx supabase db query --linked`. It is resumable (outcomes in log.jsonl; logged places are not
+resent) and safe to rerun: one venue per google_place_id, never an update or delete, skips an
+existing venue within 80 m with a similar name, categories through the database's
+resolve_category(), agencies not published as venues. Each venue gets venue_attributions rows
+(source, record id, licence per field). First batch 2026-12-23: 1,662 inserted, 6 skipped as
+near duplicates, 0 failed; existing 1,374 venues unchanged (fingerprint checked before and after).
 
 ## How discovery works
 

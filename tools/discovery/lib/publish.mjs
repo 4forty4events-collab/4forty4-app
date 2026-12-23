@@ -158,7 +158,7 @@ export function publish(db, { apply = false, batchSize = 200, log = console.log,
     const part = todo.slice(i, i + batchSize); const f = path.join(dir, `part-${String(i / batchSize + 1).padStart(3, '0')}.sql`);
     fs.writeFileSync(f, batchSql(part, batchId));
     if (!apply) continue;
-    const outTxt = execFileSync(process.platform === 'win32' ? 'npx.cmd' : 'npx', ['supabase', 'db', 'query', '--linked', '-o', 'json', '-f', f], { cwd: root, encoding: 'utf8', maxBuffer: 64 << 20, shell: process.platform === 'win32' });
+    const outTxt = execFileSync(process.platform === 'win32' ? 'npx.cmd' : 'npx', ['supabase', 'db', 'query', '--linked', '-o', 'json', '-f', path.relative(root, f).split(path.sep).join('/')], { cwd: root, encoding: 'utf8', maxBuffer: 64 << 20, shell: process.platform === 'win32' });
     const parsed = parseCliJson(outTxt);
     const rows = Array.isArray(parsed) ? parsed : parsed.rows ?? [];
     if (rows.length !== part.length) throw new Error(`${path.basename(f)}: expected ${part.length} outcome rows, got ${rows.length}; stopping (rerun resumes from the log)`);
