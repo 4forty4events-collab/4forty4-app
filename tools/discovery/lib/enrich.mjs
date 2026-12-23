@@ -47,7 +47,7 @@ export async function allowed(url) {
 export const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
 export const textOf = (html) => decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<br\s*\/?>|<\/(p|div|li|h\d|tr|td|section|article)>/gi, '\n').replace(/<[^>]+>/g, ' ')).replace(/[ \t ]+/g, ' ').replace(/\n\s*/g, '\n');
 
-export const PRICE = /(\d{1,3}(?:[ .  ]\d{3})+|\d{4,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|€|EUR|euros?)\b/gi;
+export const PRICE = /(\d{1,3}(?:[ .  ]\d{3})+|\d{4,7})(?:[.,]\d{1,2})?\s*(DA|DZD|dinars?|د\.?ج|دج|دينار|€|EUR|euros?)(?![A-Za-z\u0600-\u06FF])/gi;
 export const PRICE_BEFORE = /(DA|DZD|€)\s*(\d{1,3}(?:[ . ]\d{3})+|\d{4,7})/gi;
 export const DESTINATIONS = ['Omra', 'Umrah', 'Hajj', 'Istanbul', 'Turquie', 'Antalya', 'Bodrum', 'Cappadoce', 'Tunisie', 'Hammamet', 'Sousse', 'Djerba', 'Tabarka', 'Monastir', 'Mahdia', 'Nabeul',
   'Dubaï', 'Dubai', 'Abu Dhabi', 'Émirats', 'Qatar', 'Doha', 'Malaisie', 'Kuala Lumpur', 'Langkawi', 'Thaïlande', 'Phuket', 'Bangkok', 'Bali', 'Indonésie', 'Maldives', 'Zanzibar',
@@ -144,7 +144,8 @@ export async function enrich(db, { limit = 200, agencies = false, overture = fal
   const insE = db.prepare(`insert into enrichment(place_id, url, kind, status, http_status, fetched_at, title, description, emails, phones, socials, menu_links, pdf_links, price_mentions, og_image, jsonld, pages, error)
     values (?,?,?,?,?,datetime('now'),?,?,?,?,?,?,?,?,?,?,?,?) on conflict(place_id, url) do update set status = excluded.status, http_status = excluded.http_status, fetched_at = excluded.fetched_at,
     title = excluded.title, description = excluded.description, emails = excluded.emails, phones = excluded.phones, socials = excluded.socials, menu_links = excluded.menu_links,
-    pdf_links = excluded.pdf_links, price_mentions = excluded.price_mentions, og_image = excluded.og_image, jsonld = excluded.jsonld, pages = excluded.pages, error = excluded.error`);
+    pdf_links = excluded.pdf_links, price_mentions = excluded.price_mentions, og_image = excluded.og_image, jsonld = excluded.jsonld, pages = excluded.pages, error = excluded.error,
+    attempts = case when enrichment.status != 'ok' then coalesce(enrichment.attempts, 1) + 1 else enrichment.attempts end`); // counted when actually fetched again
   const insO = db.prepare('insert or ignore into agency_offers(place_id, url, title, destination, price_text, price_value, currency, dates_text, snippet, kind, retrieved_at) values (?,?,?,?,?,?,?,?,?,?,datetime(\'now\'))');
   const insS = db.prepare(`insert into sources(place_id, source, source_ref, retrieved_at, rights, confidence, fields) values (?,?,?,datetime('now'),?,?,?)
     on conflict(place_id, source, source_ref) do update set retrieved_at = excluded.retrieved_at, fields = excluded.fields`);
@@ -226,8 +227,6 @@ export async function retryFailures(db, { parallel = 2, stopFile = null, log = c
     where coalesce(e.attempts, 1) < 3 and (e.status = 'error' and (e.error like '%TIMEOUT%' or e.error like '%ECONNRESET%' or e.error like '%EAI_AGAIN%' or e.error like '%aborted%' or e.error like '%SOCKET%' or e.error = 'fetch failed')
       or e.status = 'http_error' and (e.http_status is null or e.http_status in (408, 425, 429) or e.http_status >= 500))`).all();
   log(`retry: ${rows.length} recoverable failures`);
-  const bump = db.prepare('update enrichment set attempts = coalesce(attempts, 1) + 1 where place_id = ? and url = ?');
-  for (const r of rows) bump.run(r.place_id, r.website);
   const st = await enrich(db, { rows, limit: rows.length, parallel, stopFile, timeoutMs: 30000, log });
   return { retried: rows.length, ...st };
 }

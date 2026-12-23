@@ -101,6 +101,7 @@ const today = new Date(Date.UTC(2026, 11, 23));
 ok('French dates parse', parseDate('Concert le 31 décembre 2026')?.toISOString().slice(0, 10) === '2026-12-31' && parseDate('Soirée 05/01/2027')?.toISOString().slice(0, 10) === '2027-01-05');
 ok('upcoming events kept, past events flagged', (() => { const e = eventsIn(['Réveillon du nouvel an 31 décembre 2026', 'Exposition 12 mars 2025', 'Menu du jour'], today); return e.length === 2 && e[0].upcoming && !e[1].upcoming; })());
 // Arabic text and image evidence (hand-checked sample, 2026-12-23)
+ok('website prices in Arabic dinars', offersFrom(parsePage('<h3>عمرة رمضان 2026</h3><p>رحلة 15 ليلة 285000 دج</p>', 'https://a.dz/'), 'https://a.dz/')[0]?.price_value === 285000);
 ok('prices in Arabic dinars are read', moneyIn('بيتزا مارغريتا 800 دج')[0]?.value === 800 && moneyIn('1500 DAB').length === 0);
 const arRows = mergeArabic([{ text: 'بيتزا مار غريتا 8٥٥ دج', x: 870, y: 100, h: 35 }, { text: 'عمرة رمضان بسعردج', x: 870, y: 250, h: 35 }, { text: 'EL-DJAZAiR', x: 600, y: 400, h: 30 }],
   [{ text: 'e 800 EDE JU I', x: 559, y: 102, h: 33 }, { text: '285000', x: 362, y: 252, h: 29 }]);

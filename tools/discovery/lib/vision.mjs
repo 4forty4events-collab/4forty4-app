@@ -235,8 +235,14 @@ export async function catalogueCovers(db, { log = console.log } = {}) {
   const rows = db.prepare("select venue_id, name, category, cover_url from catalog where cover_url is not null and cover_url != ''").all();
   log(`covers: ${rows.length} catalogue covers`);
   const dir = path.join(DATA, 'images', 'covers'); fs.mkdirSync(dir, { recursive: true });
-  const s = loadSharp(); const out = []; const stats = { covers: rows.length, analysed: 0, failed: 0, byKind: {} };
+  const s = loadSharp(); const out = []; const stats = { covers: rows.length, analysed: 0, reused: 0, failed: 0, byKind: {} };
+  // Checkpoint: covers classified by an earlier (possibly interrupted) run are reused, not redone.
+  const saved = path.join(DATA, 'reports', 'catalogue-covers.json');
+  const prior = new Map(); try { for (const c of JSON.parse(fs.readFileSync(saved, 'utf8'))) if (!c.error && c.kind) prior.set(c.venue_id, c); } catch { /* first run */ }
+  const save = () => fs.writeFileSync(saved, JSON.stringify(out, null, 1));
   for (const v of rows) {
+    const p = prior.get(v.venue_id);
+    if (p && p.cover_url === v.cover_url) { out.push(p); stats.reused++; stats.byKind[p.kind] = (stats.byKind[p.kind] ?? 0) + 1; continue; }
     await memoryGate(log, 'covers ');
     const file = path.join(dir, `${v.venue_id}.jpg`);
     try {
@@ -248,9 +254,9 @@ export async function catalogueCovers(db, { log = console.log } = {}) {
       const c = await classifyImage(file);
       out.push({ ...v, ...c, stock: STOCK.test(v.cover_url) }); stats.analysed++; stats.byKind[c.kind] = (stats.byKind[c.kind] ?? 0) + 1;
     } catch (e) { stats.failed++; out.push({ ...v, error: e.message }); }
-    if (stats.analysed % 100 === 0) log(`covers: ${stats.analysed}/${rows.length}`);
+    if ((stats.analysed + stats.failed) % 100 === 0) { save(); log(`covers: ${stats.analysed + stats.failed + stats.reused}/${rows.length}, ${freeMb()} MB free`); }
   }
-  fs.writeFileSync(path.join(DATA, 'reports', 'catalogue-covers.json'), JSON.stringify(out, null, 1));
+  save();
   log(`covers: ${JSON.stringify(stats)}`);
   return stats;
 }
