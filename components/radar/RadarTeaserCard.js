@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { RadarPulse } from './RadarPulse';
+import { RadarMark } from './RadarMark';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 
@@ -16,7 +16,7 @@ export function RadarTeaserCard({ onPress, style }) {
       style={({ pressed }) => [styles.card, pressed && styles.pressed, style]}
     >
       <View style={styles.row}>
-        <RadarPulse size={56} color={colors.mark} />
+        <RadarMark size={36} color={colors.mark} />
 
         <View style={styles.body}>
           <AppText variant="title" color={colors.onPhoto}>{tr('ui.radarTitle')}</AppText>

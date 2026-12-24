@@ -69,12 +69,12 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
         <Circle cx={12} cy={12} r={8.5} {...S} />
         <Path d="M15.6 8.4 L13.2 13.2 L8.4 15.6 L10.8 10.8 Z" {...S} fill={F} />
       </G>);
-    case 'radar': // Radar: two rings and a sweep, centred on a square
+    case 'radar': // Radar: the two-ring scope, a sweep and a centre dot
       return svg(<G>
-        <Path d="M12 3.5 A8.5 8.5 0 1 0 20.5 12" {...R} />
-        <Path d="M12 7.5 A4.5 4.5 0 1 0 16.5 12" {...R} />
-        <Line x1={12} y1={12} x2={18.4} y2={5.6} {...S} />
-        <Rect x={11} y={11} width={2} height={2} fill={color} />
+        <Circle cx={12} cy={12} r={8.5} {...S} />
+        <Circle cx={12} cy={12} r={4.4} {...S} />
+        <Line x1={12} y1={12} x2={18} y2={6} {...S} />
+        <Circle cx={12} cy={12} r={1.3} fill={color} stroke="none" />
       </G>);
     case 'globe':
       return svg(<G>

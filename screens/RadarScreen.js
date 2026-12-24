@@ -7,7 +7,10 @@ import { Icon } from '../components/ui/Icon';
 import { RadarScope } from '../components/radar/RadarScope';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
-import { useRadarScan, MARKET_CENTRES } from '../lib/radar/useRadarScan';
+import { useRadarScan, useRadarFollow, MARKET_CENTRES } from '../lib/radar/useRadarScan';
+import { useIsFocused } from '@react-navigation/native';
+import { useSaveToggle, saveKey } from '../lib/useSaveToggle';
+import { SaveMark } from '../components/ui/SaveMark';
 import { useRadarAlertsSetting } from '../lib/radar/useRadarAlerts';
 import { RADIUS_OPTIONS, laneResults, categoriesIn, ageParts } from '../lib/radar/radarModel';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -41,7 +44,14 @@ export default function RadarScreen({ navigation }) {
   const [radiusM, setRadiusM] = useState(1000);
   const [category, setCategory] = useState('all');
   const [selectedKey, setSelectedKey] = useState(null);
-  const { origin, locationState, catalog, osm, results, scan } = useRadarScan();
+  const { origin, locationState, catalog, osm, results: allResults, scan, follow, setFollowState, followMoves, startWatch, stopWatch, lastFix } = useRadarScan();
+  const focused = useIsFocused();
+  const following = useRadarFollow({ follow, active: focused, radiusM, startWatch, stopWatch, lastFix });
+  const { savedMap, toggle: toggleSave } = useSaveToggle();
+  // Dismissed this visit: hidden from the list and the scope until "Show hidden".
+  const [hidden, setHidden] = useState(() => new Set());
+  const results = useMemo(() => allResults.filter((r) => !hidden.has(r.key)), [allResults, hidden]);
+  const dismiss = (r) => { setHidden((h) => new Set(h).add(r.key)); if (selectedKey === r.key) setSelectedKey(null); };
 
   // The button is busy only for the fast part (location + Purday listings); the slower
   // OpenStreetMap top-up shows in the scope sweep and the source line instead.
@@ -209,6 +219,11 @@ export default function RadarScreen({ navigation }) {
 
   const sources = (
     <View style={styles.sources}>
+      {hidden.size ? (
+        <Pressable onPress={() => setHidden(new Set())} accessibilityRole="button" style={styles.ghostBtn}>
+          <AppText variant="label" color={colors.accent2}>{t('radar.showHidden', { n: hidden.size })}</AppText>
+        </Pressable>
+      ) : null}
       {catalogLine ? <AppText variant="caption" color={catalog.status === 'error' ? colors.danger : colors.textLo}>{catalogLine}</AppText> : null}
       {osmLine ? <AppText variant="caption" color={osm.status === 'unavailable' ? colors.danger : colors.textLo}>{osmLine}</AppText> : null}
       {osm.items.length || osm.status === 'live' || osm.status === 'cached' ? (
@@ -216,6 +231,24 @@ export default function RadarScreen({ navigation }) {
           <AppText variant="caption" color={colors.textMute}>{t('radar.osmCredit')}</AppText>
         </Pressable>
       ) : null}
+    </View>
+  );
+
+  const followCard = (
+    <View style={styles.alerts}>
+      <View style={{ flex: 1, gap: 2 }}>
+        <AppText variant="bodySemi">{t('radar.followTitle')}</AppText>
+        <AppText variant="meta" color={colors.textLo}>
+          {follow ? (following ? t('radar.followOn', { d: formatDistance(Math.max(150, radiusM * 0.25)) }) : t('radar.followPaused')) : t('radar.followOff')}
+        </AppText>
+        {follow && followMoves > 1 ? <AppText variant="caption" color={colors.textMute}>{t('radar.followMoves', { n: followMoves - 1 })}</AppText> : null}
+      </View>
+      <Switch
+        value={follow}
+        onValueChange={(on) => setFollowState(on)}
+        accessibilityLabel={t('radar.followTitle')}
+        trackColor={{ true: colors.accent, false: colors.line }}
+      />
     </View>
   );
 
@@ -244,11 +277,11 @@ export default function RadarScreen({ navigation }) {
     const status = L(r.timing) ?? L(r.open) ?? null;
     const statusColor = r.timing?.live || r.open?.open ? colors.success : r.open && r.open.known && !r.open.open ? colors.textMute : colors.textLo;
     return (
+      <View key={r.key} style={[styles.resultWrap, twoCol && styles.resultHalf, r.key === selectedKey && styles.resultOn]}>
       <Pressable
-        key={r.key}
         onPress={() => open(r)}
         onHoverIn={() => setSelectedKey(r.key)}
-        style={({ pressed, hovered }) => [styles.result, twoCol && styles.resultHalf, (pressed || hovered || r.key === selectedKey) && styles.resultOn]}
+        style={({ pressed, hovered }) => [styles.result, (pressed || hovered) && styles.resultOn]}
         accessibilityRole="button"
         accessibilityLabel={`${r.name}. ${meta}. ${status ?? ''}`}
       >
@@ -265,8 +298,17 @@ export default function RadarScreen({ navigation }) {
             {r.recentPosts ? ` · ${r.recentPosts === 1 ? t('radar.moments1') : t('radar.momentsN', { n: r.recentPosts })}` : ''}
           </AppText>
         </View>
-        {r.origin === 'osm' ? <Icon name="directions" size={16} color={colors.textMute} /> : <AppText variant="bodySemi" color={colors.textMute}>›</AppText>}
+        {r.origin === 'osm' ? <Icon name="directions" size={16} color={colors.textMute} /> : null}
       </Pressable>
+        {r.origin === 'catalog' ? (
+          <Pressable onPress={() => toggleSave({ kind: r.kind === 'event' ? 'event' : 'venue', id: r.id, title: r.name }, !savedMap[saveKey({ kind: r.kind, id: r.id })])} hitSlop={8} style={styles.rowAction} accessibilityRole="button" aria-pressed={!!savedMap[saveKey({ kind: r.kind, id: r.id })]} accessibilityLabel={`${savedMap[saveKey({ kind: r.kind, id: r.id })] ? t('ui.saved') : t('ui.save')}: ${r.name}`}>
+            <SaveMark saved={!!savedMap[saveKey({ kind: r.kind, id: r.id })]} size={18} offColor={colors.textLo} />
+          </Pressable>
+        ) : null}
+        <Pressable onPress={() => dismiss(r)} hitSlop={8} style={styles.rowAction} accessibilityRole="button" accessibilityLabel={t('radar.hideA11y', { name: r.name })}>
+          <AppText variant="bodySemi" color={colors.textMute}>×</AppText>
+        </Pressable>
+      </View>
     );
   };
 
@@ -341,6 +383,7 @@ export default function RadarScreen({ navigation }) {
             {locationNotice}
             {scopeBlock}
             {controls}
+            {followCard}
             {alertsCard}
           </ScrollView>
           <ScrollView style={{ flex: 1 }} contentContainerStyle={{ padding: space.base, paddingBottom: space.huge }}>
@@ -351,6 +394,7 @@ export default function RadarScreen({ navigation }) {
         <ScrollView contentContainerStyle={{ padding: space.base, gap: space.lg, paddingBottom: space.huge }}>
           {locationNotice}
           {controls}
+          {followCard}
           {scopeBlock}
           {list}
           {alertsCard}
@@ -379,10 +423,12 @@ const styles = StyleSheet.create({
   ghostBtn: { minHeight: 36, justifyContent: 'center' },
   alerts: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   laneTitle: { marginBottom: 2 },
-  result: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, paddingHorizontal: space.sm, borderRadius: radius.md, minHeight: 56 },
+  resultWrap: { flexDirection: 'row', alignItems: 'center', borderRadius: radius.md },
+  result: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, paddingHorizontal: space.sm, borderRadius: radius.md, minHeight: 56 },
   resultOn: { backgroundColor: colors.bgElevated },
   resultHalf: { width: '49.5%' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
   dot: { width: 10, height: 10, borderRadius: 1 },
+  rowAction: { minWidth: 36, minHeight: 36, alignItems: 'center', justifyContent: 'center' },
   selected: { padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated, gap: 2 },
 });

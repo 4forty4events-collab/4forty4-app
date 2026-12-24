@@ -107,6 +107,13 @@ t('age labels', () => {
   assert.equal(R.ageLabel(null, NOW), null);
 });
 
+// Follow mode: rescan on meaningful movement only.
+t('follow: first fix always scans', () => assert.equal(R.followShouldRescan({ last: null, pos: { lat: 36.75, lng: 3.05 }, radiusM: 1000, lastAt: 0, now: 1 }), true));
+t('follow: 60 m of GPS drift does not rescan', () => assert.equal(R.followShouldRescan({ last: { lat: 36.75, lng: 3.05 }, pos: { lat: 36.7505, lng: 3.0503 }, radiusM: 1000, lastAt: 0, now: 60000 }), false));
+t('follow: a quarter of the radius rescans (300 m at 1 km)', () => assert.equal(R.followShouldRescan({ last: { lat: 36.75, lng: 3.05 }, pos: { lat: 36.7528, lng: 3.05 }, radiusM: 1000, lastAt: 0, now: 60000 }), true));
+t('follow: small move after 5 minutes rescans', () => assert.equal(R.followShouldRescan({ last: { lat: 36.75, lng: 3.05 }, pos: { lat: 36.7506, lng: 3.05 }, radiusM: 1000, lastAt: 0, now: 6 * 60000 }), true));
+t('follow: standing still never rescans', () => assert.equal(R.followShouldRescan({ last: { lat: 36.75, lng: 3.05 }, pos: { lat: 36.75, lng: 3.05 }, radiusM: 1000, lastAt: 0, now: 60 * 60000 }), false));
+
 for (const [s, n, m] of results) console.log(`  ${s}  ${n}${m ? `  — ${m}` : ''}`);
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
