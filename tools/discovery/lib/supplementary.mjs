@@ -78,7 +78,11 @@ const OSM_FILTER = (b) => `
   nwr["name"]["amenity"~"^(restaurant|cafe|fast_food|ice_cream|bar|pub|nightclub|cinema|theatre|arts_centre|marketplace|place_of_worship|library|bus_station|ferry_terminal)$"](${b});
   nwr["name"]["tourism"](${b}); nwr["name"]["leisure"~"^(park|garden|beach_resort|marina|sports_centre|water_park|stadium|nature_reserve|amusement_arcade|escape_game|bowling_alley|fitness_centre)$"](${b});
   nwr["name"]["historic"](${b}); nwr["name"]["shop"~"^(mall|department_store|supermarket|gift|books|craft|bakery|pastry)$"](${b}); nwr["name"]["natural"="beach"](${b});
-  nwr["name"]["office"="travel_agent"](${b}); nwr["name"]["shop"="travel_agency"](${b});`;
+  nwr["name"]["office"="travel_agent"](${b}); nwr["name"]["shop"="travel_agency"](${b});
+  nwr["name"]["amenity"~"^(hookah_lounge|community_centre|planetarium|music_venue|food_court|events_venue|studio|internet_cafe)$"](${b});
+  nwr["name"]["leisure"~"^(swimming_pool|playground|horse_riding|dance|miniature_golf|ice_rink|pitch|track|sports_hall|golf_course|hackerspace|picnic_site)$"](${b});
+  nwr["name"]["shop"~"^(confectionery|chocolate|coffee|tea|ice_cream|art|antiques|music|deli|seafood|frame|photo)$"](${b});
+  nwr["name"]["club"](${b}); nwr["name"]["sport"](${b}); nwr["name"]["craft"](${b});`;
 
 export async function osm(db, regionId = 'algiers', log = console.log) {
   const geom = region(db, regionId); const b = bboxOf(geom);
@@ -107,7 +111,7 @@ export async function osm(db, regionId = 'algiers', log = console.log) {
       const la = el.lat ?? el.center?.lat; const ln = el.lon ?? el.center?.lon; if (la == null) continue;
       const tg = el.tags ?? {};
       all.set(`${el.type}/${el.id}`, { ref: `${el.type}/${el.id}`, name: tg.name, names: { fr: tg['name:fr'], ar: tg['name:ar'], en: tg['name:en'] }, lat: la, lng: ln, tags: tg,
-        category: tg.tourism ?? tg.amenity ?? tg.leisure ?? tg.historic ?? tg.shop ?? tg.natural ?? tg.office, phoneKeys: [tg.phone, tg['contact:phone']].map(phoneKey).filter(Boolean) });
+        category: tg.tourism ?? tg.amenity ?? tg.leisure ?? tg.historic ?? tg.shop ?? tg.natural ?? tg.office ?? (tg.club ? `club_${tg.club}` : null) ?? (tg.sport ? `sport_${tg.sport}` : null) ?? (tg.craft ? `craft_${tg.craft}` : null), phoneKeys: [tg.phone, tg['contact:phone']].map(phoneKey).filter(Boolean) });
     }
     log(`osm: tile ${k + 1}/${tiles.length}: ${body.elements?.length ?? 0} elements`);
   }

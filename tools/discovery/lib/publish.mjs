@@ -209,8 +209,8 @@ export function buildGoogleCandidates(db, { log = console.log } = {}) {
 }
 
 // Website-confirmed tier (lib/website-tier.mjs writes the file; this only reads it).
-export function websiteCandidates(db, { log = console.log } = {}) {
-  let rows = []; try { rows = fs.readFileSync(path.join(DATA, 'exports', 'website_confirmed.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)); } catch { /* none yet */ }
+export function websiteCandidates(db, { log = console.log, file = 'website_confirmed.jsonl' } = {}) {
+  let rows = []; try { rows = fs.readFileSync(path.join(DATA, 'exports', file), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)); } catch { /* none yet */ }
   const seen = new Set(); const out = [];
   for (const r of rows) { if (seen.has(r.gid)) continue; seen.add(r.gid); out.push(r.agency ? { ...r, force_category: 'tourism', description: agencyDescription(db, r.gid) } : r); }
   const st = { candidates: out.length, byCategory: {} }; for (const c of out) st.byCategory[c.raw_category] = (st.byCategory[c.raw_category] ?? 0) + 1;
@@ -219,7 +219,7 @@ export function websiteCandidates(db, { log = console.log } = {}) {
 }
 
 export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
   const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');

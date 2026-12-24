@@ -106,3 +106,41 @@ export async function imageGaps(db, { log = console.log, limit = 100000, minutes
   log(`images: ${JSON.stringify({ ...st, candidateVenues: s.venues, files: s.files, licensed: s.licensed, photoVenues: s.photo_venues })}`);
   return { ...st, ...s };
 }
+
+// Commons full-text search by name (files without coordinates are invisible to geosearch). A file is
+// a candidate when its title names the venue (own words) and carries an Algiers marker or the
+// commune; licence and size come from the imageinfo step of imageGaps (rows with width null).
+export async function commonsSearch(db, { log = console.log, minutes = 1e6, categories = ['culture', 'outdoor', 'hotel', 'sports', 'entertainment', 'shopping', 'nightlife', 'wellness', 'restaurant', 'cafe'] } = {}) {
+  const until = Date.now() + minutes * 60e3;
+  setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
+  db.exec("create table if not exists commons_search_checked (venue_id text primary key, at text default (datetime('now')), hits integer)");
+  const venues = db.prepare(`select venue_id, name, category, address from catalog where has_cover = 0 and category in (${categories.map(() => '?').join(',')})
+    and venue_id not in (select venue_id from commons_search_checked) order by case category when 'culture' then 0 when 'outdoor' then 1 when 'hotel' then 2 when 'sports' then 3 else 4 end`).all(...categories);
+  const ins = db.prepare(`insert or ignore into image_candidates(venue_id, source, url, page_url, title, match, confidence, status) values (?,?,?,?,?,?,?,'found')`);
+  const done = db.prepare('insert or replace into commons_search_checked(venue_id, hits) values (?,?)');
+  const MARK = /\b(alger|algiers|algeri[ae]|algerie|argel|algier)\b|الجزائر/i;
+  const st = { venues: venues.length, queried: 0, candidates: 0 };
+  for (const v of venues) {
+    if (Date.now() > until) { log('commons-search: time limit, resumes next run'); break; }
+    const own = [...distinct(v.name)];
+    if (!own.length) { done.run(v.venue_id, -1); continue; }
+    const j = await api(`https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=20&format=json&srsearch=${encodeURIComponent(`${own.join(' ')} Alger`)}`);
+    if (!j) continue;
+    st.queried++;
+    const commune = stripDiacritics(String(v.address ?? '')).toLowerCase();
+    let n = 0;
+    for (const s of j.query?.search ?? []) {
+      const title = s.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, '').replace(/[_-]+/g, ' ');
+      const t = stripDiacritics(title).toLowerCase();
+      const words = new Set([...tokens(title)]);
+      const hits = own.filter((w) => words.has(w)).length;
+      if (hits < Math.min(2, own.length)) continue;
+      if (!MARK.test(t) && !(commune && t.includes(commune))) continue;
+      n += ins.run(v.venue_id, 'commons-search', s.title, `https://commons.wikimedia.org/wiki/${encodeURIComponent(s.title.replace(/ /g, '_'))}`, title, `file title names the venue (${hits}/${own.length}) and Algiers`, 0.7).changes;
+    }
+    done.run(v.venue_id, n); st.candidates += n;
+    await sleep(300);
+  }
+  log(`commons-search: ${JSON.stringify(st)}`);
+  return st;
+}
