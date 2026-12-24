@@ -81,4 +81,4 @@ for (const sc of scenarios) {
     sample: [...counts.keys()].slice(0, 4).map((id) => L.find((x) => x.id === id).title) });
 }
 console.log(JSON.stringify(report, null, 1));
-fs.writeFileSync(path.join('docs', 'architect-eval-2026-12-25.json'), JSON.stringify({ at: new Date().toISOString(), venues: L.length, rounds: ROUNDS, report }, null, 1));
+fs.mkdirSync(path.join('tools', 'discovery', 'data', 'eval'), { recursive: true }); fs.writeFileSync(path.join('tools', 'discovery', 'data', 'eval', `architect-eval-${new Date().toISOString().slice(0, 10)}.json`), JSON.stringify({ at: new Date().toISOString(), venues: L.length, rounds: ROUNDS, report }, null, 1));
