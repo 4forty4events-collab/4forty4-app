@@ -330,6 +330,7 @@ const handlers = {
   dataset: () => recorded(async () => (await import('./lib/dataset.mjs')).buildDataset(db, { log })),
   readiness: () => recorded(async () => (await import('./lib/dataset.mjs')).readinessReport(db, { log })),
   publish: () => recorded(async () => (await import('./lib/publish.mjs')).publish(db, { apply: !!opt('apply', false), tier: String(opt('tier', 'open')), log })),
+  'open-pair': async () => (await import('./lib/open-pair.mjs')).openPair(db, { log }),
   'commons-search': async () => (await import('./lib/images.mjs')).commonsSearch(db, { log, minutes: Number(opt('minutes', 1e6)) }),
   openverse: async () => (await import('./lib/openverse.mjs')).openverse(db, { log, minutes: Number(opt('minutes', 1e6)) }),
   'tenant-tier': async () => (await import('./lib/tenant-tier.mjs')).tenantTier(db, { log, minutes: Number(opt('minutes', 1e6)) }),

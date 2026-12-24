@@ -219,7 +219,7 @@ export function websiteCandidates(db, { log = console.log, file = 'website_confi
 }
 
 export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : tier === 'openpair' ? websiteCandidates(db, { log, file: 'open_pair.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
   const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');
