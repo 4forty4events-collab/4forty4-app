@@ -30,10 +30,12 @@ export function nameInText(venueName, text) {
   const d = [...distinct(venueName)];
   if (!d.length) return false;
   const hit = d.filter((w) => t.has(w)).length;
-  return hit >= Math.min(2, d.length) || nameSimilarity(venueName, text ?? '') >= 0.85;
+  // the similarity fallback only when the text names something beyond a commune or a trade word
+  return hit >= Math.min(2, d.length) || (distinct(text ?? '').size > 0 && nameSimilarity(venueName, text ?? '') >= 0.85);
 }
 
-export async function imageGaps(db, { log = console.log, limit = 100000 } = {}) {
+export async function imageGaps(db, { log = console.log, limit = 100000, minutes = 1e6 } = {}) {
+  const until = Date.now() + minutes * 60e3;
   setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
   db.exec(`create table if not exists image_gaps (venue_id text primary key, name text, category text, lat real, lng real,
       google_photo integer, own_site_photos integer, commons_checked_at text, status text, note text);
@@ -49,7 +51,8 @@ export async function imageGaps(db, { log = console.log, limit = 100000 } = {}) 
 
   // Wikidata: every item with an image and coordinates within 30 km of Algiers centre (one query).
   const sparql = `SELECT ?item ?itemLabel ?arLabel ?img ?coord WHERE { SERVICE wikibase:around { ?item wdt:P625 ?coord. bd:serviceParam wikibase:center "Point(3.0588 36.7538)"^^geo:wktLiteral. bd:serviceParam wikibase:radius "30". } ?item wdt:P18 ?img. OPTIONAL { ?item rdfs:label ?arLabel FILTER(lang(?arLabel) = "ar") } SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". } }`;
-  const wd = await api(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(sparql)}`);
+  const wdDone = db.prepare("select count(*) n from image_candidates where source = 'wikidata'").get().n > 0 && db.prepare('select count(*) n from image_gaps where commons_checked_at is not null').get().n > 0;
+  const wd = wdDone ? null : await api(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(sparql)}`);
   const items = (wd?.results?.bindings ?? []).map((b) => { const m = b.coord.value.match(/Point\(([-\d.]+) ([-\d.]+)\)/); return { qid: b.item.value.split('/').pop(), label: b.itemLabel?.value, ar: b.arLabel?.value, file: decodeURIComponent(b.img.value.split('Special:FilePath/').pop()), lat: +m[2], lng: +m[1] }; });
   log(`images: ${venues.length} venues without a cover; ${items.length} Wikidata items with an image near Algiers`);
   const st = { venues: venues.length, wikidataMatches: 0, commonsQueried: 0, commonsMatches: 0 };
@@ -66,18 +69,23 @@ export async function imageGaps(db, { log = console.log, limit = 100000 } = {}) 
   const done = db.prepare('update image_gaps set commons_checked_at = datetime(\'now\') where venue_id = ?');
   const todo = db.prepare('select venue_id from image_gaps where commons_checked_at is null').all().map((r) => r.venue_id);
   const byId = new Map(venues.map((v) => [v.venue_id, v]));
-  for (const id of todo) {
-    const v = byId.get(id); if (!v) continue;
+  const one = async (id) => {
+    const v = byId.get(id); if (!v) { done.run(id); return; }
     const R = OPEN.has(v.category) ? 600 : 250;
     const j = await api(`https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gscoord=${v.lat}|${v.lng}&gsradius=${R}&gslimit=50&format=json`);
+    if (!j) return; // not marked: retried next run
     st.commonsQueried++;
     for (const g of j?.query?.geosearch ?? []) {
       const title = g.title.replace(/^File:/, '').replace(/\.[a-z]+$/i, '').replace(/[_-]+/g, ' ');
       if (nameInText(v.name, title)) { insCand.run(v.venue_id, 'commons', g.title, `https://commons.wikimedia.org/wiki/${encodeURIComponent(g.title)}`, title, Math.round(g.dist), `file title names the venue, ${Math.round(g.dist)} m`, 0.75); st.commonsMatches++; }
     }
     done.run(id);
-    if (st.commonsQueried % 200 === 0) log(`images: commons ${st.commonsQueried}/${todo.length}, matches ${st.commonsMatches}`);
-    await sleep(1000);
+  };
+  for (let i = 0; i < todo.length; i += 1) {
+    if (Date.now() > until) { log('images: time limit, commons search resumes next run'); break; }
+    await one(todo[i]);
+    if (i % 100 === 0) log(`images: commons ${i}/${todo.length}, matches ${st.commonsMatches}`);
+    await sleep(300);
   }
   // Licence, author and size for every candidate (50 titles a request).
   const cands = db.prepare("select distinct url from image_candidates where width is null").all().map((r) => r.url);
@@ -95,6 +103,6 @@ export async function imageGaps(db, { log = console.log, limit = 100000 } = {}) 
     await sleep(1000);
   }
   const s = db.prepare(`select count(distinct venue_id) venues, count(*) files, sum(licence is not null) licensed, count(distinct case when kind = 'photo' and width >= 800 then venue_id end) photo_venues from image_candidates`).get();
-  log(`images: ${JSON.stringify({ ...st, ...s })}`);
+  log(`images: ${JSON.stringify({ ...st, candidateVenues: s.venues, files: s.files, licensed: s.licensed, photoVenues: s.photo_venues })}`);
   return { ...st, ...s };
 }

@@ -52,7 +52,9 @@ export function isDestination(kind, type, name) {
 // burger bar in Zeralda share "Zeralda", not a name.
 const TRADE = new Set(['commercial', 'centre', 'center', 'kebab', 'pizza', 'burger', 'food', 'fast', 'cafe', 'coffee', 'restaurant', 'bookstore', 'librairie', 'travel', 'voyage', 'voyages', 'tours', 'agence', 'agency', 'hotel', 'residence', 'salle', 'club', 'fitness', 'gym', 'stade', 'stadium', 'marche', 'market', 'dz', 'alger', 'algiers', 'algerie', 'algeria', 'sarl', 'eurl', 'o', 'el', 'al', 'de', 'la', 'le', 'les', 'and', 'the',
   'kiosque', 'snack', 'magasin', 'boutique', 'store', 'shop', 'patisserie', 'boulangerie', 'viennoiseries', 'viennoiserie', 'gateaux', 'chicken', 'tacos', 'sandwich', 'glaces', 'creperie', 'salon', 'the', 'cite', 'tour', 'tourism', 'tourisme', 'travels', 'events', 'event', 'evenements', 'services', 'service', 'new', 'grill', 'lounge', 'chez', 'maison', 'dar', 'place', 'plaza',
-  'شواي', 'مطعم', 'مقهى', 'كافيه', 'حلويات', 'بيتزا', 'وكالة', 'فندق', 'قاعة', 'سياحة', 'للسياحة', 'الأسفار', 'الاسفار', 'والأسفار', 'والاسفار', 'أسفار', 'اسفار', 'محل', 'مخبزة', 'دار']);
+  'شواي', 'مطعم', 'مقهى', 'كافيه', 'حلويات', 'بيتزا', 'وكالة', 'فندق', 'قاعة', 'سياحة', 'للسياحة', 'الأسفار', 'الاسفار', 'والأسفار', 'والاسفار', 'أسفار', 'اسفار', 'محل', 'مخبزة', 'دار',
+  'tennis', 'football', 'foot', 'academy', 'academie', 'ecole', 'jardin', 'garden', 'parc', 'park', 'piscine', 'pool', 'sport', 'sports', 'sportif', 'padel', 'spa', 'hammam', 'plage', 'beach', 'jeux', 'games', 'kids',
+  'مسبح', 'الفندق', 'حديقة', 'مملكة', 'الأطفال', 'الاطفال', 'شاي', 'الشاي', 'ملعب', 'نادي', 'مكتبة', 'حي', 'ساحة', 'جنينة', 'العاب', 'ألعاب', 'عائلية']);
 let PLACE_WORDS = null;
 export function setPlaceWords(words) { PLACE_WORDS = new Set(words); }
 export const distinct = (x) => new Set([...tokens(x)].filter((t) => t.length >= 3 && !TRADE.has(t) && !PLACE_WORDS?.has(t)));
@@ -71,8 +73,9 @@ export function namesAgree(a, b) {
 
 // Is the open-data record the same kind of place? (a café must not borrow a mosque's position)
 export function kindsAgree(kind, openCategory, openName) {
+  if (kind === 'nightlife' && /beauty|hair|nail|barber/.test(openCategory ?? '')) return false;
   if (kind === 'food' && /public_plaza|square|park\b|landmark|beauty|hair|nail|barber/.test(openCategory ?? '')) return false;
-  if (/party_and_event|wedding|education|school|advertising|marketing|b2b|office|bus_station|train_station|internet_cafe|auto_|automotive|car_|grocery|supermarket|convenience|pharmacy|bank|real_estate|insurance|construction|government|hospital|clinic|dentist|dental|surgery|medical|health|doctor|clothing|furniture|electronics|hardware|mobile_phone|fashion|shoe|jewelry|cosmetic|beauty_supply|historic_site/.test(openCategory ?? '') && !(kind === 'agency' && /travel|tour/.test(openCategory ?? ''))) return false;
+  if (/party_and_event|printing|wedding|education|school|advertising|marketing|b2b|office|bus_station|train_station|internet_cafe|auto_|automotive|car_|grocery|supermarket|convenience|pharmacy|bank|real_estate|insurance|construction|government|hospital|clinic|dentist|dental|surgery|medical|health|doctor|clothing|furniture|electronics|hardware|mobile_phone|fashion|shoe|jewelry|cosmetic|beauty_supply|historic_site/.test(openCategory ?? '') && !(kind === 'agency' && /travel|tour/.test(openCategory ?? ''))) return false;
   if (!kind) return true;
   if (kind === 'food' && /warehouse|office|supermarket|grocery|convenience|department_store|clothing|electronics|hardware|furniture|auto|_store\b/.test(openCategory ?? '') && !/coffee|ice_cream|bakery|pastry|candy|chocolate|dessert|food_stand/.test(openCategory ?? '')) return false;
   const k = [typeFromCategory(openCategory ?? '')?.kind, typeFromName(openName ?? '')?.kind].filter(Boolean);

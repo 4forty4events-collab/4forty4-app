@@ -47,6 +47,7 @@ const j = (s, d = null) => { try { return s == null ? d : JSON.parse(s); } catch
 const SOCIAL = /facebook\.com|instagram\.com|tiktok\.com|twitter\.com|x\.com\/|linktr\.ee|wa\.me|whatsapp/i;
 
 export function buildCandidates(db, { log = console.log, agencies = false } = {}) {
+  setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
   const ready = fs.readFileSync(path.join(DATA, 'exports', 'publication_ready.jsonl'), 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l));
   const link = (src) => new Map(db.prepare(`select l.place_id, l.ref from links l where l.source = ?`).all(src).map((r) => [r.place_id, r.ref]));
   const ovtRef = link('overture'), osmRef = link('osm');
@@ -65,6 +66,7 @@ export function buildCandidates(db, { log = console.log, agencies = false } = {}
     const ref = src === 'overture' ? ovtRef.get(r.place_id) : osmRef.get(r.place_id);
     const o = src === 'overture' ? ovt.get(ref) : osm.get(ref);
     if (!o || o.lat == null) continue;
+    if (!distinct(o.name).size) { st.genericOpenName = (st.genericOpenName ?? 0) + 1; continue; } // 'tennis', 'Stade de football': not identifiable
     if (seen.has(`${src}:${ref}`)) { st.sameOpenRecord++; continue; } // two Google listings, one real place
     seen.add(`${src}:${ref}`);
     const e = enr.get(r.place_id);
@@ -206,8 +208,18 @@ export function buildGoogleCandidates(db, { log = console.log } = {}) {
   return { candidates: kept, stats: st };
 }
 
+// Website-confirmed tier (lib/website-tier.mjs writes the file; this only reads it).
+export function websiteCandidates(db, { log = console.log } = {}) {
+  let rows = []; try { rows = fs.readFileSync(path.join(DATA, 'exports', 'website_confirmed.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)); } catch { /* none yet */ }
+  const seen = new Set(); const out = [];
+  for (const r of rows) { if (seen.has(r.gid)) continue; seen.add(r.gid); out.push(r.agency ? { ...r, force_category: 'tourism', description: agencyDescription(db, r.gid) } : r); }
+  const st = { candidates: out.length, byCategory: {} }; for (const c of out) st.byCategory[c.raw_category] = (st.byCategory[c.raw_category] ?? 0) + 1;
+  log(`publish (website tier): ${JSON.stringify(st)}`);
+  return { candidates: out, stats: st };
+}
+
 export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
   const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');
