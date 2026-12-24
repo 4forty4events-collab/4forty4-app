@@ -137,3 +137,23 @@ republished without the owner's permission. Only Commons/Wikidata files whose li
 | OpenStreetMap (Overpass) | 3,311 named places in Algiers; public servers are often overloaded, tiles are cached and retried |
 | Arabic OCR 2x upscale (2026-12-23, 25 images) | mean confidence 0.901 -> 0.908, +3 lines, -25 characters: not adopted |
 | Photo vs graphic (2026-12-23) | 16 of 27 catalogue covers called graphics were black-and-white, hazy or night photographs; rule now uses flat area plus palette concentration |
+
+## Instagram image intelligence (any region)
+
+`ig-sites` (catalogue venues' own homepages) → `ig-discover` → `ig-media` → `ig-report`.
+
+- Accounts come only from places that publish them: the business's own website (enrichment and
+  `ig-sites`), OpenStreetMap `contact:instagram`, Overture socials, the catalogue's contact field,
+  and Google listings (a lead, never proof). Classes: `official_unverified` (own site links it and
+  the handle carries the name), `likely_official`, `unconfirmed`, `chain_account`, `unrelated`.
+  The platform's blue tick is never claimed: it can only be read through the API.
+- No scraping. Media is read only through Meta's Instagram Graph API Business Discovery endpoint,
+  which needs `IG_GRAPH_TOKEN` and `IG_BUSINESS_USER_ID` (an Instagram professional account linked
+  to a Meta app with `instagram_basic` / `instagram_manage_insights` or the business-discovery
+  permission). Without them `ig-media` fetches nothing and says so.
+- Stages stay separate in `ig_media`: discovered → evaluated → rights_cleared → approved →
+  published. `publishable()` requires an approved image, identity ≥ 0.65 and `ig_permissions`
+  = `granted`; the suitability score (visual, category rubric, identity, resolution, recency)
+  only ranks. `scripts/image_review.py` measures images and builds contact sheets for a person.
+- `ig-report` writes `data/review/instagram-queue.html` and `instagram-permission-requests.csv`
+  (FR/EN drafts for venues without a cover; never sent by the tool).

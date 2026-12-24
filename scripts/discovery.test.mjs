@@ -15,6 +15,8 @@ import { latestDate } from '../tools/discovery/lib/extract.mjs';
 import { catalogueCategory, batchSql, parseCliJson, agencyDescription } from '../tools/discovery/lib/publish.mjs';
 import { nameInText, FREE, NO_CREDIT } from '../tools/discovery/lib/images.mjs';
 import { SWEEP_TERMS, TENANT_TERMS } from '../tools/discovery/lib/sweep.mjs';
+import { handleOf, handleAgreement, classify, suitability, publishable, categoryFit } from '../tools/discovery/lib/instagram.mjs';
+import { ownWords, namedOnSite } from '../tools/discovery/lib/tenant-tier.mjs';
 import { DatabaseSync } from 'node:sqlite';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
@@ -157,4 +159,14 @@ setPlaceWords(['kouba', 'hydra']);
 ok('a Commons file must name the venue: distinctive words, not trade or commune words', nameInText('Café Zephyr Hydra', 'Zephyr cafe terrace 2019') && !nameInText('Café Zephyr Hydra', 'Hydra street view cafe') && !nameInText('Restaurant', 'Restaurant at night'));
 ok('licences: CC0/PD need no credit, CC BY/BY-SA need credit, all-rights-reserved is not free', NO_CREDIT.test('CC0') && FREE.test('CC BY-SA 4.0') && !NO_CREDIT.test('CC BY-SA 4.0') && !FREE.test('All rights reserved'));
 ok('sweep terms cover activities, hidden gems, food, stays, nightlife and tours in French and Arabic', (() => { const g = new Map(SWEEP_TERMS.map(([k, , t]) => [k, t])); return ['sweep:activity', 'sweep:hidden', 'sweep:food', 'sweep:stay', 'sweep:night', 'sweep:tours'].every((k) => g.get(k)?.length) && [...g.values()].flat().some((t) => /[؀-ۿ]/.test(t)) && new Set([...g.values()].flat()).size === [...g.values()].flat().length && TENANT_TERMS.includes('lounge'); })());
+// Instagram intelligence (invented names)
+ok('instagram handles: profile URLs and @names parse; posts, reels and the bare domain do not', handleOf('https://www.instagram.com/cafe_zephyr.dz/') === 'cafe_zephyr.dz' && handleOf('@Zephyr_Hydra') === 'zephyr_hydra' && handleOf('https://instagram.com/p/AbC123/') === null && handleOf('https://www.instagram.com/reel/x') === null && handleOf('https://instagram.com/') === null);
+ok('a handle carries the venue name when a distinctive word runs inside it', handleAgreement('zephyrlounge_dz', 'Café Zephyr Hydra').score === 1 && handleAgreement('bestfood_alger', 'Café Zephyr Hydra').score === 0);
+ok('own-website link + name in handle = official (never platform-verified); site link alone stays unconfirmed', classify([{ source: 'own_website' }], { score: 1 }, 1).status === 'official_unverified' && classify([{ source: 'own_website' }], { score: 0 }, 1).status === 'unconfirmed');
+ok('a Google listing alone never makes an account official', classify([{ source: 'google_listing' }], { score: 1 }, 1).status === 'unconfirmed');
+ok('one handle on many places: chain (name agrees) or unrelated (designer, directory)', classify([{ source: 'own_website' }], { score: 1 }, 6).status === 'chain_account' && classify([{ source: 'own_website' }], { score: 0 }, 6).status === 'unrelated');
+ok('rights are a gate, not a score: a perfect photo without permission is not publishable', suitability({ visual: 100, fit: 1, identity: 1, width: 2000, height: 2000, takenAt: new Date().toISOString() }) >= 90 && !publishable({ stage: 'approved', identity_conf: 0.9 }, { status: 'not_requested' }) && publishable({ stage: 'approved', identity_conf: 0.9 }, { status: 'granted' }) && !publishable({ stage: 'evaluated', identity_conf: 0.9 }, { status: 'granted' }));
+ok('category rubric: a promo flyer ranks below a dish photo for a restaurant', categoryFit('restaurant', 'Notre nouveau plat signature en terrasse') > categoryFit('restaurant', 'PROMO -30% livraison gratuite'));
+// tenants named on the parent's own site
+ok('tenant confirmation uses the tenant\'s own words, not the parent\'s', JSON.stringify(ownWords('Zephyr Lounge Hotel Orion', 'Hotel Orion')) === JSON.stringify(['zephyr']) && namedOnSite('Zephyr Lounge Hotel Orion', 'Hotel Orion', new Set(['zephyr', 'lounge'])) && !namedOnSite('Hotel Orion Restaurant', 'Hotel Orion', new Set(['orion'])));
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);
