@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -43,7 +43,8 @@ function StopRow({ index, item, currency, onPress }) {
 }
 
 // The composed outing — sequenced real stops, budget total, reshuffle / save / share.
-// Owns the composition so Reshuffle just recomposes (the meal draw varies each run).
+// Reshuffle remembers every place shown in this session and asks for different ones; when a
+// kind of place has run out, the screen says so rather than passing repeats off as new.
 export default function OutingResultScreen({ route, navigation }) {
   const spec = route.params?.spec;
   const { session } = useSession();
@@ -55,11 +56,13 @@ export default function OutingResultScreen({ route, navigation }) {
   const [error, setError] = useState(null);
   const [saving, setSaving] = useState(false);
 
+  const seen = useRef(new Set());
   const compose = useCallback(async () => {
     setLoading(true);
     setError(null);
     try {
-      const r = await composeOuting(spec, normalizeVenue, normalizeEvent);
+      const r = await composeOuting({ ...spec, exclude: seen.current }, normalizeVenue, normalizeEvent);
+      r.picked.forEach((p) => seen.current.add(`${p.kind}-${p.id}`));
       setResult(r);
     } catch (e) {
       setError(e?.message ?? t('arch.buildErr'));
@@ -143,6 +146,9 @@ export default function OutingResultScreen({ route, navigation }) {
               <AppText variant="meta" color={colors.textLo}>
                 {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
               </AppText>
+              {result.recycled > 0 ? (
+                <AppText variant="meta" color={colors.textLo}>{t('arch.recycled', { n: result.candidateCount })}</AppText>
+              ) : null}
             </View>
 
             {picks.map((item, i) => (

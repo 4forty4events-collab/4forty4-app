@@ -97,14 +97,14 @@ const REMOVE = /\b(remove|delete|get rid of|take out|scrap|ditch|drop)\b/i;
 // Vibe -> extra search terms (bias the relevance scan) + tags (overlap filter) +
 // categories (force-inject: pull whole categories even when venues are untagged).
 const VIBES: { re: RegExp; terms: string; tags: string[]; cats: string[] }[] = [
-  { re: /\b(intense|thrill|adventure|adrenaline|extreme|wild|hardcore|action|boys|epic)\b/i, terms: "adventure thrill adrenaline karting paintball climbing outdoor sport activity", tags: ["adventure", "thrill", "intense", "sport", "outdoor", "activity", "escape-room"], cats: ["entertainment", "tourism", "sport", "activity", "amusement"] },
-  { re: /\b(chill|relax|calm|cozy|easy|laid ?back)\b/i, terms: "cafe lounge spa park garden relaxed", tags: ["chill", "relax", "cafe"], cats: ["cafe", "park", "spa"] },
-  { re: /\b(romantic|date|couple|anniversary)\b/i, terms: "rooftop fine dining sunset intimate", tags: ["romantic", "rooftop"], cats: ["restaurant", "rooftop"] },
-  { re: /\b(culture|cultural|historic|history|museum|art|heritage)\b/i, terms: "museum gallery landmark heritage cultural", tags: ["culture", "historic", "landmark"], cats: ["culture", "landmark", "museum", "tourism"] },
-  { re: /\b(night|nightlife|party|club|bar|drinks)\b/i, terms: "bar club lounge nightlife live music", tags: ["nightlife", "bar"], cats: ["bar", "club", "lounge"] },
+  { re: /\b(intense|thrill|adventure|adrenaline|extreme|wild|hardcore|action|boys|epic)\b/i, terms: "adventure thrill adrenaline karting paintball climbing outdoor sport activity", tags: ["adventure", "thrill", "intense", "sport", "outdoor", "activity", "escape-room"], cats: ["entertainment", "tourism", "sports", "outdoor"] },
+  { re: /\b(chill|relax|calm|cozy|easy|laid ?back)\b/i, terms: "cafe lounge spa park garden relaxed", tags: ["chill", "relax", "cafe"], cats: ["cafe", "wellness", "outdoor"] },
+  { re: /\b(romantic|date|couple|anniversary)\b/i, terms: "rooftop fine dining sunset intimate", tags: ["romantic", "rooftop"], cats: ["restaurant", "cafe"] },
+  { re: /\b(culture|cultural|historic|history|museum|art|heritage)\b/i, terms: "museum gallery landmark heritage cultural", tags: ["culture", "historic", "landmark"], cats: ["culture", "tourism"] },
+  { re: /\b(night|nightlife|party|club|bar|drinks)\b/i, terms: "bar club lounge nightlife live music", tags: ["nightlife", "bar"], cats: ["nightlife", "entertainment"] },
   { re: /\b(food|foodie|eat|dinner|lunch|cuisine|restaurant)\b/i, terms: "restaurant authentic local cuisine grill", tags: ["food", "restaurant"], cats: ["restaurant", "cafe"] },
-  { re: /\b(family|kids|children)\b/i, terms: "park zoo amusement family activity", tags: ["family", "kids"], cats: ["entertainment", "tourism", "park", "amusement"] },
-  { re: /\b(activit|things? to do|something to do|games?|fun|do something)\b/i, terms: "activity entertainment attraction karting bowling paintball park adventure fun outdoor games", tags: ["activity", "entertainment", "fun", "outdoor", "adventure"], cats: ["entertainment", "outdoor", "park", "sports", "tourism"] },
+  { re: /\b(family|kids|children)\b/i, terms: "park zoo amusement family activity", tags: ["family", "kids"], cats: ["entertainment", "tourism", "outdoor"] },
+  { re: /\b(activit|things? to do|something to do|games?|fun|do something)\b/i, terms: "activity entertainment attraction karting bowling paintball park adventure fun outdoor games", tags: ["activity", "entertainment", "fun", "outdoor", "adventure"], cats: ["entertainment", "outdoor", "sports", "tourism"] },
 ];
 
 // The model NARRATES the provided selection. It never selects, invents, or rules on
@@ -177,7 +177,7 @@ function pickTemplate(text: string): Template {
     return { name: "romantic", gamingCap: 0, excludeGaming: true, social: false, slots: [
       { title: "Morning coffee", cats: ["cafe", "culture", "landmark"] },
       { title: "Lunch", cats: ["restaurant", "cafe"], anchor: true },
-      { title: "Culture", cats: ["culture", "landmark", "museum", "tourism"] },
+      { title: "Culture", cats: ["culture", "tourism"] },
       { title: "Scenic spot", cats: ["outdoor", "park", "tourism", "landmark"] },
       { title: "Dinner", cats: ["restaurant"], anchor: true, standout: true },
     ] };
@@ -622,8 +622,11 @@ Deno.serve(async (req) => {
     if (vibeCats.size) {
       const { data } = await admin.from("venues")
         .select("id, name, category, tags, description, rating, review_count").eq("market", market).eq("is_stub", false)
-        .in("category", Array.from(vibeCats)).order("review_count", { ascending: false, nullsFirst: false }).limit(12);
-      (data ?? []).forEach((v: any) => add("venue", v.id, v.name, v.category, v.tags, v.description, v.rating, v.review_count));
+        .in("category", Array.from(vibeCats)).order("review_count", { ascending: false, nullsFirst: false }).limit(90);
+      // A wider, sampled slice of the well-reviewed places (not always the same top 12), so
+      // repeated asks see different good places; the composer still weights by quality.
+      const sample = (data ?? []).map((v: any) => ({ v, k: Math.random() })).sort((a: any, b: any) => a.k - b.k).slice(0, 24).map((x: any) => x.v);
+      sample.forEach((v: any) => add("venue", v.id, v.name, v.category, v.tags, v.description, v.rating, v.review_count));
     }
 
     // A1) relevance scan (PostGIS + trigram) over venues + events

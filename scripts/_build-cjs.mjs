@@ -29,6 +29,7 @@ const FILES = [
   'lib/taste/taste.js',
   'lib/coordination/expenses.js',
   'lib/images/variants.js',
+  'lib/architect/select.js',
   'lib/images/derivativeIndex.js',
 ];
 for (const f of FILES) {
