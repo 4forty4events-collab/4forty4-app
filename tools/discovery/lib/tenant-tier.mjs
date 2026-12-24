@@ -10,7 +10,8 @@ import path from 'node:path';
 import { DATA } from './db.mjs';
 import { inGeometry } from './geo.mjs';
 import { tokens, stripDiacritics } from './normalize.mjs';
-import { distinct, setPlaceWords } from './dataset.mjs';
+import { distinct, setPlaceWords, namesAgree } from './dataset.mjs';
+import { GeoIndex } from './quality.mjs';
 import { catalogueCategory } from './publish.mjs';
 
 const UA = 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)';
@@ -48,6 +49,18 @@ export async function tenantTier(db, { log = console.log, minutes = 1e6 } = {}) 
       join places p on p.place_id = pp.place_id join verification v on v.subject = 'place:' || p.place_id
       where pp.complex_id = ? and pp.distance_m <= 80 and v.status not in ('in_catalogue', 'duplicate', 'outside_region')
         and v.purday_kind in ('food', 'nightlife', 'sport_wellness', 'entertainment', 'culture', 'stay')`);
+  // Parents not linked to open data: an OSM or Overture record of the same name within 100 m.
+  const osmIx = new GeoIndex(db.prepare('select osm_id id, name, lat, lng, retrieved_at from osm_places').all());
+  const ovtIx = new GeoIndex(db.prepare('select id, name, lat, lng, retrieved_at from overture_places').all());
+  const ppos = db.prepare('select lat, lng from places where place_id = ?');
+  const openNear = (c) => {
+    const p = ppos.get(c.place_id); if (!p) return null;
+    for (const [ix, src] of [[ovtIx, 'overture'], [osmIx, 'osm']]) {
+      const hit = ix.near(p, 100).find(([v]) => namesAgree(c.name, v.name) === true);
+      if (hit) return { src, s: `${hit[0].id}|${hit[0].lat}|${hit[0].lng}|${hit[0].retrieved_at ?? ''}` };
+    }
+    return null;
+  };
   const st = { complexes: 0, withSite: 0, sitesRead: 0, leads: 0, confirmed: 0 };
   for (const c of cx) {
     if (Date.now() > until) { log('tenant-tier: time limit, resumes next run'); break; }
@@ -55,7 +68,7 @@ export async function tenantTier(db, { log = console.log, minutes = 1e6 } = {}) 
     st.complexes++;
     const leads = leadsOf.all(c.id); const mark = (extra) => fs.appendFileSync(chkFile, JSON.stringify({ complex_id: c.id, name: c.name, leads: leads.length, ...extra }) + '\n');
     if (!leads.length) { mark({ why: 'no leads' }); continue; }
-    const pos = c.opos ? { src: 'overture', s: c.opos } : c.mpos ? { src: 'osm', s: c.mpos } : c.kpos ? { src: 'catalogue', s: c.kpos } : null;
+    const pos = c.opos ? { src: 'overture', s: c.opos } : c.mpos ? { src: 'osm', s: c.mpos } : c.kpos ? { src: 'catalogue', s: c.kpos } : openNear(c);
     if (!pos) { mark({ why: 'parent has no independent position' }); continue; }
     const sites = [...JSON.parse(c.ow || '[]'), c.website].filter((u) => u && !SOCIAL.test(u));
     if (!sites.length) { mark({ why: 'parent has no website' }); continue; }
@@ -66,6 +79,9 @@ export async function tenantTier(db, { log = console.log, minutes = 1e6 } = {}) 
     let text = textOf(home); st.sitesRead++;
     const links = [...new Set([...home.matchAll(/href="([^"#]+)"/gi)].map((m) => { try { return new URL(m[1], base).href; } catch { return null; } })
       .filter((u) => u && new URL(u).host === new URL(base).host && PAGE.test(u)))].slice(0, 8);
+    // the sitemap reaches dining, spa and shop pages the homepage does not link to
+    const sm = await get(new URL('/sitemap.xml', base).href);
+    if (sm) for (const m of sm.matchAll(/<loc>([^<]+)<\/loc>/gi)) { const u = m[1].trim(); if (links.length >= 16) break; if (PAGE.test(u) && !links.includes(u) && !/\.xml$/i.test(u)) { try { if (new URL(u).host === new URL(base).host) links.push(u); } catch { /* bad url */ } } }
     for (const u of links) { const h = await get(u); if (h) text += ' ' + textOf(h); await sleep(400); }
     const siteTokens = new Set([...tokens(text)]);
     const [ref, plat, plng, pat] = pos.s.split('|'); const lat = +plat, lng = +plng;

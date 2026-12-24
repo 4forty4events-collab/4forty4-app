@@ -102,23 +102,24 @@ export function buildCandidates(db, { log = console.log, agencies = false } = {}
 
 // One batch statement: inserts what is new, skips what exists, returns one row per candidate.
 export function batchSql(rows, batchId) {
-  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions)), q(r.force_category ?? null), q(r.description ?? null)].join(', ')})`).join(',\n');
-  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs, force_category, description) as (values
+  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions)), q(r.force_category ?? null), q(r.description ?? null), num(r.dup_radius ?? (String(r.gid).startsWith('parentsite:') ? 600 : 80))].join(', ')})`).join(',\n');
+  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs, force_category, description, dup_radius) as (values
 ${vals}
 ), r as (
   select c.*, coalesce(c.force_category, public.resolve_category(c.raw_category, c.name)) as category,
     exists (select 1 from public.venues e where e.google_place_id = c.gid) as id_exists,
     (select e.id from public.venues e
       where e.location is not null
-        and st_dwithin(e.location, st_setsrid(st_makepoint(c.lng, c.lat), 4326)::geography, 80)
-        and similarity(public.f_unaccent(lower(e.name)), public.f_unaccent(lower(c.name))) >= 0.45
+        and st_dwithin(e.location, st_setsrid(st_makepoint(c.lng, c.lat), 4326)::geography, c.dup_radius)
+        -- a tenant's " – <parent>" suffix is Purday's, not part of its name
+        and similarity(public.f_unaccent(lower(e.name)), public.f_unaccent(lower(regexp_replace(c.name, ' – [^–]+$', '')))) >= 0.45
       limit 1) as near_dup
   from c
 ), ins as (
   insert into public.venues (google_place_id, name, category, address, city, market, latitude, longitude,
     contact_phone, website, contact_instagram, google_maps_url, source, is_stub, needs_review, tags, description)
   select gid, name, category, address, 'Algiers', 'DZ', lat, lng, phone, website, instagram,
-    'https://www.google.com/maps/place/?q=place_id:' || gid, 'discovery', false, false, '{}', description
+    case when gid like 'osm:%' or gid like 'parentsite:%' then null else 'https://www.google.com/maps/place/?q=place_id:' || gid end, 'discovery', false, false, '{}', description
   from r where not id_exists and near_dup is null and category <> 'other'
   on conflict (google_place_id) do nothing
   returning id, google_place_id
@@ -219,7 +220,7 @@ export function websiteCandidates(db, { log = console.log, file = 'website_confi
 }
 
 export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : tier === 'openpair' ? websiteCandidates(db, { log, file: 'open_pair.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : tier === 'openpair' ? websiteCandidates(db, { log, file: 'open_pair.jsonl' }) : tier === 'directory' ? websiteCandidates(db, { log, file: 'parent_directory.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
   const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');
