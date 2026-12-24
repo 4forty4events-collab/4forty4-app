@@ -37,6 +37,7 @@ import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
+import { PhotoCredit } from '../components/listing/PhotoCredit';
 import { eventStatus } from '../lib/events/status';
 import { DateSlab } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
@@ -200,6 +201,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           whole={isEvent}
         />
       )}
+      {!isEvent && gallery.length > 0 ? <PhotoCredit venueId={item.id} /> : null}
 
       {/* Overlay sits inside the screen's top safe area (handled at root), so it
           renders below the status bar, not under it. */}

@@ -1,0 +1,23 @@
+// node scripts/web/verify-live.mjs [origin]: after a Pages deploy, check that the live site serves
+// this build's bundles as JavaScript. Why: _headers marks /_expo/static/* immutable for a year, and
+// Pages answers a missing or not-yet-propagated asset with index.html (200). If the purday.app zone
+// caches that HTML under a new bundle name, the site renders blank for everyone (2026-12-24). If this
+// fails, purge that file in the zone, or rebuild so the bundle name changes, and deploy again.
+import fs from 'node:fs';
+import path from 'node:path';
+const origin = process.argv[2] ?? 'https://purday.app';
+const get = async (u, o) => { for (let i = 0; ; i++) { try { return await fetch(u, { ...o, signal: AbortSignal.timeout(30000) }); } catch (e) { if (i >= 3) throw e; await new Promise((s) => setTimeout(s, 3000 * (i + 1))); } } };
+const dir = path.resolve('dist/_expo/static/js/web');
+const html = await (await get(`${origin}/`)).text();
+const wanted = new Set([...html.matchAll(/\/_expo\/static\/js\/web\/[^"']+\.js/g)].map((m) => m[0]));
+const local = fs.existsSync(dir) ? fs.readdirSync(dir).map((f) => `/_expo/static/js/web/${f}`) : [];
+const notThisBuild = [...wanted].filter((u) => local.length && !local.includes(u));
+let bad = 0;
+for (const u of new Set([...wanted, ...local])) {
+  const r = await get(origin + u, { method: 'HEAD' });
+  const t = r.headers.get('content-type') ?? '';
+  if (!r.ok || !/javascript/.test(t)) { bad++; console.log(`BAD ${u}: ${r.status} ${t} (cache ${r.headers.get('cf-cache-status')})`); }
+}
+if (notThisBuild.length) console.log(`note: ${origin} references ${notThisBuild.length} bundle(s) not in ./dist (another deploy is live?)`);
+console.log(`verify-live ${origin}: ${wanted.size} referenced, ${local.length} in dist, ${bad} bad`);
+process.exit(bad ? 1 : 0);
