@@ -14,7 +14,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync, spawnSync, spawn } from 'node:child_process';
 import { DATA } from './db.mjs';
-import { tokensOf, pricedItems, lineItems, validMenu, menuLinks } from './menus.mjs';
+import { tokensOf, pricedItems, lineItems, validMenu, menuLinks, jsonLdMenu } from './menus.mjs';
 import { codeFrom as restolinkCode, fetchMenu as restolinkMenu, itemsOf as restolinkItems } from './restolink.mjs';
 
 const UA = 'PurdayCatalogueBot/1.0 (venue enrichment; https://purday.app)';
@@ -144,8 +144,11 @@ export async function enrichVenue(db, v, { domainUse }) {
       if (prof.menu) {
         const tried = new Set();
         const consider = (p) => {
-          const items = validMenu(p.pdf ? lineItems(p.text) : pricedItems(tokensOf(p.html)));
-          if (items || !db.prepare("select 1 from menu_extractions where venue_id = ? and source_url = ? and items <> '[]'").get(v.id, p.url)) db.prepare('insert or replace into menu_extractions values (?, ?, ?, ?, ?)').run(v.id, p.url, p.pdf ? 'pdf_text' : 'rendered_page', JSON.stringify(items ?? []), now);
+          // a schema.org Menu the site publishes is the business's own structure: preferred over reading the text
+          const ld = p.html ? jsonLdMenu(p.html) : [];
+          const items = ld.length >= 5 ? ld : validMenu(p.pdf ? lineItems(p.text) : pricedItems(tokensOf(p.html)));
+          const method = ld.length >= 5 ? 'jsonld' : p.pdf ? 'pdf_text' : 'rendered_page';
+          if (items || !db.prepare("select 1 from menu_extractions where venue_id = ? and source_url = ? and items <> '[]'").get(v.id, p.url)) db.prepare('insert or replace into menu_extractions values (?, ?, ?, ?, ?)').run(v.id, p.url, method, JSON.stringify(items ?? []), now);
           if (items && (!menu || items.length > menu.length)) { menu = items; menuSrc = p.url; }
         };
         consider(home); tried.add(home.url);

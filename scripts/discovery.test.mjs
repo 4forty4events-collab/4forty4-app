@@ -8,7 +8,7 @@ import { groupOf } from '../tools/discovery/lib/categories.mjs';
 import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic, offerKind } from '../tools/discovery/lib/extract.mjs';
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
-import { priceOf, tokensOf, pricedItems, lineItems, validMenu, menuLinks } from '../tools/discovery/lib/menus.mjs';
+import { priceOf, tokensOf, pricedItems, lineItems, validMenu, menuLinks, jsonLdMenu } from '../tools/discovery/lib/menus.mjs';
 import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/lib/vision.mjs';
 import { destinationOf, priceBasis, salePrice } from '../tools/discovery/lib/packages.mjs';
 import { namesAgree, kindsAgree, isDestination, photoStatus, tierOf, setPlaceWords } from '../tools/discovery/lib/dataset.mjs';
@@ -190,4 +190,12 @@ ok('prices: DA, DZD and Arabic currency, thousands spaced', priceOf('1 200 DA') 
 ok('text menu lines: name .... price DA with sections', JSON.stringify(lineItems('PIZZAS\nMargherita ...... 800 DA\nZephyr 1 100 DA')) === JSON.stringify([{ section: 'PIZZAS', name: 'Margherita', price: 800 }, { section: 'PIZZAS', name: 'Zephyr', price: 1100 }]));
 ok('a page with two prices is not a menu', validMenu([{ name: 'Livraison', price: 200 }, { name: 'Zephyr', price: 900 }]) === null);
 ok('menu links: carte/menu/pdf, never social', JSON.stringify(menuLinks('<a href="/carte">Notre carte</a><a href="https://instagram.com/x">menu</a><a href="/f/menu.pdf">PDF</a>', 'https://zephyr.dz/')) === JSON.stringify(['https://zephyr.dz/carte', 'https://zephyr.dz/f/menu.pdf']));
+{
+  const ld = '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'Menu', hasMenuSection: [{ '@type': 'MenuSection', name: 'Bowls', hasMenuItem: [
+    { '@type': 'MenuItem', name: 'Zephyr bowl', offers: { '@type': 'Offer', price: '1200', priceCurrency: 'DZD' } },
+    { '@type': 'MenuItem', name: 'Gone bowl', offers: { '@type': 'Offer', price: '900', availability: 'https://schema.org/OutOfStock' } }] }] }) + '</script>';
+  const items = jsonLdMenu(ld);
+  ok('schema.org menu: section, name, price; out of stock skipped', items.length === 1 && items[0].section === 'Bowls' && items[0].name === 'Zephyr bowl' && items[0].price === 1200);
+  ok('schema.org menu: a page without one gives nothing', jsonLdMenu('<p>Zephyr 900 DA</p>').length === 0);
+}
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

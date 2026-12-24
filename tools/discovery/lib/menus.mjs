@@ -111,3 +111,27 @@ export function menuLinks(html, base) {
   }
   return [...out].slice(0, 8);
 }
+
+// A schema.org Menu a site publishes as JSON-LD (Menu > MenuSection > MenuItem, offers.price).
+// Items the site marks out of stock are left out. Returns [] when the page has none.
+export function jsonLdMenu(html) {
+  const items = [];
+  const walk = (node, section) => {
+    if (Array.isArray(node)) { node.forEach((n) => walk(n, section)); return; }
+    if (!node || typeof node !== 'object') return;
+    const type = [].concat(node['@type'] ?? []);
+    if (type.includes('MenuSection')) section = node.name ?? section;
+    if (type.includes('MenuItem')) {
+      const offer = [].concat(node.offers ?? [])[0] ?? {};
+      const price = Number(offer.price);
+      const out = /OutOfStock|Discontinued|SoldOut/i.test(String(offer.availability ?? ''));
+      if (node.name && !out) items.push({ section: section ?? null, name: String(node.name).trim(), ...(price > 0 ? { price } : {}), ...(node.description ? { description: String(node.description).trim().slice(0, 300) } : {}) });
+      return;
+    }
+    for (const k of ['hasMenu', 'hasMenuSection', 'hasMenuItem', '@graph']) if (node[k]) walk(node[k], section);
+  };
+  for (const m of String(html ?? '').matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try { walk(JSON.parse(m[1]), null); } catch { /* not JSON */ }
+  }
+  return items;
+}
