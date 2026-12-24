@@ -46,6 +46,17 @@ t('sources: external has only itself; empty has none', () => {
   assert.deepEqual(V.imageSources(T(400)), [T(400)]);
 });
 
+t('card fit: 360 px at 1x stays 400', () => assert.equal(V.imageVariant(R2 + P, 'card', { width: 360, dpr: 1 }), T(400)));
+t('card fit: 280 px at 2x -> 600', () => assert.equal(V.imageVariant(R2 + P, 'card', { width: 280, dpr: 2 }), T(600)));
+t('card fit: 358 px at 3x -> capped at 800', () => assert.equal(V.imageVariant(R2 + P, 'card', { width: 358, dpr: 3 }), T(800)));
+t('card fit: small thumb at 3x stays 400', () => assert.equal(V.imageVariant(R2 + P, 'card', { width: 72, dpr: 3 }), T(400)));
+t('fit never changes hero/full or external', () => {
+  assert.equal(V.imageVariant(R2 + P, 'hero', { width: 390, dpr: 3 }), T(800));
+  assert.equal(V.imageVariant(R2 + P, 'full', { width: 390, dpr: 3 }), T(1600));
+  assert.equal(V.imageVariant('https://example.com/a.jpg', 'card', { width: 390, dpr: 3 }), 'https://example.com/a.jpg');
+});
+t('sources with fit keep the r2.dev fallback', () => assert.deepEqual(V.imageSources(R2 + P, 'card', { width: 358, dpr: 3 }), [T(800), R2 + P]));
+
 for (const [s, n, m] of results) console.log(`  ${s}  ${n}${m ? `  — ${m}` : ''}`);
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
