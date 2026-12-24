@@ -168,7 +168,8 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   // the page (you can't reach the details/scroll). Cap the hero on web only —
   // native keeps the full, uncropped flyer at phone width.
   const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.52)) : isEvent ? (Platform.OS === 'web' ? Math.round(height * 0.7) : undefined) : Math.round(height * 0.42);
-  const gallery = item.imageUrls?.length ? item.imageUrls : (item.imageUrl ? [item.imageUrl] : []);
+  // The cover leads (it is the photo the cards show and the one its credit row describes); the rest follow, without repeating it.
+  const gallery = item.imageUrl ? [item.imageUrl, ...(item.imageUrls ?? []).filter((u) => u !== item.imageUrl)] : (item.imageUrls ?? []);
   const [ratio, setRatio] = React.useState(DEFAULT_RATIO);
   const [photoAt, setPhotoAt] = React.useState(0); // which gallery photo is on screen (its credit shows)
 
