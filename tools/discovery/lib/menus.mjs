@@ -105,9 +105,9 @@ export function menuLinks(html, base) {
   const out = new Set();
   for (const m of String(html ?? '').matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]{0,120}?)<\/a>/gi)) {
     const href = m[1], label = m[2].replace(/<[^>]+>/g, ' ');
-    if (/menu|carte|nos-plats|our-food|food|tarif|price|prix|commander|order|المنيو|قائمة|\.pdf(\?|$)/i.test(`${href} ${label}`) && !/facebook|instagram|tiktok|wa\.me|whatsapp|mailto:|tel:/i.test(href)) {
+    if (/menu|carte|nos-plats|our-food|food|tarif|price|prix|commander|order|restaurant|restauration|dining|gastronomi|buffet|bar|lounge|room-service|petit-d[eé]jeuner|breakfast|brunch|المنيو|قائمة|مطعم|\.pdf(\?|$)/i.test(`${href} ${label}`) && !/facebook|instagram|tiktok|wa\.me|whatsapp|mailto:|tel:/i.test(href)) {
       try { out.add(new URL(href, base).href.split('#')[0]); } catch { /* bad href */ }
     }
   }
-  return [...out].slice(0, 6);
+  return [...out].slice(0, 8);
 }

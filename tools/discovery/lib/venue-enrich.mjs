@@ -15,6 +15,7 @@ import crypto from 'node:crypto';
 import { execFileSync, spawnSync, spawn } from 'node:child_process';
 import { DATA } from './db.mjs';
 import { tokensOf, pricedItems, lineItems, validMenu, menuLinks } from './menus.mjs';
+import { codeFrom as restolinkCode, fetchMenu as restolinkMenu, itemsOf as restolinkItems } from './restolink.mjs';
 
 const UA = 'PurdayCatalogueBot/1.0 (venue enrichment; https://purday.app)';
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
@@ -25,7 +26,7 @@ export const PROFILES = {
   restaurant: { menu: true, photos: ['food', 'interior', 'exterior'] },
   cafe: { menu: true, photos: ['drinks', 'food', 'interior'] },
   nightlife: { menu: true, photos: ['interior', 'ambience'] },
-  hotel: { menu: false, photos: ['rooms', 'facilities', 'exterior'] },
+  hotel: { menu: true, photos: ['rooms', 'facilities', 'exterior'] }, // dining outlets: restaurant, buffet, bar, room service
   sports: { menu: false, photos: ['facility', 'activity'] },
   wellness: { menu: false, photos: ['facility', 'treatment rooms'] },
   entertainment: { menu: false, photos: ['activity', 'facility'] },
@@ -126,9 +127,17 @@ export async function enrichVenue(db, v, { domainUse }) {
   const sources = []; const gaps = [];
   const now = new Date().toISOString();
   let menu = null; let menuSrc = null; let imgs = [];
-  if (v.website) {
-    const home = await page(v.website);
-    if (!home) gaps.push('website did not answer');
+  // a menu platform the business uses (Restolink) is read from its structured menu, not the page
+  for (const u of [v.website, ...(v.extra_urls ?? [])]) {
+    const code = restolinkCode(u); if (!code || menu) continue;
+    const j = await restolinkMenu(code).catch(() => null); const items = j ? restolinkItems(j) : [];
+    if (items.length >= 5) { menu = items; menuSrc = `https://app.restolink.net/m/${code}`; sources.push({ kind: 'restolink', url: menuSrc });
+      db.prepare('insert or replace into menu_extractions values (?, ?, ?, ?, ?)').run(v.id, menuSrc, 'restolink_json', JSON.stringify(items), now); }
+  }
+  const pages = [v.website, ...(v.extra_urls ?? [])].filter((u) => u && !restolinkCode(u));
+  if (pages.length || v.extra_urls) {
+    const home = pages.length ? await page(pages[0]) : null;
+    if (!home) { if (pages.length) gaps.push('website did not answer'); }
     else {
       sources.push({ kind: 'website', url: home.url });
       if (home.html) imgs = siteImages(home.html, home.url);
@@ -140,8 +149,15 @@ export async function enrichVenue(db, v, { domainUse }) {
           if (items && (!menu || items.length > menu.length)) { menu = items; menuSrc = p.url; }
         };
         consider(home); tried.add(home.url);
-        for (const link of menuLinks(home.html ?? '', home.url)) {
+        const linkPages = [...pages.slice(1), ...menuLinks(home.html ?? '', home.url)];
+        for (const m of String(home.html ?? '').matchAll(/https?:\/\/(?:app|m)\.restolink\.net\/(?:i|m\/)?[A-Za-z0-9_\/-]+/g)) linkPages.push(m[0]);
+        for (const link of linkPages) {
           if (tried.has(link)) continue; tried.add(link);
+          const rc = restolinkCode(link) ?? (link.match(/m\.restolink\.net\/([A-Za-z0-9_-]+)/) ?? [])[1];
+          if (rc) { const j = await restolinkMenu(rc).catch(() => null); const items = j ? restolinkItems(j) : [];
+            if (items.length >= 5 && (!menu || items.length > menu.length)) { menu = items; menuSrc = `https://app.restolink.net/m/${rc}`; sources.push({ kind: 'restolink', url: menuSrc });
+              db.prepare('insert or replace into menu_extractions values (?, ?, ?, ?, ?)').run(v.id, menuSrc, 'restolink_json', JSON.stringify(items), now); }
+            continue; }
           const p = await page(link); if (!p) continue;
           sources.push({ kind: p.pdf ? 'menu_pdf' : 'menu_page', url: p.url });
           consider(p);
@@ -182,8 +198,11 @@ export async function runEnrichment(db, { log = console.log, minutes = 9, refres
   const cat = loadCatalogue({ refresh });
   const domainUse = new Map();
   for (const v of cat) { try { const d = new URL(v.website).hostname.replace(/^www\./, ''); domainUse.set(d, (domainUse.get(d) ?? 0) + 1); } catch { /* none */ } }
+  // links a listing carries (leads): menu platforms and link pages are read as extra sources
+  const lead = new Map(db.prepare('select place_id, website from places where website is not null').all().map((r) => [r.place_id, r.website]));
+  for (const v of cat) { const u = lead.get(v.google_place_id); if (u && u !== v.website && /restolink|fastmenu|tablaqr|nordqr|koolngo|bornedz|qrplanet|qrd\.by|menu|linktr\.ee|taplink|link\.me|carrd\.co|netlify\.app|vercel\.app/i.test(u)) v.extra_urls = [u]; }
   const done = new Set(db.prepare('select venue_id from venue_enrichment where last_run is not null').all().map((r) => r.venue_id));
-  const todo = cat.filter((v) => v.website && (only ? only.includes(v.id) : redo ? true : !done.has(v.id)))
+  const todo = cat.filter((v) => (v.website || v.extra_urls) && (only ? only.includes(v.id) : redo ? true : !done.has(v.id)))
     .sort((a, b) => (PROFILES[b.category]?.menu ? 1 : 0) - (PROFILES[a.category]?.menu ? 1 : 0));
   const st = { todo: todo.length, processed: 0, menus: 0, menuItems: 0, images: 0 };
   // a few venues at a time (each is a handful of page loads); the memory gate pauses when RAM is short

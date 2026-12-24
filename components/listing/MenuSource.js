@@ -10,7 +10,7 @@ export function hostOf(url) {
   try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return null; }
 }
 
-export function MenuSource({ venueId }) {
+export function MenuSource({ venueId, hasPrices = true }) {
   const { t, language } = useLocale();
   const [row, setRow] = useState(null);
   useEffect(() => {
@@ -25,7 +25,7 @@ export function MenuSource({ venueId }) {
   const date = row.retrieved_at ? new Date(row.retrieved_at).toLocaleDateString(intlLocale(language), { day: 'numeric', month: 'short', year: 'numeric' }) : null;
   return (
     <AppText variant="caption" color={colors.textLo} style={{ marginTop: -8, marginBottom: 12 }}>
-      {t('place.menuSource', { host, date: date ?? '' })}
+      {t(hasPrices ? 'place.menuSource' : 'place.menuSourceNoPrices', { host, date: date ?? '' })}
     </AppText>
   );
 }
