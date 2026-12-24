@@ -216,8 +216,9 @@ export function publishSql(db) {
   const review = fs.existsSync(rf) ? JSON.parse(fs.readFileSync(rf, 'utf8')) : {};
   rows.splice(0, rows.length, ...rows.filter((r) => review[r.menu_source]?.decision === 'approved'));
   const stamp = (r) => { const rv = review[r.menu_source]; return JSON.stringify(JSON.parse(r.items)
+    .map((it) => ({ ...it, ...((rv.fix ?? {})[it.name] ?? {}) })) // a reviewer's correction of a mis-paired line, as read on the page
     .filter((it) => !(rv.drop ?? []).includes(it.name))
-    .map((it) => ({ ...it, section: rv.noSections ? null : it.section, currency: 'DZD', source: r.menu_source, retrieved: r.extracted_at.slice(0, 10) }))); };
+    .map(({ description, ...it }) => ({ ...it, ...(description ? { description } : {}), section: rv.noSections ? null : it.section, currency: 'DZD', source: r.menu_source, retrieved: r.extracted_at.slice(0, 10) }))); };
   const lic = (r) => r.note ? 'facts from the brand\'s own online menu, shared by its branches; prices may differ by branch and may have changed' : 'facts (items and prices) from the business\'s own published menu; prices may have changed';
   const menuVals = rows.map((r) => `(${q(r.venue_id)}::uuid, ${q(stamp(r))}::jsonb, ${q(r.menu_source)}, ${q(r.extracted_at)}::timestamptz, ${q(lic(r))})`);
   const ig = db.prepare("select a.venue_id, a.handle, a.evidence from ig_accounts a where a.status = 'official_unverified' and a.venue_id is not null").all()

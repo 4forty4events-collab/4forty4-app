@@ -22,12 +22,14 @@ export function tokensOf(html) {
   return s.split(/<[^>]+>/).map((x) => ent(x).replace(/\s+/g, ' ').trim()).filter(Boolean);
 }
 
+// availability and merchandising labels sit between an item and its price; they are not items
+const MARKER = /^(non disponible|indisponible|out of stock|sold out|épuisé|rupture( de stock)?|disponible seulement en magasin|available in store only|le plus commandé|best ?seller|populaire|popular|nouveau|new|trending products|featured|recommandé|à partir de .*|from .*|ewallet|points)$/i;
 const NOISE = /^(ajouter( au panier)?|add( to (cart|basket|bag|bucket))?|commander|order( now)?|acheter|buy|voir|view|details|détails|more|plus|\+|-|x|×|qty|quantité|menu|cart|panier|0|livraison|à emporter|delivery|takeaway)$/i;
 
 // Items from a token stream where a price token follows its item (rendered menu pages, ordering sites).
 export function pricedItems(tokens) {
   // drop buttons, numbering ("01"), emoji and counters ("7 items"): no letters means no item name
-  const t = tokens.filter((x) => !NOISE.test(x) && (priceOf(x) != null || (/\p{L}/u.test(x) && !/^\d+\s*(items?|articles?|produits?|plats?)$/i.test(x))));
+  const t = tokens.filter((x) => !NOISE.test(x) && (priceOf(x) != null || (/\p{L}/u.test(x) && !/^\d+\s*(items?|articles?|produits?|plats?|propositions?|pi[eè]ces? au choix)$/i.test(x) && !MARKER.test(x))));
   const counts = new Map(); for (const x of t) counts.set(x, (counts.get(x) ?? 0) + 1);
   const priceIdx = t.map((x, i) => (priceOf(x) != null ? i : -1)).filter((i) => i >= 0);
   const repeated = (x) => (counts.get(x) ?? 0) > Math.max(4, priceIdx.length * 0.3); // the brand name printed under every item
@@ -49,7 +51,7 @@ export function pricedItems(tokens) {
     while (window.length > 1 && window[0].x.length > 45 && /[.!]$/.test(window[0].x)) window.shift();
     // two short labels and no description: the first is a heading ("Entrées Chaudes" / "Chorba Frik")
     const looksDesc = (x) => x.length > 40 || /,| - | \/ |\bet\b|\band\b|\bwith\b|\bavec\b/i.test(x);
-    if (navSet.size < 3 && window.length === 2 && !looksDesc(window[1].x) && window[0].x.length <= 40) secs.push(window.shift().x);
+    if (window.length === 2 && !looksDesc(window[1].x) && window[0].x.length <= 40 && (navSet.size < 3 || !navSet.has(window[1].x))) secs.push(window.shift().x);
     const name = window[0]; const desc = window.length > 1 ? window[window.length - 1].x : null;
     const section = secs.pop() ?? null;
     if (navSet.has(name.x)) continue;
