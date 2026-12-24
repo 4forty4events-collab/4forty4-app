@@ -20,10 +20,12 @@ for (const [q, addr] of [['KFC City Center', 'City Center'], ['KFC Ben Aknoun', 
 for (const [q, want] of [['Garden City', 'Garden City'], ['Broccoli', 'Broccoli'], ['Tartine', 'Tartine'], ['JW Steakhouse', 'JW Steakhouse']]) { const t = await top(q); ok(`search "${q}" ranks "${want}" first`, t[0] === want, t.slice(0, 3).join(' / ')); }
 const gc = await rpc({ p_text: 'Garden City', p_sort: 'relevance', p_limit: 50 });
 ok('searching the mall lists its tenants', gc.filter((r) => /Garden City/.test((r.item ?? r).address ?? '')).length >= 15, String(gc.length));
-const rc = await rpc({ p_text: 'restaurant cheraga', p_categories: ['restaurant'], p_sort: 'relevance', p_limit: 30 });
+const rc = await rpc({ p_text: 'Chéraga', p_categories: ['restaurant'], p_sort: 'relevance', p_limit: 30 });
 ok('category + commune (restaurants, Chéraga, as the app sends it)', rc.length >= 10 && rc.every((r) => (r.item ?? r).category === 'restaurant'), String(rc.length));
 const ac = await rpc({ p_text: 'ben aknoun', p_categories: ['entertainment', 'sports', 'outdoor', 'culture', 'wellness'], p_sort: 'relevance', p_limit: 30 });
 ok('activities + commune (Ben Aknoun)', ac.length >= 5, String(ac.length));
+// a single place word matches addresses (20261224130000), in any spelling or script
+for (const q of ['Chéraga', 'Cheraga', 'Hydra', 'Bab Ezzouar', 'Ben Aknoun', 'Benaknoun', 'Dély Brahim', 'Dely Ibrahim', 'حيدرة', 'الشراقة']) { const r = await rpc({ p_text: q, p_sort: 'relevance', p_limit: 50 }); ok(`place "${q}" matches addresses`, r.length >= 20, String(r.length)); }
 const cat = await top('sushi'); ok('broad search still returns many', cat.length >= 5, String(cat.length));
 // full paging
 const seen = new Set(); let cur = null, rep = 0;
