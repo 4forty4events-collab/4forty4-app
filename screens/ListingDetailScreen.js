@@ -37,6 +37,7 @@ import { GettingThere } from '../components/listing/GettingThere';
 import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
+import { GoogleGallery } from '../components/listing/GoogleGallery';
 import { PhotoCredit } from '../components/listing/PhotoCredit';
 import { ParentPlace } from '../components/listing/ParentPlace';
 import { MenuSource } from '../components/listing/MenuSource';
@@ -192,7 +193,15 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   return (
     <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
       {gallery.length === 0 ? (
-        // No photo cleared for reuse: the business's own Instagram posts, through Instagram's embed.
+        // No photo of its own: Google Maps photos (credited, fetched one at a time); failing
+        // those, the business's own Instagram posts through Instagram's embed.
+        <GoogleGallery
+          venueId={isEvent ? null : item.id}
+          ratio={DEFAULT_RATIO}
+          maxHeight={heroMaxHeight}
+          color={color}
+          label={t(`now.c_${item.category ?? 'other'}`)}
+          fallback={(
         <InstagramPosts
           venueId={isEvent ? null : item.id}
           handle={item.contactInstagram ? `@${item.contactInstagram}` : null}
@@ -201,6 +210,8 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
             <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
               <AppText variant="title" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
             </View>
+          )}
+        />
           )}
         />
       ) : (

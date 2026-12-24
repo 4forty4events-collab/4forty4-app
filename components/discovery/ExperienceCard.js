@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { CoverImage } from '../ui/CoverImage';
+import { VenuePhoto } from '../ui/VenuePhoto';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { eventStatus } from '../../lib/events/status';
 import { DateSlab } from '../events/EventRow';
@@ -60,9 +60,8 @@ function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k]))
 }
 
 function ImageBlock({ item, height, label }) {
-  const uri = item.imageUrl || item.imageUrls?.[0];
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  return <CoverImage uri={uri} style={[styles.image, { height }]} fallbackColor={color} label={label} />;
+  return <VenuePhoto item={item} style={[styles.image, { height }]} fallbackColor={color} label={label} />;
 }
 
 // One card for a place or an event, used everywhere. The photo carries the card and the words

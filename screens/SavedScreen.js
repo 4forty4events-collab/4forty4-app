@@ -15,6 +15,7 @@ import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollections, useCreateCollection } from '../lib/collections/hooks';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
 import { CoverImage } from '../components/ui/CoverImage';
+import { VenuePhoto } from '../components/ui/VenuePhoto';
 import { Button } from '../components/ui/Button';
 import { Scrim } from '../components/ui/Scrim';
 import { Icon } from '../components/ui/Icon';
@@ -37,7 +38,7 @@ function SavedTile({ item, onOpen, onMenu, width }) {
   return (
     <Pressable style={[styles.tile, { width }]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
-        <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
+        <VenuePhoto item={item} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
           <AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>

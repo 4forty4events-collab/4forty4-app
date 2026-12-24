@@ -45,3 +45,8 @@ entrypoint = "./functions/ingest-apify/index.ts"
 enabled = true
 verify_jwt = false
 entrypoint = "./functions/ingest-brightdata/index.ts"
+
+[functions.place-photo]
+enabled = true
+verify_jwt = false
+entrypoint = "./functions/place-photo/index.ts"
