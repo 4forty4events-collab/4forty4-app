@@ -147,7 +147,7 @@ export default function OutingResultScreen({ route, navigation }) {
                 {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
               </AppText>
               {result.recycled > 0 ? (
-                <AppText variant="meta" color={colors.textLo}>{t('arch.recycled', { n: result.candidateCount })}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{t('arch.recycled', { n: result.recycled })}</AppText>
               ) : null}
             </View>
 
