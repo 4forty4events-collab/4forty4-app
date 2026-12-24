@@ -12,7 +12,7 @@ export function shortcodeOf(field) {
   return m ? m[1] : null;
 }
 
-export function InstagramPosts({ venueId, handle }) {
+export function InstagramPosts({ venueId, handle, variant = 'section', fallback = null }) {
   const { t } = useLocale();
   const [posts, setPosts] = useState([]);
   useEffect(() => {
@@ -22,14 +22,15 @@ export function InstagramPosts({ venueId, handle }) {
       .then(({ data }) => { if (active) setPosts((data ?? []).map((r) => ({ code: shortcodeOf(r.field), url: String(r.source_ref ?? '').split(' ')[0], credit: r.credit })).filter((p) => p.code)); });
     return () => { active = false; };
   }, [venueId]);
-  if (!posts.length) return null;
+  if (!posts.length) return fallback;
   const who = handle ?? posts[0].credit;
+  const hero = variant === 'hero';
   return (
-    <View style={styles.section}>
-      <AppText variant="heading" style={styles.heading}>{t('place.onInstagram')}</AppText>
-      {who ? <AppText variant="caption" color={colors.textLo} style={styles.credit}>{t('place.onInstagramCredit', { handle: who })}</AppText> : null}
+    <View style={hero ? styles.hero : styles.section}>
+      {!hero ? <AppText variant="heading" style={styles.heading}>{t('place.onInstagram')}</AppText> : null}
+      {who ? <AppText variant="caption" color={colors.textLo} style={[styles.credit, hero && { paddingHorizontal: 16 }]}>{t('place.onInstagramCredit', { handle: who })}</AppText> : null}
       {Platform.OS === 'web' ? (
-        <ScrollView horizontal showsHorizontalScrollIndicator contentContainerStyle={styles.row}>
+        <ScrollView horizontal showsHorizontalScrollIndicator contentContainerStyle={[styles.row, hero && styles.heroRow]}>
           {posts.map((p) => React.createElement('iframe', {
             key: p.code,
             src: `${/\/reel\//.test(p.url) ? `https://www.instagram.com/reel/${p.code}` : `https://www.instagram.com/p/${p.code}`}/embed/`,
@@ -55,6 +56,8 @@ export function InstagramPosts({ venueId, handle }) {
 
 const styles = StyleSheet.create({
   section: { marginTop: space.lg ?? 24 },
+  hero: { paddingTop: 64, paddingBottom: 8, backgroundColor: colors.bgElevated },
+  heroRow: { paddingHorizontal: 16 },
   heading: { marginBottom: 4 },
   credit: { marginBottom: space.md ?? 12 },
   row: { gap: space.md ?? 12, paddingBottom: 8 },

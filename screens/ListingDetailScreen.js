@@ -191,9 +191,17 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   return (
     <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
       {gallery.length === 0 ? (
-        <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
-          <AppText variant="title" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
-        </View>
+        // No photo cleared for reuse: the business's own Instagram posts, through Instagram's embed.
+        <InstagramPosts
+          venueId={isEvent ? null : item.id}
+          handle={item.contactInstagram ? `@${item.contactInstagram}` : null}
+          variant="hero"
+          fallback={(
+            <View style={[styles.headerImage, styles.headerPlaceholder, { aspectRatio: DEFAULT_RATIO, maxHeight: heroMaxHeight, backgroundColor: color }]}>
+              <AppText variant="title" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
+            </View>
+          )}
+        />
       ) : (
         <HeroGallery
           photos={gallery}
@@ -742,7 +750,7 @@ export default function ListingDetailScreen({ route, navigation }) {
             <Button label={t('place.viewMenu')} variant="secondary" onPress={() => openLink(menuUrlHref)} style={styles.blockBtn} />
           ) : null}
 
-          {!isEvent ? <InstagramPosts venueId={item.id} handle={item.contactInstagram ? `@${item.contactInstagram}` : null} /> : null}
+          {!isEvent && (item.imageUrls?.length || item.imageUrl) ? <InstagramPosts venueId={item.id} handle={item.contactInstagram ? `@${item.contactInstagram}` : null} /> : null}
 
           {/* Admin: pull the full place page (menu + categorized photos) onto this venue. */}
           {canEnrich && (
