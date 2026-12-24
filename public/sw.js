@@ -10,7 +10,7 @@
 //   - The one exception: photos the person chose to keep offline (Available offline
 //     writes them to IMG_CACHE). Only those are answered from the cache; every other
 //     image goes straight to the network as before.
-const VERSION = 'purday-v2';
+const VERSION = 'purday-v3'; // v3: drops any page that v2 stored under a bundle's name
 const IMG_CACHE = 'purday-offline-img-v1';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
@@ -57,7 +57,9 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.startsWith('/_expo/static/') || url.pathname.startsWith('/assets/') || url.pathname.startsWith('/icons/') || url.pathname.startsWith('/fonts/')) {
     event.respondWith(
       caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-        if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
+        // A missing file comes back as the app's page (status 200): never keep that as a bundle.
+        const isPage = /text\/html/.test(res.headers.get('content-type') || '');
+        if (res.ok && !isPage) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
         return res;
       })),
     );

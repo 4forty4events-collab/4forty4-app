@@ -77,6 +77,23 @@
     </script>
     <div id="root"></div>
     <script>
+      // Self-repair: if the app has not started 12 s after load and one of its bundles was
+      // answered with a page instead of code (a stale copy from a deploy that was still
+      // propagating), fetch the bundles again past every cache, forget stored copies and
+      // reload once. Nothing happens when the app starts normally.
+      addEventListener('load', function () { setTimeout(function () {
+        if (!document.getElementById('boot') || sessionStorage.getItem('purday.repaired')) return;
+        var s = [].map.call(document.querySelectorAll('script[src*="/_expo/static/"]'), function (e) { return e.src; });
+        Promise.all(s.map(function (u) { return fetch(u, { cache: 'reload' }).then(function (r) { return /text\/html/.test(r.headers.get('content-type') || ''); }, function () { return false; }); }))
+          .then(function (wasPage) {
+            if (wasPage.indexOf(true) < 0) return; // a slow start, not a broken bundle: leave it be
+            sessionStorage.setItem('purday.repaired', '1');
+            var c = window.caches ? caches.keys().then(function (k) { return Promise.all(k.map(function (n) { return caches.open(n).then(function (x) { return Promise.all(s.map(function (u) { return x.delete(u); })); }); })); }) : Promise.resolve();
+            return c.then(function () { location.reload(); });
+          });
+      }, 12000); });
+    </script>
+    <script>
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
         window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
       }

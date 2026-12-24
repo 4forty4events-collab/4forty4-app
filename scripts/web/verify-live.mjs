@@ -18,6 +18,13 @@ for (const u of new Set([...wanted, ...local])) {
   const t = r.headers.get('content-type') ?? '';
   if (!r.ok || !/javascript/.test(t)) { bad++; console.log(`BAD ${u}: ${r.status} ${t} (cache ${r.headers.get('cf-cache-status')})`); }
 }
+// The edge must not keep bundle paths (public/_headers: Cloudflare-CDN-Cache-Control: no-store).
+// Ask twice for a bundle name that does not exist: the second answer must not come from the edge cache.
+const probe = `${origin}/_expo/static/js/web/verify-missing-${Date.now()}.js`;
+await get(probe, { method: 'HEAD' });
+const second = (await get(probe, { method: 'HEAD' })).headers.get('cf-cache-status');
+if (second === 'HIT') { bad++; console.log(`BAD edge cache: a missing bundle path was served from the edge cache (${second}); check public/_headers reached this deploy`); }
+else console.log(`edge cache for a missing bundle path: ${second ?? 'none'} (not stored)`);
 if (notThisBuild.length) console.log(`note: ${origin} references ${notThisBuild.length} bundle(s) not in ./dist (another deploy is live?)`);
 console.log(`verify-live ${origin}: ${wanted.size} referenced, ${local.length} in dist, ${bad} bad`);
 process.exit(bad ? 1 : 0);
