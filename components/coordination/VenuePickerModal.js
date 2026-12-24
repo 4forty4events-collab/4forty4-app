@@ -49,7 +49,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
               return (
                 <TouchableOpacity style={styles.row} onPress={() => !busy && onPick?.(v)} disabled={!!busy} activeOpacity={0.7}>
                   {v.coverImageUrl
-                    ? <Image source={{ uri: imageVariant(v.coverImageUrl, 'w800') }} style={styles.thumb} />
+                    ? <Image source={{ uri: imageVariant(v.coverImageUrl, 'card') }} style={styles.thumb} />
                     : <View style={[styles.thumb, { backgroundColor: accent }]} />}
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{v.name}</AppText>

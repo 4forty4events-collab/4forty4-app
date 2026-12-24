@@ -9,6 +9,7 @@ import { DayRibbon } from './DayRibbon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 // Compact "time ago" — chronological context, not precise timestamps.
 export function timeAgo(iso, t) {
@@ -26,7 +27,7 @@ export function Avatar({ url, name, size = 38 }) {
   const initial = ((name ?? '?')[0] ?? '?').toUpperCase();
   const st = { width: size, height: size, borderRadius: size / 2 };
   return url
-    ? <Image source={{ uri: url }} style={st} />
+    ? <Image source={{ uri: imageVariant(url, 'card') }} style={st} />
     : <View style={[st, styles.avatarFallback]}><AppText color={colors.onAccent} style={{ fontSize: size * 0.42 }}>{initial}</AppText></View>;
 }
 
@@ -197,7 +198,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
         accessibilityLabel={place ? (place.title ?? place.name ?? undefined) : undefined}
       >
         {uri
-          ? <ExpoImage source={{ uri }} style={styles.image} contentFit="cover" transition={220} cachePolicy="memory-disk" recyclingKey={post.id} />
+          ? <ExpoImage source={{ uri: imageVariant(uri, 'hero') }} style={styles.image} contentFit="cover" transition={220} cachePolicy="memory-disk" recyclingKey={post.id} />
           : <View style={[styles.image, { backgroundColor: accent }]} />}
         <ExperiencePill badge={badge} style={styles.expOnImage} />
         {photoUrls.length > 1 && (

@@ -7,6 +7,7 @@ import { AppText, colors, space } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Spinner } from '../components/ui/Spinner';
 import { useLocale } from '../providers/LocaleProvider';
+import { imageVariant } from '../lib/images/variants';
 
 // Followers / following list for a user. mode + title come from the route. Rows open
 // each person's public profile.
@@ -38,7 +39,7 @@ export default function FollowListScreen({ route, navigation }) {
             return (
               <TouchableOpacity style={styles.row} onPress={() => navigation.navigate('PublicProfile', { userId: p.id })}>
                 {p.avatar_url
-                  ? <Image source={{ uri: p.avatar_url }} style={styles.avatar} />
+                  ? <Image source={{ uri: imageVariant(p.avatar_url, 'card') }} style={styles.avatar} />
                   : <View style={[styles.avatar, styles.avatarFallback]}><AppText color={colors.onAccent} style={styles.avatarInitial}>{initial}</AppText></View>}
                 <AppText variant="bodySemi" style={{ flex: 1 }} numberOfLines={1}>{p.full_name || t('pp.explorer')}</AppText>
                 <TrustBadge tier={p.trust_tier} compact />

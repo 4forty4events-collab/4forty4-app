@@ -12,6 +12,7 @@ import { discoveryService } from '../../lib/discovery/services/discoveryService'
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { useLocale } from '../../providers/LocaleProvider';
 import { formatEventDate } from '../discovery/ExperienceCard';
+import { imageVariant } from '../../lib/images/variants';
 
 function Card({ title, children, action }) {
   return (
@@ -73,7 +74,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
               style={({ hovered }) => [styles.row, hovered && styles.rowHover]}
             >
               {p.avatar_url
-                ? <Image source={{ uri: p.avatar_url }} style={styles.avatar} />
+                ? <Image source={{ uri: imageVariant(p.avatar_url, 'card') }} style={styles.avatar} />
                 : <View style={[styles.avatar, styles.avatarFallback]}><AppText variant="label">{(p.full_name || 'T').slice(0, 1).toUpperCase()}</AppText></View>}
               <AppText variant="bodyMed" numberOfLines={1} style={{ flex: 1 }}>{p.full_name || t('ui.traveler')}</AppText>
               <Icon name="forward" size={16} color={colors.textMute} />

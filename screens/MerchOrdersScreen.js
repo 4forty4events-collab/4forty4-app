@@ -7,6 +7,7 @@ import { OrderDetailSheet } from '../components/merch/OrderDetailSheet';
 import { ORDER_STATUS_LABEL, orderStatusColor, formatOrderDate } from '../components/merch/orderMeta';
 import { fetchMerchOrders } from '../lib/merch/merchRepository';
 import { Spinner } from '../components/ui/Spinner';
+import { imageVariant } from '../lib/images/variants';
 
 const FILTERS = [['all', 'All'], ['new', 'New'], ['paid', 'Paid'], ['shipped', 'Shipped'], ['cancelled', 'Cancelled']];
 
@@ -62,7 +63,7 @@ export default function MerchOrdersScreen({ navigation }) {
           orders.map((o) => (
             <TouchableOpacity key={o.id} style={styles.card} onPress={() => setSelected(o)} activeOpacity={0.7}>
               {o.imageUrl
-                ? <Image source={{ uri: o.imageUrl }} style={styles.thumb} />
+                ? <Image source={{ uri: imageVariant(o.imageUrl, 'card') }} style={styles.thumb} />
                 : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={o.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}
               <View style={{ flex: 1 }}>
                 <View style={styles.cardTop}>

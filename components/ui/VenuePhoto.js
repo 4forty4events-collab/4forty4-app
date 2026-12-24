@@ -38,7 +38,7 @@ export function GoogleCredit({ result, compact = false }) {
 }
 
 // item: a FeedItem ({ id, kind, imageUrl, imageUrls }). Other props pass to CoverImage.
-export function VenuePhoto({ item, style, fallbackColor, label, variant = 'w800', credit = true }) {
+export function VenuePhoto({ item, style, fallbackColor, label, variant = 'card', credit = true }) {
   const own = item?.imageUrl || item?.imageUrls?.[0] || null;
   const wantsGoogle = !own && item?.kind === 'venue' && !!item?.id && !googlePhotosStopped();
   const ref = useRef(null);

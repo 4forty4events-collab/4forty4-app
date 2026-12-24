@@ -35,7 +35,7 @@ export function GoogleGallery({ venueId, ratio = 4 / 3, maxHeight, color, label,
 
   return (
     <View style={[styles.frame, { aspectRatio: ratio, maxHeight }]}>
-      <CoverImage uri={cur?.url ?? null} style={StyleSheet.absoluteFill} fallbackColor={first === 'loading' || !cur ? colors.bgElevated2 : color} label={first === 'loading' ? null : label} variant="w1600" spinner />
+      <CoverImage uri={cur?.url ?? null} style={StyleSheet.absoluteFill} fallbackColor={first === 'loading' || !cur ? colors.bgElevated2 : color} label={first === 'loading' ? null : label} variant="hero" spinner />
       {cur ? <GoogleCredit result={cur} /> : null}
       {count > 1 ? (
         <LtrBox style={styles.nav}>

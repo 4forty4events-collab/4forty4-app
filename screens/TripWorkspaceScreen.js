@@ -528,7 +528,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
           accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
           {it.coverImageUrl ? (
-            <Image source={{ uri: imageVariant(it.coverImageUrl, 'w800') }} style={styles.stopThumb} />
+            <Image source={{ uri: imageVariant(it.coverImageUrl, 'card') }} style={styles.stopThumb} />
           ) : (
             <View style={[styles.stopThumb, styles.thumbFallback]}><Icon name={isEvent ? 'calendar' : 'pin'} size={20} color={colors.textMute} /></View>
           )}
@@ -874,7 +874,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       {/* Cinematic hero — the outing's identity: first-stop photo, title, date, friends. */}
       <View style={styles.hero}>
         {heroCover
-          ? <Image source={{ uri: imageVariant(heroCover, 'w1600') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          ? <Image source={{ uri: imageVariant(heroCover, 'hero') }} style={StyleSheet.absoluteFill} resizeMode="cover" />
           : <LinearGradient colors={[colors.forest, colors.forest]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={[tint(colors.shade, 0.4), tint(colors.shade, 0.1), tint(colors.shade, 0.96)]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>

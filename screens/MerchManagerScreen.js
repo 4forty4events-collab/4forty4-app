@@ -12,6 +12,7 @@ import { PaymentEditor } from '../components/merch/PaymentEditor';
 import { THEMES, THEME_KEYS, THEME_LABELS, SIZES, formatPrice } from '../components/merch/catalog';
 import { fetchAllMerchProducts, upsertMerchProduct, deleteMerchProduct } from '../lib/merch/merchRepository';
 import { Spinner } from '../components/ui/Spinner';
+import { imageVariant } from '../lib/images/variants';
 
 const EMPTY = {
   id: null, name: '', category: '', kind: '', fabric: '',
@@ -250,7 +251,7 @@ export default function MerchManagerScreen({ navigation }) {
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.galleryRow} keyboardShouldPersistTaps="handled">
               {form.images.map((uri, idx) => (
                 <View key={`${uri}-${idx}`} style={styles.thumbWrap}>
-                  <Image source={{ uri }} style={styles.galleryThumb} />
+                  <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.galleryThumb} />
                   {idx === 0 ? (
                     <View style={styles.coverBadge}><AppText style={styles.coverBadgeText}>COVER</AppText></View>
                   ) : (
@@ -323,7 +324,7 @@ export default function MerchManagerScreen({ navigation }) {
             items.map((p) => (
               <View key={p.id} style={[styles.listRow, !p.active && styles.listRowMuted]}>
                 {p.image
-                  ? <Image source={{ uri: p.image }} style={styles.thumb} />
+                  ? <Image source={{ uri: imageVariant(p.image, 'card') }} style={styles.thumb} />
                   : <View style={[styles.thumb, { backgroundColor: (THEMES[p.theme] ?? THEMES.ember).tint[0] }]} />}
                 <TouchableOpacity style={{ flex: 1 }} onPress={() => edit(p)} activeOpacity={0.7}>
                   <AppText variant="bodySemi" numberOfLines={1}>{p.name}</AppText>

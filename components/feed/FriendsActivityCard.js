@@ -3,6 +3,7 @@ import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 function handleOf(name, t) {
   return `@${(name || t('feed.someone')).replace(/\s+/g, '')}`;
@@ -43,7 +44,7 @@ export function FriendsActivityCard({ post, onOpenProfile, onOpenPost }) {
         <Pressable style={styles.grid} onPress={() => onOpenPost?.(post)} accessibilityRole="button" accessibilityLabel={where ?? body ?? t('feed.aMoment')}>
           {grid.map((uri, i) => (
             <View key={i} style={styles.tileWrap}>
-              <Image source={{ uri }} style={styles.tile} />
+              <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.tile} />
               {i === 2 && extra > 0 ? (
                 <View style={styles.moreOverlay}><AppText variant="title" color="#fff">+{extra}</AppText></View>
               ) : null}

@@ -13,6 +13,7 @@ import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { Spinner } from '../ui/Spinner';
+import { imageVariant } from '../../lib/images/variants';
 
 // Wall-clock (market-local) "YYYY-MM-DD HH:MM" -> UTC ISO, using the app's fixed
 // market offsets (same model the feed/detail display use).
@@ -108,7 +109,7 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
           <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={500} placeholderTextColor={colors.textMute} />
 
           <TouchableOpacity style={styles.coverBtn} onPress={addCover} disabled={uploading}>
-            {uploading ? <Spinner color={colors.accent} /> : coverUrl ? <Image source={{ uri: coverUrl }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
+            {uploading ? <Spinner color={colors.accent} /> : coverUrl ? <Image source={{ uri: imageVariant(coverUrl, 'card') }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
           </TouchableOpacity>
           <View style={{ height: space.lg }} />
         </ScrollView>

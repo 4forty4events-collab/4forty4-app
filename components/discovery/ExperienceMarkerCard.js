@@ -4,6 +4,7 @@ import { View, Image, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { categoryLabel } from '../../lib/categories';
+import { imageVariant } from '../../lib/images/variants';
 
 // Marker styling for the three experience layers.
 //
@@ -65,7 +66,7 @@ export function ExperienceMarkerCard({ item, onOpen }) {
       accessibilityLabel={`${st.label}. ${item.title}. ${meta}`}
     >
       {item.coverUrl ? (
-        <Image source={{ uri: item.coverUrl }} style={styles.img} />
+        <Image source={{ uri: imageVariant(item.coverUrl, 'card') }} style={styles.img} />
       ) : (
         <View style={[styles.img, { backgroundColor: st.color }]} />
       )}

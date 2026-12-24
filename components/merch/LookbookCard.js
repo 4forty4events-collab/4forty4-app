@@ -7,6 +7,7 @@ import { AppText, colors, space, radius, fonts, useLayout, tint } from '../../li
 import { BRAND, formatPrice, availableSizes, isSoldOut } from './catalog';
 import { useLocale } from '../../providers/LocaleProvider';
 import { LtrBox } from '../ui/Direction';
+import { imageVariant } from '../../lib/images/variants';
 
 // A full-width editorial "plate" for one apparel item — lookbook, not e-commerce grid.
 // Art direction is a 2-stop diagonal gradient with the TOZVINZWISISA wordmark printed
@@ -61,7 +62,7 @@ export function LookbookCard({ product, market, onPress, width: fixedW }) {
               onMomentumScrollEnd={(e) => setActive(Math.round(e.nativeEvent.contentOffset.x / cardW))}
             >
               {images.map((uri, i) => (
-                <Image key={`${uri}-${i}`} source={{ uri }} style={{ width: cardW, height }} resizeMode="cover" />
+                <Image key={`${uri}-${i}`} source={{ uri: imageVariant(uri, 'hero') }} style={{ width: cardW, height }} resizeMode="cover" />
               ))}
             </ScrollView></LtrBox>
           ) : null}

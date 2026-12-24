@@ -11,6 +11,7 @@ import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
+import { imageVariant } from '../lib/images/variants';
 
 // Admin content Inbox. Pull (ingest-apify for roster accounts) + Queue (pending
 // drafts, each Approve → Review form or Delete).
@@ -164,7 +165,7 @@ export default function InboxScreen({ navigation }) {
           drafts.map((d) => (
             <View key={d.id} style={styles.draftRow}>
               {d.image_url ? (
-                <Image source={{ uri: d.image_url }} style={styles.draftThumb} />
+                <Image source={{ uri: imageVariant(d.image_url, 'card') }} style={styles.draftThumb} />
               ) : (
                 <View style={[styles.draftThumb, styles.draftThumbEmpty]}>
                   <AppText variant="caption" color={colors.textMute}>no img</AppText>

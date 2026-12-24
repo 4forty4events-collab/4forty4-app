@@ -15,7 +15,7 @@ export const SLOW_MS = 6000;
 
 // variant: 'w800' for cards/thumbnails (default), 'w1600' for detail/hero images.
 // spinner: show a loading indicator until the photo arrives (heroes, full-screen viewer).
-export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cover', variant = 'w800', spinner = false }) {
+export function CoverImage({ uri, style, fallbackColor, label, resizeMode = 'cover', variant = 'card', spinner = false }) {
   const sources = useMemo(() => imageSources(uri, variant), [uri, variant]);
   const [attempt, setAttempt] = useState(0);
   const [loaded, setLoaded] = useState(false);

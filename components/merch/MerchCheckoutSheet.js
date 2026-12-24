@@ -7,6 +7,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { useMerchPayment } from '../../lib/merch/hooks';
 import { placeMerchOrder } from '../../lib/merch/merchRepository';
 import { MARKETS, configuredPayment } from './catalog';
+import { imageVariant } from '../../lib/images/variants';
 
 // Only admin-entered, real details. A method that isn't configured is null — never a
 // sample account (see configuredPayment).
@@ -136,7 +137,7 @@ export function MerchCheckoutSheet({ visible, order, market, onClose }) {
                       </View>
                       {order.images?.length ? (
                         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.orderThumbs} keyboardShouldPersistTaps="handled">
-                          {order.images.map((uri, i) => <Image key={`${uri}-${i}`} source={{ uri }} style={styles.orderThumb} />)}
+                          {order.images.map((uri, i) => <Image key={`${uri}-${i}`} source={{ uri: imageVariant(uri, 'card') }} style={styles.orderThumb} />)}
                         </ScrollView>
                       ) : null}
                     </>

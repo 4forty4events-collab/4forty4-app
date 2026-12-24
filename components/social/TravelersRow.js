@@ -4,6 +4,7 @@ import { useToggleFollow } from '../../lib/social/hooks';
 import { FollowButton } from './FollowButton';
 import { AppText, colors, space, radius, useLayout } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
+import { imageVariant } from '../../lib/images/variants';
 
 // Discover's explorer row: people you may want to explore WITH, as a horizontal card row.
 // Parent supplies the list; follow state is optimistic and per-card. Hidden entirely when
@@ -47,7 +48,7 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
           <View key={t.id} style={styles.card}>
             <TouchableOpacity style={styles.top} onPress={() => onOpenProfile?.(t.id)} activeOpacity={0.85}>
               {t.avatar_url ? (
-                <Image source={{ uri: t.avatar_url }} style={styles.avatar} />
+                <Image source={{ uri: imageVariant(t.avatar_url, 'card') }} style={styles.avatar} />
               ) : (
                 <View style={[styles.avatar, styles.avatarFallback]}>
                   <AppText variant="title" color={colors.textHi}>{initialOf(t.full_name)}</AppText>

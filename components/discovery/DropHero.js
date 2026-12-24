@@ -40,7 +40,7 @@ export function DropHero({ state }) {
 
   return (
     <View style={[styles.wrap, isDesktop && styles.wrapDesk]}>
-      {teaser ? null : <CoverImage uri={drop.coverImageUrl} variant="w1600" style={[styles.img, isDesktop && styles.imgDesk]} fallbackColor={colors.forest} />}
+      {teaser ? null : <CoverImage uri={drop.coverImageUrl} variant="hero" style={[styles.img, isDesktop && styles.imgDesk]} fallbackColor={colors.forest} />}
       <View style={[styles.words, isDesktop && { flex: 1 }]}>
         <View style={styles.top}>
           <AppText variant="meta" color={colors.onPhotoLo}>{t('drop.kicker')}</AppText>

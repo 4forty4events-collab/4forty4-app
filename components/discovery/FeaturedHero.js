@@ -41,7 +41,7 @@ export function FeaturedHero({ query, fallbackQuery, onPressItem, wide }) {
       </View>
       <View style={wide ? styles.wide : null}>
       <Pressable onPress={() => onPressItem?.(lead)} accessibilityRole="button" style={({ pressed }) => [wide && styles.leadCol, pressed && styles.pressed]}>
-        <CoverImage uri={lead.imageUrl || lead.imageUrls?.[0]} variant="w1600" style={[styles.leadImg, wide && styles.leadImgWide]} fallbackColor={CATEGORY_COLORS[lead.category] ?? CATEGORY_COLORS.other} />
+        <CoverImage uri={lead.imageUrl || lead.imageUrls?.[0]} variant="hero" style={[styles.leadImg, wide && styles.leadImgWide]} fallbackColor={CATEGORY_COLORS[lead.category] ?? CATEGORY_COLORS.other} />
         <View style={[styles.leadWords, !wide && styles.inset]}>
           <AppText variant="display" numberOfLines={2}>{lead.title}</AppText>
           <View style={styles.leadFacts}>

@@ -40,7 +40,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
   return (
     <View style={styles.wrap}>
       <Pressable style={styles.card} onPress={place?.id ? () => onOpenPlace?.(place) : undefined} disabled={!place?.id} accessibilityRole={place?.id ? 'button' : undefined}>
-        {uri ? <Image source={{ uri: imageVariant(uri, 'w1600') }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
+        {uri ? <Image source={{ uri: imageVariant(uri, 'hero') }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
 
         {/* Author, top */}
         <View style={styles.top}>

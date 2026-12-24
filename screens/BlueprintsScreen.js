@@ -12,6 +12,7 @@ import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { useLocale } from '../providers/LocaleProvider';
 import { errorText } from '../lib/i18n/errors';
+import { imageVariant } from '../lib/images/variants';
 
 const COVER_FALLBACK = [colors.forest, colors.forest];
 const SCRIM = [tint(colors.shade, 0), tint(colors.shade, 0.4), tint(colors.shade, 0.93)];
@@ -88,7 +89,7 @@ export default function BlueprintsScreen({ navigation }) {
     return (
       <View style={styles.card}>
         {bp.cover
-          ? <ExpoImage source={{ uri: bp.cover }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} accessibilityLabel="" />
+          ? <ExpoImage source={{ uri: imageVariant(bp.cover, 'card') }} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} accessibilityLabel="" />
           : <LinearGradient colors={COVER_FALLBACK} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
 

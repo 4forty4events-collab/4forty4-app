@@ -6,6 +6,7 @@ import { Avatar, timeAgo } from '../social/PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 const DURATION = 5000; // ms a story stays up before auto-advancing
 
@@ -89,8 +90,8 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
     <View style={styles.fill}>
       {/* Full-screen fill without cropping the subject or stretching it: a blurred copy
           fills the frame (any aspect), the crisp copy sits contained on top. */}
-      <Image source={{ uri: story.storyUrl || story.avatarUrl }} style={StyleSheet.absoluteFill} blurRadius={30} resizeMode="cover" />
-      <Image source={{ uri: story.storyUrl || story.avatarUrl }} style={StyleSheet.absoluteFill} resizeMode="contain" />
+      <Image source={{ uri: imageVariant(story.storyUrl || story.avatarUrl, 'full') }} style={StyleSheet.absoluteFill} blurRadius={30} resizeMode="cover" />
+      <Image source={{ uri: imageVariant(story.storyUrl || story.avatarUrl, 'full') }} style={StyleSheet.absoluteFill} resizeMode="contain" />
       <LinearGradient
         colors={['rgba(0,0,0,0.55)', 'transparent', 'transparent', 'rgba(0,0,0,0.6)']}
         style={StyleSheet.absoluteFill}

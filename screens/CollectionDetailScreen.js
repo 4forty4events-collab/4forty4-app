@@ -23,7 +23,7 @@ function Tile({ item, width, onOpen, onRemove }) {
   return (
     <Pressable style={[styles.tile, { width }]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
-        <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
+        <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.tileImage} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
           <AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>

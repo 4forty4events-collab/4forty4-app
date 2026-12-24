@@ -182,7 +182,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
     const hero = gallery[0];
     if (hero) {
       Image.getSize(
-        imageVariant(hero, 'w1600'),
+        imageVariant(hero, 'hero'),
         (w, h) => { if (active && w > 0 && h > 0) setRatio(w / h); },
         () => { /* leave the default ratio on error */ },
       );

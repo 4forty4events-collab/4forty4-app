@@ -5,6 +5,7 @@ import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 const isVerified = (post) => post.author?.trustTier && post.author.trustTier !== 'standard';
 
@@ -30,7 +31,7 @@ function EventCard({ event, onOpen }) {
   const uri = event.imageUrl;
   return (
     <Pressable style={styles.card} onPress={() => onOpen?.(event)} accessibilityRole="button">
-      {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
+      {uri ? <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <View style={styles.tagTL}><AppText variant="caption" color={colors.onAccent}>{t('feed.event')}</AppText></View>
       <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
         <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{event.title || t('feed.event')}</AppText>
@@ -49,7 +50,7 @@ function CarouselCard({ post, onOpen }) {
   const n = post.photoUrls.length;
   return (
     <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
-      {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
+      {uri ? <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <View style={styles.arrow}><Icon name="forward" size={18} color="#fff" /></View>
       <LinearGradient colors={[tint(colors.shade, 0.55), 'transparent', tint(colors.shade, 0.95)]} style={styles.fullScrim}>
         <View style={styles.byline}>
@@ -75,7 +76,7 @@ function PhotoCard({ post, onOpen }) {
   const uri = post.photoUrls[0];
   return (
     <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
-      {uri ? <Image source={{ uri }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
+      {uri ? <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
       <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
         <View style={styles.byline}>
           <Avatar url={post.author?.avatarUrl} name={post.author?.name} size={22} />

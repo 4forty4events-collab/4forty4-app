@@ -20,6 +20,7 @@ import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { Spinner } from '../components/ui/Spinner';
+import { imageVariant } from '../lib/images/variants';
 
 const TABS = [
   { key: 'venues', label: 'Venues' },
@@ -170,7 +171,7 @@ export default function ManageScreen({ navigation }) {
       <View style={styles.row}>
         <TouchableOpacity style={styles.rowMain} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: item.kind })}>
           {thumb ? (
-            <Image source={{ uri: thumb }} style={styles.thumb} />
+            <Image source={{ uri: imageVariant(thumb, 'card') }} style={styles.thumb} />
           ) : (
             <View style={[styles.thumb, styles.thumbPlaceholder]}>
               <AppText variant="caption" color={colors.textLo}>{item.kind === 'event' ? 'EVT' : 'PLC'}</AppText>

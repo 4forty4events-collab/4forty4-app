@@ -10,6 +10,7 @@ import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { imageVariant } from '../lib/images/variants';
 
 const MARKETS = [['DZ', 'Algeria'], ['ZW', 'Zimbabwe']];
 
@@ -170,7 +171,7 @@ export default function CreateDropScreen({ navigation }) {
               full={false}
               style={styles.pickBtn}
             />
-            {coverImageUrl ? <Image source={{ uri: coverImageUrl }} style={styles.thumb} /> : null}
+            {coverImageUrl ? <Image source={{ uri: imageVariant(coverImageUrl, 'card') }} style={styles.thumb} /> : null}
           </View>
         </View>
 

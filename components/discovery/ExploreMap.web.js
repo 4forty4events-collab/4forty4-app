@@ -229,7 +229,7 @@ export function ExploreMap({
       {selected && !selectedExp ? (
         <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={t('travel.openPlace', { title: selected.title })}>
           {selected.imageUrl ? (
-            <Image source={{ uri: imageVariant(selected.imageUrl, 'w800') }} style={styles.cardImg} />
+            <Image source={{ uri: imageVariant(selected.imageUrl, 'card') }} style={styles.cardImg} />
           ) : (
             <View style={[styles.cardImg, { backgroundColor: CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other }]} />
           )}

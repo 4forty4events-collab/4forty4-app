@@ -100,7 +100,7 @@ function Viewer({ photos, start, onClose, color, title }) {
           page={page}
           onPage={setPage}
           renderPhoto={(uri) => (
-            <CoverImage uri={uri} variant="w1600"
+            <CoverImage uri={uri} variant="full"
                 spinner resizeMode="contain" fallbackColor={color} style={{ width, height }} />
           )}
         />
@@ -155,7 +155,7 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title, who
               <CoverImage
                 uri={uri}
                 style={{ width, aspectRatio: ratio, maxHeight }}
-                variant="w1600"
+                variant="hero"
                 spinner
                 fallbackColor={color}
                 label={i === 0 ? label : null}
@@ -169,7 +169,7 @@ export function HeroGallery({ photos, ratio, maxHeight, color, label, title, who
             uri={photos[0]}
             style={{ width: '100%', aspectRatio: whole ? ratio : Math.max(1.2, ratio), maxHeight }}
             resizeMode={whole ? 'contain' : 'cover'}
-            variant="w1600"
+            variant="hero"
             spinner
             fallbackColor={color}
             label={label}

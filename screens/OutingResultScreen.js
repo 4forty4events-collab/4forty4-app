@@ -28,7 +28,7 @@ function StopRow({ index, item, currency, onPress }) {
         <View style={styles.stopLine} />
       </View>
       {item.imageUrl
-        ? <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.stopImg} />
+        ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} />
         : <View style={[styles.stopImg, { backgroundColor: catColor }]} />}
       <View style={styles.stopBody}>
         <AppText variant="caption" color={colors.accent2}>{slot.emoji} {t(`arch.s_${slot.key}`)}</AppText>

@@ -4,6 +4,7 @@ import { Icon } from '../ui/Icon';
 import { Avatar, timeAgo } from './PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 const VERB_ICON = { reviewed: 'star', shared_collection: 'bookmark', followed: 'heart' };
 
@@ -32,7 +33,7 @@ export function ActivityRow({ activity, onOpen, onOpenActor }) {
         <AppText variant="caption" color={colors.textMute}>{timeAgo(activity.created_at, t)}</AppText>
       </View>
       {activity.target_image
-        ? <Image source={{ uri: activity.target_image }} style={styles.thumb} />
+        ? <Image source={{ uri: imageVariant(activity.target_image, 'card') }} style={styles.thumb} />
         : <View style={styles.badge}><Icon name={VERB_ICON[activity.verb] ?? 'spark'} size={16} color={colors.textLo} /></View>}
     </Pressable>
   );

@@ -65,7 +65,7 @@ export default function PublicCollectionScreen({ route, navigation }) {
             return (
               <Pressable style={[styles.tile, { width: tileW }]} onPress={() => navigation.navigate('ListingDetail', { item })} accessibilityRole="link" accessibilityLabel={item.title}>
                 {item.imageUrl
-                  ? <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={styles.tileImage} />
+                  ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.tileImage} />
                   : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText></View>}
                 <Scrim style={{ top: '40%' }} />
                 <View style={styles.tileCaption}><AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText></View>

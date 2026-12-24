@@ -4,6 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space } from '../../lib/theme';
+import { imageVariant } from '../../lib/images/variants';
 
 const RING = [colors.mark, colors.mark]; // lime ring = a story you haven't opened
 
@@ -16,7 +17,7 @@ function initialOf(name) {
 function StoryAvatar({ url, name, ring = true, size = 62 }) {
   const inner = size - 6;
   const body = url
-    ? <Image source={{ uri: url }} style={{ width: inner, height: inner, borderRadius: inner / 2 }} />
+    ? <Image source={{ uri: imageVariant(url, 'card') }} style={{ width: inner, height: inner, borderRadius: inner / 2 }} />
     : <View style={[styles.fallback, { width: inner, height: inner, borderRadius: inner / 2 }]}><AppText color={colors.onAccent}>{initialOf(name)}</AppText></View>;
   return ring ? (
     <LinearGradient colors={RING} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={[styles.ring, { width: size, height: size, borderRadius: size / 2 }]}>

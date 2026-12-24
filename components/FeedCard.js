@@ -29,7 +29,7 @@ function priceLine(item) {
 
 function ImageBlock({ item, height }) {
   if (item.imageUrl) {
-    return <Image source={{ uri: imageVariant(item.imageUrl, 'w800') }} style={[styles.image, { height }]} />;
+    return <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={[styles.image, { height }]} />;
   }
   const color = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
   return (

@@ -5,6 +5,7 @@ import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { setMerchOrderStatus, updateMerchOrder, deleteMerchOrder } from '../../lib/merch/merchRepository';
 import { ORDER_STATUSES, ORDER_STATUS_LABEL, orderStatusColor, formatOrderDate } from './orderMeta';
+import { imageVariant } from '../../lib/images/variants';
 
 // Admin order detail + actions. Status changes apply immediately; customer details and the
 // note are editable then saved; delete removes the order. `onChanged` reloads the list.
@@ -66,7 +67,7 @@ export function OrderDetailSheet({ order, onClose, onChanged }) {
               {/* Summary */}
               <View style={styles.head}>
                 {order.imageUrl
-                  ? <Image source={{ uri: order.imageUrl }} style={styles.thumb} />
+                  ? <Image source={{ uri: imageVariant(order.imageUrl, 'card') }} style={styles.thumb} />
                   : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={order.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={2}>{order.itemName}</AppText>

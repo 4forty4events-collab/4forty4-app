@@ -7,6 +7,7 @@ import { setHelpful } from '../../lib/community/communityRepository';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { PersonSafetySheet } from '../safety/PersonSafetySheet';
+import { imageVariant } from '../../lib/images/variants';
 
 function initials(name) {
   return (name?.trim()?.[0] ?? '?').toUpperCase();
@@ -40,7 +41,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
       <View style={styles.head}>
         <TouchableOpacity style={styles.identity} onPress={openProfile} activeOpacity={0.7} disabled={!navigation || !authorId}>
           {review.author?.avatarUrl
-            ? <Image source={{ uri: review.author.avatarUrl }} style={styles.avatar} />
+            ? <Image source={{ uri: imageVariant(review.author.avatarUrl, 'card') }} style={styles.avatar} />
             : <View style={[styles.avatar, styles.avatarFallback]}><AppText color="#fff" style={styles.avatarInitial}>{initials(review.author?.name)}</AppText></View>}
           <View style={styles.headText}>
             <View style={styles.nameRow}>
@@ -82,7 +83,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
 
       {review.photoUrls?.length ? (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.photos}>
-          {review.photoUrls.map((uri, i) => <Image key={i} source={{ uri }} style={styles.photo} />)}
+          {review.photoUrls.map((uri, i) => <Image key={i} source={{ uri: imageVariant(uri, 'card') }} style={styles.photo} />)}
         </ScrollView>
       ) : null}
 

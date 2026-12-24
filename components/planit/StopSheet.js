@@ -24,6 +24,7 @@ import { todayHoursText, hoursStatus } from '../../lib/live/venueHours';
 import { CustomPlaceForm } from './CustomPlaceForm';
 import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
+import { imageVariant } from '../../lib/images/variants';
 
 // One stop, everything you can do about it, without leaving the itinerary.
 //
@@ -161,7 +162,7 @@ export function StopSheet({
     <>
       <View style={styles.head}>
         {stop.coverImageUrl
-          ? <Image source={{ uri: stop.coverImageUrl }} style={styles.cover} />
+          ? <Image source={{ uri: imageVariant(stop.coverImageUrl, 'card') }} style={styles.cover} />
           : <View style={[styles.cover, styles.coverEmpty]}><Icon name="pin" size={22} color={colors.textMute} /></View>}
         <View style={{ flex: 1 }}>
           {stop.note ? <AppText variant="caption" color={colors.accent2}>{stop.note}</AppText> : null}
@@ -230,7 +231,7 @@ export function StopSheet({
     const impact = switchImpact(items, stop.id, a);
     return (
       <View key={a.id ?? a.targetId} style={styles.altRow}>
-        {a.coverImageUrl ? <Image source={{ uri: a.coverImageUrl }} style={styles.altThumb} /> : <View style={[styles.altThumb, styles.coverEmpty]} />}
+        {a.coverImageUrl ? <Image source={{ uri: imageVariant(a.coverImageUrl, 'card') }} style={styles.altThumb} /> : <View style={[styles.altThumb, styles.coverEmpty]} />}
         <View style={{ flex: 1, gap: 2 }}>
           <AppText variant="bodySemi" numberOfLines={1}>{a.title ?? t('stop.placeFallback')}</AppText>
           <AppText variant="caption" color={colors.textLo} numberOfLines={1}>

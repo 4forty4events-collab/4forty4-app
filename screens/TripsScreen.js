@@ -98,7 +98,7 @@ function OutingRow({ card, onPress }) {
 function OutingLead({ card, onPress, wide }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => [styles.lead, wide && styles.leadWide, pressed && { opacity: 0.9 }]}>
-      {card.cover ? <CoverImage uri={card.cover} variant="w1600" style={[styles.leadImg, wide && styles.leadImgWide]} fallbackColor={colors.forest} /> : null}
+      {card.cover ? <CoverImage uri={card.cover} variant="hero" style={[styles.leadImg, wide && styles.leadImgWide]} fallbackColor={colors.forest} /> : null}
       <View style={[styles.leadWords, wide && { flex: 1 }]}>
         <View style={styles.leadTop}>
           <Leaf card={card} size="lg" />
