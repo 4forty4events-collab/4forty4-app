@@ -35,8 +35,8 @@ for (const m of html.matchAll(re)) {
 const lines = [
   `-- generated ${new Date().toISOString()} from ${PAGE}; ${rows.length} upcoming`,
   'begin;',
-  ...rows.map((r) => `insert into public.events (title, description, category, cover_image_url, start_time, city, market, currency, tags, source_url, source_name)
-values (${sql(r.title)}, ${sql([r.description, "Opéra d'Alger Boualem Bessaïh, Ouled Fayet."].filter(Boolean).join(' '))}, ${sql(CAT(r.label))}, ${sql(r.image)}, ${sql(r.start)}, 'Algiers', 'DZ', 'DZD', array[${sql(r.label)}], ${sql(r.url)}, 'operaalger.dz')
+  ...rows.map((r) => `insert into public.events (venue_id, title, description, category, cover_image_url, start_time, city, market, currency, tags, source_url, source_name)
+values ((select id from public.venues where name = 'Opéra d''Alger Boualem Bessaïh' and is_stub = false limit 1), ${sql(r.title)}, ${sql(r.description || null)}, ${sql(CAT(r.label))}, ${sql(r.image)}, ${sql(r.start)}, 'Algiers', 'DZ', 'DZD', array[${sql(r.label)}], ${sql(r.url)}, 'operaalger.dz')
 on conflict (source_url, start_time) where source_url is not null do nothing;`),
   'commit;',
 ];
