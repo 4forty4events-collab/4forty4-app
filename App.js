@@ -366,7 +366,14 @@ function RootNavigator() {
       <ConnectivityBar current={current} onOpen={() => navigationRef.navigate('Offline')} />
       <Stack.Navigator
         initialRouteName="Main"
-        screenOptions={{ headerShown: false, ...motionOptions }}
+        // headerMode 'float' (web): with the default ('screen'), a stack card that fills the whole
+        // body - every phone-width screen, where there is no desktop rail - switches to React
+        // Navigation's "page" mode (min-height: 100%, no overflow) and expects document.body
+        // to scroll. Our body is overflow: hidden (public/index.html), so place pages, outings
+        // and every other pushed screen could not scroll at all on phones. 'float' keeps the
+        // card bounded so each screen's own ScrollView scrolls. Headers are hidden, so nothing
+        // else changes.
+        screenOptions={{ headerShown: false, ...(Platform.OS === 'web' ? { headerMode: 'float' } : null), ...motionOptions }}
         screenLayout={({ route, children }) => <DesktopFrame routeName={route.name}>{children}</DesktopFrame>}
       >
         <Stack.Screen name="Main" component={MainTabs} />
