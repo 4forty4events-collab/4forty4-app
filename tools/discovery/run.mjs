@@ -340,6 +340,7 @@ const handlers = {
   'first-party': async () => (await import('./lib/firstparty.mjs')).firstParty(db, { log, minutes: Number(opt('minutes', 9)), geocodeBudget: Number(opt('geocodes', 300)) }),
   'open-pair': async () => (await import('./lib/open-pair.mjs')).openPair(db, { log }),
   'commons-search': async () => (await import('./lib/images.mjs')).commonsSearch(db, { log, minutes: Number(opt('minutes', 1e6)) }),
+  'commons-search-ids': async () => (await import('./lib/images.mjs')).commonsSearch(db, { log, minutes: Number(opt('minutes', 1e6)), ids: JSON.parse(fs.readFileSync(opt('ids'), 'utf8')) }),
   openverse: async () => (await import('./lib/openverse.mjs')).openverse(db, { log, minutes: Number(opt('minutes', 1e6)) }),
   'tenant-tier': async () => (await import('./lib/tenant-tier.mjs')).tenantTier(db, { log, minutes: Number(opt('minutes', 1e6)) }),
   'website-tier': async () => (await import('./lib/website-tier.mjs')).websiteTier(db, { log, minutes: Number(opt('minutes', 1e6)) }),

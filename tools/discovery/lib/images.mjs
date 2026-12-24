@@ -110,11 +110,15 @@ export async function imageGaps(db, { log = console.log, limit = 100000, minutes
 // Commons full-text search by name (files without coordinates are invisible to geosearch). A file is
 // a candidate when its title names the venue (own words) and carries an Algiers marker or the
 // commune; licence and size come from the imageinfo step of imageGaps (rows with width null).
-export async function commonsSearch(db, { log = console.log, minutes = 1e6, categories = ['culture', 'outdoor', 'hotel', 'sports', 'entertainment', 'shopping', 'nightlife', 'wellness', 'restaurant', 'cafe'] } = {}) {
+// ids: search exactly these venues (e.g. ones whose only cover came from the retired Google import), whatever their cover state
+export async function commonsSearch(db, { log = console.log, minutes = 1e6, categories = ['culture', 'outdoor', 'hotel', 'sports', 'entertainment', 'shopping', 'nightlife', 'wellness', 'restaurant', 'cafe'], ids = null } = {}) {
   const until = Date.now() + minutes * 60e3;
   setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
   db.exec("create table if not exists commons_search_checked (venue_id text primary key, at text default (datetime('now')), hits integer)");
-  const venues = db.prepare(`select venue_id, name, category, address from catalog where has_cover = 0 and category in (${categories.map(() => '?').join(',')})
+  const venues = ids
+    ? db.prepare(`select venue_id, name, category, address from catalog where venue_id in (select value from json_each(?))
+        and venue_id not in (select venue_id from commons_search_checked)`).all(JSON.stringify(ids))
+    : db.prepare(`select venue_id, name, category, address from catalog where has_cover = 0 and category in (${categories.map(() => '?').join(',')})
     and venue_id not in (select venue_id from commons_search_checked) order by case category when 'culture' then 0 when 'outdoor' then 1 when 'hotel' then 2 when 'sports' then 3 else 4 end`).all(...categories);
   const ins = db.prepare(`insert or ignore into image_candidates(venue_id, source, url, page_url, title, match, confidence, status) values (?,?,?,?,?,?,?,'found')`);
   const done = db.prepare('insert or replace into commons_search_checked(venue_id, hits) values (?,?)');
