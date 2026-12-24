@@ -149,9 +149,9 @@ export default function OutingResultScreen({ route, navigation }) {
         <View style={styles.center}>
           <AppText variant="title" style={styles.centerText}>{t('arch.nothingFits')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>
-            {t('arch.nothingFitsBody')}
+            {result?.listedCount > 0 && result?.candidateCount === 0 ? t('arch.nothingOpenBody') : t('arch.nothingFitsBody')}
           </AppText>
-          <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => navigation.goBack()} />
+          <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Architect'))} />
         </View>
       ) : (
         <>
