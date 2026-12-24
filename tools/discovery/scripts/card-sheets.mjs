@@ -8,11 +8,20 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 const require = createRequire(new URL('../data/ml/package.json', import.meta.url));
 const sharp = require('sharp');
+import { execFile } from 'node:child_process';
+function curlGet(url) {
+  return new Promise((resolve, reject) => execFile('curl', ['-sL', '--connect-timeout', '30', '--max-time', String(TIMEOUT_MS / 1000 + 15), '-A', 'Mozilla/5.0 (compatible; PurdayCatalogueBot/1.0; +https://purday.app)', '-e', 'https://purday.app/', '-w', '\n@@%{http_code} %{content_type}', url],
+    { encoding: 'buffer', maxBuffer: 40e6 }, (e, out) => {
+      if (!out || !out.length) return reject(Object.assign(new Error('fetch failed'), { name: e?.killed ? 'AbortError' : 'Error' }));
+      const k = out.lastIndexOf('\n@@'); const tail = out.slice(k + 3).toString().split(' ');
+      resolve({ buf: out.slice(0, k), status: Number(tail[0]), type: tail[1] || null });
+    }));
+}
 
 const args = process.argv.slice(2);
 const out = args[args.indexOf('--out') + 1];
 const queues = args.filter((a, i) => a !== '--out' && args[i - 1] !== '--out');
-const FAST_MS = 8000, TIMEOUT_MS = 15000, MIN_W = 500, PAR = 12;
+const FAST_MS = Number(process.env.FAST_MS || 8000), TIMEOUT_MS = 15000, MIN_W = 500, PAR = Number(process.env.PAR || 12);
 fs.mkdirSync(out, { recursive: true });
 
 const items = queues.flatMap((f) => JSON.parse(fs.readFileSync(f, 'utf8')));
@@ -22,13 +31,10 @@ async function one(it) {
   const t0 = Date.now();
   const r = { ...it, ok: false };
   try {
-    const ac = new AbortController();
-    const tm = setTimeout(() => ac.abort(), TIMEOUT_MS);
-    const res = await fetch(it.thumb_url, { signal: ac.signal, headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PurdayCatalogueBot/1.0; +https://purday.app)', Referer: 'https://purday.app/' } });
-    const buf = Buffer.from(await res.arrayBuffer());
-    clearTimeout(tm);
-    r.ms = Date.now() - t0; r.bytes = buf.length; r.status = res.status; r.type = res.headers.get('content-type');
-    if (!res.ok) { r.why = `http ${res.status}`; return results.push(r); }
+    // curl (no shell): Node's fetch gives up connecting after 10 s, which this network often needs.
+    const { buf, status, type } = await curlGet(it.thumb_url);
+    r.ms = Date.now() - t0; r.bytes = buf.length; r.status = status; r.type = type;
+    if (status < 200 || status >= 300) { r.why = `http ${status}`; return results.push(r); }
     const meta = await sharp(buf).metadata();
     r.w = meta.width; r.h = meta.height; r.format = meta.format;
     if (!['jpeg', 'webp', 'png', 'avif'].includes(meta.format)) r.why = `format ${meta.format}`;

@@ -4,7 +4,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocation } from '../providers/LocationProvider';
 import { defaultCurrency } from '../lib/plans';
-import { VIBES, WHO, WHEN, budgetPresets, vibeByKey, outingTitle } from '../lib/architect/intents';
+import { VIBES, WHO, WHEN, budgetPresets } from '../lib/architect/intents';
+import { outingParams } from '../lib/architect/outingLink';
+import { setOutingNear } from '../lib/architect/outingNear';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
@@ -35,19 +37,12 @@ export default function ArchitectScreen({ navigation }) {
   };
 
   const plan = () => {
-    navigation.navigate('OutingResult', {
-      spec: {
-        market,
-        planType: 'single_day',
-        budget: budgetValue,
-        currency,
-        categories: vibeByKey(vibe).categories,
-        near: nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null,
-        who, vibe, when,
-        // English keeps its original phrasing; French/Arabic need their own word order.
-        title: language === 'en' ? outingTitle(who, vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${vibe}`), who: t(`arch.tw_${who ?? 'none'}`) }).trim(),
-      },
-    });
+    // The address carries only the choices; a position never goes into a URL.
+    setOutingNear(nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null);
+    navigation.navigate('OutingResult', outingParams({
+      market, budget: budgetValue, currency, who, vibe, when,
+      near: nearMe && coords ? true : null,
+    }));
   };
 
   return (

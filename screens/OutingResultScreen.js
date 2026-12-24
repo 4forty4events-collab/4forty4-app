@@ -1,9 +1,12 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
-import { composeOuting } from '../lib/plans';
+import { composeOuting, restoreOuting } from '../lib/plans';
+import { specFromParams, decodeStops, encodeStops, outingParams } from '../lib/architect/outingLink';
+import { getOutingNear } from '../lib/architect/outingNear';
+import { outingTitle } from '../lib/architect/intents';
 import { createGroupTrip, addTripItems, setTripBudget } from '../lib/coordination/coordinationRepository';
 import { slotFor } from '../lib/architect/intents';
 import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
@@ -46,9 +49,17 @@ function StopRow({ index, item, currency, onPress }) {
 // Reshuffle remembers every place shown in this session and asks for different ones; when a
 // kind of place has run out, the screen says so rather than passing repeats off as new.
 export default function OutingResultScreen({ route, navigation }) {
-  const spec = route.params?.spec;
   const { session } = useSession();
-  const { t, isRTL } = useLocale();
+  const { t, isRTL, language } = useLocale();
+  // Everything comes from the address (see lib/architect/outingLink): a refresh or a shared
+  // link rebuilds the same request, and `stops` reopens the same composed outing.
+  const p = route.params ?? {};
+  const spec = useMemo(() => {
+    const sp = specFromParams(p, { near: getOutingNear() });
+    const title = language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
+    return { ...sp, title };
+  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, language]); // eslint-disable-line react-hooks/exhaustive-deps
+  const initialStops = useRef(decodeStops(p.stops));
   const userId = session?.user?.id ?? null;
 
   const [loading, setLoading] = useState(true);
@@ -61,15 +72,24 @@ export default function OutingResultScreen({ route, navigation }) {
     setLoading(true);
     setError(null);
     try {
-      const r = await composeOuting({ ...spec, exclude: seen.current }, normalizeVenue, normalizeEvent);
-      r.picked.forEach((p) => seen.current.add(`${p.kind}-${p.id}`));
+      let r;
+      if (initialStops.current.length) {
+        // Opened from a link or refreshed: show exactly those stops.
+        r = await restoreOuting({ stops: initialStops.current, budget: spec.budget, near: spec.near }, normalizeVenue, normalizeEvent);
+        initialStops.current = [];
+        if (!r.picked.length) { setError(t('arch.linkGone')); setResult(null); return; }
+      } else {
+        r = await composeOuting({ ...spec, exclude: seen.current }, normalizeVenue, normalizeEvent);
+        if (r.picked.length) navigation.setParams({ stops: encodeStops(r.picked) });
+      }
+      r.picked.forEach((x) => seen.current.add(`${x.kind}-${x.id}`));
       setResult(r);
     } catch (e) {
       setError(e?.message ?? t('arch.buildErr'));
     } finally {
       setLoading(false);
     }
-  }, [spec]);
+  }, [spec]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { compose(); }, [compose]);
 
@@ -100,7 +120,9 @@ export default function OutingResultScreen({ route, navigation }) {
     const lines = picks.map((p, i) => `${i + 1}. ${p.title}`).join('\n');
     const unpriced = picks.filter((p) => p.priceKnown === false).length;
     const cost = `~${result.spent} ${spec.currency}${unpriced ? t('arch.shareUnpriced', { n: unpriced }) : ''}`;
-    shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${lines}\n${cost}` });
+    // The link reopens these stops; it never includes a position.
+    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, near: null }, picks)).toString()}`;
+    shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${lines}\n${cost}`, url });
   };
 
   return (
@@ -146,13 +168,19 @@ export default function OutingResultScreen({ route, navigation }) {
               <AppText variant="meta" color={colors.textLo}>
                 {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
               </AppText>
+              {result.missing > 0 ? (
+                <AppText variant="meta" color={colors.textLo}>{t('arch.linkMissing', { n: result.missing })}</AppText>
+              ) : null}
+              {spec.nearAsked && !spec.near ? (
+                <AppText variant="meta" color={colors.textLo}>{t('arch.nearLost')}</AppText>
+              ) : null}
               {result.recycled > 0 ? (
                 <AppText variant="meta" color={colors.textLo}>{t('arch.recycled', { n: result.recycled })}</AppText>
               ) : null}
             </View>
 
             {picks.map((item, i) => (
-              <StopRow key={`${item.kind}-${item.id}`} index={i} item={item} currency={spec.currency} onPress={() => navigation.navigate('ListingDetail', { item })} />
+              <StopRow key={`${item.kind}-${item.id}`} index={i} item={item} currency={spec.currency} onPress={() => navigation.navigate('ListingDetail', { kind: item.kind === 'event' ? 'event' : 'venue', id: item.id })} />
             ))}
 
             <AppText variant="caption" color={colors.textMute} style={styles.foot}>{t('arch.foot')}</AppText>

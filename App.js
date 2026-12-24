@@ -5,7 +5,7 @@ import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { dismissBootScreen } from './lib/boot'
 import { GestureRoot } from './components/ui/GestureRoot'
-import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions } from '@react-navigation/native'
+import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions, getPathFromState } from '@react-navigation/native'
 import { fontAssets, colors, isDark, useReducedMotion, useLayout } from './lib/theme'
 import { createStackNavigator } from '@react-navigation/stack'
 import { dur, ease, travel } from './lib/motion'
@@ -182,8 +182,32 @@ const navTheme = {
 // as soon as the app is installed; the https prefix is future-proofing for when a web
 // host serves apple-app-site-association / assetlinks.json (universal links). Shared
 // collections resolve by slug; a profile link opens the public profile.
+// Addresses carry only plain values. Screens are often opened with a whole object in their
+// params (a place card passes `item`); left alone, the address became
+// /p/undefined/undefined?item=[object Object], so a refresh or a shared link failed. Place
+// routes take kind and id from the item; any object-valued param stays in memory only.
+function addressParams(name, params) {
+  if (!params) return params;
+  const out = {};
+  const item = params.item && typeof params.item === 'object' ? params.item : null;
+  if (name === 'ListingDetail' && item && params.id == null && item.id) {
+    out.kind = item.kind === 'event' ? 'event' : 'venue';
+    out.id = item.id;
+  }
+  for (const [k, v] of Object.entries(params)) {
+    if (v == null || typeof v === 'object' || typeof v === 'function') continue;
+    out[k] = v;
+  }
+  return out;
+}
+function addressState(state) {
+  if (!state?.routes) return state;
+  return { ...state, routes: state.routes.map((r) => ({ ...r, params: addressParams(r.name, r.params), state: r.state ? addressState(r.state) : r.state })) };
+}
+
 const linking = {
   prefixes: ['fourty4://', 'https://purday.app'],
+  getPathFromState: (state, options) => getPathFromState(addressState(state), options),
   // Clean web addresses, so a refresh, a bookmark, the installed PWA and the sign-in
   // return all land on the same page. Screens not listed keep working; they just
   // don't get an address of their own.
@@ -206,6 +230,7 @@ const linking = {
       BlueprintPreview: 'blueprints/:tripId',
       Blueprints: 'blueprints',
       Architect: 'plan',
+      OutingResult: 'outing',
       Radar: 'radar',
       Search: 'search',
       Nearby: 'nearby',

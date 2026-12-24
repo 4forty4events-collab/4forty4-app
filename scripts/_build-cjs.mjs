@@ -30,6 +30,8 @@ const FILES = [
   'lib/coordination/expenses.js',
   'lib/images/variants.js',
   'lib/architect/select.js',
+  'lib/architect/intents.js',
+  'lib/architect/outingLink.js',
   'lib/images/derivativeIndex.js',
 ];
 for (const f of FILES) {
