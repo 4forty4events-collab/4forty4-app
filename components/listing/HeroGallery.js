@@ -120,11 +120,13 @@ function Viewer({ photos, start, onClose, color, title }) {
 }
 
 // photos: listing image URLs (first = hero). ratio: the hero's natural aspect ratio.
-export function HeroGallery({ photos, ratio, maxHeight, color, label, title, whole }) {
+export function HeroGallery({ photos, ratio, maxHeight, color, label, title, whole, onPage }) {
   const { t } = useLocale();
   const { contentW, gutter, isDesktop } = useLayout();
   const width = isDesktop ? contentW - gutter * 2 : contentW;
-  const [page, setPage] = useState(0);
+  const [page, setPageState] = useState(0);
+  // the parent shows the credit of the photo on screen
+  const setPage = useCallback((n) => { setPageState(n); onPage?.(n); }, [onPage]);
   const [viewerAt, setViewerAt] = useState(null);
   const ref = useRef(null);
   const many = photos.length > 1;

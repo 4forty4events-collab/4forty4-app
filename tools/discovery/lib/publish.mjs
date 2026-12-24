@@ -112,7 +112,11 @@ ${vals}
       where e.location is not null
         and st_dwithin(e.location, st_setsrid(st_makepoint(c.lng, c.lat), 4326)::geography, c.dup_radius)
         -- a tenant's " – <parent>" suffix is Purday's, not part of its name
-        and similarity(public.f_unaccent(lower(e.name)), public.f_unaccent(lower(regexp_replace(c.name, ' – [^–]+$', '')))) >= 0.45
+        -- distinctive words only: "Restaurant Zephyr" is not "Restaurant Orion"
+        and similarity(btrim(regexp_replace(public.f_unaccent(lower(e.name)), '\\m(restaurant|resto|cafe|coffee|caf|hotel|pizzeria|snack|patisserie|boulangerie|salon|the|le|la|les|el|de|du|des|d|l)\\M', ' ', 'g')), btrim(regexp_replace(public.f_unaccent(lower(regexp_replace(c.name, ' – [^–]+$', ''))), '\\m(restaurant|resto|cafe|coffee|caf|hotel|pizzeria|snack|patisserie|boulangerie|salon|the|le|la|les|el|de|du|des|d|l)\\M', ' ', 'g'))) >= 0.45
+        -- a tenant is not a duplicate of its parent complex: "Zephyr Orion Mall" (restaurant) vs "Orion Mall" (the mall)
+        and (e.category = coalesce(c.force_category, public.resolve_category(c.raw_category, c.name))
+             or similarity(btrim(regexp_replace(public.f_unaccent(lower(e.name)), '\\m(restaurant|resto|cafe|coffee|caf|hotel|pizzeria|snack|patisserie|boulangerie|salon|the|le|la|les|el|de|du|des|d|l)\\M', ' ', 'g')), btrim(regexp_replace(public.f_unaccent(lower(regexp_replace(c.name, ' – [^–]+$', ''))), '\\m(restaurant|resto|cafe|coffee|caf|hotel|pizzeria|snack|patisserie|boulangerie|salon|the|le|la|les|el|de|du|des|d|l)\\M', ' ', 'g'))) >= 0.8)
       limit 1) as near_dup
   from c
 ), ins as (
@@ -219,8 +223,21 @@ export function websiteCandidates(db, { log = console.log, file = 'website_confi
   return { candidates: out, stats: st };
 }
 
-export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..') } = {}) {
-  const { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : tier === 'openpair' ? websiteCandidates(db, { log, file: 'open_pair.jsonl' }) : tier === 'directory' ? websiteCandidates(db, { log, file: 'parent_directory.jsonl' }) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+// First-party (level B) candidates publish only after a person's review decision in
+// data/firstparty/review.json: approve (optionally force_category / parent), reject or hold, with the reason.
+function reviewed(x) {
+  let rev = {}; try { rev = JSON.parse(fs.readFileSync(path.join(DATA, 'firstparty', 'review.json'), 'utf8')); } catch { /* nothing reviewed */ }
+  const candidates = x.candidates.filter((r) => rev[r.gid]?.decision === 'approve').map((r) => {
+    const d = rev[r.gid]; let out = d.force_category ? { ...r, force_category: d.force_category } : r;
+    if (d.parent) out = { ...out, address: [d.parent, r.address].filter(Boolean).join(', '), attributions: [...out.attributions, { field: 'parent', source: 'website', ref: d.parent, licence: null, at: null }] };
+    return out;
+  });
+  return { candidates, stats: { ...x.stats, approved: candidates.length, unreviewed: x.candidates.filter((r) => !rev[r.gid]).length } };
+}
+
+export function publish(db, { apply = false, tier = 'open', batchSize = 200, log = console.log, root = path.resolve(DATA, '..', '..', '..'), only = null } = {}) {
+  let { candidates, stats } = tier === 'google' ? buildGoogleCandidates(db, { log }) : tier === 'website' ? websiteCandidates(db, { log }) : tier === 'tenant' ? websiteCandidates(db, { log, file: 'tenant_confirmed.jsonl' }) : tier === 'openpair' ? websiteCandidates(db, { log, file: 'open_pair.jsonl' }) : tier === 'firstparty' ? reviewed(websiteCandidates(db, { log, file: 'firstparty_B.jsonl' })) : tier === 'directory' ? ((x) => ({ ...x, candidates: x.candidates.map((r) => ({ ...r, force_category: r.force_category ?? r.raw_category })) }))(websiteCandidates(db, { log, file: 'parent_directory.jsonl' })) : buildCandidates(db, { log, agencies: tier === 'open+agencies' });
+  if (only) candidates = candidates.filter((c) => only.includes(c.gid)); // hand-checked recoveries only
   const batchId = `discovery-algiers-${tier === 'open' ? '' : tier.replace('+', '-') + '-'}${new Date().toISOString().slice(0, 10)}`;
   const dir = path.join(DATA, 'import', batchId); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'candidates.jsonl'), candidates.map((c) => JSON.stringify(c)).join('\n') + '\n');

@@ -17,6 +17,7 @@ import { nameInText, FREE, NO_CREDIT } from '../tools/discovery/lib/images.mjs';
 import { SWEEP_TERMS, TENANT_TERMS } from '../tools/discovery/lib/sweep.mjs';
 import { handleOf, handleAgreement, classify, suitability, publishable, categoryFit } from '../tools/discovery/lib/instagram.mjs';
 import { ownWords, namedOnSite } from '../tools/discovery/lib/tenant-tier.mjs';
+import { siteCoords, sitePhones, siteNames, streetsAgree, level } from '../tools/discovery/lib/firstparty.mjs';
 import { DatabaseSync } from 'node:sqlite';
 
 let p = 0, f = 0; const ok = (n, c, d = '') => { c ? p++ : (f++, console.log('FAIL', n, d)); };
@@ -170,4 +171,12 @@ ok('category rubric: a promo flyer ranks below a dish photo for a restaurant', c
 // tenants named on the parent's own site
 ok('tenant confirmation uses the tenant\'s own words, not the parent\'s', JSON.stringify(ownWords('Zephyr Lounge Hotel Orion', 'Hotel Orion')) === JSON.stringify(['zephyr']) && namedOnSite('Zephyr Lounge Hotel Orion', 'Hotel Orion', new Set(['zephyr', 'lounge'])) && !namedOnSite('Hotel Orion Restaurant', 'Hotel Orion', new Set(['orion'])));
 ok('batch SQL: open-data and parent-site records get no Google Maps link, and tenants dedupe over 600 m without their parent suffix', (() => { const sql = batchSql([{ gid: 'parentsite:example.dz:zephyr', name: 'Zephyr – Orion Mall', raw_category: 'restaurant', lat: 36.7, lng: 3.0, attributions: [] }], 'b'); return /case when gid like 'osm:%' or gid like 'parentsite:%' then null/.test(sql) && /, 600\)/.test(sql) && /regexp_replace\(c\.name/.test(sql); })());
+// first-party verification route (invented names)
+ok('a tenant never takes its parent complex\'s identity: a restaurant cannot link to a mall or hotel record', !kindsAgree('food', 'shopping_mall', 'Orion Shopping Center') && !kindsAgree('food', 'hotel', 'Hotel Orion') && kindsAgree('shopping', 'shopping_mall', 'Orion Shopping Center') && kindsAgree('stay', 'hotel', 'Hotel Orion') && kindsAgree('food', 'restaurant', 'Zephyr'));
+ok('coordinates the business publishes: JSON-LD geo, embedded Google maps and map links; outside Algeria ignored', (() => { const c = siteCoords('{"latitude": "36.7512","longitude":"3.0412"} <iframe src="https://www.google.com/maps/embed?pb=!1m18!2d3.0501234!3d36.7601234!2m3"></iframe> <a href="https://maps.google.com/?q=48.8566,2.3522">'); return c.length === 2 && c[0].how === 'JSON-LD geo' && Math.abs(c[1].lat - 36.7601234) < 1e-6 && Math.abs(c[1].lng - 3.0501234) < 1e-6; })());
+ok('site phones normalise to the listing\'s phone key', sitePhones('Appelez-nous: 0555 12 34 56 <a href="tel:+213 21 91 22 33">').includes(phoneKey('0555123456')) && sitePhones('<a href="tel:+213 21 91 22 33">x</a>').includes(phoneKey('021912233')));
+ok('site names come from title, og:site_name and JSON-LD', siteNames('<title>Zephyr | Accueil</title><meta property="og:site_name" content="Zephyr Lounge">').length === 2);
+ok('a printed address confirms a pin only when it shares the street with the listing', streetsAgree('12 Rue des Glycines, Hydra', '12 Rue des Glycines, Hydra 16035') && !streetsAgree('Rue Didouche Mourad', '5 Boulevard Krim Belkacem') && !streetsAgree('Hydra, Alger', 'Hydra'));
+ok('evidence levels: identity + location = B, identity only = C, nothing = D', level({ identity: 'x', location: 'y' }) === 'B' && level({ identity: 'x' }) === 'C' && level({}) === 'D');
+ok('batch SQL: a tenant is not a near-duplicate of its parent of another category', /e\.category = coalesce\(c\.force_category/.test(batchSql([{ gid: 'g', name: 'Zephyr', raw_category: 'restaurant', lat: 36.7, lng: 3, attributions: [] }], 'b')));
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

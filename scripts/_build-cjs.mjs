@@ -16,6 +16,7 @@ const FILES = [
   'lib/i18n/errors.js',
   'lib/notifications/links.js',
   'lib/coordination/shortlistRank.js',
+  'lib/discovery/searchIntent.js',
   'lib/live/progress.js',
   'lib/live/venueHours.js',
   'lib/live/companion.js',

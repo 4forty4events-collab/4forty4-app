@@ -38,6 +38,7 @@ import { CoverImage } from '../components/ui/CoverImage';
 import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
 import { PhotoCredit } from '../components/listing/PhotoCredit';
+import { ParentPlace } from '../components/listing/ParentPlace';
 import { eventStatus } from '../lib/events/status';
 import { DateSlab } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
@@ -167,6 +168,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   const heroMaxHeight = isDesktop ? Math.min(460, Math.round(height * 0.52)) : isEvent ? (Platform.OS === 'web' ? Math.round(height * 0.7) : undefined) : Math.round(height * 0.42);
   const gallery = item.imageUrls?.length ? item.imageUrls : (item.imageUrl ? [item.imageUrl] : []);
   const [ratio, setRatio] = React.useState(DEFAULT_RATIO);
+  const [photoAt, setPhotoAt] = React.useState(0); // which gallery photo is on screen (its credit shows)
 
   // Hero ratio drives the header height. For a single image (flyers/events) we
   // honor the natural ratio with contain so nothing is cropped; a multi-photo
@@ -199,9 +201,10 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           label={t(`now.c_${item.category ?? 'other'}`)}
           title={item.title}
           whole={isEvent}
+          onPage={setPhotoAt}
         />
       )}
-      {!isEvent && gallery.length > 0 ? <PhotoCredit venueId={item.id} /> : null}
+      {!isEvent && gallery.length > 0 ? <PhotoCredit venueId={item.id} url={gallery[photoAt] ?? gallery[0]} isCover={(photoAt ?? 0) === 0} /> : null}
 
       {/* Overlay sits inside the screen's top safe area (handled at root), so it
           renders below the status bar, not under it. */}
@@ -656,6 +659,7 @@ export default function ListingDetailScreen({ route, navigation }) {
               {isEvent ? <EventStatus status={status} /> : null}
               <AppText variant="display" accessibilityRole="header">{item.title}</AppText>
               <AppText variant="body" color={colors.textLo}>{kindLine}</AppText>
+              {!isEvent ? <ParentPlace venueId={item.id} /> : null}
             </View>
           </View>
           {!isEvent ? <OpenLine hours={item.hours} market={item.market} style={styles.metaBlock} /> : null}

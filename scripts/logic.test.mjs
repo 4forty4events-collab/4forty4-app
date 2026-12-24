@@ -308,6 +308,24 @@ t('weekRows: no hours -> nothing to show', () => { assert.deepEqual(weekRows(nul
   });
 }
 
+// search intent: a category word plus a place becomes a category filter + place text
+const { searchIntent } = load('lib/discovery/searchIntent.js');
+t('searchIntent: "restaurants in Chéraga" -> restaurant category + "chéraga"', () => {
+  assert.deepEqual(searchIntent('Restaurants in Chéraga'), { text: 'restaurant chéraga', categories: ['restaurant'] });
+  assert.deepEqual(searchIntent('activités Ben Aknoun').categories, ['entertainment', 'sports', 'outdoor', 'culture', 'wellness']);
+  assert.equal(searchIntent('cafés à Hydra').text, 'cafe hydra');
+  assert.deepEqual(searchIntent('things to do in Kouba'), { text: 'kouba kouba', categories: ['entertainment', 'sports', 'outdoor', 'culture', 'wellness'] });
+  assert.deepEqual(searchIntent('مطاعم الشراقة'), { text: 'restaurant الشراقة', categories: ['restaurant'] });
+});
+t('searchIntent leaves plain names and lone category words alone', () => {
+  assert.deepEqual(searchIntent('ZPH'), { text: 'ZPH', categories: null });
+  assert.deepEqual(searchIntent('Zephyr Lounge'), { text: 'Zephyr Lounge', categories: null });
+  assert.deepEqual(searchIntent('restaurants'), { text: 'restaurants', categories: null });
+  assert.deepEqual(searchIntent('Garden City', ['cafe']), { text: 'Garden City', categories: ['cafe'] });
+  assert.deepEqual(searchIntent('Restaurant Orion Brèche'), { text: 'Restaurant Orion Brèche', categories: null });
+  assert.deepEqual(searchIntent('Zephyr Lounge Hydra').categories, null);
+});
+
 const w = Math.max(...results.map((r) => r[1].length));
 for (const [s, n, m] of results) console.log(`  ${s}  ${n.padEnd(w)}  ${m}`);
 console.log(`\n${pass} passed, ${fail} failed`);

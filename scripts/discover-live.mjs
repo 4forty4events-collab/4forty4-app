@@ -12,6 +12,18 @@ const top = async (q) => (await rpc({ p_text: q, p_sort: 'relevance', p_limit: 2
 for (const [q, want] of [['Thailand Garden', 'Thailand Garden'], ['thailand garden', 'Thailand Garden'], ['Tailand Garden', 'Thailand Garden'], ['Rico Rico', 'Rico Rico'], ['rico rico kouba', 'Rico Rico'], ['Cosmopolitain', 'Cosmopolitain'], ['cosmopolitan', 'Cosmopolitain'], ['Palmette', 'Palmette'], ['حديقه الفردوس', 'حديقة الفردوس'], ['Le tunnel burger', 'Le tunnel burger'], ['Sofitel', 'Sofitel Algiers Hamma Garden']]) {
   const t = await top(q); ok(`search "${q}" ranks "${want}" first`, t[0] === want, t.slice(0, 3).join(' / '));
 }
+// chain branches stay separate; tenants are found by their own name and by their parent's
+const kfc = await rpc({ p_text: 'KFC', p_sort: 'relevance', p_limit: 20 });
+const kfcB = kfc.filter((r) => name(r) === 'KFC');
+ok('every KFC branch is its own venue', kfcB.length >= 4 && new Set(kfcB.map((r) => (r.item ?? r).address)).size === kfcB.length, kfcB.map((r) => (r.item ?? r).address).join(' / '));
+for (const [q, addr] of [['KFC City Center', 'City Center'], ['KFC Ben Aknoun', 'Ben Aknoun'], ['KFC Garden City', 'Garden City']]) { const r = await rpc({ p_text: q, p_sort: 'relevance', p_limit: 5 }); ok(`search "${q}" finds that branch first`, name(r[0]) === 'KFC' && ((r[0].item ?? r[0]).address ?? '').includes(addr), r.slice(0, 2).map(name).join(' / ')); }
+for (const [q, want] of [['Garden City', 'Garden City'], ['Broccoli', 'Broccoli'], ['Tartine', 'Tartine'], ['JW Steakhouse', 'JW Steakhouse']]) { const t = await top(q); ok(`search "${q}" ranks "${want}" first`, t[0] === want, t.slice(0, 3).join(' / ')); }
+const gc = await rpc({ p_text: 'Garden City', p_sort: 'relevance', p_limit: 50 });
+ok('searching the mall lists its tenants', gc.filter((r) => /Garden City/.test((r.item ?? r).address ?? '')).length >= 15, String(gc.length));
+const rc = await rpc({ p_text: 'restaurant cheraga', p_categories: ['restaurant'], p_sort: 'relevance', p_limit: 30 });
+ok('category + commune (restaurants, Chéraga, as the app sends it)', rc.length >= 10 && rc.every((r) => (r.item ?? r).category === 'restaurant'), String(rc.length));
+const ac = await rpc({ p_text: 'ben aknoun', p_categories: ['entertainment', 'sports', 'outdoor', 'culture', 'wellness'], p_sort: 'relevance', p_limit: 30 });
+ok('activities + commune (Ben Aknoun)', ac.length >= 5, String(ac.length));
 const cat = await top('sushi'); ok('broad search still returns many', cat.length >= 5, String(cat.length));
 // full paging
 const seen = new Set(); let cur = null, rep = 0;

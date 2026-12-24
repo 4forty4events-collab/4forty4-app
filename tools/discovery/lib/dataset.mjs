@@ -79,6 +79,12 @@ export function kindsAgree(kind, openCategory, openName) {
   if (kind === 'food' && /public_plaza|square|park\b|landmark|beauty|hair|nail|barber/.test(openCategory ?? '')) return false;
   if (/party_and_event|printing|wedding|education|school|advertising|marketing|b2b|office|bus_station|train_station|internet_cafe|auto_|automotive|car_|grocery|supermarket|convenience|pharmacy|bank|real_estate|insurance|construction|government|hospital|clinic|dentist|dental|surgery|medical|health|doctor|clothing|furniture|electronics|hardware|mobile_phone|fashion|shoe|jewelry|cosmetic|beauty_supply|historic_site/.test(openCategory ?? '') && !(kind === 'agency' && /travel|tour/.test(openCategory ?? ''))) return false;
   if (!kind) return true;
+  // A business inside a complex must never take the complex's identity: "Zephyr Orion Shopping Center"
+  // is a restaurant, the shopping_mall record is its parent. Only a place of the parent's own kind may link.
+  const parentKind = /shopping_mall|shopping_cent|^mall\b|department_store/.test(openCategory ?? '') || /centre commercial|shopping cent|\bmall\b|city cent/i.test(openName ?? '') ? 'shopping'
+    : /^(hotel|resort|motel|apart_?hotel)/.test(openCategory ?? '') || /^h[oô]tel\b|\bhotel$|hyatt|sheraton|marriott|hilton|sofitel|novotel|ibis\b|radisson|mercure|aurassi|el djazair/i.test(openName ?? '') ? 'stay'
+    : /sports_complex|amusement_park|theme_park/.test(openCategory ?? '') ? 'activity' : null;
+  if (parentKind && kind !== parentKind && !(parentKind === 'activity' && /activity|sport|leisure|entertainment/.test(kind))) return false;
   if (kind === 'food' && /warehouse|office|supermarket|grocery|convenience|department_store|clothing|electronics|hardware|furniture|auto|_store\b/.test(openCategory ?? '') && !/coffee|ice_cream|bakery|pastry|candy|chocolate|dessert|food_stand/.test(openCategory ?? '')) return false;
   const k = [typeFromCategory(openCategory ?? '')?.kind, typeFromName(openName ?? '')?.kind].filter(Boolean);
   if (!k.length) return !/worship|mosque|church|مسجد|جامع|school|[ée]cole|hospital|clinic|pharmac|bank|police/i.test(`${openCategory ?? ''} ${openName ?? ''}`) || /worship|mosque|church/.test(kind);
