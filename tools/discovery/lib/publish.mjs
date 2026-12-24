@@ -60,7 +60,7 @@ export function buildCandidates(db, { log = console.log, agencies = false } = {}
   for (const r of ready) {
     const kind = r.fields.category.purday_kind, type = r.fields.category.place_type;
     const isAgency = agencies && kind === 'agency' && type === 'travel_agency';
-    const cat = isAgency ? 'tourism' : catalogueCategory(kind, type);
+    const cat = isAgency ? 'travel' : catalogueCategory(kind, type);
     if (!cat) { st.notVenueKind++; continue; }
     const src = r.fields.name.publishable_from; // overture | osm
     const ref = src === 'overture' ? ovtRef.get(r.place_id) : osmRef.get(r.place_id);
@@ -91,7 +91,7 @@ export function buildCandidates(db, { log = console.log, agencies = false } = {}
         ...(website ? [{ field: 'website', source: websiteSrc, ref: websiteSrc === 'overture' ? ref : website, licence: LICENCE[websiteSrc], at: websiteSrc === 'overture' ? o.retrieved_at : e.fetched_at }] : []),
       ],
       photo_availability: r.photos.photo_availability,
-      ...(isAgency ? { force_category: 'tourism', description: agencyDescription(db, r.place_id) } : {}),
+      ...(isAgency ? { force_category: 'travel', description: agencyDescription(db, r.place_id) } : {}),
     };
     out.push(rec); st.candidates++; if (phone) st.withPhone++; if (website) st.withWebsite++; if (commune) st.withCommune++;
     st.byCategory[cat] = (st.byCategory[cat] ?? 0) + 1;
@@ -182,7 +182,7 @@ export function buildGoogleCandidates(db, { log = console.log } = {}) {
       if (!distinct(p.name).size) { st.genericName++; continue; }
       if (/en gros|grossiste|v[êe]tements|wholesale/i.test(p.category ?? '')) { st.wholesale++; continue; }
       const isAgency = kind === 'agency' && type === 'travel_agency';
-      const cat = isAgency ? 'tourism' : catalogueCategory(kind, type); if (!cat) { st.notDestination++; continue; }
+      const cat = isAgency ? 'travel' : catalogueCategory(kind, type); if (!cat) { st.notDestination++; continue; }
       const site = p.website && !SOCIAL.test(p.website) ? p.website : null;
       const insta = p.website && /instagram\.com\//i.test(p.website) ? p.website : null;
       const ref = r.place_id; const at = p.last_seen;
@@ -190,7 +190,7 @@ export function buildGoogleCandidates(db, { log = console.log } = {}) {
       out.push({ gid: r.place_id, name: p.name.trim(), raw_category: cat, lat: +p.lat.toFixed(7), lng: +p.lng.toFixed(7), address: p.address ?? null,
         phone: p.phone_key ?? null, website: site, instagram: insta, reviews: rv,
         attributions: [G('name'), G('position'), { ...G('category'), ref: `${ref} (${p.category ?? 'uncategorised'}; mapped by Purday)` }, ...(p.address ? [G('address')] : []), ...(p.phone_key ? [G('phone')] : []), ...(site ? [G('website')] : [])],
-        ...(isAgency ? { force_category: 'tourism', description: agencyDescription(db, r.place_id) } : {}) });
+        ...(isAgency ? { force_category: 'travel', description: agencyDescription(db, r.place_id) } : {}) });
     }
   }
   // Same place listed twice by Google (within 80 m, similar names): keep the better-evidenced one.
@@ -212,7 +212,7 @@ export function buildGoogleCandidates(db, { log = console.log } = {}) {
 export function websiteCandidates(db, { log = console.log, file = 'website_confirmed.jsonl' } = {}) {
   let rows = []; try { rows = fs.readFileSync(path.join(DATA, 'exports', file), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)); } catch { /* none yet */ }
   const seen = new Set(); const out = [];
-  for (const r of rows) { if (seen.has(r.gid)) continue; seen.add(r.gid); out.push(r.agency ? { ...r, force_category: 'tourism', description: agencyDescription(db, r.gid) } : r); }
+  for (const r of rows) { if (seen.has(r.gid)) continue; seen.add(r.gid); out.push(r.agency ? { ...r, force_category: 'travel', description: agencyDescription(db, r.gid) } : r); }
   const st = { candidates: out.length, byCategory: {} }; for (const c of out) st.byCategory[c.raw_category] = (st.byCategory[c.raw_category] ?? 0) + 1;
   log(`publish (website tier): ${JSON.stringify(st)}`);
   return { candidates: out, stats: st };
