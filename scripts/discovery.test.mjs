@@ -8,6 +8,7 @@ import { groupOf } from '../tools/discovery/lib/categories.mjs';
 import { moneyIn, rowsFromOcr, factsFrom, eventsIn, parseDate, mergeArabic, offerKind } from '../tools/discovery/lib/extract.mjs';
 import { typeFromCategory, typeFromName, offeringsInText, plausible } from '../tools/discovery/lib/taxonomy.mjs';
 import { tokenOverlap } from '../tools/discovery/lib/audit.mjs';
+import { priceOf, tokensOf, pricedItems, lineItems, validMenu, menuLinks } from '../tools/discovery/lib/menus.mjs';
 import { pixelKind, finalKind, STOCK, imageOfferings } from '../tools/discovery/lib/vision.mjs';
 import { destinationOf, priceBasis, salePrice } from '../tools/discovery/lib/packages.mjs';
 import { namesAgree, kindsAgree, isDestination, photoStatus, tierOf, setPlaceWords } from '../tools/discovery/lib/dataset.mjs';
@@ -179,4 +180,14 @@ ok('site names come from title, og:site_name and JSON-LD', siteNames('<title>Zep
 ok('a printed address confirms a pin only when it shares the street with the listing', streetsAgree('12 Rue des Glycines, Hydra', '12 Rue des Glycines, Hydra 16035') && !streetsAgree('Rue Didouche Mourad', '5 Boulevard Krim Belkacem') && !streetsAgree('Hydra, Alger', 'Hydra'));
 ok('evidence levels: identity + location = B, identity only = C, nothing = D', level({ identity: 'x', location: 'y' }) === 'B' && level({ identity: 'x' }) === 'C' && level({}) === 'D');
 ok('batch SQL: a tenant is not a near-duplicate of its parent of another category', /e\.category = coalesce\(c\.force_category/.test(batchSql([{ gid: 'g', name: 'Zephyr', raw_category: 'restaurant', lat: 36.7, lng: 3, attributions: [] }], 'b')));
+// menus (invented menu, no real business)
+ok('prices: DA, DZD and Arabic currency, thousands spaced', priceOf('1 200 DA') === 1200 && priceOf('DZD 595') === 595 && priceOf('850 دج') === 850 && priceOf('12') === null && priceOf('Zephyr') === null);
+{
+  const html = '<nav><a>Plats</a><a>Boissons</a><a>Desserts</a></nav><h2>Plats</h2><h3>Tajine Zephyr</h3><p>Agneau, pruneaux, amandes</p><span>DZD 1400</span><button>Ajouter au panier</button><h3>Couscous Glycine</h3><span>DZD 1200</span><h2>Boissons</h2><h3>Citronnade</h3><p>Citronnade</p><span>DZD 250</span><h3>Thé à la menthe</h3><span>DZD 150</span><h2>Desserts</h2><h3>Makrout</h3><span>DZD 200</span>';
+  const it = validMenu(pricedItems(tokensOf(html)));
+  ok('rendered menu page: items keep their section, description and price', it && it.length === 5 && it[0].section === 'Plats' && it[0].description === 'Agneau, pruneaux, amandes' && it[2].section === 'Boissons' && it[2].name === 'Citronnade' && !it[2].description && it[4].price === 200);
+}
+ok('text menu lines: name .... price DA with sections', JSON.stringify(lineItems('PIZZAS\nMargherita ...... 800 DA\nZephyr 1 100 DA')) === JSON.stringify([{ section: 'PIZZAS', name: 'Margherita', price: 800 }, { section: 'PIZZAS', name: 'Zephyr', price: 1100 }]));
+ok('a page with two prices is not a menu', validMenu([{ name: 'Livraison', price: 200 }, { name: 'Zephyr', price: 900 }]) === null);
+ok('menu links: carte/menu/pdf, never social', JSON.stringify(menuLinks('<a href="/carte">Notre carte</a><a href="https://instagram.com/x">menu</a><a href="/f/menu.pdf">PDF</a>', 'https://zephyr.dz/')) === JSON.stringify(['https://zephyr.dz/carte', 'https://zephyr.dz/f/menu.pdf']));
 console.log(`discovery: ${p} passed, ${f} failed`); process.exit(f ? 1 : 0);

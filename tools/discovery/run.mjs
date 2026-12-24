@@ -17,6 +17,7 @@
 //
 // Stop a running job loop by creating data/STOP.
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { openDb, tx, DATA, ROOT, RIGHTS } from './lib/db.mjs';
 import { memoryGate, stats as memStats, freeMb } from './lib/resources.mjs';
@@ -334,6 +335,8 @@ const handlers = {
   'ig-discover': async () => (await import('./lib/instagram.mjs')).discoverAccounts(db, { log }),
   'ig-media': async () => (await import('./lib/instagram.mjs')).fetchMedia(db, { log }),
   'ig-report': async () => (await import('./lib/instagram.mjs')).report(db, { log }),
+  'enrich': async () => (await import('./lib/venue-enrich.mjs')).runEnrichment(db, { log, minutes: Number(opt('minutes', 9)), refresh: !!opt('refresh', false), redo: !!opt('redo', false), concurrency: Number(opt('concurrency', 3)), only: opt('only', null) ? String(opt('only')).split(',') : null }),
+  'enrich-publish': async () => { const m = await import('./lib/venue-enrich.mjs'); const { sql, menus, handles } = m.publishSql(db); const f = path.join(DATA, 'enrich', `publish-${Date.now()}.sql`); fs.writeFileSync(f, sql); log(`enrich-publish: ${menus} menus, ${handles} Instagram handles -> ${f}`); if (opt('apply', false)) { const out = execFileSync(process.platform === 'win32' ? 'npx.cmd' : 'npx', ['supabase', 'db', 'query', '--linked', '-f', path.relative(path.resolve(DATA, '..', '..', '..'), f).split(path.sep).join('/')], { cwd: path.resolve(DATA, '..', '..', '..'), encoding: 'utf8', shell: process.platform === 'win32' }); log(out.includes('error') ? out : 'applied'); if (menus) db.prepare(`update venue_enrichment set menu_status = 'published', menu_published_at = datetime('now') where menu_status = 'extracted'`).run(); } },
   'first-party': async () => (await import('./lib/firstparty.mjs')).firstParty(db, { log, minutes: Number(opt('minutes', 9)), geocodeBudget: Number(opt('geocodes', 300)) }),
   'open-pair': async () => (await import('./lib/open-pair.mjs')).openPair(db, { log }),
   'commons-search': async () => (await import('./lib/images.mjs')).commonsSearch(db, { log, minutes: Number(opt('minutes', 1e6)) }),

@@ -39,6 +39,7 @@ import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
 import { PhotoCredit } from '../components/listing/PhotoCredit';
 import { ParentPlace } from '../components/listing/ParentPlace';
+import { MenuSource } from '../components/listing/MenuSource';
 import { eventStatus } from '../lib/events/status';
 import { DateSlab } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
@@ -709,6 +710,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           {!isEvent && Array.isArray(item.menu) && item.menu.length > 0 && (
             <View style={styles.menuSection}>
               <AppText variant="heading" style={styles.menuHeading}>{t('place.menu')}</AppText>
+              <MenuSource venueId={item.id} />
               {groupMenu(item.menu).map((grp, gi) => (
                 <View key={gi} style={styles.menuGroup}>
                   {grp.section ? <AppText variant="caption" color={colors.textLo} style={styles.menuSectionLabel}>{grp.section}</AppText> : null}
