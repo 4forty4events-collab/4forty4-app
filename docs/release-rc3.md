@@ -46,7 +46,7 @@ because both refer to them.
 |---|---|
 | Groups: server / screens / direct messages and outing chat | 39 / 43 / 9 |
 | Voice notes | 39 |
-| Calls | 43 (see backlog for the intermittent group-video result) |
+| Calls | 43. One of the last 8 full runs had sound but no picture in the group call; not reproduced in the 7 since, cause unknown |
 | Events lifecycle | 24 |
 | Organisers and event finding | 35 |
 | Journeys across features | 30 |
