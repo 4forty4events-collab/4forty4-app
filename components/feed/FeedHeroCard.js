@@ -115,7 +115,7 @@ const styles = StyleSheet.create({
   locRow: { flexDirection: 'row', alignItems: 'center', gap: 5 },
   title: { fontSize: 21, lineHeight: 26 },
   actions: { flexDirection: 'row', alignItems: 'center', gap: space.lg, paddingHorizontal: space.base, marginTop: space.md },
-  action: { flexDirection: 'row', alignItems: 'center', gap: 5 },
+  action: { flexDirection: 'row', alignItems: 'center', gap: 5, minWidth: 32, minHeight: 32 },
   spacer: { flex: 1 },
   saveBtn: { flexDirection: 'row', alignItems: 'center', gap: 5, borderWidth: 1, borderColor: colors.line, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 14 },
   tags: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, marginTop: space.md },
