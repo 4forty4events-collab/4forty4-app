@@ -274,6 +274,7 @@ t('weekRows: no hours -> nothing to show', () => { assert.deepEqual(weekRows(nul
     assert.deepEqual(L.toLink({ venue_id: 'v1' }), { screen: 'ListingDetail', params: { id: 'v1', kind: 'venue' } });
     assert.deepEqual(L.toLink({ event_id: 'e1' }), { screen: 'ListingDetail', params: { id: 'e1', kind: 'event' } });
     assert.equal(L.toLink({ type: 'recommendation' }), null);
+    assert.deepEqual(L.toLink({ type: 'group_message', route: 'GroupThread', payload: { groupId: 'g-1', name: 'Crew', actorId: 'u-a', messageId: 'm-1' } }), { screen: 'GroupThread', params: { groupId: 'g-1', name: 'Crew' } });
   });
 }
 

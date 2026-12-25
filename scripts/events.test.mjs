@@ -43,5 +43,7 @@ t('jsonld: price only from a numeric offer', () => { const [a] = extractEvents(p
 t('jsonld: @graph and duplicates', () => assert.equal(extractEvents(page({ '@graph': [E(), E(), { '@type': 'Organization', name: 'x' }] }), { now, pageUrl: 'u' }).length, 1));
 t('jsonld: broken block ignored', () => assert.equal(extractEvents('<script type="application/ld+json">{oops</script>', { now }).length, 0));
 t('jsonld: end before start is dropped, start kept', () => assert.equal(extractEvents(page(E({ endDate: '2026-12-22T19:00' })), { now })[0].endTime, null));
+t('jsonld: sold out only when every offer says so', () => { const so = { price: 9, availability: 'https://schema.org/SoldOut' }; const ok = { price: 9, availability: 'https://schema.org/InStock' }; assert.equal(extractEvents(page(E({ offers: so })), { now })[0].soldOut, true); assert.equal(extractEvents(page(E({ offers: [so, ok] })), { now })[0].soldOut, false); assert.equal(extractEvents(page(E()), { now })[0].soldOut, false); });
+t('jsonld: locality is the town the page names, not assumed', () => { assert.equal(extractEvents(page(E({ location: { '@type': 'Place', name: 'Tamanrasset  ' } })), { now })[0].locality, 'Tamanrasset'); assert.equal(extractEvents(page(E({ location: { name: 'Salle Ibn Zeydoun', address: { addressLocality: 'Alger' } } })), { now })[0].locality, 'Alger'); assert.equal(extractEvents(page(E()), { now })[0].locality, null); });
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

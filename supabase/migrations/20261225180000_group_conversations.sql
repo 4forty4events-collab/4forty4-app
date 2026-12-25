@@ -23,7 +23,8 @@
 --     public.remove_group_member(uuid, uuid), public.leave_group(uuid),
 --     public.rename_group(uuid, text), public.set_group_role(uuid, uuid, text),
 --     public.mark_group_read(uuid), public.set_group_muted(uuid, boolean),
---     public.notify_group_message(), public.group_message_rate();
+--     public.notify_group_message(), public.unnotify_group_message(), public.group_message_rate();
+--   Full script: supabase/rollbacks/20261225180000_group_conversations.rollback.sql
 --   then restore notifications_type_check without 'group_message', 'group_added'.
 
 create table if not exists public.group_chats (
@@ -117,11 +118,11 @@ returns uuid language plpgsql security definer set search_path = public as $$
 declare v_me uuid := auth.uid(); v_id uuid; v_uid uuid; v_n int := 0;
 begin
   if v_me is null then raise exception 'not signed in' using errcode = '42501'; end if;
-  if coalesce(array_length(p_members, 1), 0) < 1 then raise exception 'add at least one person' using errcode = '22023'; end if;
+  if v_me is not null and not exists (select 1 from unnest(p_members) x where x <> v_me) then raise exception 'add at least one person' using errcode = '22023'; end if;
   if array_length(p_members, 1) > 31 then raise exception 'a group holds at most 32 people' using errcode = '22023'; end if;
   insert into public.group_chats (name, created_by) values (btrim(p_name), v_me) returning id into v_id;
   insert into public.group_members (group_id, user_id, role, added_by) values (v_id, v_me, 'owner', v_me);
-  foreach v_uid in array (select array_agg(distinct x) from unnest(p_members) x) loop
+  foreach v_uid in array (select array_agg(distinct x) from unnest(p_members) x where x <> v_me) loop
     if not public.can_add_to_group(v_me, v_uid) then
       raise exception 'you can only add people you already know on Purday' using errcode = '42501';
     end if;
@@ -140,7 +141,8 @@ returns void language plpgsql security definer set search_path = public as $$
 declare v_me uuid := auth.uid(); v_role text; v_uid uuid; v_count int; v_name text;
 begin
   select role into v_role from public.group_members where group_id = p_group and user_id = v_me;
-  if v_role not in ('owner', 'admin') then raise exception 'only the group''s admins can add people' using errcode = '42501'; end if;
+  -- NULL-safe: a non-member has no role, and `NULL not in (...)` would not raise.
+  if v_role is null or v_role not in ('owner', 'admin') then raise exception 'only the group''s admins can add people' using errcode = '42501'; end if;
   select count(*) into v_count from public.group_members where group_id = p_group;
   if v_count + coalesce(array_length(p_members, 1), 0) > 32 then raise exception 'a group holds at most 32 people' using errcode = '22023'; end if;
   select name into v_name from public.group_chats where id = p_group;
@@ -182,7 +184,9 @@ begin
   if p_user = v_me then perform public.leave_group(p_group); return; end if;
   select role into v_role from public.group_members where group_id = p_group and user_id = v_me;
   select role into v_target from public.group_members where group_id = p_group and user_id = p_user;
-  if v_role not in ('owner', 'admin') or v_target = 'owner' or (v_role = 'admin' and v_target = 'admin') then
+  -- NULL-safe: a non-member caller (v_role NULL) or a non-member target (v_target NULL) is refused.
+  if v_role is null or v_target is null or v_role not in ('owner', 'admin') or v_target = 'owner'
+     or (v_role = 'admin' and v_target = 'admin') then
     raise exception 'not allowed' using errcode = '42501';
   end if;
   delete from public.group_members where group_id = p_group and user_id = p_user;
@@ -248,14 +252,15 @@ declare v_sender text; v_group text;
 begin
   update public.group_chats set last_message_at = new.created_at where id = new.group_id returning name into v_group;
   select coalesce(full_name, 'Someone') into v_sender from public.public_profiles where id = new.sender_id;
-  update public.notifications n set title = v_group, body = v_sender || ': ' || left(new.body, 100), created_at = now()
+  update public.notifications n set title = v_group, body = v_sender || ': ' || left(new.body, 100), created_at = now(),
+         payload = jsonb_build_object('groupId', new.group_id, 'name', v_group, 'actorId', new.sender_id, 'messageId', new.id)
     from public.group_members m
    where m.group_id = new.group_id and m.user_id = n.user_id and m.user_id <> new.sender_id and not m.muted
      and not public.is_blocked(m.user_id, new.sender_id)
      and n.type = 'group_message' and n.read_at is null and n.payload->>'groupId' = new.group_id::text;
   insert into public.notifications (user_id, type, title, body, route, payload)
   select m.user_id, 'group_message', v_group, v_sender || ': ' || left(new.body, 100), 'GroupThread',
-         jsonb_build_object('groupId', new.group_id, 'name', v_group, 'actorId', new.sender_id)
+         jsonb_build_object('groupId', new.group_id, 'name', v_group, 'actorId', new.sender_id, 'messageId', new.id)
     from public.group_members m
    where m.group_id = new.group_id and m.user_id <> new.sender_id and not m.muted
      and not public.is_blocked(m.user_id, new.sender_id)
@@ -266,6 +271,18 @@ end $$;
 drop trigger if exists trg_notify_group_message on public.group_messages;
 create trigger trg_notify_group_message after insert on public.group_messages
   for each row execute function public.notify_group_message();
+
+-- Unsend: a notification still previewing the deleted message is removed, so unsent text
+-- does not linger in anyone's inbox (same rule as 1:1 messages).
+create or replace function public.unnotify_group_message() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  delete from public.notifications where type = 'group_message' and payload->>'messageId' = old.id::text;
+  return null;
+end $$;
+drop trigger if exists trg_unnotify_group_message on public.group_messages;
+create trigger trg_unnotify_group_message after delete on public.group_messages
+  for each row execute function public.unnotify_group_message();
 
 -- Notification types: existing list + the two group types.
 alter table public.notifications drop constraint if exists notifications_type_check;

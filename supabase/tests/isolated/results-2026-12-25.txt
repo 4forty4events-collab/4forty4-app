@@ -1,0 +1,88 @@
+PASS  events: existing rows become scheduled, never verified
+PASS  events: migration is re-runnable (if not exists)
+PASS  events: unknown status refused by check constraint
+PASS  events: discover() payload (to_jsonb(e.*)) now carries status
+PASS  events: inserts that do not mention status keep working (admin form, ingesters)
+PASS  events (frontend): expired shows ended
+PASS  events (frontend): cancelled shows cancelled
+PASS  events (frontend): upcoming with no end is upcoming, never live
+PASS  events: public read unchanged (anon can read, incl. status)
+PASS  events: anon cannot change status
+PASS  events: rollback removes both columns, rows intact
+PASS  nboujiw: two bookable departures inserted (sold-out one that already left is excluded)
+PASS  nboujiw: excluded departure (24 Dec 23:00Z) absent
+PASS  nboujiw: all linked to the Nboujiw venue
+PASS  nboujiw: same source page, distinct start times
+PASS  nboujiw: price 90000 DZD, not free
+PASS  nboujiw: tourism, 8 days (programme Jour 1-8), city Tamanrasset not the Algiers default
+PASS  nboujiw: both start in the future
+PASS  nboujiw: end after start for each departure
+INFO  nboujiw rows: 2026-12-31T21:00:00.000Z -> 2027-01-07T00:00:00.000Z (8d) city=Tamanrasset | 2027-01-15T19:30:00.000Z -> 2027-01-22T00:00:00.000Z (8d) city=Tamanrasset
+PASS  nboujiw: re-running inserts nothing (idempotent on source_url + start_time)
+PASS  nboujiw: rollback script removes exactly the two rows, leaves others (incl. same site)
+PASS  nboujiw: works with the event-status migration applied (status scheduled)
+PASS  groups: migration applies on a production-shaped schema
+PASS  create: with follow (both directions), DM and shared-outing contacts
+PASS  create: 5 members, creator is owner
+PASS  create: each added person gets one group_added notification
+PASS  create: stranger refused (42501)
+PASS  create: refusal leaves no half-made group
+PASS  create: someone who blocked you refused even though you follow them
+PASS  create: empty member list refused
+PASS  create: only yourself refused
+PASS  create: listing yourself among others is ignored, not an error
+PASS  create: anon cannot call
+PASS  non-member: reads nothing from group_chats
+PASS  non-member: reads nothing from group_members
+PASS  non-member: reads nothing from group_messages
+PASS  non-member: cannot post
+PASS  non-member: cannot add themselves via RPC
+PASS  non-member: direct insert into group_members denied
+PASS  non-member: cannot add someone THEY know (the NULL-role hole)
+PASS  non-member: nobody was added
+PASS  non-member: cannot rename
+PASS  non-member: cannot remove anyone
+PASS  non-member: m1 still a member
+PASS  can_add_to_group is not callable by clients
+PASS  member: cannot promote self by UPDATE
+PASS  member: cannot add people
+PASS  member: cannot remove others
+PASS  member: cannot change roles
+PASS  member: cannot delete the group
+PASS  send: cannot post as someone else
+PASS  send: member can post
+PASS  notify: every other member gets one, sender none
+PASS  notify: second message refreshes, does not stack
+PASS  read: member sees the messages
+PASS  edit: nobody can rewrite messages
+PASS  unsend: cannot delete someone else's message
+PASS  unsend: notification previews the latest message
+PASS  unsend: sender deletes own message
+PASS  unsend: no notification still shows the unsent text
+PASS  read receipt: mark_group_read clears my group notification
+PASS  mute: muted member gets no notification
+PASS  block: blocker cannot read the blocked person's group messages
+PASS  block: blocker gets no notification for them
+PASS  block: blocked person still sees their own messages
+PASS  rate limit: 31st message within a minute refused (42901)
+PASS  roles: owner makes m1 admin
+PASS  admin: adds someone the ADMIN knows (m1 follows m3)
+PASS  admin: cannot remove the owner
+PASS  admin: removes a member
+PASS  removed member: loses read access immediately
+PASS  removed member: that group's notifications are deleted
+PASS  owner leaves: allowed
+PASS  owner leaves: the admin becomes owner
+PASS  last member out: group and its messages deleted
+PASS  limit: 33 people (owner + 32) refused
+PASS  realtime: group_messages published; DM and trip chat still published
+PASS  unchanged: 1:1 messages still send and notify
+PASS  unchanged: outing chat still posts for participants
+PASS  unchanged: outing chat still hidden from non-participants
+PASS  unchanged: existing notification types still accepted
+PASS  notification rule: unknown types still refused
+PASS  anon: no access to group tables
+PASS  rollback: succeeds even with group notifications present
+PASS  rollback: group tables gone
+PASS  rollback: 1:1 messages and old notifications intact
+86 passed, 0 failed
