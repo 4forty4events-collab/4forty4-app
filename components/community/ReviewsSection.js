@@ -19,16 +19,23 @@ export function ReviewsSection({ item, navigation }) {
   const userId = session?.user?.id ?? null;
   const target = useMemo(() => ({ kind: item.kind, id: item.id }), [item.kind, item.id]);
 
-  const { data: reviews = [], isLoading } = useReviews(target);
+  const [limit, setLimit] = useState(20);
+  const { data: reviews = [], isLoading, isFetching } = useReviews(target, 'helpful', limit);
   const { data: myReview } = useMyReview(userId, target);
   const { data: myHelpful } = useMyHelpful(userId, reviews.map((r) => r.id));
   const [composerOpen, setComposerOpen] = useState(false);
 
+  // The summary covers ALL published reviews: the server's trigger-kept totals when they
+  // count more than this page holds, otherwise the loaded rows.
+  const total = Math.max(item.communityReviewCount ?? 0, reviews.length);
   const summary = useMemo(() => {
     if (!reviews.length) return null;
+    if (total > reviews.length && item.communityRating != null) {
+      return { avg: Math.round(Number(item.communityRating) * 10) / 10, count: total };
+    }
     const avg = reviews.reduce((s, r) => s + r.rating, 0) / reviews.length;
     return { avg: Math.round(avg * 10) / 10, count: reviews.length };
-  }, [reviews]);
+  }, [reviews, total, item.communityRating]);
 
   const onCta = () => {
     if (!userId) { navigation?.navigate('SignIn'); return; }
@@ -63,6 +70,10 @@ export function ReviewsSection({ item, navigation }) {
           <ReviewCard key={r.id} review={r} userId={userId} initiallyReacted={!!myHelpful?.has(r.id)} navigation={navigation} market={item.market} />
         ))
       )}
+      {reviews.length >= limit ? (
+        <Button label={isFetching ? t('community.loadingMore') : t('community.moreReviews')} variant="ghost" full={false}
+          disabled={isFetching} onPress={() => setLimit((n) => n + 20)} style={styles.cta} />
+      ) : null}
 
       <ReviewComposer
         visible={composerOpen}

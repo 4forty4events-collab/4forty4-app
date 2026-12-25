@@ -150,7 +150,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const setBudget = useSetTripBudget(tripId, userId);
   const setStatus = useSetTripStatus(tripId, userId);
   const subscribe = useSubscribeToTrip(userId, tripId);
-  const { data: messages = [] } = useTripMessages(tripId);
+  const { data: messages = [], hasEarlier, loadEarlier, loadingEarlier } = useTripMessages(tripId);
   const send = useSendTripMessage(tripId, userId);
   const { byItem: altsByItem } = useAlternativesByItem(tripId);
   const planVersion = usePlanVersion(canEdit ? tripId : null);
@@ -790,6 +790,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             renderItem={renderMessage}
             contentContainerStyle={styles.chatContent}
             keyboardShouldPersistTaps="handled"
+            ListHeaderComponent={hasEarlier ? (
+              <Pressable onPress={loadEarlier} disabled={loadingEarlier} accessibilityRole="button" style={styles.earlierBtn}>
+                <AppText variant="label" color={colors.accent2}>{loadingEarlier ? t('out.loadingEarlier') : t('out.loadEarlier')}</AppText>
+              </Pressable>
+            ) : null}
             ListEmptyComponent={<AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noMessages')}</AppText>}
           />
           {!canChat ? (
@@ -1202,6 +1207,7 @@ const styles = StyleSheet.create({
   swipeDeleteText: { fontSize: 20 },
   systemMsg: { alignSelf: 'center', fontStyle: 'italic', textAlign: 'center', marginVertical: 6, paddingHorizontal: space.base },
   chatContent: { padding: space.base },
+  earlierBtn: { alignSelf: 'center', minHeight: 36, justifyContent: 'center', paddingHorizontal: space.md, marginBottom: space.sm },
   msgRow: { maxWidth: '82%', borderRadius: radius.md, paddingVertical: 9, paddingHorizontal: 13, marginVertical: 4 },
   msgMine: { alignSelf: 'flex-end', backgroundColor: colors.accent },
   msgTheirs: { alignSelf: 'flex-start', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
