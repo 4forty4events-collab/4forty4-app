@@ -37,28 +37,31 @@ Rollback: `2cd3f78d` (= `b1f23c6`), then `1223c530` (= `83af701`).
 | 8 | Thread missed my own messages written elsewhere (accepted request, other device) until the 30 s poll | Done (preview) `0ac3d4b` | thread also listens to INSERT where sender = me |
 | 9 | Event ingestion: no source key, verification date or cancelled status; no refresh job | Open — Needs approval (migration) | design: `event_sources` + `events.source_key/last_verified_at/status`; ingestion edge fn per reliable source; honest expiry |
 | 10 | Group conversations outside outings | Open — design | trip chat already is the group conversation (roster, RLS, Realtime, AI curator). Standalone groups need tables + RLS (migration) |
-| 11 | First visit is slow: main script 2.25 MB uncompressed, 4.3 s to download here; Discover paints at ~6 s | Open | measure gzip/brotli size, split heavy modules out of the entry |
-| 12 | Store product image 404 (an Unsplash URL in admin-entered product data) | Open | UI should fall back to a neutral tile; data is the owner's |
+| 11 | First visit is slow: main script 2.25 MB uncompressed (~600 KB compressed), Discover paints at ~6 s here | Partly done (preview) `a28c4ac` | FR/AR catalogs (16% of the entry) now load on demand: entry 2.26→1.96 MB, gzip 597→534 KB; English visitors fetch no catalog chunk (verified). Next: react-dom/RNW are fixed cost; start-up fan-out of ~15 discover calls remains |
+| 12 | Store product image 404 (an Unsplash URL in admin-entered product data) | No change needed | card already shows its gradient + wordmark behind a failed image; the URL is the owner's product data |
 | 13 | Being added to an outing: notification exists (trip_invite) | Done (prod, Dec 15) | — |
 
 ## P2 — quality, accessibility, polish
 
 | # | Item | Status | Evidence / note |
 |---|---|---|---|
-| 14 | Touch targets under 24 px with text on Saved, Search, Plan, Share, Feed (desktop), Now, Notifications | Open | sweep counts 1–3 per page |
-| 15 | Unknown paths silently land on Discover | Open (minor) | consider a not-found page with a way home |
-| 16 | `markThreadRead` fires twice on open (focus + messages length) | Open (minor) | harmless PATCH, 204 |
+| 14 | Touch targets under 24 px (hitSlop is ignored on web) | Done (preview) `2df6450`, `1fea851` | shared `TAP` 32 px minimum; re-sweep: 0 small targets on Saved, Search, Plan, Share, Feed at 390/1440 (only Leaflet's own attribution links remain) |
+| 15 | Unknown paths silently land on Discover | Deferred | a `*` route would also catch screens on automatic paths (e.g. `/DmThread?…`) and break their reload; needs explicit paths first |
+| 16 | `markThreadRead` fires twice on open | Done (preview) `2df6450` | fires only when an incoming message is unread |
 | 17 | Messages inbox refresh relies on a 15 s poll as the fallback | Keep | deliberate safety net |
 
 ## Platform tracks
 
 | Track | Status | Note |
 |---|---|---|
-| Live video, streaming, calls | Open — architecture first | no code exists; provider choice + cost table + adapter interface; no paid activation without approval |
+| Live video, streaming, calls | Architecture written — owner decision | `docs/live-video-architecture.md`: outing calls first (audio), permission = messaging ladder + blocks, adapter over Cloudflare Realtime / LiveKit; every option has usage cost past a free tier → approval |
 | Push to devices | Blocked | server pipeline live; needs a device build + FCM/APNs verification |
 | Real-phone testing | Blocked | emulation only so far; list kept in the completion report |
 | trip_messages TRUNCATE/UPDATE grants | Needs approval | RLS refuses updates already; revoke is hygiene |
 
 ## Release candidates
 
-- **RC1 (preview):** items 1, 2, 5–8. Commit `0ac3d4b` on `design/foundation`.
+- **RC1 (preview, verified):** items 1, 2, 5–8, 11 (partial), 14, 16. Commits `0ac3d4b`, `a28c4ac`, `2df6450`, `1fea851` on `design/foundation`; previews prelaunch + prelaunch-b. No database change.
+  - Two-account check on preview: B sends → A's Messages badge "1 unread" in 1.3 s on Discover, also on the Feed header; opening the thread cleared it and B saw "Seen"; unsend emptied A's thread live; DB back to 0 DMs / 0 requests / 0 message notifications, 85 trip messages.
+  - Signed-out: `/notifications` and `/messages` show sign-in prompts; `/p/venue/<missing>` and `/p/venue/not-a-uuid` show "Listing not found."; 0 console errors.
+  - French chosen → page renders in French from the separate chunk; reset to English.
