@@ -12,6 +12,7 @@ import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
 import { useMarket } from '../providers/MarketProvider';
 import { Spinner } from '../components/ui/Spinner';
+import { CallButtons } from '../components/calls/CallButtons';
 import { VoiceBubble } from '../components/voice/VoiceBubble';
 import { VoiceComposer } from '../components/voice/VoiceComposer';
 import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
@@ -225,6 +226,7 @@ export default function DmThreadScreen({ navigation, route }) {
         <View style={styles.header}>
           {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
           <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
+          <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName} />
           {otherUserId && otherUserId !== meId ? (
             <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
               accessibilityRole="button" accessibilityLabel={t('dm.safetyA11y')}>

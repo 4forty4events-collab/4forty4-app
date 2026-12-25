@@ -29,7 +29,7 @@ export async function person(name, port, desktop = false, { media = !!process.en
   page.setDefaultTimeout(15000);
   const base = `http://localhost:${port}`;
   const p = {
-    name, client, page, frames, base,
+    name, client, ctx, page, frames, base,
     go: (u) => page.goto(base + u, { waitUntil: 'load' }),
     btn: (n, exact = true) => page.getByRole('button', { name: n, exact }),
     text: (s) => page.getByText(s, { exact: true }).filter({ visible: true }),

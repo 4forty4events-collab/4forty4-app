@@ -13,12 +13,12 @@ import { Button } from '../components/ui/Button';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
-const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday', 'group_message', 'group_added', 'message_request', 'tag_request', 'tag_accepted']);
+const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday', 'group_message', 'group_added', 'call_missed', 'message_request', 'tag_request', 'tag_accepted']);
 const TYPE_ICON = {
   event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
   radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
   message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass', birthday: 'gift',
-  group_message: 'people', group_added: 'people', message_request: 'comment', tag_request: 'people', tag_accepted: 'people',
+  group_message: 'people', group_added: 'people', call_missed: 'phone', message_request: 'comment', tag_request: 'people', tag_accepted: 'people',
 };
 const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 
@@ -33,7 +33,7 @@ function relativeTime(iso, t) {
 }
 
 // The server writes these in English. When we know who acted, say it in the app's language.
-const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite', birthday: 'ntf.birthday' };
+const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite', birthday: 'ntf.birthday', call_missed: 'call.missedFrom' };
 function wording(n, actor, t) {
   const key = n.type === 'message' && /request$/.test(n.title ?? '') ? 'ntf.request' : PERSON_KEYS[n.type];
   if (!key || !actor?.name) return { title: n.title, body: n.body };

@@ -1,6 +1,6 @@
 # Live video, livestreaming and calls — architecture
 
-Status: **approved as planning direction only (25 Dec 2026). Not implemented.** No migration,
+Status: **steps 1–3 (outing, group and 1:1 audio/video calls) are built and tested locally, 25 Dec 2026**, on LiveKit; see `calls-and-voice-handover.md`. Livestreaming is not built. The text below is the original plan (the webhook was replaced by check-ins from each app). Original status: planning only. No migration,
 no call code, no provider account, no paid service. Nothing here is visible in the product.
 
 ## 1. Scope and build order (fixed)

@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react'
+import { CallHost } from './components/calls/CallHost'
 import { useState } from 'react'
 import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
@@ -79,6 +80,7 @@ const OutingResultScreen = lazyScreen(() => import('./screens/OutingResultScreen
 const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScreen'))
 const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
 const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
+const CallHistoryScreen = lazyScreen(() => import('./screens/CallHistoryScreen'))
 const GroupThreadScreen = lazyScreen(() => import('./screens/GroupThreadScreen'))
 const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
 const EnquiriesScreen = lazyScreen(() => import('./screens/EnquiriesScreen'))
@@ -243,6 +245,7 @@ const linking = {
       Notifications: 'notifications',
       Conversations: 'messages',
       Enquiries: 'enquiries',
+      CallHistory: 'calls',
       Calendar: 'calendar',
       Settings: 'settings',
       HiddenPeople: 'settings/hidden',
@@ -260,7 +263,7 @@ const linking = {
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
   Architect: 'Plan an outing', DailyPulse: 'Events', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
-  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', HiddenPeople: 'Hidden people',
+  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
   ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',
@@ -383,6 +386,7 @@ function RootNavigator() {
         <Stack.Screen name="ComposeMoment" component={ComposeMomentScreen} />
         <Stack.Screen name="ComposeStory" component={ComposeStoryScreen} />
         <Stack.Screen name="DmThread" component={DmThreadScreen} />
+        <Stack.Screen name="CallHistory" component={CallHistoryScreen} />
         <Stack.Screen name="GroupThread" component={GroupThreadScreen} />
         <Stack.Screen name="Conversations" component={ConversationsScreen} />
         <Stack.Screen name="Enquiries" component={EnquiriesScreen} />
@@ -503,8 +507,10 @@ export default function App() {
         <SessionProvider>
           <MarketProvider>
             <LocationProvider>
-              <RootNavigator />
-              <DialogHost />
+              <CallHost>
+                <RootNavigator />
+                <DialogHost />
+              </CallHost>
             </LocationProvider>
           </MarketProvider>
         </SessionProvider>

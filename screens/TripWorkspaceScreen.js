@@ -41,6 +41,7 @@ import { AuthGateway } from '../components/auth/AuthGateway';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { PeopleSheet } from '../components/coordination/PeopleSheet';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
+import { CallButtons } from '../components/calls/CallButtons';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { StopSheet } from '../components/planit/StopSheet';
@@ -885,6 +886,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <LinearGradient colors={[tint(colors.shade, 0.4), tint(colors.shade, 0.1), tint(colors.shade, 0.96)]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
           <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
+          <View style={styles.flexGap} />
+          {myParticipant && !isCompleted && !isCancelled ? <CallButtons kind="outing" target={tripId} title={title} tint={colors.onPhoto} style={styles.heroCall} /> : null}
           {myParticipant ? (
             <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
               <Icon name="people" size={15} color={colors.onPhoto} />
@@ -1140,6 +1143,8 @@ const styles = StyleSheet.create({
 
   hero: { height: 184, justifyContent: 'flex-end', backgroundColor: colors.bgElevated2 },
   heroTop: { position: 'absolute', top: space.md, left: space.base, right: space.base, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  flexGap: { flex: 1 },
+  heroCall: { backgroundColor: colors.glass, borderRadius: 22, marginEnd: space.sm },
   heroBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.glass, alignItems: 'center', justifyContent: 'center' },
   togetherBox: { margin: space.base, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, gap: 4 },
   togetherBtn: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },

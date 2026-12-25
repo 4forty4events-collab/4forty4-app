@@ -11,6 +11,7 @@ import { Button } from '../components/ui/Button';
 import { Spinner } from '../components/ui/Spinner';
 import { Avatar, timeAgo } from '../components/social/PostCard';
 import { useQueryClient } from '@tanstack/react-query';
+import { CallButtons } from '../components/calls/CallButtons';
 import { VoiceBubble } from '../components/voice/VoiceBubble';
 import { VoiceComposer } from '../components/voice/VoiceComposer';
 import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
@@ -105,6 +106,7 @@ export default function GroupThreadScreen({ navigation, route }) {
           <AppText variant="heading" numberOfLines={1}>{group?.name ?? ''}</AppText>
           <AppText variant="caption" color={colors.textLo}>{t('grp.memberN', { n: group?.members?.length ?? 0 })}</AppText>
         </Pressable>
+        {group ? <CallButtons kind="group" target={group.id} title={group.name} /> : null}
         <Pressable style={TAP} onPress={() => setInfoOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.info')}>
           <Icon name="people" size={22} color={colors.textHi} />
         </Pressable>

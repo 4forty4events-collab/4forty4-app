@@ -9,8 +9,7 @@ for f in "$REPO"/supabase/migrations/*.sql; do
   n="$(basename "$f")"
   [ "$n" = 20261225170000_event_status.sql ] || [[ "$n" > 20261225180000_group_conversations.sql ]] || continue
   [ "$(sql -tAc "select count(*) from supabase_migrations.local_later where name='$n'")" = 0 ] || { echo "already: $n"; continue; }
-  sql < "$f" 2>&1 | grep -vE 'NOTICE|^$' || true
-  [ "${PIPESTATUS[0]}" = 0 ] || die "failed: $n"
+  sql < "$f" >"$HERE/.last_error" 2>&1 || { grep -v NOTICE "$HERE/.last_error" >&2; die "failed: $n"; }
   sql -c "insert into supabase_migrations.local_later values ('$n')"; echo "applied locally: $n"
 done
 sql -c "notify pgrst, 'reload schema'"

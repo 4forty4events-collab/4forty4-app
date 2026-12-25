@@ -1,0 +1,76 @@
+import { createClient } from "jsr:@supabase/supabase-js@2";
+
+// Calls. Actions:
+//   status            are calls configured and switched on?
+//   token {callId}    a LiveKit token for exactly this call and this person, valid 10 minutes
+//   sync  {callId}    makes the room match the database: removes anyone no longer allowed,
+//                     deletes the room of an ended call
+// The LiveKit secret exists only here. The room and identity come from the server's own
+// rows, never from the request.
+const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
+const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, "content-type": "application/json" } });
+const TTL = 600;
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+const enc = new TextEncoder();
+const b64 = (b: Uint8Array) => btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+async function sign(key: string, secret: string, claims: Record<string, unknown>, ttl: number) {
+  const now = Math.floor(Date.now() / 1000);
+  const head = b64(enc.encode(JSON.stringify({ alg: "HS256", typ: "JWT" })));
+  const body = b64(enc.encode(JSON.stringify({ iss: key, nbf: now - 10, exp: now + ttl, ...claims })));
+  const k = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return `${head}.${body}.${b64(new Uint8Array(await crypto.subtle.sign("HMAC", k, enc.encode(`${head}.${body}`))))}`;
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
+  try {
+    const { action, callId } = await req.json().catch(() => ({}));
+    const url = Deno.env.get("SUPABASE_URL")!;
+    const me = createClient(url, Deno.env.get("SUPABASE_ANON_KEY")!, { global: { headers: { Authorization: req.headers.get("Authorization") ?? "" } }, auth: { persistSession: false } });
+    const { data: { user } } = await me.auth.getUser();
+    if (!user) return json({ error: "auth" }, 401);
+    const lk = Deno.env.get("LIVEKIT_URL"); const key = Deno.env.get("LIVEKIT_API_KEY"); const secret = Deno.env.get("LIVEKIT_API_SECRET");
+    if (action === "status") {
+      if (!lk || !key || !secret) return json({ available: false });
+      const { data } = await me.rpc("calls_enabled");
+      return json({ available: data === true });
+    }
+    if (!lk || !key || !secret) return json({ error: "not_configured" }, 503);
+    if (!UUID.test(String(callId ?? ""))) return json({ error: "bad_request" }, 400);
+    const room = `call-${callId}`;
+
+    if (action === "token") {
+      const { data: ok } = await me.rpc("call_access", { p_call: callId });
+      if (ok !== true) return json({ error: "not_allowed" }, 403);
+      const { data: p } = await me.from("public_profiles").select("full_name").eq("id", user.id).maybeSingle();
+      const token = await sign(key, secret, {
+        sub: user.id, name: p?.full_name ?? "",
+        video: { room, roomJoin: true, canPublish: true, canSubscribe: true, canPublishData: false, canUpdateOwnMetadata: false, canPublishSources: ["microphone", "camera"] },
+      }, TTL);
+      return json({ url: lk, token, expiresIn: TTL });
+    }
+
+    if (action === "sync") {
+      // Anyone who was asked to the call may trigger this: it only ever enforces the database.
+      const { data: call } = await me.from("calls").select("id, status").eq("id", callId).maybeSingle();
+      if (!call) return json({ error: "not_found" }, 404);
+      const api = lk.replace(/^ws/, "http").replace(/\/+$/, "");
+      const admin = await sign(key, secret, { video: { roomAdmin: true, roomCreate: true, room } }, 60);
+      const twirp = (m: string, b: unknown) => fetch(`${api}/twirp/livekit.RoomService/${m}`, { method: "POST", headers: { authorization: `Bearer ${admin}`, "content-type": "application/json" }, body: JSON.stringify(b) });
+      if (call.status === "ended") { const r = await twirp("DeleteRoom", { room }); await r.body?.cancel(); return json({ closed: true }); }
+      const svc = createClient(url, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
+      const { data: rows } = await svc.from("call_participants").select("user_id").eq("call_id", callId).eq("state", "joined");
+      const allowed = new Set((rows ?? []).map((r) => r.user_id));
+      const res = await twirp("ListParticipants", { room });
+      const { participants = [] } = res.ok ? await res.json() : {};
+      let removed = 0;
+      for (const p of participants) if (!allowed.has(p.identity)) { const r = await twirp("RemoveParticipant", { room, identity: p.identity }); await r.body?.cancel(); removed += 1; }
+      return json({ removed });
+    }
+    return json({ error: "bad_request" }, 400);
+  } catch (e) {
+    console.error(e);
+    return json({ error: "unexpected" }, 500);
+  }
+});

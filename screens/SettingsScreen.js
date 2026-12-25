@@ -5,6 +5,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
+import { useCalls } from '../lib/calls/CallContext';
 import { useLocale } from '../providers/LocaleProvider';
 import { supabase } from '../lib/supabase';
 import { deleteAccount } from '../lib/profile/profileRepository';
@@ -38,6 +39,7 @@ function SettingRow({ label, description, value, onValueChange }) {
 export default function SettingsScreen({ navigation }) {
   const { session } = useSession();
   const { t, language, setLanguage, chosenHere } = useLocale();
+  const { available: callsOn } = useCalls();
   const { market, setMarket } = useMarket();
   const userId = session?.user?.id ?? null;
   const { data: s, isLoading } = useSettings(userId);
@@ -136,6 +138,13 @@ export default function SettingsScreen({ navigation }) {
                 })}
               </View>
             </View>
+
+            {callsOn && s.allowCalls !== null ? (
+              <>
+                <View style={styles.divider} />
+                <SettingRow label={t('call.allow')} description={t('call.allowDesc')} value={s.allowCalls} onValueChange={set('allowCalls')} />
+              </>
+            ) : null}
 
             <View style={styles.divider} />
 

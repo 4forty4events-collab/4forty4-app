@@ -50,3 +50,13 @@ entrypoint = "./functions/ingest-brightdata/index.ts"
 enabled = true
 verify_jwt = false
 entrypoint = "./functions/place-photo/index.ts"
+
+[functions.voice-note]
+enabled = true
+verify_jwt = false # checks the signed-in user itself
+entrypoint = "./functions/voice-note/index.ts"
+
+[functions.call-token]
+enabled = true
+verify_jwt = false # checks the signed-in user itself
+entrypoint = "./functions/call-token/index.ts"

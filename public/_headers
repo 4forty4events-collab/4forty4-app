@@ -1,9 +1,10 @@
 # Cloudflare Pages response headers (ignored by other hosts).
+# Camera and microphone: this site only, for voice messages and calls.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
-  Permissions-Policy: geolocation=(self), camera=(), microphone=(), payment=()
+  Permissions-Policy: geolocation=(self), camera=(self), microphone=(self), payment=()
 
 # Browsers keep hashed bundles for a year; Cloudflare's edge never stores them. For a path it
 # does not have (a bundle requested while a deploy is still propagating), Pages answers with the

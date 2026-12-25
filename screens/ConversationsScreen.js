@@ -14,6 +14,7 @@ import { NewGroupSheet } from '../components/social/NewGroupSheet';
 import { useMyGroups, useGroupsAvailable } from '../lib/social/groupHooks';
 import { TAP } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
+import { useCalls } from '../lib/calls/CallContext';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Compact relative time: 2m, 1h, 3d, else a short date.
@@ -24,6 +25,7 @@ export default function ConversationsScreen({ navigation }) {
   const { t } = useLocale();
   // Desktop is master-detail: the inbox stays put and the thread opens beside it.
   const { isDesktop } = useLayout();
+  const { available: callsOn } = useCalls();
   const [active, setActive] = useState(null); // { otherUserId, otherName }
   const { session } = useSession();
   const meId = session?.user?.id ?? null;
@@ -108,9 +110,12 @@ export default function ConversationsScreen({ navigation }) {
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.messages')}</AppText>
         {meId && groupsOn ? (
+          <View style={{ flexDirection: 'row' }}>
+          {callsOn ? <TouchableOpacity style={TAP} onPress={() => navigation.navigate('CallHistory')} accessibilityRole="button" accessibilityLabel={t('call.history')}><Icon name="phone" size={20} color={colors.textHi} /></TouchableOpacity> : null}
           <TouchableOpacity style={TAP} onPress={() => setNewGroupOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.newGroup')}>
             <Icon name="plus" size={22} color={colors.textHi} />
           </TouchableOpacity>
+          </View>
         ) : <View style={{ width: 26 }} />}
       </View>
       <NewGroupSheet visible={newGroupOpen} onClose={() => setNewGroupOpen(false)} meId={meId}
