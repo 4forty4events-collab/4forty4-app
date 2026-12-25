@@ -28,6 +28,10 @@ const venues = JSON.parse(fs.readFileSync(venuesPath, 'utf8'));
 const get = (url) => new Promise((resolve) => execFile('curl', ['-sL', '--connect-timeout', '15', '--max-time', '30', '--max-filesize', '5000000', '-A', 'Mozilla/5.0 (Purday event check)', url], { maxBuffer: 20e6 }, (e, out) => resolve(e ? '' : out)));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const sql = (v) => (v == null || v === '' ? 'null' : `'${String(v).replace(/'/g, "''")}'`);
+// Category from what the page says: several days = a trip (tourism), music types = music;
+// otherwise culture. City is left empty: a venue's events are not always in its city.
+const days = (e) => (e.endTime ? Math.round((Date.parse(e.endTime) - Date.parse(e.startTime)) / 864e5) : 0);
+const category = (e) => (days(e) >= 2 ? 'tourism' : /Music/i.test(e.type) ? 'music_event' : 'culture');
 const AGENDA = /agenda|event|evenement|événement|programme|program|concert|spectacle|soiree|soirée|calendar|calendrier/i;
 
 function agendaLinks(html, base) {
@@ -66,8 +70,8 @@ const lines = [
   `-- generated ${new Date().toISOString()}: ${rows.length} upcoming events from ${report.filter((r) => r.events).length} venue websites (of ${venues.length} checked)`,
   '-- review before running; insert-only, re-runs never duplicate (source_url, start_time)',
   'begin;',
-  ...rows.map(({ v, e, host }) => `insert into public.events (venue_id, title, description, category, cover_image_url, start_time, end_time, price, currency, is_free, city, market, source_url, source_name)
-values (${sql(v.id)}, ${sql(e.title)}, ${sql(e.description)}, 'culture', ${sql(e.image)}, ${sql(e.startTime)}, ${sql(e.endTime)}, ${e.price ?? 'null'}, ${sql(e.currency)}, ${e.isFree == null ? 'null' : e.isFree}, 'Algiers', 'DZ', ${sql(e.sourceUrl)}, ${sql(host)})
+  ...rows.map(({ v, e, host }) => `insert into public.events (venue_id, title, description, category, cover_image_url, start_time, end_time, duration_days, price, currency, is_free, market, source_url, source_name)
+values (${sql(v.id)}, ${sql(e.title)}, ${sql(e.description)}, ${sql(category(e))}, ${sql(e.image)}, ${sql(e.startTime)}, ${sql(e.endTime)}, ${days(e) >= 2 ? days(e) : 'null'}, ${e.price ?? 'null'}, ${sql(e.currency)}, ${e.isFree == null ? 'null' : e.isFree}, 'DZ', ${sql(e.sourceUrl)}, ${sql(host)})
 on conflict (source_url, start_time) where source_url is not null do nothing;`),
   'commit;',
 ];
