@@ -40,6 +40,7 @@ export default function DmThreadScreen({ navigation, route }) {
   const [draft, setDraft] = useState(() => (route?.params?.draft ? String(route.params.draft) : origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
   const [locked, setLocked] = useState(null);
   const [safetyOpen, setSafetyOpen] = useState(false);
+  const [picked, setPicked] = useState(null); // my message whose actions are showing
 
   // The permission ladder, answered by the server. This decides which affordance to draw;
   // it is not what enforces anything - every path below is refused server-side too if it
@@ -124,7 +125,7 @@ export default function DmThreadScreen({ navigation, route }) {
     if (!m.mine) return;
     Alert.alert(t('dm.unsendTitle'), t('dm.unsendBody'), [
       { text: t('common.cancel'), style: 'cancel' },
-      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onError: () => setLocked(t('dm.unsendFail')) }) },
+      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onSuccess: () => setPicked(null), onError: () => setLocked(t('dm.unsendFail')) }) },
     ]);
   };
 
@@ -140,7 +141,10 @@ export default function DmThreadScreen({ navigation, route }) {
     return (
       <Pressable onPress={() => openCard(card)} accessibilityRole="link" accessibilityLabel={t('dm.openShared', { title: card.title })}
         style={({ pressed, hovered }) => [styles.card, (pressed || hovered) && styles.cardOn]}>
-        <CoverImage uri={card.coverImageUrl} style={styles.cardImg} label={card.title} />
+        {/* No photo on file: a plain icon tile, never the title squeezed into 52px. */}
+        {card.coverImageUrl
+          ? <CoverImage uri={card.coverImageUrl} style={styles.cardImg} />
+          : <View style={[styles.cardImg, styles.cardIcon]}><Icon name={card.kind === 'event' ? 'calendar' : 'pin'} size={20} color={colors.textLo} /></View>}
         <View style={styles.cardText}>
           <AppText variant="caption" color={colors.textMute}>{card.kind === 'event' ? t('dm.sharedEvent') : t('dm.sharedPlace')}</AppText>
           <AppText variant="bodySemi" color={colors.textHi} numberOfLines={2}>{card.title}</AppText>
@@ -150,9 +154,18 @@ export default function DmThreadScreen({ navigation, route }) {
     );
   };
 
+  // Read receipt: only under the newest message I sent, from its real read_at. "Seen"
+  // means the other person opened the thread after it arrived; until then it is "Sent".
+  let lastMineId = null;
+  for (let i = messages.length - 1; i >= 0; i -= 1) { if (messages[i].mine) { lastMineId = messages[i].id; break; } }
+
   const renderItem = ({ item }) => (
+    <View>
     <View style={[styles.row, item.mine ? styles.rowMine : styles.rowTheirs]}>
-      <Pressable onLongPress={item.mine ? () => confirmUnsend(item) : undefined} delayLongPress={400}
+      {/* Tap (or click) my own message to show its Unsend action; press-and-hold goes
+          straight to the confirmation. A mouse user would never find a long-press alone. */}
+      <Pressable onPress={item.mine ? () => setPicked((p) => (p === item.id ? null : item.id)) : undefined}
+        onLongPress={item.mine ? () => confirmUnsend(item) : undefined} delayLongPress={400}
         accessibilityActions={item.mine ? [{ name: 'unsend', label: t('dm.unsend') }] : undefined}
         onAccessibilityAction={item.mine ? (e) => { if (e.nativeEvent.actionName === 'unsend') confirmUnsend(item); } : undefined}
         style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
@@ -164,6 +177,17 @@ export default function DmThreadScreen({ navigation, route }) {
         {sharedCard(item)}
         <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>
       </Pressable>
+    </View>
+    {item.mine && picked === item.id ? (
+      <Pressable onPress={() => confirmUnsend(item)} accessibilityRole="button" hitSlop={8} style={styles.unsendBtn}>
+        <AppText variant="label" color={colors.danger}>{t('dm.unsend')}</AppText>
+      </Pressable>
+    ) : null}
+    {item.id === lastMineId ? (
+      <AppText variant="caption" color={colors.textMute} style={styles.receipt} accessibilityLiveRegion="polite">
+        {item.readAt ? t('dm.receiptSeen') : t('dm.receiptSent')}
+      </AppText>
+    ) : null}
     </View>
   );
 
@@ -303,9 +327,12 @@ const styles = StyleSheet.create({
   bubbleMine: { backgroundColor: colors.accent, borderBottomRightRadius: radius.sm },
   bubbleTheirs: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderBottomLeftRadius: radius.sm },
   storyTag: { marginBottom: 3 },
+  unsendBtn: { alignSelf: 'flex-end', marginTop: 4, marginEnd: 4, paddingVertical: 4, paddingHorizontal: 8 },
+  receipt: { textAlign: 'right', marginTop: 3, marginEnd: 4 },
   card: { flexDirection: 'row', gap: space.sm, alignItems: 'center', padding: 8, marginBottom: 8, borderRadius: radius.md, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, minWidth: 220 },
   cardOn: { borderColor: colors.accent },
   cardImg: { width: 52, height: 52, borderRadius: radius.sm },
+  cardIcon: { alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   cardText: { flex: 1, gap: 1 },
   originBar: { flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.sm, paddingVertical: 8, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   originText: { flex: 1 },
