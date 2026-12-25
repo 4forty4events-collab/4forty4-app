@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { VenuePhoto } from '../ui/VenuePhoto';
 import { CATEGORY_COLORS } from '../../lib/categories';
-import { eventStatus } from '../../lib/events/status';
+import { eventStatus, eventWhere } from '../../lib/events/status';
 import { DateSlab } from '../events/EventRow';
 import { EventStatus } from '../events/EventStatus';
 import { AppText, colors, space, radius } from '../../lib/theme';
@@ -73,7 +73,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
   const price = priceLine(item, tr);
   const distance = proximityLabel(item.distanceM, tr);
   const status = isEvent ? eventStatus(item) : null;
-  const where = isEvent ? item.venueName : (item.city || item.address || null);
+  const where = isEvent ? eventWhere(item, tr) : (item.city || item.address || null);
   const kind = item.category ? tr(`now.c_${item.category}`) : tr(isEvent ? 'place.kindEvent' : 'place.kindPlace');
 
   const card = (

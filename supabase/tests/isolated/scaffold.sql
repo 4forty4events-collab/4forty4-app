@@ -15,7 +15,7 @@ grant execute on function auth.uid() to anon, authenticated;
 
 create publication supabase_realtime;
 
-create table public.profiles (id uuid primary key references auth.users(id), full_name text, avatar_url text,
+create table public.profiles (id uuid primary key references auth.users(id) on delete cascade, full_name text, avatar_url text,
   trust_tier text not null default 'standard', is_admin boolean not null default false, market text);
 create view public.public_profiles as select id, full_name, avatar_url, trust_tier from public.profiles;
 grant select on public.public_profiles to anon, authenticated;

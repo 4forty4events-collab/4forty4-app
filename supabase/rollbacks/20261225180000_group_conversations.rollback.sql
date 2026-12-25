@@ -12,7 +12,8 @@ alter table public.notifications add constraint notifications_type_check check (
 ]::text[]));
 -- Dropping the tables also removes group_messages from the supabase_realtime publication.
 drop table if exists public.group_messages, public.group_members, public.group_chats cascade;
-drop function if exists public.notify_group_message(), public.unnotify_group_message(), public.group_message_rate(),
+drop function if exists public.notify_group_message(), public.unnotify_group_message(),
+  public.group_member_departed(), public.transfer_group_ownership(uuid, uuid), public.group_message_rate(),
   public.create_group(text, uuid[]), public.add_group_members(uuid, uuid[]), public.leave_group(uuid),
   public.remove_group_member(uuid, uuid), public.set_group_role(uuid, uuid, text), public.rename_group(uuid, text),
   public.mark_group_read(uuid), public.set_group_muted(uuid, boolean), public.can_add_to_group(uuid, uuid),

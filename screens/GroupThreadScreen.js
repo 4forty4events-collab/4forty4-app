@@ -13,7 +13,7 @@ import { Avatar, timeAgo } from '../components/social/PostCard';
 import { errorText } from '../lib/i18n/errors';
 import {
   useGroup, useGroupMessages, useSendGroupMessage, useUnsendGroupMessage, useMarkGroupRead,
-  useAddGroupMembers, useRemoveGroupMember, useLeaveGroup, useRenameGroup, useSetGroupRole,
+  useAddGroupMembers, useRemoveGroupMember, useLeaveGroup, useRenameGroup, useSetGroupRole, useTransferGroupOwnership,
   useSetGroupMuted, useAddablePeople,
 } from '../lib/social/groupHooks';
 
@@ -130,6 +130,7 @@ function GroupInfoSheet({ visible, onClose, group, meId, onLeft }) {
   useEffect(() => { if (visible) { setName(group?.name ?? ''); setAdding(false); setError(null); } }, [visible, group?.name]);
   const rename = useRenameGroup(); const remove = useRemoveGroupMember(); const leave = useLeaveGroup();
   const role = useSetGroupRole(); const mute = useSetGroupMuted(); const add = useAddGroupMembers();
+  const transfer = useTransferGroupOwnership();
   const { data: people = [] } = useAddablePeople(meId, visible && adding);
   const inGroup = new Set((group?.members ?? []).map((m) => m.user_id));
   const fail = (e) => setError(errorText(e, t));
@@ -138,6 +139,12 @@ function GroupInfoSheet({ visible, onClose, group, meId, onLeft }) {
   const confirmLeave = () => Alert.alert(t('grp.leaveQ'), t('grp.leaveBody'), [
     { text: t('common.cancel'), style: 'cancel' },
     { text: t('grp.leave'), style: 'destructive', onPress: () => leave.mutate({ groupId: group.id }, { onSuccess: onLeft, onError: fail }) },
+  ]);
+
+  // Handing over is deliberate and confirmed: the owner becomes an admin.
+  const confirmTransfer = (m) => Alert.alert(t('grp.makeOwnerQ', { name: m.name ?? '' }), t('grp.makeOwnerBody'), [
+    { text: t('common.cancel'), style: 'cancel' },
+    { text: t('grp.makeOwner'), onPress: () => transfer.mutate({ groupId: group.id, userId: m.user_id }, { onError: fail }) },
   ]);
 
   return (
@@ -166,6 +173,11 @@ function GroupInfoSheet({ visible, onClose, group, meId, onLeft }) {
             {isOwner && m.user_id !== meId ? (
               <Pressable style={TAP} accessibilityRole="button" onPress={() => role.mutate({ groupId: group.id, userId: m.user_id, role: m.role === 'admin' ? 'member' : 'admin' }, { onError: fail })}>
                 <AppText variant="caption" color={colors.accent2}>{m.role === 'admin' ? t('grp.unadmin') : t('grp.makeAdmin')}</AppText>
+              </Pressable>
+            ) : null}
+            {isOwner && m.user_id !== meId ? (
+              <Pressable style={TAP} accessibilityRole="button" accessibilityLabel={t('grp.makeOwnerX', { name: m.name ?? '' })} onPress={() => confirmTransfer(m)}>
+                <AppText variant="caption" color={colors.accent2}>{t('grp.makeOwner')}</AppText>
               </Pressable>
             ) : null}
             {isAdmin && m.user_id !== meId && m.role !== 'owner' && !(me.role === 'admin' && m.role === 'admin') ? (

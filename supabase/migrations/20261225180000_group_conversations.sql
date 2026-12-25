@@ -10,8 +10,11 @@
 --     Never strangers, never someone who blocked you or whom you blocked.
 --   * Membership is the only key to a group's rows (RLS via is_group_member()).
 --   * A blocked person's messages are hidden from the blocker (RLS), as in 1:1 chat.
---   * Owner leaves -> ownership passes to the longest-standing admin, else member.
---     Last member leaves -> the group and its messages are deleted.
+--   * A group always has exactly one owner while it has members. However the owner goes
+--     (leaves, is removed, or deletes their account), a trigger hands ownership to the
+--     longest-standing admin, else the longest-standing member. The owner can also hand it
+--     over deliberately (transfer_group_ownership). Last member gone -> the group and its
+--     messages are deleted. Deleting the creator's account never deletes the group.
 --   * Max 32 members; 30 messages per minute per sender.
 --   * One unread "group_message" notification per group per person (updated, not stacked);
 --     muted members get none.
@@ -23,14 +26,16 @@
 --     public.remove_group_member(uuid, uuid), public.leave_group(uuid),
 --     public.rename_group(uuid, text), public.set_group_role(uuid, uuid, text),
 --     public.mark_group_read(uuid), public.set_group_muted(uuid, boolean),
---     public.notify_group_message(), public.unnotify_group_message(), public.group_message_rate();
+--     public.notify_group_message(), public.unnotify_group_message(), public.group_message_rate(),
+--     public.group_member_departed(), public.transfer_group_ownership(uuid, uuid);
 --   Full script: supabase/rollbacks/20261225180000_group_conversations.rollback.sql
 --   then restore notifications_type_check without 'group_message', 'group_added'.
 
 create table if not exists public.group_chats (
   id uuid primary key default gen_random_uuid(),
   name text not null check (char_length(btrim(name)) between 1 and 60),
-  created_by uuid not null references auth.users(id) on delete cascade,
+  -- set null, not cascade: the creator deleting their account must not delete everyone's group
+  created_by uuid references auth.users(id) on delete set null,
   created_at timestamptz not null default now(),
   last_message_at timestamptz
 );
@@ -159,21 +164,30 @@ begin
   end loop;
 end $$;
 
--- Leaving is always allowed. Ownership passes on; the last person out deletes the group.
+-- Leaving is always allowed. The group_member_departed trigger passes ownership on and
+-- deletes the group when the last person is out.
 create or replace function public.leave_group(p_group uuid)
 returns void language plpgsql security definer set search_path = public as $$
-declare v_me uuid := auth.uid(); v_role text; v_next uuid;
+declare v_me uuid := auth.uid(); v_role text;
 begin
   delete from public.group_members where group_id = p_group and user_id = v_me returning role into v_role;
   if v_role is null then return; end if;
   delete from public.notifications where user_id = v_me and type in ('group_message', 'group_added') and payload->>'groupId' = p_group::text;
-  if not exists (select 1 from public.group_members where group_id = p_group) then
-    delete from public.group_chats where id = p_group;
-  elsif v_role = 'owner' then
-    select user_id into v_next from public.group_members where group_id = p_group
-      order by (role = 'admin') desc, joined_at asc limit 1;
-    update public.group_members set role = 'owner' where group_id = p_group and user_id = v_next;
+end $$;
+
+-- Deliberate hand-over: the owner picks a current member; the old owner becomes an admin.
+create or replace function public.transfer_group_ownership(p_group uuid, p_user uuid)
+returns void language plpgsql security definer set search_path = public as $$
+declare v_me uuid := auth.uid();
+begin
+  if not exists (select 1 from public.group_members where group_id = p_group and user_id = v_me and role = 'owner') then
+    raise exception 'only the owner can hand the group over' using errcode = '42501';
   end if;
+  if p_user is null or p_user = v_me or not exists (select 1 from public.group_members where group_id = p_group and user_id = p_user) then
+    raise exception 'pick someone in the group' using errcode = '22023';
+  end if;
+  update public.group_members set role = 'admin' where group_id = p_group and user_id = v_me;
+  update public.group_members set role = 'owner' where group_id = p_group and user_id = p_user;
 end $$;
 
 -- Admins remove members; nobody removes the owner; removing yourself is leaving.
@@ -225,6 +239,7 @@ returns void language sql security definer set search_path = public as $$
 $$;
 
 grant execute on function public.is_group_member(uuid), public.create_group(text, uuid[]),
+  public.transfer_group_ownership(uuid, uuid),
   public.add_group_members(uuid, uuid[]), public.leave_group(uuid), public.remove_group_member(uuid, uuid),
   public.set_group_role(uuid, uuid, text), public.rename_group(uuid, text), public.mark_group_read(uuid),
   public.set_group_muted(uuid, boolean) to authenticated;
@@ -271,6 +286,27 @@ end $$;
 drop trigger if exists trg_notify_group_message on public.group_messages;
 create trigger trg_notify_group_message after insert on public.group_messages
   for each row execute function public.notify_group_message();
+
+-- Every way a member goes (leave_group, remove_group_member, account deletion cascading
+-- from auth.users) passes through here, so a group is never left without an owner:
+--   last member gone          -> the group (and its messages) is deleted
+--   the owner gone, others in -> longest-standing admin, else longest-standing member, owns it
+create or replace function public.group_member_departed() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare v_next uuid;
+begin
+  if not exists (select 1 from public.group_members where group_id = old.group_id) then
+    delete from public.group_chats where id = old.group_id;
+  elsif not exists (select 1 from public.group_members where group_id = old.group_id and role = 'owner') then
+    select user_id into v_next from public.group_members where group_id = old.group_id
+      order by (role = 'admin') desc, joined_at asc, user_id asc limit 1;
+    update public.group_members set role = 'owner' where group_id = old.group_id and user_id = v_next;
+  end if;
+  return null;
+end $$;
+drop trigger if exists trg_group_member_departed on public.group_members;
+create trigger trg_group_member_departed after delete on public.group_members
+  for each row execute function public.group_member_departed();
 
 -- Unsend: a notification still previewing the deleted message is removed, so unsent text
 -- does not linger in anyone's inbox (same rule as 1:1 messages).

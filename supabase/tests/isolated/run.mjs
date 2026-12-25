@@ -12,8 +12,8 @@ const MIG_EV = read('supabase/migrations/20261225170000_event_status.sql');
 const MIG_GR = process.env.MIG_GR ? fs.readFileSync(process.env.MIG_GR, 'utf8') : read('supabase/migrations/20261225180000_group_conversations.sql');
 const RB_EV = read('supabase/rollbacks/20261225170000_event_status.rollback.sql');
 const RB_GR = process.env.RB_GR ? fs.readFileSync(process.env.RB_GR, 'utf8') : read('supabase/rollbacks/20261225180000_group_conversations.rollback.sql');
-const NB = read('tools/discovery/data/events/events-sites-2026-12-25.sql');
-const NB_RB = read('tools/discovery/data/events/events-sites-2026-12-25.rollback.sql');
+const NB = read('supabase/tests/isolated/fixtures/nboujiw-2rows.sql');
+const NB_RB = read('supabase/tests/isolated/fixtures/nboujiw-2rows.rollback.sql');
 
 // lib/events/status.js for the frontend status checks
 const babel = createRequire(path.join(repo, 'noop.js'))('@babel/core');
@@ -67,7 +67,10 @@ const code_ = (r) => r.err?.code ?? null;
   const rows = (await db.query('select title, status, last_verified_at from public.events order by title')).rows;
   ok('events: existing rows become scheduled, never verified', rows.length === 3 && rows.every((r) => r.status === 'scheduled' && r.last_verified_at === null));
   ok('events: migration is re-runnable (if not exists)', await db.exec(MIG_EV).then(() => true, () => false));
-  const bad = await db.query(`update public.events set status = 'sold_out' where title = 'Upcoming show'`).then(() => null, (e) => e.code);
+  const bad = await db.query(`update public.events set status = 'nonsense' where title = 'Upcoming show'`).then(() => null, (e) => e.code);
+  const so = await db.query(`update public.events set status = 'sold_out' where title = 'No end time' returning status`).then((r) => r.rows[0]?.status, (e) => e.message);
+  ok('events: sold_out (from the source page) accepted', so === 'sold_out', so);
+  await db.query(`update public.events set status = 'scheduled' where title = 'No end time'`);
   ok('events: unknown status refused by check constraint', bad === '23514', bad);
   const j = (await db.query(`select to_jsonb(e.*) j from public.events e where title = 'Upcoming show'`)).rows[0].j;
   ok('events: discover() payload (to_jsonb(e.*)) now carries status', j.status === 'scheduled' && 'last_verified_at' in j);
@@ -253,6 +256,60 @@ const code_ = (r) => r.err?.code ?? null;
   ok('owner leaves: the admin becomes owner', (await db.query(`select role from public.group_members where group_id=$1 and user_id=$2`, [G, U.m1])).rows[0]?.role === 'owner');
   for (const u of [U.m1, U.m2, U.dmfriend, U.tripmate]) await as(db, u, `select public.leave_group('${G}')`);
   ok('last member out: group and its messages deleted', (await db.query(`select (select count(*) from public.group_chats)::int g, (select count(*) from public.group_messages)::int m`)).rows[0].g === 0);
+
+  // ---- ownership: deliberate transfer, and every way an owner can disappear ----
+  const mkUser = async (name) => { const id = crypto.randomUUID(); await db.query('insert into auth.users (id) values ($1)', [id]); await db.query('insert into public.profiles (id, full_name) values ($1, $2)', [id, name]); return id; };
+  const role = async (g, u) => (await db.query('select role from public.group_members where group_id=$1 and user_id=$2', [g, u])).rows[0]?.role ?? null;
+  const owners = async (g) => (await db.query(`select count(*)::int n from public.group_members where group_id=$1 and role='owner'`, [g])).rows[0].n;
+  const groupExists = async (g) => (await db.query('select count(*)::int n from public.group_chats where id=$1', [g])).rows[0].n === 1;
+  const mkGroup = async (owner, members) => {
+    for (const m of members) await db.query('insert into public.follows values ($1, $2, now()) on conflict do nothing', [owner, m]);
+    const r = await as(db, owner, 'select public.create_group($1, $2::uuid[]) id', ['g', members]);
+    if (r.err) throw r.err; return r.rows[0].id;
+  };
+  {
+    const [o, a1, x1, x2] = [await mkUser('o'), await mkUser('a1'), await mkUser('x1'), await mkUser('x2')];
+    const g = await mkGroup(o, [a1, x1, x2]);
+    r = await as(db, x1, 'select public.transfer_group_ownership($1, $2)', [g, x1]);
+    ok('transfer: a member cannot take ownership', code_(r) === '42501');
+    r = await as(db, o, 'select public.transfer_group_ownership($1, $2)', [g, U.stranger]);
+    ok('transfer: owner cannot hand to a non-member', code_(r) === '22023');
+    r = await as(db, o, 'select public.transfer_group_ownership($1, $2)', [g, x1]);
+    ok('transfer: owner hands to a member; old owner becomes admin; still one owner', !r.err && (await role(g, x1)) === 'owner' && (await role(g, o)) === 'admin' && (await owners(g)) === 1, r.err?.message);
+    r = await as(db, o, 'select public.set_group_role($1, $2, $3)', [g, x2, 'admin']);
+    ok('transfer: the former owner lost owner powers', code_(r) === '42501');
+    // owner (x1) deletes their account -> admin o (longest-standing admin) owns it
+    await db.query('delete from auth.users where id = $1', [x1]);
+    ok('account deletion: owner gone -> longest-standing admin becomes owner', (await role(g, o)) === 'owner' && (await owners(g)) === 1);
+    // creator (o) deletes account: group must survive (created_by set null), a1 or x2 owns
+    await db.query('delete from auth.users where id = $1', [o]);
+    ok("account deletion: the creator's deletion does not delete the group", await groupExists(g));
+    // a1 and x2 joined in the same statement: the tie is broken by user id, so either may own it
+    const heir = (await role(g, a1)) === 'owner' ? a1 : x2;
+    ok('account deletion: a remaining member (joined first, ties by id) becomes owner', (await owners(g)) === 1 && (await role(g, heir)) === 'owner');
+    await db.query('insert into public.follows values ($1, $2, now()) on conflict do nothing', [heir, U.m1]);
+    r = await as(db, heir, 'select public.add_group_members($1, $2::uuid[])', [g, [U.m1]]);
+    ok('account deletion: the new owner can manage the group (add)', !r.err, r.err?.message);
+    // remove by admin never touches ownership
+    r = await as(db, heir, 'select public.remove_group_member($1, $2)', [g, U.m1]);
+    ok('removal: removing a member keeps the owner', !r.err && (await role(g, heir)) === 'owner');
+    // everyone deletes their account -> group deleted, no orphan rows
+    await db.query('delete from auth.users where id = any($1::uuid[])', [[a1, x2]]);
+    ok('account deletion: last member gone -> group and its messages deleted', !(await groupExists(g)) && (await db.query('select count(*)::int n from public.group_members where group_id=$1', [g])).rows[0].n === 0);
+  }
+  {
+    // owner and the only admin deleted in ONE statement: a member still ends up owner
+    const [o, a1, m] = [await mkUser('o2'), await mkUser('a2'), await mkUser('m2')];
+    const g = await mkGroup(o, [a1, m]);
+    await as(db, o, 'select public.set_group_role($1, $2, $3)', [g, a1, 'admin']);
+    await db.query('delete from auth.users where id = any($1::uuid[])', [[o, a1]]);
+    ok('account deletion: owner + admin gone together -> remaining member owns it', (await role(g, m)) === 'owner' && (await owners(g)) === 1);
+  }
+  {
+    // no group anywhere is left without an owner
+    const orphans = (await db.query(`select count(*)::int n from public.group_chats c where not exists (select 1 from public.group_members m where m.group_id = c.id and m.role = 'owner')`)).rows[0].n;
+    ok('invariant: every remaining group has an owner', orphans === 0, orphans);
+  }
 
   // limit 32
   const many = [];

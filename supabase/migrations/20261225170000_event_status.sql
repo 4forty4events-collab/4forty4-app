@@ -1,8 +1,10 @@
 -- NOT APPLIED. Prepared for review (25 Dec 2026). Additive only.
 --
 -- What an event's own source says about it, and when we last checked:
---   status            scheduled | cancelled | postponed — set only from the source page
---                     (schema.org eventStatus) or by an admin/organizer; never inferred.
+--   status            scheduled | cancelled | postponed | sold_out — set only from the source
+--                     page (schema.org eventStatus / offer availability, via
+--                     tools/discovery/scripts/events-refresh.mjs) or by an admin/organizer;
+--                     never inferred.
 --   last_verified_at  the last time an ingester saw the event on its source page.
 -- lib/events/status.js already reads `status`; until this lands every event is treated
 -- as scheduled, and ingesters skip cancelled/postponed rows instead of listing them.
@@ -13,7 +15,7 @@
 
 alter table public.events
   add column if not exists status text not null default 'scheduled'
-    check (status in ('scheduled', 'cancelled', 'postponed'));
+    check (status in ('scheduled', 'cancelled', 'postponed', 'sold_out'));
 
 alter table public.events
   add column if not exists last_verified_at timestamptz;

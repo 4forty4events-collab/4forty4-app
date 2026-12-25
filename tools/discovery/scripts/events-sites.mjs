@@ -21,7 +21,7 @@ const babel = createRequire(path.join(here, '../../../noop.js'))('@babel/core');
 const src = path.join(here, '../../../lib/events/jsonld.js');
 const { code } = babel.transformFileSync(src, { babelrc: false, configFile: false, plugins: ['@babel/plugin-transform-modules-commonjs'] });
 const mod = { exports: {} }; new Function('module', 'exports', code)(mod, mod.exports);
-const { extractEvents } = mod.exports;
+const { extractEvents, startConflict } = mod.exports;
 
 const [venuesPath, outDir = 'tools/discovery/data/events'] = process.argv.slice(2);
 const venues = JSON.parse(fs.readFileSync(venuesPath, 'utf8'));
@@ -80,14 +80,17 @@ for (const [i, v] of venues.entries()) {
     }
   }
   const host = (() => { try { return new URL(homeRes.url || site).host.replace(/^www\./, ''); } catch { return null; } })();
-  // Listed only if it is still to come, still on, and still bookable: a departure that has
-  // left, a cancelled date or a sold-out date is reported, not inserted.
+  // Listed only if it is still to come, still on, still bookable and consistent: a departure
+  // that has left, a cancelled or sold-out date, or a page whose own text states a different
+  // start time than its structured data, is reported for review, not inserted.
+  for (const e of found) e.conflict = startConflict(e);
   const started = found.filter((e) => Date.parse(e.startTime) <= now);
   const soldOut = found.filter((e) => e.soldOut);
   report.push({ id: v.id, name: v.name, site, fetched: !!home, pages: pages.length, events: found.length,
     cancelled: found.filter((e) => e.status !== 'scheduled').length, started: started.length, soldOut: soldOut.length,
-    skipped: found.filter((e) => e.status !== 'scheduled' || Date.parse(e.startTime) <= now || e.soldOut).map((e) => ({ start: e.startTime, status: e.status, soldOut: e.soldOut })) });
-  for (const e of found) if (e.status === 'scheduled' && Date.parse(e.startTime) > now && !e.soldOut) rows.push({ v, e, host });
+    held: found.filter((e) => e.status !== 'scheduled' || Date.parse(e.startTime) <= now || e.soldOut || e.conflict).map((e) => ({
+      start: e.startTime, status: e.status, soldOut: e.soldOut, started: Date.parse(e.startTime) <= now, timeConflict: e.conflict })) });
+  for (const e of found) if (e.status === 'scheduled' && Date.parse(e.startTime) > now && !e.soldOut && !e.conflict) rows.push({ v, e, host });
   if ((i + 1) % 25 === 0) console.log(`${i + 1}/${venues.length} sites, ${rows.length} events so far`);
   await sleep(800);
 }

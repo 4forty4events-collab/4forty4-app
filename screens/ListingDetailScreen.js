@@ -43,7 +43,7 @@ import { PhotoCredit } from '../components/listing/PhotoCredit';
 import { ParentPlace } from '../components/listing/ParentPlace';
 import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
-import { eventStatus } from '../lib/events/status';
+import { eventStatus, eventPlace, eventWhere } from '../lib/events/status';
 import { DateSlab } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
@@ -476,7 +476,9 @@ export default function ListingDetailScreen({ route, navigation }) {
 
   const onShare = async () => {
     const when = isEvent && item.startTime ? t('place.onDate', { date: formatDateShort(item.startTime, item.market, language) }) : '';
-    const where = item.venueName
+    const where = isEvent && eventPlace(item).trip
+      ? (eventWhere(item, t) ? ` · ${eventWhere(item, t)}` : '')
+      : item.venueName
       ? t('place.atVenue', { venue: item.venueName })
       : item.city
         ? t('place.inCity', { city: item.city })
@@ -694,7 +696,9 @@ export default function ListingDetailScreen({ route, navigation }) {
               {item.startTime && (
                 <AppText variant="bodyMed" color={colors.textHi}>{formatDateTime(item.startTime, item.market, language)}</AppText>
               )}
-              {item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
+              {eventPlace(item).trip
+                ? (eventWhere(item, t) ? <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{eventWhere(item, t)}</AppText> : null)
+                : item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
               {/* Where the listing came from: an ingested event always names its source page. */}
               {item.sourceUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>

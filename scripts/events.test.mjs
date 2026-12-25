@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 
 const require = createRequire(path.join(process.argv[2], 'noop.js'));
-const { eventStatus, isJustAdded, dropStatus, eventDateParts } = require(path.join(process.argv[2], 'lib/events/status.js'));
+const { eventStatus, isJustAdded, dropStatus, eventDateParts, eventPlace, eventWhere } = require(path.join(process.argv[2], 'lib/events/status.js'));
 let pass = 0, fail = 0;
 const t = (n, fn) => { try { fn(); pass++; } catch (e) { fail++; console.log('FAIL', n, e.message.split('\n')[0]); } };
 const now = Date.parse('2026-12-21T19:00:00Z'); // 20:00 in Algiers
@@ -45,5 +45,11 @@ t('jsonld: broken block ignored', () => assert.equal(extractEvents('<script type
 t('jsonld: end before start is dropped, start kept', () => assert.equal(extractEvents(page(E({ endDate: '2026-12-22T19:00' })), { now })[0].endTime, null));
 t('jsonld: sold out only when every offer says so', () => { const so = { price: 9, availability: 'https://schema.org/SoldOut' }; const ok = { price: 9, availability: 'https://schema.org/InStock' }; assert.equal(extractEvents(page(E({ offers: so })), { now })[0].soldOut, true); assert.equal(extractEvents(page(E({ offers: [so, ok] })), { now })[0].soldOut, false); assert.equal(extractEvents(page(E()), { now })[0].soldOut, false); });
 t('jsonld: locality is the town the page names, not assumed', () => { assert.equal(extractEvents(page(E({ location: { '@type': 'Place', name: 'Tamanrasset  ' } })), { now })[0].locality, 'Tamanrasset'); assert.equal(extractEvents(page(E({ location: { name: 'Salle Ibn Zeydoun', address: { addressLocality: 'Alger' } } })), { now })[0].locality, 'Alger'); assert.equal(extractEvents(page(E()), { now })[0].locality, null); });
+const tt = (k, v) => ({ 'place.tripWhere': `${v.city} · with ${v.venue}`, 'place.withOrganiser': `with ${v.venue}` })[k];
+t('place: a one-day event keeps its venue and distance', () => { assert.deepEqual(eventPlace({ durationDays: 1, venueName: 'Opéra' }), { trip: false, destination: null, organiser: 'Opéra', showDistance: true }); assert.equal(eventWhere({ venueName: 'Opéra' }, tt), 'Opéra'); });
+t('place: an ingested trip shows the stated town and the organiser, never a distance', () => { const ev = { durationDays: 8, venueName: 'Nboujiw', eventCity: 'Tamanrasset', sourceUrl: 'https://nboujiw.com/x' }; assert.equal(eventPlace(ev).showDistance, false); assert.equal(eventWhere(ev, tt), 'Tamanrasset · with Nboujiw'); });
+t('place: a hand-entered trip does not claim the default city', () => assert.equal(eventWhere({ durationDays: 3, venueName: 'Club', eventCity: 'Algiers' }, tt), 'with Club'));
+t('sold out from the source shows until the event ends', () => { assert.equal(id(ev(5, 9, { status: 'sold_out' })), 'soldOut'); assert.equal(id(ev(-5, -1, { status: 'sold_out' })), 'ended'); });
+t('jsonld: a page whose text contradicts its start time is flagged', () => { const J = require(path.join(process.argv[2], 'lib/events/jsonld.js')); assert.deepEqual(J.statedStartTimes("Jour 1 : Départ d'Alger à 23h, accueil"), ['23:00']); assert.deepEqual(J.statedStartTimes("départ vers l'aéroport - Jour 08 : Arrivée"), []); assert.deepEqual(J.startConflict({ startTime: '2026-12-31T21:00:00Z', description: "Départ d'Alger à 23h" }), { stated: ['23:00'], structured: '22:00' }); assert.equal(J.startConflict({ startTime: '2026-12-31T22:00:00Z', description: "Départ à 23h00" }), null); assert.equal(J.startConflict({ startTime: '2026-12-31T22:00:00Z', description: 'Concert de chaâbi' }), null); });
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

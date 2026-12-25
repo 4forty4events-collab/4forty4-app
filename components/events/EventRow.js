@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
-import { eventStatus, isJustAdded, eventDateParts } from '../../lib/events/status';
+import { eventStatus, isJustAdded, eventDateParts, eventWhere } from '../../lib/events/status';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 import { CoverImage } from '../ui/CoverImage';
@@ -35,7 +35,7 @@ export function EventRow({ event, onPress, now }) {
   const { t, language } = useLocale();
   const status = eventStatus(event, now);
   const p = event.startTime ? eventDateParts(event.startTime, event.market, intlLocale(language)) : null;
-  const facts = [p?.time, event.venueName, eventPrice(event, t)].filter(Boolean).join('  ·  ');
+  const facts = [p?.time, eventWhere(event, t), eventPrice(event, t)].filter(Boolean).join('  ·  ');
   return (
     <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={({ pressed, hovered }) => [styles.row, (pressed || hovered) && styles.rowOn]}>
       {event.startTime ? <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} /> : null}
@@ -70,7 +70,7 @@ export function EventLead({ event, onPress, wide, now }) {
           {isJustAdded(event, now) ? <EventStatus status={{ id: 'justAdded' }} /> : null}
         </View>
         <AppText variant="display" numberOfLines={3}>{event.title}</AppText>
-        <AppText variant="bodyLg" color={colors.textLo}>{[`${p.long}, ${p.time}`, event.venueName, price].filter(Boolean).join('\n')}</AppText>
+        <AppText variant="bodyLg" color={colors.textLo}>{[`${p.long}, ${p.time}`, eventWhere(event, t), price].filter(Boolean).join('\n')}</AppText>
       </View>
     </Pressable>
   );

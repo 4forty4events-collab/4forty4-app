@@ -1,5 +1,6 @@
 PASS  events: existing rows become scheduled, never verified
 PASS  events: migration is re-runnable (if not exists)
+PASS  events: sold_out (from the source page) accepted
 PASS  events: unknown status refused by check constraint
 PASS  events: discover() payload (to_jsonb(e.*)) now carries status
 PASS  events: inserts that do not mention status keep working (admin form, ingesters)
@@ -74,6 +75,18 @@ PASS  removed member: that group's notifications are deleted
 PASS  owner leaves: allowed
 PASS  owner leaves: the admin becomes owner
 PASS  last member out: group and its messages deleted
+PASS  transfer: a member cannot take ownership
+PASS  transfer: owner cannot hand to a non-member
+PASS  transfer: owner hands to a member; old owner becomes admin; still one owner
+PASS  transfer: the former owner lost owner powers
+PASS  account deletion: owner gone -> longest-standing admin becomes owner
+PASS  account deletion: the creator's deletion does not delete the group
+PASS  account deletion: a remaining member (joined first, ties by id) becomes owner
+PASS  account deletion: the new owner can manage the group (add)
+PASS  removal: removing a member keeps the owner
+PASS  account deletion: last member gone -> group and its messages deleted
+PASS  account deletion: owner + admin gone together -> remaining member owns it
+PASS  invariant: every remaining group has an owner
 PASS  limit: 33 people (owner + 32) refused
 PASS  realtime: group_messages published; DM and trip chat still published
 PASS  unchanged: 1:1 messages still send and notify
@@ -85,4 +98,5 @@ PASS  anon: no access to group tables
 PASS  rollback: succeeds even with group notifications present
 PASS  rollback: group tables gone
 PASS  rollback: 1:1 messages and old notifications intact
-86 passed, 0 failed
+
+99 passed, 0 failed

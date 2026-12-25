@@ -1,6 +1,6 @@
 # RC2 database review — group conversations, event status, Nboujiw events
 
-25 Dec 2026. **Nothing in this document has been applied to production.** The previews
+25 Dec 2026, second pass the same day (ownership, local stack, event fixes). **Nothing in this document has been applied to production.** The previews
 use the production database, so no migration was applied there either. All testing ran
 on an isolated, in-process Postgres 17 (PGlite) built from production's own table
 definitions and RLS policies, with made-up users and no production data
@@ -8,11 +8,21 @@ definitions and RLS policies, with made-up users and no production data
 
 | Item | File | Rollback | Isolated tests |
 |---|---|---|---|
-| Group conversations | `supabase/migrations/20261225180000_group_conversations.sql` | `supabase/rollbacks/20261225180000_group_conversations.rollback.sql` | 64 checks, pass |
-| Event status | `supabase/migrations/20261225170000_event_status.sql` | `supabase/rollbacks/20261225170000_event_status.rollback.sql` | 11 checks, pass |
-| Nboujiw events (2 rows) | `tools/discovery/data/events/events-sites-2026-12-25.sql` | `…/events-sites-2026-12-25.rollback.sql` | 11 checks, pass |
+| Group conversations | `supabase/migrations/20261225180000_group_conversations.sql` | `supabase/rollbacks/20261225180000_group_conversations.rollback.sql` | 76 checks, pass |
+| Event status | `supabase/migrations/20261225170000_event_status.sql` | `supabase/rollbacks/20261225170000_event_status.rollback.sql` | 12 checks, pass |
+| Nboujiw events | **HELD — 0 rows to publish** (`tools/discovery/data/events/events-sites-2026-12-25.sql` + `.report.json`) | — | pipeline format tested on a fixture, 11 checks |
 
-Full output: `supabase/tests/isolated/results-2026-12-25.txt` (86 passed, 0 failed).
+Full output: `supabase/tests/isolated/results-2026-12-25.txt` (99 passed, 0 failed).
+
+**Release blockers (summary — detail in §4–§6):**
+
+1. Group conversations have **not** been tested end to end in the app, with live Realtime
+   delivery. That needs the local Supabase stack, which needs Docker Desktop + WSL2 —
+   **an administrator must install them** (this account is not one). Everything else for
+   the local run is ready (`tools/local-supabase/`).
+2. Nboujiw rows are held: the page contradicts itself on departure times. Publishing
+   needs a confirmed time (from the operator or a person checking), not a guess.
+3. Production approvals (§6) — none given yet, none requested in this pass.
 
 ---
 
@@ -45,6 +55,35 @@ Two smaller changes in the same pass:
 - Client: `lib/notifications/links.js` keeps `messageId` out of the screen params (and so
   out of web addresses), like `actorId`. Unit-tested.
 
+### Ownership can no longer be orphaned (second pass)
+
+Two problems, both from how accounts are deleted (`delete_my_account` deletes the
+`auth.users` row and lets foreign keys cascade):
+
+- **Worse than reported first:** `group_chats.created_by` was `on delete cascade`, so the
+  *creator* deleting their account would have deleted the whole group and everyone's
+  messages. Now `on delete set null`: the group outlives its creator.
+- The owner's membership row cascading away skipped the hand-off in `leave_group`,
+  leaving an owner-less group nobody could manage.
+
+**Mechanism now:** one `AFTER DELETE` trigger on `group_members`
+(`group_member_departed`) runs for *every* way a member goes — leaving, removal, account
+deletion, several at once. While anyone is left, the group has exactly one owner: the
+longest-standing admin, else the longest-standing member (ties by id, deterministic).
+When nobody is left, the group and its messages go. `leave_group` no longer carries its
+own copy of this logic.
+
+**Deliberate hand-over:** `transfer_group_ownership(group, member)` — owner only, to a
+current member; the old owner becomes an admin. In the app: "Make owner" on a member in
+the group info sheet, with a confirmation (EN/FR/AR).
+
+Tested (12 checks): member can't take ownership; can't hand to a non-member; transfer
+leaves exactly one owner and the old owner loses owner powers; owner's account deleted →
+longest-standing admin owns it; creator's account deleted → group survives, next member
+owns it and can manage it; owner and the only admin deleted in one statement → remaining
+member owns it; removing a member never moves ownership; everyone's accounts deleted →
+group and messages gone; invariant: no remaining group without an owner.
+
 ### Security review
 
 | Area | How it's enforced | Tested |
@@ -53,7 +92,7 @@ Two smaller changes in the same pass:
 | Membership changes | No INSERT/UPDATE/DELETE grant on `group_members` or `group_chats` for clients. Only the RPCs change them | direct insert → 42501; self-promotion by UPDATE refused; member can't delete the group |
 | Who can be added | `can_add_to_group(actor, target)`: follow in either direction, an existing 1:1 conversation, or a shared outing; never someone blocked either way. Not callable by clients | stranger refused; someone who blocked you refused even though you follow them; refusal leaves no half-made group |
 | Roles | owner > admin > member. Owner alone changes roles; admins add/remove members but not the owner or other admins; nobody removes the owner | member can't add/remove/change roles; admin can't remove owner |
-| Ownership transfer | Owner leaving passes ownership to the longest-standing admin, else the longest-standing member. Last person out deletes the group and its messages | admin became owner; last-out deletion |
+| Ownership | Trigger keeps exactly one owner while anyone remains (leave, removal, account deletion); deliberate owner-only transfer; creator deletion never deletes the group; last person out deletes it | 12 checks above |
 | Sending | Insert policy: `sender_id = auth.uid()` and member. Column-level insert grant (no `created_at`/`id` spoofing). No UPDATE: messages can't be rewritten. Delete only your own | spoofed sender refused; edit refused; can't delete others' messages |
 | Blocks | A blocker doesn't see the blocked person's messages (RLS) and gets no notification from them; the blocked person isn't told | all three |
 | Rate limit | 30 messages / minute / sender (BEFORE INSERT trigger, `42901`) | 31st refused |
@@ -80,22 +119,25 @@ exclusive lock. The table is small; expect well under a second.
 
 Deletes group notifications first (otherwise restoring the old type rule fails on them),
 restores the 16-type rule, drops the three tables (which also removes `group_messages`
-from the publication) and the functions. Tested on a database holding groups and group
-notifications: succeeds, 1:1 messages and other notifications intact. **Data loss: every
-group, membership and group message.**
+from the publication and the ownership trigger) and the 15 functions. Tested in isolation
+on a database holding groups and group notifications: succeeds, 1:1 messages and other
+notifications intact. **Not yet tested on the local Supabase stack with app-created data**
+(matrix row 14). **Data loss: every group, membership and group message.**
 
 ---
 
 ## 2. Event status
 
-Adds `status text not null default 'scheduled'` (check: scheduled / cancelled / postponed)
-and `last_verified_at timestamptz`. Additive.
+Adds `status text not null default 'scheduled'` (check: scheduled / cancelled / postponed /
+**sold_out**) and `last_verified_at timestamptz`. Additive. `sold_out` was added in the
+second pass so the availability refresh (§3) can record what a source page says; the app
+shows "Sold out" until the event ends.
 
 | Check | Result |
 |---|---|
 | Existing rows | all become `scheduled`, `last_verified_at` null |
 | Re-run | safe (`if not exists`) |
-| Bad value | refused by the check |
+| Bad value | refused by the check; `sold_out` accepted |
 | `discover()` | returns `to_jsonb(e.*)`, so events now carry `status` with no function change. The client already reads `e.status ?? 'scheduled'` (`lib/feed.js`), so screens work before and after |
 | Inserts that don't mention status (admin form, organiser portal, ingesters) | still work, get `scheduled` |
 | Frontend statuses (`lib/events/status.js` on real rows) | expired → ended; cancelled → cancelled (wins over live); upcoming with no end → upcoming, never "live" |
@@ -108,125 +150,147 @@ in Postgres 11+; no table rewrite. The check constraint validates the 11 existin
 
 ---
 
-## 3. Nboujiw event rows
+## 3. Nboujiw event rows — HELD
 
 The 25 Dec crawl of 529 venue websites found one that publishes structured events:
-Nboujiw (travel agency, Hussein Dey; venue `a525b03f…`). I re-read its page today and
-compared every field.
+Nboujiw (travel agency, Hussein Dey; venue `a525b03f…`, no organiser account). Production
+has 0 rows from it. **Current output: 0 rows to publish.** All three departures on its
+page are held:
 
-### What changed from the first draft (3 rows → 2 rows)
-
-| Problem in the first draft | Fix in the ingester (not hand-edited rows) |
+| Departure (Algiers time) | Held because |
 |---|---|
-| Departure of 24 Dec 23:00 UTC (00:00 Algiers, 25 Dec) has **already left** and the page marks it **SoldOut**. It would have shown as "happening now" | events that have started, and sold-out dates, are reported, not inserted |
-| `city` was omitted, so the column default wrote **Algiers**. The page says Tamanrasset | city = the town the page names; explicit null when it names none |
-| Duration 6–7 days. The programme is "Jour 1 … Jour 08" | calendar days in Algiers time, first and last included → 8 |
-| Source `http://www.nboujiw.com/…` now redirects to `https://nboujiw.com/…` | the final address is stored (stable re-run key) |
-| `duration_days` is NOT NULL in production; single-day events would have written `null` and failed | single-day events write 1 |
+| 25 Dec 00:00 | already left; page says SoldOut |
+| 31 Dec 22:00 | programme text says "Départ d'Alger à 23h" — contradicts the structured 22:00 |
+| 15 Jan 20:30 | same text contradicts the structured 20:30 |
 
-### The two rows, field by field
+### The three issues you asked to resolve
 
-| Field | Row 1 | Row 2 | Source (page JSON-LD, re-read 25 Dec) |
-|---|---|---|---|
-| title | TAMANRASSET - TASSILI HOGGAR | same | `name` |
-| start | 2026-12-31 21:00 UTC (22:00 Algiers) | 2027-01-15 19:30 UTC (20:30 Algiers) | `startDate` |
-| end | 2027-01-07 00:00 UTC | 2027-01-22 00:00 UTC | `endDate` |
-| duration_days | 8 | 8 | programme Jour 1–8 |
-| price / currency / is_free | 90000 / DZD / false | same | `offers.price`, `priceCurrency`; availability InStock |
-| category | tourism | tourism | multi-day trip |
-| city | Tamanrasset | Tamanrasset | `location` |
-| venue_id | Nboujiw (organiser / departure point) | same | crawled from that venue's own site |
-| organizer_id | null — Nboujiw has no organiser account | | |
-| status | scheduled (column default once migration 2 is applied) | | `EventScheduled` |
-| source_url / source_name | https://nboujiw.com/fr/events/tamanrasset-tassili-hoggar · nboujiw.com | same | final URL |
-| description | Nboujiw's own programme text (French); no phone numbers or emails | same | `description` |
-| cover_image_url | image hosted on api.nboujiw.com | same | `image` |
+**1. Distance — fixed in the app, for every trip, not just Nboujiw.** A trip (2+ days)
+measured distance to its organiser's office ("1 km away" for a Sahara trip). Now
+(`eventPlace` / `eventWhere` in `lib/events/status.js`, 3 unit tests):
+- trips never show a distance (`discoveryRepository` drops it for trip events);
+- the venue is shown as the organiser — "with Nboujiw";
+- a destination appears only when the source page stated it ("Tamanrasset · with
+  Nboujiw"). Hand-entered trips only carry the column default city, which is not a claim
+  about the trip, so they show "with {organiser}" only. This also corrects the existing
+  past trips (Oued Bibi, Tizeghbane), which had the same distance problem.
+Applies to cards, programme rows, the event page and share text. One-day events unchanged.
 
-**Duplicates:** production has 0 rows from this site, title or venue. Both rows share the
-page but differ in start time; the unique index `events_source_url_start_uniq (source_url,
-start_time)` exists in production and every insert has `on conflict … do nothing`.
-Re-running inserts nothing (tested).
+**2. Contradictory departure times — the pipeline now refuses to guess.**
+`startConflict` (tested) compares times the page's own text states ("départ … à 23h",
+"start at 20:30", "doors from 19h") with the structured start; any mismatch holds the
+event for review. Nothing the page says decides which is right, and asking Nboujiw is a
+message on your behalf, so it is your call: confirm with them, or a person checks and
+enters the time by hand.
 
-**Rollback:** deletes exactly these two rows by source + start time; another row from the
-same site survives (tested).
+**3. Availability refresh — built.** `tools/discovery/scripts/events-refresh.mjs` re-reads
+the source page of every upcoming ingested event and writes UPDATE SQL for review:
+scheduled / sold_out / cancelled / postponed from what the page says, `last_verified_at`
+when seen; a date that has vanished from the page is reported as "gone" and left alone (a
+person decides). Never deletes, never runs itself. Dry run against the live page: the
+departed date → `sold_out`, an open date → `scheduled`, an invented date → "gone".
+Needs the event-status migration. Run cadence (manual or scheduled) is your call.
 
-**Works with or without migration 2** (tested both).
+### Earlier fixes kept
 
-### Points for your judgement before publishing
+Sold-out and already-started dates are not inserted; city is the town the page names
+(explicit null otherwise — never the Algiers default); trips count calendar days in
+Algiers time (Jour 1–8 → 8); the canonical https source address is stored; single-day
+events write `duration_days = 1` (production column is NOT NULL); re-runs never
+duplicate (unique index `events_source_url_start_uniq` exists in production).
 
-- **Source inconsistency:** the programme text says "Départ d'Alger à 23h"; the
-  structured start times are 22:00 and 20:30 Algiers. The rows keep the structured times.
-  The end times (00:00 UTC) are a little before the "arrivée 7h00" in the programme.
-- **Location on cards:** event cards show the venue name ("Nboujiw") as where, and distance
-  is measured to the agency in Hussein Dey, not Tamanrasset. The title names the
-  destination, but "1 km away" on a Sahara trip could mislead. Honest fix (not built):
-  for tourism events, show "Organised by Nboujiw · Tamanrasset" and no distance.
-- **Price basis:** the page states 90,000 DZD without saying per person; `price_type` is
-  left empty rather than guessed.
-- **Content rights:** the description and cover image are Nboujiw's own, shown with a
-  "Listed on nboujiw.com" link. This is the first-party route you authorised for venues,
-  but it is the first event to use it; you may prefer to drop the image or shorten the text.
-- **Freshness:** availability can change (row 2 could sell out). Nothing re-checks yet;
-  `last_verified_at` exists for that once migration 2 lands.
+### Still for your judgement once a time is confirmed
+
+- **Price basis:** 90,000 DZD with no "per person" on the page; left unstated.
+- **Content rights:** description and cover image are Nboujiw's own, shown with "Listed on
+  nboujiw.com" — the first event to use the first-party route.
 
 ---
 
-## 4. Preview end-to-end testing — what could and couldn't be done
+## 4. End-to-end testing — local Supabase route
 
-The previews (prelaunch, prelaunch-b) use the production database, so neither migration
-was applied there. No local Supabase stack is possible on this machine (no Docker).
-A Supabase **branch** would give an isolated copy, but branches are billed compute — a
-paid service, so not created.
+The previews use the production database, so nothing was applied there. A Supabase branch
+is paid, so not used. You chose a local Docker stack.
+
+### Machine check (25 Dec)
+
+| | |
+|---|---|
+| Windows | 10 Pro 22H2, build 19045 — WSL2-capable |
+| CPU virtualization | enabled in firmware, SLAT yes; no hypervisor running yet |
+| RAM / free disk | 7.9 GB / 27.3 GB — enough with unused services off |
+| WSL, Docker | **not installed** |
+| This account | **not an administrator** — installing needs UAC approval |
+
+**Administrator action needed (once):** in an elevated PowerShell `wsl --install
+--no-distribution`, reboot, then `winget install -e --id Docker.DockerDesktop`, approve
+UAC, start Docker Desktop and accept its terms. Free for personal/small-business use; no
+purchase. Steps in `tools/local-supabase/README.md`.
+
+### Ready to run the moment Docker is up
+
+`tools/local-supabase/` (its own Supabase workdir; the deployment config is untouched):
+- `setup.sh` — starts db, auth, PostgREST and Realtime (Studio, Storage, Analytics, Edge
+  Runtime, Inbucket off for RAM); pulls production's **schema only** with
+  `supabase db dump --linked -s public` (read-only; the CLI is already logged in and
+  linked, no password needed from anyone); adds the `auth.users` profile trigger and the
+  14 Realtime tables; applies the **group migration only** (event status deliberately
+  kept out); seeds six synthetic accounts (`@purday.test`, random passwords, git-ignored)
+  with the relationships the tests need (follow each way, a 1:1 thread, a stranger, a
+  blocker).
+- `app.sh` — builds the web app against the local stack and serves it on localhost:8081 and
+  :8082 (two origins = two people signed in at once).
+- README — the 14-row end-to-end matrix (create, add/remove, roles, transfer, account
+  deletion, live delivery, notifications, mute, blocks, non-member access, rate limit,
+  unsend, DMs/outing chat unchanged, rollback on populated data).
+
+### Status
 
 | Verified | How |
 |---|---|
-| All SQL behaviour: RLS, RPCs, triggers, notifications, rate limit, rollback, event rows | isolated Postgres 17, signed-in users simulated per statement (`set role authenticated` + JWT claim), exactly as PostgREST does |
-| Client hides groups while the tables don't exist | previews, signed in |
-| Event screens with and without `status` | client defaults to `scheduled`; `discover()` passes the column through; status logic unit-tested on real-shaped rows |
-| Notification links for group types | unit test |
+| All SQL behaviour incl. ownership | isolated Postgres 17, users simulated per statement exactly as PostgREST does — 99/99 |
+| Groups hidden while tables don't exist | previews, signed in |
+| Event location, status, conflict and refresh logic | unit tests (33 event tests) + dry run against the live page |
 
-| **Not verified** | Needs |
+| **Not verified yet — blocked on the Docker install** | Matrix rows |
 |---|---|
-| Group screens end to end (create, add, chat, roles, leave) with accounts A and B | migration applied somewhere the app can reach |
-| Realtime delivery of group messages to members only | same |
-| PostgREST error messages as the screens display them | same |
-| A cancelled event rendering on the previews | migration 2 applied + a test event |
-
-Options, your call: (a) a Supabase branch (paid, deleted after testing); (b) Docker on
-this machine for a local stack (free); (c) apply in production behind the existing hidden
-UI and test with A and B before anything is visible — lowest effort, but it is a
-production change.
+| Group screens end to end with synthetic accounts | 1–2, 6–9, 12 |
+| Live Realtime delivery to members only | 3 |
+| Notifications as the app shows them; mute | 4–5 |
+| Non-member access through the app and console; error messages as displayed | 10–11 |
+| DMs and outing chat beside groups in the app | 13 |
+| Rollback on app-created data | 14 |
 
 ---
 
 ## 5. Remaining risks
 
-1. Realtime per-subscriber filtering for `group_messages` is untested (relies on Supabase
-   applying the SELECT policy, as it does for 1:1 and outing chat today).
-2. If a group owner deletes their account, membership rows cascade away without the
-   hand-off — the group keeps working but has no owner (nobody can add, rename or change
-   roles; people can still chat and leave). Low impact; fix with an AFTER DELETE trigger
-   if wanted.
-3. `can_add_to_group` counts any past 1:1 message as a relationship, including one the
-   other person never answered. Matches how DMs work today; tighten if you prefer
-   follows-only.
-4. Group notifications have no push delivery yet (same pipeline status as other types).
-5. The Nboujiw points above (distance on cards, content rights, freshness).
+1. Realtime per-subscriber filtering for `group_messages` — untested until the local run.
+2. `can_add_to_group` counts any past 1:1 message as a relationship, including one never
+   answered. Matches how DMs work today; tighten to follows-only if you prefer.
+3. Group notifications have no push delivery yet (same pipeline status as other types).
+4. The local stack is built from a schema dump, not from migrations (the history is out
+   of sync, and the base tables predate the migration files). Close to production by
+   construction, but cron jobs, Vault secrets and Edge Functions are not reproduced —
+   none are involved in groups.
+5. Nboujiw: confirmed times, price basis and content rights (§3).
 
 ---
 
 ## 6. Exact production changes that would need approval
 
-In this order, each separately:
+Not requested in this pass. In this order, each separately:
 
-1. **Apply** `supabase/migrations/20261225170000_event_status.sql` (2 columns on `events`).
-2. **Apply** `supabase/migrations/20261225180000_group_conversations.sql` (3 tables, 13
-   functions, 3 triggers, notification type rule +2 types, Realtime publication +1 table).
+1. **Apply** `supabase/migrations/20261225170000_event_status.sql` (2 columns on `events`,
+   status incl. `sold_out`).
+2. **Apply** `supabase/migrations/20261225180000_group_conversations.sql` (3 tables, 15
+   functions, 4 triggers, notification type rule +2 types, Realtime publication +1 table)
+   — only after the local end-to-end matrix passes.
 3. **Record** both in the migration history (as done for the December batch — never
    `db push --include-all`).
-4. **Run** `tools/discovery/data/events/events-sites-2026-12-25.sql` (2 rows into
-   `events`), after the points in §3 are settled.
-5. **Deploy** RC2 to purday.app (groups become visible to signed-in users only once
-   step 2 exists; nothing else is gated).
+4. **Events:** nothing to run today (0 rows). Once Nboujiw's times are confirmed, re-run the
+   ingester and review its SQL; `events-refresh.mjs` output likewise, run by hand.
+5. **Deploy** RC2 to purday.app as one release (groups become visible to signed-in users
+   only once step 2 exists).
 
-Rollbacks for 1, 2 and 4 are listed at the top and were tested.
+Rollbacks for 1 and 2 are tested; event inserts are reversible by provenance.
