@@ -12,6 +12,12 @@ import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
 import { useMarket } from '../providers/MarketProvider';
 import { Spinner } from '../components/ui/Spinner';
+import { VoiceBubble } from '../components/voice/VoiceBubble';
+import { VoiceComposer } from '../components/voice/VoiceComposer';
+import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
+import { purgeVoice } from '../lib/voice/voiceRepository';
+import { stop as stopVoice } from '../lib/voice/player';
+import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Lightweight 1:1 DM thread. Reached from "Ask about this" on an experience, a story
@@ -35,6 +41,12 @@ export default function DmThreadScreen({ navigation, route }) {
   const markRead = useMarkThreadRead();
   const unsend = useDeleteMessage(meId, otherUserId);
   const { data: cards } = useSharedCards(messages);
+  // Voice needs an existing conversation: a recording is never someone's first contact.
+  const voiceOn = useVoiceAvailable(!!meId) && messages.length > 0;
+  const voices = useVoiceMeta(messages);
+  const [recording, setRecording] = useState(false);
+  const qc = useQueryClient();
+  const voiceSent = () => { qc.invalidateQueries({ queryKey: ['dmThread', meId, otherUserId] }); qc.invalidateQueries({ queryKey: ['conversations', meId] }); };
   // Opening from an experience seeds the obvious question, so the conversation starts
   // where it should — about the place, not "hey".
   const [draft, setDraft] = useState(() => (route?.params?.draft ? String(route.params.draft) : origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
@@ -139,7 +151,7 @@ export default function DmThreadScreen({ navigation, route }) {
     if (!m.mine) return;
     Alert.alert(t('dm.unsendTitle'), t('dm.unsendBody'), [
       { text: t('common.cancel'), style: 'cancel' },
-      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onSuccess: () => setPicked(null), onError: () => setLocked(t('dm.unsendFail')) }) },
+      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onSuccess: () => { setPicked(null); if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } }, onError: () => setLocked(t('dm.unsendFail')) }) },
     ]);
   };
 
@@ -189,7 +201,9 @@ export default function DmThreadScreen({ navigation, route }) {
           </AppText>
         ) : null}
         {sharedCard(item)}
-        <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>
+        {item.voiceId
+          ? <VoiceBubble note={voices?.get(item.voiceId)} mine={item.mine} />
+          : <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>}
       </Pressable>
     </View>
     {item.mine && picked === item.id ? (
@@ -295,7 +309,7 @@ export default function DmThreadScreen({ navigation, route }) {
           </View>
         ) : (
         <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-          <TextInput
+          {recording ? null : <TextInput
             style={styles.input}
             value={draft}
             onChangeText={setDraft}
@@ -304,8 +318,9 @@ export default function DmThreadScreen({ navigation, route }) {
             multiline
             maxLength={1000}
             onSubmitEditing={submit}
-          />
-          <Pressable accessibilityRole="button"
+          />}
+          {voiceOn && !draft.trim() ? <VoiceComposer target={{ peerId: otherUserId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
+          {recording ? null : <Pressable accessibilityRole="button"
             style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendBtnOff]}
             onPress={submit}
             disabled={!draft.trim() || send.isPending}
@@ -314,7 +329,7 @@ export default function DmThreadScreen({ navigation, route }) {
             {(send.isPending || sendRequest.isPending)
               ? <Spinner color={colors.onAccent} size="small" />
               : <Icon name="send" size={18} color={colors.onAccent} />}
-          </Pressable>
+          </Pressable>}
         </View>
         )}
       </KeyboardAwareView>

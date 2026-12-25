@@ -12,6 +12,7 @@ const FILES = [
   'lib/geo.js',
   'lib/events/status.js',
   'lib/events/form.js',
+  'lib/voice/format.js',
   'lib/events/jsonld.js',
   'lib/i18n/intl.js',
   'lib/i18n/strings.js',

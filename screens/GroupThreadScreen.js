@@ -10,6 +10,12 @@ import { Sheet } from '../components/ui/Sheet';
 import { Button } from '../components/ui/Button';
 import { Spinner } from '../components/ui/Spinner';
 import { Avatar, timeAgo } from '../components/social/PostCard';
+import { useQueryClient } from '@tanstack/react-query';
+import { VoiceBubble } from '../components/voice/VoiceBubble';
+import { VoiceComposer } from '../components/voice/VoiceComposer';
+import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
+import { purgeVoice } from '../lib/voice/voiceRepository';
+import { stop as stopVoice } from '../lib/voice/player';
 import { errorText } from '../lib/i18n/errors';
 import {
   useGroup, useGroupMessages, useSendGroupMessage, useUnsendGroupMessage, useMarkGroupRead,
@@ -30,6 +36,11 @@ export default function GroupThreadScreen({ navigation, route }) {
   const send = useSendGroupMessage();
   const unsend = useUnsendGroupMessage();
   const markRead = useMarkGroupRead();
+  const voiceOn = useVoiceAvailable(!!meId);
+  const voices = useVoiceMeta(messages);
+  const [recording, setRecording] = useState(false);
+  const qc = useQueryClient();
+  const voiceSent = () => { qc.invalidateQueries({ queryKey: ['groupMessages', groupId] }); qc.invalidateQueries({ queryKey: ['myGroups'] }); };
   const [draft, setDraft] = useState('');
   const [picked, setPicked] = useState(null);
   const [infoOpen, setInfoOpen] = useState(false);
@@ -68,12 +79,14 @@ export default function GroupThreadScreen({ navigation, route }) {
     return (
       <View style={[styles.row, m.mine ? styles.rowMine : styles.rowTheirs]}>
         {showName ? <AppText variant="caption" color={colors.textLo} style={styles.author}>{names.get(m.senderId) ?? t('dm.someone')}</AppText> : null}
-        <Pressable onPress={m.mine ? () => setPicked((p) => (p === m.id ? null : m.id)) : undefined} accessibilityRole={m.mine ? 'button' : undefined}
+        <Pressable onPress={m.mine ? () => setPicked((p) => (p === m.id ? null : m.id)) : undefined} accessibilityRole={m.mine && !m.voiceId ? 'button' : undefined}
           style={[styles.bubble, m.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
-          <AppText variant="body" color={m.mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>
+          {m.voiceId
+            ? <VoiceBubble note={voices?.get(m.voiceId)} mine={m.mine} />
+            : <AppText variant="body" color={m.mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>}
         </Pressable>
         {picked === m.id ? (
-          <Pressable style={TAP} accessibilityRole="button" onPress={() => { setPicked(null); unsend.mutate({ id: m.id, groupId }); }}>
+          <Pressable style={TAP} accessibilityRole="button" onPress={() => { setPicked(null); unsend.mutate({ id: m.id, groupId }, { onSuccess: () => { if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } } }); }}>
             <AppText variant="caption" color={colors.danger}>{t('dm.unsend')}</AppText>
           </Pressable>
         ) : null}
@@ -105,12 +118,13 @@ export default function GroupThreadScreen({ navigation, route }) {
 
       {error ? <AppText variant="caption" color={colors.danger} style={styles.error}>{error}</AppText> : null}
       <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-        <TextInput style={styles.input} value={draft} onChangeText={setDraft} placeholder={t('dm.placeholder')}
-          placeholderTextColor={colors.textMute} multiline maxLength={2000} accessibilityLabel={t('dm.placeholder')} />
-        <Pressable accessibilityRole="button" accessibilityLabel={t('dm.send')} onPress={submit} disabled={!draft.trim() || send.isPending}
+        {recording ? null : <TextInput style={styles.input} value={draft} onChangeText={setDraft} placeholder={t('dm.placeholder')}
+          placeholderTextColor={colors.textMute} multiline maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
+        {voiceOn && !draft.trim() ? <VoiceComposer target={{ groupId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
+        {recording ? null : <Pressable accessibilityRole="button" accessibilityLabel={t('dm.send')} onPress={submit} disabled={!draft.trim() || send.isPending}
           style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendOff]}>
           <Icon name="send" size={18} color={colors.onAccent} />
-        </Pressable>
+        </Pressable>}
       </View>
 
       <GroupInfoSheet visible={infoOpen} onClose={() => setInfoOpen(false)} group={group} meId={meId}

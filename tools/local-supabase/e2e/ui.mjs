@@ -6,14 +6,19 @@ import { evidence, signIn } from './lib.mjs';
 const require = createRequire(path.join(process.env.PW_DIR ?? '.', 'x.js'));
 const { chromium } = require('playwright-core');
 
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+// MEDIA=1: Chrome's built-in fake microphone (a beep every second) and camera (a moving test picture).
+// Everything after the device is the real browser: MediaRecorder, WebRTC, codecs, playback.
+const browser = await chromium.launch({ channel: 'chrome', headless: true, args: process.env.MEDIA ? ['--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] : [] });
+const FN = { 'voice-note': 9101, 'call-token': 9102, 'call-webhook': 9103 };
 export const outside = new Set(); export const consoleErrors = [];
 const LOCAL = /^(https?|wss?):\/\/(127\.0\.0\.1|localhost)(:\d+)?\//;
-export async function person(name, port, desktop = false) {
+export async function person(name, port, desktop = false, { media = !!process.env.MEDIA, locale = 'en-GB', viewport } = {}) {
   const client = await signIn(name);
-  const ctx = await browser.newContext({ viewport: desktop ? { width: 1440, height: 900 } : { width: 390, height: 844 }, locale: 'en-GB', serviceWorkers: 'block' });
+  const ctx = await browser.newContext({ permissions: media ? ['microphone', 'camera'] : [], viewport: viewport ?? (desktop ? { width: 1440, height: 900 } : { width: 390, height: 844 }), locale, serviceWorkers: 'block' });
   await ctx.route(() => true, (r) => {
     const u = r.request().url();
+    const fn = /\/functions\/v1\/([a-z-]+)/.exec(u)?.[1];
+    if (LOCAL.test(u) && FN[fn]) return r.continue({ url: `http://127.0.0.1:${FN[fn]}/` });
     if (LOCAL.test(u) || /^(data|blob):/.test(u)) return r.continue();
     outside.add(new URL(u).host); return r.abort();
   });

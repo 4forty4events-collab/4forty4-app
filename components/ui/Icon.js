@@ -169,6 +169,15 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
       </G>);
     case 'comment': // a speech box with a square-cut tail
       return svg(<Path d="M4 5 H20 V16.5 H11 L7 20 V16.5 H4 Z" {...S} fill={F} />);
+    case 'play': return svg(<Path d="M7 4.5 L19 12 L7 19.5 Z" {...S} fill={F} />);
+    case 'pause': return svg(<G><Rect x={6} y={5} width={4} height={14} {...S} fill={F} /><Rect x={14} y={5} width={4} height={14} {...S} fill={F} /></G>);
+    case 'stop': return svg(<Rect x={6} y={6} width={12} height={12} rx={1} {...S} fill={F} />);
+    case 'video': return svg(<G><Rect x={3} y={6.5} width={12} height={11} rx={1} {...S} fill={F} /><Path d="M15 11 L21 7.5 V16.5 L15 13" {...S} /></G>);
+    case 'videoOff': return svg(<G><Path d="M8 6.5 H15 V13 M15 11 L21 7.5 V16.5 L17.5 14.4 M14 17.5 H3 V6.5 H4" {...S} /><Path d="M3.5 3.5 L20.5 20.5" {...S} /></G>);
+    case 'micOff': return svg(<G><Path d="M9 9 V11.5 A3 3 0 0 0 13.6 14 M15 11 V6 A3 3 0 0 0 9.4 4.6" {...R} /><Path d="M6 11.5 A6 6 0 0 0 16 16 M12 17.8 V21" {...R} /><Path d="M3.5 3.5 L20.5 20.5" {...S} /></G>);
+    case 'hangup': return svg(<Path d="M3.5 15.5 V12.5 C8 8 16 8 20.5 12.5 V15.5 L15.5 16 V12.8 C13.2 12 10.8 12 8.5 12.8 V16 Z" {...S} fill={F} />);
+    case 'switchCamera': return svg(<G><Path d="M4 10 V7 H17 M14 4 L17 7 L14 10" {...S} /><Path d="M20 14 V17 H7 M10 14 L7 17 L10 20" {...S} /></G>);
+    case 'speaker': return svg(<G><Path d="M4 9.5 H8 L13 5.5 V18.5 L8 14.5 H4 Z" {...S} fill={F} /><Path d="M16.5 9 A4.5 4.5 0 0 1 16.5 15" {...R} /></G>);
     case 'send':
       return svg(<G>
         <Path d="M3.8 11.8 L20.2 4.2 L13.6 20.4 L11 13.2 Z" {...S} fill={F} />
@@ -327,6 +336,7 @@ export const ICON_NAMES = [
   'pin', 'route', 'map', 'directions', 'compass', 'radar', 'globe', 'walk', 'bus', 'car',
   'calendar', 'clock', 'ticket', 'live',
   'bookmark', 'heart', 'star', 'grid', 'list',
+  'play', 'pause', 'stop', 'video', 'videoOff', 'micOff', 'hangup', 'switchCamera', 'speaker',
   'user', 'people', 'comment', 'send', 'share', 'bell', 'phone', 'mic',
   'edit', 'trash', 'camera', 'image', 'search', 'settings', 'flag',
   'spark', 'gift', 'wallet', 'bag', 'shield', 'offline', 'lock', 'eye', 'sun', 'moon', 'filter', 'info', 'warning', 'help', 'logout', 'code',
