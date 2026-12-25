@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, StyleSheet } from 'react-native';
 import { useGoogleAuth } from '../lib/auth/useGoogleAuth';
 import { AppText, colors, space } from '../lib/theme';
@@ -12,7 +13,7 @@ export default function SignInScreen({ navigation }) {
   const { t } = useLocale();
   const { signIn, loading, error } = useGoogleAuth();
   const signInWithGoogle = async () => {
-    if (await signIn()) navigation.goBack();
+    if (await signIn()) leave(navigation);
   };
 
   return (
@@ -24,7 +25,7 @@ export default function SignInScreen({ navigation }) {
 
       {error ? <AppText variant="label" color={colors.danger} style={styles.error}>{error}</AppText> : null}
 
-      <Button label={t('pp.notNow')} variant="ghost" textColor={colors.textLo} loading={false} onPress={() => navigation.goBack()} style={styles.cancel} />
+      <Button label={t('pp.notNow')} variant="ghost" textColor={colors.textLo} loading={false} onPress={() => leave(navigation)} style={styles.cancel} />
     </View>
   );
 }

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -48,7 +49,7 @@ export default function ArchitectScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity style={TAP} onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
+        <TouchableOpacity style={TAP} onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" accessibilityRole="header">{t('arch.title')}</AppText>

@@ -180,15 +180,15 @@ export default function ProfileScreen({ navigation }) {
         </View>
 
         <View style={styles.followRow}>
-          <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })}>
+          <TouchableOpacity accessibilityRole="button" style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })}>
             <AppText variant="bodySemi">{followStats?.followers ?? 0}</AppText>
             <AppText variant="meta" color={colors.textLo}>{t('pp.followers')}</AppText>
           </TouchableOpacity>
-          <TouchableOpacity style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })}>
+          <TouchableOpacity accessibilityRole="button" style={styles.followStat} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })}>
             <AppText variant="bodySemi">{followStats?.following ?? 0}</AppText>
             <AppText variant="meta" color={colors.textLo}>{t('pp.following')}</AppText>
           </TouchableOpacity>
-          <TouchableOpacity style={[styles.followStat, styles.activityLink]} onPress={() => navigation.navigate('Activity')}>
+          <TouchableOpacity accessibilityRole="button" style={[styles.followStat, styles.activityLink]} onPress={() => navigation.navigate('Activity')}>
             <Icon name="people" size={18} color={colors.accent2} />
             <AppText variant="label" color={colors.accent2}>{t('pp.activity')}</AppText>
           </TouchableOpacity>
@@ -215,25 +215,25 @@ export default function ProfileScreen({ navigation }) {
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
-          <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('Merch')} activeOpacity={0.7}>
+          <TouchableOpacity accessibilityRole="button" style={styles.actionRow} onPress={() => navigation.navigate('Merch')} activeOpacity={0.7}>
             <Icon name="bag" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('pp.merch')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
-          <TouchableOpacity style={styles.actionRow} onPress={() => navigation.navigate('OrganizerHub')} activeOpacity={0.7}>
+          <TouchableOpacity accessibilityRole="button" style={styles.actionRow} onPress={() => navigation.navigate('OrganizerHub')} activeOpacity={0.7}>
             <Icon name="ticket" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('organizer.manageBusiness')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
-          <TouchableOpacity style={styles.actionRow} onPress={() => setSuggestOpen(true)} activeOpacity={0.7}>
+          <TouchableOpacity accessibilityRole="button" style={styles.actionRow} onPress={() => setSuggestOpen(true)} activeOpacity={0.7}>
             <Icon name="pin" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('coordination.suggestPlace')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
           </TouchableOpacity>
           <View style={styles.actionDivider} />
-          <TouchableOpacity style={styles.actionRow} onPress={onInvite} activeOpacity={0.7}>
+          <TouchableOpacity accessibilityRole="button" style={styles.actionRow} onPress={onInvite} activeOpacity={0.7}>
             <Icon name="send" size={20} color={colors.accent} />
             <AppText variant="bodyMed" style={styles.actionLabel}>{t('pp.invite')}</AppText>
             <Icon name="forward" size={18} color={colors.textMute} />
@@ -271,7 +271,7 @@ export default function ProfileScreen({ navigation }) {
         {interests.length > 0 && (
           <View style={styles.wrapRow}>
             {interests.map((tg) => (
-              <TouchableOpacity key={tg} style={styles.tagChip} onPress={() => setInterests(interests.filter((x) => x !== tg))}>
+              <TouchableOpacity accessibilityRole="button" key={tg} style={styles.tagChip} onPress={() => setInterests(interests.filter((x) => x !== tg))}>
                 <AppText variant="label" color={colors.accent2}>{tg}  ✕</AppText>
               </TouchableOpacity>
             ))}

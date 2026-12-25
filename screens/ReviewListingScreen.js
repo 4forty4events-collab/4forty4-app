@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View,
   Text,
@@ -126,16 +127,16 @@ const GalleryPhoto = React.memo(function GalleryPhoto({
       ) : null}
       <View style={styles.galleryItemButtons}>
         {index !== 0 && (
-          <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onSetCover(index)}>
+          <TouchableOpacity accessibilityRole="button" style={styles.galleryActionBtn} onPress={() => onSetCover(index)}>
             <Text style={styles.galleryActionText}>Set cover</Text>
           </TouchableOpacity>
         )}
-        <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onReadMenu(uri)} disabled={disabled}>
+        <TouchableOpacity accessibilityRole="button" style={styles.galleryActionBtn} onPress={() => onReadMenu(uri)} disabled={disabled}>
           {isReading
             ? <Spinner size="small" color={colors.textHi} />
             : <Text style={styles.galleryActionText}>Read menu</Text>}
         </TouchableOpacity>
-        <TouchableOpacity style={styles.galleryActionBtn} onPress={() => onRemove(index)}>
+        <TouchableOpacity accessibilityRole="button" style={styles.galleryActionBtn} onPress={() => onRemove(index)}>
           <Text style={[styles.galleryActionText, { color: colors.danger }]}>Remove</Text>
         </TouchableOpacity>
       </View>
@@ -442,7 +443,7 @@ export default function ReviewListingScreen({ route, navigation }) {
     setMarking(true);
     try {
       await setVenueCurated(editItem.id, true);
-      navigation.goBack();
+      leave(navigation);
     } catch (e) {
       setMarking(false);
       Alert.alert('Could not mark reviewed', String(e.message ?? e));
@@ -451,12 +452,12 @@ export default function ReviewListingScreen({ route, navigation }) {
 
   const cancel = async () => {
     if (isEdit) {
-      navigation.goBack();
+      leave(navigation);
       return;
     }
     if (!draftId) return;
     await supabase.from('content_drafts').update({ status: 'discarded' }).eq('id', draftId);
-    navigation.goBack();
+    leave(navigation);
   };
 
   // Shared contact normalization (same guards as the original publish path):
@@ -669,7 +670,7 @@ export default function ReviewListingScreen({ route, navigation }) {
       ) : (
         <View style={styles.row}>
           {['venue', 'event'].map((t) => (
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               key={t}
               style={[styles.chip, targetType === t && styles.chipActive]}
               onPress={() => setTargetType(t)}
@@ -686,7 +687,7 @@ export default function ReviewListingScreen({ route, navigation }) {
       <Text style={styles.label}>Category</Text>
       <View style={styles.wrapRow}>
         {CATEGORIES.map((c) => (
-          <TouchableOpacity
+          <TouchableOpacity accessibilityRole="button"
             key={c}
             style={[styles.chip, category === c && styles.chipActive]}
             onPress={() => setCategory(c)}
@@ -699,7 +700,7 @@ export default function ReviewListingScreen({ route, navigation }) {
       <Text style={styles.label}>Tags</Text>
       <View style={styles.wrapRow}>
         {TAGS.map((t) => (
-          <TouchableOpacity
+          <TouchableOpacity accessibilityRole="button"
             key={t}
             style={[styles.chip, tags.includes(t) && styles.chipActive]}
             onPress={() => toggleTag(t)}
@@ -728,17 +729,17 @@ export default function ReviewListingScreen({ route, navigation }) {
         <View style={styles.imageBlock}>
           <ExpoImage source={localImageUri} style={styles.thumbnail} contentFit="cover" cachePolicy="memory-disk" transition={120} />
           <View style={styles.imageButtons}>
-            <TouchableOpacity style={styles.imageBtn} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
+            <TouchableOpacity accessibilityRole="button" style={styles.imageBtn} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
               <Text style={styles.imageBtnText}>Replace</Text>
             </TouchableOpacity>
-            <TouchableOpacity style={styles.imageBtn} onPress={removeImage} disabled={uploadingImage}>
+            <TouchableOpacity accessibilityRole="button" style={styles.imageBtn} onPress={removeImage} disabled={uploadingImage}>
               <Text style={[styles.imageBtnText, { color: colors.danger }]}>Remove</Text>
             </TouchableOpacity>
           </View>
         </View>
       ) : (
         <>
-          <TouchableOpacity style={styles.imagePicker} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
+          <TouchableOpacity accessibilityRole="button" style={styles.imagePicker} onPress={() => setCoverAddOpen(true)} disabled={uploadingImage}>
             {uploadingImage ? (
               <Spinner />
             ) : (
@@ -746,7 +747,7 @@ export default function ReviewListingScreen({ route, navigation }) {
             )}
           </TouchableOpacity>
           {scrapedImageUrl && !uploadingImage && (
-            <TouchableOpacity style={styles.scrapedImageBtn} onPress={useScrapedImage}>
+            <TouchableOpacity accessibilityRole="button" style={styles.scrapedImageBtn} onPress={useScrapedImage}>
               <Image source={{ uri: scrapedImageUrl }} style={styles.scrapedThumb} />
               <Text style={styles.scrapedImageText}>Use the Instagram image</Text>
             </TouchableOpacity>
@@ -767,7 +768,7 @@ export default function ReviewListingScreen({ route, navigation }) {
         // Editable in edit mode so legacy null-market venues can be fixed.
         <View style={styles.row}>
           {['DZ', 'ZW'].map((m) => (
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               key={m}
               style={[styles.chip, market === m && styles.chipActive]}
               onPress={() => setMarket(m)}
@@ -799,7 +800,7 @@ export default function ReviewListingScreen({ route, navigation }) {
       <Text style={styles.label}>Price type</Text>
       <View style={styles.wrapRow}>
         {PRICE_TYPES.map((pt) => (
-          <TouchableOpacity
+          <TouchableOpacity accessibilityRole="button"
             key={pt}
             style={[styles.chip, priceType === pt && styles.chipActive]}
             onPress={() => setPriceType(priceType === pt ? null : pt)}
@@ -831,13 +832,13 @@ export default function ReviewListingScreen({ route, navigation }) {
         <>
           <Text style={styles.label}>Feed visibility</Text>
           <View style={styles.row}>
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               style={[styles.chip, !isStub && styles.chipActive]}
               onPress={() => setIsStub(false)}
             >
               <Text style={[styles.chipText, !isStub && styles.chipTextActive]}>Show in feed</Text>
             </TouchableOpacity>
-            <TouchableOpacity
+            <TouchableOpacity accessibilityRole="button"
               style={[styles.chip, isStub && styles.chipActive]}
               onPress={() => setIsStub(true)}
             >
@@ -880,7 +881,7 @@ export default function ReviewListingScreen({ route, navigation }) {
           <Text style={styles.label}>Currency</Text>
           <View style={styles.row}>
             {['DZD', 'USD'].map((c) => (
-              <TouchableOpacity
+              <TouchableOpacity accessibilityRole="button"
                 key={c}
                 style={[styles.chip, currency === c && styles.chipActive]}
                 onPress={() => setCurrency(c)}
@@ -920,7 +921,7 @@ export default function ReviewListingScreen({ route, navigation }) {
                 </View>
               )}
 
-              <TouchableOpacity style={styles.imagePicker} onPress={() => setGalleryAddOpen(true)}>
+              <TouchableOpacity accessibilityRole="button" style={styles.imagePicker} onPress={() => setGalleryAddOpen(true)}>
                 <Text style={styles.imagePickerText}>+ Add photo</Text>
               </TouchableOpacity>
 
@@ -937,7 +938,7 @@ export default function ReviewListingScreen({ route, navigation }) {
                 price range and the item list below for you to review before saving.
               </Text>
 
-              <TouchableOpacity
+              <TouchableOpacity accessibilityRole="button"
                 style={[styles.ocrButton, readingMenu && styles.ocrButtonDisabled]}
                 onPress={() => readMenu()}
                 disabled={readingMenu}
@@ -956,7 +957,7 @@ export default function ReviewListingScreen({ route, navigation }) {
               {menuError && (
                 <View style={styles.menuErrorBox}>
                   <Text style={styles.menuErrorText}>{menuError}</Text>
-                  <TouchableOpacity onPress={() => setMenuError(null)}>
+                  <TouchableOpacity accessibilityRole="button" onPress={() => setMenuError(null)}>
                     <Text style={styles.menuErrorDismiss}>Dismiss</Text>
                   </TouchableOpacity>
                 </View>
@@ -974,7 +975,7 @@ export default function ReviewListingScreen({ route, navigation }) {
                   {menuItems.length > 8 && (
                     <Text style={styles.menuPreviewMore}>+ {menuItems.length - 8} more</Text>
                   )}
-                  <TouchableOpacity onPress={() => setMenuItems(null)}>
+                  <TouchableOpacity accessibilityRole="button" onPress={() => setMenuItems(null)}>
                     <Text style={styles.menuPreviewClear}>Clear read menu</Text>
                   </TouchableOpacity>
                 </View>
@@ -1039,17 +1040,17 @@ export default function ReviewListingScreen({ route, navigation }) {
         placeholder="boutribicha_trips"
       />
 
-      <TouchableOpacity style={styles.publishButton} onPress={() => submit()} disabled={saving || uploadingImage}>
+      <TouchableOpacity accessibilityRole="button" style={styles.publishButton} onPress={() => submit()} disabled={saving || uploadingImage}>
         {saving ? <Spinner color="#fff" /> : <Text style={styles.publishButtonText}>{isEdit ? 'Save changes' : 'Publish'}</Text>}
       </TouchableOpacity>
 
       {isEdit && targetType === 'venue' && (
-        <TouchableOpacity style={styles.skipReviewButton} onPress={markReviewedAndSkip} disabled={saving || marking || uploadingImage}>
+        <TouchableOpacity accessibilityRole="button" style={styles.skipReviewButton} onPress={markReviewedAndSkip} disabled={saving || marking || uploadingImage}>
           {marking ? <Spinner color={colors.textHi} /> : <Text style={styles.skipReviewText}>Mark reviewed / Skip</Text>}
         </TouchableOpacity>
       )}
 
-      <TouchableOpacity style={styles.discardButton} onPress={cancel} disabled={saving || marking}>
+      <TouchableOpacity accessibilityRole="button" style={styles.discardButton} onPress={cancel} disabled={saving || marking}>
         <Text style={styles.discardButtonText}>{isEdit ? 'Cancel' : 'Discard'}</Text>
       </TouchableOpacity>
     </ScrollView>

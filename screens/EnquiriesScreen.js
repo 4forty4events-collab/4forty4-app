@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
@@ -50,7 +51,7 @@ export default function EnquiriesScreen({ navigation }) {
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <ScreenHeader title={t('enq.history')} onBack={() => navigation.goBack()} />
+      <ScreenHeader title={t('enq.history')} onBack={() => leave(navigation)} />
       <FlatList
         data={data}
         keyExtractor={(e) => e.id}

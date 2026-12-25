@@ -46,7 +46,7 @@ export function TravelersRow({ travelers, viewerId, onOpenProfile, onRequireAuth
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.row, { paddingHorizontal: gutter }]}>
         {travelers.map((t) => (
           <View key={t.id} style={styles.card}>
-            <TouchableOpacity style={styles.top} onPress={() => onOpenProfile?.(t.id)} activeOpacity={0.85}>
+            <TouchableOpacity accessibilityRole="button" style={styles.top} onPress={() => onOpenProfile?.(t.id)} activeOpacity={0.85}>
               {t.avatar_url ? (
                 <Image source={{ uri: imageVariant(t.avatar_url, 'card') }} style={styles.avatar} />
               ) : (

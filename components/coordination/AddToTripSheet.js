@@ -5,7 +5,10 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 
 const dayText = (ymd) => (ymd ? new Date(`${ymd}T00:00:00`).toLocaleDateString(intlLocale(), { weekday: 'short', day: 'numeric', month: 'short' }) : '');
-import { useMyTrips } from '../../lib/coordination/hooks';
+import { useNavigation } from '@react-navigation/native';
+import { useCreateTrip, useMyTrips } from '../../lib/coordination/hooks';
+import { errorText } from '../../lib/i18n/errors';
+import { Button } from '../ui/Button';
 import { addTripItem } from '../../lib/coordination/coordinationRepository';
 import { proposeCandidate } from '../../lib/coordination/shortlist';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
@@ -27,6 +30,8 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
   const [doneTitle, setDoneTitle] = useState(null);
   const [doneStops, setDoneStops] = useState(0);
   const [error, setError] = useState(null);
+  const navigation = useNavigation();
+  const create = useCreateTrip(userId);
   const [suggested, setSuggested] = useState(null);
 
   // Editors can add straight to the plan; anyone on an outing can suggest it for a vote.
@@ -49,6 +54,17 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
       setError(e?.message ?? t('misc.couldNotAdd'));
       setBusyId(null);
     }
+  };
+
+  // Nobody should have to leave an event to start an outing for it: same name, same days.
+  const startNew = async () => {
+    if (!venue?.id || busyId) return;
+    setError(null); setBusyId('new');
+    try {
+      const trip = await create.mutateAsync({ title: (venue.name ?? '').slice(0, 80), market: venue.market, startDate: venue.startDate ?? null, endDate: venue.endDate ?? null });
+      await addTripItem(trip.id, { type: venue.kind === 'event' ? 'event' : 'venue', id: venue.id }, { addedBy: userId, sortOrder: appendSortOrder() });
+      close(); navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
+    } catch (e) { setError(errorText(e, t)); setBusyId(null); }
   };
 
   const suggest = async (tr) => {
@@ -117,9 +133,10 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
           />
         )}
 
+        {userId && venue?.market && !isLoading && !doneTitle && !suggested ? <Button label={t('out.newWith')} icon="plus" variant={editable.length ? 'secondary' : 'primary'} loading={busyId === 'new'} disabled={!!busyId} onPress={startNew} style={styles.newBtn} /> : null}
         {error ? <AppText variant="label" color={colors.danger} style={styles.error}>{error}</AppText> : null}
 
-        <TouchableOpacity style={styles.cancelBtn} onPress={close}>
+        <TouchableOpacity accessibilityRole="button" style={styles.cancelBtn} onPress={close}>
           <AppText variant="meta" color={colors.textLo}>{t('common.cancel')}</AppText>
         </TouchableOpacity>
       </View>
@@ -140,5 +157,6 @@ const styles = StyleSheet.create({
   doneBox: { alignItems: 'center', gap: space.md, paddingVertical: space.xl, marginVertical: space.sm, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line },
   doneText: { textAlign: 'center' },
   error: { marginTop: space.sm, textAlign: 'center' },
+  newBtn: { marginTop: space.base },
   cancelBtn: { marginTop: space.base, paddingVertical: space.md, alignItems: 'center' },
 });

@@ -18,7 +18,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
     <Modal visible={visible} animationType="slide" onRequestClose={onClose}>
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
         <View style={styles.topBar}>
-          <TouchableOpacity onPress={onClose} hitSlop={10}><AppText variant="meta" color={colors.textLo} style={styles.close}>{t('common.cancel')}</AppText></TouchableOpacity>
+          <TouchableOpacity accessibilityRole="button" onPress={onClose} hitSlop={10}><AppText variant="meta" color={colors.textLo} style={styles.close}>{t('common.cancel')}</AppText></TouchableOpacity>
           <AppText variant="heading">{t('coordination.addStop')}</AppText>
           <View style={{ width: 54 }} />
         </View>
@@ -47,7 +47,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
             renderItem={({ item: v }) => {
               const accent = CATEGORY_COLORS[v.category] ?? CATEGORY_COLORS.other;
               return (
-                <TouchableOpacity style={styles.row} onPress={() => !busy && onPick?.(v)} disabled={!!busy} activeOpacity={0.7}>
+                <TouchableOpacity accessibilityRole="button" style={styles.row} onPress={() => !busy && onPick?.(v)} disabled={!!busy} activeOpacity={0.7}>
                   {v.coverImageUrl
                     ? <Image source={{ uri: imageVariant(v.coverImageUrl, 'card') }} style={styles.thumb} />
                     : <View style={[styles.thumb, { backgroundColor: accent }]} />}

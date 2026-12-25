@@ -55,7 +55,7 @@ export function QAPanel({ item, navigation }) {
           placeholder={t('community.askPlaceholder')} placeholderTextColor={colors.textMute}
           returnKeyType="send" onSubmitEditing={submitQuestion}
         />
-        <TouchableOpacity style={styles.askBtn} onPress={submitQuestion} disabled={ask.isPending}>
+        <TouchableOpacity accessibilityRole="button" style={styles.askBtn} onPress={submitQuestion} disabled={ask.isPending}>
           <AppText variant="label" color={colors.onAccent}>{t('community.ask')}</AppText>
         </TouchableOpacity>
       </View>
@@ -113,7 +113,7 @@ export function QAPanel({ item, navigation }) {
                   onChangeText={(v) => setAnswerDrafts((d) => ({ ...d, [q.id]: v }))}
                   placeholder={t('community.answerPlaceholder')} placeholderTextColor={colors.textMute}
                 />
-                <TouchableOpacity style={styles.answerBtn} onPress={() => submitAnswer(q.id)}>
+                <TouchableOpacity accessibilityRole="button" style={styles.answerBtn} onPress={() => submitAnswer(q.id)}>
                   <AppText variant="label" color={colors.textHi}>{t('community.answer')}</AppText>
                 </TouchableOpacity>
               </View>

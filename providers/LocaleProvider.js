@@ -40,6 +40,15 @@ function interpolate(str, vars) {
   return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] != null ? String(vars[k]) : `{${k}}`));
 }
 
+// The first visit follows the device's own language: most people here read French or Arabic
+// and shouldn't have to find Settings, in English, to say so. Not stored until they choose.
+function deviceLanguage() {
+  try {
+    const list = typeof navigator !== 'undefined' && navigator.languages?.length ? navigator.languages : [Intl.DateTimeFormat().resolvedOptions().locale];
+    return list.map((l) => String(l).slice(0, 2).toLowerCase()).find((l) => KNOWN.has(l)) ?? 'en';
+  } catch { return 'en'; }
+}
+
 export const LocaleContext = createContext(undefined);
 
 export function LocaleProvider({ children }) {
@@ -62,7 +71,8 @@ export function LocaleProvider({ children }) {
       const known = !!(v && KNOWN.has(v));
       setChosenHere(known);
       // Switch only once the catalog is here, so the screen never shows raw keys.
-      if (known && v !== 'en') loadCatalog(v).then(() => setLang(v), () => {});
+      const lang = known ? v : deviceLanguage();
+      if (lang !== 'en') loadCatalog(lang).then(() => setLang(lang), () => {});
     }).catch(() => setChosenHere(false));
   }, []);
 

@@ -39,7 +39,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
   return (
     <View style={styles.card}>
       <View style={styles.head}>
-        <TouchableOpacity style={styles.identity} onPress={openProfile} activeOpacity={0.7} disabled={!navigation || !authorId}>
+        <TouchableOpacity accessibilityRole="button" style={styles.identity} onPress={openProfile} activeOpacity={0.7} disabled={!navigation || !authorId}>
           {review.author?.avatarUrl
             ? <Image source={{ uri: imageVariant(review.author.avatarUrl, 'card') }} style={styles.avatar} />
             : <View style={[styles.avatar, styles.avatarFallback]}><AppText color="#fff" style={styles.avatarInitial}>{initials(review.author?.name)}</AppText></View>}
@@ -87,7 +87,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
         </ScrollView>
       ) : null}
 
-      <TouchableOpacity style={[styles.helpfulBtn, reacted && styles.helpfulOn]} onPress={toggleHelpful} disabled={!userId}>
+      <TouchableOpacity accessibilityRole="button" style={[styles.helpfulBtn, reacted && styles.helpfulOn]} onPress={toggleHelpful} disabled={!userId}>
         <AppText variant="label" color={reacted ? colors.accent : colors.textLo}>{reacted ? '✓ ' : ''}{t('community.helpful')}{count ? ` · ${count}` : ''}</AppText>
       </TouchableOpacity>
     </View>

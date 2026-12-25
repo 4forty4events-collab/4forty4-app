@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TextInput, Pressable, ScrollView, StyleSheet, Alert } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -68,7 +69,7 @@ export default function GroupThreadScreen({ navigation, route }) {
       <SafeAreaView style={styles.container}>
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo}>{t('grp.gone')}</AppText>
-          <Button label={t('common.back')} full={false} variant="secondary" onPress={() => navigation.goBack()} />
+          <Button label={t('common.back')} full={false} variant="secondary" onPress={() => leave(navigation)} />
         </View>
       </SafeAreaView>
     );
@@ -99,7 +100,7 @@ export default function GroupThreadScreen({ navigation, route }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <Pressable style={TAP} onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <Pressable style={TAP} onPress={() => leave(navigation)} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={24} color={colors.textHi} />
         </Pressable>
         <Pressable style={styles.titleBtn} onPress={() => setInfoOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.info')}>
@@ -130,7 +131,7 @@ export default function GroupThreadScreen({ navigation, route }) {
       </View>
 
       <GroupInfoSheet visible={infoOpen} onClose={() => setInfoOpen(false)} group={group} meId={meId}
-        onLeft={() => { setInfoOpen(false); navigation.goBack(); }} />
+        onLeft={() => { setInfoOpen(false); leave(navigation); }} />
     </SafeAreaView>
   );
 }

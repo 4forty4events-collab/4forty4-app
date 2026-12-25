@@ -1,4 +1,5 @@
 import React, { useCallback, useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 import { View, FlatList, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
@@ -93,7 +94,7 @@ export default function NotificationsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('ppl.back')} onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity accessibilityRole="button" accessibilityLabel={t('ppl.back')} onPress={() => leave(navigation)} hitSlop={10}>
           <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>

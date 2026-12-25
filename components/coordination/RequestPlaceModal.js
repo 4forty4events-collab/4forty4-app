@@ -60,7 +60,7 @@ export function RequestPlaceModal({ visible, onClose, userId, market }) {
             </View>
 
             <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('coordination.location')}</AppText>
-            <TouchableOpacity style={styles.locBtn} onPress={useMine}>
+            <TouchableOpacity accessibilityRole="button" style={styles.locBtn} onPress={useMine}>
               <Icon name="pin" size={20} color={colors.accent} />
               <AppText variant="bodyMed">{loc ? `${loc.lat.toFixed(5)}, ${loc.lng.toFixed(5)}` : t('coordination.useMyLocation')}</AppText>
             </TouchableOpacity>

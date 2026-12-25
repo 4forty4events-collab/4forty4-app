@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, Pressable, TextInput, Linking, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
@@ -46,7 +47,7 @@ export default function SupportScreen({ navigation }) {
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <ScreenHeader title={t('help.title')} onBack={() => navigation.goBack()} />
+      <ScreenHeader title={t('help.title')} onBack={() => leave(navigation)} />
       <KeyboardAwareView>
         <ScrollView style={styles.flex} contentContainerStyle={[styles.content, { paddingHorizontal: gutter }]} keyboardShouldPersistTaps="handled">
           <View style={styles.measure}>

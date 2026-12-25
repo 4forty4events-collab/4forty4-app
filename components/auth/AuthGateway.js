@@ -22,7 +22,7 @@ export function AuthGateway({ onGuest }) {
       </View>
 
       <View style={styles.actions}>
-        <TouchableOpacity style={styles.googleBtn} onPress={signIn} disabled={loading} activeOpacity={0.85}>
+        <TouchableOpacity accessibilityRole="button" style={styles.googleBtn} onPress={signIn} disabled={loading} activeOpacity={0.85}>
           {loading ? (
             <Spinner color={colors.textHi} />
           ) : (
@@ -35,7 +35,7 @@ export function AuthGateway({ onGuest }) {
 
         {error ? <AppText variant="label" color={colors.danger} style={styles.error}>{error}</AppText> : null}
 
-        <TouchableOpacity style={styles.guestBtn} onPress={onGuest} disabled={loading} hitSlop={8}>
+        <TouchableOpacity accessibilityRole="button" style={styles.guestBtn} onPress={onGuest} disabled={loading} hitSlop={8}>
           <AppText variant="bodyMed" color={colors.textLo}>{t('gateway.continueGuest')}</AppText>
         </TouchableOpacity>
       </View>

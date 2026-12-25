@@ -296,6 +296,8 @@ if (Platform.OS === 'web' && typeof document !== 'undefined' && !document.getEle
   el.id = 'purday-a11y'
   el.textContent = [
     `:focus-visible { outline: 2px solid ${colors.accent2} !important; outline-offset: 2px; border-radius: 4px; }`,
+    // a field inside a box that draws its own focus ring
+    '[data-bare]:focus-visible { outline: none !important; }',
     '@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }',
   ].join('\n')
   document.head.appendChild(el)

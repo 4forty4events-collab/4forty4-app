@@ -21,7 +21,7 @@ const keyOf = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDat
 // Month grid marking days that hold a saved event (blue dot) or fall within a
 // trip's date range (green band). Pure RN — no calendar dependency. LTR-stable.
 export function CalendarGrid({ events = [], trips = [] }) {
-  const { language } = useLocale();
+  const { language, t } = useLocale();
   const lang = MONTHS[language] ? language : 'en';
   const now = new Date();
   const [cur, setCur] = useState({ y: now.getFullYear(), m: now.getMonth() });
@@ -52,9 +52,9 @@ export function CalendarGrid({ events = [], trips = [] }) {
   return (
     <View style={styles.wrap}>
       <View style={styles.header}>
-        <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => shift(-1)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('cal.prev')}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{MONTHS[lang][cur.m]} {cur.y}</AppText>
-        <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => shift(1)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('cal.next')}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
       </View>
 
       <View style={styles.weekRow}>

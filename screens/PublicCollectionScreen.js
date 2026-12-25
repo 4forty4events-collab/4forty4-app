@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -33,7 +34,7 @@ export default function PublicCollectionScreen({ route, navigation }) {
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
         <AppText variant="title">{t('sv.unavT')}</AppText>
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center' }}>{t('sv.unav')}</AppText>
-        <TouchableOpacity onPress={() => navigation.goBack()}><AppText variant="label" color={colors.accent2}>{t('sv.goBack')}</AppText></TouchableOpacity>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)}><AppText variant="label" color={colors.accent2}>{t('sv.goBack')}</AppText></TouchableOpacity>
       </SafeAreaView>
     );
   }
@@ -41,7 +42,7 @@ export default function PublicCollectionScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.title}>{c?.emoji ? `${c.emoji} ` : ''}{c?.name ?? t('sv.collection')}</AppText>

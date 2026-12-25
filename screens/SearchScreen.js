@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, TextInput, ScrollView, TouchableOpacity, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -169,11 +170,12 @@ export default function SearchScreen({ navigation, route }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.searchBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.back')}>
           <Icon name="back" size={26} color={colors.textHi} />
         </TouchableOpacity>
         <View style={[styles.inputWrap, focused && styles.inputWrapOn]}>
           <TextInput
+            dataSet={{ bare: 'true' }}
             style={[styles.input, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]}
             placeholder={t('srch.ph')}
             accessibilityLabel={t('srch.ph')}

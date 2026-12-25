@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import {
   View, TextInput, ScrollView, TouchableOpacity, Image, Alert, StyleSheet,
@@ -75,7 +76,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
     if (!name.trim()) return;
     save.mutate(
       { name: name.trim(), description, logoUrl, coverUrl, contactEmail, contactPhone, contactWhatsapp, website, instagram, market },
-      { onSuccess: () => navigation.goBack(), onError: (e) => Alert.alert('Could not save', String(e.message ?? e)) },
+      { onSuccess: () => leave(navigation), onError: (e) => Alert.alert('Could not save', String(e.message ?? e)) },
     );
   };
 
@@ -83,7 +84,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
      <KeyboardAwareView style={styles.flex}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('common.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{existing ? t('organizer.manageBusiness') : t('organizer.onboardTitle')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -92,10 +93,10 @@ export default function OrganizerProfileEditor({ route, navigation }) {
         {!existing ? <AppText variant="body" color={colors.textLo} style={styles.intro}>{t('organizer.onboardBody')}</AppText> : null}
 
         {/* Cover + logo */}
-        <TouchableOpacity style={styles.coverBox} onPress={() => pickImage('cover')}>
+        <TouchableOpacity accessibilityRole="button" style={styles.coverBox} onPress={() => pickImage('cover')}>
           {coverUrl ? <Image source={{ uri: coverUrl }} style={styles.cover} /> : <AppText color={colors.textLo}>{uploading === 'cover' ? '…' : `＋ ${t('organizer.cover')}`}</AppText>}
         </TouchableOpacity>
-        <TouchableOpacity style={styles.logoBox} onPress={() => pickImage('logo')}>
+        <TouchableOpacity accessibilityRole="button" style={styles.logoBox} onPress={() => pickImage('logo')}>
           {logoUrl ? <Image source={{ uri: logoUrl }} style={styles.logo} /> : <AppText variant="caption" color={colors.textLo}>{uploading === 'logo' ? '…' : t('organizer.logo')}</AppText>}
         </TouchableOpacity>
 

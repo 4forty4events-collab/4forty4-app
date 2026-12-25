@@ -1,4 +1,5 @@
 import React, { useCallback, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -16,7 +17,7 @@ function planTypeLabel(t) {
 function PlanRow({ plan, onPress }) {
   const over = plan.spent > plan.total_budget;
   return (
-    <TouchableOpacity style={styles.planRow} onPress={onPress} activeOpacity={0.85}>
+    <TouchableOpacity accessibilityRole="button" style={styles.planRow} onPress={onPress} activeOpacity={0.85}>
       <View style={styles.planRowTop}>
         <AppText variant="heading" numberOfLines={1} style={styles.planName}>{plan.name || planTypeLabel(plan.plan_type)}</AppText>
         <View style={styles.typePill}>
@@ -122,7 +123,7 @@ export default function PlansScreen({ navigation }) {
       <View style={styles.header}>
         <View style={styles.headerLeft}>
           {navigation.canGoBack() && (
-            <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+            <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={10}>
               <AppText variant="label" color={colors.textHi}>‹</AppText>
             </TouchableOpacity>
           )}

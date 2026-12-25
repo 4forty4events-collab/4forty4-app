@@ -1,4 +1,5 @@
 import React, { useCallback, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, StyleSheet, Alert } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -101,7 +102,7 @@ export default function PlanDetailScreen({ route, navigation }) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
         <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error ?? 'Plan not found'}</AppText>
-        <Button label="Go back" variant="secondary" full={false} onPress={() => navigation.goBack()} />
+        <Button label="Go back" variant="secondary" full={false} onPress={() => leave(navigation)} />
       </SafeAreaView>
     );
   }
@@ -114,7 +115,7 @@ export default function PlanDetailScreen({ route, navigation }) {
   const header = (
     <View>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={12}>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={12}>
           <AppText variant="label" color={colors.textHi}>‹ Plans</AppText>
         </TouchableOpacity>
         <View style={styles.typePill}>
@@ -189,7 +190,7 @@ export default function PlanDetailScreen({ route, navigation }) {
                 {item.estCost} {plan.currency}
                 {item.source === 'auto' ? '  · auto' : ''}
               </AppText>
-              <TouchableOpacity onPress={() => remove(item)} hitSlop={8}>
+              <TouchableOpacity accessibilityRole="button" onPress={() => remove(item)} hitSlop={8}>
                 <AppText variant="label" color={colors.danger}>Remove</AppText>
               </TouchableOpacity>
             </View>

@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFollowList } from '../lib/social/hooks';
@@ -19,7 +20,7 @@ export default function FollowListScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{title ?? t(mode === 'following' ? 'pp.following' : 'pp.followers')}</AppText>
@@ -37,7 +38,7 @@ export default function FollowListScreen({ route, navigation }) {
           renderItem={({ item: p }) => {
             const initial = ((p.full_name ?? '?')[0] ?? '?').toUpperCase();
             return (
-              <TouchableOpacity style={styles.row} onPress={() => navigation.navigate('PublicProfile', { userId: p.id })}>
+              <TouchableOpacity accessibilityRole="button" style={styles.row} onPress={() => navigation.navigate('PublicProfile', { userId: p.id })}>
                 {p.avatar_url
                   ? <Image source={{ uri: imageVariant(p.avatar_url, 'card') }} style={styles.avatar} />
                   : <View style={[styles.avatar, styles.avatarFallback]}><AppText color={colors.onAccent} style={styles.avatarInitial}>{initial}</AppText></View>}

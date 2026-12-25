@@ -55,7 +55,7 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
        <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={onClose} hitSlop={10}><AppText style={styles.close}>✕</AppText></TouchableOpacity>
+          <TouchableOpacity accessibilityRole="button" onPress={onClose} hitSlop={10}><AppText style={styles.close}>✕</AppText></TouchableOpacity>
           <AppText variant="heading">{existing ? t('community.editReview') : t('community.writeReview')}</AppText>
           <View style={{ width: 24 }} />
         </View>
@@ -80,12 +80,12 @@ export function ReviewComposer({ visible, onClose, target, userId, market, exist
             {photoUrls.map((uri, i) => (
               <View key={i} style={styles.photoBox}>
                 <Image source={{ uri }} style={styles.photo} />
-                <TouchableOpacity style={styles.photoRemove} onPress={() => setPhotoUrls(photoUrls.filter((_, j) => j !== i))}>
+                <TouchableOpacity accessibilityRole="button" style={styles.photoRemove} onPress={() => setPhotoUrls(photoUrls.filter((_, j) => j !== i))}>
                   <AppText color="#fff" style={styles.photoRemoveText}>✕</AppText>
                 </TouchableOpacity>
               </View>
             ))}
-            <TouchableOpacity style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
+            <TouchableOpacity accessibilityRole="button" style={styles.addPhoto} onPress={addPhoto} disabled={uploading}>
               {uploading ? <Spinner color={colors.accent} /> : <AppText style={styles.addPhotoText} color={colors.textLo}>＋</AppText>}
             </TouchableOpacity>
           </View>

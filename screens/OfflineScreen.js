@@ -5,6 +5,7 @@
 // step and count ("Saving outings… 2 of 3"), never a percentage; age is always shown and
 // past three days the screen says plainly that details may have changed.
 import React, { useCallback, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, Pressable, Linking, StyleSheet, Platform } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useOnline } from '../lib/offline/useOnline';
@@ -88,7 +89,7 @@ export default function OfflineScreen({ navigation }) {
   ] : [];
 
   const back = (
-    <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('off.back')} hitSlop={10} style={styles.back}>
+    <Pressable onPress={() => leave(navigation)} accessibilityRole="button" accessibilityLabel={t('off.back')} hitSlop={10} style={styles.back}>
       <Icon name="back" size={22} color={colors.textLo} />
     </Pressable>
   );

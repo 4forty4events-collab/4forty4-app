@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, Pressable, ScrollView, StyleSheet, TextInput, Linking, Alert } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
@@ -92,7 +93,7 @@ export default function FindEventsScreen({ navigation }) {
   const list = tab === 'review' ? shown : tab === 'scan' ? rows : scans.data ?? [];
   return (
     <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
-      <ScreenHeader title="Find events" onBack={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Main'))} />
+      <ScreenHeader title="Find events" onBack={() => leave(navigation)} />
       <View style={[pad, { gap: space.sm }]}>
         <SegmentedTabs tabs={[{ id: 'scan', label: 'Scan' }, { id: 'review', label: 'Review' }, { id: 'history', label: 'History' }]} value={tab} onChange={setTab} />
         {note ? <View style={styles.note} accessibilityLiveRegion="polite"><AppText variant="body">{note}</AppText></View> : null}

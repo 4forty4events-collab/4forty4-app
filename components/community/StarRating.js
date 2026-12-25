@@ -14,7 +14,7 @@ export function StarRating({ value = 0, onChange, size = 18, readonly = false })
         return readonly ? (
           <View key={n} style={styles.slot}>{star}</View>
         ) : (
-          <TouchableOpacity key={n} style={styles.slot} onPress={() => onChange?.(n)} hitSlop={6}>{star}</TouchableOpacity>
+          <TouchableOpacity accessibilityRole="button" key={n} style={styles.slot} onPress={() => onChange?.(n)} hitSlop={6}>{star}</TouchableOpacity>
         );
       })}
     </View>

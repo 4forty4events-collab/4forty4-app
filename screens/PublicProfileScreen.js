@@ -1,4 +1,5 @@
 import { CollectionGlyph } from '../components/collections/CollectionGlyph';
+import { leave } from '../lib/leave';
 import React, { useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -18,7 +19,7 @@ import { Spinner } from '../components/ui/Spinner';
 
 function CountStat({ n, label, onPress }) {
   return (
-    <TouchableOpacity style={styles.stat} onPress={onPress} disabled={!onPress}>
+    <TouchableOpacity accessibilityRole="button" style={styles.stat} onPress={onPress} disabled={!onPress}>
       <AppText variant="title">{n}</AppText>
       <AppText variant="caption" color={colors.textLo}>{label}</AppText>
     </TouchableOpacity>
@@ -68,7 +69,7 @@ export default function PublicProfileScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('pp.profile')}</AppText>
@@ -92,7 +93,7 @@ export default function PublicProfileScreen({ route, navigation }) {
         <View style={styles.center}>
           <AppText variant="heading" style={styles.blockedTitle}>{t('safety.blockedEmpty')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.blockedBody}>{t('safety.blockedEmptyBody')}</AppText>
-          <TouchableOpacity onPress={() => setSafetyOpen(true)} style={styles.blockedAction}>
+          <TouchableOpacity accessibilityRole="button" onPress={() => setSafetyOpen(true)} style={styles.blockedAction}>
             <AppText variant="bodySemi" color={colors.accent}>{t('safety.unblock')}</AppText>
           </TouchableOpacity>
         </View>
@@ -129,7 +130,7 @@ export default function PublicProfileScreen({ route, navigation }) {
             <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('pp.noCols')}</AppText>
           ) : (
             collections.map((c) => (
-              <TouchableOpacity key={c.id} style={styles.colRow} onPress={() => navigation.navigate('PublicCollection', { collection: c })}>
+              <TouchableOpacity accessibilityRole="button" key={c.id} style={styles.colRow} onPress={() => navigation.navigate('PublicCollection', { collection: c })}>
                 <CollectionGlyph value={c.emoji} size={26} />
                 <View style={{ flex: 1 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{c.name}</AppText>

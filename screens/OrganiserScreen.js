@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, StyleSheet, Linking } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useQuery } from '@tanstack/react-query';
@@ -22,7 +23,7 @@ export default function OrganiserScreen({ navigation, route }) {
   ].filter(Boolean);
   return (
     <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
-      <ScreenHeader title={o?.name ?? t('org.title')} onBack={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Organisers'))} />
+      <ScreenHeader title={o?.name ?? t('org.title')} onBack={() => leave(navigation, 'Organisers')} />
       {isPending ? <Spinner color={colors.accent} style={styles.gap} /> : isError || !o ? (
         <View style={[styles.body, { paddingHorizontal: gutter }]}><AppText variant="body" color={colors.textLo}>{t(isError ? 'ev.errBody' : 'org.gone')}</AppText><Button full={false} label={t(isError ? 'voice.retry' : 'ev.whoA')} onPress={() => (isError ? refetch() : navigation.navigate('Organisers'))} /></View>
       ) : (

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, Pressable, Linking, StyleSheet, Platform } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
@@ -46,7 +47,7 @@ export default function AboutScreen({ navigation }) {
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-      <ScreenHeader title={t('about.title')} onBack={() => navigation.goBack()} />
+      <ScreenHeader title={t('about.title')} onBack={() => leave(navigation)} />
       <ScrollView style={styles.flex} contentContainerStyle={[styles.content, { paddingHorizontal: gutter }]}>
         <View style={styles.measure}>
           <BrandLogo variant="symbol" size="lg" style={styles.logo} />

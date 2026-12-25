@@ -192,10 +192,11 @@ export default function TripsScreen({ navigation }) {
   const { isDesktop, gutter } = useLayout();
   const frame = isDesktop ? { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' } : null;
 
-  // Two other ways to start: let Purday compose a day, or copy someone's.
+  // Three other ways to start: from something with a date, let Purday compose a day, or copy someone's.
   const starts = (
     <View style={isDesktop ? styles.startsDesk : styles.starts}>
       {[
+        { key: 'event', icon: 'ticket', title: t('out.findEvent'), body: t('out.findEventSub'), go: () => navigation.navigate('DailyPulse') },
         { key: 'plan', icon: 'directions', title: t('out.planOuting'), body: t('out.planOutingSub'), go: () => navigation.navigate('Architect') },
         { key: 'blue', icon: 'compass', title: t('out.browseBlueprints'), body: t('out.browseBlueprintsSub'), go: () => navigation.navigate('Blueprints') },
       ].map((a) => (

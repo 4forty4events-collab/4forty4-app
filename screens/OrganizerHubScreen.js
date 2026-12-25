@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, Image, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -33,7 +34,7 @@ export default function OrganizerHubScreen({ navigation }) {
 
   const TopBar = (
     <View style={styles.topBar}>
-      <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+      <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('common.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
       <AppText variant="heading">{t('organizer.portal')}</AppText>
       <View style={{ width: 24 }} />
     </View>
@@ -79,15 +80,15 @@ export default function OrganizerHubScreen({ navigation }) {
             <AppText variant="heading" numberOfLines={1}>{organizer.name}</AppText>
             <View style={[styles.badge, { backgroundColor: vBg }]}><AppText variant="caption" color={vColor}>{t(`organizer.${vLabel}`)}</AppText></View>
           </View>
-          <TouchableOpacity style={styles.editBtn} onPress={() => navigation.navigate('OrganizerProfileEditor', { organizer })}>
-            <AppText variant="label" color={colors.textHi}>{t('organizer.save').split(' ')[0]}</AppText>
+          <TouchableOpacity accessibilityRole="button" style={styles.editBtn} onPress={() => navigation.navigate('OrganizerProfileEditor', { organizer })}>
+            <AppText variant="label" color={colors.textHi}>{t('common.edit')}</AppText>
           </TouchableOpacity>
         </View>
 
         {/* Venues -> analytics */}
         <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('organizer.myVenues')}</AppText>
         {venues.length === 0 ? <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('organizer.noVenues')}</AppText> : venues.map((v) => (
-          <TouchableOpacity key={v.id} style={styles.row} onPress={() => navigation.navigate('ListingAnalytics', { kind: 'venue', id: v.id, title: v.title })}>
+          <TouchableOpacity accessibilityRole="button" key={v.id} style={styles.row} onPress={() => navigation.navigate('ListingAnalytics', { kind: 'venue', id: v.id, title: v.title })}>
             <AppText variant="bodySemi" numberOfLines={1} style={styles.rowTitle}>{v.title}</AppText>
             <AppText variant="caption" color={colors.accent2}>{t('organizer.analytics')} ›</AppText>
           </TouchableOpacity>
@@ -96,15 +97,15 @@ export default function OrganizerHubScreen({ navigation }) {
         {/* Events management */}
         <View style={styles.sectionHead}>
           <AppText variant="caption" color={colors.textMute}>{t('organizer.myEvents')}</AppText>
-          <TouchableOpacity onPress={() => setComposer({ open: true, existing: null })}><AppText variant="label" color={colors.accent2}>＋ {t('organizer.newEvent')}</AppText></TouchableOpacity>
+          <TouchableOpacity accessibilityRole="button" onPress={() => setComposer({ open: true, existing: null })}><AppText variant="label" color={colors.accent2}>＋ {t('organizer.newEvent')}</AppText></TouchableOpacity>
         </View>
         {events.length === 0 ? <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('organizer.noEvents')}</AppText> : events.map((e) => (
           <View key={e.id} style={styles.row}>
-            <TouchableOpacity style={{ flex: 1 }} onPress={() => setComposer({ open: true, existing: e })}>
+            <TouchableOpacity accessibilityRole="button" style={{ flex: 1 }} onPress={() => setComposer({ open: true, existing: e })}>
               <AppText variant="bodySemi" numberOfLines={1}>{e.title}</AppText>
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => navigation.navigate('ListingAnalytics', { kind: 'event', id: e.id, title: e.title })}><AppText variant="caption" color={colors.accent2}>{t('organizer.analytics')}</AppText></TouchableOpacity>
-            <TouchableOpacity onPress={() => confirmDelete(e)} style={{ marginStart: space.sm }}><AppText color={colors.danger} style={styles.deleteX}>✕</AppText></TouchableOpacity>
+            <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('ListingAnalytics', { kind: 'event', id: e.id, title: e.title })}><AppText variant="caption" color={colors.accent2}>{t('organizer.analytics')}</AppText></TouchableOpacity>
+            <TouchableOpacity accessibilityRole="button" onPress={() => confirmDelete(e)} accessibilityLabel={`${t('organizer.delete')}: ${e.title}`} style={{ marginStart: space.sm }}><AppText color={colors.danger} style={styles.deleteX}>✕</AppText></TouchableOpacity>
           </View>
         ))}
 

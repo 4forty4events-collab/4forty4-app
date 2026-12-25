@@ -1,4 +1,5 @@
 import React, { useCallback, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View, TextInput, TouchableOpacity, ScrollView, StyleSheet, Image, Alert,
 } from 'react-native';
@@ -111,7 +112,7 @@ export default function InboxScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={12}>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={12}>
           <AppText variant="label" color={colors.textHi}>‹ Back</AppText>
         </TouchableOpacity>
         <AppText variant="heading">Inbox</AppText>
@@ -182,10 +183,10 @@ export default function InboxScreen({ navigation }) {
                     <Spinner color={colors.accent} />
                   ) : (
                     <>
-                      <TouchableOpacity style={styles.approveBtn} onPress={() => approve(d)}>
+                      <TouchableOpacity accessibilityRole="button" style={styles.approveBtn} onPress={() => approve(d)}>
                         <AppText variant="label" color={colors.onAccent}>Approve →</AppText>
                       </TouchableOpacity>
-                      <TouchableOpacity style={styles.deleteBtn} onPress={() => remove(d)}>
+                      <TouchableOpacity accessibilityRole="button" style={styles.deleteBtn} onPress={() => remove(d)}>
                         <AppText variant="label" color={colors.danger}>Delete</AppText>
                       </TouchableOpacity>
                     </>

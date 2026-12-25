@@ -144,7 +144,7 @@ export function PersonSafetySheet({ visible, onClose, userId, name, market, onBl
           </TouchableOpacity>
 
           <Button label={t('safety.submit')} loading={report.isPending} disabled={!reason} onPress={submitReport} style={styles.submit} />
-          <TouchableOpacity onPress={() => setMode('menu')} style={styles.back}>
+          <TouchableOpacity accessibilityRole="button" onPress={() => setMode('menu')} style={styles.back}>
             <AppText variant="meta" color={colors.textLo}>{t('common.back')}</AppText>
           </TouchableOpacity>
         </View>

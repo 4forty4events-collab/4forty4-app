@@ -1,4 +1,5 @@
 import React, { useCallback, useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View, Image, FlatList, ScrollView, TouchableOpacity, StyleSheet, Alert,
 } from 'react-native';
@@ -171,7 +172,7 @@ export default function ManageScreen({ navigation }) {
     const thumb = item.imageUrl ?? (item.imageUrls?.length ? item.imageUrls[0] : null);
     return (
       <View style={styles.row}>
-        <TouchableOpacity style={styles.rowMain} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: item.kind })}>
+        <TouchableOpacity accessibilityRole="button" style={styles.rowMain} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: item.kind })}>
           {thumb ? (
             <Image source={{ uri: imageVariant(thumb, 'card') }} style={styles.thumb} />
           ) : (
@@ -186,26 +187,26 @@ export default function ManageScreen({ navigation }) {
         </TouchableOpacity>
         <View style={styles.rowActions}>
           {item.kind === 'venue' && (
-            <TouchableOpacity style={styles.featBtn} onPress={() => toggleFeatured(item)} hitSlop={6}>
+            <TouchableOpacity accessibilityRole="button" style={styles.featBtn} onPress={() => toggleFeatured(item)} hitSlop={6}>
               <Icon name="star" size={19} fill={item.isFeatured} color={item.isFeatured ? colors.star : colors.textMute} />
             </TouchableOpacity>
           )}
           {item.kind === 'venue' && (
             item.lastCuratedAt ? (
-              <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, false)}>
+              <TouchableOpacity accessibilityRole="button" style={styles.skipBtn} onPress={() => setCurated(item, false)}>
                 <AppText variant="meta" color={colors.textLo}>Reopen</AppText>
               </TouchableOpacity>
             ) : (
-              <TouchableOpacity style={styles.skipBtn} onPress={() => setCurated(item, true)}>
+              <TouchableOpacity accessibilityRole="button" style={styles.skipBtn} onPress={() => setCurated(item, true)}>
                 <AppText variant="label" color={colors.accent2}>Skip</AppText>
               </TouchableOpacity>
             )
           )}
-          <TouchableOpacity style={styles.editBtn} onPress={() => navigation.navigate('ReviewListing', { mode: 'edit', item })}>
+          <TouchableOpacity accessibilityRole="button" style={styles.editBtn} onPress={() => navigation.navigate('ReviewListing', { mode: 'edit', item })}>
             <AppText variant="label">Edit</AppText>
           </TouchableOpacity>
           {!isPast && (
-            <TouchableOpacity style={styles.deleteBtn} onPress={() => confirmDelete(item)}>
+            <TouchableOpacity accessibilityRole="button" style={styles.deleteBtn} onPress={() => confirmDelete(item)}>
               <AppText variant="label" color={colors.danger}>Delete</AppText>
             </TouchableOpacity>
           )}
@@ -217,7 +218,7 @@ export default function ManageScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={8}>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={8}>
           <AppText variant="label" color={colors.textHi} style={styles.back}>‹ Back</AppText>
         </TouchableOpacity>
         <AppText variant="title">Manage catalog ({market})</AppText>
@@ -227,7 +228,7 @@ export default function ManageScreen({ navigation }) {
         {TABS.map((tt) => {
           const on = tab === tt.key;
           return (
-            <TouchableOpacity key={tt.key} style={[styles.tab, on && styles.tabActive]} onPress={() => setTab(tt.key)}>
+            <TouchableOpacity accessibilityRole="button" key={tt.key} style={[styles.tab, on && styles.tabActive]} onPress={() => setTab(tt.key)}>
               <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{tt.label}</AppText>
             </TouchableOpacity>
           );
@@ -239,7 +240,7 @@ export default function ManageScreen({ navigation }) {
           {CURATION_TABS.map((ct) => {
             const on = curation === ct.key;
             return (
-              <TouchableOpacity key={ct.key} style={[styles.segment, on && styles.segmentActive]} onPress={() => setCuration(ct.key)}>
+              <TouchableOpacity accessibilityRole="button" key={ct.key} style={[styles.segment, on && styles.segmentActive]} onPress={() => setCuration(ct.key)}>
                 <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{ct.label}</AppText>
               </TouchableOpacity>
             );

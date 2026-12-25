@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, TouchableOpacity, Image, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText, colors, space, radius, fonts } from '../lib/theme';
@@ -31,11 +32,11 @@ export default function MerchOrdersScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Back">
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">Orders</AppText>
-        <TouchableOpacity onPress={load} hitSlop={10}>
+        <TouchableOpacity accessibilityRole="button" onPress={load} hitSlop={10}>
           <AppText variant="label" color={colors.accent2}>Refresh</AppText>
         </TouchableOpacity>
       </View>
@@ -43,7 +44,7 @@ export default function MerchOrdersScreen({ navigation }) {
       <View style={styles.filterWrap}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.filterRow}>
           {FILTERS.map(([key, label]) => (
-            <TouchableOpacity key={key} onPress={() => setFilter(key)} style={[styles.filterChip, filter === key && styles.filterChipOn]}>
+            <TouchableOpacity accessibilityRole="button" key={key} onPress={() => setFilter(key)} style={[styles.filterChip, filter === key && styles.filterChipOn]}>
               <AppText variant="label" color={filter === key ? colors.onAccent : colors.textLo}>{label}</AppText>
             </TouchableOpacity>
           ))}
@@ -61,7 +62,7 @@ export default function MerchOrdersScreen({ navigation }) {
           </AppText>
         ) : (
           orders.map((o) => (
-            <TouchableOpacity key={o.id} style={styles.card} onPress={() => setSelected(o)} activeOpacity={0.7}>
+            <TouchableOpacity accessibilityRole="button" key={o.id} style={styles.card} onPress={() => setSelected(o)} activeOpacity={0.7}>
               {o.imageUrl
                 ? <Image source={{ uri: imageVariant(o.imageUrl, 'card') }} style={styles.thumb} />
                 : <View style={[styles.thumb, styles.thumbFallback]}><Icon name={o.kind === 'tip' ? 'heart' : 'bag'} size={22} color={colors.textMute} /></View>}

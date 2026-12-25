@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
+import { leave } from '../lib/leave';
 import {
   View, Image, TextInput, ScrollView, FlatList, TouchableOpacity, Pressable, KeyboardAvoidingView, Platform, Switch, ActivityIndicator, Modal, Alert, StyleSheet,
 } from 'react-native';
@@ -376,7 +377,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   };
 
   const confirmDeletePlan = () => {
-    const doDelete = () => adminDelete.mutate(tripId, { onSuccess: () => navigation.goBack() });
+    const doDelete = () => adminDelete.mutate(tripId, { onSuccess: () => leave(navigation) });
     Alert.alert(t('coordination.deletePlan'), t('coordination.deletePlanConfirm'), [
       { text: t('common.cancel'), style: 'cancel' },
       { text: t('coordination.deletePlan'), style: 'destructive', onPress: doDelete },
@@ -392,9 +393,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const heroCover = (itin?.items ?? []).find((it) => it.coverImageUrl)?.coverImageUrl ?? null;
   // Other people on the outing. The viewer is not their own friend: solo = no count.
   const friendCount = (itin?.participants ?? []).filter((p) => p.userId !== userId).length;
-  const heroDate = trip?.startDate
-    ? new Date(`${trip.startDate}T00:00:00`).toLocaleDateString(({ en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' })[language] ?? undefined, { weekday: 'long', day: 'numeric', month: 'long' })
-    : null;
+  // A trip of several days shows them all, not only the day it leaves.
+  const heroDay = (ymd, o) => new Date(`${ymd}T00:00:00`).toLocaleDateString(intlLocale(language), o);
+  const heroDate = !trip?.startDate ? null : trip.endDate && trip.endDate !== trip.startDate
+    ? `${heroDay(trip.startDate, { weekday: 'short', day: 'numeric', month: 'short' })} – ${heroDay(trip.endDate, { weekday: 'short', day: 'numeric', month: 'short' })}`
+    : heroDay(trip.startDate, { weekday: 'long', day: 'numeric', month: 'long' });
 
   // Realtime: one channel per trip. Any INSERT/DELETE on this trip's messages or
   // itinerary invalidates the matching query so human text + AI cards + pinned
@@ -554,13 +557,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </Pressable>
         {canEdit && !inert ? (
           <View style={styles.itemControls}>
-            <TouchableOpacity onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
+            <TouchableOpacity accessibilityRole="button" onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
               <Icon name="chevronUp" size={17} color={first ? colors.textMute : colors.textLo} />
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => moveStop(list, idx, 1)} hitSlop={6} disabled={last}>
+            <TouchableOpacity accessibilityRole="button" onPress={() => moveStop(list, idx, 1)} hitSlop={6} disabled={last}>
               <Icon name="chevronDown" size={17} color={last ? colors.textMute : colors.textLo} />
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => openEdit(it)} hitSlop={6}><Icon name="edit" size={16} color={colors.textLo} /></TouchableOpacity>
+            <TouchableOpacity onPress={() => openEdit(it)} hitSlop={6} accessibilityRole="button" accessibilityLabel={t('common.edit')}><Icon name="edit" size={16} color={colors.textLo} /></TouchableOpacity>
           </View>
         ) : null}
       </View>
@@ -651,17 +654,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             {CHAT_REACTIONS.map((e) => {
               const had = !!m.reactions?.find((r) => r.emoji === e && r.mine);
               return (
-                <TouchableOpacity key={e} hitSlop={4} style={[styles.reactChip, had && styles.reactChipMine]}
+                <TouchableOpacity accessibilityRole="button" key={e} hitSlop={4} style={[styles.reactChip, had && styles.reactChipMine]}
                   onPress={() => { toggleReact.mutate({ messageId: m.id, emoji: e, on: !had }); setActionMsgId(null); }}>
                   <AppText variant="body">{e}</AppText>
                 </TouchableOpacity>
               );
             })}
-            <TouchableOpacity style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
+            <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
               <AppText variant="caption" color={colors.textHi}>{t('out.reply')}</AppText>
             </TouchableOpacity>
             {canEdit ? (
-              <TouchableOpacity style={styles.reactChip}
+              <TouchableOpacity accessibilityRole="button" style={styles.reactChip}
                 onPress={() => pinMsg.mutate({ messageId: m.id, pin: !m.pinnedAt }, {
                   onSuccess: () => setActionMsgId(null),
                   onError: (e) => Alert.alert(t('out.err_pin'), String(e?.message ?? e)),
@@ -726,7 +729,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           })}
 
           {isAdmin ? (
-            <TouchableOpacity style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
+            <TouchableOpacity accessibilityRole="button" style={styles.deletePlanBtn} onPress={confirmDeletePlan} disabled={adminDelete.isPending}>
               {adminDelete.isPending
                 ? <ActivityIndicator accessibilityLabel={t('out.loading')} color={colors.danger} />
                 : <AppText variant="label" color={colors.danger}>{t('coordination.deletePlan')}</AppText>}
@@ -885,7 +888,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           : <LinearGradient colors={[colors.forest, colors.forest]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={[tint(colors.shade, 0.4), tint(colors.shade, 0.1), tint(colors.shade, 0.96)]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={styles.heroTop}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
+          <Pressable onPress={() => leave(navigation)} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
           <View style={styles.flexGap} />
           {myParticipant && !isCompleted && !isCancelled ? <CallButtons kind="outing" target={tripId} title={title} tint={colors.onPhoto} style={styles.heroCall} /> : null}
           {myParticipant ? (
@@ -1015,7 +1018,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       ) : null}
 
       <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []} exclude={trip?.isSurprise && trip?.honoreeId ? [trip.honoreeId] : undefined}
-        userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); navigation.goBack(); }} />
+        userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); leave(navigation); }} />
       <OutingSummarySheet
         visible={summaryOpen}
         onClose={() => setSummaryOpen(false)}

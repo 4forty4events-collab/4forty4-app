@@ -3,6 +3,7 @@ import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { eventStatus, isJustAdded, eventDateParts, eventDays, eventWhen, eventWhere, isRunning } from '../../lib/events/status';
+import { formatMoney } from '../../lib/money';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 import { CoverImage } from '../ui/CoverImage';
@@ -26,7 +27,7 @@ export function DateSlab({ iso, market, hot, size = 'md', style }) {
 export const isHot = (s) => isRunning(s) || s?.id === 'soon';
 
 export function eventPrice(ev, t) {
-  if (ev.price != null) return Number(ev.price) === 0 ? t('ui.free') : `${ev.price} ${ev.currency ?? ''}`.trim();
+  if (ev.price != null) return Number(ev.price) === 0 ? t('ui.free') : formatMoney(ev.price, ev.currency);
   return ev.tags?.includes('free') ? t('ui.free') : null;
 }
 

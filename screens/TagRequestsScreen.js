@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, FlatList, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -93,7 +94,7 @@ export default function TagRequestsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.tagReq')}</AppText>
@@ -107,7 +108,7 @@ export default function TagRequestsScreen({ navigation }) {
         // could hide a request they need to answer.
         <View style={styles.center}>
           <AppText variant="bodySemi" color={colors.danger}>{t('dm.tagLoadFail')}</AppText>
-          <TouchableOpacity onPress={refetch} style={styles.retry}>
+          <TouchableOpacity accessibilityRole="button" onPress={refetch} style={styles.retry}>
             <AppText variant="bodySemi" color={colors.accent}>{t('err.retry')}</AppText>
           </TouchableOpacity>
         </View>

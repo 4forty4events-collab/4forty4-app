@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useQuery } from '@tanstack/react-query';
@@ -36,7 +37,7 @@ export default function CallHistoryScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
       <View style={styles.head}>
-        <Pressable style={TAP} onPress={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Conversations'))} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.textHi} /></Pressable>
+        <Pressable style={TAP} onPress={() => leave(navigation, 'Conversations')} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.textHi} /></Pressable>
         <AppText variant="heading" accessibilityRole="header">{t('call.history')}</AppText><View style={TAP} />
       </View>
       {isLoading ? <Spinner /> : isError ? <View style={styles.empty}><AppText variant="body" color={colors.textLo}>{t('err.network')}</AppText><Button label={t('voice.retry')} full={false} variant="secondary" onPress={() => refetch()} /></View> : (

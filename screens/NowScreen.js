@@ -8,6 +8,7 @@
 // Honesty: only venues with parseable hours are used; walking times are straight-line
 // with a street allowance and visit lengths are category defaults — the screen says so.
 import React, { useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, Pressable, Linking, StyleSheet, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
@@ -111,7 +112,7 @@ export default function NowScreen({ navigation, route }) {
 
   const header = (
     <View style={styles.head}>
-      <Pressable onPress={() => navigation.goBack()} accessibilityRole="button" accessibilityLabel={t('ppl.back')} hitSlop={10} style={styles.back}>
+      <Pressable onPress={() => leave(navigation)} accessibilityRole="button" accessibilityLabel={t('ppl.back')} hitSlop={10} style={styles.back}>
         <Icon name="back" size={24} color={colors.textHi} />
       </Pressable>
       <View style={{ flex: 1 }}>

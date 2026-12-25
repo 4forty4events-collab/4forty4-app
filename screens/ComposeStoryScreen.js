@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, Pressable, TextInput, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
@@ -58,7 +59,7 @@ export default function ComposeStoryScreen({ navigation }) {
     create.mutate(
       { userId, mediaUrl, caption, market },
       {
-        onSuccess: () => navigation.goBack(),
+        onSuccess: () => leave(navigation),
         onError: (e) => Alert.alert(t('mom.storyFail'), errorText(e, t)),
       },
     );
@@ -68,7 +69,7 @@ export default function ComposeStoryScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right', 'bottom']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <Pressable onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color="#fff" /></Pressable>
+          <Pressable onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color="#fff" /></Pressable>
           <AppText variant="heading" color="#fff">{t('mom.storyTitle')}</AppText>
           <View style={{ width: 22 }} />
         </View>

@@ -1,3 +1,4 @@
+-- Undo calls (20261226120000) and voice notes (20261226110000) FIRST: both refer to groups.
 -- Rollback for 20261225180000_group_conversations.sql. Run only with approval.
 -- Data loss: every group, membership and group message, and their notifications.
 -- Order matters: group notifications must go before the old type rule comes back,

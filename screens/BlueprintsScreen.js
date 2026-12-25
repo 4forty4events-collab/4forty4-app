@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Image as ExpoImage } from 'expo-image';
@@ -110,7 +111,7 @@ export default function BlueprintsScreen({ navigation }) {
 
           <View style={styles.actions}>
             <StarRow value={myStars} onRate={(n) => onRate(bp.id, n)} />
-            <TouchableOpacity style={styles.cloneBtn} onPress={() => onClone(bp)} disabled={cloningId === bp.id} activeOpacity={0.85}>
+            <TouchableOpacity accessibilityRole="button" style={styles.cloneBtn} onPress={() => onClone(bp)} disabled={cloningId === bp.id} activeOpacity={0.85}>
               {cloningId === bp.id
                 ? <ActivityIndicator accessibilityLabel={t('bp.loading')} size="small" color={colors.onAccent} />
                 : <><Icon name="plus" size={15} color={colors.onAccent} /><AppText variant="label" color={colors.onAccent}>{t('bp.clone')}</AppText></>}
@@ -124,7 +125,7 @@ export default function BlueprintsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('bp.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <View style={{ flex: 1 }}>
           <AppText variant="heading" accessibilityRole="header">{t('bp.title')}</AppText>
           <AppText variant="caption" color={colors.textLo}>{t('bp.sub')}</AppText>

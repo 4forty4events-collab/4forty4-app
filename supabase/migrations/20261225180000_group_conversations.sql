@@ -251,6 +251,15 @@ grant execute on function public.is_group_member(uuid), public.create_group(text
   public.set_group_role(uuid, uuid, text), public.rename_group(uuid, text), public.mark_group_read(uuid),
   public.set_group_muted(uuid, boolean) to authenticated;
 revoke execute on function public.can_add_to_group(uuid, uuid) from public, anon, authenticated;
+-- Each of these checks the caller itself; signed-out visitors have no use for them at all.
+-- Not is_group_member: row policies call it, and Realtime evaluates policies as each subscriber's
+-- role. A permission error there stops live delivery for everyone, not just that subscriber.
+do $$ declare f regprocedure; begin
+  for f in select p.oid::regprocedure from pg_proc p where p.pronamespace = 'public'::regnamespace and p.proname in
+    ('create_group','add_group_members','remove_group_member','set_group_role','rename_group','leave_group','transfer_group_ownership',
+     'mark_group_read','set_group_muted','create_group_trip')
+  loop execute format('revoke execute on function %s from public, anon', f); execute format('grant execute on function %s to authenticated', f); end loop;
+end $$;
 
 -- ---- triggers -------------------------------------------------------------------------
 

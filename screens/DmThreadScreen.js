@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, TextInput, Pressable, FlatList, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -224,7 +225,7 @@ export default function DmThreadScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => navigation.goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
+          {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => leave(navigation)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
           <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
           <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName} />
           {otherUserId && otherUserId !== meId ? (
@@ -280,7 +281,7 @@ export default function DmThreadScreen({ navigation, route }) {
           /* Blocking from inside a thread has to leave the thread: the RLS policy hides
              every message in it the moment the block lands, so staying here would show
              an empty screen with a composer that cannot send. */
-          onBlocked={() => navigation.goBack()}
+          onBlocked={() => leave(navigation)}
         />
 
         {mode === 'request' ? (

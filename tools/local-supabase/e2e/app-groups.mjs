@@ -76,7 +76,7 @@ await until(() => roles().includes('Ben Test:admin')); ok(6, 'ava makes ben an a
 await ava.btn('Remove Cleo Test').click(); await until(() => !roles().includes('Cleo')); ok(6, 'ava removes cleo', !roles().includes('Cleo'), roles());
 await ava.shot('06-info-ava'); await ava.page.keyboard.press('Escape');
 await ben.openGroup(G); await ben.info();
-ok(6, 'removing the owner is not offered to an admin', await ben.btn('Remove Ava Test').count() === 0 && await ben.btn('Remove Dan Test').count() === 1);
+await ben.btn('Remove Dan Test').first().waitFor({ timeout: 10000 }).catch(() => {}); ok(6, 'removing the owner is not offered to an admin', await ben.btn('Remove Ava Test').count() === 0 && await ben.btn('Remove Dan Test').count() === 1);
 const rm = await ben.client.rpc('remove_group_member', { p_group: gid, p_user: id('ava') });
 ok(6, 'and is refused by the server', rm.error?.code === '42501', `${rm.error?.code} ${rm.error?.message}`);
 await ben.text('Add people').click(); await ben.btn('Cleo Test').click();
@@ -86,7 +86,7 @@ await until(() => roles().includes('Cleo')); ok(6, 'admin ben adds cleo, whom he
 await ava.openGroup(G); await ava.info(); await ava.btn('Make Cleo Test owner').click();
 await ava.page.getByRole('alertdialog').getByRole('button', { name: 'Make owner' }).click();
 await until(() => roles().includes('Cleo Test:owner')); ok(7, 'cleo owns it, ava is an admin', roles() === 'Ava Test:admin, Ben Test:admin, Cleo Test:owner, Dan Test:member', roles());
-await cleo.openGroup(G); await cleo.info(); ok(7, 'cleo now has the owner controls', await cleo.btn('Make Ava Test owner').count() === 1); await cleo.shot('07-owner-cleo');
+await cleo.openGroup(G); await cleo.info(); await cleo.btn('Make Ava Test owner').first().waitFor({ timeout: 10000 }).catch(() => {}); ok(7, 'cleo now has the owner controls', await cleo.btn('Make Ava Test owner').count() === 1); await cleo.shot('07-owner-cleo');
 
 // 8: the owner deletes her account
 await cleo.go('/settings'); await cleo.text('Delete account').click(); await cleo.btn('Delete everything').click();

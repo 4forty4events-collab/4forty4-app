@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -47,12 +48,12 @@ export default function MerchScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('common.back')}>
           <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('shop.title')}</AppText>
         {profile?.is_admin ? (
-          <TouchableOpacity onPress={() => navigation.navigate('MerchManager')} hitSlop={10}>
+          <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('MerchManager')} hitSlop={10}>
             <AppText variant="label" color={colors.accent2}>{t('shop.manage')}</AppText>
           </TouchableOpacity>
         ) : (
@@ -77,7 +78,7 @@ export default function MerchScreen({ navigation }) {
               {productsLoading ? t('shop.loading') : productsError ? t('shop.err') : t('shop.empty')}
             </AppText>
             {productsError ? (
-              <TouchableOpacity onPress={() => refetch()} hitSlop={8}>
+              <TouchableOpacity accessibilityRole="button" onPress={() => refetch()} hitSlop={8}>
                 <AppText variant="label" color={colors.accent2}>{t('shop.retry')}</AppText>
               </TouchableOpacity>
             ) : null}

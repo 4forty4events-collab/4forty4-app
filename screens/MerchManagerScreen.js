@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, TextInput, ScrollView, TouchableOpacity, Switch, Image, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
@@ -180,17 +181,17 @@ export default function MerchManagerScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView>
         <View style={styles.topBar}>
-          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+          <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Back">
             <Icon name="back" size={22} color={colors.textHi} />
           </TouchableOpacity>
           <AppText variant="heading">Merch Manager</AppText>
-          <TouchableOpacity onPress={() => navigation.navigate('Merch')} hitSlop={10}>
+          <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('Merch')} hitSlop={10}>
             <AppText variant="label" color={colors.accent2}>View store</AppText>
           </TouchableOpacity>
         </View>
 
         <ScrollView style={styles.flex} contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
-          <TouchableOpacity style={styles.ordersLink} onPress={() => navigation.navigate('MerchOrders')} activeOpacity={0.8}>
+          <TouchableOpacity accessibilityRole="button" style={styles.ordersLink} onPress={() => navigation.navigate('MerchOrders')} activeOpacity={0.8}>
             <Icon name="bag" size={22} color={colors.accent} />
             <View style={{ flex: 1 }}>
               <AppText variant="bodySemi">Customer orders</AppText>
@@ -222,7 +223,7 @@ export default function MerchManagerScreen({ navigation }) {
               {SIZES.map((code) => {
                 const on = form.offeredSizes.includes(code);
                 return (
-                  <TouchableOpacity key={code} onPress={() => toggleSize(code)} style={[styles.sizeChip, on && styles.sizeChipOn]} activeOpacity={0.8}>
+                  <TouchableOpacity accessibilityRole="button" key={code} onPress={() => toggleSize(code)} style={[styles.sizeChip, on && styles.sizeChipOn]} activeOpacity={0.8}>
                     <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{code}</AppText>
                   </TouchableOpacity>
                 );
@@ -235,7 +236,7 @@ export default function MerchManagerScreen({ navigation }) {
                   {SIZES.filter((c) => form.offeredSizes.includes(c)).map((code) => {
                     const gone = form.soldOutSizes.includes(code);
                     return (
-                      <TouchableOpacity key={code} onPress={() => toggleSoldOut(code)} style={[styles.sizeChip, gone && styles.sizeChipGone]} activeOpacity={0.8}>
+                      <TouchableOpacity accessibilityRole="button" key={code} onPress={() => toggleSoldOut(code)} style={[styles.sizeChip, gone && styles.sizeChipGone]} activeOpacity={0.8}>
                         <AppText variant="label" color={gone ? '#fff' : colors.textLo}>{code}{gone ? '  ✕' : ''}</AppText>
                       </TouchableOpacity>
                     );
@@ -255,14 +256,14 @@ export default function MerchManagerScreen({ navigation }) {
                   {idx === 0 ? (
                     <View style={styles.coverBadge}><AppText style={styles.coverBadgeText}>COVER</AppText></View>
                   ) : (
-                    <TouchableOpacity style={styles.coverSet} onPress={() => makeCover(idx)}><AppText style={styles.coverSetText}>Set cover</AppText></TouchableOpacity>
+                    <TouchableOpacity accessibilityRole="button" style={styles.coverSet} onPress={() => makeCover(idx)}><AppText style={styles.coverSetText}>Set cover</AppText></TouchableOpacity>
                   )}
-                  <TouchableOpacity style={styles.thumbDel} onPress={() => removeImage(idx)} hitSlop={6}>
+                  <TouchableOpacity accessibilityRole="button" style={styles.thumbDel} onPress={() => removeImage(idx)} hitSlop={6}>
                     <Icon name="close" size={13} color="#fff" />
                   </TouchableOpacity>
                 </View>
               ))}
-              <TouchableOpacity style={styles.addTile} onPress={pickImages} disabled={uploading} activeOpacity={0.7}>
+              <TouchableOpacity accessibilityRole="button" style={styles.addTile} onPress={pickImages} disabled={uploading} activeOpacity={0.7}>
                 {uploading
                   ? <Spinner color={colors.accent} />
                   : <><Icon name="plus" size={22} color={colors.accent} /><AppText variant="caption" color={colors.textLo}>Add</AppText></>}
@@ -273,7 +274,7 @@ export default function MerchManagerScreen({ navigation }) {
           <AppText variant="meta" color={colors.textLo} style={styles.themeLabel}>ART THEME</AppText>
           <View style={styles.themeRow}>
             {THEME_KEYS.map((key) => (
-              <TouchableOpacity key={key} onPress={() => set('theme')(key)} activeOpacity={0.85} style={styles.themeCell}>
+              <TouchableOpacity accessibilityRole="button" key={key} onPress={() => set('theme')(key)} activeOpacity={0.85} style={styles.themeCell}>
                 <View style={[styles.swatch, form.theme === key && styles.swatchOn, { borderColor: form.theme === key ? THEMES[key].glow : colors.line }]}>
                   <View style={[styles.swatchFill, { backgroundColor: THEMES[key].tint[0] }]} />
                   <View style={[styles.swatchFill, { backgroundColor: THEMES[key].tint[1] }]} />
@@ -312,7 +313,7 @@ export default function MerchManagerScreen({ navigation }) {
 
           <Button label={editing ? 'Save changes' : 'Add product'} onPress={save} loading={saving} icon={editing ? undefined : '＋'} style={styles.submit} />
           {editing ? (
-            <TouchableOpacity onPress={resetForm} style={styles.cancelEdit}><AppText variant="meta" color={colors.textLo}>Cancel edit · new product</AppText></TouchableOpacity>
+            <TouchableOpacity accessibilityRole="button" onPress={resetForm} style={styles.cancelEdit}><AppText variant="meta" color={colors.textLo}>Cancel edit · new product</AppText></TouchableOpacity>
           ) : null}
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>CATALOG ({items.length})</AppText>
@@ -326,14 +327,14 @@ export default function MerchManagerScreen({ navigation }) {
                 {p.image
                   ? <Image source={{ uri: imageVariant(p.image, 'card') }} style={styles.thumb} />
                   : <View style={[styles.thumb, { backgroundColor: (THEMES[p.theme] ?? THEMES.ember).tint[0] }]} />}
-                <TouchableOpacity style={{ flex: 1 }} onPress={() => edit(p)} activeOpacity={0.7}>
+                <TouchableOpacity accessibilityRole="button" style={{ flex: 1 }} onPress={() => edit(p)} activeOpacity={0.7}>
                   <AppText variant="bodySemi" numberOfLines={1}>{p.name}</AppText>
                   <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
                     {[p.category, formatPrice(p.price, 'DZ'), formatPrice(p.price, 'ZW'), p.featured ? '★ featured' : null, p.promoted ? 'on Discover' : null, p.soldOut ? 'SOLD OUT' : null, !p.active ? 'hidden' : null].filter(Boolean).join(' · ')}
                   </AppText>
                 </TouchableOpacity>
-                <TouchableOpacity onPress={() => edit(p)} hitSlop={8} style={styles.rowBtn}><Icon name="edit" size={18} color={colors.textLo} /></TouchableOpacity>
-                <TouchableOpacity onPress={() => remove(p)} hitSlop={8} style={styles.rowBtn}><Icon name="trash" size={18} color={colors.danger} /></TouchableOpacity>
+                <TouchableOpacity onPress={() => edit(p)} hitSlop={8} style={styles.rowBtn} accessibilityRole="button" accessibilityLabel="Edit"><Icon name="edit" size={18} color={colors.textLo} /></TouchableOpacity>
+                <TouchableOpacity onPress={() => remove(p)} hitSlop={8} style={styles.rowBtn} accessibilityRole="button" accessibilityLabel="Delete"><Icon name="trash" size={18} color={colors.danger} /></TouchableOpacity>
               </View>
             ))
           )}

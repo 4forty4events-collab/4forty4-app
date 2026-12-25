@@ -59,7 +59,7 @@ function TagChip({ label }) {
 function EventCard({ item, imageHeight, onPress }) {
   const price = priceLine(item);
   return (
-    <TouchableOpacity style={styles.card} onPress={onPress} activeOpacity={0.85}>
+    <TouchableOpacity accessibilityRole="button" style={styles.card} onPress={onPress} activeOpacity={0.85}>
       <View style={[styles.imageArea, { height: imageHeight }]}>
         <ImageBlock item={item} height={imageHeight} />
         {item.startTime && (
@@ -87,7 +87,7 @@ function EventCard({ item, imageHeight, onPress }) {
 function VenueCard({ item, imageHeight, onPress }) {
   const location = [item.city, item.address].filter(Boolean).join(' · ');
   return (
-    <TouchableOpacity style={styles.card} onPress={onPress} activeOpacity={0.85}>
+    <TouchableOpacity accessibilityRole="button" style={styles.card} onPress={onPress} activeOpacity={0.85}>
       <View style={[styles.imageArea, { height: imageHeight }]}>
         <ImageBlock item={item} height={imageHeight} />
         <View style={styles.kindPill}>

@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -23,7 +24,7 @@ export default function CalendarScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('common.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{t('coordination.calendar')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -41,7 +42,7 @@ export default function CalendarScreen({ navigation }) {
           <>
             <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('coordination.savedEvents')}</AppText>
             {events.map((e) => (
-              <TouchableOpacity key={e.id} style={styles.row} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })}>
+              <TouchableOpacity accessibilityRole="button" key={e.id} style={styles.row} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })}>
                 <AppText variant="caption" color={colors.accent2} style={styles.rowDate}>{(e.startTime ?? '').slice(0, 10)}</AppText>
                 <AppText variant="bodySemi" numberOfLines={1} style={styles.rowTitle}>{e.title}</AppText>
               </TouchableOpacity>
@@ -53,7 +54,7 @@ export default function CalendarScreen({ navigation }) {
           <>
             <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('coordination.trips')}</AppText>
             {trips.map((tr) => (
-              <TouchableOpacity key={tr.id} style={styles.row} onPress={() => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole })}>
+              <TouchableOpacity accessibilityRole="button" key={tr.id} style={styles.row} onPress={() => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole })}>
                 <AppText variant="caption" color={colors.accent2} style={styles.rowDate}>{fmtRange(tr.startDate, tr.endDate)}</AppText>
                 <AppText variant="bodySemi" numberOfLines={1} style={styles.rowTitle}>{tr.title}</AppText>
               </TouchableOpacity>

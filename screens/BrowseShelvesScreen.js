@@ -259,7 +259,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           the home screen; tap Admin to reveal the full tool row. */}
       {isAdmin && (
         <View style={styles.adminWrap}>
-          <TouchableOpacity style={styles.adminToggle} onPress={() => setAdminOpen((v) => !v)} activeOpacity={0.7}>
+          <TouchableOpacity accessibilityRole="button" style={styles.adminToggle} onPress={() => setAdminOpen((v) => !v)} activeOpacity={0.7}>
             <Icon name="settings" size={15} color={colors.textLo} />
             <AppText variant="meta" color={colors.textLo}>Admin</AppText>
             <Icon name={adminOpen ? 'chevronUp' : 'chevronDown'} size={14} color={colors.textLo} />
@@ -267,7 +267,7 @@ export default function BrowseShelvesScreen({ navigation }) {
           {adminOpen && (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.adminBar} contentContainerStyle={styles.adminBarContent}>
               {ADMIN_LINKS.map(([label, screen]) => (
-                <TouchableOpacity key={screen} style={styles.adminChip} onPress={() => navigation.navigate(screen)}>
+                <TouchableOpacity accessibilityRole="button" key={screen} style={styles.adminChip} onPress={() => navigation.navigate(screen)}>
                   <AppText variant="meta" color={colors.textLo}>{label}</AppText>
                 </TouchableOpacity>
               ))}

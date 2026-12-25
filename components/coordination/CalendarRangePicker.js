@@ -84,9 +84,9 @@ export function CalendarRangePicker({ visible, initialStart, initialEnd, onClose
         <AppText variant="bodySemi" style={styles.summary}>{summary}</AppText>
 
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(-1)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('cal.prev')}><Icon name="back" size={22} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">{MONTHS[lang][cur.m]} {cur.y}</AppText>
-          <TouchableOpacity onPress={() => shift(1)} hitSlop={12}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
+          <TouchableOpacity onPress={() => shift(1)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('cal.next')}><Icon name="forward" size={22} color={colors.textHi} /></TouchableOpacity>
         </View>
 
         <View style={styles.weekRow}>
@@ -101,7 +101,7 @@ export function CalendarRangePicker({ visible, initialStart, initialEnd, onClose
               const end_ = isEnd(key);
               const mid = inRange(key);
               return (
-                <TouchableOpacity key={ci} style={styles.cell} activeOpacity={0.7} onPress={() => pick(key)}>
+                <TouchableOpacity accessibilityRole="button" key={ci} style={styles.cell} activeOpacity={0.7} onPress={() => pick(key)}>
                   {mid ? <View style={styles.band} /> : null}
                   <View style={[styles.dayCircle, end_ && styles.dayCircleOn]}>
                     <AppText variant="bodyMed" color={end_ ? colors.onAccent : colors.textHi}>{d}</AppText>

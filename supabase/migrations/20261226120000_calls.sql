@@ -290,6 +290,8 @@ revoke all on function public.start_call(text, uuid, boolean), public.join_call(
 grant execute on function public.start_call(text, uuid, boolean), public.join_call(uuid), public.decline_call(uuid), public.leave_call(uuid), public.end_call(uuid),
   public.can_end_call(uuid), public.call_heartbeat(uuid), public.call_access(uuid), public.calls_enabled() to authenticated;
 grant execute on function public.sweep_calls() to service_role;
+-- is_in_call stays callable by every role: row policies use it, and Realtime evaluates those as
+-- each subscriber's role. A permission error there stops live delivery for everyone.
 
 alter table public.notifications drop constraint if exists notifications_type_check;
 alter table public.notifications add constraint notifications_type_check check (type = any (array[

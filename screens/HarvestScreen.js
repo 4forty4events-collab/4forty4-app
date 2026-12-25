@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View, TextInput, TouchableOpacity, ScrollView, StyleSheet, useWindowDimensions, Platform,
 } from 'react-native';
@@ -245,7 +246,7 @@ export default function HarvestScreen({ navigation }) {
     <SafeAreaView style={[styles.container, webHeight]} edges={['top', 'left', 'right']}>
       <KeyboardAwareView>
       <View style={styles.topBar}>
-        <Button label="‹ Back" variant="ghost" full={false} textColor={colors.textHi} onPress={() => navigation.goBack()} style={styles.backBtn} />
+        <Button label="‹ Back" variant="ghost" full={false} textColor={colors.textHi} onPress={() => leave(navigation)} style={styles.backBtn} />
       </View>
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
         <AppText variant="title" style={styles.title}>Grid harvester — Algiers</AppText>
@@ -284,7 +285,7 @@ export default function HarvestScreen({ navigation }) {
             <AppText variant="caption" color={colors.textMute} style={styles.hint}>
               Default = all {AREA_NAMES.length} areas, swept central-first. A capped run fills up downtown and never reaches the outer suburbs, so pick specific areas to guarantee coverage of under-swept malls/suburbs (Cheraga, Bab Ezzouar, Mohammadia...).
             </AppText>
-            <TouchableOpacity style={styles.areaToggle} onPress={() => setAreaPickerOpen((v) => !v)}>
+            <TouchableOpacity accessibilityRole="button" style={styles.areaToggle} onPress={() => setAreaPickerOpen((v) => !v)}>
               <AppText variant="label" color={colors.textHi}>
                 {selectedAreas.length ? `${selectedAreas.length} area${selectedAreas.length > 1 ? 's' : ''} selected` : 'All areas'}
               </AppText>
@@ -358,19 +359,19 @@ export default function HarvestScreen({ navigation }) {
 
             <View style={styles.btnRow}>
               {ticking && (
-                <TouchableOpacity style={[styles.smallBtn, styles.pauseBtn]} onPress={pause} disabled={busy}><AppText variant="label" color="#fff">Pause</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.pauseBtn]} onPress={pause} disabled={busy}><AppText variant="label" color="#fff">Pause</AppText></TouchableOpacity>
               )}
               {!ticking && run.status === 'paused' && (
-                <TouchableOpacity style={[styles.smallBtn, styles.resumeBtn]} onPress={resume} disabled={busy}><AppText variant="label" color="#fff">Resume</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={resume} disabled={busy}><AppText variant="label" color="#fff">Resume</AppText></TouchableOpacity>
               )}
               {!ticking && isCapped && (
-                <TouchableOpacity style={[styles.smallBtn, styles.resumeBtn]} onPress={raiseAndResume} disabled={busy}><AppText variant="label" color="#fff">Raise cap + continue</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={raiseAndResume} disabled={busy}><AppText variant="label" color="#fff">Raise cap + continue</AppText></TouchableOpacity>
               )}
               {!ticking && (isTerminal || isCapped || run.status === 'paused') && (
-                <TouchableOpacity style={[styles.smallBtn, styles.retryBtn]} onPress={retryFailed} disabled={busy}><AppText variant="label" color="#fff">Retry failed sectors</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.retryBtn]} onPress={retryFailed} disabled={busy}><AppText variant="label" color="#fff">Retry failed sectors</AppText></TouchableOpacity>
               )}
               {!ticking && (
-                <TouchableOpacity style={[styles.smallBtn, styles.resetBtn]} onPress={reset} disabled={busy}><AppText variant="label" color={colors.textHi}>{isTerminal ? 'New run' : 'Close'}</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resetBtn]} onPress={reset} disabled={busy}><AppText variant="label" color={colors.textHi}>{isTerminal ? 'New run' : 'Close'}</AppText></TouchableOpacity>
               )}
               {busy && <Spinner color={colors.accent} style={{ marginStart: 8 }} />}
             </View>

@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, TextInput, ScrollView, TouchableOpacity, Image, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
@@ -132,7 +133,7 @@ export default function CreateDropScreen({ navigation }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Back">
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">Create Drop</AppText>
@@ -203,7 +204,7 @@ export default function CreateDropScreen({ navigation }) {
                   {d.market} · {d.status} · {d.claimedCount}/{d.allocation} · {fmt(d.dropAt)}
                 </AppText>
               </View>
-              <TouchableOpacity onPress={() => remove(d.id)} hitSlop={8} style={styles.del}>
+              <TouchableOpacity accessibilityRole="button" onPress={() => remove(d.id)} hitSlop={8} style={styles.del}>
                 <Icon name="trash" size={18} color={colors.danger} />
               </TouchableOpacity>
             </View>

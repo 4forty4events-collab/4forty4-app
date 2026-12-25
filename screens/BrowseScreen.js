@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, ScrollView, Pressable, Alert, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
@@ -397,7 +398,7 @@ export default function BrowseScreen({ navigation, route }) {
       <View style={styles.titleRow}>
         <View style={styles.titleLeft}>
           {navigation.canGoBack() && !isDesktop ? (
-            <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} hitSlop={8} accessibilityLabel={t('feed.back')}>
+            <Pressable accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={8} accessibilityLabel={t('feed.back')}>
               <Icon name="back" size={24} color={colors.textHi} />
             </Pressable>
           ) : null}

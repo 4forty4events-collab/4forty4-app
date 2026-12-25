@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View, ScrollView, TouchableOpacity, Switch, StyleSheet, Linking, Platform,
 } from 'react-native';
@@ -53,7 +54,8 @@ export default function SettingsScreen({ navigation }) {
   // wins: the account defaults to English, so someone who chose Arabic before signing in
   // would otherwise be switched to English just by opening Settings.
   useEffect(() => {
-    if (chosenHere === false && s?.appLanguage && s.appLanguage !== language) setLanguage(s.appLanguage);
+    // ('en' is also the column's default, so it doesn't override the device's own language)
+    if (chosenHere === false && s?.appLanguage && s.appLanguage !== 'en' && s.appLanguage !== language) setLanguage(s.appLanguage);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [s?.appLanguage, chosenHere]);
 
@@ -82,7 +84,7 @@ export default function SettingsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={10}>
           <AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText>
         </TouchableOpacity>
         <AppText variant="heading">{t('settings.title')}</AppText>
@@ -105,7 +107,7 @@ export default function SettingsScreen({ navigation }) {
                 {SUPPORTED_LANGUAGES.map((l) => {
                   const on = language === l.code;
                   return (
-                    <TouchableOpacity key={l.code} style={[styles.seg, on && styles.segOn]} onPress={() => changeLanguage(l.code)}>
+                    <TouchableOpacity accessibilityRole="button" key={l.code} style={[styles.seg, on && styles.segOn]} onPress={() => changeLanguage(l.code)}>
                       <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{l.label}</AppText>
                     </TouchableOpacity>
                   );
@@ -153,7 +155,7 @@ export default function SettingsScreen({ navigation }) {
               {MARKETS.map((m) => {
                 const selected = market === m.code;
                 return (
-                  <TouchableOpacity
+                  <TouchableOpacity accessibilityRole="button"
                     key={m.code}
                     disabled={!m.live}
                     activeOpacity={m.live ? 0.6 : 1}
@@ -254,20 +256,20 @@ export default function SettingsScreen({ navigation }) {
           {/* Safety & Support */}
           <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('safety.title')}</AppText>
           <View style={styles.card}>
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('Safety')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('Safety')}>
               <AppText variant="bodySemi">{t('safety.directory')}</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
             {/* The one place a block, mute or restriction can be reviewed and undone. */}
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('HiddenPeople')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('HiddenPeople')}>
               <AppText variant="bodySemi">{t('safety.hiddenPeople')}</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('TagRequests')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('TagRequests')}>
               <AppText variant="bodySemi">{t('settings.tagRequests')}</AppText>
             </TouchableOpacity>
             <View style={styles.divider} />
-            <TouchableOpacity style={styles.accountRow} onPress={() => navigation.navigate('MessageRequests')}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={() => navigation.navigate('MessageRequests')}>
               <AppText variant="bodySemi">{t('settings.messageRequests')}</AppText>
             </TouchableOpacity>
           </View>
@@ -291,13 +293,13 @@ export default function SettingsScreen({ navigation }) {
           {/* Account */}
           <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.account')}</AppText>
           <View style={styles.card}>
-            <TouchableOpacity style={styles.accountRow} onPress={signOut}>
+            <TouchableOpacity accessibilityRole="button" style={styles.accountRow} onPress={signOut}>
               <AppText variant="bodySemi">{t('settings.signOut')}</AppText>
             </TouchableOpacity>
           </View>
 
           {!confirming ? (
-            <TouchableOpacity style={styles.dangerBtn} onPress={() => setConfirming(true)}>
+            <TouchableOpacity accessibilityRole="button" style={styles.dangerBtn} onPress={() => setConfirming(true)}>
               <AppText variant="bodySemi" color={colors.danger}>{t('settings.deleteAccount')}</AppText>
             </TouchableOpacity>
           ) : (

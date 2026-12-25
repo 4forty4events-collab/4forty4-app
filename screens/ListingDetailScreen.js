@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import {
   View,
   Image,
@@ -44,7 +45,8 @@ import { ParentPlace } from '../components/listing/ParentPlace';
 import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
 import { intlLocale } from '../lib/i18n/intl';
-import { eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
+import { formatMoney } from '../lib/money';
+import { eventDates, eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
 import { DateSlab, isHot } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
@@ -141,9 +143,9 @@ function formatDateShort(iso, market, language = 'en') {
 }
 
 // Same precedence as the feed — never reintroduce a price of 0.
-function priceLine(item) {
-  if (item.price != null) return `${item.price} ${item.currency ?? ''}`.trim();
-  if (item.tags?.includes('free')) return 'Free';
+function priceLine(item, free) {
+  if (item.price != null) return Number(item.price) === 0 ? free : formatMoney(item.price, item.currency);
+  if (item.tags?.includes('free')) return free;
   if (item.priceNote) return item.priceNote;
   return null;
 }
@@ -194,7 +196,10 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
 
   return (
     <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
-      {gallery.length === 0 ? (
+      {gallery.length === 0 && isEvent ? (
+        // An event with no poster starts with its date, not with an empty block.
+        <View style={styles.noPoster} />
+      ) : gallery.length === 0 ? (
         // No photo of its own: Google Maps photos (credited, fetched one at a time); failing
         // those, the business's own Instagram posts through Instagram's embed.
         <GoogleGallery
@@ -371,7 +376,7 @@ export default function ListingDetailScreen({ route, navigation }) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
         <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error ?? t('place.notFound')}</AppText>
-        <Button label={t('place.goBack')} variant="secondary" full={false} onPress={() => navigation.goBack()} />
+        <Button label={t('place.goBack')} variant="secondary" full={false} onPress={() => leave(navigation)} />
       </SafeAreaView>
     );
   }
@@ -379,7 +384,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const isEvent = item.kind === 'event';
   const isFavorite = saveList === 'favorite';
   const isWishlist = saveList === 'wishlist';
-  const priceRaw = priceLine(item);
+  const priceRaw = priceLine(item, t('ui.free'));
   const price = priceRaw === 'Free' ? t('ui.free') : priceRaw;
   const status = isEvent ? eventStatus(item) : null;
   const kindName = t(item.category ? `now.c_${item.category}` : isEvent ? 'place.kindEvent' : 'place.kindPlace');
@@ -397,7 +402,7 @@ export default function ListingDetailScreen({ route, navigation }) {
     const runDelete = async (cascade = false) => {
       try {
         await deleteListing(item.kind, item.id, { cascade });
-        navigation.goBack();
+        leave(navigation);
       } catch (e) {
         if (e instanceof VenueHasEventsError) {
           const n = e.count;
@@ -580,7 +585,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         await refetchItem();   // reopened → stay, flip the button
         setCurating(false);
       } else {
-        navigation.goBack();   // reviewed → back to the queue for the next item
+        leave(navigation);   // reviewed → back to the queue for the next item
       }
     } catch (e) {
       setCurating(false);
@@ -589,7 +594,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   };
 
   const perPersonPrice = !isEvent && item.pricePerPerson != null && !(item.priceEstimated && Number(item.pricePerPerson) === 0)
-    ? `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD')}`
+    ? `${item.priceEstimated ? '≈ ' : ''}${formatMoney(item.pricePerPerson, item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD'))}`
     : null;
 
   // The things you DO with a place. Phones keep them in the reading flow; desktop
@@ -671,7 +676,7 @@ export default function ListingDetailScreen({ route, navigation }) {
       >
         <ImageHeader
           item={item}
-          onBack={() => navigation.goBack()}
+          onBack={() => leave(navigation)}
           canEdit={canEdit}
           onEdit={onEdit}
           onDelete={onDelete}
@@ -843,7 +848,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           <QAPanel item={item} navigation={navigation} />
 
           {/* Report / flag this listing */}
-          <TouchableOpacity style={[styles.reportLink, styles.reportRow]} onPress={() => (session ? setReportOpen(true) : navigation.navigate('SignIn'))}>
+          <TouchableOpacity accessibilityRole="button" style={[styles.reportLink, styles.reportRow]} onPress={() => (session ? setReportOpen(true) : navigation.navigate('SignIn'))}>
             <Icon name="flag" size={15} color={colors.danger} />
             <AppText variant="label" color={colors.danger}>{t('safety.report')}</AppText>
           </TouchableOpacity>
@@ -880,7 +885,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         visible={addToTripOpen}
         onClose={() => setAddToTripOpen(false)}
         userId={session?.user?.id ?? null}
-        venue={{ id: item.id, name: item.title ?? item.name, kind: item.kind }}
+        venue={{ id: item.id, name: item.title ?? item.name, kind: item.kind, market: item.market, ...(isEvent ? eventDates(item) : null) }}
       />
 
       <AddToCollectionSheet
@@ -909,6 +914,7 @@ const styles = StyleSheet.create({
 
   // Hero: aspectRatio (set inline per image) drives the height. The letterbox
   // shows the elevated surface behind a contained flyer — intentional on dark.
+  noPoster: { height: 64, backgroundColor: colors.bgBase },
   headerArea: { position: 'relative', width: '100%', backgroundColor: colors.shade },
   headerDesk: { width: 'auto', borderRadius: radius.sm, overflow: 'hidden', marginTop: space.base },
   headerImage: { width: '100%' },

@@ -4,7 +4,9 @@ import { id, ok, finish, psql, until, sleep, signIn, newClient } from './lib.mjs
 import { randomUUID } from 'node:crypto';
 
 psql(`delete from group_chats; delete from direct_messages where voice_note_id is not null; delete from voice_notes; delete from voice_note_trash; delete from user_blocks where blocker_id <> '${id('fay')}'`);
-const S3 = 'http://127.0.0.1:9100'; const objects = async (q = '') => (await fetch(`${S3}/_ctl${q}`)).json();
+const S3 = 'http://127.0.0.1:9100'; const listed = async (q = '') => (await fetch(`${S3}/_ctl${q}`)).json();
+// Local storage outlives a run: count only what this run stores.
+const earlier = new Set((await listed()).map((o) => o.key)); const objects = async (q = '') => { const r = await listed(q); return Array.isArray(r) ? r.filter((o) => !earlier.has(o.key)) : r; };
 const fn = async (who, body) => { const r = await fetch('http://127.0.0.1:9101', { method: 'POST', headers: { 'content-type': 'application/json', ...(who ? { authorization: `Bearer ${who.session.access_token}` } : {}) }, body: JSON.stringify(body) }); return { status: r.status, ...(await r.json()) }; };
 const [ava, dan, ben] = await Promise.all([person('ava', 8081, true), person('dan', 8082), person('ben', 8082)]);
 const gets = []; for (const p of [ava, dan, ben]) p.page.on('request', (r) => { if (r.url().startsWith(S3) && r.method() === 'GET') gets.push(p.name); });

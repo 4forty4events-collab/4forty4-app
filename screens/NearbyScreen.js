@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import { FadeSwap } from '../components/motion';
 import { View, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
@@ -118,15 +119,15 @@ export default function NearbyScreen({ navigation, route }) {
     navigation.navigate('TripWorkspace', { tripId: e.id, title: e.title });
   }, [navigation]);
 
-  // Doubles as the Map tab root (no back, titled "Map") and a pushed screen (back, "Nearby").
+  // Opened straight from a link it is titled "Map"; either way there is a way out.
   const canBack = navigation.canGoBack();
   const TopBar = (
     <View style={styles.topBar}>
-      {canBack ? (
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button">
+      {(
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button">
           <AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText>
         </TouchableOpacity>
-      ) : <View style={{ width: 48 }} />}
+      )}
       <View style={{ alignItems: 'center' }}>
         <AppText variant="heading">{canBack ? t('near.nearby') : t('near.map')}</AppText>
         {onCentre && centre ? <AppText variant="caption" color={colors.textMute}>{t('near.around', { city: cityName })}</AppText> : null}
@@ -181,7 +182,7 @@ export default function NearbyScreen({ navigation, route }) {
         {RADII.map((m) => {
           const on = radiusM === m;
           return (
-            <TouchableOpacity key={m} style={[styles.radiusChip, on && styles.radiusChipActive]} onPress={() => setRadiusM(m)}>
+            <TouchableOpacity accessibilityRole="button" key={m} style={[styles.radiusChip, on && styles.radiusChipActive]} onPress={() => setRadiusM(m)}>
               <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{kmLabel(m)}</AppText>
             </TouchableOpacity>
           );

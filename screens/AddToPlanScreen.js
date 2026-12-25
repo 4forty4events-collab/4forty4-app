@@ -1,4 +1,5 @@
 import React, { useCallback, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, StyleSheet, Alert } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
@@ -51,7 +52,7 @@ export default function AddToPlanScreen({ route, navigation }) {
       }
       recordInteraction(session.user.id, item, 'plan_add');
       Alert.alert('Added', `"${item.title}" added to ${plan.name || planTypeLabel(plan.plan_type)}.`, [
-        { text: 'OK', onPress: () => navigation.goBack() },
+        { text: 'OK', onPress: () => leave(navigation) },
       ]);
     } catch (e) {
       Alert.alert('Could not add', String(e.message ?? e));
@@ -65,7 +66,7 @@ export default function AddToPlanScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={12}>
+        <TouchableOpacity accessibilityRole="button" onPress={() => leave(navigation)} hitSlop={12}>
           <AppText variant="label" color={colors.textHi}>‹ Back</AppText>
         </TouchableOpacity>
       </View>
@@ -91,12 +92,12 @@ export default function AddToPlanScreen({ route, navigation }) {
           keyExtractor={(p) => p.id}
           contentContainerStyle={styles.listContent}
           ListFooterComponent={
-            <TouchableOpacity style={styles.newRow} onPress={createForThis}>
+            <TouchableOpacity accessibilityRole="button" style={styles.newRow} onPress={createForThis}>
               <AppText variant="label" color={colors.accent}>+ New {planTypeLabel(requiredType)} plan</AppText>
             </TouchableOpacity>
           }
           renderItem={({ item: plan }) => (
-            <TouchableOpacity style={styles.planRow} onPress={() => add(plan)} activeOpacity={0.85}>
+            <TouchableOpacity accessibilityRole="button" style={styles.planRow} onPress={() => add(plan)} activeOpacity={0.85}>
               <AppText variant="heading" style={styles.planName}>{plan.name || planTypeLabel(plan.plan_type)}</AppText>
               <AppText variant="meta" color={colors.textLo}>
                 {plan.itemCount} item{plan.itemCount === 1 ? '' : 's'} · {plan.spent} / {plan.total_budget} {plan.currency}

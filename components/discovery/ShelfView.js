@@ -26,7 +26,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
           {subtitle ? <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>{subtitle}</AppText> : null}
         </View>
         {onSeeAll && data.length ? (
-          <TouchableOpacity onPress={onSeeAll} hitSlop={8}>
+          <TouchableOpacity accessibilityRole="button" onPress={onSeeAll} hitSlop={8}>
             <AppText variant="label" color={colors.accent2} style={styles.seeAll}>{t('discover.seeAll')}</AppText>
           </TouchableOpacity>
         ) : null}

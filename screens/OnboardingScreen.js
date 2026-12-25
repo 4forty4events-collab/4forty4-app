@@ -43,7 +43,7 @@ export default function OnboardingScreen() {
           {LIVE_MARKETS.map((m) => {
             const on = selected === m.code;
             return (
-              <TouchableOpacity key={m.code} activeOpacity={0.8} style={[styles.card, on && styles.cardOn]} onPress={() => setSelected(m.code)}>
+              <TouchableOpacity accessibilityRole="button" key={m.code} activeOpacity={0.8} style={[styles.card, on && styles.cardOn]} onPress={() => setSelected(m.code)}>
                 <AppText style={styles.flag}>{m.flag}</AppText>
                 <View style={styles.cardText}>
                   <AppText variant="heading" color={on ? colors.onAccent : colors.textHi}>{m.label}</AppText>

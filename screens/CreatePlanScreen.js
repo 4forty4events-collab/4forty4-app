@@ -87,7 +87,7 @@ export default function CreatePlanScreen({ route, navigation }) {
           ].map((tt) => {
             const on = planType === tt.key;
             return (
-              <TouchableOpacity key={tt.key} style={[styles.bigChip, on && styles.bigChipActive]} onPress={() => setPlanType(tt.key)}>
+              <TouchableOpacity accessibilityRole="button" key={tt.key} style={[styles.bigChip, on && styles.bigChipActive]} onPress={() => setPlanType(tt.key)}>
                 <AppText variant="bodySemi" color={on ? colors.onAccent : colors.textHi}>{tt.label}</AppText>
               </TouchableOpacity>
             );
@@ -109,7 +109,7 @@ export default function CreatePlanScreen({ route, navigation }) {
           {['DZD', 'USD'].map((c) => {
             const on = currency === c;
             return (
-              <TouchableOpacity key={c} style={[styles.chip, on && styles.chipActive]} onPress={() => setCurrency(c)}>
+              <TouchableOpacity accessibilityRole="button" key={c} style={[styles.chip, on && styles.chipActive]} onPress={() => setCurrency(c)}>
                 <AppText variant="label" color={on ? colors.onAccent : colors.textHi}>{c}</AppText>
               </TouchableOpacity>
             );

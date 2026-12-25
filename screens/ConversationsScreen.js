@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -105,7 +106,7 @@ export default function ConversationsScreen({ navigation }) {
   const inbox = (
     <>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.messages')}</AppText>

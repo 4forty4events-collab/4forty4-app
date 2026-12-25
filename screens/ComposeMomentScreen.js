@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, TextInput, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, Switch, StyleSheet } from 'react-native';
 import { useQuery } from '@tanstack/react-query';
 import { supabase } from '../lib/supabase';
@@ -128,14 +129,14 @@ export default function ComposeMomentScreen({ navigation, route }) {
             Alert.alert(
               t('mom.downTitle'),
               t('mom.downBody', { place: place?.name ?? t('mom.thisPlace') }),
-              [{ text: t('mom.ok'), onPress: () => navigation.goBack() }],
+              [{ text: t('mom.ok'), onPress: () => leave(navigation) }],
             );
             return;
           }
           // Earning the badge is the moment worth marking. The confirmation screen owns
           // the exit — it dismisses itself.
           if (res?.verification === 'verified') { setVerifiedResult(res); return; }
-          navigation.goBack();
+          leave(navigation);
         },
         onError: (e) => Alert.alert(t('mom.shareFail'), errorText(e, t)),
       },
@@ -157,7 +158,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity style={TAP} onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
+          <TouchableOpacity style={TAP} onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">{t('mom.title')}</AppText>
           <View style={{ width: 22 }} />
         </View>
@@ -281,7 +282,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
         visible={!!verifiedResult}
         userId={userId}
         placeName={place?.name ?? null}
-        onDone={() => { setVerifiedResult(null); navigation.goBack(); }}
+        onDone={() => { setVerifiedResult(null); leave(navigation); }}
       />
     </SafeAreaView>
   );

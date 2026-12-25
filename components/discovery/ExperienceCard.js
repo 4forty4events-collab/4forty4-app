@@ -1,4 +1,5 @@
 import React from 'react';
+import { formatMoney } from '../../lib/money';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { VenuePhoto } from '../ui/VenuePhoto';
 import { CATEGORY_COLORS } from '../../lib/categories';
@@ -46,7 +47,7 @@ function proximityLabel(m, tr) {
 // Real price wins over the free tag wins over a note. Free is price=null + 'free'.
 function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k])) {
   if (item.kind === 'event') {
-    if (item.price != null) return Number(item.price) === 0 ? tr('ui.free') : `${item.price} ${item.currency ?? ''}`.trim();
+    if (item.price != null) return Number(item.price) === 0 ? tr('ui.free') : formatMoney(item.price, item.currency);
     if (item.tags?.includes('free')) return tr('ui.free');
     if (item.priceNote) return item.priceNote;
     return null;
@@ -54,7 +55,7 @@ function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k]))
   // An estimate of zero is a missing price, not a free place.
   if (item.pricePerPerson != null && !(item.priceEstimated && Number(item.pricePerPerson) === 0)) {
     const cur = item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD');
-    return `${item.priceEstimated ? '≈ ' : ''}${item.pricePerPerson} ${cur}${tr('ui.pp')}`;
+    return `${item.priceEstimated ? '≈ ' : ''}${formatMoney(item.pricePerPerson, cur)}${tr('ui.pp')}`;
   }
   return null;
 }

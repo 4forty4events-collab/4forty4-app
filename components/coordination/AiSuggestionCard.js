@@ -82,7 +82,7 @@ export function AiSuggestionCard({ message, canEdit, onAdd, onAddBundle, onOpen,
               </RevealRow>
             ))}
           </View>
-          <TouchableOpacity style={[styles.addFull, !canEdit && styles.addBtnDisabled]} onPress={() => onAddBundle?.(items)} disabled={!canEdit || adding}>
+          <TouchableOpacity accessibilityRole="button" style={[styles.addFull, !canEdit && styles.addBtnDisabled]} onPress={() => onAddBundle?.(items)} disabled={!canEdit || adding}>
             {adding ? <ActivityIndicator accessibilityLabel={t('out.loading')} color="#fff" size="small" /> : <AppText variant="label" color="#fff">＋ {t('coordination.addFullDay')}</AppText>}
           </TouchableOpacity>
         </>

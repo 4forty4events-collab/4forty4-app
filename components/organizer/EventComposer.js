@@ -6,6 +6,7 @@ import { KeyboardAwareView } from '../ui/KeyboardAwareView';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { useLocale } from '../../providers/LocaleProvider';
+import { errorText } from '../../lib/i18n/errors';
 import { CATEGORIES } from '../../lib/categories';
 import { uploadBlobToR2 } from '../../lib/r2';
 import { eventFormProblem, eventTimes, formEnd } from '../../lib/events/form';
@@ -45,7 +46,7 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
     try {
       const blob = await (await fetch(res.assets[0].uri)).blob();
       setCoverUrl(await uploadBlobToR2(blob, res.assets[0].mimeType ?? 'image/jpeg'));
-    } catch (e) { Alert.alert('Upload failed', String(e.message ?? e)); } finally { setUploading(false); }
+    } catch (e) { Alert.alert(t('ev.notSaved'), errorText(e, t)); } finally { setUploading(false); }
   };
 
   const problem = eventFormProblem({ ...f, market });
@@ -62,7 +63,7 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
       ...eventTimes({ ...f, market }),
       destination: f.destination.trim() || null, bookingUrl: f.bookingUrl.trim() || null,
     };
-    save.mutate(patch, { onSuccess: onClose, onError: (e) => Alert.alert('Could not save', String(e.message ?? e)) });
+    save.mutate(patch, { onSuccess: onClose, onError: (e) => Alert.alert(t('ev.notSaved'), errorText(e, t)) });
   };
 
   return (
@@ -70,14 +71,14 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
       <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
        <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={onClose} hitSlop={10}><AppText style={styles.close}>✕</AppText></TouchableOpacity>
+          <TouchableOpacity accessibilityRole="button" onPress={onClose} hitSlop={10} accessibilityLabel={t('common.cancel')}><AppText style={styles.close}>✕</AppText></TouchableOpacity>
           <AppText variant="heading">{existing ? t('organizer.editEvent') : t('organizer.newEvent')}</AppText>
           <View style={{ width: 24 }} />
         </View>
 
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
           <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.eventTitle')}</AppText>
-          <TextInput style={styles.input} value={title} onChangeText={setTitle} placeholderTextColor={colors.textMute} />
+          <TextInput style={styles.input} value={title} onChangeText={setTitle} accessibilityLabel={t('organizer.eventTitle')} placeholderTextColor={colors.textMute} />
 
           {[['date', 'startDate', '2026-12-31'], ['time', 'startTime', '20:00'], ['endDate', 'lastDay', ''], ['endTime', 'endTime', ''], ['destination', 'destination', ''], ['bookingUrl', 'bookingUrl', 'https://']].map(([k, label, ph]) => (
             <View key={k}>
@@ -98,20 +99,20 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
             </>
           ) : null}
 
-          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('profile.favoriteCategories')}</AppText>
+          <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('ev.kind')}</AppText>
           <View style={styles.wrapRow}>
             {CATEGORIES.map((c) => (
-              <Chip key={c} label={c} selected={category === c} onPress={() => setCategory(c)} />
+              <Chip key={c} label={t(`now.c_${c}`)} selected={category === c} onPress={() => setCategory(c)} />
             ))}
           </View>
 
           <AppText variant="meta" color={colors.textLo} style={styles.label}>{market === 'ZW' ? 'Price (USD)' : 'Price (DZD)'}</AppText>
-          <TextInput style={styles.input} value={price} onChangeText={setPrice} keyboardType="numeric" placeholderTextColor={colors.textMute} />
+          <TextInput accessibilityLabel={market === 'ZW' ? 'Price (USD)' : 'Price (DZD)'} style={styles.input} value={price} onChangeText={setPrice} keyboardType="numeric" placeholderTextColor={colors.textMute} />
 
           <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.description')}</AppText>
-          <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} multiline maxLength={500} placeholderTextColor={colors.textMute} />
+          <TextInput style={[styles.input, styles.multiline]} value={description} onChangeText={setDescription} accessibilityLabel={t('organizer.description')} multiline maxLength={500} placeholderTextColor={colors.textMute} />
 
-          <TouchableOpacity style={styles.coverBtn} onPress={addCover} disabled={uploading}>
+          <TouchableOpacity accessibilityRole="button" style={styles.coverBtn} onPress={addCover} disabled={uploading}>
             {uploading ? <Spinner color={colors.accent} /> : coverUrl ? <Image source={{ uri: imageVariant(coverUrl, 'card') }} style={styles.coverPreview} /> : <AppText color={colors.textLo}>{t('organizer.cover')}</AppText>}
           </TouchableOpacity>
           <View style={{ height: space.lg }} />

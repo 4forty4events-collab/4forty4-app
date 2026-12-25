@@ -40,7 +40,7 @@ export function ReportModal({ visible, onClose, target, userId, market }) {
             {REASONS.map((r) => {
               const on = reason === r;
               return (
-                <TouchableOpacity key={r} style={[styles.chip, on && styles.chipOn]} onPress={() => setReason(r)}>
+                <TouchableOpacity accessibilityRole="button" key={r} style={[styles.chip, on && styles.chipOn]} onPress={() => setReason(r)}>
                   <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{t(`safety.reason_${r}`)}</AppText>
                 </TouchableOpacity>
               );

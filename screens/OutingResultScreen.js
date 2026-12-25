@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -128,7 +129,7 @@ export default function OutingResultScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{spec?.title ?? t('arch.yourOuting')}</AppText>
@@ -151,7 +152,7 @@ export default function OutingResultScreen({ route, navigation }) {
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>
             {result?.listedCount > 0 && result?.candidateCount === 0 ? t('arch.nothingOpenBody') : t('arch.nothingFitsBody')}
           </AppText>
-          <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Architect'))} />
+          <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => leave(navigation, 'Architect')} />
         </View>
       ) : (
         <>

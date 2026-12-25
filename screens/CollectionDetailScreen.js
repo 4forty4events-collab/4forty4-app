@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -103,14 +104,14 @@ export default function CollectionDetailScreen({ route, navigation }) {
   const onDelete = () => {
     Alert.alert(t('sv.delQ'), t('sv.delBody', { n: meta?.name }), [
       { text: t('sv.cancel'), style: 'cancel' },
-      { text: t('sv.del'), style: 'destructive', onPress: () => del.mutate(collectionId, { onSuccess: () => navigation.goBack(), onError: fail }) },
+      { text: t('sv.del'), style: 'destructive', onPress: () => del.mutate(collectionId, { onSuccess: () => leave(navigation), onError: fail }) },
     ]);
   };
 
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.header}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('sv.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <View style={styles.headActions}>

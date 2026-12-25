@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { CloneProgress } from '../components/coordination/CloneProgress';
@@ -43,7 +44,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading" numberOfLines={1} style={styles.topTitle}>{t('coordination.blueprint')}</AppText>
         <View style={{ width: 24 }} />
       </View>

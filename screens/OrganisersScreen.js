@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, Pressable, ScrollView, StyleSheet, TextInput } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { keepPreviousData, useInfiniteQuery } from '@tanstack/react-query';
@@ -25,7 +26,7 @@ export default function OrganisersScreen({ navigation }) {
   const rows = q.data?.pages.flatMap((p) => p.rows) ?? []; const total = q.data?.pages[0]?.total ?? 0;
   return (
     <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
-      <ScreenHeader title={t('org.title')} onBack={() => (navigation.canGoBack() ? navigation.goBack() : navigation.navigate('DailyPulse'))} />
+      <ScreenHeader title={t('org.title')} onBack={() => leave(navigation, 'DailyPulse')} />
       <FlatList data={rows} keyExtractor={(o) => o.id} contentContainerStyle={[styles.list, { paddingHorizontal: gutter }]} keyboardShouldPersistTaps="handled"
         onEndReached={() => q.hasNextPage && !q.isFetchingNextPage && q.fetchNextPage()} onEndReachedThreshold={0.6}
         ListHeaderComponent={(

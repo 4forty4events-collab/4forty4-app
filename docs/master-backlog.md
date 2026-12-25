@@ -36,7 +36,7 @@ Rollback: `2cd3f78d` (= `b1f23c6`), then `1223c530` (= `83af701`).
 | 7 | "Request sent… waiting" banner stayed after the request was accepted | Done (preview) `0ac3d4b` | clears once the thread has messages |
 | 8 | Thread missed my own messages written elsewhere (accepted request, other device) until the 30 s poll | Done (preview) `0ac3d4b` | thread also listens to INSERT where sender = me |
 | 9 | Event ingestion pipeline | Built (preview); migration PREPARED, NOT APPLIED; Nboujiw HELD (0 rows) | Parser + ingester + new refresh tool (`events-refresh.mjs`: sold_out/cancelled/postponed/verified from the source page, 'gone' reported, SQL for review). Ingester now holds dates whose page text contradicts the structured time (Nboujiw: text 23:00 vs 22:00/20:30), already-started and sold-out dates. Trips no longer show a distance to the organiser's office; destination only when the source states it (fixes past Oued Bibi / Tizeghbane trips too). Event-status migration adds `sold_out`. 33 event unit tests; isolated 12 + 11 checks. Review: `docs/rc2-migration-review.md` §2–3 |
-| 10 | Group conversations outside outings | Built (preview, hidden); migration PREPARED, NOT APPLIED; **E2E BLOCKED on admin install** | Critical NULL-role hole fixed; unsend clears previews; ownership can't be orphaned (trigger for every departure incl. account deletion; creator deletion no longer deletes the group; owner-only 'Make owner'). 76 isolated checks pass (99 total). Local Supabase stack ready in `tools/local-supabase/` (schema-only dump, group migration only, 6 synthetic accounts, 14-row matrix) — needs WSL2 + Docker Desktop installed by an administrator. Review: §1, §4 |
+| 10 | Group conversations outside outings | Built (preview, hidden); migration PREPARED, NOT APPLIED; E2E passes locally (39 server, 43 screens, 9 existing chat, 7 rollback) | Critical NULL-role hole fixed; unsend clears previews; ownership can't be orphaned (trigger for every departure incl. account deletion; creator deletion no longer deletes the group; owner-only 'Make owner'). 76 isolated checks pass (99 total). Local Supabase stack ready in `tools/local-supabase/` (schema-only dump, group migration only, 6 synthetic accounts, 14-row matrix) — needs WSL2 + Docker Desktop installed by an administrator. Review: §1, §4 |
 | 11 | First visit is slow: main script 2.25 MB uncompressed (~600 KB compressed), Discover paints at ~6 s here | Partly done (preview) `a28c4ac` | FR/AR catalogs (16% of the entry) now load on demand: entry 2.26→1.96 MB, gzip 597→534 KB; English visitors fetch no catalog chunk (verified). Next: react-dom/RNW are fixed cost; start-up fan-out of ~15 discover calls remains |
 | 12 | Store product image 404 (an Unsplash URL in admin-entered product data) | No change needed | card already shows its gradient + wordmark behind a failed image; the URL is the owner's product data |
 | 13 | Being added to an outing: notification exists (trip_invite) | Done (prod, Dec 15) | — |
@@ -59,10 +59,27 @@ Rollback: `2cd3f78d` (= `b1f23c6`), then `1223c530` (= `83af701`).
 
 | Track | Status | Note |
 |---|---|---|
-| Live video, streaming, calls | Planning approved 25 Dec — NOT to be implemented yet | `docs/live-video-architecture.md` is the single source: lifecycle (cancel/reject/unanswered 45 s/drop 30 s/backgrounding/initiator leaves/owner ends), server-only state + one-active-call index, token re-check on every renewal, notification withdrawal + stale-push handling + missed calls, quotas/ceilings/kill switches, no recording by default, provider comparison with official prices, cost scenarios for 100/500/1,000 callers, acceptance matrix, 7 owner decisions (§10). Build order: outing audio → outing video → 1:1 → livestream. Do not re-audit; resume from §10 decisions |
+| Calls | Done (local), **Blocked** for hosted use | 1:1, group and outing calls work browser to browser on a local LiveKit server. Needs `LIVEKIT_API_KEY`/`SECRET`; off by default. TURN, mobile networks and native apps untested. Live streaming not started (`docs/live-video-architecture.md`) |
 | Push to devices | Blocked | server pipeline live; needs a device build + FCM/APNs verification |
 | Real-phone testing | Blocked | emulation only so far; list kept in the completion report |
 | trip_messages TRUNCATE/UPDATE grants | Needs approval | RLS refuses updates already; revoke is hygiene |
+
+## Product mission, 25-26 Dec (all local; release order in `docs/release-rc3.md`)
+
+| # | Item | Status | Evidence / note |
+|---|---|---|---|
+| 23 | Voice notes, direct and group | Done (local); needs approval + private bucket | 39 checks; not tried on a real phone or the real bucket |
+| 24 | A published event could not be found | Done (local); needs approval | publishing stored no end, Events required one. 24 checks |
+| 25 | Exclusives have a home on Events; claim takes one real place | Done (local) | journeys suite, live drop. Waiting-list text no longer promises an SMS nothing sends |
+| 26 | Catalogue rule: 155 hidden, 148 reclassified, 110 flagged of 3,877 | Needs approval | apply, reapply and exact undo tested on 303 synthetic rows with the same ids |
+| 27 | Organiser directory and event finding | Done (local); needs approval | 35 checks; 18 real organisers scanned, 67 finds, local only |
+| 28 | Event to outing in one tap; outings page leads to Events | Done (local) | dates carried over, including multi-day trips |
+| 29 | First visit follows the device language (FR/AR) | Done (local) | was always English |
+| 30 | Back did nothing on a page opened from a link | Done (local) | `lib/leave.js`, all screens |
+| 31 | Blank block on events without a photo; prices without separators; organiser form showed raw category codes; 137 unlabelled button roles; chat box read as AI-only | Done (local) | audit 161 of 161 |
+| 32 | Realtime stops for everyone if a policy function is closed to signed-out visitors | Guarded | found when my own grant change caused it; `policies.mjs` now fails on it |
+| 33 | "Timedouine Outdoor" in production has no date | **Blocked** (owner) | needs the real date |
+| 34 | Instagram reading | **Blocked** (owner) | needs the owner's Meta app; public pages are used meanwhile |
 
 ## Release candidates
 

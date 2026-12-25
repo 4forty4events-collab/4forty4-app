@@ -1,4 +1,5 @@
 import React from 'react';
+import { leave } from '../lib/leave';
 import { Icon } from '../components/ui/Icon';
 import { View, ScrollView, TouchableOpacity, Linking, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -19,7 +20,7 @@ export default function SafetyScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('common.back')}><Icon name="back" size={24} color={colors.textHi} /></TouchableOpacity>
         <AppText variant="heading">{t('safety.title')}</AppText>
         <View style={{ width: 24 }} />
       </View>
@@ -32,10 +33,10 @@ export default function SafetyScreen({ navigation }) {
           {contacts.length === 0 ? (
             <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('safety.noContacts')}</AppText>
           ) : contacts.map((c) => (
-            <TouchableOpacity key={c.id} style={styles.card} onPress={() => call(c.phone)} activeOpacity={0.8}>
+            <TouchableOpacity accessibilityRole="button" key={c.id} style={styles.card} onPress={() => call(c.phone)} activeOpacity={0.8}>
               <Icon name={c.category === 'embassy' ? 'flag' : c.category === 'health' || c.category === 'ambulance' ? 'plus' : 'phone'} size={24} color={c.category === 'police' || c.category === 'ambulance' || c.category === 'fire' || c.category === 'emergency' ? colors.danger : colors.accent} />
               <View style={styles.body}>
-                <AppText variant="heading" numberOfLines={1}>{c.name}</AppText>
+                <AppText variant="heading" numberOfLines={3}>{c.name}</AppText>
                 <AppText variant="meta" color={colors.textLo} style={styles.cat}>{t(`safety.cat_${c.category}`)}{c.description ? ` · ${c.description}` : ''}</AppText>
               </View>
               <View style={styles.callPill}>

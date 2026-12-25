@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { leave } from '../lib/leave';
 import { View, FlatList, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
@@ -109,7 +110,7 @@ export default function MessageRequestsScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
+        <TouchableOpacity onPress={() => leave(navigation)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('ppl.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.requests')}</AppText>
@@ -121,7 +122,7 @@ export default function MessageRequestsScreen({ navigation }) {
       ) : isError ? (
         <View style={styles.center}>
           <AppText variant="bodySemi" color={colors.danger}>{t('dm.reqLoadFail')}</AppText>
-          <TouchableOpacity onPress={refetch} style={styles.retry}>
+          <TouchableOpacity accessibilityRole="button" onPress={refetch} style={styles.retry}>
             <AppText variant="bodySemi" color={colors.accent}>{t('err.retry')}</AppText>
           </TouchableOpacity>
         </View>
