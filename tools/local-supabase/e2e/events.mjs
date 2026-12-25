@@ -52,7 +52,7 @@ ok('live', 'the running trip says which day it is on', await dan.page.getByText(
 ok('live', 'and where it goes', await dan.page.getByText(/Taghit/).nth(1).isVisible());
 await dan.shot('e03-events-running');
 const chip = (n) => dan.page.getByText(n, { exact: true }).filter({ visible: true }).first().click();
-await chip('Several days'); ok('filter', 'Several days keeps only the trip', await dan.sees('Bivouac Taghit') && await dan.gone('Soiree chaabi') && await dan.gone('Timedouine Outdoor'));
+await chip('Trips'); ok('filter', 'Trips keeps only the trip', await dan.sees('Bivouac Taghit') && await dan.gone('Soiree chaabi') && await dan.gone('Timedouine Outdoor'));
 await chip('Today'); ok('filter', 'Today has today and what is running', await dan.sees('Timedouine Outdoor') && await dan.sees('Bivouac Taghit') && await dan.gone('Soiree chaabi'));
 for (const alias of ['/tonight']) { await dan.go(alias); ok('nav', `the old address ${alias} still works`, await dan.sees('Soiree chaabi')); }
 

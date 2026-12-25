@@ -368,6 +368,8 @@ begin
     from public.venues v
     where v.market = p_market
       and v.is_stub = false
+      -- agencies sell trips; they are found by searching or asking for them, never as a place to go
+      and (v.category is distinct from 'travel' or v_norm is not null or 'travel' = any(coalesce(p_categories, '{}')))
       and (not p_featured or v.is_featured)
       and (p_kinds is null or 'venue' = any(p_kinds))
       and (p_categories is null or v.category = any(p_categories))

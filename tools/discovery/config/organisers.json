@@ -1,0 +1,23 @@
+{
+  "note": "Organisers found beyond the venue catalogue, checked 25 Dec 2026 on their own public pages. source = where the entry was confirmed. scan = pages read by the harvest function. Agencies come from the catalogue (organisers-seed.mjs).",
+  "organisers": [
+    { "name": "Algeria Exhibitions (SAFEX)", "kind": "fair", "city": "Algiers", "website": "https://www.algeriaexhibitions.dz", "instagram": "algeria_exhibitions", "facebook": "https://www.facebook.com/algeriaexhibitions", "phone": "+213 23 79 50 24", "types": ["festival", "culture"], "scan": ["https://www.algeriaexhibitions.dz/en/events?status=upcoming"], "source": "https://www.algeriaexhibitions.dz/en/organizers" },
+    { "name": "ONCI (Office National de la Culture et de l'Information)", "kind": "public_body", "city": "Algiers", "website": "https://www.onci.dz", "types": ["culture", "music_event"], "scan": ["https://www.onci.dz/events"], "source": "https://www.onci.dz" },
+    { "name": "Théâtre National Algérien", "kind": "venue", "city": "Algiers", "website": "https://www.tna.dz", "instagram": "theatre_national_algerien", "facebook": "https://www.facebook.com/TheatreNationalAlgerien", "types": ["culture"], "source": "https://www.tna.dz" },
+    { "name": "Opéra d'Alger", "kind": "venue", "city": "Algiers", "website": "https://operaalger.dz", "types": ["culture", "music_event"], "source": "https://operaalger.dz/en/" },
+    { "name": "Agence Algérienne pour le Rayonnement Culturel (AARC)", "kind": "public_body", "city": "Algiers", "website": "https://aarc.dz", "instagram": "aarcalgerie", "facebook": "https://www.facebook.com/AARCalgerie", "types": ["culture"], "source": "https://aarc.dz" },
+    { "name": "Artissimo", "kind": "promoter", "city": "Algiers", "website": "https://artissimo.dz", "types": ["culture", "music_event"], "scan": ["https://artissimo.dz/live/"], "source": "https://artissimo.dz/live/" },
+    { "name": "Vinyculture Billetterie", "kind": "ticketing", "city": "Algiers", "website": "https://billetterie.vinyculture.dz", "types": ["culture", "music_event"], "scan": ["https://billetterie.vinyculture.dz/accueil/"], "source": "https://billetterie.vinyculture.dz/accueil/" },
+    { "name": "FENIN", "kind": "ticketing", "website": "https://fenin.dz", "types": ["music_event", "culture"], "scan": ["https://fenin.dz/"], "source": "https://fenin.dz/" },
+    { "name": "Eventzone", "kind": "ticketing", "website": "https://www.eventzone.pro", "types": ["culture"], "scan": ["https://www.eventzone.pro/"], "source": "https://www.eventzone.pro/" },
+    { "name": "DZ Event", "kind": "listing", "website": "https://www.dzevent.com", "types": ["culture", "music_event"], "scan": ["https://www.dzevent.com/"], "source": "https://www.dzevent.com/" },
+    { "name": "Kharja", "kind": "listing", "website": "https://kharja.life", "types": ["tourism"], "scan": ["https://kharja.life/"], "source": "https://kharja.life/" },
+    { "name": "Running Lover (DZ Chronique)", "kind": "listing", "website": "https://dzchronique.com", "types": ["sports"], "scan": ["https://dzchronique.com/runninglover/agenda"], "source": "https://dzchronique.com/runninglover/agenda" },
+    { "name": "HayyaDZ", "kind": "listing", "website": "https://hayyadz.com", "types": ["tourism"], "scan": ["https://hayyadz.com/themes/desert/"], "source": "https://hayyadz.com/themes/desert/" },
+    { "name": "Algeria Virtual Travel", "kind": "listing", "website": "https://algeriavirtualtravel.com", "types": ["tourism"], "scan_note": "its robots.txt asks not to be scanned", "source": "https://algeriavirtualtravel.com/fr/agencies" },
+    { "name": "Safari Voyages", "kind": "agency", "website": "https://safarialgeria.com", "types": ["tourism"], "scan": ["https://safarialgeria.com/"], "source": "https://safarialgeria.com/" },
+    { "name": "ONAT", "kind": "agency", "city": "Algiers", "website": "https://onat.dz", "types": ["tourism"], "scan": ["https://onat.dz/offers"], "source": "https://onat.dz/offers" },
+    { "name": "Village des Voyages", "kind": "agency", "city": "Algiers", "website": "https://villagedesvoyages.com", "types": ["tourism"], "scan": ["https://villagedesvoyages.com/nos-voyages-dz"], "source": "https://villagedesvoyages.com/nos-voyages-dz" },
+    { "name": "Votre Voyage DZ", "kind": "agency", "website": "https://votrevoyage-dz.com", "types": ["tourism"], "scan": ["https://votrevoyage-dz.com/trips"], "source": "https://votrevoyage-dz.com/trips" }
+  ]
+}

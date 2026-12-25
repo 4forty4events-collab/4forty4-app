@@ -48,6 +48,7 @@ const MINE = [
 const STORE = [{ key: 'Merch', label: 'Store', icon: 'bag' }];
 const ADMIN = [
   { key: 'Manage', label: 'Manage', icon: 'list' },
+  { key: 'FindEvents', label: 'Find events', icon: 'ticket' },
   { key: 'Inbox', label: 'Content review', icon: 'flag' },
   { key: 'MerchManager', label: 'Store manager', icon: 'edit' },
 ];

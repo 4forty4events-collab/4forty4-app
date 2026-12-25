@@ -80,6 +80,9 @@ const OutingResultScreen = lazyScreen(() => import('./screens/OutingResultScreen
 const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScreen'))
 const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
 const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
+const OrganisersScreen = lazyScreen(() => import('./screens/OrganisersScreen'))
+const OrganiserScreen = lazyScreen(() => import('./screens/OrganiserScreen'))
+const FindEventsScreen = lazyScreen(() => import('./screens/FindEventsScreen'))
 const CallHistoryScreen = lazyScreen(() => import('./screens/CallHistoryScreen'))
 const GroupThreadScreen = lazyScreen(() => import('./screens/GroupThreadScreen'))
 const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
@@ -239,6 +242,9 @@ const linking = {
       Nearby: 'nearby',
       // /tonight is the address already shared; it keeps working
       DailyPulse: { path: 'events', alias: ['tonight'] },
+      Organisers: 'organisers',
+      Organiser: 'organisers/:organiserId',
+      FindEvents: 'admin/find-events',
       Now: 'now',
       Offline: 'offline',
       ComposeMoment: 'share',
@@ -263,7 +269,7 @@ const linking = {
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
   Architect: 'Plan an outing', DailyPulse: 'Events', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
-  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', HiddenPeople: 'Hidden people',
+  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
   ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',
@@ -386,6 +392,9 @@ function RootNavigator() {
         <Stack.Screen name="ComposeMoment" component={ComposeMomentScreen} />
         <Stack.Screen name="ComposeStory" component={ComposeStoryScreen} />
         <Stack.Screen name="DmThread" component={DmThreadScreen} />
+        <Stack.Screen name="Organisers" component={OrganisersScreen} />
+        <Stack.Screen name="Organiser" component={OrganiserScreen} />
+        <Stack.Screen name="FindEvents" component={FindEventsScreen} />
         <Stack.Screen name="CallHistory" component={CallHistoryScreen} />
         <Stack.Screen name="GroupThread" component={GroupThreadScreen} />
         <Stack.Screen name="Conversations" component={ConversationsScreen} />

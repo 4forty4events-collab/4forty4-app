@@ -59,3 +59,7 @@ docs/image-optimisation/rollback.sql
 # Destination discovery engine: local data (Google Maps content is discovery-only, never committed)
 tools/discovery/data/
 dist-local/
+
+# The repository is public: verdicts on, and contact lists of, real businesses stay local
+tools/discovery/release/
+tools/discovery/config/catalogue-reviewed.json

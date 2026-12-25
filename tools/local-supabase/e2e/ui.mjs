@@ -9,7 +9,7 @@ const { chromium } = require('playwright-core');
 // MEDIA=1: Chrome's built-in fake microphone (a beep every second) and camera (a moving test picture).
 // Everything after the device is the real browser: MediaRecorder, WebRTC, codecs, playback.
 const browser = await chromium.launch({ channel: 'chrome', headless: true, args: process.env.MEDIA ? ['--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] : [] });
-const FN = { 'voice-note': 9101, 'call-token': 9102, 'call-webhook': 9103 };
+const FN = { 'voice-note': 9101, 'call-token': 9102, 'harvest-events': 9103 };
 export const outside = new Set(); export const consoleErrors = [];
 const LOCAL = /^(https?|wss?):\/\/(127\.0\.0\.1|localhost)(:\d+)?\//;
 export async function person(name, port, desktop = false, { media = !!process.env.MEDIA, locale = 'en-GB', viewport } = {}) {

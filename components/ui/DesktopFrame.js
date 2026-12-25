@@ -21,7 +21,7 @@ const READING = new Set([
 const MEDIUM = new Set([
   'CollectionDetail', 'PublicCollection', 'PublicProfile', 'Plans', 'Blueprints',
   'ListingAnalytics', 'Inbox', 'MerchOrders', 'MerchManager', 'Manage', 'SeedVenues',
-  'Harvest', 'AdminIngest', 'OrganizerHub',
+  'Harvest', 'AdminIngest', 'OrganizerHub', 'Organisers', 'Organiser', 'FindEvents',
 ]);
 const MEDIUM_MAX = 1120;
 

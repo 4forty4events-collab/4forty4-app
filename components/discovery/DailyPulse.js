@@ -20,10 +20,17 @@ const FILTERS = [
   { key: 'all', label: 'ev.fAll', match: () => true },
   { key: 'today', label: 'ev.fToday', match: (e, b) => b === 'now' || b === 'today' },
   { key: 'week', label: 'ev.fWeek', match: (e, b) => b !== 'later' },
-  { key: 'trips', label: 'ev.fTrips', match: (e) => eventDays(e) >= 2 },
+  // A trip is somewhere you travel to; an exhibition open for four days isn't one.
+  { key: 'trips', label: 'ev.fTrips', match: (e) => !!e.destination || e.rawCategory === 'tourism' || (eventDays(e) >= 2 && e.rawCategory === 'outdoor') },
+  { key: 'music', label: 'ev.fMusic', match: (e) => ['music_event', 'nightlife', 'festival'].includes(e.rawCategory) },
+  { key: 'culture', label: 'ev.fCulture', match: (e) => ['culture', 'cinema', 'festival'].includes(e.rawCategory) },
+  { key: 'sport', label: 'ev.fSport', match: (e) => e.rawCategory === 'sports' },
 ];
 
-export function DailyPulse({ market, onPressEvent, onExplore, onPlan }) {
+// The rest appear only when something is in them: a filter never leads to an empty page.
+const ALWAYS = ['all', 'today', 'week'];
+
+export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganisers }) {
   const { t, language } = useLocale();
   const { isDesktop, gutter } = useLayout();
   const { events, loading, error, reload } = useDailyPulse(market);
@@ -72,7 +79,7 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan }) {
           <AppText variant="body" color={colors.textLo} style={styles.intro}>{t('ev.lead')}</AppText>
           {events.length || hasDrops ? (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -gutter }} contentContainerStyle={[styles.filters, { paddingHorizontal: gutter }]}>
-              {[...FILTERS, ...(hasDrops ? [{ key: 'exclusive', label: 'ev.fExclusive' }] : [])].map((f) => (
+              {[...FILTERS.filter((f) => ALWAYS.includes(f.key) || f.key === filter || events.some((e) => { const b = eventBucket(e, now); return b && f.match(e, b); })), ...(hasDrops ? [{ key: 'exclusive', label: 'ev.fExclusive' }] : [])].map((f) => (
                 <Chip key={f.key} label={t(f.label)} selected={filter === f.key} onPress={() => setFilter(f.key)} />
               ))}
             </ScrollView>
@@ -96,13 +103,20 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan }) {
           </View>
         </View>
       ) : null}
-      ListFooterComponent={onPlan && events.length ? (
-        <View style={styles.plan}>
+      ListFooterComponent={(
+        <View>
+        {onPlan && events.length ? <View style={styles.plan}>
           <AppText variant="heading">{t('ev.planT')}</AppText>
           <AppText variant="body" color={colors.textLo}>{t('ev.planB')}</AppText>
           <View style={styles.emptyActions}><Button full={false} variant="secondary" label={t('ev.planA')} onPress={onPlan} /></View>
+        </View> : null}
+        {onOrganisers && !loading ? <View style={styles.plan}>
+          <AppText variant="heading">{t('ev.whoT')}</AppText>
+          <AppText variant="body" color={colors.textLo}>{t('ev.whoB')}</AppText>
+          <View style={styles.emptyActions}><Button full={false} variant="secondary" label={t('ev.whoA')} onPress={onOrganisers} /></View>
+        </View> : null}
         </View>
-      ) : null}
+      )}
       contentContainerStyle={[styles.list, { paddingHorizontal: gutter }]}
       initialNumToRender={8}
       windowSize={7}

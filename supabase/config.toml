@@ -60,3 +60,8 @@ entrypoint = "./functions/voice-note/index.ts"
 enabled = true
 verify_jwt = false # checks the signed-in user itself
 entrypoint = "./functions/call-token/index.ts"
+
+[functions.harvest-events]
+enabled = true
+verify_jwt = false # checks the signed-in admin itself
+entrypoint = "./functions/harvest-events/index.ts"

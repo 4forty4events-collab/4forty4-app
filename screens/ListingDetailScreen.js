@@ -705,6 +705,11 @@ export default function ListingDetailScreen({ route, navigation }) {
                   <AppText variant="label" color={colors.accent2}>{t('ev.book')}</AppText>
                 </Pressable>
               ) : null}
+              {item.organiserId ? (
+                <Pressable accessibilityRole="link" onPress={() => navigation.navigate('Organiser', { organiserId: item.organiserId })} style={styles.metaSecondary}>
+                  <AppText variant="label" color={colors.accent2}>{t('ev.from')}</AppText>
+                </Pressable>
+              ) : null}
               {/* Where the listing came from: an ingested event always names its source page. */}
               {item.sourceUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>
