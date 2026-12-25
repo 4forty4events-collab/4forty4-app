@@ -54,7 +54,7 @@ Rollback: `2cd3f78d` (= `b1f23c6`), then `1223c530` (= `83af701`).
 
 | Track | Status | Note |
 |---|---|---|
-| Live video, streaming, calls | Architecture written — owner decision | `docs/live-video-architecture.md`: outing calls first (audio), permission = messaging ladder + blocks, adapter over Cloudflare Realtime / LiveKit; every option has usage cost past a free tier → approval |
+| Live video, streaming, calls | Planning approved 25 Dec — NOT to be implemented yet | `docs/live-video-architecture.md` is the single source: lifecycle (cancel/reject/unanswered 45 s/drop 30 s/backgrounding/initiator leaves/owner ends), server-only state + one-active-call index, token re-check on every renewal, notification withdrawal + stale-push handling + missed calls, quotas/ceilings/kill switches, no recording by default, provider comparison with official prices, cost scenarios for 100/500/1,000 callers, acceptance matrix, 7 owner decisions (§10). Build order: outing audio → outing video → 1:1 → livestream. Do not re-audit; resume from §10 decisions |
 | Push to devices | Blocked | server pipeline live; needs a device build + FCM/APNs verification |
 | Real-phone testing | Blocked | emulation only so far; list kept in the completion report |
 | trip_messages TRUNCATE/UPDATE grants | Needs approval | RLS refuses updates already; revoke is hygiene |
