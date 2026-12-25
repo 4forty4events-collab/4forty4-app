@@ -53,4 +53,5 @@ because both refer to them.
 | Audit: screens × signed out/in × desktop/phone/320 px × EN/FR/AR | 161 |
 | Live-table policy guard | 1 |
 | Rollbacks: groups / voice and calls / organisers and catalogue | 7 / 6 / 5 |
+| The app live today on the migrated database (steps 1-6 done, step 10 not yet) | 12 |
 | Unit suites | 25 of 25 |
