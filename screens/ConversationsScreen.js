@@ -9,6 +9,10 @@ import { AppText, colors, space, useLayout } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import DmThreadScreen from './DmThreadScreen';
+import GroupThreadScreen from './GroupThreadScreen';
+import { NewGroupSheet } from '../components/social/NewGroupSheet';
+import { useMyGroups, useGroupsAvailable } from '../lib/social/groupHooks';
+import { TAP } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 import { useLocale } from '../providers/LocaleProvider';
 
@@ -28,7 +32,19 @@ export default function ConversationsScreen({ navigation }) {
   // Backed by the same server function the requests list is, so the badge cannot
   // disagree with what the screen actually shows.
   const { data: requestCount = 0 } = useMessageRequestCount(!!meId);
+  // Groups appear only once their migration is applied (useGroupsAvailable).
+  const { data: groupsOn } = useGroupsAvailable(!!meId);
+  const { data: groups = [] } = useMyGroups(meId);
+  const [newGroupOpen, setNewGroupOpen] = useState(false);
+  const rows = useMemo(() => [
+    ...groups.map((g) => ({ ...g, kind: 'group', key: `g:${g.id}` })),
+    ...conversations.map((c) => ({ ...c, kind: 'dm', key: `d:${c.otherId}` })),
+  ].sort((a, b) => String(b.lastAt ?? '').localeCompare(String(a.lastAt ?? ''))), [groups, conversations]);
 
+  const openGroup = (g) => {
+    const params = { groupId: g.id, name: g.name };
+    if (isDesktop) setActive(params); else navigation.navigate('GroupThread', params);
+  };
   const open = (c) => {
     const params = { otherUserId: c.otherId, otherName: c.name ?? t('dm.chat') };
     if (isDesktop) setActive(params); else navigation.navigate('DmThread', params);
@@ -36,7 +52,27 @@ export default function ConversationsScreen({ navigation }) {
   // The embedded thread's "back"/blocked exits close the pane instead of popping the stack.
   const paneNav = useMemo(() => ({ ...navigation, goBack: () => setActive(null), canGoBack: () => false }), [navigation]);
 
-  const renderItem = ({ item: c }) => (
+  const renderItem = ({ item }) => (item.kind === 'group' ? renderGroup(item) : renderDm(item));
+  const renderGroup = (g) => (
+    <TouchableOpacity
+      style={[styles.row, isDesktop && active?.groupId === g.id && styles.rowActive]}
+      onPress={() => openGroup(g)} activeOpacity={0.7} accessibilityRole="button"
+      accessibilityLabel={g.unread > 0 ? t('dm.unreadN', { name: g.name, n: g.unread }) : g.name}
+    >
+      <View style={styles.groupAvatar}><Icon name="people" size={22} color={colors.textHi} /></View>
+      <View style={styles.rowBody}>
+        <View style={styles.rowTop}>
+          <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{g.name}</AppText>
+          <AppText variant="caption" color={colors.textMute}>{timeAgo(g.lastAt, t)}</AppText>
+        </View>
+        <AppText variant="label" color={g.unread > 0 ? colors.textHi : colors.textLo} numberOfLines={1} style={styles.preview}>
+          {g.lastBody ?? t('grp.groupTag')}
+        </AppText>
+      </View>
+      {g.unread > 0 ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{g.unread}</AppText></View> : null}
+    </TouchableOpacity>
+  );
+  const renderDm = (c) => (
     <TouchableOpacity
       style={[styles.row, isDesktop && active?.otherUserId === c.otherId && styles.rowActive]}
       onPress={() => open(c)}
@@ -71,8 +107,14 @@ export default function ConversationsScreen({ navigation }) {
           <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('dm.messages')}</AppText>
-        <View style={{ width: 26 }} />
+        {meId && groupsOn ? (
+          <TouchableOpacity style={TAP} onPress={() => setNewGroupOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.newGroup')}>
+            <Icon name="plus" size={22} color={colors.textHi} />
+          </TouchableOpacity>
+        ) : <View style={{ width: 26 }} />}
       </View>
+      <NewGroupSheet visible={newGroupOpen} onClose={() => setNewGroupOpen(false)} meId={meId}
+        onCreated={(groupId, name) => { setNewGroupOpen(false); openGroup({ id: groupId, name }); }} />
 
       {/* Signed out there is no inbox to be empty: say so and offer sign-in, rather than
           "No messages yet", which reads as an empty account. */}
@@ -85,8 +127,8 @@ export default function ConversationsScreen({ navigation }) {
         <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
-          data={conversations}
-          keyExtractor={(c) => c.otherId}
+          data={rows}
+          keyExtractor={(r) => r.key}
           renderItem={renderItem}
           contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.md }]}
           refreshing={isRefetching}
@@ -127,7 +169,9 @@ export default function ConversationsScreen({ navigation }) {
     <SafeAreaView style={[styles.container, styles.deskRow]} edges={['top', 'left', 'right']}>
       <View style={styles.deskList}>{inbox}</View>
       <View style={styles.deskPane}>
-        {active ? (
+        {active?.groupId ? (
+          <GroupThreadScreen key={active.groupId} navigation={paneNav} route={{ name: 'GroupThread', params: active }} />
+        ) : active ? (
           <DmThreadScreen key={active.otherUserId} navigation={paneNav} route={{ name: 'DmThread', params: { ...active, embedded: true } }} />
         ) : (
           <View style={styles.center}>
@@ -159,5 +203,6 @@ const styles = StyleSheet.create({
   rowTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.sm },
   name: { flex: 1 },
   preview: { marginTop: 2 },
+  groupAvatar: { width: 48, height: 48, borderRadius: 24, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
   badge: { minWidth: 22, height: 22, borderRadius: 11, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
 });
