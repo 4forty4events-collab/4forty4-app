@@ -28,5 +28,20 @@ t('drop: few left only at 20% or less', () => { assert.equal(dropStatus(drop(35)
 t('drop: full is sold out', () => assert.equal(dropStatus(drop(44), now).id, 'soldOut'));
 t('drop: ran out of time is ended, not sold out', () => assert.equal(dropStatus(drop(18, { endsAt: at(-1) }), now).id, 'ended'));
 t('date slab uses Algiers time', () => { const p = eventDateParts('2026-12-21T23:30:00Z', 'DZ'); assert.equal(p.day, '22'); assert.equal(p.time, '00:30'); });
+// JSON-LD ingestion: only what the page states.
+const { extractEvents, parseStart } = require(path.join(process.argv[2], 'lib/events/jsonld.js'));
+const page = (o) => `<html><script type="application/ld+json">${JSON.stringify(o)}</script></html>`;
+const E = (x) => ({ '@context': 'https://schema.org', '@type': 'MusicEvent', name: 'Soirée chaâbi', startDate: '2026-12-22T20:30', ...x });
+t('jsonld: local time without offset is Algiers time', () => assert.equal(parseStart('2026-12-22T20:30', 'DZ'), '2026-12-22T19:30:00.000Z'));
+t('jsonld: explicit offset respected', () => assert.equal(parseStart('2026-12-22T20:30:00+02:00'), '2026-12-22T18:30:00.000Z'));
+t('jsonld: a date without a time is not listed', () => assert.equal(extractEvents(page(E({ startDate: '2026-12-22' })), { now }).length, 0));
+t('jsonld: future event kept with its source url', () => { const [e] = extractEvents(page(E({ url: 'https://x.dz/e/1' })), { now }); assert.equal(e.title, 'Soirée chaâbi'); assert.equal(e.sourceUrl, 'https://x.dz/e/1'); assert.equal(e.status, 'scheduled'); });
+t('jsonld: page url used when the event has none', () => assert.equal(extractEvents(page(E()), { now, pageUrl: 'https://x.dz/agenda' })[0].sourceUrl, 'https://x.dz/agenda'));
+t('jsonld: past event dropped', () => assert.equal(extractEvents(page(E({ startDate: '2026-12-20T20:00' })), { now }).length, 0));
+t('jsonld: cancelled carried, not hidden', () => assert.equal(extractEvents(page(E({ eventStatus: 'https://schema.org/EventCancelled' })), { now })[0].status, 'cancelled'));
+t('jsonld: price only from a numeric offer', () => { const [a] = extractEvents(page(E({ offers: { price: '1500', priceCurrency: 'DZD' } })), { now }); assert.equal(a.price, 1500); assert.equal(a.currency, 'DZD'); const [b] = extractEvents(page(E({ offers: { price: 'sur place' } })), { now }); assert.equal(b.price, null); });
+t('jsonld: @graph and duplicates', () => assert.equal(extractEvents(page({ '@graph': [E(), E(), { '@type': 'Organization', name: 'x' }] }), { now, pageUrl: 'u' }).length, 1));
+t('jsonld: broken block ignored', () => assert.equal(extractEvents('<script type="application/ld+json">{oops</script>', { now }).length, 0));
+t('jsonld: end before start is dropped, start kept', () => assert.equal(extractEvents(page(E({ endDate: '2026-12-22T19:00' })), { now })[0].endTime, null));
 console.log(`${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

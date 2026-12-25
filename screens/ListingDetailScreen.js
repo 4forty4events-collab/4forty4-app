@@ -695,6 +695,12 @@ export default function ListingDetailScreen({ route, navigation }) {
                 <AppText variant="bodyMed" color={colors.textHi}>{formatDateTime(item.startTime, item.market, language)}</AppText>
               )}
               {item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
+              {/* Where the listing came from: an ingested event always names its source page. */}
+              {item.sourceUrl ? (
+                <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>
+                  <AppText variant="caption" color={colors.accent2}>{t('place.eventSource', { source: item.sourceName || t('place.eventSourcePage') })}</AppText>
+                </Pressable>
+              ) : null}
             </View>
           ) : (
             item.city && !item.address && (
