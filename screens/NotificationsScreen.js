@@ -9,6 +9,7 @@ import { useNotifications, useMarkAllRead, useMarkRead, useActorProfiles } from 
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
+import { Button } from '../components/ui/Button';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
@@ -95,11 +96,21 @@ export default function NotificationsScreen({ navigation }) {
           <Icon name="back" size={24} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading">{t('notifications.title')}</AppText>
-        <TouchableOpacity accessibilityRole="button" accessibilityState={{ disabled: markAll.isPending || allRead }} onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
-          <AppText variant="label" color={allRead ? colors.textMute : colors.accent2}>{t('notifications.markAllRead')}</AppText>
-        </TouchableOpacity>
+        {userId ? (
+          <TouchableOpacity accessibilityRole="button" accessibilityState={{ disabled: markAll.isPending || allRead }} onPress={() => markAll.mutate()} hitSlop={8} disabled={markAll.isPending || allRead}>
+            <AppText variant="label" color={allRead ? colors.textMute : colors.accent2}>{t('notifications.markAllRead')}</AppText>
+          </TouchableOpacity>
+        ) : <View style={{ width: 24 }} />}
       </View>
 
+      {/* Signed out there is no feed to be "all caught up" on: say so and offer sign-in. */}
+      {!userId ? (
+        <View style={[styles.center, styles.signedOut]}>
+          <AppText variant="body" color={colors.textLo} style={styles.signedOutText}>{t('notifications.signedOut')}</AppText>
+          <Button label={t('common.signIn')} full={false} onPress={() => navigation.navigate('SignIn')} />
+        </View>
+      ) : (
+      <>
       <View style={styles.tabs} >
         {TABS.map(([key, label]) => <Chip key={key} label={t(label)} selected={tab === key} onPress={() => setTab(key)} />)}
       </View>
@@ -120,6 +131,8 @@ export default function NotificationsScreen({ navigation }) {
           onRefresh={refetch}
         />
       )}
+      </>
+      )}
     </SafeAreaView>
   );
 }
@@ -129,6 +142,8 @@ const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 60 },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingTop: space.md, paddingBottom: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   back: { fontSize: 26, color: colors.textHi },
+  signedOut: { gap: space.base, paddingHorizontal: space.xl },
+  signedOutText: { textAlign: 'center', lineHeight: 21 },
   tabs: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, paddingVertical: space.sm, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   content: { paddingVertical: space.sm },
   card: { flexDirection: 'row', alignItems: 'flex-start', gap: space.md, paddingVertical: space.base, paddingHorizontal: space.base, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },

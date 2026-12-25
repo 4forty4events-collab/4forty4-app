@@ -21,7 +21,7 @@ import { TravelersRow } from '../components/social/TravelersRow';
 import { BrandLogo } from '../components/common/BrandLogo';
 import { getSeason } from '../lib/discovery/seasons';
 import { useUnreadCount } from '../lib/notifications/hooks';
-import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
+import { useActiveTravelers, useSuggestedExplorers, useUnreadMessageCount } from '../lib/social/hooks';
 import { MARKETS, marketLabel as localMarketLabel } from '../lib/markets';
 import { AppText, colors, space, radius, useLayout } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
@@ -90,6 +90,7 @@ export default function BrowseShelvesScreen({ navigation }) {
   const { session, profile } = useSession();
   const { coords } = useLocation();
   const { data: unread = 0 } = useUnreadCount(session?.user?.id ?? null);
+  const { data: dmUnread = 0 } = useUnreadMessageCount(session?.user?.id ?? null);
   const userId = session?.user?.id ?? null;
   const [adminOpen, setAdminOpen] = useState(false);
   const [countryOpen, setCountryOpen] = useState(false); // country picker sheet
@@ -200,6 +201,12 @@ export default function BrowseShelvesScreen({ navigation }) {
           <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Notifications')} activeOpacity={0.7} accessibilityLabel={unread > 0 ? `${t('discover.notifications')}, ${t('nav.unread', { n: unread })}` : t('discover.notifications')}>
             <Icon name="bell" size={20} color={colors.textHi} />
             <UnreadBadge count={unread} />
+          </TouchableOpacity>
+        )}
+        {session && !isDesktop && (
+          <TouchableOpacity accessibilityRole="button" style={styles.bellBtn} onPress={() => navigation.navigate('Conversations')} activeOpacity={0.7} accessibilityLabel={dmUnread > 0 ? `${t('feed.messages')}, ${t('nav.unread', { n: dmUnread })}` : t('feed.messages')}>
+            <Icon name="comment" size={20} color={colors.textHi} />
+            <UnreadBadge count={dmUnread} />
           </TouchableOpacity>
         )}
       </View>

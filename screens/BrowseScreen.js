@@ -9,7 +9,9 @@ import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 import { useForYou } from '../lib/discovery/hooks/useForYou';
 import { useFeedPosts } from '../lib/community/hooks';
 import { setHelpful, fetchMyHelpful } from '../lib/community/communityRepository';
-import { useActivityFeed, useMomentPosts, useDeletePost, useFollowList, useActiveTravelers, useActiveStories, useLivePulse } from '../lib/social/hooks';
+import { useActivityFeed, useMomentPosts, useDeletePost, useFollowList, useActiveTravelers, useActiveStories, useLivePulse, useUnreadMessageCount } from '../lib/social/hooks';
+import { useUnreadCount } from '../lib/notifications/hooks';
+import { UnreadBadge } from '../components/ui/UnreadBadge';
 import { setPostLike, fetchMyPostLikes } from '../lib/social/postsRepository';
 import { setStoryLike, fetchMyStoryLikes } from '../lib/social/storiesRepository';
 import { sendMessage } from '../lib/social/messagesRepository';
@@ -66,6 +68,8 @@ export default function BrowseScreen({ navigation, route }) {
   const { market } = useMarket();
   const { isDesktop } = useLayout();
   const { session } = useSession();
+  const { data: notifUnread = 0 } = useUnreadCount(session?.user?.id ?? null);
+  const { data: dmUnread = 0 } = useUnreadMessageCount(session?.user?.id ?? null);
   const { coords } = useLocation();
   const userId = session?.user?.id ?? null;
   const { savedMap, toggle: onToggleSave, guestNote, dismissNote } = useSaveToggle();
@@ -405,11 +409,13 @@ export default function BrowseScreen({ navigation, route }) {
         <View style={styles.headerIcons}>
           {session ? (
             <>
-              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel={t('feed.notifs')}>
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Notifications')} hitSlop={6} accessibilityLabel={notifUnread > 0 ? `${t('feed.notifs')}, ${t('nav.unread', { n: notifUnread })}` : t('feed.notifs')}>
                 <Icon name="bell" size={19} color={colors.textHi} />
+                <UnreadBadge count={notifUnread} style={styles.iconBadge} />
               </Pressable>
-              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel={t('feed.messages')}>
+              <Pressable accessibilityRole="button" style={styles.iconRound} onPress={() => navigation.navigate('Conversations')} hitSlop={6} accessibilityLabel={dmUnread > 0 ? `${t('feed.messages')}, ${t('nav.unread', { n: dmUnread })}` : t('feed.messages')}>
                 <Icon name="comment" size={19} color={colors.textHi} />
+                <UnreadBadge count={dmUnread} style={styles.iconBadge} />
               </Pressable>
             </>
           ) : (
@@ -663,6 +669,7 @@ const styles = StyleSheet.create({
   titleLeft: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flex: 1 },
   title: { fontSize: 30, lineHeight: 34 },
   headerIcons: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  iconBadge: { top: -4, end: -4 },
   iconRound: { minWidth: 42, height: 42, paddingHorizontal: 10, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, alignItems: 'center', justifyContent: 'center' },
 
   searchRow: { flexDirection: 'row', gap: space.sm, paddingHorizontal: space.base, marginBottom: space.md },

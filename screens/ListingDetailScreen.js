@@ -310,7 +310,7 @@ export default function ListingDetailScreen({ route, navigation }) {
       setLoading(true);
       fetchListingById(routeKind, routeId)
         .then((row) => { if (active) { setItem(row); setError(null); } })
-        .catch((e) => { if (active) setError(e.message ?? 'Could not load listing'); })
+        .catch(() => { if (active) setError(t('place.loadError')); })
         .finally(() => { if (active) setLoading(false); });
       return () => { active = false; };
     }, [passedItem, routeId, routeKind]),
@@ -510,7 +510,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const canEnrich = canEdit && !isEvent && item.source?.startsWith('google') && (item.mapsUrl || item.googlePlaceId);
 
   const refetchItem = async () => {
-    try { setItem(await fetchListingById(item.kind, item.id)); } catch { /* keep current */ }
+    try { const fresh = await fetchListingById(item.kind, item.id); if (fresh) setItem(fresh); } catch { /* keep current */ }
   };
 
   const enrichPoll = async (snapshotId) => {

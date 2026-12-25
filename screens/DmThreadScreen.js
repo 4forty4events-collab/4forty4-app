@@ -65,6 +65,12 @@ export default function DmThreadScreen({ navigation, route }) {
     if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
   }, [messages.length]);
 
+  // "Request sent, waiting" is only true while the thread is empty: once the request is
+  // accepted its message lands here, and the banner must go.
+  useEffect(() => {
+    if (messages.length > 0) setLocked((l) => (l === t('dm.reqSent') ? null : l));
+  }, [messages.length]); // eslint-disable-line react-hooks/exhaustive-deps
+
   // Showing Unsend under the newest message adds a row below the fold: bring it into view.
   useEffect(() => {
     if (picked && picked === messages[messages.length - 1]?.id) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
