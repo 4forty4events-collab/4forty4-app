@@ -18,6 +18,8 @@ import { useLocale } from '../../providers/LocaleProvider';
 // coarse steps rather than on every frame.
 const REVEAL_BUFFER = 600;
 const REVEAL_STEP = 300;
+const FILL_MIN = 12; // with a device-side filter, keep loading pages until this many show
+const FILL_MAX_PAGES = 8; // ...but never auto-load more than this many pages for one query
 
 // The main vertical discovery surface: a DiscoveryQuery in, an infinitely
 // paginated, cached list out. Handles loading / empty / error / end-of-list and
@@ -75,9 +77,24 @@ export function DiscoveryList({
   const navigation = useNavigation();
   const {
     items: allItems, isLoading, isError, error, refetch, isRefetching,
-    fetchNextPage, hasNextPage, isFetchingNextPage,
+    fetchNextPage, hasNextPage, isFetchingNextPage, isFetchNextPageError,
   } = useDiscovery(query);
   const items = useMemo(() => (filterItems ? (allItems ?? []).filter(filterItems) : allItems), [allItems, filterItems]);
+  // A filter applied on the device (e.g. Open now) can empty a whole page; the list then never
+  // grows, onEndReached never fires and 'No results' shows while the server has more. Keep
+  // pulling pages until there is a screenful or the server says there are no more.
+  // Capped per query, so a filter that matches almost nothing (Open now at 3am) can't walk the
+  // whole catalogue; past the cap the user scrolls or sees the honest empty state.
+  const autoFill = useRef({ query: null, n: 0 });
+  if (autoFill.current.query !== query) autoFill.current = { query, n: 0 };
+  const filling = !!filterItems && hasNextPage && !isFetchNextPageError
+    && (items?.length ?? 0) < FILL_MIN && autoFill.current.n < FILL_MAX_PAGES;
+  useEffect(() => {
+    if (filling && !isFetchingNextPage && !isLoading) {
+      autoFill.current.n += 1;
+      fetchNextPage();
+    }
+  }, [filling, isFetchingNextPage, isLoading, fetchNextPage]);
 
   // A pin was clicked on the map: bring its card into view.
   useEffect(() => {
@@ -110,11 +127,21 @@ export function DiscoveryList({
     [onPressItem, enableAddToTrip, colW, isSaved, toggle, highlightKey, onHoverItem],
   );
 
+  // Footer states: loading more / couldn't load more (with retry) / the end of the list.
   const footer = isFetchingNextPage ? (
-    <Spinner style={styles.footer} color={colors.textLo} />
+    <Spinner style={styles.footer} color={colors.textLo} accessibilityLabel={t('list.loadingMore')} />
+  ) : isFetchNextPageError && items.length > 0 ? (
+    <View style={styles.footerNote}>
+      <AppText variant="meta" color={colors.textLo} style={styles.centerText}>{t('list.moreFailed')}</AppText>
+      <Button label={t('err.retry')} variant="secondary" full={false} onPress={() => fetchNextPage()} />
+    </View>
+  ) : !hasNextPage && items.length > 0 && !isLoading ? (
+    <View style={styles.footerNote} accessibilityLiveRegion="polite">
+      <AppText variant="meta" color={colors.textLo} style={styles.centerText}>{t('list.end', { n: items.length })}</AppText>
+    </View>
   ) : null;
 
-  const empty = isLoading ? (
+  const empty = isLoading || filling ? (
     <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
   ) : isError ? (
     <View style={styles.center}>
@@ -169,4 +196,5 @@ const styles = StyleSheet.create({
   center: { paddingVertical: space.huge, alignItems: 'center', justifyContent: 'center', paddingHorizontal: space.xl, gap: space.base },
   centerText: { textAlign: 'center' },
   footer: { paddingVertical: space.lg },
+  footerNote: { alignItems: 'center', gap: space.sm, paddingVertical: space.xl, paddingHorizontal: space.lg },
 });
