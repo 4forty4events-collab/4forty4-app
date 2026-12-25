@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { View, Pressable, FlatList, StyleSheet } from 'react-native';
 import { Sheet } from '../ui/Sheet';
 import { Spinner } from '../ui/Spinner';
@@ -19,7 +19,10 @@ export function SendToFriendSheet({ visible, onClose, meId, listing }) {
   const [error, setError] = useState(null);
   const title = listing?.title ?? listing?.name ?? '';
 
-  const close = () => { setSentTo(null); setError(null); onClose?.(); };
+  // Reset when the sheet opens, not when it closes: clearing on close made the slide-out
+  // animation flash the "no conversations yet" text after a successful send.
+  useEffect(() => { if (visible) { setSentTo(null); setError(null); } }, [visible]);
+  const close = () => { onClose?.(); };
 
   const send = (c) => {
     if (!listing?.id || share.isPending) return;
