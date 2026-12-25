@@ -65,6 +65,11 @@ export default function DmThreadScreen({ navigation, route }) {
     if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
   }, [messages.length]);
 
+  // Showing Unsend under the newest message adds a row below the fold: bring it into view.
+  useEffect(() => {
+    if (picked && picked === messages[messages.length - 1]?.id) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
+  }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const submitRequest = () => {
     const body = draft.trim();
     if (!body || !otherUserId) return;
