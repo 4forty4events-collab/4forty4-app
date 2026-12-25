@@ -8,6 +8,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { SwipeRow } from '../components/planit/SwipeRow';
 import { useQueryClient } from '@tanstack/react-query';
 import { supabase } from '../lib/supabase';
+import { uniqueTopic } from '../lib/realtime/topic';
 import { addSave, removeSave } from '../lib/saves';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
@@ -423,7 +424,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     const on = (channel, table, event, filter, handler) => channel.on('postgres_changes', { event, schema: 'public', table, filter },
       (payload) => { seen(table)(payload); handler(payload); });
 
-    const channel = supabase.channel(`trip:${tripId}`);
+    const channel = supabase.channel(uniqueTopic(`trip:${tripId}`));
     // A new message (yours, a friend's, or the AI's) is shown from the event itself — the
     // row is complete, only the author's name is looked up from the roster we have.
     on(channel, 'trip_messages', '*', `trip_id=eq.${tripId}`, (payload) => {
