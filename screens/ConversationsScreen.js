@@ -7,6 +7,7 @@ import { useMessageRequestCount } from '../lib/social/tagHooks';
 import { Avatar, timeAgo } from '../components/social/PostCard';
 import { AppText, colors, space, useLayout } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
+import { Button } from '../components/ui/Button';
 import DmThreadScreen from './DmThreadScreen';
 import { Spinner } from '../components/ui/Spinner';
 import { useLocale } from '../providers/LocaleProvider';
@@ -73,7 +74,14 @@ export default function ConversationsScreen({ navigation }) {
         <View style={{ width: 26 }} />
       </View>
 
-      {isLoading ? (
+      {/* Signed out there is no inbox to be empty: say so and offer sign-in, rather than
+          "No messages yet", which reads as an empty account. */}
+      {!meId ? (
+        <View style={styles.center}>
+          <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.signedOut')}</AppText>
+          <Button label={t('common.signIn')} full={false} onPress={() => navigation.navigate('SignIn')} />
+        </View>
+      ) : isLoading ? (
         <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (
         <FlatList
@@ -111,7 +119,8 @@ export default function ConversationsScreen({ navigation }) {
     </>
   );
 
-  if (!isDesktop) {
+  // Signed out, the reading pane has nothing to pick from: the sign-in prompt stands alone.
+  if (!isDesktop || !meId) {
     return <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>{inbox}</SafeAreaView>;
   }
   return (
