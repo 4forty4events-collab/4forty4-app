@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { supabase } from '../lib/supabase';
 import { clearAllSnapshots } from '../lib/offline/offlinePack';
 import { mergeGuestSaves } from '../lib/guestSaves';
@@ -16,13 +16,20 @@ export function SessionProvider({ children }) {
     mergeGuestSaves(userId).then((n) => { if (n) setMergedSaves(n); }).catch(() => {});
   };
 
-  const loadProfile = async (userId) => {
+  // The profile is loaded once per signed-in user. getSession() and the INITIAL_SESSION
+  // event both report the same user at start-up, and TOKEN_REFRESHED repeats it hourly;
+  // each used to fetch the profile again.
+  const loadedFor = useRef(null);
+  const loadProfile = async (userId, force = false) => {
+    if (!force && loadedFor.current === userId) return;
+    loadedFor.current = userId;
     const { data, error } = await supabase
       .from('profiles')
       .select('id, market, is_admin')
       .eq('id', userId)
       .single();
     if (!error) setProfile(data);
+    else loadedFor.current = null; // let the next auth event retry
   };
 
   useEffect(() => {
@@ -35,7 +42,7 @@ export function SessionProvider({ children }) {
     const { data: listener } = supabase.auth.onAuthStateChange((_event, newSession) => {
       setSession(newSession);
       if (newSession) { loadProfile(newSession.user.id); mergeDeviceSaves(newSession.user.id); }
-      else { setProfile(null); clearAllSnapshots(); } // signed out: no saved outings stay behind
+      else { loadedFor.current = null; setProfile(null); clearAllSnapshots(); } // signed out: no saved outings stay behind
     });
 
     return () => listener.subscription.unsubscribe();

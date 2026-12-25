@@ -128,8 +128,10 @@ export default function BrowseShelvesScreen({ navigation }) {
   // shared history there is nothing to suggest, and an empty row is worse than a
   // reason-less one. It is the pre-existing heuristic (authors of recent reviews) and is
   // kept rather than deleted precisely for that case.
-  const { data: suggested = [] } = useSuggestedExplorers(market, !!userId);
-  const { data: travelers = [] } = useActiveTravelers(market, userId);
+  const { data: suggested = [], isFetched: suggestedFetched } = useSuggestedExplorers(market, !!userId);
+  // Only asked for once suggestions came back empty (or there is no account to suggest
+  // for): it was three extra start-up requests on every Discover visit.
+  const { data: travelers = [] } = useActiveTravelers(market, userId, !userId || (suggestedFetched && suggested.length === 0));
   const explorers = suggested.length ? suggested : travelers;
   const explorersAreReasoned = suggested.length > 0;
   const onPressItem = useCallback(
