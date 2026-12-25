@@ -207,59 +207,34 @@ duplicate (unique index `events_source_url_start_uniq` exists in production).
 
 ---
 
-## 4. End-to-end testing — local Supabase route
+## 4. End-to-end testing — local Supabase, 25 Dec 2026: all 14 rows pass
 
-The previews use the production database, so nothing was applied there. A Supabase branch
-is paid, so not used. You chose a local Docker stack.
+Local Docker stack (Postgres 17.6, Auth, PostgREST, Realtime). The schema is built from the
+repo's own migrations; production was not contacted and no production rows were copied. Only
+the group migration was applied for this run (event migrations left out). Six synthetic
+accounts, two browser origins, every non-local request aborted and recorded (none attempted).
 
-### Machine check (25 Dec)
+| Suite (`tools/local-supabase/e2e/`) | Checks | Rows |
+|---|---|---|
+| `server.mjs`: permissions, per-person Realtime, blocks, unsend | 39/39 | 2, 3, 9, 10, 12 |
+| `app-groups.mjs`: four people in real browsers | 43/43 | 1–9, 11, 12 |
+| `app-existing.mjs`: DMs and outing chat beside groups | 9/9 | 13 |
+| `rollback.mjs`: rollback on app-created data, then re-apply | 7/7 | 14 |
 
-| | |
-|---|---|
-| Windows | 10 Pro 22H2, build 19045 — WSL2-capable |
-| CPU virtualization | enabled in firmware, SLAT yes; no hypervisor running yet |
-| RAM / free disk | 7.9 GB / 27.3 GB — enough with unused services off |
-| WSL, Docker | **not installed** |
-| This account | **not an administrator** — installing needs UAC approval |
+Live delivery: 0.4–0.9 s in the browser. Not covered: production-scale load, real phones.
 
-**Administrator action needed (once):** in an elevated PowerShell `wsl --install
---no-distribution`, reboot, then `winget install -e --id Docker.DockerDesktop`, approve
-UAC, start Docker Desktop and accept its terms. Free for personal/small-business use; no
-purchase. Steps in `tools/local-supabase/README.md`.
+### Defects these tests found (all fixed in the migration, then re-tested from a clean apply)
 
-### Ready to run the moment Docker is up
-
-`tools/local-supabase/` (its own Supabase workdir; the deployment config is untouched):
-- `setup.sh` — starts db, auth, PostgREST and Realtime (Studio, Storage, Analytics, Edge
-  Runtime, Inbucket off for RAM); pulls production's **schema only** with
-  `supabase db dump --linked -s public` (read-only; the CLI is already logged in and
-  linked, no password needed from anyone); adds the `auth.users` profile trigger and the
-  14 Realtime tables; applies the **group migration only** (event status deliberately
-  kept out); seeds six synthetic accounts (`@purday.test`, random passwords, git-ignored)
-  with the relationships the tests need (follow each way, a 1:1 thread, a stranger, a
-  blocker).
-- `app.sh` — builds the web app against the local stack and serves it on localhost:8081 and
-  :8082 (two origins = two people signed in at once).
-- README — the 14-row end-to-end matrix (create, add/remove, roles, transfer, account
-  deletion, live delivery, notifications, mute, blocks, non-member access, rate limit,
-  unsend, DMs/outing chat unchanged, rollback on populated data).
-
-### Status
-
-| Verified | How |
-|---|---|
-| All SQL behaviour incl. ownership | isolated Postgres 17, users simulated per statement exactly as PostgREST does — 99/99 |
-| Groups hidden while tables don't exist | previews, signed in |
-| Event location, status, conflict and refresh logic | unit tests (33 event tests) + dry run against the live page |
-
-| **Not verified yet — blocked on the Docker install** | Matrix rows |
-|---|---|
-| Group screens end to end with synthetic accounts | 1–2, 6–9, 12 |
-| Live Realtime delivery to members only | 3 |
-| Notifications as the app shows them; mute | 4–5 |
-| Non-member access through the app and console; error messages as displayed | 10–11 |
-| DMs and outing chat beside groups in the app | 13 |
-| Rollback on app-created data | 14 |
+1. **No member could read any group message.** The read policy called `is_blocked()`, which
+   `20260903120000_grant_hardening` had revoked from signed-in users. The earlier isolated
+   suite passed because it did not carry that grant. Now `blocked_user_ids()`, as in 1:1 chat.
+2. **A member could backdate a message.** INSERT was granted per column but the table-wide
+   grant hosted projects give by default was never revoked. Now revoke all, then grant.
+3. **Signed-out listeners got an empty event for every group message** (no content, but it
+   showed when groups were active). Now they get nothing.
+4. App: group notifications sat under "System"; the rate-limit and "people you know" errors
+   were English only; a removed member's open thread could stay up to 30 s (now under 8 s);
+   people in "Add people" had no clean accessible name.
 
 ---
 

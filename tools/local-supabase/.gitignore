@@ -1,6 +1,9 @@
-# local-only artefacts: production schema dump (structure only), generated test accounts
+# local-only artefacts: generated test accounts, local keys, local web build, test evidence
 .prod_schema.sql
 .accounts.json
 .env.local
+.last_error
+.dist/
+.evidence/
 supabase/.temp/
 supabase/.branches/

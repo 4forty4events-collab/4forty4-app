@@ -100,7 +100,9 @@ create policy "group members read" on public.group_members for select using (pub
 
 drop policy if exists "group messages read" on public.group_messages;
 create policy "group messages read" on public.group_messages for select
-  using (public.is_group_member(group_id) and not public.is_blocked(auth.uid(), sender_id));
+  -- blocked_user_ids(), not is_blocked(): a policy runs as the reader, who may not execute
+  -- is_blocked() since 20260903120000_grant_hardening. Same form as direct_messages.
+  using (public.is_group_member(group_id) and not (sender_id = any (public.blocked_user_ids())));
 
 drop policy if exists "group messages send" on public.group_messages;
 create policy "group messages send" on public.group_messages for insert
@@ -110,10 +112,15 @@ drop policy if exists "group messages unsend own" on public.group_messages;
 create policy "group messages unsend own" on public.group_messages for delete
   using (sender_id = auth.uid());
 
-revoke all on public.group_chats, public.group_members, public.group_messages from anon;
-revoke insert, update, delete, truncate on public.group_chats, public.group_members from authenticated;
-revoke update, truncate on public.group_messages from authenticated;
+-- Start from nothing: hosted projects grant ALL on new tables to the API roles, and a
+-- column-level INSERT means little while the table-level one is still there (a member could
+-- set created_at and backdate a message).
+revoke all on public.group_chats, public.group_members, public.group_messages from anon, authenticated;
 grant select on public.group_chats, public.group_members, public.group_messages to authenticated;
+-- Signed-out SELECT on messages is granted and RLS returns nothing, like direct_messages.
+-- Without the grant, Realtime sends a signed-out listener an empty event for every message
+-- posted anywhere, which tells them when groups are active.
+grant select on public.group_messages to anon;
 grant insert (group_id, sender_id, body, venue_id, event_id), delete on public.group_messages to authenticated;
 
 -- ---- RPCs -----------------------------------------------------------------------------

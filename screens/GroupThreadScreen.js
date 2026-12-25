@@ -193,7 +193,7 @@ function GroupInfoSheet({ visible, onClose, group, meId, onLeft }) {
           <View>
             <AppText variant="label" color={colors.textLo} style={styles.section}>{t('grp.addWho')}</AppText>
             {people.filter((p) => !inGroup.has(p.id)).map((p) => (
-              <Pressable key={p.id} style={styles.infoRow} accessibilityRole="button"
+              <Pressable key={p.id} style={styles.infoRow} accessibilityRole="button" accessibilityLabel={p.full_name}
                 onPress={() => add.mutate({ groupId: group.id, memberIds: [p.id] }, { onError: fail })}>
                 <Avatar url={p.avatar_url} name={p.full_name} size={32} />
                 <AppText variant="body" style={{ flex: 1 }}>{p.full_name}</AppText>

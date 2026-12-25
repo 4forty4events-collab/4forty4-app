@@ -13,11 +13,12 @@ import { Button } from '../components/ui/Button';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
-const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday']);
+const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'birthday', 'group_message', 'group_added', 'message_request', 'tag_request', 'tag_accepted']);
 const TYPE_ICON = {
   event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
   radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
   message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass', birthday: 'gift',
+  group_message: 'people', group_added: 'people', message_request: 'comment', tag_request: 'people', tag_accepted: 'people',
 };
 const TABS = [['all', 'pp.nAll'], ['activity', 'pp.nActivity'], ['system', 'pp.nSystem']];
 

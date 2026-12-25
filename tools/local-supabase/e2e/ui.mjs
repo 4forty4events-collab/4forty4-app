@@ -1,0 +1,41 @@
+// Browser helpers. One isolated context per person. Any request that does not go to this
+// machine is aborted and recorded, so the run itself proves the app stayed local.
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { evidence, signIn } from './lib.mjs';
+const require = createRequire(path.join(process.env.PW_DIR ?? '.', 'x.js'));
+const { chromium } = require('playwright-core');
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+export const outside = new Set(); export const consoleErrors = [];
+const LOCAL = /^(https?|wss?):\/\/(127\.0\.0\.1|localhost)(:\d+)?\//;
+export async function person(name, port, desktop = false) {
+  const client = await signIn(name);
+  const ctx = await browser.newContext({ viewport: desktop ? { width: 1440, height: 900 } : { width: 390, height: 844 }, locale: 'en-GB', serviceWorkers: 'block' });
+  await ctx.route(() => true, (r) => {
+    const u = r.request().url();
+    if (LOCAL.test(u) || /^(data|blob):/.test(u)) return r.continue();
+    outside.add(new URL(u).host); return r.abort();
+  });
+  await ctx.addInitScript((s) => localStorage.setItem('sb-127-auth-token', s), JSON.stringify(client.session));
+  const page = await ctx.newPage(); const frames = [];
+  page.on('websocket', (ws) => { if (!LOCAL.test(ws.url())) outside.add(new URL(ws.url()).host); ws.on('framereceived', (f) => frames.push(String(f.payload))); });
+  page.on('pageerror', (e) => consoleErrors.push(`${name}: ${e.message}`));
+  page.setDefaultTimeout(15000);
+  const base = `http://localhost:${port}`;
+  const p = {
+    name, client, page, frames, base,
+    go: (u) => page.goto(base + u, { waitUntil: 'load' }),
+    btn: (n, exact = true) => page.getByRole('button', { name: n, exact }),
+    text: (s) => page.getByText(s, { exact: true }).filter({ visible: true }),
+    sees: (s, ms = 8000) => p.text(s).first().waitFor({ timeout: ms }).then(() => true, () => false),
+    gone: async (s, ms = 8000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await p.text(s).count() === 0) return true; await page.waitForTimeout(100); } return false; },
+    shot: (f) => page.screenshot({ path: path.join(evidence, `${f}.png`) }),
+    async say(body) { const box = page.getByRole('textbox', { name: 'Message…' }); await box.fill(body); await p.btn('Send message').click(); },
+    async openGroup(g) { await p.go('/messages'); await page.getByRole('button', { name: new RegExp(`^${g}`) }).first().click(); await page.getByRole('textbox', { name: 'Message…' }).waitFor(); },
+    info: () => p.btn('Group info').first().click(),
+    row: (who) => page.locator(`xpath=//*[normalize-space(text())='${who}']/ancestor::*[.//*[@role='button']][1]`).filter({ visible: true }).last(),
+  };
+  return p;
+}
+export const close = () => browser.close();

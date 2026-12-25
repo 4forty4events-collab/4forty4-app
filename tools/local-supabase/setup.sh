@@ -1,44 +1,49 @@
 #!/usr/bin/env bash
-# Local Supabase for RC2 group-conversation testing. Never writes to production.
+# Local Supabase for RC2 group-conversation testing. Makes NO connection to production:
+# the schema is built from the repo (schema/00_base.sql + supabase/migrations/).
 #   bash tools/local-supabase/setup.sh          # start + schema + group migration + seed
-#   bash tools/local-supabase/setup.sh --reset  # throw the local database away first
-# Needs: Docker Desktop running (WSL2 backend), the Supabase CLI logged in (it is).
+#   bash tools/local-supabase/setup.sh --reset  # throw the LOCAL database away first
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; REPO="$(cd "$HERE/../.." && pwd)"
+. "$HERE/lib.sh"
 cd "$HERE"
-DB=supabase_db_purday-local
-sql() { docker exec -i "$DB" psql -X -q -v ON_ERROR_STOP=1 -U postgres -d postgres "$@"; }
+assert_local
 
-[ "${1:-}" = "--reset" ] && npx --yes supabase stop --no-backup || true
-npx --yes supabase start
+GROUPS_MIG=20261225180000_group_conversations.sql   # the migration under test, applied last
+SKIP="20261225170000_event_status.sql"              # deliberately NOT applied
+# Anything newer than the group migration is a later milestone: apply-later.sh, never here.
 
-# 1. Production's public schema — STRUCTURE ONLY (pg_dump -s via the CLI's linked project).
-#    Read-only against production; no rows, so no user data comes down.
-if [ ! -s .prod_schema.sql ]; then
-  (cd "$REPO" && npx --yes supabase db dump --linked -s public -f "$HERE/.prod_schema.sql")
-fi
+if [ "${1:-}" = "--reset" ]; then npx --yes supabase stop --no-backup; rm -f .accounts.json .env.local; fi
+docker ps --format '{{.Names}}' | grep -qx "$DB" || npx --yes supabase start >/dev/null
+echo "target: container $DB, server $(sql -tAc 'show server_version')"
+
 if [ "$(sql -tAc "select to_regclass('public.venues') is not null")" != "t" ]; then
-  sql -c "create extension if not exists postgis with schema public; create extension if not exists pg_trgm with schema public; create extension if not exists unaccent with schema public;"
-  sql < .prod_schema.sql
-  # objects outside public that the app relies on
-  sql <<'SQL'
-create trigger on_auth_user_created after insert on auth.users for each row execute function public.handle_new_user();
-do $$ declare t text; begin
-  foreach t in array array['events','collaborative_trips','trip_participants','trip_items','trip_messages','premium_drops',
-    'direct_messages','trip_presence','trip_item_alternatives','trip_message_reactions','trip_chat_reads','trip_expenses',
-    'trip_candidates','trip_candidate_votes'] loop
-    if not exists (select 1 from pg_publication_tables where pubname='supabase_realtime' and tablename=t) then
-      execute format('alter publication supabase_realtime add table public.%I', t);
-    end if;
-  end loop; end $$;
-SQL
+  # Hosted projects of this age expose new public objects to the API roles by default; the
+  # migrations are written against that (they revoke). It is also the stricter test.
+  sql -c "alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+          alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
+          alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
+          create extension if not exists pg_cron;
+          -- one migration records itself; this is the LOCAL container's own history table
+          create schema if not exists supabase_migrations;
+          create table if not exists supabase_migrations.schema_migrations (version text primary key, statements text[], name text);"
+  sql < schema/00_base.sql
+  for f in "$REPO"/supabase/migrations/*.sql; do
+    n="$(basename "$f")"
+    [ "$n" = "$GROUPS_MIG" ] && continue
+    [[ "$n" > "$GROUPS_MIG" ]] && { echo "skipped (later milestone): $n"; continue; }
+    case " $SKIP " in *" $n "*) echo "skipped: $n"; continue;; esac
+    sql < "$f" >/dev/null 2>"$HERE/.last_error" || { echo "FAILED: $n" >&2; cat "$HERE/.last_error" >&2; exit 1; }
+  done
+  # Lives on auth.users, so no migration in the repo creates it.
+  sql -c "drop trigger if exists on_auth_user_created on auth.users;
+          create trigger on_auth_user_created after insert on auth.users for each row execute function public.handle_new_user();"
+  echo "schema built from the repo"
 fi
-
-# 2. The migration under test (event status is deliberately NOT applied here).
 if [ "$(sql -tAc "select to_regclass('public.group_chats') is not null")" != "t" ]; then
-  sql < "$REPO/supabase/migrations/20261225180000_group_conversations.sql"
+  sql < "$REPO/supabase/migrations/$GROUPS_MIG"; echo "applied locally: $GROUPS_MIG"
 fi
-
-# 3. Synthetic accounts + relationships, and an .env.local pointing the app at this stack.
-node "$HERE/seed.mjs"
+[ "$(sql -tAc "select count(*) from information_schema.columns where table_schema='public' and table_name='events' and column_name='last_verified_at'")" = "0" ] || die "the event-status migration is present"
+sql -c "notify pgrst, 'reload schema'"
+node seed.mjs
 echo "Local stack ready. Start the app with:  bash tools/local-supabase/app.sh"

@@ -1,9 +1,8 @@
 # Local Supabase (RC2 group testing)
 
-An isolated Supabase stack on this machine — database, auth, PostgREST, Realtime — with
-production's **schema** (no rows) and the group-conversations migration applied, plus six
-synthetic accounts. The app is built against it and served on localhost. Production is
-only ever *read*, once, for the schema dump.
+An isolated Supabase stack on this machine (database, auth, PostgREST, Realtime). The
+schema is built from `schema/00_base.sql` plus the repo's migrations; production is never
+contacted. Every SQL command runs inside the local container (`lib.sh`). Six synthetic accounts.
 
 ## One-time machine setup (needs an administrator — UAC prompts + one reboot)
 
@@ -30,7 +29,11 @@ installed**, this account is **not** an administrator.
 ## Run
 
     bash tools/local-supabase/setup.sh     # start stack, schema, group migration, seed
-    bash tools/local-supabase/app.sh       # app on http://localhost:8081 and :8082
+    bash tools/local-supabase/app.sh build # app built for the local API (refuses hosted URLs)
+    bash tools/local-supabase/app.sh serve # http://localhost:8081 and :8082
+    bash tools/local-supabase/apply-later.sh # migrations newer than groups (events, voice, calls)
+
+Suites are in `e2e/`; set `PW_DIR` to a folder whose node_modules has playwright-core.
 
 Accounts: ava, ben, cleo, dan, eve, fay `@purday.test`; passwords in `.accounts.json`
 (generated, git-ignored, local only). Relationships: ava→ben follow, cleo→ava follow,
