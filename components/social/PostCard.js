@@ -328,7 +328,7 @@ const styles = StyleSheet.create({
   withRow: { paddingHorizontal: space.base, marginTop: 3 },
 
   actions: { flexDirection: 'row', alignItems: 'center', gap: space.lg, paddingHorizontal: space.base, marginTop: space.sm },
-  action: { flexDirection: 'row', alignItems: 'center', gap: 5 },
+  action: { flexDirection: 'row', alignItems: 'center', gap: 5, minWidth: 32, minHeight: 32 },
   spacer: { flex: 1 },
   openBtn: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 12 },
   askBtn: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.md, paddingVertical: 10, borderRadius: radius.md, borderWidth: 1, borderColor: tint(colors.accent2, 0.4) },

@@ -13,7 +13,7 @@ import { readSnapshot, writeSnapshot } from '../lib/offline/offlinePack';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollections, useCreateCollection } from '../lib/collections/hooks';
-import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
+import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX, TAP } from '../lib/theme';
 import { CoverImage } from '../components/ui/CoverImage';
 import { VenuePhoto } from '../components/ui/VenuePhoto';
 import { Button } from '../components/ui/Button';
@@ -134,7 +134,7 @@ export default function SavedScreen({ navigation }) {
   const savedBanner = !session ? (
     <View style={styles.banner}>
       <AppText variant="meta" color={colors.textLo} style={{ flex: 1 }}>{t('travel.deviceSavesBanner')}</AppText>
-      <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
+      <TouchableOpacity accessibilityRole="button" style={TAP} onPress={() => navigation.navigate('SignIn')} hitSlop={8}>
         <AppText variant="bodySemi" color={colors.accent2}>{t('travel.signIn')}</AppText>
       </TouchableOpacity>
     </View>

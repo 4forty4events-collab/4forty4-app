@@ -55,11 +55,14 @@ export default function DmThreadScreen({ navigation, route }) {
   const insets = useSafeAreaInsets();
   const { market } = useMarket();
 
-  // Mark the incoming side read whenever the screen is focused (and after new arrivals).
+  // Mark the incoming side read whenever the screen is focused (and after new arrivals),
+  // but only when something is actually unread: opening a thread used to send the same
+  // update twice (before and after the messages loaded) even with nothing to mark.
+  const unreadIncoming = messages.some((m) => !m.mine && !m.readAt);
   useFocusEffect(useCallback(() => {
-    if (meId && otherUserId) markRead.mutate({ meId, otherId: otherUserId });
+    if (meId && otherUserId && unreadIncoming) markRead.mutate({ meId, otherId: otherUserId });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [meId, otherUserId, messages.length]));
+  }, [meId, otherUserId, unreadIncoming, messages.length]));
 
   useEffect(() => {
     if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));

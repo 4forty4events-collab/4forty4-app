@@ -7,7 +7,7 @@ import { defaultCurrency } from '../lib/plans';
 import { VIBES, WHO, WHEN, budgetPresets } from '../lib/architect/intents';
 import { outingParams } from '../lib/architect/outingLink';
 import { setOutingNear } from '../lib/architect/outingNear';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, TAP } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
@@ -48,7 +48,7 @@ export default function ArchitectScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
-        <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
+        <TouchableOpacity style={TAP} onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('arch.back')}>
           <Icon name="back" size={22} color={colors.textHi} />
         </TouchableOpacity>
         <AppText variant="heading" accessibilityRole="header">{t('arch.title')}</AppText>

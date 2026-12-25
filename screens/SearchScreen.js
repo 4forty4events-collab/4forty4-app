@@ -21,7 +21,7 @@ import { INTENTS, intentOf, openNowFilter } from '../lib/search/intents';
 import { useAreaCounts, areaName, AREA_RADIUS_M } from '../lib/search/areas';
 import { catText } from '../components/moment/RouteTimeline';
 import { CATEGORY_COLORS } from '../lib/categories';
-import { AppText, colors, space, radius, fonts, useLayout } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, useLayout, TAP } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Icon } from '../components/ui/Icon';
 
@@ -189,11 +189,11 @@ export default function SearchScreen({ navigation, route }) {
             onSubmitEditing={() => runTerm(raw)}
           />
           {raw || active ? (
-            <TouchableOpacity onPress={resetAll} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.clear')}>
+            <TouchableOpacity style={TAP} onPress={resetAll} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('srch.clear')}>
               <Icon name="close" size={18} color={colors.textLo} />
             </TouchableOpacity>
           ) : (
-            <TouchableOpacity accessibilityRole="button" onPress={voice.start} hitSlop={10} accessibilityLabel={t('srch.voice')}>
+            <TouchableOpacity accessibilityRole="button" style={TAP} onPress={voice.start} hitSlop={10} accessibilityLabel={t('srch.voice')}>
               <Icon name="mic" size={19} color={colors.textLo} />
             </TouchableOpacity>
           )}

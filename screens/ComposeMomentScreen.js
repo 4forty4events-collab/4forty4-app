@@ -16,7 +16,7 @@ import { useCreatePost } from '../lib/social/hooks';
 import { COMPOSER_TYPES, experienceMeta } from '../lib/social/experiences';
 import { VenuePickerModal } from '../components/coordination/VenuePickerModal';
 import { VerifiedCelebration } from '../components/social/VerifiedCelebration';
-import { AppText, colors, space, radius, fonts } from '../lib/theme';
+import { AppText, colors, space, radius, fonts, TAP } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { errorText } from '../lib/i18n/errors';
@@ -157,7 +157,7 @@ export default function ComposeMomentScreen({ navigation, route }) {
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
-          <TouchableOpacity onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
+          <TouchableOpacity style={TAP} onPress={() => navigation.goBack()} hitSlop={10} accessibilityRole="button" accessibilityLabel={t('mom.close')}><Icon name="close" size={22} color={colors.textHi} /></TouchableOpacity>
           <AppText variant="heading">{t('mom.title')}</AppText>
           <View style={{ width: 22 }} />
         </View>
