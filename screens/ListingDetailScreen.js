@@ -20,6 +20,7 @@ import { useSession } from '../providers/SessionProvider';
 import { fetchListingById } from '../lib/feed';
 import { getSaveState, addSave, removeSave, setSaveList as setSaveListRemote } from '../lib/saves';
 import { AddToTripSheet } from '../components/coordination/AddToTripSheet';
+import { SendToFriendSheet } from '../components/social/SendToFriendSheet';
 import { AddToCollectionSheet } from '../components/collections/AddToCollectionSheet';
 import { deleteListing, setVenueCurated, VenueHasEventsError } from '../lib/curation';
 import { recordInteraction } from '../lib/discovery/interactions';
@@ -282,6 +283,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   const [guestSaveNote, setGuestSaveNote] = useState(false);
   const [addToTripOpen, setAddToTripOpen] = useState(false);
   const [collectOpen, setCollectOpen] = useState(false);
+  const [sendOpen, setSendOpen] = useState(false);
 
   // Admin enrichment (place-detail scrape: menu + categorized photos). Same short-
   // invocation async pattern as Seed: trigger -> auto-poll -> refetch on ready.
@@ -597,6 +599,7 @@ export default function ListingDetailScreen({ route, navigation }) {
               { key: 'wish', icon: 'heart', on: isWishlist, label: isWishlist ? t('place.wishlisted') : t('place.wishlist'), go: onToggleWishlist },
               { key: 'collect', icon: 'grid', label: t('place.saveToCollection'), go: () => (session ? setCollectOpen(true) : navigation.navigate('SignIn')) },
               { key: 'moment', icon: 'camera', label: t('place.shareMoment'), go: () => (session ? navigation.navigate('ComposeMoment', { place: { kind: item.kind, id: item.id, name: item.title ?? item.name } }) : navigation.navigate('SignIn')) },
+              { key: 'send', icon: 'send', label: t('dm.sendToFriend'), go: () => (session ? setSendOpen(true) : navigation.navigate('SignIn')) },
               { key: 'share', icon: 'share', label: shareNote ?? t('place.share'), go: onShare },
             ].map((a) => (
               <Pressable key={a.key} onPress={a.go} accessibilityRole="button" aria-pressed={a.on} style={({ pressed, hovered }) => [styles.quietItem, (pressed || hovered) && styles.quietOn]}>
@@ -846,6 +849,12 @@ export default function ListingDetailScreen({ route, navigation }) {
         market={item.market}
       />
 
+      <SendToFriendSheet
+        visible={sendOpen}
+        onClose={() => setSendOpen(false)}
+        meId={session?.user?.id ?? null}
+        listing={item}
+      />
       <AddToTripSheet
         visible={addToTripOpen}
         onClose={() => setAddToTripOpen(false)}

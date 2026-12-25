@@ -1,10 +1,11 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { View, TextInput, Pressable, FlatList, StyleSheet } from 'react-native';
+import { View, TextInput, Pressable, FlatList, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useSession } from '../providers/SessionProvider';
-import { useThread, useSendMessage, useMarkThreadRead } from '../lib/social/hooks';
+import { useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
+import { CoverImage } from '../components/ui/CoverImage';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
@@ -32,6 +33,8 @@ export default function DmThreadScreen({ navigation, route }) {
   const { data: messages = [], isLoading } = useThread(meId, otherUserId);
   const send = useSendMessage(meId, otherUserId);
   const markRead = useMarkThreadRead();
+  const unsend = useDeleteMessage(meId, otherUserId);
+  const { data: cards } = useSharedCards(messages);
   // Opening from an experience seeds the obvious question, so the conversation starts
   // where it should — about the place, not "hey".
   const [draft, setDraft] = useState(() => (route?.params?.draft ? String(route.params.draft) : origin?.placeName ? t('dm.howWas', { place: origin.placeName }) : ''));
@@ -116,16 +119,51 @@ export default function DmThreadScreen({ navigation, route }) {
     });
   };
 
+  // Unsend is the sender's alone (enforced by RLS); long-press opens the confirm.
+  const confirmUnsend = (m) => {
+    if (!m.mine) return;
+    Alert.alert(t('dm.unsendTitle'), t('dm.unsendBody'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onError: () => setLocked(t('dm.unsendFail')) }) },
+    ]);
+  };
+
+  const openCard = (card) => navigation.navigate('ListingDetail', { kind: card.kind, id: card.id }); // loads the full listing by id
+
+  // A shared place/event renders as a tappable card. If the listing has since been removed
+  // (the link is cleared server-side) or hasn't loaded, nothing is drawn rather than a
+  // placeholder pretending to be a place.
+  const sharedCard = (item) => {
+    const key = item.venueId ? `venue:${item.venueId}` : item.eventId ? `event:${item.eventId}` : null;
+    const card = key ? cards?.get(key) : null;
+    if (!card) return null;
+    return (
+      <Pressable onPress={() => openCard(card)} accessibilityRole="link" accessibilityLabel={t('dm.openShared', { title: card.title })}
+        style={({ pressed, hovered }) => [styles.card, (pressed || hovered) && styles.cardOn]}>
+        <CoverImage uri={card.coverImageUrl} style={styles.cardImg} label={card.title} />
+        <View style={styles.cardText}>
+          <AppText variant="caption" color={colors.textMute}>{card.kind === 'event' ? t('dm.sharedEvent') : t('dm.sharedPlace')}</AppText>
+          <AppText variant="bodySemi" color={colors.textHi} numberOfLines={2}>{card.title}</AppText>
+          {card.sub ? <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{card.sub}</AppText> : null}
+        </View>
+      </Pressable>
+    );
+  };
+
   const renderItem = ({ item }) => (
     <View style={[styles.row, item.mine ? styles.rowMine : styles.rowTheirs]}>
-      <View style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
+      <Pressable onLongPress={item.mine ? () => confirmUnsend(item) : undefined} delayLongPress={400}
+        accessibilityActions={item.mine ? [{ name: 'unsend', label: t('dm.unsend') }] : undefined}
+        onAccessibilityAction={item.mine ? (e) => { if (e.nativeEvent.actionName === 'unsend') confirmUnsend(item); } : undefined}
+        style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
         {(item.storyId || item.postId) ? (
           <AppText variant="caption" color={item.mine ? tint(colors.shade, 0.6) : colors.textMute} style={styles.storyTag}>
             {item.postId ? t('dm.aboutExp') : t('dm.replyStory')}
           </AppText>
         ) : null}
+        {sharedCard(item)}
         <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>
-      </View>
+      </Pressable>
     </View>
   );
 
@@ -265,6 +303,10 @@ const styles = StyleSheet.create({
   bubbleMine: { backgroundColor: colors.accent, borderBottomRightRadius: radius.sm },
   bubbleTheirs: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderBottomLeftRadius: radius.sm },
   storyTag: { marginBottom: 3 },
+  card: { flexDirection: 'row', gap: space.sm, alignItems: 'center', padding: 8, marginBottom: 8, borderRadius: radius.md, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, minWidth: 220 },
+  cardOn: { borderColor: colors.accent },
+  cardImg: { width: 52, height: 52, borderRadius: radius.sm },
+  cardText: { flex: 1, gap: 1 },
   originBar: { flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.sm, paddingVertical: 8, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   originText: { flex: 1 },
   lockedBar: { marginHorizontal: space.base, marginTop: space.sm, padding: 12, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
