@@ -49,6 +49,10 @@ Schema:
   "description": string,
   "event_date": "YYYY-MM-DD" | null,
   "event_time": string | null,
+  "event_end_date": "YYYY-MM-DD" | null,
+  "event_end_time": string | null,
+  "destination": string | null,
+  "booking_url": string | null,
   "price": number | null,
   "price_note": string | null,
   "currency": "DZD" | "USD" | null,
@@ -74,6 +78,12 @@ Rules:
   caption's wording. Strip hashtags, emojis, @handles, promo filler.
 - event_date: resolve relative dates against TODAY = ${today} in the ${market}
   timezone. Output YYYY-MM-DD. If absent or unclear, return null. NEVER invent a date.
+- event_end_date: the last day, only when the caption gives a range ("du 25 au 27",
+  "25-27 dec"). event_end_time: only when an end time is written. Never estimate either.
+- event_time: null when no time is written; never use 00:00 as a placeholder.
+- destination: for a trip, the place it goes to, exactly as stated; else null. The
+  organiser or meeting point is not the destination.
+- booking_url: only a full booking/ticket link written in the caption; else null.
 - currency: default to ${currency}. Override only if the caption clearly states another.
 - price: a clean number only if clearly stated; else null. Put ambiguous pricing
   ("free entry", "from 1000 DA") in price_note. Free or no-cost entry is NOT a

@@ -8,6 +8,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 // for live, solid lime for soon and new, an outline for the rest.
 const LOOK = {
   live: { bg: colors.live, fg: colors.onLive },
+  ongoing: { bg: colors.live, fg: colors.onLive },
   soon: { bg: colors.mark, fg: colors.onMark },
   justAdded: { bg: colors.mark, fg: colors.onMark },
   fewLeft: { bg: colors.mark, fg: colors.onMark },
@@ -27,6 +28,7 @@ export function statusText(status, t) {
     return status.mins < 60 ? t('ev.inMins', { n: status.mins }) : t('ev.inHours', { n: Math.round(status.mins / 60) });
   }
   if (status.id === 'upcoming') return status.days === 1 ? t('ev.tomorrow') : t('ev.inDays', { n: status.days });
+  if (status.id === 'ongoing') return t('ev.dayOf', { n: status.day, total: status.days });
   if (status.id === 'fewLeft') return t('ev.fewLeft', { n: status.left });
   return t(`ev.${status.id}`);
 }
@@ -37,7 +39,7 @@ export function EventStatus({ status, onPhoto, style }) {
   const look = LOOK[status.id] ?? (onPhoto ? { bg: colors.glass, fg: colors.onPhoto } : { fg: colors.textLo, line: colors.lineStrong });
   return (
     <View style={[styles.badge, look.bg ? { backgroundColor: look.bg, borderColor: look.bg } : { borderColor: look.line }, style]}>
-      {status.id === 'live' ? <LiveDot /> : null}
+      {status.id === 'live' || status.id === 'ongoing' ? <LiveDot /> : null}
       <AppText variant="caption" color={look.fg} numberOfLines={1}>{statusText(status, t)}</AppText>
     </View>
   );

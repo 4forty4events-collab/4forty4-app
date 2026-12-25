@@ -235,7 +235,8 @@ const linking = {
       Radar: 'radar',
       Search: 'search',
       Nearby: 'nearby',
-      DailyPulse: 'tonight',
+      // /tonight is the address already shared; it keeps working
+      DailyPulse: { path: 'events', alias: ['tonight'] },
       Now: 'now',
       Offline: 'offline',
       ComposeMoment: 'share',
@@ -258,7 +259,7 @@ const linking = {
 // navigation.setOptions({ title }) (place pages use the place's name).
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
-  Architect: 'Plan an outing', DailyPulse: 'Tonight', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
+  Architect: 'Plan an outing', DailyPulse: 'Events', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',

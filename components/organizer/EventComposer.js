@@ -8,6 +8,7 @@ import * as ImagePicker from 'expo-image-picker';
 import { useLocale } from '../../providers/LocaleProvider';
 import { CATEGORIES } from '../../lib/categories';
 import { uploadBlobToR2 } from '../../lib/r2';
+import { eventFormProblem, eventTimes, formEnd } from '../../lib/events/form';
 import { useSaveEvent } from '../../lib/organizer/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Button } from '../ui/Button';
@@ -15,19 +16,18 @@ import { Chip } from '../ui/Chip';
 import { Spinner } from '../ui/Spinner';
 import { imageVariant } from '../../lib/images/variants';
 
-// Wall-clock (market-local) "YYYY-MM-DD HH:MM" -> UTC ISO, using the app's fixed
-// market offsets (same model the feed/detail display use).
-function toStartISO(str, market) {
-  const m = (str ?? '').trim().match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})$/);
-  if (!m) return null;
-  const offset = market === 'ZW' ? 2 : 1;
-  return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - offset, +m[5])).toISOString();
+const OFFSET_H = { DZ: 1, ZW: 2 };
+function formDates(ev) {
+  const s = ev?.startTime ? new Date(Date.parse(ev.startTime) + (OFFSET_H[ev.market] ?? 0) * 3600e3).toISOString() : '';
+  const end = formEnd(ev);
+  return { date: s.slice(0, 10), time: ev?.startTimeKnown === false ? '' : s.slice(11, 16), endDate: end.date, endTime: end.time, durationDays: ev?.durationDays ?? 1, destination: ev?.destination ?? '', bookingUrl: ev?.bookingUrl ?? '' };
 }
 
 export function EventComposer({ visible, onClose, userId, organizerId, market, venues = [], existing }) {
   const { t } = useLocale();
   const [title, setTitle] = useState(existing?.title ?? '');
-  const [when, setWhen] = useState('');
+  const [f, setF] = useState(() => formDates(existing));
+  const set = (k) => (v) => setF((x) => ({ ...x, [k]: v }));
   const [venueId, setVenueId] = useState(existing?.venueId ?? (venues[0]?.id ?? null));
   const [category, setCategory] = useState(existing?.category ?? 'music_event');
   const [price, setPrice] = useState(existing?.price != null ? String(existing.price) : '');
@@ -48,8 +48,9 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
     } catch (e) { Alert.alert('Upload failed', String(e.message ?? e)); } finally { setUploading(false); }
   };
 
-  const startTime = existing ? undefined : toStartISO(when, market);
-  const canSave = title.trim() && (existing || startTime);
+  const problem = eventFormProblem({ ...f, market });
+  const typed = !!f.date.trim();
+  const canSave = title.trim() && !problem;
 
   const submit = () => {
     if (!canSave) return;
@@ -58,8 +59,9 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
       price: price === '' ? null : Number(price),
       currency: market === 'ZW' ? 'USD' : 'DZD',
       coverImageUrl: coverUrl, venueId, market,
+      ...eventTimes({ ...f, market }),
+      destination: f.destination.trim() || null, bookingUrl: f.bookingUrl.trim() || null,
     };
-    if (startTime) patch.startTime = startTime;
     save.mutate(patch, { onSuccess: onClose, onError: (e) => Alert.alert('Could not save', String(e.message ?? e)) });
   };
 
@@ -77,12 +79,13 @@ export function EventComposer({ visible, onClose, userId, organizerId, market, v
           <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.eventTitle')}</AppText>
           <TextInput style={styles.input} value={title} onChangeText={setTitle} placeholderTextColor={colors.textMute} />
 
-          {!existing ? (
-            <>
-              <AppText variant="meta" color={colors.textLo} style={styles.label}>{t('organizer.eventDate')}</AppText>
-              <TextInput style={styles.input} value={when} onChangeText={setWhen} placeholder="2026-08-01 20:00" placeholderTextColor={colors.textMute} />
-            </>
-          ) : null}
+          {[['date', 'startDate', '2026-12-31'], ['time', 'startTime', '20:00'], ['endDate', 'lastDay', ''], ['endTime', 'endTime', ''], ['destination', 'destination', ''], ['bookingUrl', 'bookingUrl', 'https://']].map(([k, label, ph]) => (
+            <View key={k}>
+              <AppText variant="meta" color={colors.textLo} style={styles.label}>{t(`organizer.${label}`)}</AppText>
+              <TextInput style={styles.input} value={f[k]} onChangeText={set(k)} placeholder={ph} placeholderTextColor={colors.textMute} accessibilityLabel={t(`organizer.${label}`)} autoCapitalize="none" />
+            </View>
+          ))}
+          {typed && problem ? <AppText variant="caption" color={colors.danger} style={styles.label}>{t(`organizer.p_${problem.k}`)}</AppText> : null}
 
           {venues.length > 0 ? (
             <>

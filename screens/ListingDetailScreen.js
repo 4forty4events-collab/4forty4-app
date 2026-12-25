@@ -43,8 +43,9 @@ import { PhotoCredit } from '../components/listing/PhotoCredit';
 import { ParentPlace } from '../components/listing/ParentPlace';
 import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
-import { eventStatus, eventPlace, eventWhere } from '../lib/events/status';
-import { DateSlab } from '../components/events/EventRow';
+import { intlLocale } from '../lib/i18n/intl';
+import { eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
+import { DateSlab, isHot } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
@@ -681,7 +682,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         <View style={isDesktop ? [styles.deskRow, { paddingHorizontal: gutter - space.base }] : null}>
         <View style={[styles.body, isDesktop && styles.deskMain]}>
           <View style={styles.titleRow}>
-            {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={status?.id === 'live' || status?.id === 'soon'} size="lg" /> : null}
+            {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={isHot(status)} size="lg" /> : null}
             <View style={styles.titleWords}>
               {isEvent ? <EventStatus status={status} /> : null}
               <AppText variant="display" accessibilityRole="header">{item.title}</AppText>
@@ -694,11 +695,16 @@ export default function ListingDetailScreen({ route, navigation }) {
           {isEvent ? (
             <View style={styles.metaBlock}>
               {item.startTime && (
-                <AppText variant="bodyMed" color={colors.textHi}>{formatDateTime(item.startTime, item.market, language)}</AppText>
+                <AppText variant="bodyMed" color={colors.textHi}>{eventWhen(item, intlLocale(language))}</AppText>
               )}
               {eventPlace(item).trip
                 ? (eventWhere(item, t) ? <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{eventWhere(item, t)}</AppText> : null)
                 : item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
+              {item.bookingUrl ? (
+                <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.bookingUrl).catch(() => {})} style={styles.metaSecondary}>
+                  <AppText variant="label" color={colors.accent2}>{t('ev.book')}</AppText>
+                </Pressable>
+              ) : null}
               {/* Where the listing came from: an ingested event always names its source page. */}
               {item.sourceUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>

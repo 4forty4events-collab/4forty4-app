@@ -3,7 +3,7 @@ import { View, Pressable, StyleSheet } from 'react-native';
 import { VenuePhoto } from '../ui/VenuePhoto';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { eventStatus, eventWhere } from '../../lib/events/status';
-import { DateSlab } from '../events/EventRow';
+import { DateSlab, isHot } from '../events/EventRow';
 import { EventStatus } from '../events/EventStatus';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { PressableScale } from '../motion';
@@ -89,7 +89,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
     >
       <View style={[styles.imageArea, { height: imgH }, highlighted && styles.highlighted]}>
         <ImageBlock item={item} height={imgH} label={kind} />
-        {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={status?.id === 'live' || status?.id === 'soon'} style={styles.slab} /> : null}
+        {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={isHot(status)} style={styles.slab} /> : null}
         {badge && !onAddToTrip ? <View style={styles.badge}><AppText variant="caption" color={colors.onMark}>{badge}</AppText></View> : null}
       </View>
       <View style={styles.words}>

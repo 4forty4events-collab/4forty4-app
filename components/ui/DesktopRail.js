@@ -35,7 +35,7 @@ const EXPLORE = [
   { key: 'Now', label: 'Right now', icon: 'compass' },
   { key: 'Nearby', label: 'Map', icon: 'map' },
   { key: 'Radar', label: 'Radar', icon: 'radar' },
-  { key: 'DailyPulse', label: 'Tonight', icon: 'ticket' },
+  { key: 'DailyPulse', label: 'Events', icon: 'ticket' },
   { key: 'Architect', label: 'Plan an outing', icon: 'route' },
   { key: 'Blueprints', label: 'Blueprints', icon: 'grid' },
 ];

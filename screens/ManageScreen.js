@@ -20,6 +20,7 @@ import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { Spinner } from '../components/ui/Spinner';
+import { hiddenReason } from '../lib/events/status';
 import { imageVariant } from '../lib/images/variants';
 
 const TABS = [
@@ -159,7 +160,8 @@ export default function ManageScreen({ navigation }) {
       if (item.isStub) bits.push('stub');
       return bits.join(' · ');
     }
-    return [item.venueName, item.startTime ? new Date(item.startTime).toLocaleDateString() : null]
+    const why = hiddenReason(item);
+    return [why === 'noDate' ? 'NOT LISTED: no date. Edit to add one' : why === 'ended' ? 'Ended' : null, item.venueName, item.startTime ? new Date(item.startTime).toLocaleDateString() : null]
       .filter(Boolean)
       .join(' · ');
   };

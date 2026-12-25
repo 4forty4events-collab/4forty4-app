@@ -17,6 +17,8 @@ import { Image as ExpoImage } from 'expo-image';
 import { supabase } from '../lib/supabase';
 import { CATEGORIES } from '../lib/categories';
 import { setVenueCurated } from '../lib/curation';
+import { stillOnFilter } from '../lib/events/eventsRepository';
+import { eventFormProblem, formEnd } from '../lib/events/form';
 import { uploadBlobToR2 } from '../lib/r2';
 import { AddGalleryPhotoSheet } from '../components/curation/AddGalleryPhotoSheet';
 import { colors, fonts, tint, radius } from '../lib/theme';
@@ -160,6 +162,9 @@ export default function ReviewListingScreen({ route, navigation }) {
   const initMarket = isEdit ? (editItem.market ?? null) : route.params.market;
   const initDT = isEdit ? deriveDateTime(editItem.startTime, editItem.market) : { date: '', time: '' };
 
+  if (isEdit && editItem.startTimeKnown === false) initDT.time = '';
+  const endDT = isEdit ? formEnd(editItem) : { date: '', time: '' };
+
   const [draftId, setDraftId] = useState(existingDraftId);
   const [marking, setMarking] = useState(false);
   // No draft to create in edit mode, and none in triage mode (the draft already
@@ -176,6 +181,12 @@ export default function ReviewListingScreen({ route, navigation }) {
   const [venueName, setVenueName] = useState(isEdit ? (editItem.venueName ?? '') : (parsed.venue_name ?? ''));
   const [eventDate, setEventDate] = useState(isEdit ? initDT.date : (parsed.event_date ?? ''));
   const [eventTime, setEventTime] = useState(isEdit ? initDT.time : (parsed.event_time ?? ''));
+  // The end and the destination decide how long an event stays listed and where a trip says it goes.
+  const [endDate, setEndDate] = useState(isEdit ? endDT.date : (parsed.event_end_date ?? ''));
+  const [endTime, setEndTime] = useState(isEdit ? endDT.time : (parsed.event_end_time ?? ''));
+  const [destination, setDestination] = useState(isEdit ? (editItem.destination ?? '') : (parsed.destination ?? ''));
+  const [bookingUrl, setBookingUrl] = useState(isEdit ? (editItem.bookingUrl ?? '') : (parsed.booking_url ?? ''));
+  const [formError, setFormError] = useState(null);
   const [price, setPrice] = useState(
     isEdit
       ? (editItem.price != null ? String(editItem.price) : '')
@@ -475,6 +486,11 @@ export default function ReviewListingScreen({ route, navigation }) {
       Alert.alert('Missing venue name', 'Events need a venue name for the match-or-create step.');
       return false;
     }
+    if (targetType === 'event') {
+      const problem = eventFormProblem({ date: eventDate, time: eventTime, endDate, endTime, durationDays, market });
+      setFormError(problem?.text ?? null);
+      if (problem) { Alert.alert(problem.title, problem.text); return false; }
+    }
     return true;
   };
 
@@ -484,12 +500,11 @@ export default function ReviewListingScreen({ route, navigation }) {
   const checkDuplicateEvent = async () => {
     const t = title.trim();
     if (isEdit || targetType !== 'event' || t.length < 4) return null;
-    const nowIso = new Date().toISOString();
     const { data } = await supabase
       .from('events')
       .select('title, start_time')
       .eq('market', market)
-      .gte('start_time', nowIso)
+      .or(stillOnFilter())
       .ilike('title', `%${t}%`)
       .limit(1);
     return data && data.length ? data[0] : null;
@@ -521,6 +536,10 @@ export default function ReviewListingScreen({ route, navigation }) {
       p_price_type: priceType || null,
       p_price_max: priceMax === '' ? null : Number(priceMax),
       p_duration_days: durationDays === '' ? 1 : Math.max(1, Math.trunc(Number(durationDays)) || 1),
+    };
+    const lifecycleArgs = {
+      p_end_date: endDate.trim() || null, p_end_time: endTime.trim() || null,
+      p_destination: destination.trim() || null, p_booking_url: bookingUrl.trim() || null,
     };
     setSaving(true);
 
@@ -561,6 +580,7 @@ export default function ReviewListingScreen({ route, navigation }) {
             p_venue_name: venueName,
             p_event_date: eventDate || null,
             p_event_time: eventTime || null,
+            ...lifecycleArgs,
             p_price: price === '' ? null : Number(price),
             p_price_note: priceNote || null,
             p_currency: currency,
@@ -593,6 +613,7 @@ export default function ReviewListingScreen({ route, navigation }) {
             p_venue_name: venueName,
             p_event_date: eventDate || null,
             p_event_time: eventTime || null,
+            ...lifecycleArgs,
             p_price: price === '' ? null : Number(price),
             p_price_note: priceNote || null,
             p_currency: currency,
@@ -833,9 +854,22 @@ export default function ReviewListingScreen({ route, navigation }) {
 
           <Text style={styles.label}>Event date (YYYY-MM-DD)</Text>
           <TextInput style={styles.input} value={eventDate} onChangeText={setEventDate} placeholder="2026-06-27" />
+          {formError ? <Text style={styles.menuErrorText}>{formError}</Text> : null}
 
           <Text style={styles.label}>Event time</Text>
-          <TextInput style={styles.input} value={eventTime} onChangeText={setEventTime} placeholder="20:00" />
+          <TextInput style={styles.input} value={eventTime} onChangeText={setEventTime} placeholder="20:00. Leave empty if not announced" />
+
+          <Text style={styles.label}>Last day (YYYY-MM-DD, only if it runs several days)</Text>
+          <TextInput style={styles.input} value={endDate} onChangeText={setEndDate} placeholder="2026-06-29" />
+
+          <Text style={styles.label}>End time (optional)</Text>
+          <TextInput style={styles.input} value={endTime} onChangeText={setEndTime} placeholder="23:00" />
+
+          <Text style={styles.label}>Destination (for trips, only if stated)</Text>
+          <TextInput style={styles.input} value={destination} onChangeText={setDestination} placeholder="Taghit" />
+
+          <Text style={styles.label}>Booking link (optional)</Text>
+          <TextInput style={styles.input} value={bookingUrl} onChangeText={setBookingUrl} autoCapitalize="none" keyboardType="url" />
 
           <Text style={styles.label}>Price</Text>
           <TextInput style={styles.input} value={price} onChangeText={setPrice} keyboardType="numeric" placeholder="null = unknown/free" />

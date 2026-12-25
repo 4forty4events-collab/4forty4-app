@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
-import { eventStatus, isJustAdded, eventDateParts, eventWhere } from '../../lib/events/status';
+import { eventStatus, isJustAdded, eventDateParts, eventDays, eventWhen, eventWhere, isRunning } from '../../lib/events/status';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 import { CoverImage } from '../ui/CoverImage';
@@ -23,7 +23,7 @@ export function DateSlab({ iso, market, hot, size = 'md', style }) {
   );
 }
 
-const isHot = (s) => s?.id === 'live' || s?.id === 'soon';
+export const isHot = (s) => isRunning(s) || s?.id === 'soon';
 
 export function eventPrice(ev, t) {
   if (ev.price != null) return Number(ev.price) === 0 ? t('ui.free') : `${ev.price} ${ev.currency ?? ''}`.trim();
@@ -35,7 +35,7 @@ export function EventRow({ event, onPress, now }) {
   const { t, language } = useLocale();
   const status = eventStatus(event, now);
   const p = event.startTime ? eventDateParts(event.startTime, event.market, intlLocale(language)) : null;
-  const facts = [p?.time, eventWhere(event, t), eventPrice(event, t)].filter(Boolean).join('  ·  ');
+  const facts = [eventDays(event) >= 2 ? eventWhen(event, intlLocale(language)) : event.startTimeKnown === false ? null : p?.time, eventWhere(event, t), eventPrice(event, t)].filter(Boolean).join('  ·  ');
   return (
     <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={({ pressed, hovered }) => [styles.row, (pressed || hovered) && styles.rowOn]}>
       {event.startTime ? <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} /> : null}
@@ -56,21 +56,23 @@ export function EventRow({ event, onPress, now }) {
 export function EventLead({ event, onPress, wide, now }) {
   const { t, language } = useLocale();
   const status = eventStatus(event, now);
-  const p = eventDateParts(event.startTime, event.market, intlLocale(language));
   const price = eventPrice(event, t);
   return (
-    <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={[styles.lead, wide && styles.leadWide]}>
+    <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={[styles.lead, wide && styles.leadWide, !event.imageUrl && styles.leadPlain]}>
+      {/* No poster: the date leaf stands on its own, not on an empty block of colour. */}
+      {!event.imageUrl ? <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} size="lg" /> : (
       <View style={wide ? styles.leadImgWide : null}>
         <CoverImage uri={event.imageUrl} style={[styles.leadImg, wide && { height: 380 }]} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} />
         <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} size="lg" style={styles.leadSlab} />
       </View>
-      <View style={[styles.leadText, wide && styles.leadTextWide]}>
+      )}
+      <View style={[styles.leadText, (wide || !event.imageUrl) && styles.leadTextWide]}>
         <View style={styles.badges}>
           <EventStatus status={status} />
           {isJustAdded(event, now) ? <EventStatus status={{ id: 'justAdded' }} /> : null}
         </View>
         <AppText variant="display" numberOfLines={3}>{event.title}</AppText>
-        <AppText variant="bodyLg" color={colors.textLo}>{[`${p.long}, ${p.time}`, eventWhere(event, t), price].filter(Boolean).join('\n')}</AppText>
+        <AppText variant="bodyLg" color={colors.textLo}>{[eventWhen(event, intlLocale(language)), eventWhere(event, t), price].filter(Boolean).join('\n')}</AppText>
       </View>
     </Pressable>
   );
@@ -88,6 +90,7 @@ const styles = StyleSheet.create({
   thumb: { width: 76, height: 76, borderRadius: radius.sm },
   lead: { marginBottom: space.xl },
   leadWide: { flexDirection: 'row', gap: space.xxl, alignItems: 'center' },
+  leadPlain: { flexDirection: 'row', alignItems: 'flex-start', gap: space.base, paddingVertical: space.base, borderTopWidth: 2, borderTopColor: colors.textHi },
   leadImgWide: { flex: 1.35 },
   leadImg: { width: '100%', height: 260, borderRadius: radius.sm },
   leadSlab: { position: 'absolute', bottom: -18, start: space.base },
