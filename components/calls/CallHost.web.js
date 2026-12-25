@@ -14,7 +14,7 @@ import { CallView, IncomingCall, CallNotice } from './CallView';
 //   stage: starting | ringing | connecting | live | reconnecting
 // The server decides who may be in a call and whether it is still on; this reflects it.
 const deviceError = (e) => ({ NotAllowedError: 'denied', SecurityError: 'denied', NotFoundError: 'noDevice', OverconstrainedError: 'noDevice', NotReadableError: 'busy' }[e?.name] ?? 'device');
-const ENDED = { declined: 'declined', unanswered: 'noAnswerN', max_duration: 'tooLong', switched_off: 'off', hung_up: 'ended', empty: 'ended', cancelled: 'ended', stale: 'ended' };
+const ENDED = { declined: 'declined', unanswered: 'noAnswerN', max_duration: 'tooLong', switched_off: 'off', outing_over: 'outingOver', hung_up: 'ended', empty: 'ended', cancelled: 'ended', stale: 'ended' };
 
 export function CallHost({ children }) {
   const { session } = useSession();

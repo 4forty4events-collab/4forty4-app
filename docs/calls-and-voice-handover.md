@@ -15,12 +15,16 @@ Until 1–3 are done the microphone button is not drawn. Tested against a stand-
 signatures; the first upload to the real bucket is still to be verified.
 
 ## Calls
-1. In LiveKit Cloud (the project behind the existing `LIVEKIT_URL` secret): Settings → Keys → create a key.
-2. Set the function secrets `LIVEKIT_API_KEY` and `LIVEKIT_API_SECRET` (**both missing today**: this is
-   the only thing that cannot be done without the account owner). Never put them in the app or `.env`.
-3. Apply `20261226120000_calls.sql`; deploy `call-token`; release the web app.
-4. Switch on: `update call_settings set enabled = true;` Off again, ending live calls within a minute:
+Secrets `LIVEKIT_URL`, `LIVEKIT_API_KEY`, `LIVEKIT_API_SECRET` are set (26 Dec); LiveKit accepted the key (one read-only request).
+1. LiveKit project settings: turn **off** "Automatically create rooms on participant join". The server opens each
+   room itself, so a leftover token can't reopen an ended call.
+2. Apply `20261226120000_calls.sql`; deploy `call-token`; release the web app. Calls are still off.
+3. Switch on: `update call_settings set enabled = true;` Off again, ending live calls within a minute:
    `update call_settings set enabled = false;`
+
+Who gets a token (`call_token_gate`, tested by `e2e/calls-access.mjs`, 26 checks): signed in, joined this call, still on
+the outing or in the conversation, no block, outing not completed or cancelled, calls switched on. It must be used within
+2 minutes, for one room. 10 requests a minute and 60 an hour per person. If an outing finishes during a call, the call ends.
 
 Limits as shipped (`call_settings`): 120 minutes per person per day, 2 h per call, 20 calls at once, 4,500
 participant-minutes a month — under LiveKit's free 5,000, which is a hard stop, not a bill.

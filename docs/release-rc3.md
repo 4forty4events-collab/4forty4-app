@@ -15,7 +15,7 @@ Run this in the SQL editor. It must return 0, or migration 3 stops (safely, chan
 Set in Supabase (functions) and Cloudflare R2:
 
 - `R2_PRIVATE_BUCKET_NAME`: a new private bucket for voice notes. Setup in `calls-and-voice-handover.md`.
-- `LIVEKIT_API_KEY`, `LIVEKIT_API_SECRET`: only for calls. Without them leave calls switched off.
+- LiveKit secrets: set 26 Dec, key accepted. In LiveKit, turn off "Automatically create rooms on participant join".
 
 ## Order
 
@@ -32,7 +32,7 @@ The database goes first because the new web app asks for columns the old databas
 | 6 | `20261226130000_organisers_and_harvest.sql` | keeps events, drops the directory |
 | 7 | `tools/discovery/release/organisers.sql` (local file: public contact list) | `organisers.rollback.sql` |
 | 8 | `tools/discovery/release/catalogue-quality.sql` (local file) | `catalogue-quality.rollback.sql` |
-| 9 | Deploy functions `voice-note`, `harvest-events`, and `call-token` once LiveKit keys exist | redeploy without them |
+| 9 | Deploy functions `voice-note`, `harvest-events`, and `call-token` | redeploy without them |
 | 10 | `npm run build:web`, `npm run scan:web`, Pages deploy to the 4forty4events account, `npm run verify:web` | Cloudflare: back to `4565fe7a` |
 
 **Roll back in reverse**: web first, then 8 to 1. Calls and voice notes must be undone before groups,
@@ -47,6 +47,7 @@ because both refer to them.
 | Groups: server / screens / direct messages and outing chat | 39 / 43 / 9 |
 | Voice notes | 39 |
 | Calls | 43. One of the last 8 full runs had sound but no picture in the group call; not reproduced in the 7 since, cause unknown |
+| Who can get a call token | 26 |
 | Events lifecycle | 24 |
 | Organisers and event finding | 35 |
 | Journeys across features | 30 |

@@ -59,7 +59,7 @@ Rollback: `2cd3f78d` (= `b1f23c6`), then `1223c530` (= `83af701`).
 
 | Track | Status | Note |
 |---|---|---|
-| Calls | Done (local), **Blocked** for hosted use | 1:1, group and outing calls work browser to browser on a local LiveKit server. Needs `LIVEKIT_API_KEY`/`SECRET`; off by default. TURN, mobile networks and native apps untested. Live streaming not started (`docs/live-video-architecture.md`) |
+| Calls | Done (local); needs approval | 1:1, group and outing calls work browser to browser on a local LiveKit server. LiveKit secrets set 26 Dec; token rules tightened (26 checks); off by default. TURN, mobile networks and native apps untested. Live streaming not started (`docs/live-video-architecture.md`) |
 | Push to devices | Blocked | server pipeline live; needs a device build + FCM/APNs verification |
 | Real-phone testing | Blocked | emulation only so far; list kept in the completion report |
 | trip_messages TRUNCATE/UPDATE grants | Needs approval | RLS refuses updates already; revoke is hygiene |

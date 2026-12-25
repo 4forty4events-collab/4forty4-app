@@ -36,7 +36,7 @@ create table if not exists public.calls (
   video boolean not null default false,
   started_by uuid references auth.users(id) on delete set null,
   status text not null default 'ringing' check (status in ('ringing', 'active', 'ended')),
-  end_reason text check (end_reason in ('hung_up', 'cancelled', 'declined', 'unanswered', 'empty', 'max_duration', 'stale', 'switched_off')),
+  end_reason text check (end_reason in ('hung_up', 'cancelled', 'declined', 'unanswered', 'empty', 'max_duration', 'stale', 'switched_off', 'outing_over')),
   started_at timestamptz not null default now(),
   ring_until timestamptz not null default now() + interval '45 seconds',
   answered_at timestamptz,
@@ -84,13 +84,19 @@ create policy "calls read own" on public.calls for select using (public.is_in_ca
 drop policy if exists "call people read" on public.call_participants;
 create policy "call people read" on public.call_participants for select using (public.is_in_call(call_id));
 
+-- A finished or cancelled outing takes no calls.
+create or replace function public.outing_over(p_trip uuid) returns boolean
+language sql stable security definer set search_path = public as $$
+  select coalesce((select status in ('completed', 'cancelled') from public.collaborative_trips where id = p_trip), true);
+$$;
+
 -- May this person be in this call right now? The one rule every path uses.
 create or replace function public.call_eligible(p_call uuid, p_user uuid) returns boolean
 language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.calls c where c.id = p_call and case c.kind
       when 'direct' then p_user in (c.user_a, c.user_b) and not public.is_blocked(c.user_a, c.user_b)
       when 'group' then exists (select 1 from public.group_members m where m.group_id = c.group_id and m.user_id = p_user)
-      else exists (select 1 from public.trip_participants t where t.trip_id = c.trip_id and t.user_id = p_user) end)
+      else exists (select 1 from public.trip_participants t where t.trip_id = c.trip_id and t.user_id = p_user) and not public.outing_over(c.trip_id) end)
     -- a block means not sharing a room, whichever side it came from; whoever was there first stays
     and not exists (
       select 1 from public.call_participants o
@@ -131,6 +137,7 @@ begin
              (select max(coalesce(p.left_at, p.last_seen_at)) from public.call_participants p where p.call_id = c.id) as last_move
              from public.calls c where c.status <> 'ended' loop
     if not s.enabled then perform public.finish_call(r.id, 'switched_off');
+    elsif r.kind = 'outing' and public.outing_over(r.trip_id) then perform public.finish_call(r.id, 'outing_over');
     elsif r.status = 'ringing' and (r.ring_until < now() or r.here = 0) then perform public.finish_call(r.id, case when r.here = 0 then 'cancelled' else 'unanswered' end);
     elsif r.status = 'active' and r.here = 0 then perform public.finish_call(r.id, 'empty');
     elsif r.status = 'active' and r.here = 1 and r.last_move < now() - interval '2 minutes' and r.answered_at < now() - interval '2 minutes'
@@ -164,7 +171,7 @@ begin
     if not exists (select 1 from public.group_members where group_id = p_target and user_id = v_me) then raise exception 'CALL_NOT_AVAILABLE' using errcode = '42501'; end if;
     select id into v_id from public.calls where kind = 'group' and group_id = p_target and status <> 'ended';
   elsif p_kind = 'outing' then
-    if not public.is_trip_participant(p_target, v_me) then raise exception 'CALL_NOT_AVAILABLE' using errcode = '42501'; end if;
+    if not public.is_trip_participant(p_target, v_me) or public.outing_over(p_target) then raise exception 'CALL_NOT_AVAILABLE' using errcode = '42501'; end if;
     select id into v_id from public.calls where kind = 'outing' and trip_id = p_target and status <> 'ended';
   else raise exception 'bad kind' using errcode = '22023'; end if;
   if v_id is not null then return jsonb_build_object('callId', v_id, 'existing', true); end if;
@@ -202,6 +209,7 @@ create or replace function public.join_call(p_call uuid) returns void
 language plpgsql security definer set search_path = public as $$
 declare v_me uuid := auth.uid(); c public.calls;
 begin
+  if not public.calls_enabled() then raise exception 'CALLS_OFF' using errcode = '55000'; end if;
   select * into c from public.calls where id = p_call for update;
   if c.id is null or not public.call_eligible(p_call, v_me) then raise exception 'CALL_NOT_AVAILABLE' using errcode = '42501'; end if;
   if c.status = 'ended' or (c.status = 'ringing' and c.ring_until < now()) then raise exception 'CALL_ENDED' using errcode = '55000'; end if;
@@ -264,6 +272,8 @@ begin
       update public.call_participants set state = 'joined', left_at = null, last_seen_at = now() where call_id = p_call and user_id = v_me;
     else return jsonb_build_object('status', coalesce((select status from public.calls where id = p_call and public.is_in_call(p_call)), 'ended'), 'allowed', false, 'evict', false); end if;
   end if;
+  -- the outing ended during the call: end it for everyone, rather than telling each they were removed
+  if exists (select 1 from public.calls c where c.id = p_call and c.kind = 'outing' and c.status <> 'ended' and public.outing_over(c.trip_id)) then perform public.finish_call(p_call, 'outing_over'); end if;
   for r in select user_id from public.call_participants where call_id = p_call and state = 'joined' loop
     if not public.call_eligible(p_call, r.user_id) then
       update public.call_participants set state = 'removed', left_at = now() where call_id = p_call and user_id = r.user_id; v_evict := true; end if;
@@ -283,6 +293,36 @@ language sql stable security definer set search_path = public as $$
 $$;
 create or replace function public.calls_enabled() returns boolean
 language sql stable security definer set search_path = public as $$ select coalesce((select enabled from public.call_settings), false); $$;
+
+-- The gate in front of call-token: counts the request, then answers. Every request counts,
+-- refused ones too. Joining needs one token; LiveKit renews it by itself while connected.
+create table public.call_token_requests (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  kind text not null check (kind in ('token', 'sync')),
+  at timestamptz not null default now()
+);
+create index call_token_requests_user on public.call_token_requests (user_id, kind, at);
+alter table public.call_token_requests enable row level security;
+revoke all on public.call_token_requests from anon, authenticated;
+
+create or replace function public.call_token_gate(p_call uuid, p_kind text) returns text
+language plpgsql security definer set search_path = public as $$
+declare v_me uuid := auth.uid(); v_min integer; v_hour integer;
+begin
+  if v_me is null or p_kind is null or p_kind not in ('token', 'sync') then return 'not_allowed'; end if;
+  -- clearing rooms must still work after calls are switched off
+  if p_kind = 'token' and not public.calls_enabled() then return 'off'; end if;
+  perform pg_advisory_xact_lock(hashtextextended('call-token:' || v_me::text, 0)); -- parallel requests can't slip past
+  delete from public.call_token_requests where user_id = v_me and at < now() - interval '1 hour';
+  select count(*) filter (where at > now() - interval '1 minute'), count(*) into v_min, v_hour
+    from public.call_token_requests where user_id = v_me and kind = p_kind;
+  if v_min >= (case p_kind when 'token' then 10 else 30 end) or v_hour >= (case p_kind when 'token' then 60 else 300 end) then return 'rate'; end if;
+  insert into public.call_token_requests (user_id, kind) values (v_me, p_kind);
+  if p_kind = 'token' then return case when public.call_access(p_call) then 'ok' else 'not_allowed' end; end if;
+  return case when public.is_in_call(p_call) then 'ok' else 'not_allowed' end;
+end $$;
+revoke all on function public.call_token_gate(uuid, text), public.outing_over(uuid) from public, anon, authenticated;
+grant execute on function public.call_token_gate(uuid, text) to authenticated;
 
 revoke all on function public.finish_call(uuid, text), public.sweep_calls(), public.call_eligible(uuid, uuid) from public, anon, authenticated;
 revoke all on function public.start_call(text, uuid, boolean), public.join_call(uuid), public.decline_call(uuid), public.leave_call(uuid), public.end_call(uuid),
