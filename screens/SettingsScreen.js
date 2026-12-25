@@ -10,7 +10,7 @@ import { supabase } from '../lib/supabase';
 import { deleteAccount } from '../lib/profile/profileRepository';
 import { useSettings, useUpdateSettings } from '../lib/profile/hooks';
 import { AuthGateway } from '../components/auth/AuthGateway';
-import { SUPPORTED_LANGUAGES } from '../lib/i18n/strings';
+import { SUPPORTED_LANGUAGES } from '../lib/i18n/languages';
 import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';

@@ -1,7 +1,20 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
 import { I18nManager, Platform, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { STRINGS } from '../lib/i18n/strings';
+import en from '../lib/i18n/strings.en';
+
+// English ships in the main bundle; the other catalogs are separate chunks fetched only when
+// that language is chosen (they were ~16% of the entry bundle when all three were bundled).
+const LOADERS = {
+  fr: () => import('../lib/i18n/strings.fr'),
+  ar: () => import('../lib/i18n/strings.ar'),
+};
+const catalogs = { en };
+const KNOWN = new Set(['en', ...Object.keys(LOADERS)]);
+function loadCatalog(lang) {
+  if (catalogs[lang]) return Promise.resolve(catalogs[lang]);
+  return LOADERS[lang]().then((m) => (catalogs[lang] = m.default ?? m));
+}
 import { setIntlLanguage } from '../lib/i18n/intl';
 
 // App localization. Owns the single render language + a t() resolver, and exposes
@@ -46,22 +59,23 @@ export function LocaleProvider({ children }) {
 
   useEffect(() => {
     AsyncStorage.getItem(STORAGE_KEY).then((v) => {
-      const known = !!(v && STRINGS[v]);
-      if (known) setLang(v);
+      const known = !!(v && KNOWN.has(v));
       setChosenHere(known);
+      // Switch only once the catalog is here, so the screen never shows raw keys.
+      if (known && v !== 'en') loadCatalog(v).then(() => setLang(v), () => {});
     }).catch(() => setChosenHere(false));
   }, []);
 
   const setLanguage = useCallback((lang) => {
-    if (!STRINGS[lang]) return;
-    setLang(lang);
+    if (!KNOWN.has(lang)) return;
     setChosenHere(true);
     AsyncStorage.setItem(STORAGE_KEY, lang).catch(() => {});
+    loadCatalog(lang).then(() => setLang(lang), () => {});
   }, []);
 
   const t = useCallback(
     (key, vars) => {
-      const value = resolvePath(STRINGS[language], key) ?? resolvePath(STRINGS.en, key) ?? key;
+      const value = resolvePath(catalogs[language], key) ?? resolvePath(en, key) ?? key;
       return interpolate(value, vars);
     },
     [language],
