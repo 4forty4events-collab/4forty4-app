@@ -135,7 +135,7 @@ export default function SettingsScreen({ navigation }) {
                       accessibilityRole="button"
                       aria-pressed={on}
                     >
-                      <AppText variant="label" color={on ? colors.onMark : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
+                      <AppText variant="label" style={{ textAlign: 'center' }} color={on ? colors.onMark : colors.textLo}>{t(`settings.req_${k}`)}</AppText>
                     </TouchableOpacity>
                   );
                 })}
@@ -336,7 +336,7 @@ const styles = StyleSheet.create({
 
   prefBlock: { paddingVertical: 14 },
   segRow: { flexDirection: 'row', gap: space.sm, marginTop: space.sm },
-  seg: { flex: 1, flexDirection: 'row', gap: 6, justifyContent: 'center', borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, minHeight: 44, alignItems: 'center' },
+  seg: { paddingHorizontal: 6, flex: 1, flexDirection: 'row', gap: 6, justifyContent: 'center', borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, minHeight: 44, alignItems: 'center' },
   segOn: { backgroundColor: colors.mark, borderColor: colors.mark },
   marketRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: 11 },
   flag: { fontSize: 20 },
