@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { View, Image, ScrollView, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
+import { useMessagePermission } from '../lib/social/tagHooks';
+import { canMessage } from '../lib/social/context';
 import { usePublicProfile, useFollowStats, useToggleFollow, usePassport } from '../lib/social/hooks';
 import { usePublicCollections } from '../lib/collections/hooks';
 import { TrustBadge } from '../components/safety/TrustBadge';
@@ -36,8 +38,8 @@ function CountStat({ n, label, onPress }) {
 // person experience the world?", not "how popular are they?". Follower counts are still
 // here but demoted below it.
 //
-// Message opens the conversation. Someone they don't know yet can only be sent one request,
-// which waits until they accept: the database decides (message_permission).
+// There is no Message button on a stranger's profile (Design Bible §2). It appears once there is
+// something between you: a shared outing or place, a conversation, or messaging you have earned.
 // On your own profile the passport is followed by the progression ladder.
 export default function PublicProfileScreen({ route, navigation }) {
   const { session } = useSession();
@@ -46,6 +48,7 @@ export default function PublicProfileScreen({ route, navigation }) {
   const viewerId = session?.user?.id ?? null;
   const userId = route.params?.userId;
   const isSelf = viewerId && viewerId === userId;
+  const { data: perm } = useMessagePermission(userId, !!viewerId && !isSelf);
   const [safetyOpen, setSafetyOpen] = useState(false);
 
   // The viewer's own relationship to this person. Note this never reveals the reverse
@@ -125,7 +128,7 @@ export default function PublicProfileScreen({ route, navigation }) {
 
           <View style={styles.acts}>
             {isSelf ? null : <FollowButton isFollowing={isFollowing} loading={!!viewerId && !stats} onPress={onFollow} />}
-            {isSelf ? null : <Button label={t('pp.message')} icon="comment" variant="secondary" full={false} onPress={() => navigation.navigate(viewerId ? 'DmThread' : 'SignIn', viewerId ? { otherUserId: userId, otherName: name } : undefined)} />}
+            {canMessage(perm) ? <Button label={t('pp.message')} icon="comment" variant="secondary" full={false} onPress={() => navigation.navigate('DmThread', { otherUserId: userId, otherName: name })} /> : null}
             <Button label={t('join.shareProfile')} icon="share" variant="secondary" full={false} onPress={onShare} />
           </View>
 

@@ -5,6 +5,7 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useSession } from '../providers/SessionProvider';
+import { contextText } from '../lib/social/context';
 import { PersonLink } from '../components/common/PersonLink';
 import { SignInNeeded } from '../components/common/SignInNeeded';
 import { usePublicProfile, useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
@@ -297,7 +298,7 @@ export default function DmThreadScreen({ navigation, route }) {
             {/* Only rendered when the server actually returned a shared fact. */}
             {perm?.context ? (
               <AppText variant="caption" color={colors.accent2} style={styles.requestText}>
-                {perm.context}
+                {contextText(perm.context, t, true)}
               </AppText>
             ) : null}
           </View>

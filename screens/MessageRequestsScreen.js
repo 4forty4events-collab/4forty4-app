@@ -6,6 +6,7 @@ import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useMessageRequests, useRespondToMessageRequest } from '../lib/social/tagHooks';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
+import { contextText } from '../lib/social/context';
 import { Avatar } from '../components/social/PostCard';
 import { TrustBadge } from '../components/safety/TrustBadge';
 import { AppText, colors, space, radius } from '../lib/theme';
@@ -67,7 +68,7 @@ export default function MessageRequestsScreen({ navigation }) {
             </View>
             {/* Shown only when it is true. No generic "you may know each other". */}
             {item.context ? (
-              <AppText variant="caption" color={colors.accent2} numberOfLines={1}>{item.context}</AppText>
+              <AppText variant="caption" color={colors.accent2} numberOfLines={1}>{contextText(item.context, t)}</AppText>
             ) : null}
           </View>
           <TouchableOpacity
