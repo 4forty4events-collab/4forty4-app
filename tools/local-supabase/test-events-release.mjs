@@ -23,7 +23,7 @@ ${say('without_source', 'select count(*) from events where source_url is null or
 insert into saved_items (user_id, event_id) select (select id from profiles limit 1), id from events order by start_time limit 1;
 ${strip('events-verified.rollback.sql')}
 ${say('left_saved', "select count(*) from events where status = 'cancelled'")} ${say('left_other', "select count(*) from events where status <> 'cancelled'")} ${say('finds_left', 'select count(*) from event_finds')}
-delete from saved_items where event_id in (select id from events); update events set status = 'scheduled'; delete from venues v using events e where e.venue_id = v.id and v.is_stub and v.created_at = now(); delete from events;
+delete from saved_items where event_id in (select id from events); update events set status = 'scheduled'; create temp table halls on commit drop as select v.id from venues v join events e on e.venue_id = v.id where v.is_stub and v.created_at = now(); delete from events; delete from venues where id in (select id from halls);
 ${strip('organisers.rollback.sql')}
 ${say('organisers_left', 'select count(*) from organiser_directory')} ${say('venues_after', 'select count(*) from venues')}
 rollback;`;
