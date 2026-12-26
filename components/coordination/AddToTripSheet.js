@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { fitSheet } from '../ui/KeyboardAwareView';
 import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, StyleSheet } from 'react-native';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -146,7 +147,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
 
 const styles = StyleSheet.create({
   backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   venueName: { marginTop: 2, marginBottom: space.sm },
   empty: { textAlign: 'center', marginVertical: 24 },

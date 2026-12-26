@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Modal, View, Pressable, TextInput, StyleSheet } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { Icon } from '../ui/Icon';
-import { KeyboardAwareView } from '../ui/KeyboardAwareView';
+import { KeyboardAwareView, fitSheet } from '../ui/KeyboardAwareView';
 import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { uploadBlobToR2 } from '../../lib/r2';
 import { compressForUpload } from '../../lib/image';
@@ -154,7 +154,7 @@ export function AddGalleryPhotoSheet({ visible, onClose, onAdded }) {
 const styles = StyleSheet.create({
   fill: { flex: 1, justifyContent: 'flex-end' },
   backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.68) },
-  sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingHorizontal: space.lg, paddingTop: space.sm, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, paddingHorizontal: space.lg, paddingTop: space.sm, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.sm },
 
   headRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space.base },

@@ -4,6 +4,7 @@ import {
   TouchableWithoutFeedback, Keyboard,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { fitSheet } from './KeyboardAwareView';
 import { AppText, colors, radius, space, tint } from '../../lib/theme';
 
 const IS_WEB = Platform.OS === 'web';
@@ -55,7 +56,7 @@ const styles = StyleSheet.create({
   // The backdrop covers the whole screen; the sheet sits at the bottom, full width on a
   // phone and a centred 600 px column on a desktop (it stretched edge to edge at 1440).
   backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { marginTop: 'auto', width: '100%', maxWidth: 600, alignSelf: 'center', backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, marginTop: 'auto', width: '100%', maxWidth: 600, alignSelf: 'center', backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   title: { marginBottom: space.sm },
 });

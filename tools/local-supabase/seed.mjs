@@ -36,6 +36,8 @@ begin; set local session_replication_role = replica;
 update public.profiles p set full_name = u.raw_user_meta_data->>'full_name', market = 'DZ' from auth.users u where u.id = p.id and u.email like '%@purday.test';
 insert into public.follows (follower_id, following_id) values ('${id('ava')}','${id('ben')}'), ('${id('cleo')}','${id('ava')}'), ('${id('fay')}','${id('ava')}'), ('${id('ben')}','${id('cleo')}') on conflict do nothing;
 insert into public.direct_messages (sender_id, recipient_id, body) select '${id('ava')}','${id('dan')}','seed: hello dan' where not exists (select 1 from public.direct_messages where sender_id='${id('ava')}' and recipient_id='${id('dan')}');
+-- An earlier suite may have introduced eve to people: make her a stranger again.
+delete from public.trip_participants where user_id = '${id('eve')}'; delete from public.follows where '${id('eve')}' in (follower_id, following_id); delete from public.direct_messages where '${id('eve')}' in (sender_id, recipient_id); delete from public.message_requests where '${id('eve')}' in (sender_id, recipient_id);
 insert into public.user_blocks (blocker_id, blocked_id) values ('${id('fay')}','${id('ava')}') on conflict do nothing;
 commit;
 `;

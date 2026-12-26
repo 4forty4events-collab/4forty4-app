@@ -100,6 +100,9 @@ const genericModule = (spec) => new Proxy({ __esModule: true }, {
     if (typeof k === 'string' && k in COMPONENTS) return COMPONENTS[k];
     if (typeof k !== 'string') return undefined;
     if (k === 'default') return host(spec);
+    if (k === 'useOutbox') return () => ({ items: [], push() {} });
+    if (k === 'useChatScroll') return () => ({ props: {}, below: false, toEnd() {} });
+    if (k === 'composerData' || k === 'keepFocus' || k === 'fitSheet') return {};
     if (k.startsWith('use')) return hookFor(k);
     if (k === 'colors') return colorProxy;
     if (k === 'space' || k === 'radius' || k === 'fonts' || k === 'type') return anyValue;

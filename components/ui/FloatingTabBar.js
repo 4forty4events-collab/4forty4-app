@@ -42,7 +42,7 @@ export function FloatingTabBar({ state, navigation }) {
   const translateX = Animated.multiply(anim, rtl ? -tabW : tabW);
 
   return (
-    <View style={[styles.wrap, { paddingBottom: insets.bottom }]} pointerEvents="box-none">
+    <View dataSet={{ hideOnKb: '1' }} style={[styles.wrap, { paddingBottom: insets.bottom }]} pointerEvents="box-none">
       <View style={styles.pod} onLayout={(e) => setPodWidth(e.nativeEvent.layout.width)}>
         {tabW > 0 && (
           <Animated.View pointerEvents="none" style={[styles.track, { width: tabW, transform: [{ translateX }] }]}><View style={styles.mark} /></Animated.View>

@@ -33,7 +33,7 @@ export function AddPlaceSheet({ visible, onClose, items, currency, busy, onPickC
               <Icon name="back" size={20} color={colors.textHi} />
               <AppText variant="heading">{t('addp.ownPlace')}</AppText>
             </Pressable>
-            <CustomPlaceForm currency={currency} busy={busy} submitLabel="Add to plan"
+            <CustomPlaceForm currency={currency} busy={busy} submitLabel={t('addp.addToPlan')}
               onSubmit={(place) => onSubmitCustom?.(place, { role, after })} />
           </>
         ) : (

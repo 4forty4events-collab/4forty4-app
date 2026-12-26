@@ -1,3 +1,4 @@
+import { fitSheet } from '../ui/KeyboardAwareView';
 import { CollectionGlyph, COLLECTION_ICONS } from './CollectionGlyph';
 import React, { useState, useEffect } from 'react';
 import { Modal, View, TextInput, TouchableOpacity, ScrollView, KeyboardAvoidingView, Platform, StyleSheet } from 'react-native';
@@ -75,7 +76,7 @@ export function CollectionFormModal({ visible, initial, submitting, onSubmit, on
 
 const styles = StyleSheet.create({
   backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   input: { marginTop: space.base, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, paddingHorizontal: 14, paddingVertical: 12, color: colors.textHi, fontSize: 16 },
   emojiRow: { gap: space.sm, paddingVertical: space.base },

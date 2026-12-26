@@ -25,6 +25,7 @@ import { Passport, PassportUnlocks } from '../components/social/Passport';
 import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
+import { MessagesButton } from '../components/social/MessagesButton';
 import { Icon } from '../components/ui/Icon';
 import { Spinner } from '../components/ui/Spinner';
 
@@ -163,6 +164,7 @@ export default function ProfileScreen({ navigation }) {
             <AppText variant="title" numberOfLines={1}>{displayName}</AppText>
             {profile?.email ? <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.email}>{profile.email}</AppText> : null}
           </View>
+          <MessagesButton userId={session?.user?.id} />
           <TouchableOpacity style={styles.gearBtn} onPress={() => navigation.navigate('Settings')} hitSlop={8} accessibilityRole="button" accessibilityLabel={t('settings.title')}>
             <Icon name="settings" size={22} color={colors.textHi} />
           </TouchableOpacity>

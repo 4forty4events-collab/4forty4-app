@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {
   Modal, View, TextInput, TouchableOpacity, Alert, StyleSheet, Pressable,
 } from 'react-native';
-import { KeyboardAwareView } from '../ui/KeyboardAwareView';
+import { KeyboardAwareView, fitSheet } from '../ui/KeyboardAwareView';
 import { useLocale } from '../../providers/LocaleProvider';
 import { REASONS } from '../../lib/safety/safetyRepository';
 import { useCreateReport } from '../../lib/safety/hooks';
@@ -64,7 +64,7 @@ export function ReportModal({ visible, onClose, target, userId, market }) {
 const styles = StyleSheet.create({
   fill: { flex: 1 },
   backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   title: { marginBottom: space.base },
   label: { marginBottom: space.sm },

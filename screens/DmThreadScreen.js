@@ -1,6 +1,6 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { leave } from '../lib/leave';
-import { View, TextInput, Pressable, FlatList, Alert, StyleSheet } from 'react-native';
+import { View, Pressable, FlatList, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
@@ -10,7 +10,7 @@ import { PersonLink } from '../components/common/PersonLink';
 import { SignInNeeded } from '../components/common/SignInNeeded';
 import { usePublicProfile, useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
 import { CoverImage } from '../components/ui/CoverImage';
-import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
+import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
 import { useMessagePermission, useSendMessageRequest } from '../lib/social/tagHooks';
@@ -22,7 +22,9 @@ import { VoiceComposer } from '../components/voice/VoiceComposer';
 import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
 import { purgeVoice } from '../lib/voice/voiceRepository';
 import { stop as stopVoice } from '../lib/voice/player';
-import { useQueryClient } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { canCall } from '../lib/calls/callsRepository';
+import { ComposerInput, SendButton, useChatScroll, NewBelow, useOutbox, Outbox, composerData } from '../components/chat/Composer';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Lightweight 1:1 DM thread. Reached from "Ask about this" on an experience, a story
@@ -69,7 +71,12 @@ export default function DmThreadScreen({ navigation, route }) {
   const { data: perm } = useMessagePermission(otherUserId, !isLoading && messages.length === 0);
   const sendRequest = useSendMessageRequest();
   const mode = messages.length > 0 ? 'allowed' : (perm?.state ?? 'allowed');
-  const listRef = useRef(null);
+  const lastMineIs = [...messages].reverse().find((m) => m.mine)?.id ?? null;
+  const box = useOutbox((v) => send.mutateAsync({ body: v.body, postId: v.postId }), messages);
+  const chat = useChatScroll(messages.length + box.items.length, `${lastMineIs}${box.items.length}`);
+  // Calls: they have written to me, or accepted my request. Anyone can see that for themselves.
+  const theyWrote = messages.some((m) => !m.mine);
+  const { data: canRing } = useQuery({ queryKey: ['canCall', otherUserId, messages.length], queryFn: () => canCall(otherUserId), enabled: !!meId && !!otherUserId && !isLoading && !theyWrote, staleTime: 30_000 });
   const insets = useSafeAreaInsets();
   const { market } = useMarket();
 
@@ -82,10 +89,6 @@ export default function DmThreadScreen({ navigation, route }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [meId, otherUserId, unreadIncoming, messages.length]));
 
-  useEffect(() => {
-    if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
-  }, [messages.length]);
-
   // "Request sent, waiting" is only true while the thread is empty: once the request is
   // accepted its message lands here, and the banner must go.
   useEffect(() => {
@@ -94,7 +97,7 @@ export default function DmThreadScreen({ navigation, route }) {
 
   // Showing Unsend under the newest message adds a row below the fold: bring it into view.
   useEffect(() => {
-    if (picked && picked === messages[messages.length - 1]?.id) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true }));
+    if (picked && picked === messages[messages.length - 1]?.id) requestAnimationFrame(() => chat.toEnd(true));
   }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const submitRequest = () => {
@@ -127,29 +130,20 @@ export default function DmThreadScreen({ navigation, route }) {
     // The origin only rides the FIRST message — after that the thread exists and the
     // gate lets replies through on its own.
     const postId = messages.length === 0 ? origin?.postId ?? null : null;
-    send.mutate({ body, postId }, {
-      onError: (e) => {
-        setDraft(body);
-        // Three different server refusals now share this path, and they mean very
-        // different things to the person typing. Check the specific ones first —
-        // both the block guard and the explorer gate raise 42501, so the code alone
-        // cannot tell them apart.
-        const msg = String(e?.message ?? '');
-        if (msg.includes('This conversation is unavailable')) {
-          // A block, in whichever direction. Deliberately not phrased as "you were
-          // blocked": the person on the other side may be the one who blocked, and
-          // confirming that is exactly what a determined harasser is fishing for.
-          setLocked(t('dm.unavailable'));
-        } else if (e?.code === '42901' || msg.includes('too many new people')) {
-          setLocked(t('dm.tooManyNew'));
-        } else if (e?.code === '42501' || msg.includes('Explorer Chat is locked')) {
-          setLocked(t('dm.locked'));
-        } else {
-          // The draft is back in the box; say why, instead of failing silently.
-          setLocked(t('dm.sendFail'));
-        }
-      },
-    });
+    // A refusal goes back into the box with its reason; a message that just didn't get
+    // through stays in the conversation with "Try again".
+    const refused = (text) => { setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body)); setLocked(text); return true; };
+    box.push({ body, postId, onRefused: (e) => {
+      const msg = String(e?.message ?? '');
+      // A block, in whichever direction. Deliberately not phrased as "you were blocked": the
+      // person on the other side may be the one who blocked, and confirming that is exactly
+      // what a determined harasser is fishing for. Checked first: the explorer gate shares
+      // its code (42501).
+      if (msg.includes('This conversation is unavailable')) return refused(t('dm.unavailable'));
+      if (e?.code === '42901' || msg.includes('too many new people')) return refused(t('dm.tooManyNew'));
+      if (e?.code === '42501' || msg.includes('Explorer Chat is locked')) return refused(t('dm.locked'));
+      return false;
+    } });
   };
 
   if (!meId && !sessionLoading) return <SignInNeeded navigation={navigation} text={t('dm.signedOut')} />;
@@ -233,7 +227,8 @@ export default function DmThreadScreen({ navigation, route }) {
         <View style={styles.header}>
           {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => leave(navigation)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
           <PersonLink userId={otherUserId} name={otherName} style={{ flex: 1 }}><AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText></PersonLink>
-          <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName} />
+          {mode === 'refused' ? null : <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName}
+            ready={isLoading || theyWrote || canRing !== false} onNotReady={() => setLocked(t('call.notYet', { name: otherName }))} />}
           {otherUserId && otherUserId !== meId ? (
             <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
               accessibilityRole="button" accessibilityLabel={t('dm.safetyA11y')}>
@@ -260,7 +255,7 @@ export default function DmThreadScreen({ navigation, route }) {
 
         {isLoading ? (
           <View style={styles.center}><Spinner color={colors.accent} /></View>
-        ) : messages.length === 0 ? (
+        ) : messages.length === 0 && !box.items.length ? (
           <View style={styles.center}>
             <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
             <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>
@@ -269,15 +264,15 @@ export default function DmThreadScreen({ navigation, route }) {
           </View>
         ) : (
           <FlatList
-            ref={listRef}
+            {...chat.props} ListFooterComponent={<Outbox box={box} />}
             data={messages}
             keyExtractor={(m) => m.id}
             renderItem={renderItem}
             contentContainerStyle={styles.listContent}
-            onContentSizeChange={() => listRef.current?.scrollToEnd?.({ animated: false })}
           />
         )}
 
+        <NewBelow show={chat.below} onPress={() => chat.toEnd(true)} />
         <PersonSafetySheet
           visible={safetyOpen}
           onClose={() => setSafetyOpen(false)}
@@ -317,28 +312,11 @@ export default function DmThreadScreen({ navigation, route }) {
             </AppText>
           </View>
         ) : (
-        <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-          {recording ? null : <TextInput
-            style={styles.input}
-            value={draft}
-            onChangeText={setDraft}
-            placeholder={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')}
-            placeholderTextColor={colors.textMute}
-            multiline
-            maxLength={1000}
-            onSubmitEditing={submit}
-          />}
+        <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
+          {recording ? null : <ComposerInput value={draft} onChangeText={setDraft} onSend={submit} maxLength={1000}
+            placeholder={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} accessibilityLabel={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} />}
           {voiceOn && !draft.trim() ? <VoiceComposer target={{ peerId: otherUserId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
-          {recording ? null : <Pressable accessibilityRole="button"
-            style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendBtnOff]}
-            onPress={submit}
-            disabled={!draft.trim() || send.isPending}
-            accessibilityLabel={t('dm.send')}
-          >
-            {(send.isPending || sendRequest.isPending)
-              ? <Spinner color={colors.onAccent} size="small" />
-              : <Icon name="send" size={18} color={colors.onAccent} />}
-          </Pressable>}
+          {recording ? null : <SendButton onPress={submit} disabled={!draft.trim() || sendRequest.isPending} busy={sendRequest.isPending} />}
         </View>
         )}
       </KeyboardAwareView>
@@ -377,7 +355,4 @@ const styles = StyleSheet.create({
   lockedBar: { marginHorizontal: space.base, marginTop: space.sm, padding: 12, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },
   lockedText: { lineHeight: 18 },
   composer: { flexDirection: 'row', alignItems: 'flex-end', gap: space.sm, padding: space.base, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
-  input: { flex: 1, maxHeight: 120, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated, borderRadius: radius.lg, paddingHorizontal: 14, paddingVertical: 10, fontSize: 15, fontFamily: fonts.body, color: colors.textHi },
-  sendBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  sendBtnOff: { opacity: 0.5 },
 });

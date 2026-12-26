@@ -10,7 +10,8 @@ import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
 import { useForYou } from '../lib/discovery/hooks/useForYou';
 import { useFeedPosts } from '../lib/community/hooks';
 import { setHelpful, fetchMyHelpful } from '../lib/community/communityRepository';
-import { useActivityFeed, useMomentPosts, useDeletePost, useFollowList, useActiveTravelers, useActiveStories, useLivePulse, useUnreadMessageCount } from '../lib/social/hooks';
+import { useActivityFeed, useMomentPosts, useDeletePost, useFollowList, useActiveTravelers, useActiveStories, useLivePulse } from '../lib/social/hooks';
+import { useAllUnread } from '../lib/social/groupHooks';
 import { useUnreadCount } from '../lib/notifications/hooks';
 import { UnreadBadge } from '../components/ui/UnreadBadge';
 import { setPostLike, fetchMyPostLikes } from '../lib/social/postsRepository';
@@ -70,7 +71,7 @@ export default function BrowseScreen({ navigation, route }) {
   const { isDesktop } = useLayout();
   const { session } = useSession();
   const { data: notifUnread = 0 } = useUnreadCount(session?.user?.id ?? null);
-  const { data: dmUnread = 0 } = useUnreadMessageCount(session?.user?.id ?? null);
+  const dmUnread = useAllUnread(session?.user?.id ?? null);
   const { coords } = useLocation();
   const userId = session?.user?.id ?? null;
   const { savedMap, toggle: onToggleSave, guestNote, dismissNote } = useSaveToggle();

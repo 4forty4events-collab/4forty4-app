@@ -79,7 +79,7 @@ export default function ArchitectScreen({ navigation }) {
         <AppText variant="heading" style={styles.label}>{t('arch.budgetLabel', { c: currency })}</AppText>
         <View style={styles.budgetInputRow}>
           <AppText variant="bodySemi" color={colors.textLo}>{currency}</AppText>
-          <TextInput
+          <TextInput dataSet={{ field: 'big' }}
             style={styles.budgetInput}
             value={budgetText}
             onChangeText={(txt) => setBudgetText(txt.replace(/[^0-9]/g, '').slice(0, 7))}

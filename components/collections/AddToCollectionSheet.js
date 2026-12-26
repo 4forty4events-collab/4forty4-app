@@ -1,3 +1,4 @@
+import { fitSheet } from '../ui/KeyboardAwareView';
 import { CollectionGlyph } from './CollectionGlyph';
 import React, { useState } from 'react';
 import { Modal, View, TouchableOpacity, FlatList, ActivityIndicator, Alert, StyleSheet } from 'react-native';
@@ -98,7 +99,7 @@ export function AddToCollectionSheet({ visible, onClose, userId, item }) {
 
 const styles = StyleSheet.create({
   backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   sub: { marginTop: 2, marginBottom: space.sm },
   empty: { textAlign: 'center', marginVertical: 24 },

@@ -19,7 +19,7 @@ import { useSession } from '../../providers/SessionProvider';
 import { useMarket } from '../../providers/MarketProvider';
 import { marketLabel } from '../../lib/markets';
 import { useUnreadCount } from '../../lib/notifications/hooks';
-import { useUnreadMessageCount } from '../../lib/social/hooks';
+import { useAllUnread } from '../../lib/social/groupHooks';
 import { useLocale } from '../../providers/LocaleProvider';
 
 // Where each rail entry goes. `tab` entries live in the bottom-tab navigator.
@@ -61,7 +61,7 @@ export function DesktopRail({ width, current, onNavigate }) {
   const { market } = useMarket();
   const userId = session?.user?.id ?? null;
   const { data: unread = 0 } = useUnreadCount(userId);
-  const { data: dmUnread = 0 } = useUnreadMessageCount(userId);
+  const dmUnread = useAllUnread(userId);
   const isAdmin = !!profile?.is_admin;
 
   const item = (e, group) => {

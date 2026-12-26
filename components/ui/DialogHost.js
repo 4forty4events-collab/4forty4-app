@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { fitSheet } from './KeyboardAwareView';
 import { Modal, View, Pressable, Platform, StyleSheet } from 'react-native';
 import { AppText, colors, radius, space, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -72,7 +73,7 @@ function DialogButton({ button, onPress, primary, quiet, flex }) {
 const styles = StyleSheet.create({
   fill: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: space.lg },
   backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: tint(colors.shade, 0.72) },
-  card: { width: '100%', maxWidth: 420, padding: space.lg, borderRadius: radius.xl, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
+  card: { ...fitSheet, width: '100%', maxWidth: 420, padding: space.lg, borderRadius: radius.xl, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   title: { marginBottom: space.xs },
   message: { lineHeight: 21 },
   actions: { gap: space.sm, marginTop: space.lg },

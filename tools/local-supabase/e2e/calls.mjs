@@ -78,7 +78,7 @@ ok('group', 'three people see and hear each other', await until(async () => (awa
 if ((await inbound(ben)).frames <= 40) console.log('DIAG', JSON.stringify({ ava: await why(ava), dan: await why(dan), ben: await why(ben), row: latest('kind, video, status') }));
 await room(ava).getByRole('button', { name: 'People in this call' }).click(); ok('group', 'the list shows who is in', await room(ava).getByText('In the call').count() === 3); await ava.shot('c10-group');
 await room(dan).getByRole('button', { name: 'Hang up' }).click(); await sleep(1500); ok('group', 'one leaving does not end it', latest() === 'active' && await room(ben).count() === 1);
-await dan.openGroup('Callers'); ok('group', 'they can come back with Join call', await dan.sees('Join call', 8000)); await dan.text('Join call').click(); ok('group', 'and are connected again', await until(async () => (await inbound(dan)).frames > 10, 20000));
+await dan.openGroup('Callers'); ok('group', 'they can come back with Join call', await dan.btn('Join video call').waitFor({ timeout: 8000 }).then(() => true, () => false)); await dan.btn('Join video call').click(); ok('group', 'and are connected again', await until(async () => (await inbound(dan)).frames > 10, 20000));
 const callId = latest('id'); const benTok = (await fn(ben.client, { action: 'token', callId })).status;
 await ava.client.rpc('remove_group_member', { p_group: gid, p_user: id('ben') });
 ok('removed', 'removed from the group: out of the room, even with a valid token', benTok === 200 && await until(async () => await room(ben).count() === 0, 25000) && (await fn(ben.client, { action: 'token', callId })).status === 403 && await micsOn(ben) === 0);

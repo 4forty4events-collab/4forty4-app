@@ -1,0 +1,6 @@
+// Ten openings of a long conversation: every one must land on the newest message.
+import { person, close } from './ui.mjs'; import { id, ok, finish, psql, sleep } from './lib.mjs';
+psql(`delete from direct_messages where body like 'far %'; set session_replication_role = replica; insert into direct_messages (sender_id, recipient_id, body, created_at) select case when g % 2 = 0 then '${id('ava')}'::uuid else '${id('ben')}'::uuid end, case when g % 2 = 0 then '${id('ben')}'::uuid else '${id('ava')}'::uuid end, 'far ' || g || repeat(' words', g % 13), now() - make_interval(mins => 90 - g) from generate_series(1, 80) g`);
+const p = await person('ava', 8081, false, { touch: true }); const at = [];
+for (let i = 0; i < 10; i += 1) { await p.go(`/messages/with/${id('ben')}`); await p.page.getByRole('textbox').waitFor(); await sleep(1800); at.push(await p.page.evaluate(() => { const l = [...document.querySelectorAll('div')].filter((e) => /auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 40 && e.clientHeight > 200).pop(); return l ? Math.round(l.scrollHeight - l.clientHeight - l.scrollTop) : null; })); }
+ok('open', 'always at the end', at.every((x) => x !== null && x < 40), at); psql(`delete from direct_messages where body like 'far %'`); await close(); finish('scroll');

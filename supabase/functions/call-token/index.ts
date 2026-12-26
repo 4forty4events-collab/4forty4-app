@@ -5,7 +5,7 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 //   token {callId}    a LiveKit token for exactly this call and this person; must be used
 //                     within 2 minutes (LiveKit renews it while they stay connected)
 //   sync  {callId}    makes the room match the database: removes anyone no longer allowed,
-//                     deletes the room of an ended call
+//                     gives and takes back cameras, deletes the room of an ended call
 // The LiveKit secret exists only here. The room and identity come from the server's own
 // rows, never from the request.
 const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
@@ -52,9 +52,10 @@ Deno.serve(async (req) => {
     const twirp = (m: string, b: unknown) => fetch(`${api}/twirp/livekit.RoomService/${m}`, { method: "POST", headers: { authorization: `Bearer ${admin}`, "content-type": "application/json" }, body: JSON.stringify(b), signal: AbortSignal.timeout(10_000) });
 
     if (action === "token") {
-      // Sound only unless video is allowed: LiveKit itself then refuses a camera.
-      const { data: options } = await me.rpc("call_options");
-      const sources = options?.video === true ? ["microphone", "camera"] : ["microphone"];
+      // Sound only unless the database has granted this person a camera: LiveKit itself then
+      // refuses one. Turning it on later goes through set_call_camera and "sync".
+      const [{ data: options }, { data: mine }] = await Promise.all([me.rpc("call_options"), me.from("call_participants").select("camera").eq("call_id", callId).eq("user_id", user.id).maybeSingle()]);
+      const sources = options?.video === true && mine?.camera === true ? ["microphone", "camera"] : ["microphone"];
       // The server opens the room, so with LiveKit's automatic room creation off a leftover
       // token cannot reopen a call that has ended.
       const made = await twirp("CreateRoom", { name: room, emptyTimeout: 60, departureTimeout: 20 });
@@ -74,12 +75,17 @@ Deno.serve(async (req) => {
       if (!call) return json({ error: "not_found" }, 404);
       if (call.status === "ended") { const r = await twirp("DeleteRoom", { room }); await r.body?.cancel(); return json({ closed: true }); }
       const svc = createClient(url, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
-      const { data: rows } = await svc.from("call_participants").select("user_id").eq("call_id", callId).eq("state", "joined");
-      const allowed = new Set((rows ?? []).map((r) => r.user_id));
+      const { data: rows } = await svc.from("call_participants").select("user_id, camera").eq("call_id", callId).eq("state", "joined");
+      const { data: options } = await me.rpc("call_options");
+      const allowed = new Map((rows ?? []).map((r) => [r.user_id, r.camera === true && options?.video === true]));
       const res = await twirp("ListParticipants", { room });
       const { participants = [] } = res.ok ? await res.json() : {};
       let removed = 0;
-      for (const p of participants) if (!allowed.has(p.identity)) { const r = await twirp("RemoveParticipant", { room, identity: p.identity }); await r.body?.cancel(); removed += 1; }
+      for (const p of participants) if (!allowed.has(p.identity)) { const r = await twirp("RemoveParticipant", { room, identity: p.identity }); await r.body?.cancel(); removed += 1; } else {
+        const cam = allowed.get(p.identity)!; const has = (p.permission?.canPublishSources ?? []).map((x: unknown) => String(x).toUpperCase()).includes("CAMERA");
+        if (cam === has) continue;
+        const r = await twirp("UpdateParticipant", { room, identity: p.identity, permission: { canSubscribe: true, canPublish: true, canPublishData: false, canUpdateMetadata: false, canPublishSources: cam ? ["MICROPHONE", "CAMERA"] : ["MICROPHONE"] } }); await r.body?.cancel();
+      }
       return json({ removed });
     }
     return json({ error: "bad_request" }, 400);

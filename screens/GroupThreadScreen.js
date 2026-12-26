@@ -21,6 +21,7 @@ import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
 import { purgeVoice } from '../lib/voice/voiceRepository';
 import { stop as stopVoice } from '../lib/voice/player';
 import { errorText } from '../lib/i18n/errors';
+import { ComposerInput, SendButton, useChatScroll, NewBelow, useOutbox, Outbox, composerData } from '../components/chat/Composer';
 import {
   useGroup, useGroupMessages, useSendGroupMessage, useUnsendGroupMessage, useMarkGroupRead,
   useAddGroupMembers, useRemoveGroupMember, useLeaveGroup, useRenameGroup, useSetGroupRole, useTransferGroupOwnership,
@@ -49,7 +50,6 @@ export default function GroupThreadScreen({ navigation, route }) {
   const [picked, setPicked] = useState(null);
   const [infoOpen, setInfoOpen] = useState(false);
   const [error, setError] = useState(null);
-  const listRef = useRef(null);
 
   const names = new Map((group?.members ?? []).map((m) => [m.user_id, m.name]));
   const lastId = messages[messages.length - 1]?.id;
@@ -57,13 +57,14 @@ export default function GroupThreadScreen({ navigation, route }) {
     if (groupId && meId) markRead.mutate({ groupId });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [groupId, meId, lastId]));
-  useEffect(() => { if (messages.length) requestAnimationFrame(() => listRef.current?.scrollToEnd?.({ animated: true })); }, [messages.length]);
 
+  const box = useOutbox((v) => send.mutateAsync({ groupId, senderId: meId, body: v.body }), messages);
+  const chat = useChatScroll(messages.length + box.items.length, `${[...messages].reverse().find((m) => m.mine)?.id ?? ''}${box.items.length}`);
   const submit = () => {
     const body = draft.trim();
     if (!body || !meId) return;
     setDraft(''); setError(null);
-    send.mutate({ groupId, senderId: meId, body }, { onError: (e) => { setDraft(body); setError(errorText(e, t)); } });
+    box.push({ body, onRefused: (e) => { if (!e?.code) return false; setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body)); setError(errorText(e, t)); return true; } });
   };
 
   if (!groupLoading && !group) {
@@ -117,20 +118,17 @@ export default function GroupThreadScreen({ navigation, route }) {
       </View>
 
       {isLoading ? <View style={styles.center}><Spinner size="large" color={colors.accent} /></View> : (
-        <FlatList ref={listRef} data={messages} keyExtractor={(m) => m.id} renderItem={renderItem}
+        <FlatList {...chat.props} ListFooterComponent={<Outbox box={box} />} data={messages} keyExtractor={(m) => m.id} renderItem={renderItem}
           contentContainerStyle={styles.list}
-          ListEmptyComponent={<View style={styles.center}><AppText variant="meta" color={colors.textLo}>{t('grp.empty')}</AppText></View>} />
+          ListEmptyComponent={box.items.length ? null : <View style={styles.center}><AppText variant="meta" color={colors.textLo}>{t('grp.empty')}</AppText></View>} />
       )}
 
+      <NewBelow show={chat.below} onPress={() => chat.toEnd(true)} />
       {error ? <AppText variant="caption" color={colors.danger} style={styles.error}>{error}</AppText> : null}
-      <View style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-        {recording ? null : <TextInput style={styles.input} value={draft} onChangeText={setDraft} placeholder={t('dm.placeholder')}
-          placeholderTextColor={colors.textMute} multiline maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
+      <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
+        {recording ? null : <ComposerInput value={draft} onChangeText={setDraft} onSend={submit} placeholder={t('dm.placeholder')} maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
         {voiceOn && !draft.trim() ? <VoiceComposer target={{ groupId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
-        {recording ? null : <Pressable accessibilityRole="button" accessibilityLabel={t('dm.send')} onPress={submit} disabled={!draft.trim() || send.isPending}
-          style={[styles.sendBtn, (!draft.trim() || send.isPending) && styles.sendOff]}>
-          <Icon name="send" size={18} color={colors.onAccent} />
-        </Pressable>}
+        {recording ? null : <SendButton onPress={submit} disabled={!draft.trim()} />}
       </View>
 
       <GroupInfoSheet visible={infoOpen} onClose={() => setInfoOpen(false)} group={group} meId={meId}
@@ -257,8 +255,6 @@ const styles = StyleSheet.create({
   error: { paddingHorizontal: space.base },
   composer: { flexDirection: 'row', alignItems: 'flex-end', gap: space.sm, paddingHorizontal: space.base, paddingTop: space.sm, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
   input: { flex: 1, minHeight: 44, maxHeight: 120, paddingHorizontal: space.md, paddingVertical: space.sm, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, color: colors.textHi, backgroundColor: colors.bgElevated },
-  sendBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  sendOff: { opacity: 0.4 },
   renameRow: { flexDirection: 'row', gap: space.sm, alignItems: 'center', marginBottom: space.sm },
   infoRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: 44, paddingVertical: space.xs },
   section: { marginTop: space.md, marginBottom: space.xs },

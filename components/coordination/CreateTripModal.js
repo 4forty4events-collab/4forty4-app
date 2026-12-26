@@ -11,7 +11,7 @@ import { CalendarRangePicker } from './CalendarRangePicker';
 import { AppText, colors, space, radius, fonts, tint } from '../../lib/theme';
 import { Button } from '../ui/Button';
 import { Icon } from '../ui/Icon';
-import { KeyboardAwareView } from '../ui/KeyboardAwareView';
+import { KeyboardAwareView, fitSheet } from '../ui/KeyboardAwareView';
 
 // With `trip`, the same sheet edits that outing's name and dates.
 export function CreateTripModal({ visible, onClose, userId, market, onCreated, trip = null }) {
@@ -98,7 +98,7 @@ export function CreateTripModal({ visible, onClose, userId, market, onCreated, t
 const styles = StyleSheet.create({
   fill: { flex: 1 },
   backdrop: { flex: 1, backgroundColor: tint(colors.shade, 0.6) },
-  sheet: { backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
+  sheet: { ...fitSheet, backgroundColor: colors.bgElevated, borderTopLeftRadius: radius.xl, borderTopRightRadius: radius.xl, borderTopWidth: 1, borderColor: colors.line, padding: space.lg, paddingBottom: space.xxl },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.line, marginBottom: space.base },
   title: { marginBottom: space.xs },
   label: { marginTop: space.base, marginBottom: 6 },

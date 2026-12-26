@@ -2,8 +2,8 @@
 // someone who follows them straight away (they are told, and can leave). The owner can let
 // people edit the plan, or remove them.
 import React, { useMemo, useState } from 'react';
-import { View, Pressable, StyleSheet, ActivityIndicator, Alert } from 'react-native';
-import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { View, Pressable, StyleSheet, ActivityIndicator, Alert, Switch } from 'react-native';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Sheet } from '../ui/Sheet';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { Button } from '../ui/Button';
@@ -14,7 +14,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
 import { useFollowList } from '../../lib/social/hooks';
 import { useHiddenUserIds } from '../../lib/safety/hooks';
-import { addParticipant, removeParticipant, setParticipantRole } from '../../lib/coordination/coordinationRepository';
+import { fetchChatMuted, setChatMuted, addParticipant, removeParticipant, setParticipantRole } from '../../lib/coordination/coordinationRepository';
 
 const EMPTY = [];
 
@@ -34,6 +34,9 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const role = useMutation({ mutationFn: ([uid, r]) => setParticipantRole(tripId, uid, r), onSuccess: refresh, onError: (e) => setErr(errorText(e, t)) });
   const ask = (title, body, label, go) => Alert.alert(title, body, [{ text: t('common.cancel'), style: 'cancel' }, { text: label, style: 'destructive', onPress: go }]);
 
+  const member = participants.some((p) => p.userId === userId);
+  const muted = useQuery({ queryKey: ['chatMuted', tripId, userId], queryFn: () => fetchChatMuted(tripId), enabled: visible && member, retry: false });
+  const mute = useMutation({ mutationFn: (on) => setChatMuted(tripId, userId, on), onSuccess: () => qc.invalidateQueries({ queryKey: ['chatMuted', tripId, userId] }), onError: (e) => setErr(errorText(e, t)) });
   const onTrip = useMemo(() => new Set(participants.map((p) => p.userId)), [participants]);
   const candidates = useMemo(() => {
     const h = hidden instanceof Set ? hidden : new Set(hidden ?? []);
@@ -44,6 +47,12 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   return (
     <Sheet visible={visible} onClose={onClose} title={t('ppl.title')}>
       {onInvite ? <Button label={t('join.inviteT')} icon="plus" onPress={onInvite} style={styles.note} /> : null}
+      {member && muted.isSuccess ? (
+        <View style={styles.row}>
+          <View style={{ flex: 1 }}><AppText variant="bodySemi">{t('ppl.muteChat')}</AppText><AppText variant="caption" color={colors.textLo}>{t('ppl.muteChatSub')}</AppText></View>
+          <Switch accessibilityLabel={t('ppl.muteChat')} value={mute.isPending ? mute.variables : muted.data} onValueChange={(v) => mute.mutate(v)} disabled={mute.isPending} trackColor={{ true: colors.accent, false: colors.lineStrong }} thumbColor={colors.bgElevated} />
+        </View>
+      ) : null}
       <View style={styles.list}>
         {participants.map((p) => (
           <View key={p.userId} style={[styles.row, styles.wrap]}>

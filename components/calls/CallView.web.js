@@ -6,9 +6,11 @@ import { Avatar } from '../social/PostCard';
 import { AppText, colors, radius, space, tint } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { duration, grid } from '../../lib/calls/format';
+import { errorText } from '../../lib/i18n/errors';
 import * as repo from '../../lib/calls/callsRepository';
 
 // The call on screen. Colours are the fixed "on photo" set: faces sit on forest in both schemes.
+export const BAR = 64; // height of the strip a shrunk call takes
 const INK = '#10231A'; const PANEL = '#1B3327';
 const reachable = (r) => r && (r.state === 'connected' || r.state === 'reconnecting' || r.state === 'signalReconnecting');
 
@@ -47,10 +49,10 @@ function Tile({ p, me, name, avatarUrl, speaking, t, style }) {
   );
 }
 
-export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say }) {
+export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, onCamera, onSmall, say }) {
   const { t } = useLocale();
   const { width, height } = useWindowDimensions(); const insets = useSafeAreaInsets();
-  const [small, setSmall] = useState(false); const [people, setPeople] = useState(false); const [sound, setSound] = useState(false);
+  const [small, shrink] = useState(false); const setSmall = (v) => { shrink(v); onSmall(v); }; const [camBusy, setCamBusy] = useState(false); const [people, setPeople] = useState(false); const [sound, setSound] = useState(false);
   const [outs, setOuts] = useState([]); const [ins, setIns] = useState([]); const [cams, setCams] = useState(0); const [sink, setSink] = useState('default'); const [input, setInput] = useState(null);
   const [now, setNow] = useState(Date.now()); const [host, setHost] = useState(false); const [arming, setArming] = useState(false);
   const [box, setBox] = useState({ w: width, h: height - 220 });
@@ -67,11 +69,17 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say 
   const micOn = !!local?.isMicrophoneEnabled; const camOn = !!local?.isCameraEnabled;
   const info = (id) => call.people.find((p) => p.id === id);
   const nameOf = (p) => info(p.identity)?.name || p.name || t('call.someone');
+  const isVideo = call.video || camOn || remotes.some((p) => p.isCameraEnabled);
   const waiting = call.people.filter((p) => p.state === 'invited' && p.id !== meId);
   const status = stage === 'starting' ? t('call.starting') : stage === 'ringing' ? t('call.ringing') : stage === 'connecting' ? t('call.connecting') : stage === 'reconnecting' ? t('call.reconnecting')
     : call.kind !== 'direct' && !remotes.length ? t('call.alone') : duration((now - Date.parse(call.answeredAt ?? call.startedAt ?? now)) / 1000);
 
   const device = async (fn) => { try { await fn(); } catch (e) { say(t(e?.name === 'NotAllowedError' ? 'call.denied' : e?.name === 'NotFoundError' ? 'call.noDevice' : 'call.device')); } };
+  const toggleCam = async () => {
+    if (camBusy) return; setCamBusy(true);
+    try { await onCamera(!camOn); } catch (e) { say({ NotAllowedError: t('call.camDenied'), NotFoundError: t('call.camNone'), NotReadableError: t('call.busy') }[e?.name] ?? errorText(e, t)); }
+    setCamBusy(false);
+  };
   const flip = () => device(async () => {
     const track = local.getTrackPublication('camera')?.videoTrack; if (!track) return;
     const back = track.mediaStreamTrack.getSettings().facingMode === 'environment';
@@ -88,7 +96,7 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say 
         {audio}
         <View style={[styles.bar, { top: insets.top + space.sm }]} accessibilityRole="toolbar" accessibilityLabel={t('call.ongoing')}>
           <Pressable onPress={() => setSmall(false)} accessibilityRole="button" accessibilityLabel={t('call.expand')} style={styles.barMain}>
-            <Icon name={camOn ? 'video' : 'phone'} size={18} color="#fff" />
+            <Icon name={isVideo ? 'video' : 'phone'} size={18} color="#fff" />
             <AppText variant="label" color="#fff" numberOfLines={1} style={styles.shrink}>{call.title ?? t('call.call')}</AppText>
             <AppText variant="meta" color={colors.onPhotoLo}>{status}</AppText>
           </Pressable>
@@ -110,7 +118,11 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say 
         <Pressable onPress={() => setSmall(true)} accessibilityRole="button" accessibilityLabel={t('call.minimise')} style={styles.headBtn}><Icon name="chevronDown" size={24} color="#fff" /></Pressable>
         <View style={styles.headText}>
           <AppText variant="heading" color="#fff" numberOfLines={1}>{call.title ?? t('call.call')}</AppText>
-          <AppText variant="meta" color={stage === 'reconnecting' ? '#FFD28A' : colors.onPhotoLo} aria-live={stage === 'live' ? 'off' : 'polite'}>{status}</AppText>
+          <View style={styles.kind}>
+            <Icon name={isVideo ? 'video' : 'phone'} size={14} color={colors.onPhotoLo} />
+            <AppText variant="meta" color={colors.onPhotoLo}>{t(isVideo ? 'call.video' : 'call.audio')}  ·</AppText>
+            <AppText variant="meta" color={stage === 'reconnecting' ? '#FFD28A' : colors.onPhotoLo} aria-live={stage === 'live' ? 'off' : 'polite'}>{status}</AppText>
+          </View>
         </View>
         {call.kind !== 'direct' ? (
           <Pressable onPress={() => { setPeople(!people); setSound(false); }} accessibilityRole="button" accessibilityLabel={t('call.people')} aria-expanded={people} style={styles.headBtn}><Icon name="people" size={22} color="#fff" /></Pressable>
@@ -165,7 +177,7 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say 
 
       <View style={[styles.controls, { paddingBottom: insets.bottom + space.lg }]}>
         <CtlButton icon={micOn || !local ? 'mic' : 'micOff'} active={micOn || !local} pressed={!micOn} label={t(micOn || !local ? 'call.mute' : 'call.unmute')} onPress={() => device(() => local?.setMicrophoneEnabled(!micOn))} />
-        {videoAllowed ? <CtlButton icon={camOn || (!local && call.video) ? 'video' : 'videoOff'} active={camOn || !local} pressed={camOn} label={t(camOn ? 'call.camOff' : 'call.camOn')} onPress={() => device(() => local?.setCameraEnabled(!camOn))} /> : null}
+        {videoAllowed ? <CtlButton icon={camOn || (!local && call.video) ? 'video' : 'videoOff'} active={camOn || !local} pressed={camOn} label={t(camOn ? 'call.camOff' : 'call.camOn')} onPress={toggleCam} /> : null}
         {camOn && (cams > 1 || /Mobi|Android|iPhone|iPad/.test(navigator.userAgent)) ? <CtlButton icon="switchCamera" label={t('call.flip')} onPress={flip} /> : null}
         <CtlButton icon="speaker" label={t('call.sound')} onPress={() => { setSound(!sound); setPeople(false); }} />
         <CtlButton icon="hangup" danger label={t(stage === 'ringing' ? 'call.cancel' : 'call.hangUp')} onPress={onHangUp} />
@@ -211,6 +223,7 @@ export function CallNotice({ text, onClose }) {
 
 const styles = StyleSheet.create({
   full: { position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, zIndex: 900, backgroundColor: INK },
+  kind: { flexDirection: 'row', alignItems: 'center', gap: 5 },
   head: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: space.md, paddingBottom: space.md },
   headBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }, headText: { flex: 1, alignItems: 'center', minWidth: 0 },
   stage: { flex: 1, marginHorizontal: space.md, minHeight: 0 }, grid: { flex: 1, flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', alignContent: 'center' },

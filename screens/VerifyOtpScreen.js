@@ -46,7 +46,7 @@ export default function VerifyOtpScreen({ route, navigation }) {
       <AppText variant="title" style={styles.title}>Enter verification code</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>We sent a code to {phone}</AppText>
 
-      <TextInput
+      <TextInput dataSet={{ field: 'big' }}
         style={styles.input}
         placeholder="123456"
         placeholderTextColor={colors.textMute}

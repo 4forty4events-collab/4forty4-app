@@ -38,3 +38,7 @@ export function KeyboardAwareView({ children, style, offset = 0, dismissOnTap = 
 }
 
 const styles = StyleSheet.create({ flex: { flex: 1 } });
+
+// For a sheet or dialog with no scrolling of its own: never taller than what the keyboard
+// leaves, and scrolls inside when it would be.
+export const fitSheet = { maxHeight: '94%', ...(IS_WEB ? { overflow: 'auto', overscrollBehavior: 'contain' } : null) };

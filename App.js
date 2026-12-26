@@ -5,6 +5,7 @@ import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
 import { dismissBootScreen } from './lib/boot'
+import { startKeyboard } from './lib/web/keyboard'
 import { GestureRoot } from './components/ui/GestureRoot'
 import { NavigationContainer, DarkTheme, DefaultTheme, useNavigationContainerRef, StackActions, getPathFromState } from '@react-navigation/native'
 import { fontAssets, colors, isDark, useReducedMotion, useLayout } from './lib/theme'
@@ -499,6 +500,8 @@ function useWebFontsReady() {
 }
 const useNativeFonts = () => useFonts(fontAssets())[0]
 const useAppFonts = Platform.OS === 'web' ? useWebFontsReady : useNativeFonts
+
+startKeyboard()
 
 export default function App() {
   const fontsLoaded = useAppFonts()

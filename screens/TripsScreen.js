@@ -1,5 +1,6 @@
 import React, { useCallback, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
+import { MessagesButton } from '../components/social/MessagesButton';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { useQuery } from '@tanstack/react-query';
@@ -257,6 +258,7 @@ export default function TripsScreen({ navigation }) {
           <View style={{ flex: 1 }}>
             <AppText variant="display" accessibilityRole="header">{t('out.title')}</AppText>
           </View>
+          <MessagesButton userId={userId} />
           {userId ? <Button full={false} icon="plus" label={t('out.newOuting')} onPress={() => setCreateOpen(true)} /> : null}
         </View>
         <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
