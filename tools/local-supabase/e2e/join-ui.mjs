@@ -29,7 +29,7 @@ await chat(eve); ok('chat', 'they see the outing conversation', await see(eve, '
 await chat(ava, 'welcome'); ok('chat', 'and they hear back', await see(eve, 'welcome'));
 await tap(ava, /People on this outing/); ok('people', 'the organiser sees them at once, as going', await see(ava, 'Eve Test') && await see(ava, /^Going$/)); await ava.shot('q07-people');
 await ava.page.getByRole('link', { name: /Eve Test's profile/ }).last().click(); ok('people', 'a name in the list opens the profile', await until(() => url(ava).pathname === `/u/${id('eve')}`, 6000)); await ava.shot('q08-profile');
-await tap(ava, 'Follow'); ok('follow', 'and can be followed, no conditions', await see(ava, 'Following') && await until(() => psql(`select count(*) from follows where follower_id='${id('ava')}' and following_id='${id('eve')}'`) === '1'));
+await ava.btn('Follow').click(); ok('follow', 'and can be followed, no conditions', await see(ava, 'Following') && await until(() => psql(`select count(*) from follows where follower_id='${id('ava')}' and following_id='${id('eve')}'`) === '1'));
 
 // ---- a call, real sound
 await ava.go(`/outings/${trip}`); await eve.btn('Audio call').waitFor({ timeout: 25000 }); await tap(eve, 'Audio call');
