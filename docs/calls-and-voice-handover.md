@@ -1,7 +1,7 @@
 # Voice messages and calls: what is needed to switch them on
 
-Both are built and tested on an isolated local stack (`tools/local-supabase`). **Neither is on in
-production**: nothing here has been deployed.
+**Outing calls, sound only, are on in production since 26 Dec 2026** (see `release-rc3.md`). Voice messages
+are not: their function and private bucket are not set up.
 
 ## Voice messages
 1. Apply `20261225180000_group_conversations.sql`, then `20261226110000_voice_notes.sql`.

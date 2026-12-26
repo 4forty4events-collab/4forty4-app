@@ -6,7 +6,7 @@ merged on `design/foundation`, on prelaunch previews, awaiting a release candida
 **Open** · **Blocked** (needs owner action, credentials or money) · **Needs approval**
 (production migration or data change).
 
-Production today: Cloudflare deployment `19947239` = `release/calls` @ `2618bb2` (26 Dec 2026), calls off.
+Production today: Cloudflare deployment `753af79a` = `feature/join-and-participate` @ `c298ed0` (26 Dec 2026), outing sound calls on.
 Rollback: `4565fe7a` (= `57d3cd9`).
 
 ## Evidence base (25 Dec 2026)

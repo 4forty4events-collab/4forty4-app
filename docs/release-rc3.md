@@ -1,3 +1,17 @@
+# Joining outings release
+
+**Released 26 Dec 2026** from `feature/join-and-participate` @ c298ed0. Web deployment `753af79a`.
+- Database: `20261226015026_public_profiles_read_only` (applied separately), then `20261226160000_join_outings`. No function changed.
+- **Outing calls are ON**, sound only: `enabled = true`, `allowed_kinds = {outing}`, `video_allowed = false`.
+- Not yet done: a call between two real accounts on the live site (the owner is doing it).
+
+Undo, in this order:
+1. Calls off, ending live ones within a minute: `update call_settings set enabled = false;`
+2. Web: Cloudflare Pages, back to `71d33b4d` (it was tested on the changed database).
+3. Only if needed: `supabase/rollbacks/20261226160000_join_outings.rollback.sql`. People who joined stay; chat stays closed to outsiders.
+
+Backups are outside the repo. Both the full backup and the data snapshot were loaded into a throwaway database to prove they restore.
+
 # RC3 release
 
 **Released 26 Dec 2026**, calls switched off: steps 1-6, function `call-token`, web deployment `19947239`
