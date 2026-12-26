@@ -5,7 +5,9 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useFocusEffect } from '@react-navigation/native';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
 import { useSession } from '../providers/SessionProvider';
-import { useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
+import { PersonLink } from '../components/common/PersonLink';
+import { SignInNeeded } from '../components/common/SignInNeeded';
+import { usePublicProfile, useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
 import { CoverImage } from '../components/ui/CoverImage';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
@@ -31,11 +33,12 @@ import { useLocale } from '../providers/LocaleProvider';
 // unconditionally. A cold opener with no origin needs earned explorer status, and the
 // database says no if it isn't there — we surface that refusal as progress, not an error.
 export default function DmThreadScreen({ navigation, route }) {
-  const { session } = useSession();
+  const { session, loading: sessionLoading } = useSession();
   const { t } = useLocale();
   const meId = session?.user?.id ?? null;
   const otherUserId = route?.params?.otherUserId ?? null;
-  const otherName = route?.params?.otherName || t('dm.chat');
+  const { data: other } = usePublicProfile(otherUserId);
+  const otherName = other?.full_name || route?.params?.otherName || t('dm.chat');
   const origin = route?.params?.origin ?? null;  // { postId, placeName } | null
 
   const { data: messages = [], isLoading } = useThread(meId, otherUserId);
@@ -148,6 +151,8 @@ export default function DmThreadScreen({ navigation, route }) {
     });
   };
 
+  if (!meId && !sessionLoading) return <SignInNeeded navigation={navigation} text={t('dm.signedOut')} />;
+
   // Unsend is the sender's alone (enforced by RLS); long-press opens the confirm.
   const confirmUnsend = (m) => {
     if (!m.mine) return;
@@ -226,7 +231,7 @@ export default function DmThreadScreen({ navigation, route }) {
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
           {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => leave(navigation)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
-          <AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText>
+          <PersonLink userId={otherUserId} name={otherName} style={{ flex: 1 }}><AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText></PersonLink>
           <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName} />
           {otherUserId && otherUserId !== meId ? (
             <Pressable onPress={() => setSafetyOpen(true)} hitSlop={12} style={styles.headerAction}
@@ -258,7 +263,7 @@ export default function DmThreadScreen({ navigation, route }) {
           <View style={styles.center}>
             <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
             <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>
-              {origin?.placeName ? t('dm.askPlace') : t('dm.sayHello')}
+              {mode === 'refused' ? '' : origin?.placeName ? t('dm.askPlace') : t('dm.sayHello')}
             </AppText>
           </View>
         ) : (
@@ -344,7 +349,7 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.bgBase },
   flex: { flex: 1 },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
-  headerTitle: { flex: 1, textAlign: 'center' },
+  headerTitle: { textAlign: 'center' },
   headerAction: { width: 40, alignItems: 'flex-end' },
   requestBar: { paddingHorizontal: space.base, paddingVertical: space.sm, gap: 3, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line },
   requestText: { lineHeight: 16 },

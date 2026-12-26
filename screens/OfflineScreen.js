@@ -15,6 +15,7 @@ import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { CoverImage } from '../components/ui/CoverImage';
 import { useSession } from '../providers/SessionProvider';
+import { errorText } from '../lib/i18n/errors';
 import { useLocale } from '../providers/LocaleProvider';
 import { readSnapshot } from '../lib/offline/offlinePack';
 import { downloadPack, removePack, readPack, isUpcomingTrip, storageEstimate, PHOTO_CAP } from '../lib/offline/download';
@@ -69,7 +70,7 @@ export default function OfflineScreen({ navigation }) {
       await downloadPack({ userId, onStep: setBusy });
       await load();
     } catch (e) {
-      setMsg(t('off.failed', { msg: String(e?.message ?? e) }));
+      setMsg(t('off.failed', { msg: errorText(e, t) }));
     } finally { setBusy(null); }
   };
   const remove = async () => {

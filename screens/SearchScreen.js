@@ -47,6 +47,8 @@ export default function SearchScreen({ navigation, route }) {
   const asked = route.params?.category;
   const [filters, setFilters] = useState(() => (asked ? { ...DEFAULT_FILTERS, category: asked } : DEFAULT_FILTERS));
   useEffect(() => { if (asked) setFilters((f) => ({ ...f, category: asked })); }, [asked]);
+  const askedKind = route.params?.kind; // "Find people" opens on people
+  useEffect(() => { if (askedKind) setFilters((f) => ({ ...f, kind: askedKind })); }, [askedKind]);
   const [intent, setIntent] = useState(null);     // INTENTS key
   const [areaKey, setAreaKey] = useState(null);
   const [view, setView] = useState('list');       // 'list' | 'map'

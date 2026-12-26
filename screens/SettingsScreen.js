@@ -7,6 +7,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useCalls } from '../lib/calls/CallContext';
+import { errorText } from '../lib/i18n/errors';
 import { useLocale } from '../providers/LocaleProvider';
 import { supabase } from '../lib/supabase';
 import { deleteAccount } from '../lib/profile/profileRepository';
@@ -77,7 +78,7 @@ export default function SettingsScreen({ navigation }) {
       navigation.navigate('Main');
     } catch (e) {
       setDeleting(false);
-      setError(e?.message ?? t('settings.deleteError'));
+      setError(errorText(e, t) || t('settings.deleteError'));
     }
   };
 

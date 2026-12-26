@@ -51,7 +51,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
       setDoneTitle(tr.title);
       setTimeout(close, 1500);
     } catch (e) {
-      setError(e?.message ?? t('misc.couldNotAdd'));
+      setError(errorText(e, t));
       setBusyId(null);
     }
   };
@@ -79,7 +79,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
       setSuggested(t(r.alreadyThere ? 'travel.alreadySuggested' : 'travel.suggested', { trip: tr.title }));
       setTimeout(close, 1400);
     } catch (e) {
-      setError(e?.message ?? t('misc.couldNotSuggest'));
+      setError(errorText(e, t));
       setBusyId(null);
     }
   };

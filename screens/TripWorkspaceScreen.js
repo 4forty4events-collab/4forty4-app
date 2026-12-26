@@ -372,7 +372,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   const confirmCancelOuting = () => {
     const next = isCancelled ? 'active' : 'cancelled';
-    const doIt = () => setStatus.mutate(next);
+    const doIt = () => setStatus.mutate(next, { onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) });
     if (next === 'active') { doIt(); return; }
     const msg = t('out.cancelQ');
     Alert.alert(t('out.cancelOuting'), msg, [
@@ -633,6 +633,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     return (
       <View style={mine ? styles.msgWrapMine : styles.msgWrapTheirs}>
         <Pressable
+          // A press works too: nobody finds a long press with a mouse.
+          onPress={canChat ? () => setActionMsgId(open ? null : m.id) : undefined}
           onLongPress={canChat ? () => setActionMsgId(open ? null : m.id) : undefined}
           delayLongPress={300}
           style={[styles.msgRow, mine ? styles.msgMine : styles.msgTheirs]}

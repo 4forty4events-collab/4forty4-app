@@ -17,6 +17,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from '@react-navigation/native';
 import { CATEGORY_COLORS } from '../lib/categories';
+import { errorText } from '../lib/i18n/errors';
 import { useSession } from '../providers/SessionProvider';
 import { fetchListingById } from '../lib/feed';
 import { getSaveState, addSave, removeSave, setSaveList as setSaveListRemote } from '../lib/saves';
@@ -651,7 +652,7 @@ export default function ListingDetailScreen({ route, navigation }) {
               loading={claim.isPending}
               onPress={() => claim.mutate(
                 { organizerId: myOrganizer.id, venueId: item.id },
-                { onSuccess: () => { setClaimedLocal(true); Alert.alert(t('organizer.claimSuccess')); }, onError: (e) => Alert.alert('Error', String(e.message ?? e)) },
+                { onSuccess: () => { setClaimedLocal(true); Alert.alert(t('organizer.claimSuccess')); }, onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) },
               )}
               style={styles.claimButton}
             />

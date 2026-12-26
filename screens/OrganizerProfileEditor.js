@@ -9,6 +9,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
+import { errorText } from '../lib/i18n/errors';
 import { useLocale } from '../providers/LocaleProvider';
 import { uploadBlobToR2 } from '../lib/r2';
 import { useSaveOrganizer } from '../lib/organizer/hooks';
@@ -56,7 +57,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
 
   const pickImage = async (which) => {
     const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (!perm.granted) { Alert.alert('Permission needed', 'Allow photo access.'); return; }
+    if (!perm.granted) { Alert.alert(t('ui.photoPerm')); return; }
     const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.85 });
     if (res.canceled) return;
     const asset = res.assets[0];
@@ -66,7 +67,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
       const url = await uploadBlobToR2(blob, asset.mimeType ?? 'image/jpeg');
       (which === 'logo' ? setLogoUrl : setCoverUrl)(url);
     } catch (e) {
-      Alert.alert('Upload failed', String(e.message ?? e));
+      Alert.alert(t('err.title'), errorText(e, t));
     } finally {
       setUploading(null);
     }
@@ -76,7 +77,7 @@ export default function OrganizerProfileEditor({ route, navigation }) {
     if (!name.trim()) return;
     save.mutate(
       { name: name.trim(), description, logoUrl, coverUrl, contactEmail, contactPhone, contactWhatsapp, website, instagram, market },
-      { onSuccess: () => leave(navigation), onError: (e) => Alert.alert('Could not save', String(e.message ?? e)) },
+      { onSuccess: () => leave(navigation), onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) },
     );
   };
 

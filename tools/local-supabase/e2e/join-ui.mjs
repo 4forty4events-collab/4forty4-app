@@ -57,4 +57,5 @@ psql(`update collaborative_trips set status='completed' where id='${trip}'`); aw
 psql(`update collaborative_trips set status='active' where id='${trip}'`); await guest.go(`/outings/${trip}`); await guest.btn('Join outing').waitFor(); await guest.ctx.setOffline(true); await tap(guest, 'Join outing'); ok('network', 'joining without a connection says why', await see(guest, /Couldn't reach Purday/, 20000)); await guest.shot('q20-offline');
 await guest.ctx.setOffline(false); await sleep(800); await tap(guest, 'Join outing'); ok('network', 'and works when it is back', await guest.page.getByRole('tab', { name: 'Chat' }).waitFor({ timeout: 10000 }).then(() => true, () => false));
 ok('app', 'no page errors, nothing left the machine', consoleErrors.length === 0 && [...outside].every((h) => !/supabase|purday/.test(h)), { consoleErrors: consoleErrors.slice(0, 5), outside: [...outside] });
+psql(`delete from follows where '${id('eve')}' in (follower_id, following_id)`); // later suites need Eve to know nobody
 await close(); finish('JOINING IN THE BROWSER');

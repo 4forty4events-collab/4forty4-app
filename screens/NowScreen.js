@@ -26,6 +26,7 @@ import { useMarketClock, useHoursVenues } from '../lib/moment/hooks';
 import { buildChain, pickRightNow, momentOf, clockAt, walkingRouteUrl, openFor } from '../lib/moment/moment';
 import { MARKET_CENTRES } from '../lib/radar/useRadarScan';
 import { CATEGORY_COLORS } from '../lib/categories';
+import { errorText } from '../lib/i18n/errors';
 import { createGroupTrip, addTripItems } from '../lib/coordination/coordinationRepository';
 import { useQueryClient } from '@tanstack/react-query';
 import { useTaste } from '../lib/taste/useTaste';
@@ -106,7 +107,7 @@ export default function NowScreen({ navigation, route }) {
       qc.invalidateQueries({ queryKey: ['trips', userId] });
       setSavedTrip(trip);
     } catch (e) {
-      setSaveErr(String(e?.message ?? e));
+      setSaveErr(errorText(e, t));
     } finally { setSaving(false); }
   };
 

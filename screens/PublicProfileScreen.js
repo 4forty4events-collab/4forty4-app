@@ -36,9 +36,8 @@ function CountStat({ n, label, onPress }) {
 // person experience the world?", not "how popular are they?". Follower counts are still
 // here but demoted below it.
 //
-// Note what is deliberately absent: there is no Message button. In Purday a conversation
-// starts FROM an experience ("Ask about this" on a post), so a profile is never an entry
-// point for a cold DM — a rule the database enforces too (see enforce_explorer_chat).
+// Message opens the conversation. Someone they don't know yet can only be sent one request,
+// which waits until they accept: the database decides (message_permission).
 // On your own profile the passport is followed by the progression ladder.
 export default function PublicProfileScreen({ route, navigation }) {
   const { session } = useSession();
@@ -126,6 +125,7 @@ export default function PublicProfileScreen({ route, navigation }) {
 
           <View style={styles.acts}>
             {isSelf ? null : <FollowButton isFollowing={isFollowing} loading={!!viewerId && !stats} onPress={onFollow} />}
+            {isSelf ? null : <Button label={t('pp.message')} icon="comment" variant="secondary" full={false} onPress={() => navigation.navigate(viewerId ? 'DmThread' : 'SignIn', viewerId ? { otherUserId: userId, otherName: name } : undefined)} />}
             <Button label={t('join.shareProfile')} icon="share" variant="secondary" full={false} onPress={onShare} />
           </View>
 

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { View, StyleSheet, Pressable } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { errorText } from '../../lib/i18n/errors';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useUpcomingBirthdays, useCreateSurprise } from '../../lib/birthdays';
@@ -37,7 +38,7 @@ export function BirthdaysAhead({ userId, market, navigation }) {
       const trip = await create.mutateAsync({ surprise, honoreeId: p.id, title: t('bd.outingTitle', { name: p.name ?? t('bd.friend') }), date: p.onDate, market });
       navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) {
-      setError(e?.message ?? t('bd.couldNotPlan'));
+      setError(errorText(e, t) || t('bd.couldNotPlan'));
     } finally { setBusy(null); }
   };
 

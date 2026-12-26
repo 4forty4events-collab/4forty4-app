@@ -198,6 +198,10 @@ function addressParams(name, params) {
   if (!params) return params;
   // An outing's address is only the outing: not your role in it, nor which tab was open.
   if (name === 'TripWorkspace') return { tripId: params.tripId };
+  // Likewise a conversation: no names or drafted words in an address.
+  if (name === 'DmThread') return { otherUserId: params.otherUserId };
+  if (name === 'GroupThread') return { groupId: params.groupId };
+  if (name === 'FollowList') return { userId: params.userId, mode: params.mode };
   const out = {};
   const item = params.item && typeof params.item === 'object' ? params.item : null;
   if (name === 'ListingDetail' && item && params.id == null && item.id) {
@@ -255,6 +259,13 @@ const linking = {
       ComposeMoment: 'share',
       Notifications: 'notifications',
       Conversations: 'messages',
+      MessageRequests: 'messages/requests',
+      DmThread: 'messages/with/:otherUserId',
+      GroupThread: 'messages/group/:groupId',
+      TagRequests: 'tag-requests',
+      Activity: 'activity',
+      FollowList: 'u/:userId/:mode',
+      ComposeStory: 'story/new',
       Enquiries: 'enquiries',
       CallHistory: 'calls',
       Calendar: 'calendar',
@@ -274,7 +285,7 @@ const linking = {
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
   Architect: 'Plan an outing', DailyPulse: 'Events', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
-  Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
+  Support: 'Help & support', Conversations: 'Messages', MessageRequests: 'Message requests', TagRequests: 'Tag requests', Activity: 'Activity', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', Join: 'Invitation', BlueprintPreview: 'Plan to copy', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
   ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',

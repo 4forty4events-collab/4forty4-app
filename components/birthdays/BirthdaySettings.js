@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { View, StyleSheet, TextInput, Pressable, Linking, Platform } from 'react-native';
 import { webBase } from '../../lib/share';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
+import { errorText } from '../../lib/i18n/errors';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useMyBirthday, useSaveMyBirthday, validBirthday } from '../../lib/birthdays';
@@ -28,7 +29,7 @@ export function BirthdaySettings({ userId, Row, sectionStyle, groupStyle, divide
     const d = Number(dText);
     if (!m || !dText) return; // wait for both
     if (!validBirthday(m, d)) { setError(t('bd.badDate')); return; }
-    save.mutate({ month: m, day: d }, { onError: (e) => setError(e?.message ?? t('bd.couldNotSave')) });
+    save.mutate({ month: m, day: d }, { onError: (e) => setError(errorText(e, t) || t('bd.couldNotSave')) });
   };
   const has = !!(data.month && data.day);
 

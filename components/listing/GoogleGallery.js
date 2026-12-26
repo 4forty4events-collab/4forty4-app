@@ -6,6 +6,7 @@
 import React, { useEffect, useState } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors } from '../../lib/theme';
+import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
 import { CoverImage } from '../ui/CoverImage';
 import { GoogleCredit } from '../ui/VenuePhoto';
@@ -13,6 +14,7 @@ import { googlePhoto, googlePhotosStopped } from '../../lib/images/googlePhoto';
 import { LtrBox } from '../ui/Direction';
 
 export function GoogleGallery({ venueId, ratio = 4 / 3, maxHeight, color, label, fallback }) {
+  const { t } = useLocale();
   const [at, setAt] = useState(0);
   const [photos, setPhotos] = useState({}); // index -> result
   const [first, setFirst] = useState(googlePhotosStopped() ? 'none' : 'loading');
@@ -39,11 +41,11 @@ export function GoogleGallery({ venueId, ratio = 4 / 3, maxHeight, color, label,
       {cur ? <GoogleCredit result={cur} /> : null}
       {count > 1 ? (
         <LtrBox style={styles.nav}>
-          <Pressable onPress={() => go(-1)} disabled={at === 0} accessibilityRole="button" accessibilityLabel="Previous photo" style={[styles.btn, at === 0 && styles.off]}>
+          <Pressable onPress={() => go(-1)} disabled={at === 0} accessibilityRole="button" accessibilityLabel={t('ui.prevPhoto')} style={[styles.btn, at === 0 && styles.off]}>
             <Icon name="back" size={18} color="#FFFFFF" />
           </Pressable>
           <AppText variant="caption" color="#FFFFFF" style={styles.count} accessibilityLiveRegion="polite">{`${at + 1} / ${count}`}</AppText>
-          <Pressable onPress={() => go(1)} disabled={at >= count - 1} accessibilityRole="button" accessibilityLabel="Next photo" style={[styles.btn, at >= count - 1 && styles.off]}>
+          <Pressable onPress={() => go(1)} disabled={at >= count - 1} accessibilityRole="button" accessibilityLabel={t('ui.nextPhoto')} style={[styles.btn, at >= count - 1 && styles.off]}>
             <Icon name="forward" size={18} color="#FFFFFF" />
           </Pressable>
         </LtrBox>

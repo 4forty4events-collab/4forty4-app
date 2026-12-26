@@ -4,6 +4,7 @@ import Constants from 'expo-constants';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
+import { useLocale } from '../../providers/LocaleProvider';
 import { darkMapStyle } from './mapStyle';
 import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
 import { imageVariant } from '../../lib/images/variants';
@@ -58,6 +59,7 @@ export function ExploreMap({
   items, experiences, center, radiusM = 5000,
   onOpenItem, onOpenExperience, onViewportChange,
 }) {
+  const { t } = useLocale();
   const mapRef = useRef(null);
   const [selected, setSelected] = useState(null);
   const [selectedExp, setSelectedExp] = useState(null);
@@ -150,7 +152,7 @@ export function ExploreMap({
         </View>
       ) : null}
 
-      <Pressable accessibilityRole="button" style={styles.recenter} onPress={recenter} hitSlop={8} accessibilityLabel="Recenter">
+      <Pressable accessibilityRole="button" style={styles.recenter} onPress={recenter} hitSlop={8} accessibilityLabel={t('ui.recenter')}>
         <Icon name="pin" size={20} color={colors.textHi} />
       </Pressable>
 

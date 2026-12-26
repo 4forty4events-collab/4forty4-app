@@ -1,8 +1,8 @@
+import { useLocale } from '../../providers/LocaleProvider';
 import React, { useMemo } from 'react';
 import { useRecentlyViewed } from '../../lib/discovery/hooks/useRecentlyViewed';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { discoveryService } from '../../lib/discovery/services/discoveryService';
-import { categoryLabel } from '../../lib/categories';
 import { ShelfView } from './ShelfView';
 
 // A disabled hook still needs a well-formed (empty) query; this keeps its cache key
@@ -15,6 +15,7 @@ const EMPTY_QUERY = {};
 // existing engine (topRated + interactions) — no new data path. Hidden until there's
 // enough history to infer a lean.
 export function ContinueExploringShelf({ userId, market, onPressItem }) {
+  const { t } = useLocale();
   const { data: recent } = useRecentlyViewed(userId, market);
 
   const topCategory = useMemo(() => {
@@ -45,8 +46,8 @@ export function ContinueExploringShelf({ userId, market, onPressItem }) {
 
   return (
     <ShelfView
-      title={`More ${categoryLabel(topCategory)}`}
-      subtitle="Because you’ve been exploring"
+      title={t('ui.moreOf', { c: t(`now.c_${topCategory}`) })}
+      subtitle={t('ui.exploring')}
       items={fresh}
       isLoading={isLoading}
       onPressItem={onPressItem}

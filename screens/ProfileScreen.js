@@ -9,7 +9,9 @@ import { blobFromUri, uploadBlobToR2 } from '../lib/r2';
 import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
-import { webBase } from '../lib/share';
+import { webBase, profileLink, shareContent } from '../lib/share';
+import { errorText } from '../lib/i18n/errors';
+import { useSettings, useUpdateSettings } from '../lib/profile/hooks';
 import { CATEGORIES, CATEGORY_COLORS } from '../lib/categories';
 import { AuthGateway } from '../components/auth/AuthGateway';
 import { CreatorStats } from '../components/community/CreatorStats';
@@ -53,6 +55,12 @@ export default function ProfileScreen({ navigation }) {
   const { data: followStats } = useFollowStats(userId);
   const updateProfile = useUpdateProfile(userId);
   const updateAvatar = useUpdateAvatar(userId);
+  const { data: settings } = useSettings(userId);
+  const updateSettings = useUpdateSettings(userId);
+  const shareProfile = async () => {
+    const r = await shareContent({ title: profile?.full_name ?? 'Purday', text: t('join.profileText', { name: profile?.full_name ?? t('pp.explorer') }), url: profileLink(userId) });
+    if (r === 'copied') Alert.alert(t('join.copied'));
+  };
   const [avatarUploading, setAvatarUploading] = useState(false);
 
   // Pick a photo, square-crop it (native editor), normalize to 512² + compress,
@@ -193,6 +201,17 @@ export default function ProfileScreen({ navigation }) {
             <AppText variant="label" color={colors.accent2}>{t('pp.activity')}</AppText>
           </TouchableOpacity>
         </View>
+
+        <View style={styles.reach}>
+          <Button label={t('join.shareProfile')} icon="share" variant="secondary" full={false} onPress={shareProfile} />
+          <Button label={t('pp.findPeople')} icon="search" variant="secondary" full={false} onPress={() => navigation.navigate('Search', { kind: 'people' })} />
+        </View>
+        {settings && settings.profileVisibility !== 'public' ? (
+          <View style={styles.hiddenNote}>
+            <AppText variant="meta" color={colors.textLo} style={{ flex: 1, minWidth: 200 }}>{t('pp.hiddenNote')}</AppText>
+            <Button label={t('pp.letFind')} variant="ghost" full={false} loading={updateSettings.isPending} onPress={() => updateSettings.mutate({ profileVisibility: 'public' }, { onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) })} />
+          </View>
+        ) : null}
 
         <CreatorStats userId={userId} />
     </>
@@ -344,6 +363,8 @@ const styles = StyleSheet.create({
   statTile: { flex: 1, paddingVertical: space.md, borderTopWidth: 2, borderTopColor: colors.textHi },
   statLabel: { marginTop: 3 },
   topCat: { marginTop: 6 },
+  reach: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, marginTop: space.md },
+  hiddenNote: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm, marginTop: space.md },
   followRow: { flexDirection: 'row', alignItems: 'center', gap: space.xl, marginTop: space.md },
   followStat: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   activityLink: { marginStart: 'auto', gap: 5 },

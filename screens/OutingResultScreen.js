@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { leave } from '../lib/leave';
 import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { errorText } from '../lib/i18n/errors';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { composeOuting, restoreOuting } from '../lib/plans';
@@ -86,7 +87,7 @@ export default function OutingResultScreen({ route, navigation }) {
       r.picked.forEach((x) => seen.current.add(`${x.kind}-${x.id}`));
       setResult(r);
     } catch (e) {
-      setError(e?.message ?? t('arch.buildErr'));
+      setError(errorText(e, t) || t('arch.buildErr'));
     } finally {
       setLoading(false);
     }
@@ -110,7 +111,7 @@ export default function OutingResultScreen({ route, navigation }) {
       if (spec.budget > 0) await setTripBudget(trip.id, spec.budget, spec.currency).catch(() => {});
       navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) {
-      Alert.alert(t('arch.saveErr'), String(e?.message ?? e));
+      Alert.alert(t('arch.saveErr'), errorText(e, t));
     } finally {
       setSaving(false);
     }

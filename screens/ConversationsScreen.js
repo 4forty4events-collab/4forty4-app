@@ -159,7 +159,8 @@ export default function ConversationsScreen({ navigation }) {
           ListEmptyComponent={(
             <View style={styles.center}>
               <AppText variant="body" color={colors.textLo} style={styles.emptyText}>{t('dm.none')}</AppText>
-              <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>{t('dm.replyStart')}</AppText>
+              <AppText variant="meta" color={colors.textMute} style={styles.emptyText}>{t('pp.dmStart')}</AppText>
+              <Button label={t('pp.findPeople')} icon="search" full={false} onPress={() => navigation.navigate('Search', { kind: 'people' })} style={{ marginTop: space.base }} />
             </View>
           )}
         />

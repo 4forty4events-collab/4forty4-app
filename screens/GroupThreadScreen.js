@@ -6,6 +6,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { AppText, colors, space, radius, TAP } from '../lib/theme';
+import { SignInNeeded } from '../components/common/SignInNeeded';
 import { PersonLink } from '../components/common/PersonLink';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
@@ -32,7 +33,7 @@ export default function GroupThreadScreen({ navigation, route }) {
   const { groupId } = route?.params ?? {};
   const { t } = useLocale();
   const insets = useSafeAreaInsets();
-  const { session } = useSession();
+  const { session, loading: sessionLoading } = useSession();
   const meId = session?.user?.id ?? null;
   const { data: group, isLoading: groupLoading } = useGroup(groupId);
   const { data: messages = [], isLoading } = useGroupMessages(groupId, meId);
@@ -98,6 +99,7 @@ export default function GroupThreadScreen({ navigation, route }) {
     );
   };
 
+  if (!meId && !sessionLoading) return <SignInNeeded navigation={navigation} text={t('dm.signedOut')} />;
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.topBar}>
