@@ -1,7 +1,16 @@
 # Voice messages and calls: what is needed to switch them on
 
-**Outing calls, sound only, are on in production since 26 Dec 2026** (see `release-rc3.md`). Voice messages
-are not: their function and private bucket are not set up.
+**Calls: sound and video, one-to-one, group and outing** (`release-rc3.md` says what is live). Voice messages are
+not live: their private bucket doesn't exist and the Cloudflare token in `.env` isn't allowed to create it.
+
+## Limits on calls and video
+LiveKit's free Build plan: 5,000 participant-minutes, 50 GB downstream a month, shared by all free projects on the
+account. At the limit calls fail; there is no bill. https://docs.livekit.io/deploy/admin/quotas-and-limits/
+Purday stops earlier (`call_settings`): 4,500 participant-minutes, `monthly_data_mb` 40,000 (an estimate: 0.11 MB/s for a
+one-to-one picture, 0.065 in a group, 0.006 for a voice), 6 cameras a call, 2 hours a person a day, 20 calls at once.
+40 GB is about 50 hours of one-to-one video. When it runs out cameras go off and the call goes on.
+Who can ring whom: someone who has written to you or accepted your message request. Blocks, "Allow calls" off and mutes are respected.
+Video off: `update call_settings set video_allowed = false;`  All calls off: `update call_settings set enabled = false;`
 
 ## Voice messages
 1. Apply `20261225180000_group_conversations.sql`, then `20261226110000_voice_notes.sql`.
