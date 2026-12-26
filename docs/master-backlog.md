@@ -93,11 +93,15 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 40 | Discover by kind of day out; trips around Algeria | **Live** 26 Dec | EN, FR, AR |
 | 41 | Rights to the 1,092 covers from Google Maps | **Decision** (owner) | live since before this work |
 | 42 | DZ Event has a free official API | **Blocked** (owner) | needs the owner's account; its pages are read meanwhile |
-| 43 | Covers are stored at full size (one is 4.1 MB) | Open | the image optimisation run is still deferred |
-| 44 | Event reader: ranges without a year, per-departure price and return, hall in the text, repeats, contradictions | Open; **before either switch goes on** | list in `docs/release-discover-rc2.md` |
-| 45 | "Listed on" names the agency, though the page is a listing site's (HayyaDZ, Algeria Virtual Travel) | Open | the link itself is right |
-| 46 | An event hall is matched to our listing only by exact name, so known halls get a second, hidden record | Open | 37 made on 26 Dec |
-| 47 | 125 listings queued for a person; 8 uncertain events waiting on Find events | Owner or editor | |
+| 43 | Covers are stored at full size (one is 4.1 MB) | **No change needed** | delivered as AVIF at the size shown: 16 KB on cards, 45 KB on pages (24 of 24 measured) |
+| 44 | Event reader: ranges without a year, per-departure price and return, hall in the text, repeats, contradictions | Done (RC3, not deployed) | 82 judged pages: nothing wrong published, 3 held too strictly |
+| 45 | "Listed on" names the agency, though the page is a listing site's | Done (RC3, not deployed) | organiser, listing and booking are separate |
+| 46 | An event hall is matched only by exact name | Done (RC3, not deployed) | by name without accents or punctuation, in the same town |
+| 47 | 125 listings queued; 8 uncertain events | Decided (RC3, not applied) | 100 kept, 17 hidden, 8 moved; the 8 events stay unpublished |
+| 48 | Planner saw only the first 1,000 of 3,094 places | Done (RC3, not deployed) | **live in production until the release**; the area counts had the same limit |
+| 49 | About 510 invented category prices shown as "≈" | Done (RC3, not deployed) | hidden in the app, rows kept |
+| 50 | Few hours (735), menus (39) and prices (6) | Open: the planner's real limit | needs owners, menus read from own sites, or people's reports |
+| 51 | Instagram on a schedule | **Blocked** (owner) | Meta app: `IG_GRAPH_TOKEN`, `IG_BUSINESS_USER_ID` |
 
 ## Release candidates
 

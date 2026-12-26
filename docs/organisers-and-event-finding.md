@@ -1,5 +1,7 @@
 # Organisers, and finding their events
 
+> Changed by RC3 (`docs/release-discover-rc3.md`, not deployed): every fact is checked against the event's own page, doubtful finds need a written reason, unchanged pages are skipped, history is kept, and agencies' posts are read from Admin > Agencies.
+
 **Organisers are not venues.** `organiser_directory` holds who puts things on: agencies, ticket sellers, cultural bodies, race calendars. One row per organiser, merged by website, Instagram handle, or name and town. Visitors see `listed` rows at `/organisers`; `unverified` rows (known only from a map lead) wait for an admin.
 
 Seed (`tools/discovery/release/organisers.sql`, local file, not in git): 899 organisers, 593 listed, 306 unverified, 502 with a website, 64 with Instagram. 160 repeated entries were merged. 18 were found outside the catalogue (`tools/discovery/config/organisers.json`, each with its source).
@@ -21,7 +23,7 @@ From the owner's computer: `events-scan.mjs`, `events-verify.mjs` (a second, ind
 - Admins only; it publishes nothing by itself unless the owner turns that on.
 - Obeys robots.txt, waits 0.7 s between requests to a site, at most 4 list pages and 12 item pages per organiser.
 - Refuses private addresses, odd ports, and redirects to them.
-- No Instagram or Facebook scraping. Paste the post in *Add listing*. Reading Instagram automatically needs the owner's Meta app (Graph API).
+- Instagram: on a schedule only through Meta's API (owner's Meta app); on request through the posts service, public business profiles only, at most 40 collections a day. Facebook: paste the post in *Agencies*. No sign-in, no private accounts, no comments, no messages.
 - Images are never copied.
 - A date without a year counts only when its weekday settles the year. A missing time stays missing.
 

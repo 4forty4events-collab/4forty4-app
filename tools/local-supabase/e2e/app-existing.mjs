@@ -16,7 +16,7 @@ const trip = Array.isArray(data) ? data[0] : data;
 const add = await ava.client.rpc('add_trip_participant', { p_trip: trip.id, p_user: id('cleo'), p_role: 'editor' }); ok(13, 'outing invite works', !add.error, add.error?.message ?? 'ok');
 ok(13, 'and still notifies', psql(`select count(*) from notifications where user_id='${id('cleo')}' and type='trip_invite' and payload->>'tripId'='${trip.id}'`) === '1');
 await Promise.all([ava.go(`/outings/${trip.id}`), cleo.go(`/outings/${trip.id}`)]);
-const box = (p) => p.page.getByPlaceholder('Message, or ask AI…').filter({ visible: true }).first();
+const box = (p) => p.page.getByPlaceholder(/^Message/).filter({ visible: true }).first();
 await Promise.all([box(ava).waitFor(), box(cleo).waitFor()]); await sleep(3500);
 t = Date.now(); await box(ava).fill(`trip ${tag}`); await ava.btn('Send').click();
 ok(13, 'outing chat arrives live', await cleo.sees(`trip ${tag}`, 6000), `${Date.now() - t} ms`); await cleo.shot('13-outing-cleo');

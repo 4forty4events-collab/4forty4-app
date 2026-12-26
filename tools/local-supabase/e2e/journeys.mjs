@@ -26,7 +26,7 @@ await dan.go('/organisers'); await D.getByLabel('Search by name or town').fill('
 await chip(dan, 'Add to outing'); await chip(dan, 'New outing with this'); await D.waitForURL(/outings\//, { timeout: 15000 }); await sleep(1500); const trip = psql(`select id from collaborative_trips where title = 'Essai Dunes de Taghit'`);
 ok('agency', 'a four-day trip makes a four-day outing', psql(`select end_date - start_date + 1 from collaborative_trips where id = '${trip}'`) === '4');
 ok('friends', 'a new outing offers the invitation straight away', await dan.sees(/Your outing is ready/)); await chip(dan, 'Done'); await D.getByRole('button', { name: /people|Together|going/i }).first().click(); await D.getByRole('button', { name: 'Add Ben Test' }).click(); ok('friends', 'a friend is added from the outing', await until(() => psql(`select count(*) from trip_participants where trip_id = '${trip}' and user_id = '${id('ben')}'`) === '1', 8000)); await dan.shot('j03-people');
-await ben.go('/outings'); ok('friends', 'the friend sees it among their outings', await ben.sees('Essai Dunes de Taghit')); await tap(ben, 'Essai Dunes de Taghit'); await ben.page.getByRole('tab', { name: /Chat/ }).click(); await ben.page.getByRole('textbox').last().waitFor();
+await ben.go('/outings'); ok('friends', 'the friend sees it among their outings', await ben.sees('Essai Dunes de Taghit')); await sleep(1500); await tap(ben, 'Essai Dunes de Taghit'); await ben.page.getByRole('tab', { name: /Chat/ }).click(); await ben.page.getByRole('textbox').last().waitFor();
 await dan.go(`/outings/${trip}`); await D.getByRole('tab', { name: /Chat/ }).click(); const box = D.getByRole('textbox').last(); await box.fill('On part à 23h ?'); await D.getByRole('button', { name: /Send/ }).last().click();
 ok('friends', 'a message in the outing chat reaches them live', await ben.sees('On part à 23h ?', 10000)); await ben.shot('j04-chat');
 
@@ -45,7 +45,7 @@ ok('find', 'a destination search shows the trip, not a wall of football grounds'
 
 // back keeps your place
 const top = () => D.evaluate(() => Math.max(...[...document.querySelectorAll('div')].filter((e) => e.scrollHeight > e.clientHeight + 40 && /auto|scroll/.test(getComputedStyle(e).overflowY) && e.getBoundingClientRect().height > 300 && !e.closest('[aria-hidden=true]')).map((e) => e.scrollTop)));
-for (const [name, url, find] of [['Events', '/events', /Essai Atelier 1\d/], ['Organisers', '/organisers', /Voyage|Travel/], ['Discover', '/', /Essai/]]) {
+for (const [name, url, find] of [['Events', '/events', /Essai Atelier \d/], ['Organisers', '/organisers', /Voyage|Travel/], ['Discover', '/', /Essai/]]) {
   await dan.go(url); await sleep(2500); await D.mouse.move(195, 500); for (let i = 0; i < 6; i += 1) { await D.mouse.wheel(0, 250); await sleep(120); } await sleep(900); const before = await top();
   const el = D.getByText(find).filter({ visible: true }); let done = false; for (let i = 0; i < await el.count() && !done; i += 1) { const b = await el.nth(i).boundingBox(); if (b && b.y > 80 && b.y < 720 && b.x >= 0 && b.x < 300) { await D.mouse.click(b.x + 5, b.y + 5); done = true; } }
   await sleep(1800); const moved = new URL(D.url()).pathname !== url; await D.goBack(); await sleep(1500); const after = await top(); ok('back', `${name}: Back returns to the same place in the list`, done && moved && before > 300 && Math.abs(before - after) < 60, { before, after, moved });
