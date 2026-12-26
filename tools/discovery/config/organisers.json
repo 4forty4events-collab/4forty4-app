@@ -1,5 +1,5 @@
 {
-  "note": "Organisers found beyond the venue catalogue, checked 25 Dec 2026 on their own public pages. source = where the entry was confirmed. scan = pages read by the harvest function. Agencies come from the catalogue (organisers-seed.mjs).",
+  "note": "Organisers found beyond the venue catalogue, checked 25 Dec 2026 on their own public pages. source = where the entry was confirmed. scan = pages read by the harvest function. Institutions, universities and directories added 26 Dec 2026 after tools/discovery/scripts/events-probe.mjs read them. type 'open' = anybody can post there, so its finds always need a person. Agencies come from the catalogue (organisers-seed.mjs).",
   "organisers": [
     { "name": "Algeria Exhibitions (SAFEX)", "kind": "fair", "city": "Algiers", "website": "https://www.algeriaexhibitions.dz", "instagram": "algeria_exhibitions", "facebook": "https://www.facebook.com/algeriaexhibitions", "phone": "+213 23 79 50 24", "types": ["festival", "culture"], "scan": ["https://www.algeriaexhibitions.dz/en/events?status=upcoming"], "source": "https://www.algeriaexhibitions.dz/en/organizers" },
     { "name": "ONCI (Office National de la Culture et de l'Information)", "kind": "public_body", "city": "Algiers", "website": "https://www.onci.dz", "types": ["culture", "music_event"], "scan": ["https://www.onci.dz/events"], "source": "https://www.onci.dz" },
@@ -19,6 +19,34 @@
     { "name": "Safari Voyages", "kind": "agency", "website": "https://safarialgeria.com", "types": ["tourism"], "scan": ["https://safarialgeria.com/"], "source": "https://safarialgeria.com/" },
     { "name": "ONAT", "kind": "agency", "city": "Algiers", "website": "https://onat.dz", "types": ["tourism"], "scan": ["https://onat.dz/offers"], "source": "https://onat.dz/offers" },
     { "name": "Village des Voyages", "kind": "agency", "city": "Algiers", "website": "https://villagedesvoyages.com", "types": ["tourism"], "scan": ["https://villagedesvoyages.com/nos-voyages-dz"], "source": "https://villagedesvoyages.com/nos-voyages-dz" },
-    { "name": "Votre Voyage DZ", "kind": "agency", "website": "https://votrevoyage-dz.com", "types": ["tourism"], "scan": ["https://votrevoyage-dz.com/trips"], "source": "https://votrevoyage-dz.com/trips" }
+    { "name": "Votre Voyage DZ", "kind": "agency", "website": "https://votrevoyage-dz.com", "types": ["tourism"], "scan": ["https://votrevoyage-dz.com/trips"], "source": "https://votrevoyage-dz.com/trips" },
+    { "name": "Istituto Italiano di Cultura Algeri", "kind": "public_body", "city": "Algiers", "website": "https://iicalgeri.esteri.it", "types": ["culture"], "scan": ["https://iicalgeri.esteri.it/it/gli_eventi/calendario/"], "source": "https://iicalgeri.esteri.it" },
+    { "name": "Bibliothèque nationale d'Algérie", "kind": "public_body", "city": "Algiers", "website": "https://www.biblionat.dz", "types": ["culture"], "source": "https://www.biblionat.dz" },
+    { "name": "Ministère de la Culture et des Arts", "kind": "public_body", "website": "https://www.m-culture.gov.dz", "types": ["culture", "festival"], "source": "https://www.m-culture.gov.dz" },
+    { "name": "Cinémathèque algérienne", "kind": "venue", "city": "Algiers", "website": "https://www.cinematheque.dz", "types": ["culture"], "source": "https://www.cinematheque.dz" },
+    { "name": "Centre International de Conférences", "kind": "venue", "city": "Algiers", "website": "https://www.cic-alger.dz", "types": ["culture"], "source": "https://www.cic-alger.dz" },
+    { "name": "Salon International du Livre d'Alger", "kind": "fair", "city": "Algiers", "website": "https://www.sila.dz", "types": ["festival", "culture"], "source": "https://www.sila.dz" },
+    { "name": "OGEBC", "kind": "public_body", "city": "Algiers", "website": "https://www.ogebc.dz", "types": ["culture"], "source": "https://www.ogebc.dz" },
+    { "name": "École supérieure des beaux-arts", "kind": "public_body", "city": "Algiers", "website": "https://www.esba.dz", "types": ["culture"], "source": "https://www.esba.dz" },
+    { "name": "Jardin d'essai du Hamma", "kind": "venue", "city": "Algiers", "website": "https://jardindessai.dz", "types": ["culture"], "source": "https://jardindessai.dz" },
+    { "name": "Dimajazz", "kind": "association", "city": "Constantine", "website": "https://dimajazz.dz", "types": ["music_event", "festival"], "source": "https://dimajazz.dz" },
+    { "name": "Comité olympique et sportif algérien", "kind": "association", "city": "Algiers", "website": "https://www.coa.dz", "types": ["sports"], "source": "https://www.coa.dz" },
+    { "name": "GDG Algiers", "kind": "club", "city": "Algiers", "website": "https://gdg.community.dev/gdg-algiers", "types": ["meetup"], "scan": ["https://gdg.community.dev/gdg-algiers/"], "source": "https://gdg.community.dev/gdg-algiers" },
+    { "name": "USTHB", "kind": "public_body", "city": "Algiers", "website": "https://www.usthb.dz", "types": ["university"], "source": "https://www.usthb.dz" },
+    { "name": "Université d'Alger 1", "kind": "public_body", "city": "Algiers", "website": "https://www.univ-alger.dz", "types": ["university"], "source": "https://www.univ-alger.dz" },
+    { "name": "Université d'Alger 2", "kind": "public_body", "city": "Algiers", "website": "https://www.univ-alger2.dz", "types": ["university"], "source": "https://www.univ-alger2.dz" },
+    { "name": "Université d'Alger 3", "kind": "public_body", "city": "Algiers", "website": "https://www.univ-alger3.dz", "types": ["university"], "source": "https://www.univ-alger3.dz" },
+    { "name": "Université d'Oran 1", "kind": "public_body", "city": "Oran", "website": "https://www.univ-oran1.dz", "types": ["university"], "source": "https://www.univ-oran1.dz" },
+    { "name": "Université d'Oran 2", "kind": "public_body", "city": "Oran", "website": "https://www.univ-oran2.dz", "types": ["university"], "source": "https://www.univ-oran2.dz" },
+    { "name": "Université Constantine 1", "kind": "public_body", "city": "Constantine", "website": "https://www.umc.edu.dz", "types": ["university"], "source": "https://www.umc.edu.dz" },
+    { "name": "Université de Tlemcen", "kind": "public_body", "city": "Tlemcen", "website": "https://www.univ-tlemcen.dz", "types": ["university"], "source": "https://www.univ-tlemcen.dz" },
+    { "name": "Université Mouloud Mammeri", "kind": "public_body", "city": "Tizi Ouzou", "website": "https://www.ummto.dz", "types": ["university"], "source": "https://www.ummto.dz" },
+    { "name": "Université Badji Mokhtar", "kind": "public_body", "city": "Annaba", "website": "https://www.univ-annaba.dz", "types": ["university"], "source": "https://www.univ-annaba.dz" },
+    { "name": "Université Ferhat Abbas", "kind": "public_body", "city": "Sétif", "website": "https://www.univ-setif.dz", "types": ["university"], "source": "https://www.univ-setif.dz" },
+    { "name": "Université de Blida 1", "kind": "public_body", "city": "Blida", "website": "https://www.univ-blida.dz", "types": ["university"], "source": "https://www.univ-blida.dz" },
+    { "name": "École nationale polytechnique", "kind": "public_body", "city": "Algiers", "website": "https://www.enp.edu.dz", "types": ["university"], "source": "https://www.enp.edu.dz" },
+    { "name": "Kabylie Guide", "kind": "listing", "website": "https://kabylieguide.com", "types": ["culture", "festival"], "scan": ["https://kabylieguide.com/evenements-kabyles-kabylie"], "source": "https://kabylieguide.com" },
+    { "name": "Destination Algeria", "kind": "listing", "website": "https://destination-algeria.com", "types": ["culture", "festival"], "scan": ["https://destination-algeria.com/en/evenements/"], "source": "https://destination-algeria.com" },
+    { "name": "AllEvents Algiers", "kind": "listing", "city": "Algiers", "website": "https://allevents.in", "types": ["open"], "scan": ["https://allevents.in/algiers"], "source": "https://allevents.in" }
   ]
 }

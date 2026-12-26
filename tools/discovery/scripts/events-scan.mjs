@@ -36,9 +36,10 @@ const getPage = createReader({ fetch, resolve: (h) => dns.resolve4(h) }); const 
 async function worker() {
   for (let next = list.shift(); next; next = list.shift()) {
     const [k, o] = next; let r;
-    try { r = await Promise.race([scanOrganiser(o, { getPage, maxDetails: o.kind === 'agency' ? 12 : 60 }), new Promise((_, no) => { setTimeout(() => no(Object.assign(new Error('slow'), { reason: 'out_of_time' })), 240_000).unref(); })]); } catch (e) { r = { items: [], pages: 0, failure: e.reason ?? 'unreadable' }; if (!e.reason) console.error(k, e.message); }
+    try { r = await Promise.race([scanOrganiser({ ...o, pageHash: arg('due') ? state[k]?.page_hash : null }, { getPage, maxDetails: o.kind === 'agency' ? 12 : 60 }), new Promise((_, no) => { setTimeout(() => no(Object.assign(new Error('slow'), { reason: 'out_of_time' })), 240_000).unref(); })]); } catch (e) { r = { items: [], pages: 0, failure: e.reason ?? 'unreadable' }; if (!e.reason) console.error(k, e.message); }
     const seen = new Date().toISOString(); done += 1; found += r.items.length; if (r.failure) why[r.failure] = (why[r.failure] ?? 0) + 1;
-    state[k] = { name: o.name, kind: o.kind, checked_at: seen, result: r.failure ?? `${r.items.length} found`, pages: r.pages, ...nextCheck(state[k] ?? {}, r) };
+    if (r.same) { state[k] = { ...state[k], checked_at: seen, ...nextCheck(state[k] ?? {}, { items: [1] }) }; continue; }
+    state[k] = { name: o.name, kind: o.kind, checked_at: seen, result: r.failure ?? `${r.items.length} found`, page_hash: r.pageHash ?? null,  pages: r.pages, ...nextCheck(state[k] ?? {}, r) };
     if (!r.failure) for (const [id, x] of byKey) if (x.site === k) byKey.delete(id); // what this reading no longer finds is gone
     for (const x of r.items) byKey.set(`${x.source_url}|${x.start_date}`, { ...x, organiser: o.name, organiser_kind: o.kind, site: k, last_seen: seen });
     if (r.items.length || done % 25 === 0) console.log(`${done}/${total} ${k}: ${state[k].result}`); save();
@@ -49,5 +50,5 @@ await Promise.all(Array.from({ length: Number(arg('parallel', 8)) }, worker));
 const all = [...byKey.values()].filter((x) => (x.end_date ?? x.start_date) >= new Date(now + 3600e3).toISOString().slice(0, 10)).sort((a, b) => b.confidence - a.confidence); const have = []; const last = (y) => y.end_date ?? y.start_date;
 for (const x of all) { const v = verdictFor(x, { events: [], items: have }); x.verdict = v.verdict; x.verdict_note = v.note ?? null; x.duplicate_of = v.of ?? null; have.push(x); if (v.of) { const o = all.find((y) => y.source_url === v.of && last(y) >= x.start_date); if (o && o.site !== x.site) o.also_seen = [...new Set([...(o.also_seen ?? []), x.source_url])]; } }
 save(); const n = (f) => all.filter(f).length;
-console.log(JSON.stringify({ organisers: total, finds: found, upcoming: all.length, new: n((x) => x.verdict === 'new'), duplicate: n((x) => x.verdict === 'duplicate'), conflict: n((x) => x.verdict === 'conflict'), for_visitors: n((x) => x.verdict === 'new' && !x.audience), high: n((x) => x.verdict === 'new' && !x.audience && x.level === 'high'), failures: why }, null, 1));
+console.log(JSON.stringify({ organisers: total, finds: found, upcoming: all.length, new: n((x) => x.verdict === 'new'), duplicate: n((x) => x.verdict === 'duplicate'), conflict: n((x) => x.verdict === 'conflict'), for_visitors: n((x) => x.verdict === 'new' && !x.audience), high: n((x) => x.verdict === 'new' && !x.audience && x.level === 'high'), problems: all.flatMap((x) => x.problems ?? []).reduce((m, p) => ({ ...m, [p]: (m[p] ?? 0) + 1 }), {}), failures: why }, null, 1));
 process.exit(0);

@@ -11,13 +11,13 @@ const MONTHS = {
   5: 'mai|may|ماي|مايو', 6: 'juin|june|jun|جوان|يونيو', 7: 'juillet|juil|july|jul|جويلية|يوليو', 8: 'aout|august|aug|اوت|اغسطس',
   9: 'septembre|sept|sep|september|سبتمبر', 10: 'octobre|oct|october|اكتوبر', 11: 'novembre|nov|november|نوفمبر', 12: 'decembre|dec|december|ديسمبر',
 };
-const WORD = Object.values(MONTHS).join('|').split('|').sort((a, b) => b.length - a.length).join('|');
-const monthOf = (w) => Number(Object.keys(MONTHS).find((k) => MONTHS[k].split('|').includes(w)));
+export const WORD = Object.values(MONTHS).join('|').split('|').sort((a, b) => b.length - a.length).join('|');
+export const monthOf = (w) => Number(Object.keys(MONTHS).find((k) => MONTHS[k].split('|').includes(w)));
 export const fold = (t) => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655]/g, '').replace(/[أإآ]/g, 'ا').replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660)).replace(/[\u2010-\u2015]/g, '-').toLowerCase();
-const iso = (y, m, d) => { const t = new Date(Date.UTC(+y, +m - 1, +d)); return t.getUTCMonth() === +m - 1 && t.getUTCDate() === +d ? t.toISOString().slice(0, 10) : null; };
+export const iso = (y, m, d) => { const t = new Date(Date.UTC(+y, +m - 1, +d)); return t.getUTCMonth() === +m - 1 && t.getUTCDate() === +d ? t.toISOString().slice(0, 10) : null; };
 
 const DAYS = { 0: 'dimanche|sunday|الاحد', 1: 'lundi|monday|الاثنين|الاتنين', 2: 'mardi|tuesday|الثلاثاء', 3: 'mercredi|wednesday|الاربعاء', 4: 'jeudi|thursday|الخميس', 5: 'vendredi|friday|الجمعه|الجمعة', 6: 'samedi|saturday|السبت' };
-const DAYWORD = Object.values(DAYS).join('|'); const dayOf = (w) => Number(Object.keys(DAYS).find((k) => DAYS[k].split('|').includes(w)));
+export const DAYWORD = Object.values(DAYS).join('|'); export const dayOf = (w) => Number(Object.keys(DAYS).find((k) => DAYS[k].split('|').includes(w)));
 // The one year, from a month ago to eleven months ahead, in which that date falls on that day.
 function yearOf(weekday, d, month, now) {
   const y = new Date(now).getUTCFullYear(); const fits = [y - 1, y, y + 1].map((n) => iso(n, month, d)).filter((x) => x && new Date(x).getUTCDay() === weekday && Date.parse(x) > now - 31 * 864e5 && Date.parse(x) < now + 330 * 864e5);
@@ -29,11 +29,13 @@ function yearOf(weekday, d, month, now) {
 export function findDates(input, { now = null } = {}) {
   const s = fold(input); const out = []; let m;
   const add = (start, end, at, len, time) => { if (start && !out.some((o) => at < o.at + o.len && at + len > o.at)) out.push({ start, end: end && end > start ? end : null, time: time ?? null, at, len }); };
-  const D = '(\\d{1,2})(?:er)?'; const M = `(${WORD})\\.?`; const SEP = '\\s*(?:-|au|to|until|الى|حتى)\\s*(?:le\\s+)?(?:(?:lun|mar|mer|jeu|ven|sam|dim)[a-z]*\\.?\\s+)?';
+  const D = '(\\d{1,2})(?:er)?'; const M = `(${WORD})\\.?`; const SEP = '\\s*(?:-+>?|\u2192|au|to|until|الى|حتى)\\s*(?:le\\s+)?(?:(?:lun|mar|mer|jeu|ven|sam|dim)[a-z]*\\.?\\s+)?';
   const run = (re, f) => { const r = new RegExp(re, 'g'); while ((m = r.exec(s))) f(m); };
   run(`(20\\d\\d)-(\\d\\d)-(\\d\\d)t(\\d\\d:\\d\\d)`, (x) => add(iso(x[1], x[2], x[3]), null, x.index, x[0].length, x[4]));
   run(`(?<!\\d)${D}\\s+${M}\\s+(20\\d\\d)${SEP}${D}\\s+${M}\\s+(20\\d\\d)`, (x) => add(iso(x[3], monthOf(x[2]), x[1]), iso(x[6], monthOf(x[5]), x[4]), x.index, x[0].length));
   run(`(?<!\\d)${D}\\s+${M}${SEP}${D}\\s+${M}\\s+(20\\d\\d)`, (x) => { const a = monthOf(x[2]); const b = monthOf(x[4]); add(iso(a > b ? +x[5] - 1 : x[5], a, x[1]), iso(x[5], b, x[3]), x.index, x[0].length); });
+  run(`(?:^|[^a-z])${M}\\s+${D},?\\s+(20\\d\\d)${SEP}${M}\\s+${D},?\\s+(20\\d\\d)`, (x) => add(iso(x[3], monthOf(x[1]), x[2]), iso(x[6], monthOf(x[4]), x[5]), x.index, x[0].length));
+  run(`(?<!\\d)${D}\\s*(?:et|and|&|و)\\s*(?:${DAYWORD})?\\s*${D}\\s+${M}\\s+(20\\d\\d)`, (x) => { if (+x[2] === +x[1] + 1) add(iso(x[4], monthOf(x[3]), x[1]), iso(x[4], monthOf(x[3]), x[2]), x.index, x[0].length); });
   run(`(?<!\\d)${D}${SEP}${D}\\s+${M}\\s+(20\\d\\d)`, (x) => add(iso(x[4], monthOf(x[3]), x[1]), iso(x[4], monthOf(x[3]), x[2]), x.index, x[0].length));
   run(`(?<!\\d)${D}\\s+${M},?\\s+(20\\d\\d)`, (x) => add(iso(x[3], monthOf(x[2]), x[1]), null, x.index, x[0].length));
   run(`(?:^|[^a-z])${M}\\s+${D},?\\s+(20\\d\\d)`, (x) => add(iso(x[3], monthOf(x[1]), x[2]), null, x.index, x[0].length));
@@ -44,7 +46,7 @@ export function findDates(input, { now = null } = {}) {
   return out.sort((a, b) => a.at - b.at).map(({ len: _l, ...o }) => o);
 }
 
-const unescape = (t) => t.replace(/&(#x?[0-9a-f]+|amp|quot|apos|lt|gt|nbsp|eacute|egrave|agrave|rsquo|ndash|mdash|hellip);/gi, (_, e) => ({ amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', eacute: 'é', egrave: 'è', agrave: 'à', rsquo: '’', ndash: '–', mdash: '—', hellip: '…' }[e.toLowerCase()] ?? (e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ' ')));
+export const unescape = (t) => t.replace(/&(#x?[0-9a-f]+|amp|quot|apos|lt|gt|nbsp|eacute|egrave|agrave|rsquo|ndash|mdash|hellip);/gi, (_, e) => ({ amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', eacute: 'é', egrave: 'è', agrave: 'à', rsquo: '’', ndash: '–', mdash: '—', hellip: '…' }[e.toLowerCase()] ?? (e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ' ')));
 function tokens(html, base) {
   const out = []; let h1 = false; const s = String(html ?? '').replace(/<(script|style|svg|noscript|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ');
   for (const m of s.matchAll(/<a\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')[^>]*>|<[^>]+>|([^<]+)/gi)) {
