@@ -152,9 +152,9 @@ export default function BrowseShelvesScreen({ navigation }) {
   const mainQuery = useMemo(() => discoveryService.feed({ market, categories: null }), [market]);
   const nearbyQuery = useMemo(() => discoveryService.nearby({ market, near: coords }), [market, coords]);
   const trendingQuery = useMemo(() => discoveryService.trending({ market }), [market]);
-  const outdoorQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.outdoor }), [market]);
-  const cultureQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.culture }), [market]);
-  const funQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.fun }), [market]);
+  const outdoorQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.outdoor }), [market]);
+  const cultureQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.culture }), [market]);
+  const funQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.fun }), [market]);
   const featuredQuery = useMemo(() => discoveryService.featured({ market }), [market]);
   const gemsQuery = useMemo(() => discoveryService.hiddenGems({ market }), [market]);
   const todayQuery = useMemo(() => discoveryService.today({ market }), [market]);
@@ -171,7 +171,7 @@ export default function BrowseShelvesScreen({ navigation }) {
     switch (filter) {
       case 'trending': return trendingQuery;
       case 'today': return todayQuery;
-      default: return KINDS[filter] ? discoveryService.trending({ market, categories: KINDS[filter] }) : mainQuery;
+      default: return KINDS[filter] ? discoveryService.placesFor({ market, categories: KINDS[filter] }) : mainQuery;
     }
   }, [filter, market, trendingQuery, todayQuery, mainQuery]);
   const isAll = filter === 'all';

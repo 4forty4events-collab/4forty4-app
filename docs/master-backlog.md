@@ -81,6 +81,20 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 33 | "Timedouine Outdoor" in production has no date | **Blocked** (owner) | needs the real date |
 | 34 | Instagram reading | **Blocked** (owner) | needs the owner's Meta app; public pages are used meanwhile |
 
+## Discover platform, 26 Dec (branch `feature/discover-rc2`; details in `docs/release-discover-rc2.md`)
+
+| # | Item | Status | Evidence / note |
+|---|---|---|---|
+| 35 | Zero upcoming events | Done (local); needs approval | cause found; 366 sources read, 82 events verified twice and ready; scheduled reading, off by default |
+| 36 | Discovery leftovers classified, one reason per record | Done (local) | 7,146 records in `data/quality/audit/` |
+| 37 | Catalogue decisions refreshed: hide 186, recategorise 144, ask 125, fix 9 towns | Needs approval (replaces 26) | apply and exact undo rehearsed on all 3,877 |
+| 38 | Misleading covers: 12 off, 1 replaced | Needs approval | looked at one by one |
+| 39 | Agency offers: 12 of 695 "current" ones print a future departure | Done (local) | rules in `lib/offers.mjs` |
+| 40 | Discover by kind of day out; trips around Algeria | Done (local) | EN, FR, AR |
+| 41 | Rights to the 1,092 covers from Google Maps | **Decision** (owner) | live since before this work |
+| 42 | DZ Event has a free official API | **Blocked** (owner) | needs the owner's account; its pages are read meanwhile |
+| 43 | Covers are stored at full size (one is 4.1 MB) | Open | the image optimisation run is still deferred |
+
 ## Release candidates
 
 - **RC1 (preview, verified):** items 1, 2, 5–8, 11 (partial), 14, 16. Commits `0ac3d4b`, `a28c4ac`, `2df6450`, `1fea851` on `design/foundation`; previews prelaunch + prelaunch-b. No database change.

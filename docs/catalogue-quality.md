@@ -2,7 +2,9 @@
 
 The question for every listing: *is this somewhere a person would go for its own sake?* The rule is code (`tools/discovery/lib/inclusion.mjs`, tests in `scripts/inclusion.test.mjs`), with 48 individual decisions kept beside it (`config/catalogue-reviewed.json`, not in git: the repository is public).
 
-Result on the 3,877 public Algerian listings read on 25 Dec 2026 (nothing applied yet):
+**Refreshed 26 Dec 2026: hide 186, recategorise 144, ask 125, correct 9 towns** (positions, doubles and landmarks in two languages added; see `release-discover-rc2.md`). To regenerate: `live-read.mjs`, `catalogue-audit.mjs`, `catalogue-quality.mjs`, then `tools/local-supabase/test-catalogue-sql.mjs`.
+
+First result, on the 3,877 public Algerian listings read on 25 Dec 2026 (nothing applied yet):
 
 | Decision | Count | What |
 |---|---|---|

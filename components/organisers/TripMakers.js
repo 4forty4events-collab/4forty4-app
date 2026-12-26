@@ -14,7 +14,7 @@ export function TripMakers({ market, onOpen, onSeeAll }) {
   const rows = (data?.rows ?? []).slice().sort((a, b) => b.tripsTo.length - a.tripsTo.length).slice(0, isDesktop ? 6 : 4);
   if (!rows.length) return null;
   return (
-    <View style={{ paddingHorizontal: gutter }}>
+    <View style={{ paddingHorizontal: gutter, marginBottom: space.xl }}>
       <View style={styles.head}>
         <AppText variant="title" accessibilityRole="header" style={styles.title}>{t('home.trips')}</AppText>
         <Pressable onPress={onSeeAll} accessibilityRole="button" style={styles.all}><AppText variant="label" color={colors.accent2}>{t('home.tripsAll')}</AppText></Pressable>

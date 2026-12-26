@@ -10,13 +10,20 @@ Seed (`tools/discovery/release/organisers.sql`, local file, not in git): 899 org
 3. **Publish**: only what is ticked, after a confirmation. `publish_finds()` checks again and refuses finished or cancelled items; the same page and date can never make two events.
 4. **Recheck published events**: re-reads their pages. A cancellation comes back as a change to approve; a page that no longer shows the date is reported, not acted on.
 
+## Reading on a schedule (26 Dec 2026)
+`20261227100000_event_watch.sql` adds a job that reads 5 organisers and rechecks 5 published pages every 20 minutes, but only while the
+owner's switch is on. A second switch lets it publish by itself, and then only finds rated high, meant for everybody and new or updated.
+Both are off. A source that fails or stays quiet is read less and less often. When a page drops a date three times running, visitors are
+asked to check it. Each find carries a confidence, the reasons for it, and who it is for (trade, academic, film, online, abroad, programme).
+From the owner's computer: `events-scan.mjs`, `events-verify.mjs` (a second, independent reading), `events-release.mjs`.
+
 ## Limits, on purpose
-- Admins only; it publishes nothing by itself.
+- Admins only; it publishes nothing by itself unless the owner turns that on.
 - Obeys robots.txt, waits 0.7 s between requests to a site, at most 4 list pages and 12 item pages per organiser.
 - Refuses private addresses, odd ports, and redirects to them.
 - No Instagram or Facebook scraping. Paste the post in *Add listing*. Reading Instagram automatically needs the owner's Meta app (Graph API).
 - Images are never copied.
-- A date without a year is not a date. A missing time stays missing.
+- A date without a year counts only when its weekday settles the year. A missing time stays missing.
 
 ## What real pages gave (25 Dec 2026, into the local database only)
 18 organisers scanned; 9 had dated items: 67 finds, one of them a duplicate. SAFEX 12, ONCI 22 (mostly film runs, flagged), HayyaDZ 16 trips from about 10 agencies, Running Lover 9 races, Safari Voyages 3, FENIN 2, Eventzone 2, Vinyculture 1.
