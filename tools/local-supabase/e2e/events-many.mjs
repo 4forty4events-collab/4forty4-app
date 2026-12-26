@@ -10,5 +10,7 @@ for (const [who, port, desk] of [['dan', 8081, false], ['ben', 8082, true]]) {
   await until(async () => { await p.page.mouse.move(195, 500); await p.page.mouse.wheel(0, 900); return read(); }, 12000, 250);
   ok(where, `all ${N} events can be reached`, seen.size === N, seen.size); await p.shot(`em-${where}`);
 }
+const hol = psql(`insert into events (title, market, category, city, start_time, start_time_known, duration_days, status) values ('Many vacances d''hiver', 'DZ', 'culture', 'Oran', now() + interval '1 day', false, 1, 'scheduled') returning id`).trim().split('\n')[0];
+const q = await person('dan', 8081, false); await q.go(`/p/event/${hol}`); ok('category', 'a holiday programme is Culture, not a job advert', await q.sees("Many vacances d'hiver") && await q.page.getByText('Culture', { exact: true }).filter({ visible: true }).count() > 0);
 psql(`delete from events where title like 'Many %'`);
 ok('errors', 'no uncaught page errors', consoleErrors.length === 0, consoleErrors.slice(0, 5)); await close(); finish('events, a full programme');
