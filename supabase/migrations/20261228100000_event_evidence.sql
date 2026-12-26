@@ -10,6 +10,7 @@
 --   event_decisions  every step of every find, append-only: nobody can edit or erase it
 --   publish_finds()  refuses anything with an open problem unless a person gives a reason; the
 --                    scheduled run can never publish one. A hall is matched to a listing we have.
+--   agency_posts     every post read from an agency, once, and what it was taken for
 --   expire_finds()   finds whose last day is over leave the queue as "expired" (nothing is deleted)
 --   event_report()   new, updated, expired, rejected, waiting; what is coming up; ailing sources
 -- Existing events keep their content. Their source and organiser are only sorted into the right
@@ -24,10 +25,51 @@ alter table public.events
   add column if not exists organiser_name text,
   add column if not exists booking_provider text,
   add column if not exists from_price boolean not null default false,
-  add column if not exists other_dates date[] not null default '{}';
+  add column if not exists other_dates date[] not null default '{}',
+  add column if not exists trip jsonb not null default '{}' check (jsonb_typeof(trip) = 'object'), -- an outing's own facts: departure, distance, difficulty, what's included...
+  add column if not exists posted_at timestamptz; -- when the organiser announced it
 create index if not exists events_source on public.events (source_id) where source_id is not null;
 
-alter table public.organiser_directory add column if not exists page_hash text, add column if not exists last_changed_at timestamptz;
+alter table public.organiser_directory add column if not exists page_hash text, add column if not exists last_changed_at timestamptz,
+  add column if not exists email text,
+  add column if not exists watch boolean not null default false,      -- its posts are checked on schedule, once the schedule is on
+  add column if not exists verification text not null default 'unchecked' check (verification in ('unchecked', 'likely', 'confirmed')),
+  add column if not exists confidence numeric check (confidence between 0 and 1),
+  add column if not exists found_via text,                              -- how we came to know it
+  add column if not exists about text,                                  -- admin note
+  add column if not exists posts_read_at timestamptz,                   -- last time its posts were read successfully
+  add column if not exists posts_tried_at timestamptz,
+  add column if not exists posts_next_at timestamptz,
+  add column if not exists posts_result text,
+  add column if not exists busy_until timestamptz;                      -- one collection at a time
+create unique index if not exists organiser_instagram on public.organiser_directory (market, instagram) where instagram is not null; -- one agency, one record
+
+-- Every post an agency's collection has read, what it was taken for, and the find it led to.
+-- Admins only. Text and link; no pictures, no comments, no followers.
+create table if not exists public.agency_posts (
+  id uuid primary key default gen_random_uuid(),
+  organiser_id uuid not null references public.organiser_directory(id) on delete cascade,
+  url text not null unique check (url ~ '^https://'),
+  posted_at timestamptz,
+  caption text not null default '' check (length(caption) <= 6000),
+  caption_hash text not null,
+  kind text not null check (kind in ('excursion', 'several', 'general', 'irrelevant')),
+  why text,
+  outcome text check (outcome in ('new', 'updated', 'duplicate', 'expired', 'cancelled')),
+  find_id uuid references public.event_finds(id) on delete set null,
+  via text not null check (via in ('graph', 'apify', 'pasted')),
+  first_read_at timestamptz not null default now(),
+  last_read_at timestamptz not null default now(),
+  edits integer not null default 0 -- times its text had changed when read again
+);
+create index if not exists agency_posts_org on public.agency_posts (organiser_id, posted_at desc);
+alter table public.agency_posts enable row level security;
+revoke all on public.agency_posts from anon, authenticated; grant select on public.agency_posts to authenticated; grant all on public.agency_posts to service_role;
+drop policy if exists "agency posts admin" on public.agency_posts;
+create policy "agency posts admin" on public.agency_posts for select using (public.is_admin());
+alter table public.event_scans drop constraint if exists event_scans_action_check;
+alter table public.event_scans add constraint event_scans_action_check check (action in ('scan', 'refresh', 'collect'));
+alter table public.event_scans add column if not exists note text;
 
 alter table public.event_finds
   add column if not exists read_at timestamptz,
@@ -38,7 +80,12 @@ alter table public.event_finds
   add column if not exists parts jsonb not null default '[]',
   add column if not exists from_price boolean not null default false,
   add column if not exists other_dates date[] not null default '{}',
-  add column if not exists touched text[] not null default '{}';
+  add column if not exists touched text[] not null default '{}',
+  add column if not exists trip jsonb not null default '{}' check (jsonb_typeof(trip) = 'object'),
+  add column if not exists posted_at timestamptz,
+  add column if not exists words text; -- the organiser's own text, as posted
+alter table public.event_finds drop constraint if exists event_finds_evidence_check;
+alter table public.event_finds add constraint event_finds_evidence_check check (evidence in ('structured', 'page', 'listing', 'post'));
 alter table public.event_finds drop constraint if exists event_finds_state_check;
 alter table public.event_finds add constraint event_finds_state_check check (state in ('pending', 'published', 'rejected', 'expired'));
 
@@ -64,7 +111,7 @@ create policy "event decisions admin" on public.event_decisions for select using
 
 create or replace function public.keep_find_history() returns trigger language plpgsql security definer set search_path = public as $$
 declare v_new jsonb; v_old jsonb; v_diff jsonb := '{}'; v_what text; k text;
-  c_facts constant text[] := array['title','description','category','start_date','end_date','start_time','end_time','city','destination','place','address','price','currency','host_name','event_status','from_price','other_dates'];
+  c_facts constant text[] := array['title','description','category','start_date','end_date','start_time','end_time','city','destination','place','address','price','currency','host_name','event_status','from_price','other_dates','trip'];
 begin
   if tg_op = 'DELETE' then
     insert into public.event_decisions (by_user, find_id, event_id, source_url, start_date, action, problems, reason) values (auth.uid(), old.id, old.event_id, old.source_url, old.start_date, 'removed', old.problems, nullif(current_setting('purday.reason', true), ''));
@@ -93,7 +140,7 @@ create or replace function public.keep_find_edits() returns trigger language plp
 declare k text;
 begin
   if auth.role() = 'authenticated' and new.read_at is not distinct from old.read_at then
-    foreach k in array array['title','description','category','start_time','end_time','end_date','city','destination','place','address','price','currency','host_name'] loop
+    foreach k in array array['title','description','category','start_time','end_time','end_date','city','destination','place','address','price','currency','host_name','trip'] loop
       if to_jsonb(old) -> k is distinct from to_jsonb(new) -> k and not k = any (new.touched) then new.touched := new.touched || k; end if;
     end loop;
   end if;
@@ -132,7 +179,7 @@ begin
     if i.state = 'published' then result := 'already'; event := i.event_id; return next; continue; end if;
     if i.state = 'rejected' then result := 'rejected'; return next; continue; end if;
     if coalesce(i.end_date, i.start_date) < v_today or i.state = 'expired' then result := 'over'; return next; continue; end if;
-    if v_alone and (cardinality(i.problems) > 0 or i.read_at is null or i.read_at < now() - interval '3 days' or coalesce(i.end_date, i.start_date) <= v_today) then result := 'needs_person'; return next; continue; end if;
+    if v_alone and (cardinality(i.problems) > 0 or i.evidence = 'post' or i.read_at is null or i.read_at < now() - interval '3 days' or coalesce(i.end_date, i.start_date) <= v_today) then result := 'needs_person'; return next; continue; end if;
     -- Something on the page is unclear, or nobody opened it: a person may still publish, but says why.
     if (cardinality(i.problems) > 0 or i.level = 'low') and nullif(btrim(p_reason), '') is null then result := 'needs_reason'; return next; continue; end if;
     if v_alone and (i.level is distinct from 'high' or i.audience is not null or i.verdict not in ('new', 'updated')) then result := 'needs_person'; return next; continue; end if;
@@ -151,20 +198,27 @@ begin
       if v_venue is null and i.event_id is null then insert into public.venues (name, market, category, tags, is_stub, city, address) values (btrim(i.place), i.market, 'other', '{}', true, i.city, i.address) returning id into v_venue; end if;
     end if;
     if i.event_id is not null then -- changed since it was published
-      update public.events e set title = i.title, start_time = v_start, end_time = v_end, start_time_known = i.start_time is not null, duration_days = coalesce(i.end_date - i.start_date + 1, 1),
-             price = coalesce(i.price, e.price), currency = coalesce(i.currency, e.currency), price_dzd = case when i.currency = 'DZD' then i.price else e.price_dzd end, status = i.event_status, last_verified_at = i.last_seen, source_misses = 0,
+      -- A post like "Annulée" says one thing. What it leaves out stays as the earlier post gave it.
+      if i.evidence = 'post' then
+        select case when i.start_time is null and e.start_time_known then (i.start_date + (e.start_time at time zone 'Africa/Algiers')::time) at time zone 'Africa/Algiers' else v_start end,
+               case when i.end_date is null and i.end_time is null and e.end_time is not null then e.end_time + (((i.start_date + (e.start_time at time zone 'Africa/Algiers')::time) at time zone 'Africa/Algiers') - e.start_time) else v_end end
+          into v_start, v_end from public.events e where e.id = i.event_id;
+      end if;
+      update public.events e set title = case when i.evidence = 'post' and not 'title' = any (i.touched) then e.title else i.title end, start_time = v_start, end_time = v_end, start_time_known = i.start_time is not null or (i.evidence = 'post' and e.start_time_known), duration_days = case when i.evidence = 'post' and i.end_date is null then e.duration_days else coalesce(i.end_date - i.start_date + 1, 1) end,
+             price = coalesce(i.price, e.price), currency = coalesce(i.currency, e.currency), price_dzd = case when i.currency = 'DZD' and i.price is not null then i.price else e.price_dzd end, status = i.event_status, last_verified_at = i.last_seen, source_misses = 0,
+             trip = e.trip || i.trip, posted_at = coalesce(i.posted_at, e.posted_at), source_url = case when i.evidence = 'post' then i.source_url else e.source_url end,
              from_price = i.from_price, other_dates = i.other_dates, source_id = o.id, source_kind = v_kind, source_name = o.name, organiser_name = coalesce(v_who, e.organiser_name), organiser_id = v_org
        where e.id = i.event_id returning e.id into v_id;
       v_new := false;
     else
       insert into public.events (created_by, title, description, category, start_time, end_time, start_time_known, duration_days, price, currency, price_dzd, is_free, city, destination, venue_id, market,
                                  source_url, source_name, organiser_id, organizer_id, booking_url, booking_provider, status, last_verified_at, contact_instagram, tags,
-                                 source_id, source_kind, organiser_name, from_price, other_dates)
+                                 source_id, source_kind, organiser_name, from_price, other_dates, trip, posted_at, contact_phone)
       values (auth.uid(), i.title, i.description, i.category, v_start, v_end, i.start_time is not null, coalesce(i.end_date - i.start_date + 1, 1), i.price, i.currency, case when i.currency = 'DZD' then i.price end,
               coalesce(i.price = 0, false), i.city, i.destination, v_venue, i.market, i.source_url, o.name, v_org, case when v_org = o.id then o.organizer_id end,
-              case when v_kind <> 'directory' then i.source_url end, case when v_kind = 'ticketing' then o.name end, i.event_status, i.last_seen,
+              case when i.evidence = 'post' then i.trip ->> 'booking_url' when v_kind <> 'directory' then i.source_url end, case when v_kind = 'ticketing' then o.name end, i.event_status, i.last_seen,
               case when v_org = o.id then o.instagram end, '{}',
-              o.id, v_kind, v_who, i.from_price, i.other_dates)
+              o.id, v_kind, v_who, i.from_price, i.other_dates, i.trip, i.posted_at, i.trip -> 'phones' ->> 0)
       on conflict (source_url, start_time) where source_url is not null do update set last_verified_at = excluded.last_verified_at, status = excluded.status, organiser_id = coalesce(events.organiser_id, excluded.organiser_id)
       returning events.id, (xmax = 0) into v_id, v_new;
     end if;
@@ -197,6 +251,9 @@ begin
     'problems', (select coalesce(jsonb_object_agg(p, n), '{}') from (select p, count(*) n from public.event_finds, unnest(problems) p where state = 'pending' and coalesce(end_date, start_date) >= v_today group by 1) x),
     'ahead', (select coalesce(jsonb_agg(jsonb_build_object('week', w, 'events', n) order by w), '[]') from (select date_trunc('week', greatest(start_time, now()) at time zone 'Africa/Algiers')::date w, count(*) n from public.events where visible_until > now() and start_time < now() + interval '8 weeks' and status in ('scheduled', 'sold_out') group by 1) x),
     'live', (select jsonb_build_object('events', count(*), 'sources', count(distinct source_id), 'from_directories', count(*) filter (where source_kind = 'directory'), 'last_day_within_week', count(*) filter (where visible_until < now() + interval '7 days'), 'date_unsure', count(*) filter (where source_misses >= 3)) from public.events where visible_until > now()),
+    'agencies', (select jsonb_build_object('known', count(*), 'instagram', count(instagram), 'facebook', count(facebook), 'watched', count(*) filter (where watch), 'read', count(*) filter (where posts_read_at >= v_from), 'failing', count(*) filter (where posts_tried_at > coalesce(posts_read_at, '-infinity'))) from public.organiser_directory where kind in ('agency', 'club', 'association') and status <> 'hidden'),
+    'posts', (select coalesce(jsonb_object_agg(k, n), '{}') from (select coalesce(outcome, kind) k, count(*) n from public.agency_posts where last_read_at >= v_from group by 1) x),
+    'outings_ahead', (select count(*) from public.events where visible_until > now() and category = 'tourism'),
     'sources', (select jsonb_build_object('readable', count(*) filter (where website is not null), 'read', count(*) filter (where last_checked_at >= v_from), 'failing', count(*) filter (where fails >= 3), 'changed', count(*) filter (where last_changed_at >= v_from), 'never', count(*) filter (where website is not null and last_checked_at is null)) from public.organiser_directory where status <> 'hidden'));
 end $$;
 revoke all on function public.event_report(integer) from public, anon;

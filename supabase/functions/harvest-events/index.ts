@@ -4,7 +4,9 @@ import { scanOrganiser, verdictFor } from "./lib/harvest.js";
 import { extractEvents } from "./lib/jsonld.js";
 import { createReader } from "./lib/reader.js";
 import { missesAfter, nextCheck } from "./lib/schedule.js";
-import { canPublishAlone } from "./lib/quality.js";
+import { canPublishAlone, confidenceOf } from "./lib/quality.js";
+import { comparePost, readPost } from "./lib/post.js";
+import { fetchPosts, hashOf, nextPosts, postUrl } from "./lib/posts.js";
 import { findDates, statusIn } from "./lib/listing.js";
 
 // Finds events on organisers' own public pages. For admins, and for the schedule. Actions:
@@ -14,10 +16,13 @@ import { findDates, statusIn } from "./lib/listing.js";
 //                           an event is counted (events.source_misses), never deleted.
 //   due     {}              what the schedule sends (x-scheduler-secret): the sources whose turn it
 //                           is, then a few published events. Off until harvest_settings.enabled.
+//   collect {organiserIds}  reads those agencies' latest public posts (up to 3 at a time)
+//   paste   {organiserId, url, caption, postedAt}  one post, read the same way
 // It publishes nothing, unless the owner has switched on auto_publish: then only finds that are
 // certain and meant for everybody (canPublishAlone, checked again by publish_finds). Each item is checked
 // against its own page (lib/facts.js): what was read, corrected and left open is stored with it. It reads only public pages, obeys robots.txt, waits between requests,
-// and does not touch Instagram or Facebook (posts from there are imported by hand).
+// and never opens Instagram or Facebook pages itself: posts come through lib/posts.js. The schedule
+// may use Meta's own API only; the paid scraping service answers an admin's click, never a timer.
 const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, "content-type": "application/json" } });
 const localHost = Deno.env.get("HARVEST_LOCAL_HOST") ?? null; // local tests only; unset when hosted
@@ -27,7 +32,7 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
     const url = Deno.env.get("SUPABASE_URL")!; const db = createClient(url, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
-    let { action, organiserIds } = await req.json().catch(() => ({})); let userId: string | null = null; let auto = false;
+    let { action, organiserIds, organiserId, url: pasteUrl, caption, postedAt } = await req.json().catch(() => ({})); let userId: string | null = null; let auto = false;
     const secret = Deno.env.get("SCHEDULER_SECRET"); const given = req.headers.get("x-scheduler-secret");
     if (given != null) { // the schedule: fails closed, may only do its own round
       if (!secret || given !== secret || action !== "due") return json({ error: "auth" }, 401);
@@ -82,7 +87,7 @@ Deno.serve(async (req) => {
       return { runId: run!.id, counts: { ...counts }, failures: [...failures] };
     };
     const refresh = async (limit: number) => {
-      const { data: evs, error } = await db.from("events").select("id, title, source_url, start_time, end_time, price, status, source_id, start_time_known, source_misses").not("source_url", "is", null).not("source_id", "is", null).gte("visible_until", new Date().toISOString()).order("last_verified_at", { nullsFirst: true }).limit(limit); if (error) throw error;
+      const { data: evs, error } = await db.from("events").select("id, title, source_url, start_time, end_time, price, status, source_id, start_time_known, source_misses").not("source_url", "is", null).not("source_id", "is", null).not("source_url", "ilike", "%instagram.com/%").not("source_url", "ilike", "%facebook.com/%").gte("visible_until", new Date().toISOString()).order("last_verified_at", { nullsFirst: true }).limit(limit); if (error) throw error;
       const { data: run, error: re } = await db.from("event_scans").insert({ action: "refresh", started_by: userId }).select("id").single(); if (re) throw re;
       let verified = 0; const gone: unknown[] = [];
       for (const e of evs ?? []) {
@@ -105,6 +110,69 @@ Deno.serve(async (req) => {
       return { runId: run!.id, counts: { ...counts, verified, gone: gone.length }, failures: [...failures, ...gone] };
     };
 
+    // ---- posts
+    const graph = Deno.env.get("IG_GRAPH_TOKEN") && Deno.env.get("IG_BUSINESS_USER_ID") ? { token: Deno.env.get("IG_GRAPH_TOKEN"), me: Deno.env.get("IG_BUSINESS_USER_ID") } : null;
+    const local = Deno.env.get("POSTS_LOCAL_URL"); const postFetch = (u: string, o: any) => fetch(local ? String(u).replace(/^https:\/\/[^/]+/, local) : u, o); // local tests only
+    const today = new Date(Date.now() + 3600e3).toISOString().slice(0, 10);
+    // Reads one agency's posts into finds. Each post is one row, once: reading again adds nothing.
+    const digest = async (o: any, posts: any[], via: string, runId: string, n: Record<string, number>) => {
+      const add = (k: string) => { n[k] = (n[k] ?? 0) + 1; };
+      const { data: old, error: pe } = await db.from("agency_posts").select("url, caption_hash, edits, kind").in("url", posts.map((x) => x.url)); if (pe) throw pe; const seen = new Map((old ?? []).map((x) => [x.url, x]));
+      const quoted = `"${o.name.replace(/["\\]/g, "")}"`; const { data: finds, error: fe } = await db.from("event_finds").select("id, source_url, title, start_date, end_date, start_time, price, destination, event_status, state, event_id, touched, organiser_id").eq("market", o.market).or(`organiser_id.eq.${o.id},host_name.ilike.${quoted}`).gte("start_date", new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10)).order("last_seen", { ascending: false }).limit(400); if (fe) throw fe;
+      const mine: any[] = finds ?? [];
+      for (const post of [...posts].sort((a, b) => String(a.postedAt ?? "").localeCompare(String(b.postedAt ?? "")))) {
+        add("posts"); const at = new Date().toISOString(); const hash = hashOf(post.caption); const was = seen.get(post.url);
+        if (was?.caption_hash === hash) { add("read_before"); await db.from("agency_posts").update({ last_read_at: at }).eq("url", post.url); continue; }
+        const { kind, why, item } = readPost({ ...post, taken: at }, { now: Date.now() }); let outcome: string | null = null; let find: string | null = null;
+        if (item) {
+          const { words, ...x } = item; const own = mine.filter((k) => k.source_url === post.url); const prior = own.find((k) => k.start_date === x.start_date) ?? (via !== "pasted" && own.length === 1 ? own[0] : null);
+          let v = prior ? (prior.start_date === x.start_date ? { verdict: prior.event_id ? "updated" : "new", event_id: prior.event_id, note: "post_edited", of: null } : { verdict: prior.event_id ? "updated" : "new", event_id: prior.event_id, note: `moved_from:${prior.start_date}`, of: prior.source_url }) : comparePost(item, mine);
+          if ((x.end_date ?? x.start_date) < today) outcome = "expired";
+          else if (["cancelled", "postponed"].includes(x.event_status) && !v.event_id) outcome = "cancelled"; // nothing of ours to correct
+          else {
+            outcome = v.verdict; const notes = v.note ? [...x.notes, v.note] : x.notes; if (x.problems.length && v.verdict !== "duplicate") add("to_check");
+            const row: any = { ...x, ...confidenceOf({ ...x, notes }), notes, words, verdict: v.verdict, event_id: v.event_id, organiser_id: o.id, market: o.market, run_id: runId, last_seen: at }; for (const f of prior?.touched ?? []) delete row[f];
+            const state = prior?.state === "rejected" ? "rejected" : v.verdict === "duplicate" && v.event_id ? "published" : "pending";
+            const { data: saved, error: ie } = await db.from("event_finds").upsert({ ...row, state }, { onConflict: "source_url,start_date" }).select("id").single(); if (ie) throw ie; find = saved!.id;
+            // what it replaces steps aside: one trip, one line to review
+            if (v.of && v.verdict !== "duplicate") for (const k of mine.filter((k) => k.source_url === v.of && k.state === "pending" && k.id !== find)) await db.from("event_finds").update({ verdict: "duplicate", notes: ["replaced_by_newer_post"] }).eq("id", k.id);
+            if (v.verdict === "duplicate" && v.event_id) await db.from("events").update({ last_verified_at: at, source_misses: 0 }).eq("id", v.event_id);
+            mine.unshift({ ...row, id: find, state });
+          }
+          add(outcome!); if (["cancelled", "postponed"].includes(x.event_status) && outcome === "updated") add("called_off");
+        } else add(kind);
+        const { error: se } = await db.from("agency_posts").upsert({ organiser_id: o.id, url: post.url, posted_at: post.postedAt, caption: post.caption, caption_hash: hash, kind, why, outcome, find_id: find, via, last_read_at: at, edits: was ? was.edits + 1 : 0 }, { onConflict: "url" }); if (se) throw se;
+      }
+    };
+    const collect = async (orgs: any[], byHand: boolean) => {
+      const { data: run, error: re } = await db.from("event_scans").insert({ action: "collect", started_by: userId, organisers: orgs.length }).select("id").single(); if (re) throw re; const n: Record<string, number> = {}; const bad: unknown[] = []; const vias = new Set<string>();
+      for (const o of orgs) {
+        // one collection of an agency at a time, whoever asks
+        const { data: mine } = await db.from("organiser_directory").update({ busy_until: new Date(Date.now() + 180e3).toISOString(), posts_tried_at: new Date().toISOString() }).eq("id", o.id).or(`busy_until.is.null,busy_until.lt.${new Date().toISOString()}`).select("id"); if (!mine?.length) { bad.push({ id: o.id, name: o.name, reason: "already_running" }); continue; }
+        let failure: string | null = null; const found0 = (n.new ?? 0) + (n.updated ?? 0); const posts0 = n.posts ?? 0;
+        try {
+          const since = o.posts_read_at ? new Date(Date.parse(o.posts_read_at) - 21 * 864e5).toISOString() : null; // three weeks back, to notice edits and cancellations
+          const got = await fetchPosts({ handle: o.instagram, since }, { graph, apify: byHand ? Deno.env.get("APIFY_API_TOKEN") ?? null : null, fetch: postFetch }); vias.add(got.via); await digest(o, got.posts, got.via, run!.id, n);
+        } catch (e) { failure = (e as any).reason ?? "unreadable"; if (failure === "unreadable") console.error(o.id, e); bad.push({ id: o.id, name: o.name, reason: failure }); }
+        const found = (n.new ?? 0) + (n.updated ?? 0) - found0; const at = new Date().toISOString();
+        await db.from("organiser_directory").update({ busy_until: null, posts_result: failure ?? `${(n.posts ?? 0) - posts0} read, ${found} new or changed`, posts_next_at: nextPosts({ failure, found, fails: failure ? 2 : 0 }), ...(failure ? {} : { posts_read_at: at }) }).eq("id", o.id);
+      }
+      await db.from("event_scans").update({ counts: { ...n, failed: bad.length }, failures: bad, note: [...vias].join("+") || null, finished_at: new Date().toISOString() }).eq("id", run!.id);
+      return { runId: run!.id, counts: n, failures: bad, via: [...vias] };
+    };
+
+    if (action === "collect") {
+      const { count } = await db.from("event_scans").select("id", { count: "exact", head: true }).eq("action", "collect").eq("note", "apify").gte("started_at", since); if (!graph && (count ?? 0) >= 40) return json({ error: "daily_limit" }, 429); // the paid allowance, protected
+      const { data: orgs, error } = await db.from("organiser_directory").select("*").in("id", (Array.isArray(organiserIds) ? organiserIds : []).slice(0, 3)).neq("status", "hidden"); if (error) throw error;
+      return orgs?.length ? json(await collect(orgs, true)) : json({ error: "none" }, 400);
+    }
+    if (action === "paste") {
+      const link = postUrl(pasteUrl); if (!link || typeof caption !== "string" || caption.trim().length < 10 || caption.length > 6000) return json({ error: "bad_post" }, 400);
+      const { data: o } = await db.from("organiser_directory").select("*").eq("id", organiserId).single(); if (!o) return json({ error: "none" }, 400);
+      const when = Date.parse(postedAt ?? ""); const { data: run, error: re } = await db.from("event_scans").insert({ action: "collect", started_by: userId, organisers: 1, note: "pasted" }).select("id").single(); if (re) throw re; const n: Record<string, number> = {};
+      await digest(o, [{ url: link, caption, postedAt: Number.isFinite(when) && when <= Date.now() ? new Date(when).toISOString() : new Date().toISOString() }], "pasted", run!.id, n);
+      await db.from("event_scans").update({ counts: n, finished_at: new Date().toISOString() }).eq("id", run!.id); return json({ runId: run!.id, counts: n, failures: [] });
+    }
     if (action === "scan") {
       const { data: orgs, error } = await db.from("organiser_directory").select("*").in("id", (Array.isArray(organiserIds) ? organiserIds : []).slice(0, 8)).neq("status", "hidden"); if (error) throw error;
       return orgs?.length ? json(await scan(orgs)) : json({ error: "none" }, 400);
@@ -116,7 +184,10 @@ Deno.serve(async (req) => {
       // taken before reading, so a slow round and the next one never read the same site together
       if (orgs?.length) await db.from("organiser_directory").update({ next_check_at: new Date(Date.now() + 3600e3).toISOString() }).in("id", orgs.map((o) => o.id));
       const scanned = orgs?.length ? await scan(orgs) : null; for (const k of Object.keys(counts)) counts[k] = 0; failures.length = 0;
-      return json({ scanned, refreshed: Date.now() - started < 70_000 ? await refresh(5) : null });
+      // Agencies someone chose to follow, through Meta's own API only.
+      const { data: watched } = graph && Date.now() - started < 50_000 ? await db.from("organiser_directory").select("*").eq("watch", true).neq("status", "hidden").not("instagram", "is", null).or(`posts_next_at.is.null,posts_next_at.lte.${now}`).order("posts_next_at", { nullsFirst: true }).limit(2) : { data: null };
+      const collected = watched?.length ? await collect(watched, false) : null;
+      return json({ scanned, collected, refreshed: Date.now() - started < 70_000 ? await refresh(5) : null });
     }
     return json({ error: "bad_request" }, 400);
   } catch (e) { console.error(e); return json({ error: "unexpected" }, 500); }

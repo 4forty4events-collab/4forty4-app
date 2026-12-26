@@ -29,7 +29,7 @@ assert.deepEqual(hallAndTown('El Nour comedy club, Oran'), { venue: 'El Nour com
 // who it is for, and how sure
 for (const [t, a] of [['Salon international de la pharmacie', 'trade'], ['Colloque national sur la biodiversité', 'academic'], ['Festival du théâtre professionnel', null], ["Exposition d'arts plastiques", null], ['Soirée andalouse', null]]) assert.equal(audienceOf({ title: t }), a, t);
 assert.equal(audienceOf({ title: 'Programme culturel de décembre', days: 31 }), 'programme'); assert.equal(audienceOf({ title: "Programme des vacances d'hiver, théâtre", days: 10 }), null); assert.equal(audienceOf({ title: 'Le voyage', film: true }), 'film');
-const sure = { evidence: 'structured', notes: [], event_status: 'scheduled', verdict: 'new', audience: null }; const c = (x) => ({ ...sure, ...x, ...confidenceOf({ ...sure, ...x }) });
+const sure = { evidence: 'structured', read_at: '2026-12-26T10:00:00Z', notes: [], event_status: 'scheduled', verdict: 'new', audience: null }; const c = (x) => ({ ...sure, ...x, ...confidenceOf({ ...sure, ...x }) });
 assert.ok(canPublishAlone(c({}))); for (const x of [{ audience: 'trade' }, { event_status: 'cancelled' }, { verdict: 'conflict' }, { evidence: 'listing' }, { notes: ['year_from_weekday'] }, { notes: ['date_conflict:a/b'] }, { notes: ['town_unclear'] }]) assert.ok(!canPublishAlone(c(x)), JSON.stringify(x));
 
 // the reader: robots, private addresses, one retry, honest failures
