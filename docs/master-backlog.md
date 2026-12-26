@@ -85,15 +85,19 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 
 | # | Item | Status | Evidence / note |
 |---|---|---|---|
-| 35 | Zero upcoming events | Done (local); needs approval | cause found; 366 sources read, 82 events verified twice and ready; scheduled reading, off by default |
+| 35 | Zero upcoming events | **Live** 26 Dec: 61 published, 21 held | cause found; 366 sources read, 82 events verified twice and ready; scheduled reading, off by default |
 | 36 | Discovery leftovers classified, one reason per record | Done (local) | 7,146 records in `data/quality/audit/` |
-| 37 | Catalogue decisions refreshed: hide 186, recategorise 144, ask 125, fix 9 towns | Needs approval (replaces 26) | apply and exact undo rehearsed on all 3,877 |
-| 38 | Misleading covers: 12 off, 2 replaced | Needs approval | looked at one by one |
+| 37 | Catalogue decisions refreshed: hide 186, recategorise 144, ask 125, fix 9 towns | **Live** 26 Dec (replaces 26) | apply and exact undo rehearsed on all 3,877 |
+| 38 | Misleading covers: 12 off, 2 replaced | **Live** 26 Dec | looked at one by one |
 | 39 | Agency offers: 12 of 695 "current" ones print a future departure | Done (local) | rules in `lib/offers.mjs` |
-| 40 | Discover by kind of day out; trips around Algeria | Done (local) | EN, FR, AR |
+| 40 | Discover by kind of day out; trips around Algeria | **Live** 26 Dec | EN, FR, AR |
 | 41 | Rights to the 1,092 covers from Google Maps | **Decision** (owner) | live since before this work |
 | 42 | DZ Event has a free official API | **Blocked** (owner) | needs the owner's account; its pages are read meanwhile |
 | 43 | Covers are stored at full size (one is 4.1 MB) | Open | the image optimisation run is still deferred |
+| 44 | Event reader: ranges without a year, per-departure price and return, hall in the text, repeats, contradictions | Open; **before either switch goes on** | list in `docs/release-discover-rc2.md` |
+| 45 | "Listed on" names the agency, though the page is a listing site's (HayyaDZ, Algeria Virtual Travel) | Open | the link itself is right |
+| 46 | An event hall is matched to our listing only by exact name, so known halls get a second, hidden record | Open | 37 made on 26 Dec |
+| 47 | 125 listings queued for a person; 8 uncertain events waiting on Find events | Owner or editor | |
 
 ## Release candidates
 

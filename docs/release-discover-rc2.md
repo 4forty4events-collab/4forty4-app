@@ -1,6 +1,6 @@
 # Discover release candidate 2
 
-Branch `feature/discover-rc2`. **Nothing here is applied, deployed or published.** Files that name businesses are in
+Branch `feature/discover-rc2`. **Released 26 December 2026.** Files that name businesses are in
 `tools/discovery/release/`, on the owner's computer only (the repository is public).
 
 ## Why Discover had no upcoming events
@@ -8,21 +8,34 @@ Production held 11 events: 10 typed by hand from flyers in June 2026, without a 
 without a date. Discover hides finished events, correctly. Nothing was bringing new ones: the event finder had been written but never
 deployed, its list of organisers was empty, and nothing ran on a schedule.
 
-## Release order (each step waits for a yes)
-| # | Step | File | Undo |
+## What was done in production, 26 December 2026
+| # | Operation | Result | Undo |
 |---|---|---|---|
-| 1 | Migration: schedule, confidence, trips; both switches off | `supabase/migrations/20261227100000_event_watch.sql` | `supabase/rollbacks/20261227100000_event_watch.rollback.sql` |
-| 2 | Function | `supabase functions deploy harvest-events` (first deployment) | delete the function |
-| 3 | 898 organisers, 592 of them public | `release/organisers.sql` | `release/organisers.rollback.sql` |
-| 4 | Verified events, waiting for review | `release/events-verified.sql`; read `events-verified.md` | `release/events-verified.rollback.sql` |
-| 5 | Publish them | `release/events-publish.sql`, or tick them on Find events | same |
-| 6 | Web | `build:web`, `scan:web`, Pages | previous deployment `107ae7eb` |
-| 7 | Catalogue decisions | `release/catalogue-quality.sql` | `release/catalogue-quality.rollback.sql` |
-| 8 | Fourteen covers | `release/covers.sql` | `release/covers.rollback.sql` |
-| 9 | Automatic reading, then automatic publishing | two switches on Find events | turn them off |
+| 0 | Copy of all 84 public tables, restored in a throwaway database | no mismatch | outside the repository, `purday-backups/2026-12-26-before-discover-rc2` |
+| 1 | Migration `20261227100000_event_watch` | applied and recorded, both switches off | `supabase/rollbacks/20261227100000_event_watch.rollback.sql` |
+| 2 | Function `harvest-events`, first deployment | refuses strangers (401) | delete the function |
+| 3 | `release/organisers.sql` | 897 organisers, 592 public | `release/organisers.rollback.sql` |
+| 4 | `release/events-verified.sql` | 82 events, unpublished | `release/events-final.rollback.sql` |
+| 5 | `release/events-final-check.sql` | 61 passed (24 corrected), 21 held | same |
+| 6 | Web `5767f2b9`, then `8f537ef6` and `11ca12b7` with two fixes | live | `107ae7eb` |
+| 7 | `release/events-publish-final.sql` | 61 published | `release/events-final.rollback.sql` |
+| 8 | `release/catalogue-quality.sql` | 186 hidden, 144 recategorised, 9 towns, 125 queued; 3,691 public | `release/catalogue-quality.rollback.sql` |
+| 9 | `release/covers.sql` | 12 off, 2 replaced | `release/covers.rollback.sql` |
 
-Events age quickly: about seven in ten of the verified ones start by 2 January. If step 5 is later than a day or two, run
-`events-scan.mjs --due`, `events-verify.mjs`, `events-release.mjs` first. Finished ones are skipped at publishing in any case.
+Use `events-final.rollback.sql`, not `events-verified.rollback.sql`: three departure dates were corrected. The undo of 5, 7, 8 and 9 was run
+on production inside a transaction that always aborts, and gave back the earlier counts (3,877 places, 1,156 covers, 11 events).
+The four curated or claimed listings were byte-identical before and after.
+
+## What reading every source page showed
+The automatic check (title and date visible on the page) was not enough: 45 of 82 needed a correction or had to be held.
+Before either switch goes on, the reader has to handle these:
+- a range whose first date has no year (`21 Jan → 28 Jan 2027`) was read as starting on the return date;
+- a departure's own price and return date, not the page's headline ("from") price or the number of days;
+- the hall named in the text when it differs from the listing's address block;
+- the same show in a hall's programme and on its own page, and the same trip listed twice by one agency;
+- two dates, hours or prices that disagree on one page: hold it;
+- agency trade rates, and professional conferences.
+A later scan will offer the corrected events again as "updated" or new: compare with `events-final.md` before accepting.
 
 ## The discovery leftovers, one decision per record
 `catalogue-audit.mjs`, rules in `lib/leftovers.mjs`. The numbers in the brief were for the Algiers run of 23 December; the store has grown since.
@@ -59,6 +72,10 @@ gone or failing: today's scan tried them again, 10 are worth one more try (`agen
 - Filters by kind of day out: Today, Outdoors, Culture, Fun, Food, Nightlife, Most loved. "Tonight" used to list everything until Sunday.
 - Shelves for places in the open, culture and history, games and sport. "Recently added" is gone: new in the database is no reason to go.
 - "Trips around Algeria". It stays away until the organisers are loaded.
+
+## Found and fixed during the release
+- Events: under "All" only the first rows could be reached; the windowed list stopped on the web. Covered by `events-many`.
+- Holiday programmes were labelled "Place": a rule against job adverts matched "vacances". Events keep their reviewed category.
 
 ## Tests
 `npm test` (28 suites). On the local stack: `test-catalogue-sql.mjs` (all 3,877 listings, apply and exact undo), `test-events-release.mjs`,
