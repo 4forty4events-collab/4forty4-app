@@ -63,7 +63,7 @@ export function ReviewCard({ review, userId, initiallyReacted = false, navigatio
             onPress={() => setSafetyOpen(true)}
             hitSlop={10}
             accessibilityRole="button"
-            accessibilityLabel={`Mute, block or report ${review.author?.name ?? 'this person'}`}
+            accessibilityLabel={t('feed.manage', { n: review.author?.name || t('feed.thisPerson') })}
           >
             <Icon name="more" size={18} color={colors.textLo} />
           </Pressable>

@@ -28,7 +28,7 @@ export function CallHost({ children }) {
   const [notice, setNotice] = useState(null);
   const [dismissed, setDismissed] = useState(() => new Set());
   const [version, setVersion] = useState(0);  // bumps when the room changes
-  const room = useRef(null); const current = useRef(null); const busy = useRef(false); const token = useRef(null);
+  const room = useRef(null); const current = useRef(null); const busy = useRef(false); const token = useRef(null); const removed = useRef(0);
   token.current = session?.access_token ?? null;
   const say = useCallback((text) => { setNotice(text); }, []);
   useEffect(() => { if (!notice) return undefined; const id = setTimeout(() => setNotice(null), 7000); return () => clearTimeout(id); }, [notice]);
@@ -57,6 +57,11 @@ export function CallHost({ children }) {
       const mine = calls.find((c) => c.id === id) ?? await repo.fetchCall(id, meId);
       if (current.current !== id) return;
       if (!mine || mine.status === 'ended') { teardown(t(`call.${ENDED[mine?.endReason] ?? 'ended'}`)); repo.syncRoom(id); return; }
+      // Taken off the outing or group: out of the call now, not at the next check-in.
+      if (mine.myState === 'removed') { teardown(t('call.removed')); repo.syncRoom(id); return; }
+      const out = mine.people.filter((p) => p.state === 'removed').length;
+      if (out > removed.current) repo.syncRoom(id); // someone else was: clear them from the room
+      removed.current = out;
       setCall(mine);
       if (mine.status === 'active') setStage((s) => (s === 'ringing' ? 'live' : s));
     } catch { /* offline: the next event or poll retries */ }
@@ -109,7 +114,7 @@ export function CallHost({ children }) {
 
   const enter = useCallback(async ({ open, video, title }) => {
     if (busy.current) return; busy.current = true;
-    setNotice(null); setCall({ id: null, title, video, people: [] }); setStage('starting');
+    removed.current = 0; setNotice(null); setCall({ id: null, title, video, people: [] }); setStage('starting');
     let tracks = []; let id = null; let note = null;
     const drop = (msg) => { tracks.forEach((x) => x.stop()); teardown(msg); };
     try {
@@ -148,8 +153,8 @@ export function CallHost({ children }) {
 
   const start = useCallback((kind, target, { video = false, title } = {}) => {
     if (current.current) return;
-    enter({ video, title, open: async () => { const r = await repo.startCall(kind, target, video); if (r.existing) await repo.joinCall(r.callId); return r.callId; } });
-  }, [enter]);
+    enter({ video, title, open: async () => { const r = await repo.startCall(kind, target, video); if (r.existing) await repo.joinCall(r.callId); else if (r.quiet) setTimeout(() => say(t('join.quiet')), 1500); return r.callId; } });
+  }, [enter, say, t]);
 
   const incoming = live.find((c) => c.myState === 'invited' && !c.mine && c.status !== 'ended' && Date.parse(c.ringUntil) > Date.now() - 2000 && !dismissed.has(c.id) && c.id !== call?.id) ?? null;
   const incomingId = incoming?.id ?? null;

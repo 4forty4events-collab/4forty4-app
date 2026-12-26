@@ -63,7 +63,7 @@ export function AddToTripSheet({ visible, onClose, userId, venue }) {
     try {
       const trip = await create.mutateAsync({ title: (venue.name ?? '').slice(0, 80), market: venue.market, startDate: venue.startDate ?? null, endDate: venue.endDate ?? null });
       await addTripItem(trip.id, { type: venue.kind === 'event' ? 'event' : 'venue', id: venue.id }, { addedBy: userId, sortOrder: appendSortOrder() });
-      close(); navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
+      close(); navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) { setError(errorText(e, t)); setBusyId(null); }
   };
 

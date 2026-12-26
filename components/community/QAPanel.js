@@ -6,6 +6,7 @@ import { useSession } from '../../providers/SessionProvider';
 import { useQuestions, useAskQuestion, useAnswerQuestion } from '../../lib/community/hooks';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
+import { PersonLink } from '../common/PersonLink';
 import { PersonSafetySheet } from '../safety/PersonSafetySheet';
 import { Spinner } from '../ui/Spinner';
 
@@ -69,14 +70,14 @@ export function QAPanel({ item, navigation }) {
           <View key={q.id} style={styles.qBlock}>
             <AppText variant="bodySemi">{q.body}</AppText>
             <View style={styles.authorRow}>
-              <AppText variant="caption" color={colors.textLo}>{q.author?.name ?? t('profile.explorer')}</AppText>
+              <PersonLink userId={q.author?.id} name={q.author?.name}><AppText variant="caption" color={colors.textLo}>{q.author?.name ?? t('profile.explorer')}</AppText></PersonLink>
               <TrustBadge tier={q.author?.trustTier} compact />
             </View>
 
             {q.answers.map((a) => (
               <View key={a.id} style={styles.answer}>
                 <View style={styles.answerHead}>
-                  <AppText variant="label">{a.author?.name ?? t('profile.explorer')}</AppText>
+                  <PersonLink userId={a.author?.id} name={a.author?.name}><AppText variant="label">{a.author?.name ?? t('profile.explorer')}</AppText></PersonLink>
                   <TrustBadge tier={a.author?.trustTier} compact />
                   {a.isOfficial ? <AppText variant="caption" color={colors.success} style={styles.official}>✓ {t('community.official')}</AppText> : null}
                   <View style={styles.grow} />
@@ -85,7 +86,7 @@ export function QAPanel({ item, navigation }) {
                       onPress={() => setSafetyFor({ id: a.author.id, name: a.author?.name })}
                       hitSlop={10}
                       accessibilityRole="button"
-                      accessibilityLabel={`Mute, block or report ${a.author?.name ?? 'this person'}`}
+                      accessibilityLabel={t('feed.manage', { n: a.author?.name || t('feed.thisPerson') })}
                     >
                       <Icon name="more" size={15} color={colors.textMute} />
                     </Pressable>

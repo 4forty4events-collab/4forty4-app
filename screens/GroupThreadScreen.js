@@ -6,6 +6,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { AppText, colors, space, radius, TAP } from '../lib/theme';
+import { PersonLink } from '../components/common/PersonLink';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { Button } from '../components/ui/Button';
@@ -80,7 +81,7 @@ export default function GroupThreadScreen({ navigation, route }) {
     const showName = !m.mine && prev?.senderId !== m.senderId;
     return (
       <View style={[styles.row, m.mine ? styles.rowMine : styles.rowTheirs]}>
-        {showName ? <AppText variant="caption" color={colors.textLo} style={styles.author}>{names.get(m.senderId) ?? t('dm.someone')}</AppText> : null}
+        {showName ? <PersonLink userId={m.senderId} name={names.get(m.senderId)}><AppText variant="caption" color={colors.textLo} style={styles.author}>{names.get(m.senderId) ?? t('dm.someone')}</AppText></PersonLink> : null}
         <Pressable onPress={m.mine ? () => setPicked((p) => (p === m.id ? null : m.id)) : undefined} accessibilityRole={m.mine && !m.voiceId ? 'button' : undefined}
           style={[styles.bubble, m.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
           {m.voiceId
@@ -184,8 +185,10 @@ function GroupInfoSheet({ visible, onClose, group, meId, onLeft }) {
         <AppText variant="label" color={colors.textLo} style={styles.section}>{t('grp.memberN', { n: group.members.length })}</AppText>
         {group.members.map((m) => (
           <View key={m.user_id} style={styles.infoRow}>
+            <PersonLink userId={m.user_id} name={m.name} onLeave={onClose} style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
             <Avatar url={m.avatarUrl} name={m.name} size={32} />
             <AppText variant="body" style={{ flex: 1 }} numberOfLines={1}>{m.user_id === meId ? t('grp.you') : (m.name ?? t('dm.someone'))}</AppText>
+            </PersonLink>
             {m.role !== 'member' ? <AppText variant="caption" color={colors.textLo}>{t(`grp.${m.role}`)}</AppText> : null}
             {isOwner && m.user_id !== meId ? (
               <Pressable style={TAP} accessibilityRole="button" onPress={() => role.mutate({ groupId: group.id, userId: m.user_id, role: m.role === 'admin' ? 'member' : 'admin' }, { onError: fail })}>

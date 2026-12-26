@@ -1,7 +1,7 @@
 import { CollectionGlyph } from '../components/collections/CollectionGlyph';
 import { leave } from '../lib/leave';
 import React, { useState } from 'react';
-import { View, Image, ScrollView, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Image, ScrollView, TouchableOpacity, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { usePublicProfile, useFollowStats, useToggleFollow, usePassport } from '../lib/social/hooks';
@@ -12,6 +12,10 @@ import { useRelationship } from '../lib/safety/hooks';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { FollowButton } from '../components/social/FollowButton';
+import { OpenOutings } from '../components/coordination/OpenOutings';
+import { Button } from '../components/ui/Button';
+import { profileLink, shareContent } from '../lib/share';
+import { errorText } from '../lib/i18n/errors';
 import { Passport, PassportUnlocks } from '../components/social/Passport';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
@@ -51,7 +55,7 @@ export default function PublicProfileScreen({ route, navigation }) {
   const { data: rel } = useRelationship(!isSelf ? userId : null);
   const isBlocked = !!rel?.blocked;
 
-  const { data: profile, isLoading } = usePublicProfile(userId);
+  const { data: profile, isLoading, isError, refetch } = usePublicProfile(userId);
   const { data: stats } = useFollowStats(userId);
   const { data: collections = [] } = usePublicCollections(userId);
   const { data: passport, isLoading: passportLoading } = usePassport(userId);
@@ -63,7 +67,11 @@ export default function PublicProfileScreen({ route, navigation }) {
 
   const onFollow = () => {
     if (!viewerId) { navigation.navigate('SignIn'); return; }
-    toggle.mutate({ targetId: userId, follow: !isFollowing });
+    toggle.mutate({ targetId: userId, follow: !isFollowing }, { onError: (e) => Alert.alert(t('join.followErr'), errorText(e, t)) });
+  };
+  const onShare = async () => {
+    const r = await shareContent({ title: name, text: t('join.profileText', { name }), url: profileLink(userId) });
+    if (r === 'copied') Alert.alert(t('join.copied'));
   };
 
   return (
@@ -97,6 +105,11 @@ export default function PublicProfileScreen({ route, navigation }) {
             <AppText variant="bodySemi" color={colors.accent}>{t('safety.unblock')}</AppText>
           </TouchableOpacity>
         </View>
+      ) : !profile ? (
+        <View style={[styles.center, { gap: space.base }]}>
+          <AppText variant="heading" style={styles.blockedTitle}>{t(isError ? 'err.network' : 'join.noPerson')}</AppText>
+          {isError ? <Button label={t('err.retry')} full={false} onPress={() => refetch()} /> : null}
+        </View>
       ) : (
         <ScrollView contentContainerStyle={styles.content}>
           <View style={styles.headRow}>
@@ -111,6 +124,13 @@ export default function PublicProfileScreen({ route, navigation }) {
             </View>
           </View>
 
+          <View style={styles.acts}>
+            {isSelf ? null : <FollowButton isFollowing={isFollowing} loading={!!viewerId && !stats} onPress={onFollow} />}
+            <Button label={t('join.shareProfile')} icon="share" variant="secondary" full={false} onPress={onShare} />
+          </View>
+
+          <OpenOutings navigation={navigation} hostId={userId} userId={viewerId} title={t('join.hosts')} style={{ marginBottom: 0 }} />
+
           <Passport passport={passport} name={name} loading={passportLoading} />
 
           {/* Your own progression — what exploring unlocks next. */}
@@ -120,10 +140,6 @@ export default function PublicProfileScreen({ route, navigation }) {
             <CountStat n={stats?.followers ?? 0} label={t('pp.followers')} onPress={() => navigation.navigate('FollowList', { userId, mode: 'followers', title: t('pp.followers') })} />
             <CountStat n={stats?.following ?? 0} label={t('pp.following')} onPress={() => navigation.navigate('FollowList', { userId, mode: 'following', title: t('pp.following') })} />
           </View>
-
-          {!isSelf && (
-            <FollowButton isFollowing={isFollowing} loading={toggle.isPending} onPress={onFollow} style={styles.followBtn} />
-          )}
 
           <AppText variant="caption" color={colors.textMute} style={styles.sectionLabel}>{t('pp.sharedCols')}</AppText>
           {collections.length === 0 ? (
@@ -167,7 +183,7 @@ const styles = StyleSheet.create({
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, flexWrap: 'wrap' },
   statsRow: { flexDirection: 'row', gap: space.xl, paddingVertical: space.xs },
   stat: { alignItems: 'flex-start', gap: 2 },
-  followBtn: { alignSelf: 'flex-start' },
+  acts: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: space.sm },
   sectionLabel: { marginTop: space.sm },
   empty: { paddingVertical: space.sm },
   colRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.base, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md },

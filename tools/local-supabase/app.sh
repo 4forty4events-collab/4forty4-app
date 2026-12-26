@@ -13,10 +13,12 @@ OUT="$HERE/.dist"
 if [ "${1:-build}" = build ]; then
   cd "$REPO"; rm -rf "$OUT"
   # Set in the environment, these win over .env. Analytics keys are blanked so synthetic
-  # activity can't reach the production analytics project; --clear drops cached values.
+  # activity can't reach the production analytics project. Local builds keep their own cache
+  # (values from other builds can't get in), so only what changed is rebuilt.
+  export TEMP="$(cygpath -w "$HERE/.metro-cache" 2>/dev/null || echo "$HERE/.metro-cache")"; export TMP="$TEMP" TMPDIR="$TEMP"; mkdir -p "$HERE/.metro-cache"
   POSTHOG_API_KEY= POSTHOG_HOST= CLOUDFLARE_API_TOKEN= CLOUDFLARE_ACCOUNT_ID= \
   EXPO_PUBLIC_SUPABASE_URL="$LOCAL_API_URL" EXPO_PUBLIC_SUPABASE_ANON_KEY="$LOCAL_ANON_KEY" \
-    npx expo export --platform web --clear --output-dir "tools/local-supabase/.dist"
+    npx expo export --platform web --output-dir "tools/local-supabase/.dist"
 fi
 # Refuse to serve a bundle that points at a hosted project or misses the local URL.
 if grep -rqE 'https?://[a-z0-9.-]+\.supabase\.(co|in)' "$OUT"; then die "bundle contains a hosted Supabase URL"; fi

@@ -183,6 +183,7 @@ export function Icon({ name, size = 22, color = colors.textHi, strokeWidth = str
         <Path d="M3.8 11.8 L20.2 4.2 L13.6 20.4 L11 13.2 Z" {...S} fill={F} />
         <Line x1={11} y1={13.2} x2={20.2} y2={4.2} {...S} />
       </G>);
+    case 'link': return svg(<G><Path d="M10 7.5 H6.5 A4.5 4.5 0 0 0 6.5 16.5 H10" {...S} /><Path d="M14 7.5 H17.5 A4.5 4.5 0 0 1 17.5 16.5 H14" {...S} /><Line x1={9} y1={12} x2={15} y2={12} {...S} /></G>);
     case 'share': // out of the box
       return svg(<G>
         <Path d="M8.5 9.5 H5.5 V20 H18.5 V9.5 H15.5" {...S} />

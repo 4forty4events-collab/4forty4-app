@@ -197,11 +197,11 @@ t('chat tab renders replies, a missing reply target, pins, reactions and AI card
   assert.match(out, /Seen by Friend/);
 });
 
-t('solo outing shows no friend count; one other person shows "1 friend"', () => {
+t('a solo outing shows no head count; with one other person it says two are going', () => {
   setFixture({ participants: [ME] });
-  assert.doesNotMatch(text(render('itinerary')), /\bfriends?\b/);
+  assert.doesNotMatch(text(render('itinerary')), /people going/);
   setFixture({ participants: [ME, FRIEND] });
-  assert.match(text(render('itinerary')), /1 friend\b/);
+  assert.match(text(render('itinerary')), /2 people going/);
 });
 
 t('completed outing chat is read-only with the record banner', () => {
@@ -209,9 +209,10 @@ t('completed outing chat is read-only with the record banner', () => {
   assert.match(text(render('chat')), /This outing has ended/);
 });
 
-t('a signed-in non-member sees the members-only banner', () => {
+t('someone not on the outing gets its join page, never the plan or chat', () => {
   setFixture({ userId: 'u-stranger', isPublic: true });
-  assert.match(text(render('chat')), /Only people on this outing can post/);
+  const out = render('chat');
+  assert.match(out, /data-c="OutingWelcome"/); assert.doesNotMatch(text(out), /Stop a/);
 });
 
 t('signed-out viewer renders without crashing', () => {
@@ -237,16 +238,14 @@ t('live data: the banner gets no saved time', () => {
 });
 t('an outing you can no longer open says so (no empty shell)', () => {
   setFixture(); fixture.itin = { trip: null, participants: [], items: [] };
-  const out = text(render('itinerary'));
-  assert.match(out, /This outing isn't available/);
-  assert.match(out, /no longer part of it/);
+  assert.match(render('itinerary'), /data-c="OutingWelcome"/); // it says why
 });
 t('a failed load with no saved copy says it could not be loaded', () => {
   setFixture(); fixture.itin = undefined; fixture.itinError = true;
   assert.match(text(render('itinerary')), /couldn't be loaded/);
   fixture.itinError = false;
 });
-t('a guest opening an outing link gets the sign-in gateway, not the outing', () => {
+t('a guest opening an outing link gets its join page, not the outing', () => {
   setFixture({ userId: null });
   assert.doesNotMatch(text(render('itinerary')), /Stop a/);
 });

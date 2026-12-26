@@ -108,7 +108,7 @@ export default function OutingResultScreen({ route, navigation }) {
       const trip = await createGroupTrip({ title: spec.title || t('arch.myOuting'), market: spec.market, startDate: null, endDate: null });
       await addTripItems(trip.id, picks.map((p, i) => ({ target: { type: p.kind === 'event' ? 'event' : 'venue', id: p.id }, sortOrder: i })), userId);
       if (spec.budget > 0) await setTripBudget(trip.id, spec.budget, spec.currency).catch(() => {});
-      navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
+      navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) {
       Alert.alert(t('arch.saveErr'), String(e?.message ?? e));
     } finally {

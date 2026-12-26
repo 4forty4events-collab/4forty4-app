@@ -13,6 +13,7 @@ import { dur, ease, travel } from './lib/motion'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { notePath } from './lib/auth/returnTo'
 import './lib/auth/webOAuthReturn' // web: finish a Google redirect sign-in before navigation reads the URL
 import { SessionProvider } from './providers/SessionProvider'
 import { MarketProvider, useMarket } from './providers/MarketProvider'
@@ -64,6 +65,7 @@ const MessageRequestsScreen = lazyScreen(() => import('./screens/MessageRequests
 const TripsScreen = lazyScreen(() => import('./screens/TripsScreen'))
 const CalendarScreen = lazyScreen(() => import('./screens/CalendarScreen'))
 const TripWorkspaceScreen = lazyScreen(() => import('./screens/TripWorkspaceScreen'))
+const JoinScreen = lazyScreen(() => import('./screens/JoinScreen'))
 const BlueprintPreviewScreen = lazyScreen(() => import('./screens/BlueprintPreviewScreen'))
 const PhoneEntryScreen = lazyScreen(() => import('./screens/PhoneEntryScreen'))
 const VerifyOtpScreen = lazyScreen(() => import('./screens/VerifyOtpScreen'))
@@ -194,6 +196,8 @@ const navTheme = {
 // routes take kind and id from the item; any object-valued param stays in memory only.
 function addressParams(name, params) {
   if (!params) return params;
+  // An outing's address is only the outing: not your role in it, nor which tab was open.
+  if (name === 'TripWorkspace') return { tripId: params.tripId };
   const out = {};
   const item = params.item && typeof params.item === 'object' ? params.item : null;
   if (name === 'ListingDetail' && item && params.id == null && item.id) {
@@ -233,6 +237,7 @@ const linking = {
       PublicProfile: 'u/:userId',
       ListingDetail: 'p/:kind/:id',
       TripWorkspace: 'outings/:tripId',
+      Join: 'join/:token',
       BlueprintPreview: 'blueprints/:tripId',
       Blueprints: 'blueprints',
       Architect: 'plan',
@@ -270,7 +275,7 @@ const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
   Architect: 'Plan an outing', DailyPulse: 'Events', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
-  TripWorkspace: 'Outing', BlueprintPreview: 'Blueprint', ListingDetail: 'Place', PublicProfile: 'Profile',
+  TripWorkspace: 'Outing', Join: 'Invitation', BlueprintPreview: 'Plan to copy', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
   ComposeMoment: 'Share a moment', ComposeStory: 'New story', FollowList: 'People',
 }
@@ -328,6 +333,8 @@ function RootNavigator() {
   useInertHiddenScreens()
   const { isDesktop, railW } = useLayout()
   const [current, setCurrent] = useState('BrowseTab')
+  // Every page shown is remembered as the place to return to after signing in.
+  const arrived = (st) => { setCurrent(leafRoute(st)); if (st) notePath(linking.getPathFromState(st, linking.config)) }
   const reduced = useReducedMotion()
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
@@ -358,8 +365,8 @@ function RootNavigator() {
           navigationRef.reset({ index: 0, routes: [{ name: 'Main' }] })
         }
       }}
-      onReady={() => setCurrent(leafRoute(navigationRef.getRootState()))}
-      onStateChange={(st) => setCurrent(leafRoute(st))}
+      onReady={() => arrived(navigationRef.getRootState())}
+      onStateChange={arrived}
     >
       <View style={{ flex: 1, flexDirection: 'row', backgroundColor: colors.bgBase }}>
       {isDesktop ? (
@@ -416,6 +423,7 @@ function RootNavigator() {
         <Stack.Screen name="MessageRequests" component={MessageRequestsScreen} />
         <Stack.Screen name="Calendar" component={CalendarScreen} />
         <Stack.Screen name="TripWorkspace" component={TripWorkspaceScreen} />
+        <Stack.Screen name="Join" component={JoinScreen} />
         <Stack.Screen name="BlueprintPreview" component={BlueprintPreviewScreen} />
         <Stack.Screen name="AdminIngest" component={AdminIngestScreen} />
         <Stack.Screen name="Settings" component={SettingsScreen} />

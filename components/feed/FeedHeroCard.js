@@ -5,6 +5,8 @@ import { CATEGORY_COLORS } from '../../lib/categories';
 import { Avatar, timeAgo, VerifiedBadge, ExperiencePill } from '../social/PostCard';
 import { experienceBadge, placeLabel } from '../../lib/social/experiences';
 import { Icon } from '../ui/Icon';
+import { FollowToggle } from '../social/FollowToggle';
+import { PersonLink } from '../common/PersonLink';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -29,6 +31,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
   const { t: tr } = useLocale();
   if (!post) return null;
   const { author, place, body, photoUrls = [] } = post;
+  const authorId = post.ownerId ?? author?.id ?? null;
   const uri = photoUrls[0];
   const accent = place?.category ? (CATEGORY_COLORS[place.category] ?? CATEGORY_COLORS.other) : colors.accent;
   const verified = author?.trustTier && author.trustTier !== 'standard';
@@ -44,6 +47,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
 
         {/* Author, top */}
         <View style={styles.top}>
+          <PersonLink userId={authorId} name={author?.name} style={styles.who}>
           <Avatar url={author?.avatarUrl} name={author?.name} size={34} />
           <View style={styles.topText}>
             <View style={styles.nameRow}>
@@ -52,6 +56,8 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
             </View>
             <AppText variant="caption" color="rgba(255,255,255,0.8)">{timeAgo(post.createdAt, tr)}</AppText>
           </View>
+          </PersonLink>
+          <FollowToggle quiet userId={authorId} />
           <ExperiencePill badge={badge} />
         </View>
 
@@ -109,6 +115,7 @@ const styles = StyleSheet.create({
   card: { marginHorizontal: space.base, height: 260, borderRadius: radius.sm, overflow: 'hidden', backgroundColor: colors.bgElevated2 },
   bg: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   top: { position: 'absolute', top: space.md, left: space.md, right: space.md, flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  who: { flex: 1, minWidth: 0, flexDirection: 'row', alignItems: 'center', gap: space.sm },
   topText: { flex: 1 },
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   scrim: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: space.base, paddingTop: space.xl, paddingBottom: space.base, gap: 4 },

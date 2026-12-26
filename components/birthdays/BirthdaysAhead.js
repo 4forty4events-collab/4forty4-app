@@ -35,7 +35,7 @@ export function BirthdaysAhead({ userId, market, navigation }) {
     setError(null); setBusy(`${p.id}:${surprise}`);
     try {
       const trip = await create.mutateAsync({ surprise, honoreeId: p.id, title: t('bd.outingTitle', { name: p.name ?? t('bd.friend') }), date: p.onDate, market });
-      navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
+      navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) {
       setError(e?.message ?? t('bd.couldNotPlan'));
     } finally { setBusy(null); }

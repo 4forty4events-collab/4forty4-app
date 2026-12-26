@@ -3,6 +3,7 @@ import { leave } from '../lib/leave';
 import { View, Image, FlatList, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFollowList } from '../lib/social/hooks';
+import { FollowToggle } from '../components/social/FollowToggle';
 import { TrustBadge } from '../components/safety/TrustBadge';
 import { AppText, colors, space } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
@@ -44,7 +45,7 @@ export default function FollowListScreen({ route, navigation }) {
                   : <View style={[styles.avatar, styles.avatarFallback]}><AppText color={colors.onAccent} style={styles.avatarInitial}>{initial}</AppText></View>}
                 <AppText variant="bodySemi" style={{ flex: 1 }} numberOfLines={1}>{p.full_name || t('pp.explorer')}</AppText>
                 <TrustBadge tier={p.trust_tier} compact />
-                <Icon name="forward" size={18} color={colors.textMute} />
+                <FollowToggle userId={p.id} />
               </TouchableOpacity>
             );
           }}

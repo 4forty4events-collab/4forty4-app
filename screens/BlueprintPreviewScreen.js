@@ -35,7 +35,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
     if (!userId) { navigation.navigate('SignIn'); return; }
     clone.mutate(tripId, {
       // The sheet's tick appears only now, after the server returned the new outing.
-      onSuccess: (trip) => { setCloneDone(true); setTimeout(() => { setCloneDone(false); navigation.replace('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' }); }, 500); },
+      onSuccess: (trip) => { setCloneDone(true); setTimeout(() => { setCloneDone(false); navigation.replace('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true }); }, 500); },
       onError: (e) => Alert.alert(t('bp.cloneErr'), errorText(e, t)),
     });
   };
@@ -54,6 +54,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
       ) : (
         <ScrollView style={{ flex: 1 }} contentContainerStyle={{ padding: space.base, paddingBottom: 100 }}>
           <AppText variant="title" style={styles.title}>{title ?? itin?.trip?.title}</AppText>
+          <AppText variant="body" color={colors.textLo} style={styles.title}>{t('join.copySub')}</AppText>
           {days.length === 0 ? (
             <AppText variant="body" color={colors.textLo}>{t('coordination.noItems')}</AppText>
           ) : days.map(([day, items]) => (
@@ -80,7 +81,7 @@ export default function BlueprintPreviewScreen({ route, navigation }) {
         {/* The room (chat, people) is private to the outing's members; strangers
             previewing a public day only get the copy action. */}
         {isMember ? <Button label={t('coordination.openRoom')} variant="secondary" onPress={() => navigation.navigate('TripWorkspace', { tripId, title: title ?? itin?.trip?.title })} style={styles.footerBtn} /> : null}
-        <Button label={`⧉ ${t('coordination.cloneItinerary')}`} disabled={clone.isPending || !(itin?.items ?? []).length} onPress={onClone} style={styles.footerBtn} />
+        <Button label={t('coordination.cloneItinerary')} disabled={clone.isPending || !(itin?.items ?? []).length} onPress={onClone} style={styles.footerBtn} />
       </View>
       <CloneProgress visible={clone.isPending || cloneDone} title={title ?? itin?.trip?.title} done={cloneDone} />
     </SafeAreaView>

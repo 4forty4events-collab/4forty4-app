@@ -12,11 +12,12 @@ import { supabase } from '../lib/supabase';
 import { uniqueTopic } from '../lib/realtime/topic';
 import { addSave, removeSave } from '../lib/saves';
 import { useSession } from '../providers/SessionProvider';
+import { errorText } from '../lib/i18n/errors';
 import { useLocale } from '../providers/LocaleProvider';
 import {
   useTripItinerary, useAddTripItem, useAddTripItems, useRemoveTripItem,
   useUpdateTripItem, useReorderTripItems, useAdminDeleteTrip,
-  useTripMessages, useSendTripMessage, useSetTripPublic, useSubscribeToTrip,
+  useTripMessages, useSendTripMessage, useSetTripPublic,
   useSetTripBudget, useSetTripStatus,
   useToggleReaction, usePinMessage, useTripChatReads, useMarkChatRead,
 } from '../lib/coordination/hooks';
@@ -38,7 +39,10 @@ import { AppText, colors, space, radius, fonts, useLayout, tint } from '../lib/t
 import { Button } from '../components/ui/Button';
 import { intlLocale } from '../lib/i18n/intl';
 import { SurpriseBanner } from '../components/birthdays/SurpriseBanner';
-import { AuthGateway } from '../components/auth/AuthGateway';
+import { OutingWelcome } from '../components/coordination/OutingWelcome';
+import { InviteSheet } from '../components/coordination/InviteSheet';
+import { CreateTripModal } from '../components/coordination/CreateTripModal';
+import { PersonLink } from '../components/common/PersonLink';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 import { PeopleSheet } from '../components/coordination/PeopleSheet';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
@@ -59,12 +63,12 @@ import { AroundPlanPanel } from '../components/coordination/AroundPlanPanel';
 
 // A stop's place in the run of the day, in words. Returns null on an outing that hasn't
 // started, so a plan's timeline stays clean.
-function stopStateLabel(it) {
+function stopStateLabel(it, t) {
   switch (it?.state) {
-    case 'current':   return it.arrivedAt ? (it.checkinVerified ? 'HERE NOW - CONFIRMED' : 'HERE NOW') : 'NEXT UP';
-    case 'completed': return it.checkinVerified ? 'DONE - CONFIRMED' : 'DONE';
-    case 'skipped':   return 'SKIPPED';
-    case 'cancelled': return 'CANCELLED';
+    case 'current':   return t(it.arrivedAt ? (it.checkinVerified ? 'out.stHereC' : 'out.stHere') : 'out.stNext');
+    case 'completed': return t(it.checkinVerified ? 'out.stDoneC' : 'out.stDone');
+    case 'skipped':   return t('out.stSkipped');
+    case 'cancelled': return t('out.stCancelled');
     default:          return null;
   }
 }
@@ -101,13 +105,16 @@ function normalizeTime(raw) {
 export default function TripWorkspaceScreen({ route, navigation }) {
   // title/myRole are a head start from the list; opened from a link or a reload only
   // tripId is present, and the loaded trip supplies the title.
-  const { tripId, title: titleParam, myRole } = route.params ?? {};
+  const { tripId, title: titleParam, myRole, justCreated, tab: tabParam } = route.params ?? {};
   const { session, profile } = useSession();
   const { t, language, isRTL } = useLocale();
   const userId = session?.user?.id ?? null;
   const isAdmin = !!profile?.is_admin;
-  const [tab, setTab] = useState('itinerary');
+  const [tab, setTab] = useState(tabParam ?? 'itinerary');
   const [peopleOpen, setPeopleOpen] = useState(false);
+  const [inviteOpen, setInviteOpen] = useState(!!justCreated); // a new outing's first question is who's coming
+  const [detailsOpen, setDetailsOpen] = useState(false);
+  useEffect(() => { if (tabParam) setTab(tabParam); }, [tabParam]);
   // Desktop keeps the chat open beside the plan, so it is always "visible" there.
   const { isDesktop } = useLayout();
   const chatVisible = isDesktop || tab === 'chat';
@@ -129,18 +136,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const [replyTo, setReplyTo] = useState(null);           // message being replied to
   const composerRef = useRef(null);
   const [actionMsgId, setActionMsgId] = useState(null);   // message whose action row is open
-  const { data: itin, isFetched: itinFetched, isError: itinError, offlineSavedAt } = useTripItinerary(tripId, session?.user?.id ?? null);
+  const { data: itin, isFetched: itinFetched, isError: itinError, offlineSavedAt } = useTripItinerary(session ? tripId : null, session?.user?.id ?? null);
   const trip = itin?.trip;
   const title = trip?.title ?? titleParam ?? '';
 
-  // Effective role is what the roster says (falls back to the nav param). A
-  // signed-in user who isn't on the roster of a public trip is a "visitor".
+  // Your role is what the roster says; the nav param only bridges the first load.
   const myParticipant = itin?.participants?.find((p) => p.userId === userId);
-  const effectiveRole = myParticipant?.role ?? myRole ?? null;
+  const effectiveRole = itin ? myParticipant?.role ?? null : myRole ?? null;
   const canEdit = effectiveRole === 'owner' || effectiveRole === 'editor';
   const isOwner = effectiveRole === 'owner';
   const isPublic = !!trip?.isPublic;
-  const isVisitor = !!userId && !effectiveRole && isPublic;
+  const isPast = trip?.status !== 'live' && !!(trip?.endDate ?? trip?.startDate) && (trip.endDate ?? trip.startDate) < new Date().toLocaleDateString('en-CA');
 
   const addItem = useAddTripItem(tripId, userId);
   const addItems = useAddTripItems(tripId, userId);
@@ -151,7 +157,6 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const setPublic = useSetTripPublic(tripId, userId);
   const setBudget = useSetTripBudget(tripId, userId);
   const setStatus = useSetTripStatus(tripId, userId);
-  const subscribe = useSubscribeToTrip(userId, tripId);
   const { data: messages = [], hasEarlier, loadEarlier, loadingEarlier } = useTripMessages(tripId);
   const send = useSendTripMessage(tripId, userId);
   const { byItem: altsByItem } = useAlternativesByItem(tripId);
@@ -220,7 +225,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // Every live mutation reports failure. `useLiveMutation` has no onError of its own, so
   // without this a refused complete/skip (a viewer tapping through a stale screen, or a
   // lost connection) did nothing at all and said nothing - a silent failure.
-  const liveFail = (k) => (e) => Alert.alert(t(`out.err_${k}`), String(e?.message ?? e));
+  const liveFail = (k) => (e) => Alert.alert(t(`out.err_${k}`), errorText(e, t));
 
   const onCheckIn = (stop) => {
     // Coordinates are SENT so the server can measure the distance, and are never stored.
@@ -232,14 +237,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           Alert.alert(t('out.checkedIn'), t('out.checkedInUnverified'));
         }
       },
-      onError: (e) => Alert.alert(t('out.err_checkIn'), String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('out.err_checkIn'), errorText(e, t)),
     });
   };
 
   const onEndOuting = () => {
     const finish = () => endOuting.mutate(undefined, {
       onSuccess: () => setSummaryOpen(true),
-      onError: (e) => Alert.alert(t('out.err_end'), String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('out.err_end'), errorText(e, t)),
     });
     const msg = t('out.endQ');
     Alert.alert(t('live.end'), msg, [
@@ -283,7 +288,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     });
     const run = (version) => applyChanges.mutate({ baseVersion: version, ops, preview }, {
       onSuccess: () => { setAddOpen(false); onDone?.(); },
-      onError: (e) => Alert.alert(t('out.err_addPlace'), String(e?.message ?? e)),
+      onError: (e) => Alert.alert(t('out.err_addPlace'), errorText(e, t)),
     });
     if (planVersion.data != null) run(planVersion.data);
     else planVersion.refetch().then((r) => (r.data != null ? run(r.data) : Alert.alert(t('out.err_addPlace'), t('out.checkConn'))));
@@ -291,7 +296,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
 
   const onSubmitCustom = (place, { role, after }) => {
     let clean;
-    try { clean = sanitizeCustomPlace(place); } catch (e) { Alert.alert(t('out.addPlace'), String(e?.message ?? e)); return; }
+    try { clean = sanitizeCustomPlace(place); } catch (e) { Alert.alert(t('out.addPlace'), errorText(e, t)); return; }
     placeStop({ kind: 'custom', place: clean, role }, after);
   };
 
@@ -307,7 +312,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     setTab('chat');
     send.mutate(
       { body, askAi: true, itemId: stop.id },
-      { onError: (e) => Alert.alert(t('out.err_ask'), String(e?.message ?? e)) },
+      { onError: (e) => Alert.alert(t('out.err_ask'), errorText(e, t)) },
     );
   };
 
@@ -375,6 +380,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       { text: t('out.markCancelled'), style: 'destructive', onPress: doIt },
     ]);
   };
+
+  // Opening an outing to everyone is explained first; closing it again is not a surprise.
+  const changePublic = (v) => {
+    const go = () => setPublic.mutate(v, { onError: (e) => Alert.alert(t('err.title'), errorText(e, t)) });
+    if (!v) { go(); return; }
+    Alert.alert(t('join.openQ'), t('join.openB'), [{ text: t('common.cancel'), style: 'cancel' }, { text: t('join.openYes'), onPress: go }]);
+  };
+  const canInvite = (canEdit || (isPublic && !!myParticipant)) && !isCompleted && !isCancelled && !isPast;
 
   const confirmDeletePlan = () => {
     const doDelete = () => adminDelete.mutate(tripId, { onSuccess: () => leave(navigation) });
@@ -479,7 +492,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     send.mutateAsync({ body, askAi: !!askAi, replyTo: reply?.id ?? null }).catch((e) => {
       setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body));
       setReplyTo((cur) => cur ?? reply);
-      Alert.alert(t('out.err_send'), String(e?.message ?? e));
+      Alert.alert(t('out.err_send'), errorText(e, t));
     });
   };
   const onSend = () => submitMessage(false);
@@ -492,7 +505,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
       // until they choose to switch) or as an extra stop.
       Alert.alert(p.title ?? t('out.suggestion'), t('out.suggestedAlt', { s: stop.title }), [
         { text: t('out.saveAsPlanB'), onPress: () => addAlt.mutate({ itemId: stop.id, target: { type: p.kind, id: p.id }, rank: altsByItem.get(stop.id)?.length ?? 0 },
-          { onSuccess: () => { setTab('itinerary'); setSheetStop({ id: stop.id, page: 'planb' }); }, onError: (e) => Alert.alert(t('out.err_save'), String(e?.message ?? e)) }) },
+          { onSuccess: () => { setTab('itinerary'); setSheetStop({ id: stop.id, page: 'planb' }); }, onError: (e) => Alert.alert(t('out.err_save'), errorText(e, t)) }) },
         { text: t('out.addAsStop'), onPress: () => addItem.mutate({ target: { type: p.kind, id: p.id }, sortOrder: appendSortOrder() }) },
         { text: t('common.cancel'), style: 'cancel' },
       ]);
@@ -531,7 +544,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
     const card = (
       <View style={[styles.stopCard, saving && styles.stopSaving]}>
         <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
-          accessibilityRole="button" accessibilityLabel={`${it.title ?? 'Stop'}, open stop options`}>
+          accessibilityRole="button" accessibilityLabel={t('out.openStop', { s: it.title ?? '' })}>
           {it.coverImageUrl ? (
             <Image source={{ uri: imageVariant(it.coverImageUrl, 'card') }} style={styles.stopThumb} />
           ) : (
@@ -543,8 +556,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             {/* Where this stop is in the run of the day. Rendered only once the outing
                 has actually begun - on a plan every stop is 'upcoming', and labelling
                 them all would be noise rather than information. */}
-            {stopStateLabel(it) ? (
-              <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it)}</AppText>
+            {stopStateLabel(it, t) ? (
+              <AppText variant="caption" color={stopStateColor(it)}>{stopStateLabel(it, t)}</AppText>
             ) : null}
             {saving ? <AppText variant="caption" color={colors.textMute}>{t('out.saving')}</AppText> : null}
             {stopMeta(it) ? <AppText variant="caption" color={colors.textLo} numberOfLines={1}>{stopMeta(it)}</AppText> : null}
@@ -625,7 +638,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           style={[styles.msgRow, mine ? styles.msgMine : styles.msgTheirs]}
           accessibilityHint={canChat ? t('out.msgHint') : undefined}
         >
-          {!mine ? <AppText variant="caption" color={colors.textLo} style={styles.msgAuthor}>{m.author?.name ?? '—'}</AppText> : null}
+          {!mine ? <PersonLink userId={m.userId} name={m.author?.name}><AppText variant="caption" color={colors.textLo} style={styles.msgAuthor}>{m.author?.name ?? t('ppl.explorer')}</AppText></PersonLink> : null}
           {m.replyTo ? (
             <View style={[styles.quote, mine && styles.quoteMine]}>
               <AppText variant="caption" color={mine ? colors.onAccent : colors.textLo} numberOfLines={2}>
@@ -643,7 +656,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               <TouchableOpacity accessibilityRole="button" key={r.emoji} disabled={!canChat}
                 style={[styles.reactChip, r.mine && styles.reactChipMine]}
                 onPress={() => toggleReact.mutate({ messageId: m.id, emoji: r.emoji, on: !r.mine })}
-                accessibilityLabel={`${r.emoji} ${r.count}${r.mine ? ', yours. Tap to remove.' : ''}`}>
+                accessibilityLabel={`${r.emoji} ${r.count}${r.mine ? `, ${t('out.reactMine')}` : ''}`}>
                 <AppText variant="caption" color={colors.textHi}>{r.emoji} {r.count}</AppText>
               </TouchableOpacity>
             ))}
@@ -667,7 +680,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               <TouchableOpacity accessibilityRole="button" style={styles.reactChip}
                 onPress={() => pinMsg.mutate({ messageId: m.id, pin: !m.pinnedAt }, {
                   onSuccess: () => setActionMsgId(null),
-                  onError: (e) => Alert.alert(t('out.err_pin'), String(e?.message ?? e)),
+                  onError: (e) => Alert.alert(t('out.err_pin'), errorText(e, t)),
                 })}>
                 <AppText variant="caption" color={colors.textHi}>{m.pinnedAt ? t('out.unpin') : t('out.pin')}</AppText>
               </TouchableOpacity>
@@ -675,7 +688,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           </View>
         ) : null}
         {mine && lastMine?.id === m.id && seenBy.length ? (
-          <AppText variant="caption" color={colors.textMute} style={styles.seenBy}>Seen by {seenBy.join(', ')}</AppText>
+          <AppText variant="caption" color={colors.textMute} style={styles.seenBy}>{t('out.seenBy', { names: seenBy.join(', ') })}</AppText>
         ) : null}
       </View>
     );
@@ -744,8 +757,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <View style={styles.togetherBox}>
           <AppText variant="bodySemi">{t('ppl.togetherTitle')}</AppText>
           <AppText variant="meta" color={colors.textLo}>{t('ppl.togetherBody')}</AppText>
-          <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" style={styles.togetherBtn} hitSlop={4}>
-            <AppText variant="label" color={colors.accent}>{t('ppl.addTitle')}</AppText>
+          <Pressable onPress={() => setInviteOpen(true)} accessibilityRole="button" style={styles.togetherBtn} hitSlop={4}>
+            <AppText variant="label" color={colors.accent}>{t('join.inviteT')}</AppText>
           </Pressable>
         </View>
       ) : null}
@@ -857,21 +870,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </KeyboardAvoidingView>
   );
 
-  // Opened from a link or a notification: a guest signs in first; an outing that was
-  // deleted, or that you were removed from, says so instead of rendering an empty shell.
-  if (!session) {
-    return (
-      <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
-        <AuthGateway onGuest={() => navigation.navigate('Main')} />
-      </SafeAreaView>
-    );
-  }
-  if ((itinFetched && !trip) || itinError) {
+  // Anyone who isn't on the outing (signed out, not joined yet, or just removed) sees its
+  // front page with Join, or why it can't be joined. The plan's tools, chat and calls are
+  // for people on it.
+  if (!session || (itin && !myParticipant)) return <OutingWelcome tripId={tripId} navigation={navigation} />;
+  if (itinError && !trip) {
     return (
       <SafeAreaView style={[styles.container, styles.unavailable]} edges={['top', 'left', 'right']}>
         <AppText variant="title" style={{ textAlign: 'center' }}>{t('out.unavailable')}</AppText>
         <AppText variant="body" color={colors.textLo} style={{ textAlign: 'center', maxWidth: 420 }}>
-          {itinError ? t('out.unavailLoad') : t('out.unavailGone')}
+          {t('out.unavailLoad')}
         </AppText>
         <Button label={t('pp.goOutings')} full={false} onPress={() => navigation.navigate('Main', { screen: 'TripsTab' })} />
       </SafeAreaView>
@@ -890,11 +898,17 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <View style={styles.heroTop}>
           <Pressable onPress={() => leave(navigation)} hitSlop={10} style={styles.heroBtn} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><Icon name="back" size={22} color={colors.onPhoto} /></Pressable>
           <View style={styles.flexGap} />
-          {myParticipant && !isCompleted && !isCancelled ? <CallButtons kind="outing" target={tripId} title={title} tint={colors.onPhoto} style={styles.heroCall} /> : null}
+          {myParticipant && !isCompleted && !isCancelled && !isPast ? <CallButtons kind="outing" target={tripId} title={title} tint={colors.onPhoto} style={styles.heroCall} /> : null}
+          {canInvite ? (
+            <Pressable onPress={() => setInviteOpen(true)} accessibilityRole="button" style={styles.heroInvite} hitSlop={6}>
+              <Icon name="plus" size={15} color={colors.onMark} />
+              <AppText variant="label" color={colors.onMark}>{t('join.invite')}</AppText>
+            </Pressable>
+          ) : null}
           {myParticipant ? (
             <Pressable onPress={() => setPeopleOpen(true)} accessibilityRole="button" accessibilityLabel={t('ppl.openA11y', { n: (itin?.participants ?? []).length })} style={styles.heroMembers} hitSlop={6}>
               <Icon name="people" size={15} color={colors.onPhoto} />
-              <AppText variant="caption" color="#fff">{(itin?.participants ?? []).length === 1 ? t('ppl.people1') : t('ppl.people', { n: (itin?.participants ?? []).length })}</AppText>
+              <AppText variant="caption" color="#fff">{(itin?.participants ?? []).length}</AppText>
             </Pressable>
           ) : friendCount ? <View style={styles.heroMembers}><Icon name="people" size={15} color={colors.onPhoto} /><AppText variant="caption" color="#fff">{friendCount}</AppText></View> : <View />}
         </View>
@@ -909,7 +923,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           <AppText variant="display" color="#fff" numberOfLines={2} style={styles.heroTitle}>{title}</AppText>
           {(heroDate || friendCount) ? (
             <AppText variant="label" color="#FFFFFF">
-              {[heroDate, friendCount ? (friendCount === 1 ? t('ppl.friend1') : t('ppl.friends', { n: friendCount })) : null].filter(Boolean).join('  ·  ')}
+              {[heroDate, friendCount ? t('join.goingN', { n: friendCount + 1 }) : null].filter(Boolean).join('  ·  ')}
             </AppText>
           ) : null}
         </View>
@@ -938,9 +952,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <View style={styles.metaActions}>
               {/* Starting is only offered when there is something to start. */}
               {!isCancelled && !isLive && !isCompleted && (itin?.items?.length ?? 0) > 0 ? (
-                <Button full={false} label={startOuting.isPending ? t('out.starting') : t('out.start')} onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert(t('out.err_start'), String(e?.message ?? e)) })} disabled={startOuting.isPending} />
+                <Button full={false} label={startOuting.isPending ? t('out.starting') : t('out.start')} onPress={() => startOuting.mutate(undefined, { onError: (e) => Alert.alert(t('out.err_start'), errorText(e, t)) })} disabled={startOuting.isPending} />
               ) : null}
               <Button full={false} variant="secondary" label={budgetTotal > 0 ? t('out.editBudget') : t('out.setBudget')} onPress={() => { setBudgetDraft(budgetTotal > 0 ? String(Math.round(budgetTotal)) : ''); setBudgetOpen(true); }} />
+              <Button full={false} variant="secondary" label={t('out.editDetails')} onPress={() => setDetailsOpen(true)} />
               <Pressable onPress={confirmCancelOuting} disabled={setStatus.isPending} accessibilityRole="button" style={styles.quietLink} hitSlop={6}>
                 <AppText variant="label" color={isCancelled ? colors.accent2 : colors.danger}>{isCancelled ? t('out.restore') : t('out.cancelOuting')}</AppText>
               </Pressable>
@@ -951,13 +966,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           ) : isOwner ? (
             <View style={styles.shareRow}>
               <View style={{ flex: 1 }}>
-                <AppText variant="label">{t('coordination.publicBlueprint')}</AppText>
-                <AppText variant="meta" color={colors.textLo}>{isPublic ? t('out.publicClone') : t('coordination.publicHint')}</AppText>
+                <AppText variant="label">{t('join.openT')}</AppText>
+                <AppText variant="meta" color={colors.textLo}>{t(isPublic ? 'join.openOn' : 'join.openOff')}</AppText>
               </View>
-              <Switch accessibilityLabel={t('coordination.publicBlueprint')} value={isPublic} onValueChange={(v) => setPublic.mutate(v)} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.lineStrong }} thumbColor={colors.bgElevated} />
+              <Switch accessibilityLabel={t('join.openT')} value={isPublic} onValueChange={changePublic} disabled={setPublic.isPending} trackColor={{ true: colors.accent, false: colors.lineStrong }} thumbColor={colors.bgElevated} />
             </View>
           ) : isPublic ? (
-            <AppText variant="meta" color={colors.textLo} style={styles.shareRow}>{t('out.publicBlueprint')}</AppText>
+            <AppText variant="meta" color={colors.textLo} style={styles.shareRow}>{t('join.openOn')}</AppText>
           ) : null}
         </View>
       ) : null}
@@ -1005,20 +1020,11 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </View>
       ) : tab === 'itinerary' ? itinEl : tab === 'money' ? moneyEl : tab === 'decide' ? decideEl : chatEl}
 
-      {isVisitor ? (
-        <View style={styles.subscribeBar}>
-          <Button
-            label={`＋ ${t('coordination.subscribeToPlan')}`}
-            variant="secondary"
-            textColor={colors.accent2}
-            loading={subscribe.isPending}
-            onPress={() => subscribe.mutate()}
-          />
-        </View>
-      ) : null}
-
+      <InviteSheet visible={inviteOpen && !peopleOpen} justCreated={!!justCreated} tripId={tripId} title={title} isPublic={isPublic} canManage={canEdit}
+        onClose={() => { setInviteOpen(false); if (justCreated) navigation.setParams({ justCreated: undefined }); }} />
+      {isOwner ? <CreateTripModal visible={detailsOpen} trip={trip} userId={userId} onClose={() => setDetailsOpen(false)} /> : null}
       <PeopleSheet visible={peopleOpen} onClose={() => setPeopleOpen(false)} tripId={tripId} participants={itin?.participants ?? []} exclude={trip?.isSurprise && trip?.honoreeId ? [trip.honoreeId] : undefined}
-        userId={userId} myRole={effectiveRole} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); leave(navigation); }} />
+        userId={userId} myRole={effectiveRole} onInvite={canInvite ? () => { setPeopleOpen(false); setInviteOpen(true); } : null} onLeft={() => { setPeopleOpen(false); qc.invalidateQueries({ queryKey: ['trips', userId] }); leave(navigation); }} />
       <OutingSummarySheet
         visible={summaryOpen}
         onClose={() => setSummaryOpen(false)}
@@ -1039,7 +1045,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         tripId={tripId}
         isLive={isLive}
         initialPage={sheetStop?.page ?? 'main'}
-        onRemove={canEdit ? (st) => removeItem.mutate(st.id, { onSuccess: () => setSheetStop(null), onError: (e) => Alert.alert(t('stop.couldNotRemove'), String(e?.message ?? e)) }) : null}
+        onRemove={canEdit ? (st) => removeItem.mutate(st.id, { onSuccess: () => setSheetStop(null), onError: (e) => Alert.alert(t('stop.couldNotRemove'), errorText(e, t)) }) : null}
         onOpenDetail={openDetail}
         onAskAi={onAskAboutStop}
         onCapture={myParticipant ? onCaptureAtStop : null}
@@ -1111,7 +1117,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <Pressable style={styles.editSheet} onPress={() => {}}>
               <AppText variant="title">{t('out.budgetTitle')}</AppText>
               <AppText variant="body" color={colors.textLo} style={styles.editVenue}>
-                Spend so far is the sum of your stops’ per-person prices. Leave empty to remove the budget.
+                {t('out.budgetHelp')}
               </AppText>
               <TextInput
                 style={styles.editInput} value={budgetDraft} onChangeText={setBudgetDraft}
@@ -1139,7 +1145,6 @@ const styles = StyleSheet.create({
   whatIfBtn: { paddingHorizontal: space.md, borderColor: colors.accent2 },
   planSummary: { gap: 4, marginBottom: space.md, paddingHorizontal: 2 },
   container: { flex: 1, height: '100%', backgroundColor: colors.bgBase },
-  subscribeBar: { position: 'absolute', bottom: 0, left: 0, right: 0, padding: space.base, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: colors.line, backgroundColor: colors.bgBase },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: space.base, paddingVertical: space.md, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
   back: { fontSize: 28, color: colors.textHi },
   topTitle: { flex: 1, textAlign: 'center' },
@@ -1151,6 +1156,7 @@ const styles = StyleSheet.create({
   heroBtn: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.glass, alignItems: 'center', justifyContent: 'center' },
   togetherBox: { margin: space.base, paddingVertical: space.base, borderTopWidth: 1, borderBottomWidth: 1, borderColor: colors.line, gap: 4 },
   togetherBtn: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },
+  heroInvite: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.mark, borderRadius: radius.sm, minHeight: 36, paddingHorizontal: 12, marginEnd: space.sm },
   heroMembers: { flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: colors.glass, borderRadius: radius.sm, minHeight: 36, paddingHorizontal: 12 },
   heroBody: { padding: space.base, gap: 3 },
   heroTitle: { fontSize: 30, lineHeight: 34 },

@@ -6,6 +6,8 @@ import { experienceBadge, placeLabel, resolveExperience } from '../../lib/social
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
 import { Icon } from '../ui/Icon';
 import { DayRibbon } from './DayRibbon';
+import { FollowToggle } from './FollowToggle';
+import { PersonLink } from '../common/PersonLink';
 import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 import { AppText, colors, space, radius, useReducedMotion, tint } from '../../lib/theme';
@@ -124,6 +126,7 @@ function LikeButton({ liked, count, onPress }) {
 function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, onReport, onManagePerson, onOpenComments, onToggleLike, onToggleSave, onOpenPlace, onShare, onAsk, onTagPeople, taggedPeople, day, onTryDay }) {
   const { t } = useLocale();
   const { author, place, body, photoUrls = [], rating, helpfulCount = 0 } = post;
+  const authorId = post.ownerId ?? author?.id ?? null;
   const uri = photoUrls[0];
   const likeCount = helpfulCount + (liked ? 1 : 0);
   const accent = place?.category ? (CATEGORY_COLORS[place.category] ?? CATEGORY_COLORS.other) : colors.accent;
@@ -147,6 +150,7 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
   return (
     <View style={styles.card}>
       <View style={styles.header}>
+        <PersonLink userId={authorId} name={author?.name} style={styles.who}>
         <Avatar url={author?.avatarUrl} name={author?.name} />
         <View style={styles.headerText}>
           <View style={styles.nameRow}>
@@ -155,6 +159,8 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           </View>
           <AppText variant="caption" color={colors.textMute}>{timeAgo(post.createdAt, t)}</AppText>
         </View>
+        </PersonLink>
+        <FollowToggle quiet userId={authorId} />
         {/* The menu now shows on review-posts too, not just moments. It used to be
             gated on source === 'post' because Report targets a `posts` row and a
             review-post's id is a REVIEW id — reporting one would have failed the foreign
@@ -230,9 +236,10 @@ function PostCardImpl({ post, liked, saved, canDelete, viewerCoords, onDelete, o
           and rendering one here would publish the association the consent step exists to
           gate. The parent supplies the list; a card with no tags renders nothing. */}
       {taggedPeople?.length ? (
-        <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={styles.withRow}>
-          {t('feed.with', { n: taggedPeople.map((p) => p.name ?? t('feed.explorer')).join(', ') })}
-        </AppText>
+        <View style={[styles.withRow, styles.withPeople]}>
+          <AppText variant="meta" color={colors.textLo}>{t('feed.with', { n: '' }).trim()}</AppText>
+          {taggedPeople.map((p) => <PersonLink key={p.id ?? p.name} userId={p.id} name={p.name}><AppText variant="meta" color={colors.accent}>{p.name ?? t('feed.explorer')}</AppText></PersonLink>)}
+        </View>
       ) : null}
 
       {/* The day this came out of — only for outings their owner made public. */}
@@ -309,6 +316,8 @@ export const PostCard = React.memo(PostCardImpl, (a, b) => (
 const styles = StyleSheet.create({
   card: { marginBottom: space.xl },
   avatarFallback: { backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
+  who: { flex: 1, minWidth: 0, flexDirection: 'row', alignItems: 'center', gap: space.sm },
+  withPeople: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   header: { flexDirection: 'row', alignItems: 'center', gap: space.sm, paddingHorizontal: space.base, marginBottom: space.sm },
   headerText: { flex: 1 },
   nameRow: { flexDirection: 'row', alignItems: 'center', gap: 4 },

@@ -5,6 +5,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { BrandLogo } from '../common/BrandLogo';
 import { Spinner } from '../ui/Spinner';
+import { InAppBrowserNote } from './InAppBrowserNote';
 
 // Premium in-tab auth gateway (dark). Continue with Google is the primary action;
 // a quiet "Continue as guest" sits beneath it. On successful sign-in the parent
@@ -22,6 +23,7 @@ export function AuthGateway({ onGuest }) {
       </View>
 
       <View style={styles.actions}>
+        <InAppBrowserNote />
         <TouchableOpacity accessibilityRole="button" style={styles.googleBtn} onPress={signIn} disabled={loading} activeOpacity={0.85}>
           {loading ? (
             <Spinner color={colors.textHi} />

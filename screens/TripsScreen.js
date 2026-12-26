@@ -17,6 +17,7 @@ import { Appear } from '../components/motion';
 import { BirthdaysAhead } from '../components/birthdays/BirthdaysAhead';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
+import { OpenOutings } from '../components/coordination/OpenOutings';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 
 function toYMD(d) { return d.toLocaleDateString('en-CA'); }
@@ -160,10 +161,10 @@ export default function TripsScreen({ navigation }) {
       const spent = Number(e.spent) || 0;
       const bits = [
         fmtDate(tr.startDate, language),
-        // Friends = everyone on the outing except you; a solo outing shows no count.
+        // A solo outing shows no count.
         (() => {
           const n = (e.memberIds ?? []).filter((id) => id !== userId).length;
-          return n ? (n === 1 ? t('out.friends1') : t('out.friendsN', { n })) : null;
+          return n ? t('join.goingN', { n: n + 1 }) : null;
         })(),
         e.placeCount ? (e.placeCount === 1 ? t('out.places1') : t('out.placesN', { n: e.placeCount })) : null,
         budget > 0 ? t('out.spentOf', { a: Math.round(spent), b: Math.round(budget), c: tr.currency }) : null,
@@ -246,6 +247,7 @@ export default function TripsScreen({ navigation }) {
     </>
   );
 
+  const open = <OpenOutings navigation={navigation} market={market} userId={userId} showEmpty hideJoined />;
   const birthdays = userId ? <BirthdaysAhead userId={userId} market={market} navigation={navigation} /> : null;
 
   return (
@@ -258,10 +260,10 @@ export default function TripsScreen({ navigation }) {
           {userId ? <Button full={false} icon="plus" label={t('out.newOuting')} onPress={() => setCreateOpen(true)} /> : null}
         </View>
         <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
-        {cards.length ? <>{list}{birthdays}{starts}</> : <>{starts}{birthdays}{list}</>}
+        {cards.length ? <>{list}{open}{birthdays}{starts}</> : <>{list}{open}{birthdays}{starts}</>}
       </ScrollView>
 
-      <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={openTrip} />
+      <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={(tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: 'owner', justCreated: true })} />
     </SafeAreaView>
   );
 }

@@ -9,6 +9,7 @@ import { useMarket } from '../providers/MarketProvider';
 import { useBlueprints, useRateBlueprint, useCloneBlueprint } from '../lib/coordination/hooks';
 import { CloneProgress } from '../components/coordination/CloneProgress';
 import { Avatar } from '../components/social/PostCard';
+import { PersonLink } from '../components/common/PersonLink';
 import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { useLocale } from '../providers/LocaleProvider';
@@ -72,7 +73,7 @@ export default function BlueprintsScreen({ navigation }) {
               setCloneDone(true);
               setTimeout(() => {
                 setCloningId(null); setCloneDone(false);
-                navigation.replace('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner' });
+                navigation.replace('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
               }, 420);
             },
             onError: (e) => {
@@ -95,10 +96,10 @@ export default function BlueprintsScreen({ navigation }) {
         <LinearGradient colors={SCRIM} style={StyleSheet.absoluteFill} pointerEvents="none" />
 
         {bp.creatorName ? (
-          <View style={styles.creator}>
+          <PersonLink userId={bp.createdBy} name={bp.creatorName} style={styles.creator}>
             <Avatar url={bp.creatorAvatar} name={bp.creatorName} size={22} />
             <AppText variant="caption" color="#fff">{bp.creatorName}</AppText>
-          </View>
+          </PersonLink>
         ) : null}
 
         <View style={styles.body}>

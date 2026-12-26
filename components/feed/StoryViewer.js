@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar, timeAgo } from '../social/PostCard';
 import { useLocale } from '../../providers/LocaleProvider';
 import { Icon } from '../ui/Icon';
+import { PersonLink } from '../common/PersonLink';
 import { AppText, colors, space, radius, useReducedMotion } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
 
@@ -133,8 +134,10 @@ function StoryStage({ stories, startIndex, onClose, likedIds, onToggleLike, onRe
           ))}
         </View>
         <View style={styles.who}>
+          <PersonLink userId={story.authorId} name={story.name} onLeave={() => closeRef.current?.()} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
           <Avatar url={story.avatarUrl} name={story.name} size={34} />
           <AppText variant="bodySemi" color="#fff">{story.name || t('ui.traveler')}</AppText>
+          </PersonLink>
           <View style={styles.grow} />
           <AppText variant="caption" color="rgba(255,255,255,0.75)">{timeAgo(story.createdAt, t)}</AppText>
           {/* Reporting a story has to be reachable from INSIDE the viewer: it is a

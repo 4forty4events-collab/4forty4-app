@@ -13,6 +13,7 @@ import { FeaturedHero } from '../components/discovery/FeaturedHero';
 import { TasteShelf } from '../components/taste/TasteShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
 import { InlineDrop } from '../components/discovery/InlineDrop';
+import { OpenOutings } from '../components/coordination/OpenOutings';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
 import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
 import { RightNowPanel } from '../components/moment/RightNowPanel';
@@ -361,6 +362,7 @@ export default function BrowseShelvesScreen({ navigation }) {
             onOpenProfile={(id) => navigation.navigate('PublicProfile', { userId: id })}
             onRequireAuth={() => navigation.navigate('SignIn')}
           />
+        <LazyShelf estHeight={200}><OpenOutings navigation={navigation} market={market} userId={userId} hideJoined limit={6} style={{ paddingHorizontal: gutter }} /></LazyShelf>
         <LazyShelf estHeight={220}><BlueprintShelf navigation={navigation} /></LazyShelf>
         <LazyShelf estHeight={140}><MerchPromoCard market={market} onPress={() => navigation.navigate('Merch')} /></LazyShelf>
         <AppText variant="title" accessibilityRole="header" style={[styles.blockTitle, { paddingHorizontal: gutter }]}>{t('home.allPlaces', { city: place.city })}</AppText>

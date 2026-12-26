@@ -3,6 +3,7 @@ import { View, ScrollView, Image, Pressable, StyleSheet } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Avatar, timeAgo, VerifiedBadge } from '../social/PostCard';
 import { Icon } from '../ui/Icon';
+import { PersonLink } from '../common/PersonLink';
 import { useLocale } from '../../providers/LocaleProvider';
 import { AppText, colors, space, radius, tint } from '../../lib/theme';
 import { imageVariant } from '../../lib/images/variants';
@@ -54,7 +55,7 @@ function CarouselCard({ post, onOpen }) {
       <View style={styles.arrow}><Icon name="forward" size={18} color="#fff" /></View>
       <LinearGradient colors={[tint(colors.shade, 0.55), 'transparent', tint(colors.shade, 0.95)]} style={styles.fullScrim}>
         <View style={styles.byline}>
-          <AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText>
+          <PersonLink userId={post.ownerId ?? post.author?.id} name={post.author?.name}><AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText></PersonLink>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
           <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
         </View>
@@ -80,7 +81,7 @@ function PhotoCard({ post, onOpen }) {
       <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
         <View style={styles.byline}>
           <Avatar url={post.author?.avatarUrl} name={post.author?.name} size={22} />
-          <AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name, t)}</AppText>
+          <PersonLink userId={post.ownerId ?? post.author?.id} name={post.author?.name}><AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name, t)}</AppText></PersonLink>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
           <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
         </View>

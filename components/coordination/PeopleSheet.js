@@ -1,24 +1,24 @@
-// Who's on this outing — and the missing link to deciding together: owners and editors
-// can add people, so the Decide vote, Money split and chat have a group.
-//
-// Consent: you can only add people who FOLLOW YOU (they opted into you), never strangers
-// from search; blocked/hidden people never appear; the person is notified (trip_invite)
-// and can leave at any time. Owners can remove people.
+// Who's on this outing. The link is how most people join; owners and editors can also add
+// someone who follows them straight away (they are told, and can leave). The owner can let
+// people edit the plan, or remove them.
 import React, { useMemo, useState } from 'react';
-import { View, Pressable, StyleSheet, ActivityIndicator } from 'react-native';
+import { View, Pressable, StyleSheet, ActivityIndicator, Alert } from 'react-native';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { Sheet } from '../ui/Sheet';
 import { AppText, colors, space, radius } from '../../lib/theme';
+import { Button } from '../ui/Button';
 import { Avatar } from '../social/PostCard';
+import { FollowToggle } from '../social/FollowToggle';
+import { PersonLink } from '../common/PersonLink';
 import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
 import { useFollowList } from '../../lib/social/hooks';
 import { useHiddenUserIds } from '../../lib/safety/hooks';
-import { addParticipant, removeParticipant } from '../../lib/coordination/coordinationRepository';
+import { addParticipant, removeParticipant, setParticipantRole } from '../../lib/coordination/coordinationRepository';
 
 const EMPTY = [];
 
-export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft, exclude = EMPTY }) {
+export function PeopleSheet({ visible, onClose, tripId, participants = [], userId, myRole, onLeft, onInvite, exclude = EMPTY }) {
   const { t } = useLocale();
   const qc = useQueryClient();
   const canAdd = myRole === 'owner' || myRole === 'editor';
@@ -28,8 +28,11 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const [err, setErr] = useState(null);
   const refresh = () => qc.invalidateQueries({ queryKey: ['tripItinerary', tripId] });
 
-  const add = useMutation({ mutationFn: (uid) => addParticipant(tripId, uid, 'editor'), onSuccess: refresh, onError: (e) => setErr(errorText(e, t)) });
+  const add = useMutation({ mutationFn: (uid) => addParticipant(tripId, uid, 'viewer'), onSuccess: refresh, onError: (e) => setErr(errorText(e, t)) });
   const remove = useMutation({ mutationFn: (uid) => removeParticipant(tripId, uid), onSuccess: (_d, uid) => { refresh(); if (uid === userId) onLeft?.(); }, onError: (e) => setErr(errorText(e, t)) });
+
+  const role = useMutation({ mutationFn: ([uid, r]) => setParticipantRole(tripId, uid, r), onSuccess: refresh, onError: (e) => setErr(errorText(e, t)) });
+  const ask = (title, body, label, go) => Alert.alert(title, body, [{ text: t('common.cancel'), style: 'cancel' }, { text: label, style: 'destructive', onPress: go }]);
 
   const onTrip = useMemo(() => new Set(participants.map((p) => p.userId)), [participants]);
   const candidates = useMemo(() => {
@@ -40,33 +43,42 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
   const roleText = (r) => t(`ppl.role_${r}`);
   return (
     <Sheet visible={visible} onClose={onClose} title={t('ppl.title')}>
+      {onInvite ? <Button label={t('join.inviteT')} icon="plus" onPress={onInvite} style={styles.note} /> : null}
       <View style={styles.list}>
         {participants.map((p) => (
-          <View key={p.userId} style={styles.row}>
+          <View key={p.userId} style={[styles.row, styles.wrap]}>
+            <PersonLink userId={p.userId} name={p.name} onLeave={onClose} style={styles.who}>
             <Avatar url={p.avatarUrl} name={p.name} size={36} />
             <View style={{ flex: 1, minWidth: 0 }}>
               <AppText variant="bodySemi" numberOfLines={1}>{p.userId === userId ? t('ppl.you') : (p.name ?? t('ppl.explorer'))}</AppText>
               <AppText variant="caption" color={colors.textMute}>{roleText(p.role)}</AppText>
             </View>
+            </PersonLink>
+            <FollowToggle quiet userId={p.userId} onLeave={onClose} />
             {p.userId === userId && p.role !== 'owner' ? (
-              <Pressable onPress={() => remove.mutate(userId)} accessibilityRole="button" style={styles.action} hitSlop={6}>
+              <Pressable onPress={() => ask(t('join.leaveQ'), t('join.leaveB'), t('ppl.leave'), () => remove.mutate(userId))} accessibilityRole="button" style={styles.action} hitSlop={6}>
                 <AppText variant="label" color={colors.danger}>{t('ppl.leave')}</AppText>
               </Pressable>
             ) : isOwner && p.role !== 'owner' ? (
-              <Pressable onPress={() => remove.mutate(p.userId)} accessibilityRole="button" accessibilityLabel={t('ppl.removeA11y', { name: p.name ?? t('ppl.explorer') })} style={styles.action} hitSlop={6}>
+              <>
+              <Pressable onPress={() => role.mutate([p.userId, p.role === 'editor' ? 'viewer' : 'editor'])} disabled={role.isPending} accessibilityRole="button" style={styles.action} hitSlop={6}>
+                <AppText variant="meta" color={colors.accent}>{t(p.role === 'editor' ? 'join.noEdit' : 'join.letEdit')}</AppText>
+              </Pressable>
+              <Pressable onPress={() => ask(t('join.removeQ', { name: p.name ?? t('ppl.explorer') }), t('join.removeB'), t('ppl.remove'), () => remove.mutate(p.userId))} accessibilityRole="button" accessibilityLabel={t('ppl.removeA11y', { name: p.name ?? t('ppl.explorer') })} style={styles.action} hitSlop={6}>
                 <AppText variant="meta" color={colors.textLo}>{t('ppl.remove')}</AppText>
               </Pressable>
+              </>
             ) : null}
           </View>
         ))}
       </View>
 
-      {canAdd ? (
+      {canAdd && (followers.data ?? []).length ? (
         <View style={styles.addBox}>
           <AppText variant="bodySemi" accessibilityRole="header">{t('ppl.addTitle')}</AppText>
           <AppText variant="caption" color={colors.textLo} style={styles.note}>{t('ppl.addNote')}</AppText>
           {followers.isLoading ? <ActivityIndicator accessibilityLabel={t('ppl.loading')} color={colors.accent} /> : candidates.length === 0 ? (
-            <AppText variant="meta" color={colors.textMute}>{(followers.data ?? []).length ? t('ppl.allAdded') : t('ppl.noFollowers')}</AppText>
+            <AppText variant="meta" color={colors.textMute}>{t('ppl.allAdded')}</AppText>
           ) : candidates.map((f) => (
             <View key={f.id} style={styles.row}>
               <Avatar url={f.avatar_url} name={f.full_name} size={36} />
@@ -87,6 +99,8 @@ export function PeopleSheet({ visible, onClose, tripId, participants = [], userI
 const styles = StyleSheet.create({
   list: { gap: space.xs },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm, minHeight: 48 },
+  wrap: { flexWrap: 'wrap', rowGap: 0 },
+  who: { flexGrow: 1, flexShrink: 1, flexBasis: 150, flexDirection: 'row', alignItems: 'center', gap: space.md },
   action: { minHeight: 36, justifyContent: 'center', paddingHorizontal: space.sm },
   addBox: { marginTop: space.lg, paddingTop: space.base, borderTopWidth: 1, borderColor: colors.line, gap: space.xs },
   note: { marginBottom: space.sm },

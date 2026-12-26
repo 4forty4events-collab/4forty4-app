@@ -12,7 +12,9 @@ const browser = await chromium.launch({ channel: 'chrome', headless: true, args:
 const FN = { 'voice-note': 9101, 'call-token': 9102, 'harvest-events': 9103 };
 export const outside = new Set(); export const consoleErrors = [];
 const LOCAL = /^(https?|wss?):\/\/(127\.0\.0\.1|localhost)(:\d+)?\//;
-export async function person(name, port, desktop = false, { media = !!process.env.MEDIA, locale = 'en-GB', viewport } = {}) {
+// signedOut: starts as a visitor. `google` in what it returns stands in for Google only: the app leaves for
+// the sign-in address and comes back to /auth-callback exactly as it does live.
+export async function person(name, port, desktop = false, { media = !!process.env.MEDIA, locale = 'en-GB', viewport, signedOut = false } = {}) {
   const client = await signIn(name);
   const ctx = await browser.newContext({ permissions: media ? ['microphone', 'camera'] : [], viewport: viewport ?? (desktop ? { width: 1440, height: 900 } : { width: 390, height: 844 }), locale, serviceWorkers: 'block' });
   await ctx.route(() => true, (r) => {
@@ -22,7 +24,10 @@ export async function person(name, port, desktop = false, { media = !!process.en
     if (LOCAL.test(u) || /^(data|blob):/.test(u)) return r.continue();
     outside.add(new URL(u).host); return r.abort();
   });
-  await ctx.addInitScript((s) => localStorage.setItem('sb-127-auth-token', s), JSON.stringify(client.session));
+  if (signedOut) {
+    await ctx.route(/\/auth\/v1\/authorize/, (r) => r.fulfill({ status: 302, headers: { location: `${new URL(r.request().url()).searchParams.get('redirect_to')}?code=from-google` } }));
+    await ctx.route(/\/auth\/v1\/token\?grant_type=pkce/, (r) => r.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*' }, contentType: 'application/json', body: JSON.stringify(client.session) }));
+  } else await ctx.addInitScript((s) => localStorage.setItem('sb-127-auth-token', s), JSON.stringify(client.session));
   const page = await ctx.newPage(); const frames = [];
   page.on('websocket', (ws) => { if (!LOCAL.test(ws.url())) outside.add(new URL(ws.url()).host); ws.on('framereceived', (f) => frames.push(String(f.payload))); });
   page.on('pageerror', (e) => consoleErrors.push(`${name}: ${e.message}`));

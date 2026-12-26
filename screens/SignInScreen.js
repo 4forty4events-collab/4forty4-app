@@ -4,6 +4,7 @@ import { View, StyleSheet } from 'react-native';
 import { useGoogleAuth } from '../lib/auth/useGoogleAuth';
 import { AppText, colors, space } from '../lib/theme';
 import { Button } from '../components/ui/Button';
+import { InAppBrowserNote } from '../components/auth/InAppBrowserNote';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Google sign-in. One shared implementation (useGoogleAuth): an auth session on
@@ -21,6 +22,7 @@ export default function SignInScreen({ navigation }) {
       <AppText variant="display" style={styles.title}>{t('pp.welcome')}</AppText>
       <AppText variant="body" color={colors.textLo} style={styles.subtitle}>{t('pp.signSub')}</AppText>
 
+      <InAppBrowserNote />
       <Button label={t('pp.google')} variant="secondary" loading={loading} onPress={signInWithGoogle} />
 
       {error ? <AppText variant="label" color={colors.danger} style={styles.error}>{error}</AppText> : null}
