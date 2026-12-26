@@ -49,7 +49,7 @@ function Tile({ p, me, name, avatarUrl, speaking, t, style }) {
   );
 }
 
-export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, onCamera, onSmall, say }) {
+export function CallView({ videoAllowed, call, stage, liveAt, onAgain, room, meId, onHangUp, onCamera, onSmall, say }) {
   const { t } = useLocale();
   const { width, height } = useWindowDimensions(); const insets = useSafeAreaInsets();
   const [small, shrink] = useState(false); const setSmall = (v) => { shrink(v); onSmall(v); }; const [camBusy, setCamBusy] = useState(false); const [people, setPeople] = useState(false); const [sound, setSound] = useState(false);
@@ -71,8 +71,7 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, onCa
   const nameOf = (p) => info(p.identity)?.name || p.name || t('call.someone');
   const isVideo = call.video || camOn || remotes.some((p) => p.isCameraEnabled);
   const waiting = call.people.filter((p) => p.state === 'invited' && p.id !== meId);
-  const status = stage === 'starting' ? t('call.starting') : stage === 'ringing' ? t('call.ringing') : stage === 'connecting' ? t('call.connecting') : stage === 'reconnecting' ? t('call.reconnecting')
-    : call.kind !== 'direct' && !remotes.length ? t('call.alone') : duration((now - Date.parse(call.answeredAt ?? call.startedAt ?? now)) / 1000);
+  const status = stage === 'live' ? duration((now - (liveAt ?? now)) / 1000) : stage === 'failed' ? t(liveAt ? 'call.lostT' : 'call.failedT') : t(`call.${stage ?? 'connecting'}`);
 
   const device = async (fn) => { try { await fn(); } catch (e) { say(t(e?.name === 'NotAllowedError' ? 'call.denied' : e?.name === 'NotFoundError' ? 'call.noDevice' : 'call.device')); } };
   const toggleCam = async () => {
@@ -104,6 +103,22 @@ export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, onCa
           <Pressable onPress={onHangUp} accessibilityRole="button" accessibilityLabel={t('call.hangUp')} style={[styles.barBtn, styles.btnEnd]}><Icon name="hangup" size={18} color="#fff" /></Pressable>
         </View>
       </>
+    );
+  }
+
+  if (stage === 'failed') {
+    return (
+      <View style={styles.full} role="alertdialog" aria-label={t(liveAt ? 'call.lostT' : 'call.failedT')}>
+        <View style={[styles.wait, styles.fail]}>
+          <Avatar url={call.avatarUrl} name={call.title ?? ''} size={96} />
+          <AppText variant="heading" color="#fff" style={styles.mid}>{t(liveAt ? 'call.lostT' : 'call.failedT')}</AppText>
+          <AppText variant="body" color={colors.onPhotoLo} style={styles.mid}>{t('call.failedB')}</AppText>
+          <View style={styles.failBtns}>
+            <Pressable onPress={onHangUp} accessibilityRole="button" style={[styles.wide, styles.quiet]}><AppText variant="label" color="#fff">{t('call.goBack')}</AppText></Pressable>
+            <Pressable onPress={onAgain} accessibilityRole="button" style={[styles.wide, styles.accept]}><AppText variant="label" color={colors.onMark}>{t('voice.retry')}</AppText></Pressable>
+          </View>
+        </View>
+      </View>
     );
   }
 
@@ -231,6 +246,7 @@ const styles = StyleSheet.create({
   tag: { position: 'absolute', start: 8, bottom: 8, maxWidth: '90%', flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: 'rgba(0,0,0,0.6)', borderRadius: 6, paddingHorizontal: 8, paddingVertical: 3 },
   weak: { borderStartWidth: 1, borderStartColor: 'rgba(255,255,255,0.4)', paddingStart: 6 },
   pip: { position: 'absolute', end: 12, bottom: 12, width: 112, height: 150, borderColor: INK },
+  fail: { gap: space.md, padding: space.xl }, mid: { textAlign: 'center', maxWidth: 420 }, failBtns: { flexDirection: 'row', gap: space.md, width: '100%', maxWidth: 380, marginTop: space.md },
   wait: { flex: 1, alignItems: 'center', justifyContent: 'center' }, waiting: { position: 'absolute', bottom: 4, left: 0, right: 0, textAlign: 'center' },
   unblock: { position: 'absolute', alignSelf: 'center', top: 16, flexDirection: 'row', gap: 8, alignItems: 'center', backgroundColor: '#fff', borderRadius: 22, paddingHorizontal: space.base, minHeight: 44 },
   controls: { flexDirection: 'row', justifyContent: 'center', gap: space.md, paddingTop: space.lg }, ctl: { alignItems: 'center', gap: 4 },

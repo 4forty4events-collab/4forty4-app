@@ -2,6 +2,8 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 
 // Calls. Actions:
 //   status            are calls configured and switched on?
+//   start {kind, target, video}   starts (or joins) the call and gives its token in one trip:
+//   join  {callId, camera}        on a slow phone every extra trip costs seconds
 //   token {callId}    a LiveKit token for exactly this call and this person; must be used
 //                     within 2 minutes (LiveKit renews it while they stay connected)
 //   sync  {callId}    makes the room match the database: removes anyone no longer allowed,
@@ -30,43 +32,60 @@ Deno.serve(async (req) => {
     const me = createClient(url, Deno.env.get("SUPABASE_ANON_KEY")!, { global: { headers: { Authorization: req.headers.get("Authorization") ?? "" } }, auth: { persistSession: false } });
     const { data: { user } } = await me.auth.getUser();
     if (!user) return json({ error: "auth" }, 401);
-    const { action, callId } = (await req.json().catch(() => null)) ?? {};
+    const b = (await req.json().catch(() => null)) ?? {};
+    const action = b.action; let callId = b.callId;
     const lk = Deno.env.get("LIVEKIT_URL"); const key = Deno.env.get("LIVEKIT_API_KEY"); const secret = Deno.env.get("LIVEKIT_API_SECRET");
     if (action === "status") {
       if (!lk || !key || !secret) return json({ available: false });
       const { data } = await me.rpc("call_options");
-      return json({ available: data?.enabled === true, kinds: data?.kinds ?? [], video: data?.video === true });
+      return json({ available: data?.enabled === true, kinds: data?.kinds ?? [], video: data?.video === true, url: data?.enabled === true ? lk : undefined });
     }
     if (!lk || !key || !secret) return json({ error: "not_configured" }, 503);
+    // The same database rules as ever, asked as the caller. Asking twice is safe: one live call
+    // per conversation, and joining again changes nothing.
+    let extra = {}; let entered = false;
+    if (action === "start" || action === "join") {
+      const rule = (e: { code?: string; message?: string }) => json({ error: "refused", reason: String(e.message ?? "").match(/^[A-Z_]{4,40}$/)?.[0] ?? "UNKNOWN" }, 409);
+      let camera = b.camera === true;
+      if (action === "start") {
+        if (!UUID.test(String(b.target ?? "")) || !["direct", "group", "outing"].includes(b.kind)) return json({ error: "bad_request" }, 400);
+        const { data, error } = await me.rpc("start_call", { p_kind: b.kind, p_target: b.target, p_video: b.video === true });
+        if (error) return rule(error);
+        callId = data.callId; extra = { quiet: data.quiet === true, existing: data.existing === true }; entered = data.existing !== true; camera = b.video === true;
+      } else if (!UUID.test(String(callId ?? ""))) return json({ error: "bad_request" }, 400);
+      if (!entered) { const { error } = await me.rpc("join_call", { p_call: callId, p_camera: camera }); if (error) return rule(error); }
+      entered = true;
+    }
     if (!UUID.test(String(callId ?? ""))) return json({ error: "bad_request" }, 400);
-    if (action !== "token" && action !== "sync") return json({ error: "bad_request" }, 400);
+    if (!entered && action !== "token" && action !== "sync") return json({ error: "bad_request" }, 400);
     const room = `call-${callId}`;
     // Counts the request and applies the rules, before anything is signed or LiveKit is asked.
-    const { data: gate, error: gateError } = await me.rpc("call_token_gate", { p_call: callId, p_kind: action });
+    const { data: gate, error: gateError } = await me.rpc("call_token_gate", { p_call: callId, p_kind: action === "sync" ? "sync" : "token" });
     if (gateError) throw gateError;
-    if (gate === "rate") return json({ error: "too_many" }, 429);
-    if (gate !== "ok") return json({ error: gate === "off" ? "calls_off" : "not_allowed" }, 403);
+    const left = entered ? { callId } : {}; // so the app can leave a call it can't get into
+    if (gate === "rate") return json({ error: "too_many", ...left }, 429);
+    if (gate !== "ok") return json({ error: gate === "off" ? "calls_off" : "not_allowed", ...left }, 403);
 
     const api = lk.replace(/^ws/, "http").replace(/\/+$/, "");
     const admin = await sign(key, secret, { video: { roomAdmin: true, roomCreate: true, room } }, 60);
     const twirp = (m: string, b: unknown) => fetch(`${api}/twirp/livekit.RoomService/${m}`, { method: "POST", headers: { authorization: `Bearer ${admin}`, "content-type": "application/json" }, body: JSON.stringify(b), signal: AbortSignal.timeout(10_000) });
 
-    if (action === "token") {
+    if (action !== "sync") {
       // Sound only unless the database has granted this person a camera: LiveKit itself then
       // refuses one. Turning it on later goes through set_call_camera and "sync".
-      const [{ data: options }, { data: mine }] = await Promise.all([me.rpc("call_options"), me.from("call_participants").select("camera").eq("call_id", callId).eq("user_id", user.id).maybeSingle()]);
-      const sources = options?.video === true && mine?.camera === true ? ["microphone", "camera"] : ["microphone"];
       // The server opens the room, so with LiveKit's automatic room creation off a leftover
-      // token cannot reopen a call that has ended.
-      const made = await twirp("CreateRoom", { name: room, emptyTimeout: 60, departureTimeout: 20 });
+      // token cannot reopen a call that has ended. None of these needs another's answer.
+      const [{ data: options }, { data: mine }, made, { data: p }] = await Promise.all([
+        me.rpc("call_options"), me.from("call_participants").select("camera").eq("call_id", callId).eq("user_id", user.id).maybeSingle(),
+        twirp("CreateRoom", { name: room, emptyTimeout: 60, departureTimeout: 20 }), me.from("public_profiles").select("full_name").eq("id", user.id).maybeSingle()]);
+      const sources = options?.video === true && mine?.camera === true ? ["microphone", "camera"] : ["microphone"];
       await made.body?.cancel();
-      if (!made.ok) return json({ error: "unavailable" }, 502);
-      const { data: p } = await me.from("public_profiles").select("full_name").eq("id", user.id).maybeSingle();
+      if (!made.ok) return json({ error: "unavailable", callId }, 502);
       const token = await sign(key, secret, {
         sub: user.id, name: p?.full_name ?? "",
         video: { room, roomJoin: true, canPublish: true, canSubscribe: true, canPublishData: false, canUpdateOwnMetadata: false, canPublishSources: sources },
       }, TTL);
-      return json({ url: lk, token, expiresIn: TTL });
+      return json({ url: lk, token, expiresIn: TTL, callId, ...extra });
     }
 
     if (action === "sync") {

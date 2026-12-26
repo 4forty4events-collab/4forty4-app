@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { View, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { AppText, colors, space } from '../../lib/theme';
@@ -8,8 +8,10 @@ import { useLocale } from '../../providers/LocaleProvider';
 // Audio and video, at the top of a conversation or outing. Draws nothing where calls aren't
 // available, and "Join call" when one is already on.
 export function CallButtons({ kind, target, title, tint = colors.textHi, style, ready = true, onNotReady }) {
-  const { available, call, live, start } = useCalls();
+  const { available, call, live, start, prepare } = useCalls();
   const { t } = useLocale(); const { width } = useWindowDimensions();
+  const shown = !!available && !!target && available.kinds.includes(kind);
+  useEffect(() => { if (shown && ready) prepare?.(); }, [shown, ready, prepare]); // so a call starts sooner
   if (!available || !target || !available.kinds.includes(kind)) return null;
   const here = (c) => c && c.kind === kind && target === (c.kind === 'direct' ? c.otherId : c.kind === 'group' ? c.groupId : c.tripId);
   if (here(call)) return null;

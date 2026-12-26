@@ -46,7 +46,7 @@ psql('select sweep_calls()'); ok('switch', 'running calls end, and their rooms c
 
 // outing sound calls only: what the switch opens as shipped
 reset(); psql(`update call_settings set enabled = true`); const wide = await start(ava, 'direct', id('dan')); const out = await start(ben, 'outing', trip); psql(`update call_settings set allowed_kinds = default, video_allowed = default`);
-ok('scope', 'as shipped it is outings and sound only', JSON.stringify(await post({ action: 'status' }, tok.ava)) === JSON.stringify({ status: 200, available: true, kinds: ['outing'], video: false }), await post({ action: 'status' }, tok.ava));
+ok('scope', 'as shipped it is outings and sound only', JSON.stringify(await post({ action: 'status' }, tok.ava)) === JSON.stringify({ status: 200, available: true, kinds: ['outing'], video: false, url: 'ws://127.0.0.1:7880' }), await post({ action: 'status' }, tok.ava));
 ok('scope', 'narrowing it ends a 1:1 call at once and leaves the outing call', psql(`select status||coalesce(end_reason, '') from calls where id = '${wide}'`) === 'endedswitched_off' && psql(`select status from calls where id = '${out}'`) === 'ringing');
 const s1 = await ask('ben', out); ok('scope', 'the token allows a microphone and no camera', s1.status === 200 && JSON.stringify(claims(s1.token).video.canPublishSources) === '["microphone"]');
 const { data: g2 } = await ava.rpc('create_group', { p_name: 'Essai portée', p_members: [id('ben')] });
