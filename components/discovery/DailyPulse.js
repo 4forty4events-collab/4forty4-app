@@ -4,6 +4,7 @@ import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
 import { eventBucket, eventDateParts, eventDays, eventEnd, eventTown } from '../../lib/events/status';
+import { isExcursion } from '../../lib/events/excursions';
 import { intlLocale } from '../../lib/i18n/intl';
 import { AppText, colors, space, useLayout } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -21,7 +22,7 @@ const FILTERS = [
   { key: 'today', label: 'ev.fToday', match: (e, b) => b === 'now' || b === 'today' },
   { key: 'week', label: 'ev.fWeek', match: (e, b) => b !== 'later' },
   // A trip is somewhere you travel to; an exhibition open for four days isn't one.
-  { key: 'trips', label: 'ev.fTrips', match: (e) => !!e.destination || e.rawCategory === 'tourism' || (eventDays(e) >= 2 && e.rawCategory === 'outdoor') },
+  { key: 'trips', label: 'ev.fTrips', match: isExcursion },
   { key: 'music', label: 'ev.fMusic', match: (e) => ['music_event', 'nightlife', 'festival'].includes(e.rawCategory) },
   { key: 'culture', label: 'ev.fCulture', match: (e) => ['culture', 'cinema', 'festival'].includes(e.rawCategory) },
   { key: 'sport', label: 'ev.fSport', match: (e) => e.rawCategory === 'sports' },
@@ -30,7 +31,7 @@ const FILTERS = [
 // The rest appear only when something is in them: a filter never leads to an empty page.
 const ALWAYS = ['all', 'today', 'week'];
 
-export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganisers }) {
+export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganisers, onTrips }) {
   const { t, language } = useLocale();
   const { isDesktop, gutter } = useLayout();
   const { events, loading, error, reload } = useDailyPulse(market);
@@ -87,7 +88,7 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
           {events.length || hasDrops ? (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -gutter }} contentContainerStyle={[styles.filters, { paddingHorizontal: gutter }]}>
               {[...FILTERS.filter((f) => ALWAYS.includes(f.key) || f.key === filter || events.some((e) => { const b = eventBucket(e, now); return b && f.match(e, b); })), ...(hasDrops ? [{ key: 'exclusive', label: 'ev.fExclusive' }] : [])].map((f) => (
-                <Chip key={f.key} label={t(f.label)} selected={filter === f.key} onPress={() => setFilter(f.key)} />
+                <Chip key={f.key} label={t(f.label)} selected={filter === f.key} onPress={() => (f.key === 'trips' && onTrips ? onTrips() : setFilter(f.key))} />
               ))}
             </ScrollView>
           ) : null}

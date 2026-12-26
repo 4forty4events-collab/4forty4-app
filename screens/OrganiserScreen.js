@@ -36,6 +36,7 @@ export default function OrganiserScreen({ navigation, route }) {
           </View>
           <AppText variant="heading" accessibilityRole="header" style={styles.h}>{t('org.upcoming')}</AppText>
           {o.events.length ? o.events.map((e) => <EventRow key={e.id} event={e} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />) : <AppText variant="body" color={colors.textLo}>{t('org.nothing')}</AppText>}
+          {o.past?.length ? <><AppText variant="heading" accessibilityRole="header" style={styles.h}>{t('exc.past')}</AppText>{o.past.map((e) => <EventRow key={e.id} event={e} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />)}</> : null}
           <View style={styles.mine}><AppText variant="bodySemi">{t('org.mine')}</AppText><AppText variant="body" color={colors.textLo}>{t('org.mineB')}</AppText><Button full={false} variant="ghost" style={styles.flush} label={t('org.mineA')} onPress={() => navigation.navigate('OrganizerHub')} /></View>
         </ScrollView>
       )}

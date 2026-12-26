@@ -47,7 +47,10 @@ import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
 import { intlLocale } from '../lib/i18n/intl';
 import { formatMoney } from '../lib/money';
-import { dateUnsure, eventDates, eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
+import { dateUnsure, eventDates, eventStatus, eventPlace, eventWhen, eventWhere, eventTown } from '../lib/events/status';
+import { TripFacts } from '../components/events/TripFacts';
+import { EventsHere } from '../components/events/EventsHere';
+import { isExcursion } from '../lib/events/excursions';
 import { DateSlab, isHot } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
@@ -712,11 +715,15 @@ export default function ListingDetailScreen({ route, navigation }) {
                   <AppText variant="label" color={colors.accent2}>{t('ev.book')}</AppText>
                 </Pressable>
               ) : null}
+              {item.otherDates?.length ? <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('exc.otherDates', { dates: item.otherDates.slice(0, 5).map((d) => formatDateShort(`${d}T12:00:00Z`, item.market, language)).join(', ') })}</AppText> : null}
+              {/* Three different things: who runs it, whose page lists it, who sells it. A listing site is never called the organiser. */}
               {item.organiserId ? (
                 <Pressable accessibilityRole="link" onPress={() => navigation.navigate('Organiser', { organiserId: item.organiserId })} style={styles.metaSecondary}>
-                  <AppText variant="label" color={colors.accent2}>{t('ev.from')}</AppText>
+                  <AppText variant="label" color={colors.accent2}>{item.sourceKind && item.sourceKind !== 'organiser' && item.sourceName ? t('exc.seenOn', { name: item.sourceName }) : item.organiserName ? t('exc.by', { name: item.organiserName }) : t('ev.from')}</AppText>
                 </Pressable>
               ) : null}
+              {item.organiserName && (!item.organiserId || (item.sourceKind && item.sourceKind !== 'organiser')) ? <AppText variant="body" style={styles.metaSecondary}>{t('exc.by', { name: item.organiserName })}</AppText> : null}
+              {item.bookingProvider ? <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('exc.bookVia', { name: item.bookingProvider })}</AppText> : null}
               {/* Where the listing came from: an ingested event always names its source page. */}
               {item.sourceUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>
@@ -758,6 +765,10 @@ export default function ListingDetailScreen({ route, navigation }) {
           </View>
 
           {item.description ? <AppText variant="bodyLg" color={colors.textLo} style={styles.description}>{item.description}</AppText> : null}
+
+          {isEvent && isExcursion(item) ? <TripFacts item={item} /> : null}
+          {isEvent && eventTown(item) ? <Button full={false} variant="secondary" icon="compass" label={t('exc.explore', { place: eventTown(item) === 'Algiers' ? t('pp.cityDZ') : eventTown(item) })} onPress={() => navigation.navigate('Search', { q: eventTown(item), kind: 'venue' })} style={styles.blockBtn} /> : null}
+          {!isEvent ? <EventsHere venueId={item.id} onOpen={(e) => navigation.push('ListingDetail', { id: e.id, kind: 'event' })} /> : null}
 
           {/* Structured menu (DZD) from enrichment — the real edge over Maps. */}
           {!isEvent && Array.isArray(item.menu) && item.menu.length > 0 && (

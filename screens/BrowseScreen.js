@@ -31,6 +31,11 @@ import { TagPeopleSheet } from '../components/social/TagPeopleSheet';
 import { useTagsForPosts } from '../lib/social/tagHooks';
 import { useDaysForPosts } from '../lib/social/dayHooks';
 import { ExperienceCard } from '../components/discovery/ExperienceCard';
+import { Happening, useProgramme } from '../components/feed/Happening';
+import { EMPTY, filterExcursions, isExcursion } from '../lib/events/excursions';
+import { eventBucket } from '../lib/events/status';
+import { EventRow } from '../components/events/EventRow';
+import { OpenOutings } from '../components/coordination/OpenOutings';
 import { StoriesBar } from '../components/feed/StoriesBar';
 import { FeedHeroCard } from '../components/feed/FeedHeroCard';
 import { TrendingRow } from '../components/feed/TrendingRow';
@@ -47,19 +52,9 @@ import { errorText } from '../lib/i18n/errors';
 import { RequestPlaceModal } from '../components/coordination/RequestPlaceModal';
 import { shareContent, placeLink } from '../lib/share';
 
-// The pills. The first six are social/discovery modes; the rest map to catalogue
-// categories. "Live" is the happening-now edge of the feed (Stage 5A) and leads because
-// it's the whole premise; "For You" mixes real user moments with recommendations and
-// friend activity; "Friends" is the follow activity feed; the rest are listing queries.
-const PILLS = [
-  { key: 'live' },
-  { key: 'foryou' },
-  { key: 'trending' },
-  { key: 'friends' },
-  { key: 'nearby' },
-  { key: 'weekend' },
-  { key: 'restaurant' },
-];
+// The pills. The Feed is what is happening: people's posts, live posts, outings to join, dated
+// events, friends. Places to browse are Discover's. "For you" opens with what is on, then posts.
+const PILLS = [{ key: 'foryou' }, { key: 'live' }, { key: 'trips' }, { key: 'events' }, { key: 'friends' }];
 
 // Feed — the social surface: "what are people experiencing right now?" Reached from the
 // Discover pill (so it can open on a category). Reuses existing data — no new tables:
@@ -76,7 +71,7 @@ export default function BrowseScreen({ navigation, route }) {
   const userId = session?.user?.id ?? null;
   const { savedMap, toggle: onToggleSave, guestNote, dismissNote } = useSaveToggle();
 
-  const initialPill = route?.params?.category && route.params.category !== 'all' ? route.params.category : 'foryou';
+  const initialPill = PILLS.some((p) => p.key === route?.params?.category) ? route.params.category : 'foryou';
   const [pill, setPill] = useState(initialPill);
   const [likedMap, setLikedMap] = useState({}); // `${source}-${id}` -> bool
   const [commentPost, setCommentPost] = useState(null); // open comments sheet for this post
@@ -151,14 +146,14 @@ export default function BrowseScreen({ navigation, route }) {
   // Excludes my own (I get "Your story" separately). Empty until someone posts one.
   const { data: storyGroups = [] } = useActiveStories(market, userId);
 
-  // A real upcoming event for the Trending row's EVENT card.
-  const eventQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
-  const { items: eventItems = [] } = useDiscovery(eventQuery, { enabled: pill === 'foryou' });
+  // Dated things: the same programme Discover and the Events page read.
+  const isTrips = pill === 'trips'; const isEvents = pill === 'events';
+  const { data: programme, isPending: programmeLoading } = useProgramme(market);
+  const dated = useMemo(() => (isTrips ? filterExcursions(programme ?? [], EMPTY) : isEvents ? (programme ?? []).filter((e) => !isExcursion(e) && eventBucket(e)) : []), [isTrips, isEvents, programme]);
 
   // Real content only (Design Bible: nothing displayed may be fabricated). An empty For
   // You shows the empty state, which invites the first post — never sample people, posts,
   // like counts or "verified" badges.
-  const trendingEvent = eventItems[0] ?? null;
 
   // The stories tray, in priority order: real active stories (authors with unexpired
   // stories) → people you follow (open their profile). Real story authors carry a
@@ -330,9 +325,9 @@ export default function BrowseScreen({ navigation, route }) {
   const livePosts = useMemo(() => (isLive ? liveNow(posts) : []), [isLive, posts]);
   // For You always renders the immersive post layout; with no posts it shows the empty state.
   const usePosts = isForYou || isLive;
-  const mainData = isFriends ? activityRows : isLive ? livePosts : isForYou ? feed.recent : listingItems;
-  const renderKind = isFriends ? 'activity' : usePosts ? 'post' : 'listing';
-  const loading = isFriends ? activity.isLoading : usePosts ? postsLoading : listingLoading;
+  const mainData = isTrips || isEvents ? dated : isFriends ? activityRows : isLive ? livePosts : isForYou ? feed.recent : listingItems;
+  const renderKind = isTrips || isEvents ? 'dated' : isFriends ? 'activity' : usePosts ? 'post' : 'listing';
+  const loading = isTrips || isEvents ? programmeLoading : isFriends ? activity.isLoading : usePosts ? postsLoading : listingLoading;
 
   // FAB create menu → existing flows. The three experience entries open the composer with
   // its type pre-set (the composer then handles place + location for the live ones).
@@ -354,6 +349,7 @@ export default function BrowseScreen({ navigation, route }) {
   }, [isFriends, activity, renderKind, hasNextPage, isFetchingNextPage, fetchNextPage]);
 
   const renderItem = useCallback(({ item }) => {
+    if (renderKind === 'dated') return <View style={{ paddingHorizontal: space.base }}><EventRow event={item} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: 'event' })} /></View>;
     if (renderKind === 'activity') return <ActivityRow activity={item} onOpen={onOpenActivity} onOpenActor={onOpenActor} />;
     if (renderKind === 'post') {
       const savedKey = item.place ? `${item.place.kind}-${item.place.id}` : null;
@@ -389,7 +385,7 @@ export default function BrowseScreen({ navigation, route }) {
         onToggleSave={onToggleSave}
       />
     );
-  }, [renderKind, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
+  }, [renderKind, navigation, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
 
   const heroLikeKey = feed.hero ? `${feed.hero.source}-${feed.hero.id}` : null;
   const heroSaveKey = feed.hero?.place ? `${feed.hero.place.kind}-${feed.hero.place.id}` : null;
@@ -428,16 +424,6 @@ export default function BrowseScreen({ navigation, route }) {
         </View>
       </View>
 
-      <View style={styles.searchRow}>
-        <Pressable accessibilityRole="button" style={styles.searchBox} onPress={() => navigation.navigate('Search')}>
-          <Icon name="search" size={17} color={colors.textMute} />
-          <AppText variant="body" color={colors.textMute}>{t('feed.search')}</AppText>
-        </Pressable>
-        <Pressable accessibilityRole="button" style={styles.filterBtn} onPress={() => navigation.navigate('Search')} accessibilityLabel={t('feed.filters')}>
-          <Icon name="settings" size={19} color={colors.textHi} />
-        </Pressable>
-      </View>
-
       {(isForYou || isLive) ? <LivePulse pulse={pulse} onPress={() => setPill('live')} /> : null}
 
       {isForYou ? (
@@ -455,6 +441,8 @@ export default function BrowseScreen({ navigation, route }) {
         ))}
       </ScrollView>
 
+      {isForYou ? <><Happening market={market} navigation={navigation} taste={viewerProfile?.favoriteCategories} /><OpenOutings navigation={navigation} market={market} userId={userId} hideJoined limit={3} style={{ paddingHorizontal: space.base }} /></> : null}
+
       {isForYou && feed.hero ? (
         <View style={styles.section}>
           <View style={styles.sectionHead}><AppText variant="title" style={styles.sectionTitle}>{t('feed.hero')}</AppText></View>
@@ -471,14 +459,14 @@ export default function BrowseScreen({ navigation, route }) {
         </View>
       ) : null}
 
-      {isForYou && (trendingEvent || feed.carousel || feed.trendingPosts.length > 0) ? (
+      {isForYou && (feed.carousel || feed.trendingPosts.length > 0) ? (
         <View style={styles.section}>
           <View style={styles.sectionHead}>
             <AppText variant="title" style={styles.sectionTitle}>{t('feed.moreMoments')}</AppText>
             
           </View>
           <TrendingRow
-            event={trendingEvent}
+            event={null}
             carousel={feed.carousel}
             posts={feed.trendingPosts}
             onOpenEvent={(ev) => navigation.navigate('ListingDetail', { item: ev })}
@@ -545,6 +533,8 @@ export default function BrowseScreen({ navigation, route }) {
       title={t('feed.e2t')}
       line={t('feed.e2l')}
     />
+  ) : isTrips || isEvents ? (
+    <EmptyState glyph="ticket" title={t(isTrips ? 'exc.none' : 'ev.emptyTitle')} line={t(isTrips ? 'exc.noneB' : 'ev.emptyBody')} cta={t('ev.whoA')} onCta={() => navigation.navigate('Organisers')} />
   ) : isLive ? (
     <EmptyState
       glyph="live"

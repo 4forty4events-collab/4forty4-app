@@ -15,7 +15,7 @@ export default function DailyPulseScreen({ navigation }) {
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <ScreenHeader title={t('ev.events')} onBack={() => leave(navigation)} />
-      <DailyPulse market={market} onPressEvent={onPressEvent} onExplore={() => navigation.navigate('Now')} onPlan={() => navigation.navigate('Architect')} onOrganisers={() => navigation.navigate('Organisers')} />
+      <DailyPulse market={market} onPressEvent={onPressEvent} onExplore={() => navigation.navigate('Now')} onTrips={() => navigation.navigate('Excursions')} onPlan={() => navigation.navigate('Architect')} onOrganisers={() => navigation.navigate('Organisers')} />
     </SafeAreaView>
   );
 }

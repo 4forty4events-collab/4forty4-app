@@ -18,6 +18,7 @@ import { Appear } from '../components/motion';
 import { BirthdaysAhead } from '../components/birthdays/BirthdaysAhead';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
+import { ExcursionsAhead } from '../components/feed/Happening';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 
@@ -248,7 +249,7 @@ export default function TripsScreen({ navigation }) {
     </>
   );
 
-  const open = <OpenOutings navigation={navigation} market={market} userId={userId} showEmpty hideJoined />;
+  const open = <><ExcursionsAhead market={market} navigation={navigation} /><OpenOutings navigation={navigation} market={market} userId={userId} showEmpty hideJoined /></>;
   const birthdays = userId ? <BirthdaysAhead userId={userId} market={market} navigation={navigation} /> : null;
 
   return (

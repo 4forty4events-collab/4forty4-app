@@ -27,7 +27,7 @@ export function DateSlab({ iso, market, hot, size = 'md', style }) {
 export const isHot = (s) => isRunning(s) || s?.id === 'soon';
 
 export function eventPrice(ev, t) {
-  if (ev.price != null) return Number(ev.price) === 0 ? t('ui.free') : formatMoney(ev.price, ev.currency);
+  if (ev.price != null) return Number(ev.price) === 0 ? t('ui.free') : ev.fromPrice ? t('exc.from', { p: formatMoney(ev.price, ev.currency) }) : formatMoney(ev.price, ev.currency);
   return ev.tags?.includes('free') ? t('ui.free') : null;
 }
 
@@ -47,6 +47,7 @@ export function EventRow({ event, onPress, now }) {
         </View>
         <AppText variant="heading" numberOfLines={2}>{event.title}</AppText>
         {facts ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{facts}</AppText> : null}
+        {event.organiserName ? <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{t('exc.by', { name: event.organiserName })}</AppText> : null}
         {dateUnsure(event) ? <AppText variant="meta" color={colors.textHi}>{t('ev.checkDate')}</AppText> : null}
       </View>
       {event.imageUrl ? <CoverImage uri={event.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} /> : null}

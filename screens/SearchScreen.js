@@ -47,6 +47,8 @@ export default function SearchScreen({ navigation, route }) {
   const asked = route.params?.category;
   const [filters, setFilters] = useState(() => (asked ? { ...DEFAULT_FILTERS, category: asked } : DEFAULT_FILTERS));
   useEffect(() => { if (asked) setFilters((f) => ({ ...f, category: asked })); }, [asked]);
+  const askedText = route.params?.q; // an outing's page asks for the places where it goes
+  useEffect(() => { if (askedText) { setRaw(askedText); setText(askedText); } }, [askedText]);
   const askedKind = route.params?.kind; // "Find people" opens on people
   useEffect(() => { if (askedKind) setFilters((f) => ({ ...f, kind: askedKind })); }, [askedKind]);
   const [intent, setIntent] = useState(null);     // INTENTS key
