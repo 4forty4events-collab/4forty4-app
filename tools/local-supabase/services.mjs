@@ -13,6 +13,7 @@ export const PORTS = { 'voice-note': 9101, 'call-token': 9102, 'harvest-events':
 const local = {
   SUPABASE_URL: env.API_URL, SUPABASE_ANON_KEY: env.ANON_KEY, SUPABASE_SERVICE_ROLE_KEY: env.SERVICE_ROLE_KEY,
   R2_BUCKET_NAME: 'public-photos', R2_PRIVATE_BUCKET_NAME: 'voice-private', R2_ACCESS_KEY_ID: s3.KEY, R2_SECRET_ACCESS_KEY: s3.SECRET, VOICE_S3_ENDPOINT: 'http://127.0.0.1:9100',
+  SCHEDULER_SECRET: 'local-scheduler-secret',
   HARVEST_LOCAL_HOST: '127.0.0.1:9110', // the harvest suite's own test site
   LIVEKIT_URL: 'ws://127.0.0.1:7880', LIVEKIT_API_KEY: 'devkey', LIVEKIT_API_SECRET: 'local-secret-at-least-32-characters-long',
 };

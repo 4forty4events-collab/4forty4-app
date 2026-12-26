@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
-import { eventStatus, isJustAdded, eventDateParts, eventDays, eventWhen, eventWhere, isRunning } from '../../lib/events/status';
+import { dateUnsure, eventStatus, isJustAdded, eventDateParts, eventDays, eventWhen, eventWhere, isRunning } from '../../lib/events/status';
 import { formatMoney } from '../../lib/money';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
@@ -47,6 +47,7 @@ export function EventRow({ event, onPress, now }) {
         </View>
         <AppText variant="heading" numberOfLines={2}>{event.title}</AppText>
         {facts ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{facts}</AppText> : null}
+        {dateUnsure(event) ? <AppText variant="meta" color={colors.textHi}>{t('ev.checkDate')}</AppText> : null}
       </View>
       {event.imageUrl ? <CoverImage uri={event.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} /> : null}
     </Pressable>

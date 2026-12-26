@@ -75,4 +75,30 @@ const plain = await disc({}); const asked = await disc({ p_categories: ['travel'
 ok('agencies', 'an agency is not offered among places to go, but its category and its name find it', plain.startsWith('false') && !plain.endsWith('/0') && asked.startsWith('true') && named.startsWith('true'), { plain, asked, named });
 psql(`delete from venues where name like 'Zz %'`);
 ok('page', 'no script errors, nothing left the machine', consoleErrors.length === 0 && [...outside].every((h) => /openfreemap|openstreetmap|purday|r2\.dev|fonts/.test(h)), { consoleErrors, outside: [...outside] });
+// --- the schedule: off until switched on, publishes alone only when allowed, and only what is certain
+const due = async (secret = 'local-scheduler-secret', body = { action: 'due' }) => { const r2 = await fetch('http://127.0.0.1:9103/', { method: 'POST', headers: { 'content-type': 'application/json', 'x-scheduler-secret': secret }, body: JSON.stringify(body) }); return { status: r2.status, ...(await r2.json()) }; };
+const set = (s) => psql(`update harvest_settings set ${s}`); const num = (q) => Number(psql(q));
+psql(`update organiser_directory set next_check_at = now() + interval '9 days'; delete from events; delete from event_finds; delete from event_scans`); cancelled = false;
+const only = (n) => psql(`update organiser_directory set next_check_at = case when name = 'Test ${n}' then null else now() + interval '9 days' end`);
+only('Bastion Prod'); set('enabled = false, auto_publish = false');
+r = await due(); ok('schedule', 'does nothing while the switch is off', r.off === true && num('select count(*) from event_scans') === 0);
+ok('schedule', 'a wrong secret is refused', (await due('guess')).status === 401); ok('schedule', 'the secret opens nothing else', (await due(undefined, { action: 'scan', organiserIds: [oid('Bastion Prod')] })).status === 401); ok('schedule', 'an admin session cannot pose as the schedule', (await fn(avaC, { action: 'due' })).status === 400);
+ok('schedule', 'an ordinary account can neither read nor flip the switches', !(await dan.from('harvest_settings').select('enabled')).data?.length && !(await dan.from('harvest_settings').update({ enabled: true }).eq('id', true).select()).data?.length && psql('select enabled from harvest_settings') === 'f');
+await ava.go('/admin/find-events'); await tab('Scan'); await A.getByRole('checkbox', { name: 'Check organisers automatically' }).click(); ok('schedule', 'the owner switches it on from the dashboard', await ava.sees('Publish certain finds without review', 10000) && psql('select enabled from harvest_settings') === 't'); await ava.shot('h09-switches');
+r = await due(); ok('schedule', 'reads the source whose turn it is, and leaves its finds for a person', r.scanned?.counts.new >= 3 && num(`select count(*) from event_finds where state = 'pending'`) >= 4 && num('select count(*) from events') === 0, r);
+ok('schedule', 'and plans its next visit', psql(`select next_check_at between now() + interval '20 hours' and now() + interval '26 hours' and fails = 0 from organiser_directory where name = 'Test Bastion Prod'`) === 't');
+r = await due(); ok('schedule', 'nobody due: nobody read', r.scanned === null, r);
+only('Private'); await due(); ok('schedule', 'a site that refuses is left alone for a month', psql(`select fails || '|' || (next_check_at > now() + interval '29 days') from organiser_directory where name = 'Test Private'`) === '1|true');
+const direct = newClient(); ok('schedule', 'publishing without a person stays shut to everyone else', !!(await direct.rpc('publish_finds', { p_items: [] })).error);
+set('auto_publish = true'); only('Bastion Prod'); psql('delete from event_finds'); r = await due();
+const live = psql(`select coalesce(string_agg(left(title, 13), ',' order by title), '') from events`);
+ok('schedule', 'when allowed, publishes what is certain and nothing else', live.includes('Nuit chaabi') && !/annul|Gala/.test(live) && r.scanned.counts.published === num('select count(*) from events'), { live, r });
+ok('schedule', 'the doubtful ones still wait for a person', num(`select count(*) from event_finds where state = 'pending'`) >= 2);
+const agenda = pages['/e/chaabi']; pages['/e/chaabi'] = () => '<h1>Nuit chaabi</h1> bientôt';
+for (let i = 0; i < 3; i += 1) { psql(`update events set last_verified_at = null where title like 'Nuit%'`); await due(); }
+ok('schedule', 'a date gone from its page three times is counted, the event is kept', psql(`select source_misses || '|' || status from events where title like 'Nuit%'`) === '3|scheduled', psql(`select source_misses from events`));
+await bob.go('/events'); ok('schedule', 'and visitors are told to check it', await bob.sees('Check the date with the organiser', 12000)); await bob.shot('h10-check-date');
+pages['/e/chaabi'] = agenda; psql(`update events set last_verified_at = null where title like 'Nuit%'`); await due(); ok('schedule', 'one good reading clears it', psql(`select source_misses from events where title like 'Nuit%'`) === '0');
+set('enabled = false, auto_publish = false');
+
 site.close(); await close(); finish('harvest');

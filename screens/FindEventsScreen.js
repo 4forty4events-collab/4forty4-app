@@ -5,7 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
-import { addOrganiser, editFind, listFinds, listOrganisers, listScans, publishFinds, refreshEvents, scanOrganisers, setFindState, setOrganiserStatus } from '../lib/organisers/organisersRepository';
+import { addOrganiser, editFind, getFinderSettings, listFinds, listOrganisers, listScans, publishFinds, refreshEvents, scanOrganisers, setFindState, setFinderSettings, setOrganiserStatus } from '../lib/organisers/organisersRepository';
 import { AppText, colors, radius, space, useLayout } from '../lib/theme';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
@@ -19,15 +19,16 @@ import { Spinner } from '../components/ui/Spinner';
 const BATCH = 4;
 const WHY = {
   no_time: 'No start time stated', date_only_on_list: 'Date only on the list page, not on its own page', not_opened: 'Own page not opened yet', detail_unreachable: 'Own page did not load',
-  destination_unclear: 'Destination not clear', trade: 'Looks like a trade show, not a day out', long_run: 'Runs for weeks: probably film screenings', same_as_published: 'Already published from another page', same_as_found: 'Same event found on another page',
+  destination_unclear: 'Destination not clear', town_unclear: 'Town not clear', year_from_weekday: 'Page gives no year: worked out from the weekday', possible_duplicate: 'Same hall and hour as another find: maybe the same event', trade: 'Looks like a trade show, not a day out', long_run: 'Runs for weeks: probably film screenings', same_as_published: 'Already published from another page', same_as_found: 'Same event found on another page',
 };
+const AUDIENCE = { trade: 'a trade show', academic: 'an academic or professional meeting', programme: "a month's programme, not one event", film: 'a cinema film', online: 'online only', abroad: 'outside Algeria' };
 const FAIL = { robots: 'The site asks not to be scanned', no_page: 'No website to scan', unreachable: 'Site did not answer', address_refused: 'Address not allowed', social_by_hand: 'Instagram and Facebook: paste the post in Add listing', unreadable: 'Page could not be read', date_gone: 'Its page no longer shows this date. Check it', too_many_redirects: 'Too many redirects' };
 const reason = (r) => FAIL[r] ?? (/^http_/.test(r ?? '') ? `Site answered ${r.slice(5)}` : r);
 const RESULT = { published: 'published', updated: 'updated', already: 'already published', over: 'already over', cancelled: 'cancelled by the source', postponed: 'postponed by the source', rejected: 'rejected earlier' };
 const why = (n) => { const [k, v] = n.split(/:(.*)/); return k === 'date_conflict' ? `List says ${v.split('/')[0]}, its own page says ${v.split('/')[1]}` : k === 'time_conflict' ? `Page gives two start times (${v.replace('/', ' and ')})` : k === 'moved_from' ? `Date changed from ${v}` : k === 'status' ? `Source now says: ${v.split('/')[1]}` : WHY[k] ?? n; };
-const flagged = (f) => f.verdict === 'conflict' || f.notes.some((n) => !['no_time'].includes(n)) || (f.evidence === 'listing') || ['cancelled', 'postponed'].includes(f.event_status);
+const flagged = (f) => f.level === 'low' || f.verdict === 'conflict' || f.notes.some((n) => !['no_time'].includes(n)) || (f.evidence === 'listing') || ['cancelled', 'postponed'].includes(f.event_status);
 const VIEWS = [
-  { key: 'ready', label: 'Ready', match: (f) => ['new', 'updated'].includes(f.verdict) && !flagged(f) }, { key: 'check', label: 'Needs a look', match: (f) => f.verdict !== 'duplicate' && flagged(f) },
+  { key: 'ready', label: 'Ready', match: (f) => ['new', 'updated'].includes(f.verdict) && !f.audience && !flagged(f) }, { key: 'check', label: 'Needs a look', match: (f) => f.verdict !== 'duplicate' && !f.audience && flagged(f) }, { key: 'other', label: 'Not for everyone', match: (f) => f.verdict !== 'duplicate' && !!f.audience },
   { key: 'updated', label: 'Changed', match: (f) => f.verdict === 'updated' }, { key: 'duplicate', label: 'Duplicates', match: (f) => f.verdict === 'duplicate' }, { key: 'rejected', label: 'Rejected' }, { key: 'published', label: 'Published' },
 ];
 const day = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -52,6 +53,7 @@ function Find({ f, on, toggle, onSave }) {
           <AppText variant="meta" color={colors.textLo}>{f.organiser?.name}{f.host_name ? `, for ${f.host_name}` : ''} · {f.evidence === 'structured' ? 'dates stated in page data' : f.evidence === 'page' ? 'date confirmed on its own page' : 'date from a list page'}</AppText>
           {f.event && f.verdict === 'updated' ? <AppText variant="meta" color={colors.textLo}>Now on Purday: {f.event.title}, {day(f.event.start_time.slice(0, 10))}, {f.event.status}</AppText> : null}
           {f.event_status !== 'scheduled' ? <AppText variant="meta" color={colors.danger}>Source says {f.event_status.replace('_', ' ')}</AppText> : null}
+          {f.audience ? <AppText variant="meta" color={colors.textHi}>Looks like {AUDIENCE[f.audience] ?? f.audience}.</AppText> : null}
           {f.notes.length ? <AppText variant="meta" color={colors.textHi}>{f.notes.map(why).join('. ')}.</AppText> : null}
           <View style={styles.line}><Pressable accessibilityRole="link" onPress={() => Linking.openURL(f.source_url)} style={styles.link}><AppText variant="label" color={colors.accent2}>Open source page</AppText></Pressable>{locked ? null : <Pressable accessibilityRole="button" onPress={() => setEdit({ title: f.title, start_time: f.start_time ?? '', destination: f.destination ?? '', city: f.city ?? '' })} style={styles.link}><AppText variant="label" color={colors.accent2}>Edit</AppText></Pressable>}</View>
         </>}
@@ -67,6 +69,8 @@ export default function FindEventsScreen({ navigation }) {
   const state = ['rejected', 'published'].includes(view) ? view : 'pending';
   const finds = useQuery({ queryKey: ['finds', market, state], queryFn: () => listFinds({ market, state }), enabled: admin && !!market });
   const dir = useQuery({ queryKey: ['organisersAdmin', market, text], queryFn: () => listOrganisers({ market, text, admin: true }), enabled: admin && !!market && tab === 'scan' });
+  const auto = useQuery({ queryKey: ['finderSettings'], queryFn: getFinderSettings, enabled: admin && tab === 'scan' });
+  const flipAuto = (k) => run('auto', async () => { await setFinderSettings({ [k]: !auto.data[k] }); await qc.invalidateQueries({ queryKey: ['finderSettings'] }); return 'Saved.'; });
   const scans = useQuery({ queryKey: ['scans'], queryFn: listScans, enabled: admin && tab === 'history' });
   const all = finds.data ?? []; const shown = useMemo(() => { const m = VIEWS.find((v) => v.key === view)?.match; return m ? all.filter(m) : all; }, [all, view]);
   const reload = () => Promise.all([qc.invalidateQueries({ queryKey: ['finds'] }), qc.invalidateQueries({ queryKey: ['organisersAdmin'] }), qc.invalidateQueries({ queryKey: ['scans'] })]);
@@ -115,6 +119,10 @@ export default function FindEventsScreen({ navigation }) {
               <Button full={false} variant="secondary" label="Recheck published events" disabled={!!busy} loading={busy === 'refresh'} onPress={refresh} />
               {adding ? null : <Button full={false} variant="ghost" label="Add an organiser" onPress={() => setAdding({ name: '', url: '' })} />}
             </View>
+            {auto.data ? <View style={styles.note}>
+              <View style={styles.line}><Tick on={auto.data.enabled} label="Check organisers automatically" onPress={() => flipAuto('enabled')} /><View style={styles.text}><AppText variant="bodySemi">Check organisers automatically</AppText><AppText variant="meta" color={colors.textLo}>A few sites every 20 minutes, each at most once a day. Finds wait here for you.</AppText></View></View>
+              {auto.data.enabled ? <View style={styles.line}><Tick on={auto.data.auto_publish} label="Publish certain finds without review" onPress={() => flipAuto('auto_publish')} /><View style={styles.text}><AppText variant="bodySemi">Publish certain finds without review</AppText><AppText variant="meta" color={colors.textLo}>Only when the event's own page states the date and nothing is unclear.</AppText></View></View> : null}
+            </View> : null}
             {dir.data ? <AppText variant="meta" color={colors.textLo}>{dir.data.total} in the directory{dir.data.total > rows.length ? `, showing ${rows.length}. Search to find others.` : ''}</AppText> : null}
           </View>
         ) : null}

@@ -47,7 +47,7 @@ import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
 import { intlLocale } from '../lib/i18n/intl';
 import { formatMoney } from '../lib/money';
-import { eventDates, eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
+import { dateUnsure, eventDates, eventStatus, eventPlace, eventWhen, eventWhere } from '../lib/events/status';
 import { DateSlab, isHot } from '../components/events/EventRow';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
@@ -705,7 +705,8 @@ export default function ListingDetailScreen({ route, navigation }) {
               )}
               {eventPlace(item).trip
                 ? (eventWhere(item, t) ? <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{eventWhere(item, t)}</AppText> : null)
-                : item.venueName && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: item.venueName })}</AppText>}
+                : eventWhere(item, t) && <AppText variant="body" color={colors.textLo} style={styles.metaSecondary}>{t('place.atVenueMeta', { venue: eventWhere(item, t) })}</AppText>}
+              {dateUnsure(item) ? <AppText variant="body" color={colors.textHi} style={styles.metaSecondary}>{t('ev.checkDateB')}</AppText> : null}
               {item.bookingUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.bookingUrl).catch(() => {})} style={styles.metaSecondary}>
                   <AppText variant="label" color={colors.accent2}>{t('ev.book')}</AppText>
@@ -720,6 +721,7 @@ export default function ListingDetailScreen({ route, navigation }) {
               {item.sourceUrl ? (
                 <Pressable accessibilityRole="link" onPress={() => Linking.openURL(item.sourceUrl).catch(() => {})} style={styles.metaSecondary}>
                   <AppText variant="caption" color={colors.accent2}>{t('place.eventSource', { source: item.sourceName || t('place.eventSourcePage') })}</AppText>
+                  {item.lastVerifiedAt ? <AppText variant="caption" color={colors.textLo}>{t('ev.checkedOn', { date: formatDateShort(item.lastVerifiedAt, item.market, language) })}</AppText> : null}
                 </Pressable>
               ) : null}
             </View>
