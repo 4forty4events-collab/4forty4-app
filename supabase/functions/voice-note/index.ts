@@ -2,10 +2,10 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 import { presign, type Store } from "./s3.ts";
 
 // Voice notes. Actions:
-//   status                         is private storage configured?
-//   create {id, mime, bytes, durationMs, waveform, peerId | groupId}  -> { uploadUrl }
+//   status                         does private storage really answer? (until it does, no microphone is drawn)
+//   create {id, mime, bytes, durationMs, waveform, peerId | groupId | tripId}  -> { uploadUrl }
 //   finish {id}                    checks the stored object, marks it ready to attach
-//   play   {id}                    -> { url } valid 5 minutes, only if the caller can read the message
+//   play   {id}                    -> { url } valid 2 minutes, only if the caller can read the message
 //   purge                          deletes queued recordings (after an unsend)
 // The bucket is private and separate from public photos. Keys are random and never returned.
 const cors = {
@@ -22,19 +22,32 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function store(): Store | null {
   const bucket = Deno.env.get("R2_PRIVATE_BUCKET_NAME");
-  const accessKey = Deno.env.get("R2_ACCESS_KEY_ID"); const secretKey = Deno.env.get("R2_SECRET_ACCESS_KEY");
+  // A key of its own, allowed only this bucket. The photo key is the fallback.
+  const own = Deno.env.get("VOICE_R2_ACCESS_KEY_ID") && Deno.env.get("VOICE_R2_SECRET_ACCESS_KEY") ? "VOICE_" : "";
+  const accessKey = Deno.env.get(`${own}R2_ACCESS_KEY_ID`); const secretKey = Deno.env.get(`${own}R2_SECRET_ACCESS_KEY`);
   const endpoint = Deno.env.get("VOICE_S3_ENDPOINT") ?? (Deno.env.get("R2_ACCOUNT_ID") ? `https://${Deno.env.get("R2_ACCOUNT_ID")}.r2.cloudflarestorage.com` : null);
   // Never the public photo bucket, even if someone sets the same name twice.
   if (!bucket || !accessKey || !secretKey || !endpoint || bucket === Deno.env.get("R2_BUCKET_NAME")) return null;
   return { endpoint, bucket, accessKey, secretKey };
 }
 
+// Asks for an object that can't exist. "No such object" means the bucket is there and the key may
+// read it; anything else (no bucket, no permission) means voice messages can't work yet.
+let checked = { at: 0, ok: false };
+async function reachable(s: Store) {
+  if (Date.now() - checked.at < (checked.ok ? 600_000 : 30_000)) return checked.ok;
+  let ok = false;
+  try { const r = await fetch(await presign(s, "GET", "voice/none", 60), { signal: AbortSignal.timeout(5000) }); ok = r.status === 404 && !(await r.text()).includes("NoSuchBucket"); } catch { /* not reachable */ }
+  checked = { at: Date.now(), ok };
+  return ok;
+}
+
 // deno-lint-ignore no-explicit-any
 async function purge(admin: any, s: Store) {
   // Uploads never attached to a message: an hour is far longer than any retry.
   const cutoff = new Date(Date.now() - 3600_000).toISOString();
-  const { data: stale } = await admin.from("voice_notes").select("id, direct_messages(id), group_messages(id)").lt("created_at", cutoff).order("created_at").limit(50);
-  const orphans = (stale ?? []).filter((v: { direct_messages: unknown[]; group_messages: unknown[] }) => !v.direct_messages?.length && !v.group_messages?.length).map((v: { id: string }) => v.id);
+  const { data: stale } = await admin.from("voice_notes").select("id, direct_messages(id), group_messages(id), trip_messages(id)").lt("created_at", cutoff).order("created_at").limit(50);
+  const orphans = (stale ?? []).filter((v: { direct_messages: unknown; group_messages: unknown; trip_messages: unknown }) => ![v.direct_messages, v.group_messages, v.trip_messages].some((m) => Array.isArray(m) ? m.length : m)).map((v: { id: string }) => v.id);
   if (orphans.length) await admin.from("voice_notes").delete().in("id", orphans);
   const { data: trash } = await admin.from("voice_note_trash").select("object_key").order("queued_at").limit(50);
   let removed = 0;
@@ -55,7 +68,7 @@ Deno.serve(async (req) => {
     const { data: { user } } = await me.auth.getUser();
     if (!user) return json({ error: "auth" }, 401);
     const s = store();
-    if (b.action === "status") return json({ available: !!s });
+    if (b.action === "status") return json({ available: !!s && await reachable(s) });
     if (!s) return json({ error: "not_configured" }, 503);
     const admin = createClient(url, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
 
@@ -65,10 +78,10 @@ Deno.serve(async (req) => {
     if (b.action === "create") {
       const ok = EXT[b.mime] && Number.isInteger(b.bytes) && b.bytes > 0 && Number.isInteger(b.durationMs) && b.durationMs >= 500
         && Array.isArray(b.waveform) && b.waveform.length <= 64 && b.waveform.every((n: unknown) => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= 100)
-        && (!!b.peerId !== !!b.groupId) && UUID.test(String(b.peerId ?? b.groupId));
+        && [b.peerId, b.groupId, b.tripId].filter(Boolean).length === 1 && UUID.test(String(b.peerId || b.groupId || b.tripId));
       if (!ok) return json({ error: "bad_request" }, 400);
       if (b.bytes > MAX_BYTES || b.durationMs > MAX_MS) return json({ error: "too_long" }, 413);
-      const { data: allowed } = await me.rpc("can_send_voice", { p_peer: b.peerId ?? null, p_group: b.groupId ?? null });
+      const { data: allowed } = await (b.tripId ? me.rpc("can_send_voice_trip", { p_trip: b.tripId }) : me.rpc("can_send_voice", { p_peer: b.peerId ?? null, p_group: b.groupId ?? null }));
       if (allowed !== true) return json({ error: "not_allowed" }, 403);
 
       const { data: old } = await admin.from("voice_notes").select("*").eq("id", b.id).maybeSingle();
@@ -80,7 +93,7 @@ Deno.serve(async (req) => {
         if (error) return json({ error: "unavailable" }, 503);
         if ((count ?? 0) >= PER_HOUR) return json({ error: "too_many" }, 429);
         key = `voice/${crypto.randomUUID()}.${EXT[b.mime]}`;
-        const { error: e } = await admin.from("voice_notes").insert({ id: b.id, owner_id: user.id, peer_id: b.peerId ?? null, group_id: b.groupId ?? null, object_key: key, mime: b.mime, bytes: b.bytes, duration_ms: b.durationMs, waveform: b.waveform });
+        const { error: e } = await admin.from("voice_notes").insert({ id: b.id, owner_id: user.id, peer_id: b.peerId ?? null, group_id: b.groupId ?? null, trip_id: b.tripId ?? null, object_key: key, mime: b.mime, bytes: b.bytes, duration_ms: b.durationMs, waveform: b.waveform });
         if (e) return json({ error: "unavailable" }, 503);
       }
       return json({ uploadUrl: await presign(s, "PUT", key, 300, { "content-length": String(b.bytes), "content-type": b.mime }) });
@@ -110,7 +123,7 @@ Deno.serve(async (req) => {
       const { data: seen } = await me.from("voice_notes").select("id").eq("id", b.id).maybeSingle();
       if (!seen) return json({ error: "not_found" }, 404);
       const { data: v } = await admin.from("voice_notes").select("object_key").eq("id", b.id).single();
-      return json({ url: await presign(s, "GET", v!.object_key, 300), expiresIn: 300 });
+      return json({ url: await presign(s, "GET", v!.object_key, 120), expiresIn: 120 });
     }
     return json({ error: "bad_request" }, 400);
   } catch (e) {

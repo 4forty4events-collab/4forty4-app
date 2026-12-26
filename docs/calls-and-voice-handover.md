@@ -1,7 +1,7 @@
 # Voice messages and calls: what is needed to switch them on
 
 **Calls: sound and video, one-to-one, group and outing** (`release-rc3.md` says what is live). Voice messages are
-not live: their private bucket doesn't exist and the Cloudflare token in `.env` isn't allowed to create it.
+built but wait for private storage (below).
 
 ## Limits on calls and video
 LiveKit's free Build plan: 5,000 participant-minutes, 50 GB downstream a month, shared by all free projects on the
@@ -12,16 +12,27 @@ one-to-one picture, 0.065 in a group, 0.006 for a voice), 6 cameras a call, 2 ho
 Who can ring whom: someone who has written to you or accepted your message request. Blocks, "Allow calls" off and mutes are respected.
 Video off: `update call_settings set video_allowed = false;`  All calls off: `update call_settings set enabled = false;`
 
-## Voice messages
-1. Apply `20261225180000_group_conversations.sql`, then `20261226110000_voice_notes.sql`.
-2. Create a **private** R2 bucket (no public domain), e.g. `purday-voice`, on the 4forty4events account.
-   CORS: `PUT`, `GET` from `https://purday.app`; allowed header `content-type`.
-   The existing R2 key must be allowed to use it. R2's free allowance is 10 GB; a minute of voice is about 0.5 MB.
-3. Set the function secret `R2_PRIVATE_BUCKET_NAME=purday-voice`; deploy `voice-note`.
-4. Release the web app (its `_headers` now allow the microphone; before this the site blocked it).
+## Voice messages: the one step left (Cloudflare, owner only)
+Checked 26 Dec 2026: the server's storage key gets `AccessDenied` for `purday-voice`, and the Cloudflare token in
+`.env` has no R2 permission. In the Cloudflare dashboard, **4forty4events account**, R2:
 
-Until 1–3 are done the microphone button is not drawn. Tested against a stand-in for R2 that checks
-signatures; the first upload to the real bucket is still to be verified.
+1. **Create bucket** `purday-voice`, location Automatic. Leave Public Development URL off and add no custom domain.
+2. Bucket > Settings > **CORS policy**:
+   `[{"AllowedOrigins":["https://purday.app"],"AllowedMethods":["GET","PUT"],"AllowedHeaders":["content-type"],"MaxAgeSeconds":3600}]`
+3. R2 > **Manage API tokens** > Create: permission **Object Read & Write**, **only** the bucket `purday-voice`.
+4. In Supabase > Edge Functions > Secrets add three: `R2_PRIVATE_BUCKET_NAME` = `purday-voice`,
+   `VOICE_R2_ACCESS_KEY_ID` and `VOICE_R2_SECRET_ACCESS_KEY` = the pair from step 3. The photo key stays as it is.
+
+No release is needed after that. The app asks the server whether the bucket really answers and only then draws the
+microphone (within about 10 minutes, or on reload). Works in one-to-one, group and outing chats. Links last 2 minutes and are
+made only for someone who can read the message at that moment; leaving, removal or a block ends that. A link already
+handed out keeps working until its 2 minutes are up. R2's free allowance is 10 GB; a minute of voice is about 0.5 MB.
+Tested against a stand-in for R2 that checks signatures; the first upload to the real bucket is still to be verified.
+
+## Why a call was slow
+`select outcome, stage, count(*), percentile_cont(0.5) within group (order by total_ms) from call_timings group by 1, 2;`
+`stage` is where it was when it ended; `library_ms, mic_ms, token_ms, livekit_ms, audio_ms` say how long each part took.
+No person, no call and only the hour are stored; rows go after 90 days.
 
 ## Calls
 Secrets `LIVEKIT_URL`, `LIVEKIT_API_KEY`, `LIVEKIT_API_SECRET` are set (26 Dec); LiveKit accepted the key (one read-only request).

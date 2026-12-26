@@ -21,7 +21,7 @@ import {
   useSetTripBudget, useSetTripStatus,
   useToggleReaction, usePinMessage, useTripChatReads, useMarkChatRead,
 } from '../lib/coordination/hooks';
-import { CHAT_REACTIONS, normalizeTripMessage } from '../lib/coordination/coordinationRepository';
+import { CHAT_REACTIONS, deleteTripMessage, normalizeTripMessage } from '../lib/coordination/coordinationRepository';
 import {
   useStartOuting, useCheckInStop, useCompleteStop, useSkipStop, useEndOuting,
   useTripPresence, useSetPresence,
@@ -49,6 +49,11 @@ import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { CallButtons } from '../components/calls/CallButtons';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView, fitSheet } from '../components/ui/KeyboardAwareView';
+import { VoiceBubble } from '../components/voice/VoiceBubble';
+import { VoiceComposer } from '../components/voice/VoiceComposer';
+import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
+import { purgeVoice } from '../lib/voice/voiceRepository';
+import { stop as stopVoice } from '../lib/voice/player';
 import { ComposerInput, useChatScroll, NewBelow, useOutbox, Outbox, composerData } from '../components/chat/Composer';
 import { keepFocus } from '../lib/web/keyboard';
 import { StopSheet } from '../components/planit/StopSheet';
@@ -225,6 +230,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const insets = useSafeAreaInsets();
   // On a phone the conversation gets the room: the photo and the owner's tools step aside.
   const slim = !isDesktop && tab === 'chat';
+  const voiceOn = useVoiceAvailable(!!userId && canChat); const voices = useVoiceMeta(messages); const [recording, setRecording] = useState(false);
+  const voiceTarget = useMemo(() => ({ tripId }), [tripId]);
   useEffect(() => {
     if (chatVisible && myParticipant && userId && newestMsgId) markRead.mutate();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -668,7 +675,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               </AppText>
             </View>
           ) : null}
-          <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>
+          {m.voiceId ? <VoiceBubble note={voices?.get(m.voiceId)} mine={mine} /> : <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>}
           {m.pinnedAt ? <AppText variant="caption" color={mine ? colors.onAccent : colors.textMute}>{t('coordination.pinned')}</AppText> : null}
         </Pressable>
         {m.reactions?.length ? (
@@ -697,6 +704,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
               <AppText variant="caption" color={colors.textHi}>{t('out.reply')}</AppText>
             </TouchableOpacity>
+            {mine ? (
+              <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setActionMsgId(null); if (m.voiceId) stopVoice(m.voiceId);
+                deleteTripMessage(m.id).then(() => { if (m.voiceId) purgeVoice(); }, (e) => Alert.alert(errorText(e, t))).finally(() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })); }}>
+                <AppText variant="caption" color={colors.danger}>{t('dm.unsend')}</AppText>
+              </TouchableOpacity>
+            ) : null}
             {canEdit ? (
               <TouchableOpacity accessibilityRole="button" style={styles.reactChip}
                 onPress={() => pinMsg.mutate({ messageId: m.id, pin: !m.pinnedAt }, {
@@ -854,15 +867,16 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             </View>
           ) : null}
           <View {...composerData} style={[styles.composer, { paddingBottom: space.md + insets.bottom }, !canChat && styles.hiddenComposer]}>
-            {canEdit ? (
+            {canEdit && !recording ? (
               <TouchableOpacity accessibilityRole="button" style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
-            <ComposerInput ref={composerRef} value={draft} onChangeText={setDraft} onSend={onSend} placeholder={t('out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />
+            {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={setDraft} onSend={onSend} placeholder={t('out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
+            {voiceOn && !draft.trim() ? <VoiceComposer target={voiceTarget} senderId={userId} onActive={setRecording} onSent={() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })} /> : null}
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
-            <TouchableOpacity {...keepFocus} accessibilityRole="button"
+            {recording ? null : <><TouchableOpacity {...keepFocus} accessibilityRole="button"
               style={[styles.aiSparkBtn, !draft.trim() && styles.composerDisabled]}
               onPress={onAskAi}
               disabled={!draft.trim()}
@@ -877,7 +891,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               accessibilityLabel={t('out.send')}
             >
               <Icon name="send" size={18} color={colors.onAccent} />
-            </TouchableOpacity>
+            </TouchableOpacity></>}
           </View>
         </KeyboardAvoidingView>
   );

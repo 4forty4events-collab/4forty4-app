@@ -84,7 +84,7 @@ ok('access', 'a member does', (await fn(dan.client, { action: 'play', id: gn }))
 await dan.client.rpc('block_user', { p_user: id('ava') }); ok('access', 'not after blocking the sender', (await fn(dan.client, { action: 'play', id: gn })).status === 404); await dan.client.rpc('unblock_user', { p_user: id('ava') });
 await ava.client.rpc('remove_group_member', { p_group: g, p_user: id('dan') }); ok('access', 'not after being removed', (await fn(dan.client, { action: 'play', id: gn })).status === 404);
 const o = (await objects())[0]; ok('access', 'the stored file cannot be opened without a signed link', (await fetch(S3 + o.key)).status === 403);
-const link = (await fn(ben.client, { action: 'play', id: gn })).url; ok('access', 'links last five minutes and cannot be altered', /X-Amz-Expires=300/.test(link) && (await fetch(link.replace('Expires=300', 'Expires=9000'))).status === 403);
+const link = (await fn(ben.client, { action: 'play', id: gn })).url; ok('access', 'links last two minutes and cannot be altered', /X-Amz-Expires=120/.test(link) && (await fetch(link.replace('Expires=120', 'Expires=9000'))).status === 403);
 
 // what a hostile client might try
 const wave = [1, 50, 100]; const make = (c, x) => fn(c, { action: 'create', id: randomUUID(), mime: 'audio/webm', bytes: 100, durationMs: 1000, waveform: wave, peerId: id('dan'), ...x });
