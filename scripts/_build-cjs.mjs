@@ -41,6 +41,8 @@ const FILES = [
   'lib/coordination/expenses.js',
   'lib/images/variants.js',
   'lib/architect/select.js',
+  'lib/architect/meal.js',
+  'lib/architect/day.js',
   'lib/architect/intents.js',
   'lib/architect/outingLink.js',
   'lib/images/derivativeIndex.js',

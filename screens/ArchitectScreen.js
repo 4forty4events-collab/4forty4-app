@@ -5,7 +5,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocation } from '../providers/LocationProvider';
 import { defaultCurrency } from '../lib/plans';
-import { VIBES, WHO, WHEN, budgetPresets } from '../lib/architect/intents';
+import { VIBES, WHO, budgetPresets } from '../lib/architect/intents';
+import { hhmm, LENGTHS, OCCASIONS, STARTS, ymd } from '../lib/architect/day';
+import { partOf } from '../lib/time/dayParts';
+import { marketNow } from '../lib/live/venueHours';
+import { intlLocale } from '../lib/i18n/intl';
+import { formatMoney } from '../lib/money';
 import { outingParams } from '../lib/architect/outingLink';
 import { setOutingNear } from '../lib/architect/outingNear';
 import { AppText, colors, space, radius, fonts, TAP } from '../lib/theme';
@@ -13,6 +18,11 @@ import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
 import { useLocale } from '../providers/LocaleProvider';
+
+function Stepper({ value, less, more, onLess, onMore, canLess, canMore }) {
+  const b = (glyph, label, go, can) => <TouchableOpacity onPress={go} disabled={!can} accessibilityRole="button" accessibilityLabel={label} style={[styles.step, !can && { opacity: 0.35 }]}><AppText variant="heading">{glyph}</AppText></TouchableOpacity>;
+  return <View style={styles.stepper}>{b('−', less, onLess, canLess)}<AppText variant="bodySemi" accessibilityLiveRegion="polite" style={styles.stepValue}>{value}</AppText>{b('+', more, onMore, canMore)}</View>;
+}
 
 // Outing Architect — the flagship entry. Structured intent (who / vibe / budget /
 // when / near me) that the composer turns into a real, sequenced outing. Chips over
@@ -26,7 +36,15 @@ export default function ArchitectScreen({ navigation }) {
 
   const [who, setWho] = useState(null);
   const [vibe, setVibe] = useState('surprise');
-  const [when, setWhen] = useState('tonight');
+  // The day and hour the outing is FOR. Everything is judged then, whatever the time is now.
+  const [clock] = useState(() => marketNow(market)); const nowMin = clock.getHours() * 60 + clock.getMinutes(); const toMin = (x) => Number(x.slice(0, 2)) * 60 + Number(x.slice(3));
+  const days = Array.from({ length: 14 }, (_, i) => new Date(clock.getFullYear(), clock.getMonth(), clock.getDate() + i));
+  const soon = Math.min(23 * 60 + 30, Math.ceil((nowMin + 30) / 30) * 30); // the next half hour someone could be there
+  const [date, setDate] = useState(ymd(clock)); const isToday = date === ymd(clock);
+  const [start, setStart] = useState(hhmm(Math.max(soon, toMin(STARTS.morning)))); const [hours, setHours] = useState(5); const [people, setPeople] = useState(2); const [occasion, setOccasion] = useState(null);
+  const okStart = (m, d) => m >= 0 && m < 1440 && (d !== ymd(clock) || m >= soon); const part = partOf(new Date(2026, 0, 1, 0, toMin(start)));
+  const pickDay = (d) => { setDate(d); if (!okStart(toMin(start), d)) setStart(hhmm(soon)); }; const shift = (n) => { const m = toMin(start) + n; if (okStart(m, date)) setStart(hhmm(m)); };
+  const fmt = new Intl.DateTimeFormat(intlLocale(language), { weekday: 'short', day: 'numeric', month: 'short' }); const dayName = (d, i) => (i === 0 ? t('pl.today') : i === 1 ? t('pl.tomorrow') : fmt.format(d));
   // Budget is a free-form estimate; the presets are quick-fills for the same field.
   const [budgetText, setBudgetText] = useState(String(presets[1].value));
   const budgetValue = parseInt(budgetText, 10) || 0;
@@ -41,7 +59,7 @@ export default function ArchitectScreen({ navigation }) {
     // The address carries only the choices; a position never goes into a URL.
     setOutingNear(nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null);
     navigation.navigate('OutingResult', outingParams({
-      market, budget: budgetValue, currency, who, vibe, when,
+      market, budget: budgetValue, currency, who, vibe, date, start, hours, people: who === 'solo' ? 1 : people, occasion,
       near: nearMe && coords ? true : null,
     }));
   };
@@ -62,12 +80,33 @@ export default function ArchitectScreen({ navigation }) {
           <AppText variant="body" color={colors.textLo}>{t('arch.heroSub')}</AppText>
         </View>
 
+        <AppText variant="heading" style={styles.label}>{t('pl.day')}</AppText>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>
+          {days.map((d, i) => <Chip key={ymd(d)} label={dayName(d, i)} selected={date === ymd(d)} onPress={() => pickDay(ymd(d))} />)}
+        </ScrollView>
+
+        <AppText variant="heading" style={styles.label}>{t('pl.start')}</AppText>
+        <View style={styles.wrap}>
+          {Object.entries(STARTS).filter(([k, v]) => !isToday || toMin(v) >= soon || partOf(clock) === k).map(([k, v]) => (
+            <Chip key={k} label={t(`pl.p_${k}`)} selected={part === k} onPress={() => setStart(isToday && toMin(v) < soon ? hhmm(soon) : v)} />
+          ))}
+        </View>
+        <Stepper value={start} less={t('pl.earlier')} more={t('pl.later')} onLess={() => shift(-30)} onMore={() => shift(30)} canLess={okStart(toMin(start) - 30, date)} canMore={okStart(toMin(start) + 30, date)} />
+
+        <AppText variant="heading" style={styles.label}>{t('pl.length')}</AppText>
+        <View style={styles.wrap}>{LENGTHS.map((h) => <Chip key={h} label={h === 12 ? t('pl.full') : t('pl.h', { n: h })} selected={hours === h} onPress={() => setHours(h)} />)}</View>
+
         <AppText variant="heading" style={styles.label}>{t('arch.who')}</AppText>
         <View style={styles.wrap}>
           {WHO.map((w) => (
             <Chip key={w.key} label={t(`arch.w_${w.key}`)} selected={who === w.key} onPress={() => setWho(who === w.key ? null : w.key)} />
           ))}
         </View>
+
+        {who === 'solo' ? null : <Stepper value={t(people === 1 ? 'pl.n1' : 'pl.nN', { n: people })} less={t('pl.fewer')} more={t('pl.more')} onLess={() => setPeople(people - 1)} onMore={() => setPeople(people + 1)} canLess={people > 1} canMore={people < 30} />}
+
+        <AppText variant="heading" style={styles.label}>{t('pl.occasion')}</AppText>
+        <View style={styles.wrap}>{OCCASIONS.map((o) => <Chip key={o} label={t(`pl.o_${o}`)} selected={occasion === o} onPress={() => setOccasion(occasion === o ? null : o)} />)}</View>
 
         <AppText variant="heading" style={styles.label}>{t('arch.vibe')}</AppText>
         <View style={styles.wrap}>
@@ -90,16 +129,10 @@ export default function ArchitectScreen({ navigation }) {
           />
           <AppText variant="meta" color={colors.textLo} numberOfLines={1} style={{ flexShrink: 0 }}>{t('arch.perPerson')}</AppText>
         </View>
+        {people > 1 && who !== 'solo' && budgetValue ? <AppText variant="meta" color={colors.textLo} style={{ marginBottom: space.sm }}>{t('pl.group', { p: formatMoney(budgetValue * people, currency), n: people })}</AppText> : null}
         <View style={styles.wrap}>
           {presets.map((b) => (
             <Chip key={b.value} label={b.label} selected={budgetValue === b.value} onPress={() => setBudgetText(String(b.value))} />
-          ))}
-        </View>
-
-        <AppText variant="heading" style={styles.label}>{t('arch.when')}</AppText>
-        <View style={styles.wrap}>
-          {WHEN.map((w) => (
-            <Chip key={w.key} label={t(`arch.n_${w.key}`)} selected={when === w.key} onPress={() => setWhen(w.key)} />
           ))}
         </View>
 
@@ -130,6 +163,8 @@ const styles = StyleSheet.create({
   budgetInputRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginBottom: space.sm, paddingHorizontal: space.base, paddingVertical: 10, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
   budgetInput: { flex: 1, minWidth: 0, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  stepper: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', marginTop: space.md, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md },
+  step: { width: 48, height: 48, alignItems: 'center', justifyContent: 'center' }, stepValue: { minWidth: 96, textAlign: 'center' },
   nearRow: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.lg, padding: space.base, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
   nearRowOn: { borderColor: colors.accent2 },
   switch: { width: 46, height: 28, borderRadius: 14, backgroundColor: colors.line, padding: 3, justifyContent: 'center' },

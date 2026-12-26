@@ -6,44 +6,45 @@ import { errorText } from '../lib/i18n/errors';
 import { useSession } from '../providers/SessionProvider';
 import { normalizeVenue, normalizeEvent } from '../lib/feed';
 import { composeOuting, restoreOuting } from '../lib/plans';
+import { atMin, hhmm, ymd } from '../lib/architect/day';
+import { isDark } from '../lib/time/dayParts';
+import { intlLocale } from '../lib/i18n/intl';
+import { formatMoney } from '../lib/money';
 import { specFromParams, decodeStops, encodeStops, outingParams } from '../lib/architect/outingLink';
 import { getOutingNear } from '../lib/architect/outingNear';
 import { outingTitle } from '../lib/architect/intents';
 import { createGroupTrip, addTripItems, setTripBudget } from '../lib/coordination/coordinationRepository';
-import { slotFor } from '../lib/architect/intents';
-import { CATEGORY_COLORS, categoryLabel } from '../lib/categories';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
 import { imageVariant } from '../lib/images/variants';
 import { shareContent } from '../lib/share';
 import { useLocale } from '../providers/LocaleProvider';
-import { catText } from '../components/moment/RouteTimeline';
-import { formatDistance } from '../lib/geo';
+import { catText, durationText } from '../components/moment/RouteTimeline';
 
-function StopRow({ index, item, currency, onPress }) {
-  const { t, isRTL } = useLocale();
-  const slot = slotFor(item.category);
-  const catColor = CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other;
-  const km = item.distanceM != null ? formatDistance(item.distanceM) : null;
+const costText = (c, cur, t) => (c.amount == null ? t('pl.c_unknown') : c.kind === 'free' ? t('pl.c_free') : t(`pl.c_${c.kind}`, { p: formatMoney(c.amount, cur) }));
+
+// One stop: when you get there, whether it is open then, and how well its price is known.
+// Stops after dark sit on the night ground, without a photo taken in daylight.
+function StopRow({ s, date, currency, onPress }) {
+  const { t, language } = useLocale(); const item = s.item; const night = isDark(atMin(date, s.arrive)); const fg = night ? colors.onPhoto : colors.textHi; const lo = night ? colors.onPhotoLo : colors.textLo;
+  const open = s.open.state === 'open' ? (s.open.closes ? t('pl.openTill', { time: s.open.closes }) : t('pl.openThen')) : t(s.open.state === 'closed' ? 'pl.closed' : 'pl.noHours');
+  const why = s.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)); const sep = language === 'ar' ? '، ' : ', ';
   return (
-    <Pressable style={styles.stop} onPress={onPress} accessibilityRole="button">
-      <View style={styles.stopIndexCol}>
-        <View style={styles.stopDot}><AppText variant="caption" color={colors.onAccent}>{index + 1}</AppText></View>
-        <View style={styles.stopLine} />
-      </View>
-      {item.imageUrl
-        ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} />
-        : <View style={[styles.stopImg, { backgroundColor: catColor }]} />}
-      <View style={styles.stopBody}>
-        <AppText variant="caption" color={colors.accent2}>{slot.emoji} {t(`arch.s_${slot.key}`)}</AppText>
-        <AppText variant="bodySemi" numberOfLines={1}>{item.title}</AppText>
-        <AppText variant="meta" color={colors.textLo} numberOfLines={1}>
-          {catText(item.category, t)}{km ? ` · ${km}` : ''} · {item.priceKnown === false ? t('arch.priceNotListed') : item.plannerCost === 0 ? t('arch.free') : `~${item.plannerCost} ${currency}`}
-        </AppText>
-      </View>
-      <Icon name="forward" size={18} color={colors.textMute} />
-    </Pressable>
+    <>
+      {s.travel ? <AppText variant="meta" color={colors.textLo} style={styles.trip}>{t(`pl.${s.travel.how}`, { n: s.travel.mins })}</AppText> : null}
+      <Pressable style={[styles.stop, night && styles.stopNight]} onPress={onPress} accessibilityRole="button">
+        <View style={styles.time}><AppText variant="heading" color={night ? colors.mark : colors.accent}>{hhmm(s.arrive)}</AppText></View>
+        <View style={styles.stopBody}>
+          <AppText variant="heading" color={fg}>{item.title}</AppText>
+          <AppText variant="meta" color={lo}>{[catText(item.category, t), ...why, t('pl.stay', { d: durationText(s.leave - s.arrive, t) })].join(' · ')}</AppText>
+          <AppText variant="meta" color={s.open.state === 'closed' ? colors.danger : lo}>{open}</AppText>
+          <AppText variant="meta" color={lo}>{costText(s.cost, currency, t)}</AppText>
+          {s.meal ? <AppText variant="meta" color={lo}>{t('pl.dish', { items: s.meal.items.map((d) => d.name).filter(Boolean).join(sep) })}</AppText> : null}
+        </View>
+        {!night && item.imageUrl ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} /> : null}
+      </Pressable>
+    </>
   );
 }
 
@@ -56,11 +57,14 @@ export default function OutingResultScreen({ route, navigation }) {
   // Everything comes from the address (see lib/architect/outingLink): a refresh or a shared
   // link rebuilds the same request, and `stops` reopens the same composed outing.
   const p = route.params ?? {};
+  // The address takes on the day and hour a plan was really made for; that is not a new request.
+  const made = useRef(null); const last = useRef(null);
   const spec = useMemo(() => {
+    if (last.current && made.current && p.d === made.current.d && p.t === made.current.t && p.h === made.current.h && p.vibe === made.current.vibe && p.budget === made.current.budget && last.current.lang === language) return last.current.spec;
     const sp = specFromParams(p, { near: getOutingNear() });
     const title = language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
-    return { ...sp, title };
-  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, language]); // eslint-disable-line react-hooks/exhaustive-deps
+    last.current = { spec: { ...sp, title }, lang: language }; return last.current.spec;
+  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, language]); // eslint-disable-line react-hooks/exhaustive-deps
   const initialStops = useRef(decodeStops(p.stops));
   const userId = session?.user?.id ?? null;
 
@@ -69,7 +73,7 @@ export default function OutingResultScreen({ route, navigation }) {
   const [error, setError] = useState(null);
   const [saving, setSaving] = useState(false);
 
-  const seen = useRef(new Set());
+  const seen = useRef(new Set()); const round = useRef(0);
   const compose = useCallback(async () => {
     setLoading(true);
     setError(null);
@@ -77,12 +81,12 @@ export default function OutingResultScreen({ route, navigation }) {
       let r;
       if (initialStops.current.length) {
         // Opened from a link or refreshed: show exactly those stops.
-        r = await restoreOuting({ stops: initialStops.current, budget: spec.budget, near: spec.near }, normalizeVenue, normalizeEvent);
+        r = await restoreOuting({ ...spec, stops: initialStops.current }, normalizeVenue, normalizeEvent);
         initialStops.current = [];
         if (!r.picked.length) { setError(t('arch.linkGone')); setResult(null); return; }
       } else {
-        r = await composeOuting({ ...spec, exclude: seen.current }, normalizeVenue, normalizeEvent);
-        if (r.picked.length) navigation.setParams({ stops: encodeStops(r.picked) });
+        r = await composeOuting(spec, normalizeVenue, normalizeEvent, { exclude: seen.current, round: round.current });
+        round.current += 1; made.current = outingParams({ ...spec, ...r.req }, r.picked); if (r.picked.length) navigation.setParams(made.current);
       }
       r.picked.forEach((x) => seen.current.add(`${x.kind}-${x.id}`));
       setResult(r);
@@ -95,8 +99,10 @@ export default function OutingResultScreen({ route, navigation }) {
 
   useEffect(() => { compose(); }, [compose]);
 
-  const picks = result?.picked ?? [];
-  const overBudget = spec ? spec.budget : 0;
+  const picks = result?.picked ?? []; const stops = result?.stops ?? []; const req = result?.req; const cost = result?.cost; const cur = spec.currency; const sep = language === 'ar' ? '، ' : ', ';
+  const few = (names) => (names.length > 4 ? [...names.slice(0, 3), `+${names.length - 3}`] : names).join(sep);
+  const limitText = (l) => t(`pl.l_${l.k}`, { ...l, names: l.names ? few(l.names) : '', p: l.by ? formatMoney(l.by, cur) : '' });
+  const dayText = req ? atMin(req.date, 720).toLocaleDateString(intlLocale(language), { weekday: 'long', day: 'numeric', month: 'long' }) : '';
 
   const onSave = async () => {
     if (!userId) { navigation.navigate('SignIn'); return; }
@@ -106,8 +112,9 @@ export default function OutingResultScreen({ route, navigation }) {
       // Saved as a real outing (not a legacy budget plan): the same workspace where friends
       // can join, vote, chat and split costs. Stops keep the composed order; per-stop costs
       // come from each listing's own price in the workspace, and the chosen budget is set.
-      const trip = await createGroupTrip({ title: spec.title || t('arch.myOuting'), market: spec.market, startDate: null, endDate: null });
-      await addTripItems(trip.id, picks.map((p, i) => ({ target: { type: p.kind === 'event' ? 'event' : 'venue', id: p.id }, sortOrder: i })), userId);
+      const trip = await createGroupTrip({ title: spec.title || t('arch.myOuting'), market: spec.market, startDate: req.past ? null : req.date, endDate: null });
+      // Each stop keeps its hour; one after midnight belongs to the next day.
+      await addTripItems(trip.id, stops.map((s, i) => ({ target: { type: s.item.kind === 'event' ? 'event' : 'venue', id: s.item.id }, sortOrder: i, ...(req.past ? {} : { dayDate: ymd(atMin(req.date, s.arrive)), startTime: hhmm(s.arrive), durationMins: s.leave - s.arrive }) })), userId);
       if (spec.budget > 0) await setTripBudget(trip.id, spec.budget, spec.currency).catch(() => {});
       navigation.navigate('TripWorkspace', { tripId: trip.id, title: trip.title, myRole: 'owner', justCreated: true });
     } catch (e) {
@@ -119,12 +126,11 @@ export default function OutingResultScreen({ route, navigation }) {
 
   const onShare = () => {
     if (!picks.length) return;
-    const lines = picks.map((p, i) => `${i + 1}. ${p.title}`).join('\n');
-    const unpriced = picks.filter((p) => p.priceKnown === false).length;
-    const cost = `~${result.spent} ${spec.currency}${unpriced ? t('arch.shareUnpriced', { n: unpriced }) : ''}`;
+    const lines = stops.map((x) => `${hhmm(x.arrive)} ${x.item.title}`).join('\n');
+    const money = cost.perPerson ? t('pl.total', { p: formatMoney(cost.perPerson, cur) }) : t('pl.none');
     // The link reopens these stops; it never includes a position.
-    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, near: null }, picks)).toString()}`;
-    shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${lines}\n${cost}`, url });
+    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, ...req, near: null }, picks)).toString()}`;
+    shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${dayText}\n${lines}\n${money}`, url });
   };
 
   return (
@@ -149,9 +155,9 @@ export default function OutingResultScreen({ route, navigation }) {
         </View>
       ) : picks.length === 0 ? (
         <View style={styles.center}>
-          <AppText variant="title" style={styles.centerText}>{t('arch.nothingFits')}</AppText>
+          <AppText variant="title" style={styles.centerText}>{t('pl.nothing')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>
-            {result?.listedCount > 0 && result?.candidateCount === 0 ? t('arch.nothingOpenBody') : t('arch.nothingFitsBody')}
+            {t('pl.nothingB')}
           </AppText>
           <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => leave(navigation, 'Architect')} />
         </View>
@@ -159,33 +165,22 @@ export default function OutingResultScreen({ route, navigation }) {
         <>
           <ScrollView contentContainerStyle={styles.body}>
             <View style={styles.summary}>
-              <AppText variant="bodySemi" color={colors.textHi}>
-                {picks.length === 1 ? t('arch.summary1', { s: result.spent, b: overBudget, c: spec.currency }) : t('arch.summaryN', { n: picks.length, s: result.spent, b: overBudget, c: spec.currency })}
-              </AppText>
-              {picks.some((p) => p.priceKnown === false) ? (
-                <AppText variant="meta" color={colors.textLo}>
-                  {t('arch.pricedOnly', { n: picks.filter((p) => p.priceKnown === false).length })}
-                </AppText>
-              ) : null}
-              <AppText variant="meta" color={colors.textLo}>
-                {result.typeCount >= 2 ? t('arch.varied') : t('arch.focused')}
-              </AppText>
-              {result.missing > 0 ? (
-                <AppText variant="meta" color={colors.textLo}>{t('arch.linkMissing', { n: result.missing })}</AppText>
-              ) : null}
-              {spec.nearAsked && !spec.near ? (
-                <AppText variant="meta" color={colors.textLo}>{t('arch.nearLost')}</AppText>
-              ) : null}
-              {result.recycled > 0 ? (
-                <AppText variant="meta" color={colors.textLo}>{t('arch.recycled', { n: result.recycled })}</AppText>
-              ) : null}
+              <AppText variant="title">{`${dayText}, ${hhmm(stops[0].arrive)}–${hhmm(stops.at(-1).leave)}`}</AppText>
+              {req.past ? <AppText variant="bodySemi">{t('pl.past')}</AppText> : null}
+              <AppText variant="bodySemi">{cost.perPerson || cost.free ? t('pl.total', { p: formatMoney(cost.perPerson, cur) }) : t('pl.none')}</AppText>
+              {cost.people > 1 && cost.perPerson ? <AppText variant="body">{t('pl.group', { p: formatMoney(cost.group, cur), n: cost.people })}</AppText> : null}
+              <AppText variant="meta" color={colors.textLo}>{t('pl.left', { b: formatMoney(spec.budget, cur) })}</AppText>
+              {cost.guide ? <AppText variant="meta" color={colors.textLo}>{t('pl.guide', { n: cost.guide.n, a: formatMoney(cost.guide.low, cur), b: formatMoney(cost.guide.high, cur) })}</AppText> : null}
+              {result.missing > 0 ? <AppText variant="meta" color={colors.textLo}>{t('arch.linkMissing', { n: result.missing })}</AppText> : null}
+              {spec.nearAsked && !spec.near ? <AppText variant="meta" color={colors.textLo}>{t('arch.nearLost')}</AppText> : null}
             </View>
 
-            {picks.map((item, i) => (
-              <StopRow key={`${item.kind}-${item.id}`} index={i} item={item} currency={spec.currency} onPress={() => navigation.navigate('ListingDetail', { kind: item.kind === 'event' ? 'event' : 'venue', id: item.id })} />
+            {stops.map((s) => (
+              <StopRow key={`${s.item.kind}-${s.item.id}`} s={s} date={req.date} currency={cur} onPress={() => navigation.navigate('ListingDetail', { kind: s.item.kind === 'event' ? 'event' : 'venue', id: s.item.id })} />
             ))}
 
-            <AppText variant="caption" color={colors.textMute} style={styles.foot}>{t('arch.foot')}</AppText>
+            {result.limits.length ? <View style={styles.limits}><AppText variant="heading" accessibilityRole="header">{t('pl.limits')}</AppText>{result.limits.map((l) => <AppText key={l.k} variant="body" color={colors.textLo}>{limitText(l)}</AppText>)}</View> : null}
+            <AppText variant="caption" color={colors.textMute} style={styles.foot}>{t('pl.foot')}</AppText>
           </ScrollView>
 
           <View style={styles.actions}>
@@ -208,14 +203,12 @@ const styles = StyleSheet.create({
   topTitle: { flex: 1, textAlign: 'center' },
   center: { flex: 1, justifyContent: 'center', alignItems: 'center', paddingHorizontal: space.xl, gap: space.base },
   centerText: { textAlign: 'center' },
-  body: { padding: space.base, paddingBottom: space.lg },
-  summary: { marginBottom: space.md, gap: 2 },
-  stop: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.sm },
-  stopIndexCol: { alignItems: 'center', width: 22 },
-  stopDot: { width: 22, height: 22, borderRadius: 11, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' },
-  stopLine: { flex: 1, width: StyleSheet.hairlineWidth, backgroundColor: colors.line, marginTop: 2, minHeight: 12 },
-  stopImg: { width: 60, height: 60, borderRadius: radius.md, backgroundColor: colors.bgElevated },
-  stopBody: { flex: 1, gap: 2 },
+  body: { padding: space.base, paddingBottom: space.lg, width: '100%', maxWidth: 760, alignSelf: 'center' },
+  summary: { marginBottom: space.lg, gap: 4 },
+  trip: { paddingVertical: space.sm, paddingStart: 76 },
+  stop: { flexDirection: 'row', gap: space.md, paddingVertical: space.base, borderTopWidth: 1, borderTopColor: colors.line }, stopNight: { backgroundColor: colors.shade, borderTopColor: colors.shade, borderRadius: radius.sm, paddingHorizontal: space.md, marginHorizontal: -space.md },
+  time: { width: 64 }, stopImg: { width: 76, height: 76, borderRadius: radius.sm, backgroundColor: colors.bgElevated }, stopBody: { flex: 1, minWidth: 0, gap: 3 },
+  limits: { gap: space.sm, marginTop: space.lg, paddingTop: space.base, borderTopWidth: 2, borderTopColor: colors.textHi },
   foot: { marginTop: space.md, textAlign: 'center' },
   actions: { flexDirection: 'row', gap: space.md, paddingHorizontal: space.base, paddingTop: space.sm },
   actionBtn: { flex: 1 },
