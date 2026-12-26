@@ -53,7 +53,7 @@ t('place: a festival over several days stays where it is, with its town', () => 
 t('coming up: near and soon first, long runs last, never six of the same, nothing cancelled or doubtful', () => {
   const { comingUp } = require(path.join(process.argv[2], 'lib/events/comingUp.js')); const D = 864e5; const at = Date.parse('2026-12-26T10:00:00Z');
   const E2 = (id2, d, days, city, cat = 'culture', o = {}) => ({ id: id2, market: 'DZ', startTime: new Date(at + d * D).toISOString(), endTime: days > 1 ? new Date(at + (d + days) * D).toISOString() : null, durationDays: days, eventCity: city, sourceUrl: 'x', rawCategory: cat, status: 'scheduled', ...o });
-  const list = [E2('expo', -40, 60, 'Algiers'), E2('later', 20, 1, 'Algiers'), E2('oran', 1, 1, 'Oran'), E2('alger', 4, 1, 'Algiers'), E2('off', 1, 1, 'Algiers', 'culture', { status: 'cancelled' }), E2('gone', 1, 1, 'Algiers', 'culture', { sourceMisses: 3 }), E2('past', -9, 1, 'Algiers')];
+  const list = [E2('expo', -40, 60, 'Algiers', 'festival'), E2('later', 20, 1, 'Algiers'), E2('oran', 1, 1, 'Oran'), E2('alger', 4, 1, 'Algiers'), E2('off', 1, 1, 'Algiers', 'culture', { status: 'cancelled' }), E2('gone', 1, 1, 'Algiers', 'culture', { sourceMisses: 3 }), E2('past', -9, 1, 'Algiers')];
   assert.deepEqual(comingUp(list, { home: 'Algiers', now: at }).map((e) => e.id), ['alger', 'oran', 'later', 'expo']);
   assert.equal(comingUp([1, 2, 3, 4].map((n) => E2(`t${n}`, n, 5, 'Taghit', 'tourism')), { home: 'Algiers', now: at }).length, 2);
 });
