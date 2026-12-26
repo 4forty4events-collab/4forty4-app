@@ -88,7 +88,7 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 35 | Zero upcoming events | Done (local); needs approval | cause found; 366 sources read, 82 events verified twice and ready; scheduled reading, off by default |
 | 36 | Discovery leftovers classified, one reason per record | Done (local) | 7,146 records in `data/quality/audit/` |
 | 37 | Catalogue decisions refreshed: hide 186, recategorise 144, ask 125, fix 9 towns | Needs approval (replaces 26) | apply and exact undo rehearsed on all 3,877 |
-| 38 | Misleading covers: 12 off, 1 replaced | Needs approval | looked at one by one |
+| 38 | Misleading covers: 12 off, 2 replaced | Needs approval | looked at one by one |
 | 39 | Agency offers: 12 of 695 "current" ones print a future departure | Done (local) | rules in `lib/offers.mjs` |
 | 40 | Discover by kind of day out; trips around Algeria | Done (local) | EN, FR, AR |
 | 41 | Rights to the 1,092 covers from Google Maps | **Decision** (owner) | live since before this work |

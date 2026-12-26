@@ -18,7 +18,7 @@ deployed, its list of organisers was empty, and nothing ran on a schedule.
 | 5 | Publish them | `release/events-publish.sql`, or tick them on Find events | same |
 | 6 | Web | `build:web`, `scan:web`, Pages | previous deployment `107ae7eb` |
 | 7 | Catalogue decisions | `release/catalogue-quality.sql` | `release/catalogue-quality.rollback.sql` |
-| 8 | Thirteen covers | `release/covers.sql` | `release/covers.rollback.sql` |
+| 8 | Fourteen covers | `release/covers.sql` | `release/covers.rollback.sql` |
 | 9 | Automatic reading, then automatic publishing | two switches on Find events | turn them off |
 
 Events age quickly: about seven in ten of the verified ones start by 2 January. If step 5 is later than a day or two, run
@@ -42,8 +42,8 @@ sights within 60 m. Curated and claimed listings are never touched, nothing is d
 
 ## Photographs
 1,144 of 3,877 listings have a cover: 1,092 stored files that came from Google Maps, 44 shown from the business's own site, 8 from Wikimedia
-Commons. The covers were already labelled by the local vision pass, so only 64 needed a look; 60 of them could be fetched so far (see the
-completion report). Twelve mislead and are taken off, one is replaced. Not decided: the right to keep using the Google Maps photographs
+Commons. The covers were already labelled by the local vision pass, so only 64 needed a look: 59 were
+looked at, 5 would not download here. Twelve mislead and are taken off, two are replaced by the place's own photograph. Not decided: the right to keep using the Google Maps photographs
 (owner), and 477 well-known places without a cover, 130 of which have photographs on their own site that need permission.
 
 ## Agencies and their offers
@@ -51,8 +51,8 @@ Of 695 packages previously called current, 12 print a departure still to come (4
 rates, 85 Omra or Hajj, 78 hire cars, 15 past, 13 plane tickets, 14 unreadable, 2 stale. For 337 of all 786, several prices share one title,
 so the price cannot be trusted. None of this is shown as something to join. What is used: where an agency's own site sells trips to, on its
 Organisers entry and under "Trips around Algeria".
-Of 3,169 agencies, 353 had a site that could be read; 1,901 are known by a phone number only. 86 sites are worth one more try
-(`agency-retry.json`); three failures end it.
+Of 3,169 agencies, 362 have a site that could be read; 1,901 are known by a phone number only and 607 by nothing but a map point. 90 sites are
+gone or failing: today's scan tried them again, 10 are worth one more try (`agency-retry.json`), and three failures end it.
 
 ## Discover
 - "Coming up" by date, and Events by town.
@@ -62,4 +62,4 @@ Of 3,169 agencies, 353 had a site that could be read; 1,901 are known by a phone
 
 ## Tests
 `npm test` (28 suites). On the local stack: `test-catalogue-sql.mjs` (all 3,877 listings, apply and exact undo), `test-events-release.mjs`,
-and the browser suites. The migration's undo and re-apply were run locally.
+and the browser suites (`audit` and `journeys` must not run together: one deletes the other's event). The migration's undo and re-apply were run locally.
