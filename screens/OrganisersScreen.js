@@ -14,9 +14,9 @@ import { Icon } from '../components/ui/Icon';
 import { Spinner } from '../components/ui/Spinner';
 
 // Who organises trips and events. Not places: an agency's office is nowhere to spend a day.
-export default function OrganisersScreen({ navigation }) {
+export default function OrganisersScreen({ navigation, route }) {
   const { market } = useMarket(); const { t, isRTL } = useLocale(); const { gutter } = useLayout();
-  const [group, setGroup] = useState('all'); const [raw, setRaw] = useState(''); const [text, setText] = useState('');
+  const [group, setGroup] = useState(GROUPS[route?.params?.group] !== undefined ? route.params.group : 'all'); const [raw, setRaw] = useState(''); const [text, setText] = useState('');
   useEffect(() => { const id = setTimeout(() => setText(raw.trim()), 250); return () => clearTimeout(id); }, [raw]);
   const q = useInfiniteQuery({
     queryKey: ['organisers', market, group, text], enabled: !!market, placeholderData: keepPreviousData, initialPageParam: 0,
@@ -44,6 +44,7 @@ export default function OrganisersScreen({ navigation }) {
             <View style={styles.text}>
               <AppText variant="bodySemi" numberOfLines={1}>{o.name}</AppText>
               <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{[t(`org.one_${o.kind}`), o.city].filter(Boolean).join(' · ')}</AppText>
+              {o.tripsTo.length ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{t('org.tripsTo', { places: o.tripsTo.join(', ') })}</AppText> : null}
             </View>
             <Icon name="forward" size={18} color={colors.textMute} />
           </Pressable>

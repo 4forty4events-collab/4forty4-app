@@ -1,7 +1,8 @@
 -- NOT APPLIED to production. Requires 20261226130000_organisers_and_harvest.sql.
 --
 -- Keeping the programme full and true without somebody pressing Scan.
---   organiser_directory  when each source is next due, and how often it has failed or been quiet
+--   organiser_directory  when each source is next due, how often it has failed or been quiet, and
+--                        where in Algeria its own site says it runs trips to
 --   event_finds          how sure we are (confidence, level, reasons), who it is for (audience:
 --                        trade, academic, film, online, abroad, programme; null = everybody), address
 --   events.source_misses readings in a row in which the source page no longer gave the date
@@ -16,7 +17,9 @@ begin;
 alter table public.organiser_directory
   add column if not exists fails integer not null default 0,
   add column if not exists quiet integer not null default 0,
-  add column if not exists next_check_at timestamptz;
+  add column if not exists next_check_at timestamptz,
+  -- places in Algeria their own site sells trips to; empty = not read or none found
+  add column if not exists trips_to text[] not null default '{}';
 create index if not exists organiser_due on public.organiser_directory (next_check_at nulls first) where website is not null and status <> 'hidden';
 
 alter table public.event_finds

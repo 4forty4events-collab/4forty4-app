@@ -29,6 +29,7 @@ export default function OrganiserScreen({ navigation, route }) {
       ) : (
         <ScrollView contentContainerStyle={[styles.body, { paddingHorizontal: gutter }]}>
           <AppText variant="body" color={colors.textLo}>{[t(`org.one_${o.kind}`), o.city].filter(Boolean).join(' · ')}</AppText>
+          {o.tripsTo.length ? <AppText variant="body">{t('org.tripsTo', { places: o.tripsTo.join(', ') })}</AppText> : null}
           <View style={styles.ways}>
             {ways.map(([k, icon, url], i) => <Button key={k} full={false} variant={i ? 'secondary' : 'primary'} icon={icon} label={t(`org.${k}`)} onPress={() => open(url)} />)}
             {o.venueIds.length === 1 ? <Button full={false} variant="secondary" icon="pin" label={t('org.place')} onPress={() => navigation.navigate('ListingDetail', { id: o.venueIds[0], kind: 'venue' })} /> : null}

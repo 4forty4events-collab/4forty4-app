@@ -13,6 +13,7 @@ import { FeaturedHero } from '../components/discovery/FeaturedHero';
 import { TasteShelf } from '../components/taste/TasteShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
 import { ComingUp } from '../components/events/ComingUp';
+import { TripMakers } from '../components/organisers/TripMakers';
 import { InlineDrop } from '../components/discovery/InlineDrop';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
@@ -66,11 +67,16 @@ const COUNTRY_L10N = {
 // key swaps the main list to a single filtered query and hides the curated shelves.
 const FILTERS = [
   { key: 'all', label: 'discover.chipAll' },
-  { key: 'trending', label: 'discover.chipTrending' },
-  { key: 'nightlife', label: 'discover.chipNightlife' },
+  { key: 'today', label: 'discover.chipToday' },
+  { key: 'outdoor', label: 'discover.chipOutdoor' },
+  { key: 'culture', label: 'discover.chipCulture' },
+  { key: 'fun', label: 'discover.chipFun' },
   { key: 'restaurant', label: 'discover.chipFood' },
-  { key: 'tonight', label: 'discover.chipTonight' },
+  { key: 'nightlife', label: 'discover.chipNightlife' },
+  { key: 'trending', label: 'discover.chipTrending' },
 ];
+// What each kind of day out means in the catalogue, best known first.
+const KINDS = { outdoor: ['outdoor'], culture: ['culture', 'tourism'], fun: ['entertainment', 'sports'], restaurant: ['restaurant', 'cafe'], nightlife: ['nightlife'] };
 
 // Time-of-day copy, from the DEVICE's local clock. Morning 05:00-11:59, afternoon
 // 12:00-16:59, evening/night 17:00-04:59 (so the small hours still read "tonight").
@@ -146,8 +152,9 @@ export default function BrowseShelvesScreen({ navigation }) {
   const mainQuery = useMemo(() => discoveryService.feed({ market, categories: null }), [market]);
   const nearbyQuery = useMemo(() => discoveryService.nearby({ market, near: coords }), [market, coords]);
   const trendingQuery = useMemo(() => discoveryService.trending({ market }), [market]);
-  const newestQuery = useMemo(() => discoveryService.newest({ market }), [market]);
-  const weekendQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
+  const outdoorQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.outdoor }), [market]);
+  const cultureQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.culture }), [market]);
+  const funQuery = useMemo(() => discoveryService.trending({ market, categories: KINDS.fun }), [market]);
   const featuredQuery = useMemo(() => discoveryService.featured({ market }), [market]);
   const gemsQuery = useMemo(() => discoveryService.hiddenGems({ market }), [market]);
   const todayQuery = useMemo(() => discoveryService.today({ market }), [market]);
@@ -159,16 +166,14 @@ export default function BrowseShelvesScreen({ navigation }) {
 
   // Which query the main list renders, driven by the active top-chip filter. `all`
   // shows the general feed under the full curated header; the rest are single filtered
-  // lists (category feeds, trending, or tonight's events).
+  // lists (a kind of day out, the most loved, or today's events).
   const activeQuery = useMemo(() => {
     switch (filter) {
       case 'trending': return trendingQuery;
-      case 'tonight': return weekendQuery;
-      case 'nightlife': return discoveryService.feed({ market, categories: ['nightlife'] });
-      case 'restaurant': return discoveryService.feed({ market, categories: ['restaurant'] });
-      default: return mainQuery;
+      case 'today': return todayQuery;
+      default: return KINDS[filter] ? discoveryService.trending({ market, categories: KINDS[filter] }) : mainQuery;
     }
-  }, [filter, market, trendingQuery, weekendQuery, mainQuery]);
+  }, [filter, market, trendingQuery, todayQuery, mainQuery]);
   const isAll = filter === 'all';
   // Same cached query DiscoveryList renders (no extra request). When the catalog can't be
   // reached at all, the Featured spotlight would be an empty frame under a live heading;
@@ -339,13 +344,15 @@ export default function BrowseShelvesScreen({ navigation }) {
         {/* Rating weighed by how many people gave it, so that is what the title says. */}
         <LazyShelf estHeight={320}><Shelf title={t('home.loved')} subtitle={t('home.lovedB')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
+        <LazyShelf><Shelf title={t('home.outdoor')} query={outdoorQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf title={t('home.culture')} query={cultureQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf title={t('home.fun')} query={funQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf estHeight={300}><TripMakers market={market} onOpen={(o) => navigation.navigate('Organiser', { organiserId: o.id })} onSeeAll={() => navigation.navigate('Organisers', { group: 'trips' })} /></LazyShelf>
+
         <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
 
         <LazyShelf><Shelf title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
-
-        {/* Recently Added — compact cards with a NEW badge. */}
-        <LazyShelf estHeight={240}><Shelf title={t('discover.recentlyAdded')} subtitle={t('discover.justAdded')} query={newestQuery} variant="new" onPressItem={onPressItem} /></LazyShelf>
 
         <LazyShelf estHeight={320}>
           <View style={styles.block}>

@@ -48,5 +48,5 @@ drop table if exists public.harvest_settings;
 alter table public.events drop column if exists source_misses;
 alter table public.event_finds drop column if exists address, drop column if exists audience, drop column if exists confidence, drop column if exists level, drop column if exists reasons;
 drop index if exists public.organiser_due;
-alter table public.organiser_directory drop column if exists fails, drop column if exists quiet, drop column if exists next_check_at;
+alter table public.organiser_directory drop column if exists fails, drop column if exists quiet, drop column if exists next_check_at, drop column if exists trips_to;
 commit;
