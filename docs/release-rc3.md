@@ -1,3 +1,18 @@
+# Calls and mobile release
+
+**Released 26 Dec 2026** from `feature/calls-and-mobile` @ 7186d64. Web deployment `aa01ac66`.
+- Database: `20261226200000_calls_everywhere`. Function: `call-token`.
+- **On:** one-to-one, group and outing calls, sound and video, inside the limits in `calls-and-voice-handover.md`.
+- Tested on the local copy with a real LiveKit server and Chrome's test camera; phone keyboards were simulated.
+  Not tested: real phones, Safari, a signed-in call on the live site.
+- Not live: voice messages (need a private bucket). Nothing rings while the site is closed.
+
+Undo, in this order:
+1. Video off: `update call_settings set video_allowed = false;`  Back to outings with sound only: also `allowed_kinds = '{outing}'`.
+2. Web: Cloudflare Pages, back to `753af79a` (tested on the changed database).
+3. Only if needed: redeploy `call-token` from `c298ed0`, then `supabase/rollbacks/20261226200000_calls_everywhere.rollback.sql`
+   (rehearsed: gives back exactly the previous functions).
+
 # Joining outings release
 
 **Released 26 Dec 2026** from `feature/join-and-participate` @ c298ed0. Web deployment `753af79a`.

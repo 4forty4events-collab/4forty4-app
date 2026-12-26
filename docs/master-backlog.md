@@ -6,7 +6,7 @@ merged on `design/foundation`, on prelaunch previews, awaiting a release candida
 **Open** · **Blocked** (needs owner action, credentials or money) · **Needs approval**
 (production migration or data change).
 
-Production today: Cloudflare deployment `753af79a` = `feature/join-and-participate` @ `c298ed0` (26 Dec 2026), outing sound calls on.
+Production today: Cloudflare deployment `aa01ac66` = `feature/calls-and-mobile` @ `7186d64` (26 Dec 2026), direct, group and outing calls with video on.
 Rollback: `4565fe7a` (= `57d3cd9`).
 
 ## Evidence base (25 Dec 2026)
@@ -59,7 +59,7 @@ Rollback: `4565fe7a` (= `57d3cd9`).
 
 | Track | Status | Note |
 |---|---|---|
-| Calls | Released 26 Dec, **switched off**. Outing-sound-only setting prepared | 1:1, group and outing calls work browser to browser on a local LiveKit server. LiveKit secrets set 26 Dec; token rules tightened (26 checks); off by default. TURN, mobile networks and native apps untested. Live streaming not started (`docs/live-video-architecture.md`) |
+| Calls | Released 26 Dec, **on**: direct, group and outing, sound and video | 1:1, group and outing calls work browser to browser on a local LiveKit server. LiveKit secrets set 26 Dec; token rules tightened (26 checks); off by default. TURN, mobile networks and native apps untested. Live streaming not started (`docs/live-video-architecture.md`) |
 | Push to devices | Blocked | server pipeline live; needs a device build + FCM/APNs verification |
 | Real-phone testing | Blocked | emulation only so far; list kept in the completion report |
 | trip_messages TRUNCATE/UPDATE grants | Needs approval | RLS refuses updates already; revoke is hygiene |
