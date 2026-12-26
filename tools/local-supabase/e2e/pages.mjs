@@ -24,9 +24,12 @@ const walk = async (label, port, desktop, locale, lang) => {
   }
   return p;
 };
-const walks = await Promise.all([walk('phone', 8081, false, 'en-GB', 'en'), walk('desk', 8082, true, 'en-GB', 'en'), walk('fr', 8081, false, 'fr-FR', 'fr'), walk('ar', 8082, false, 'ar-DZ', 'ar')]);
-ok('pages', `${PAGES.length} pages opened four ways`, Object.values(seen).every((s) => Object.keys(s).length === PAGES.length));
-for (const l of ['fr', 'ar']) { const left = {}; for (const u of PAGES) for (const s of new Set(seen[l][u])) if (/[a-z]{3,} [a-z]{2,}/i.test(s) && seen.phone[u].includes(s)) (left[s] ??= []).push(u); console.log(`SAME AS ENGLISH (${l}):\n${Object.entries(left).map(([s, u]) => `   ${u.slice(0, 3).join(' ')}  ${s.slice(0, 110)}`).join('\n')}`); }
+// On a busy computer: bash e2e/run.sh pages:phone,desk  (one after the other; fr and ar need phone to compare with)
+const WALKS = { phone: [8081, false, 'en-GB', 'en'], desk: [8082, true, 'en-GB', 'en'], fr: [8081, false, 'fr-FR', 'fr'], ar: [8082, false, 'ar-DZ', 'ar'] };
+const only = process.argv[2]?.split(','); const labels = only ?? Object.keys(WALKS); const walks = [];
+if (only) for (const l of labels) walks.push(await walk(l, ...WALKS[l])); else walks.push(...await Promise.all(labels.map((l) => walk(l, ...WALKS[l]))));
+ok('pages', `${PAGES.length} pages opened ${labels.length} ways`, Object.values(seen).every((s) => Object.keys(s).length === PAGES.length));
+for (const l of ['fr', 'ar'].filter((x) => seen[x] && seen.phone)) { const left = {}; for (const u of PAGES) for (const s of new Set(seen[l][u])) if (/[a-z]{3,} [a-z]{2,}/i.test(s) && seen.phone[u].includes(s)) (left[s] ??= []).push(u); console.log(`SAME AS ENGLISH (${l}):\n${Object.entries(left).map(([s, u]) => `   ${u.slice(0, 3).join(' ')}  ${s.slice(0, 110)}`).join('\n')}`); }
 
 ok('app', 'no page errors', consoleErrors.length === 0, consoleErrors.slice(0, 5));
 psql(`delete from auth.users where id='${id('nour')}'`); await close(); finish('EVERY PAGE, NEW ACCOUNT');
