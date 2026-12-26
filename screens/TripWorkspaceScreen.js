@@ -872,7 +872,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
-            {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={setDraft} onSend={onSend} placeholder={t('out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
+            {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={setDraft} onSend={onSend} placeholder={t(voiceOn ? 'dm.placeholder' : 'out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
             {voiceOn && !draft.trim() ? <VoiceComposer target={voiceTarget} senderId={userId} onActive={setRecording} onSent={() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })} /> : null}
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
