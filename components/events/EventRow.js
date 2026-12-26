@@ -75,6 +75,7 @@ export function EventLead({ event, onPress, wide, now }) {
         </View>
         <AppText variant="display" numberOfLines={3}>{event.title}</AppText>
         <AppText variant="bodyLg" color={colors.textLo}>{[eventWhen(event, intlLocale(language)), eventWhere(event, t), price].filter(Boolean).join('\n')}</AppText>
+        {dateUnsure(event) ? <AppText variant="body" color={colors.textHi}>{t('ev.checkDate')}</AppText> : null}
       </View>
     </Pressable>
   );

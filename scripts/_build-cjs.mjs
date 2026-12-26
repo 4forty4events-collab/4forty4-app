@@ -11,6 +11,7 @@ const OUT = process.argv[2];
 const FILES = [
   'lib/geo.js',
   'lib/events/status.js',
+  'lib/events/comingUp.js',
   'lib/events/form.js',
   'lib/voice/format.js',
   'lib/events/jsonld.js',

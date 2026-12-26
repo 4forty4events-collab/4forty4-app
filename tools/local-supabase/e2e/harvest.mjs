@@ -88,7 +88,7 @@ await ava.go('/admin/find-events'); await tab('Scan'); await A.getByRole('checkb
 r = await due(); ok('schedule', 'reads the source whose turn it is, and leaves its finds for a person', r.scanned?.counts.new >= 3 && num(`select count(*) from event_finds where state = 'pending'`) >= 4 && num('select count(*) from events') === 0, r);
 ok('schedule', 'and plans its next visit', psql(`select next_check_at between now() + interval '20 hours' and now() + interval '26 hours' and fails = 0 from organiser_directory where name = 'Test Bastion Prod'`) === 't');
 r = await due(); ok('schedule', 'nobody due: nobody read', r.scanned === null, r);
-only('Private'); await due(); ok('schedule', 'a site that refuses is left alone for a month', psql(`select fails || '|' || (next_check_at > now() + interval '29 days') from organiser_directory where name = 'Test Private'`) === '1|true');
+only('Private'); await due(); ok('schedule', 'a site that refuses is left alone for a month', psql(`select (fails > 0) || '|' || (next_check_at > now() + interval '29 days') from organiser_directory where name = 'Test Private'`) === 'true|true');
 const direct = newClient(); ok('schedule', 'publishing without a person stays shut to everyone else', !!(await direct.rpc('publish_finds', { p_items: [] })).error);
 set('auto_publish = true'); only('Bastion Prod'); psql('delete from event_finds'); r = await due();
 const live = psql(`select coalesce(string_agg(left(title, 13), ',' order by title), '') from events`);

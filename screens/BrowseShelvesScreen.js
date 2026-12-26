@@ -12,6 +12,7 @@ import { Shelf } from '../components/discovery/Shelf';
 import { FeaturedHero } from '../components/discovery/FeaturedHero';
 import { TasteShelf } from '../components/taste/TasteShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
+import { ComingUp } from '../components/events/ComingUp';
 import { InlineDrop } from '../components/discovery/InlineDrop';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
@@ -324,7 +325,7 @@ export default function BrowseShelvesScreen({ navigation }) {
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
         <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} />
-        <Shelf title={t('home.comingUp')} query={weekendQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('DailyPulse')} />
+        <ComingUp market={market} onPressEvent={onPressItem} onSeeAll={() => navigation.navigate('DailyPulse')} />
         <LazyShelf estHeight={260}><View style={{ paddingHorizontal: gutter }}><InlineDrop market={market} /></View></LazyShelf>
 
         {/* For you: guests and members, from what they really save, plan and open (lib/taste). */}

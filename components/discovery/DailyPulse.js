@@ -102,7 +102,7 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
             </ScrollView>
           ) : null}
           {lead ? <EventLead event={lead} onPress={onPressEvent} wide={isDesktop} now={now} /> : null}
-          {hasDrops && (filter === 'all' || onlyDrops) ? (
+          {hasDrops && ((filter === 'all' && !town) || onlyDrops) ? (
             <View style={styles.exclusives}>
               <AppText variant="heading" accessibilityRole="header">{t('ev.exclusives')}</AppText>
               <AppText variant="body" color={colors.textLo} style={styles.exclusivesB}>{t('ev.exclusivesB')}</AppText>
