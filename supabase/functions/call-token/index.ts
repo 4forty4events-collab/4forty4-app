@@ -34,8 +34,8 @@ Deno.serve(async (req) => {
     const lk = Deno.env.get("LIVEKIT_URL"); const key = Deno.env.get("LIVEKIT_API_KEY"); const secret = Deno.env.get("LIVEKIT_API_SECRET");
     if (action === "status") {
       if (!lk || !key || !secret) return json({ available: false });
-      const { data } = await me.rpc("calls_enabled");
-      return json({ available: data === true });
+      const { data } = await me.rpc("call_options");
+      return json({ available: data?.enabled === true, kinds: data?.kinds ?? [], video: data?.video === true });
     }
     if (!lk || !key || !secret) return json({ error: "not_configured" }, 503);
     if (!UUID.test(String(callId ?? ""))) return json({ error: "bad_request" }, 400);
@@ -52,6 +52,9 @@ Deno.serve(async (req) => {
     const twirp = (m: string, b: unknown) => fetch(`${api}/twirp/livekit.RoomService/${m}`, { method: "POST", headers: { authorization: `Bearer ${admin}`, "content-type": "application/json" }, body: JSON.stringify(b), signal: AbortSignal.timeout(10_000) });
 
     if (action === "token") {
+      // Sound only unless video is allowed: LiveKit itself then refuses a camera.
+      const { data: options } = await me.rpc("call_options");
+      const sources = options?.video === true ? ["microphone", "camera"] : ["microphone"];
       // The server opens the room, so with LiveKit's automatic room creation off a leftover
       // token cannot reopen a call that has ended.
       const made = await twirp("CreateRoom", { name: room, emptyTimeout: 60, departureTimeout: 20 });
@@ -60,7 +63,7 @@ Deno.serve(async (req) => {
       const { data: p } = await me.from("public_profiles").select("full_name").eq("id", user.id).maybeSingle();
       const token = await sign(key, secret, {
         sub: user.id, name: p?.full_name ?? "",
-        video: { room, roomJoin: true, canPublish: true, canSubscribe: true, canPublishData: false, canUpdateOwnMetadata: false, canPublishSources: ["microphone", "camera"] },
+        video: { room, roomJoin: true, canPublish: true, canSubscribe: true, canPublishData: false, canUpdateOwnMetadata: false, canPublishSources: sources },
       }, TTL);
       return json({ url: lk, token, expiresIn: TTL });
     }

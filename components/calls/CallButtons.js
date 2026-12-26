@@ -10,7 +10,7 @@ import { useLocale } from '../../providers/LocaleProvider';
 export function CallButtons({ kind, target, title, tint = colors.textHi, style }) {
   const { available, call, live, start } = useCalls();
   const { t } = useLocale();
-  if (!available || !target) return null;
+  if (!available || !target || !available.kinds.includes(kind)) return null;
   const here = (c) => c && c.kind === kind && target === (c.kind === 'direct' ? c.otherId : c.kind === 'group' ? c.groupId : c.tripId);
   if (here(call)) return null;
   if (live?.some(here)) {
@@ -25,7 +25,7 @@ export function CallButtons({ kind, target, title, tint = colors.textHi, style }
       <Icon name={icon} size={21} color={tint} />
     </Pressable>
   );
-  return <View style={[styles.row, style]}>{b('phone', t('call.audio'), false)}{b('video', t('call.video'), true)}</View>;
+  return <View style={[styles.row, style]}>{b('phone', t('call.audio'), false)}{available.video ? b('video', t('call.video'), true) : null}</View>;
 }
 const styles = StyleSheet.create({
   row: { flexDirection: 'row' },

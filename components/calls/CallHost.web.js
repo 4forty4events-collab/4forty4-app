@@ -175,7 +175,7 @@ export function CallHost({ children }) {
   return (
     <CallContext.Provider value={value}>
       {children}
-      {call ? <CallView call={call} stage={stage} room={room.current} version={version} meId={meId} onHangUp={hangUp} say={say} /> : null}
+      {call ? <CallView call={call} videoAllowed={!!available?.video} stage={stage} room={room.current} version={version} meId={meId} onHangUp={hangUp} say={say} /> : null}
       {incoming ? <IncomingCall call={incoming} inCall={!!call} onAnswer={answer} onDecline={decline} /> : null}
       {notice ? <CallNotice text={notice} onClose={() => setNotice(null)} /> : null}
     </CallContext.Provider>

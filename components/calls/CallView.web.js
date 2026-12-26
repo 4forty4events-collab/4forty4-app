@@ -47,7 +47,7 @@ function Tile({ p, me, name, avatarUrl, speaking, t, style }) {
   );
 }
 
-export function CallView({ call, stage, room, meId, onHangUp, say }) {
+export function CallView({ videoAllowed, call, stage, room, meId, onHangUp, say }) {
   const { t } = useLocale();
   const { width, height } = useWindowDimensions(); const insets = useSafeAreaInsets();
   const [small, setSmall] = useState(false); const [people, setPeople] = useState(false); const [sound, setSound] = useState(false);
@@ -165,7 +165,7 @@ export function CallView({ call, stage, room, meId, onHangUp, say }) {
 
       <View style={[styles.controls, { paddingBottom: insets.bottom + space.lg }]}>
         <CtlButton icon={micOn || !local ? 'mic' : 'micOff'} active={micOn || !local} pressed={!micOn} label={t(micOn || !local ? 'call.mute' : 'call.unmute')} onPress={() => device(() => local?.setMicrophoneEnabled(!micOn))} />
-        <CtlButton icon={camOn || (!local && call.video) ? 'video' : 'videoOff'} active={camOn || !local} pressed={camOn} label={t(camOn ? 'call.camOff' : 'call.camOn')} onPress={() => device(() => local?.setCameraEnabled(!camOn))} />
+        {videoAllowed ? <CtlButton icon={camOn || (!local && call.video) ? 'video' : 'videoOff'} active={camOn || !local} pressed={camOn} label={t(camOn ? 'call.camOff' : 'call.camOn')} onPress={() => device(() => local?.setCameraEnabled(!camOn))} /> : null}
         {camOn && (cams > 1 || /Mobi|Android|iPhone|iPad/.test(navigator.userAgent)) ? <CtlButton icon="switchCamera" label={t('call.flip')} onPress={flip} /> : null}
         <CtlButton icon="speaker" label={t('call.sound')} onPress={() => { setSound(!sound); setPeople(false); }} />
         <CtlButton icon="hangup" danger label={t(stage === 'ringing' ? 'call.cancel' : 'call.hangUp')} onPress={onHangUp} />

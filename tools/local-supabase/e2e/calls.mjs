@@ -23,7 +23,7 @@ const [ava, dan, ben] = await Promise.all([person('ava', 8081, true), person('da
 await Promise.all([ava, dan, ben].map(instrument));
 await openDm(ava, 'Dan Test'); await sleep(1500);
 ok('switch', 'switched off: no call buttons, and the server refuses', await ava.btn('Audio call').count() === 0 && (await ava.client.rpc('start_call', { p_kind: 'direct', p_target: id('dan'), p_video: false })).error?.message === 'CALLS_OFF');
-psql('update call_settings set enabled=true');
+psql(`update call_settings set enabled=true, allowed_kinds='{direct,group,outing}', video_allowed=true`);
 await Promise.all([openDm(ava, 'Dan Test'), dan.go('/outings'), ben.go('/')]); await ava.btn('Audio call').waitFor({ timeout: 15000 }); await sleep(3000);
 
 // audio, accept, mute, hang up

@@ -9,7 +9,7 @@ const ask = (n, callId, action = 'token') => post({ action, callId }, tok[n]); c
 const enters = async (t) => (await fetch(`${LK}/rtc/validate?access_token=${t}`)).status; const claims = (t) => JSON.parse(Buffer.from(t.split('.')[1], 'base64url'));
 const start = async (c, kind, target) => { const r = await c.rpc('start_call', { p_kind: kind, p_target: target, p_video: false }); if (r.error) return r.error.message; return r.data.callId; };
 const reset = () => psql(`delete from calls; delete from call_token_requests; delete from user_blocks where blocker_id in ('${id('ava')}','${id('ben')}','${id('dan')}')`);
-reset(); psql(`update call_settings set enabled = true, user_daily_minutes = 120; update user_settings set allow_calls = true; delete from collaborative_trips where title = 'Essai appel'`);
+reset(); psql(`update call_settings set enabled = true, allowed_kinds = '{direct,group,outing}', video_allowed = true, user_daily_minutes = 120; update user_settings set allow_calls = true; delete from collaborative_trips where title = 'Essai appel'`);
 const trip = psql(`insert into collaborative_trips (title, created_by) values ('Essai appel', '${id('ava')}') returning id`).split('\n')[0];
 psql(`insert into trip_participants (trip_id, user_id, role) values ('${trip}', '${id('ava')}', 'owner'), ('${trip}', '${id('ben')}', 'viewer') on conflict do nothing`);
 
@@ -43,4 +43,14 @@ await ben.rpc('join_call', { p_call: r }); ok('limit', 'one person at the limit 
 ok('limit', 'nobody can clear their own count', (await ava.from('call_token_requests').delete().eq('user_id', id('ava'))).error !== null); clear();
 psql('update call_settings set enabled = false'); const off = await ask('ava', r); ok('switch', 'switched off: no token, no joining, no starting', off.status === 403 && off.error === 'calls_off' && (await ben.rpc('join_call', { p_call: r })).error?.message === 'CALLS_OFF' && await start(ava, 'outing', trip) === 'CALLS_OFF', off);
 psql('select sweep_calls()'); ok('switch', 'running calls end, and their rooms can still be cleared', psql(`select end_reason from calls where id = '${r}'`) === 'switched_off' && (await ask('ava', r, 'sync')).closed === true);
+
+// outing sound calls only: what the switch opens as shipped
+reset(); psql(`update call_settings set enabled = true`); const wide = await start(ava, 'direct', id('dan')); const out = await start(ben, 'outing', trip); psql(`update call_settings set allowed_kinds = default, video_allowed = default`);
+ok('scope', 'as shipped it is outings and sound only', JSON.stringify(await post({ action: 'status' }, tok.ava)) === JSON.stringify({ status: 200, available: true, kinds: ['outing'], video: false }), await post({ action: 'status' }, tok.ava));
+ok('scope', 'narrowing it ends a 1:1 call at once and leaves the outing call', psql(`select status||coalesce(end_reason, '') from calls where id = '${wide}'`) === 'endedswitched_off' && psql(`select status from calls where id = '${out}'`) === 'ringing');
+const s1 = await ask('ben', out); ok('scope', 'the token allows a microphone and no camera', s1.status === 200 && JSON.stringify(claims(s1.token).video.canPublishSources) === '["microphone"]');
+const { data: g2 } = await ava.rpc('create_group', { p_name: 'Essai portée', p_members: [id('ben')] });
+ok('scope', '1:1 and group calls are refused by the database', await start(ava, 'direct', id('dan')) === 'CALLS_OFF' && await start(ava, 'group', g2) === 'CALLS_OFF'); await ava.rpc('leave_call', { p_call: out }); psql('delete from calls');
+ok('scope', 'so is an outing call with video', (await ava.rpc('start_call', { p_kind: 'outing', p_target: trip, p_video: true })).error?.message === 'CALLS_OFF' && psql('select count(*) from calls') === '0');
+ok('scope', 'nobody can widen it themselves', (await ava.from('call_settings').update({ video_allowed: true }).eq('id', true)).error !== null); psql(`delete from group_chats where id = '${g2}'; update call_settings set enabled = false`);
 reset(); psql(`delete from collaborative_trips where id = '${trip}'`); finish('call access');

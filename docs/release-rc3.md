@@ -1,4 +1,18 @@
-# RC3 release plan (prepared 26 Dec 2026, nothing applied or deployed)
+# RC3 release
+
+**Released 26 Dec 2026**, calls switched off: steps 1-6, function `call-token`, web deployment `19947239`
+(branch `release/calls` @ 2618bb2). A verified backup was taken first and is kept outside the repo.
+**Not released:** organiser list, catalogue changes, functions `voice-note` and `harvest-events`, the voice-note
+bucket, and the calls setting below.
+
+## Next: outing sound calls only (prepared, not released)
+
+`20261226140000_call_scope.sql` makes the switch open outing calls with sound only. The database refuses every other
+call and the token allows no camera. Order: this migration, then `call-token`, then the web app, then
+`update call_settings set enabled = true;`. Undo it (its rollback also switches calls off) before undoing calls.
+Wider later: `update call_settings set allowed_kinds = '{direct,group,outing}', video_allowed = true;`
+
+# Plan as approved
 
 Contains RC1 and RC2 plus events, organisers, event finding, voice notes, calls and the product audit.
 All results below come from an isolated local Supabase with synthetic accounts, desktop Chrome and
@@ -47,7 +61,8 @@ because both refer to them.
 | Groups: server / screens / direct messages and outing chat | 39 / 43 / 9 |
 | Voice notes | 39 |
 | Calls | 43. One of the last 8 full runs had sound but no picture in the group call; not reproduced in the 7 since, cause unknown |
-| Who can get a call token | 26 |
+| Who can get a call token | 32 |
+| Outing sound calls only, in browsers | 6 |
 | Events lifecycle | 24 |
 | Organisers and event finding | 35 |
 | Journeys across features | 30 |
