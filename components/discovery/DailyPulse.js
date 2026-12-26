@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { View, FlatList, ScrollView, StyleSheet } from 'react-native';
+import { View, ScrollView, StyleSheet } from 'react-native';
 import { InlineDrop } from './InlineDrop';
 import { useDailyPulse } from '../../lib/discovery/hooks/useDailyPulse';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
@@ -75,17 +75,12 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
 
   const nothing = !loading && !lead && rows.length === 0 && !onlyDrops;
   const filtered = nothing && events.length > 0;
-  const emptyKey = error ? 'err' : 'empty';
+  const emptyKey = error ? 'err' : 'empty'; const list = onlyDrops ? [] : rows;
 
   return (
-    <FlatList
-      style={styles.screen}
-      data={onlyDrops ? [] : rows}
-      keyExtractor={(e) => e.id}
-      renderItem={({ item }) => (item.more ? <View style={styles.more}><Button full={false} variant="secondary" label={t('ev.moreOn', { n: item.more })} onPress={() => setAllOn(true)} /></View> : item.heading
-        ? <AppText variant="heading" accessibilityRole="header" style={styles.day}>{item.heading}</AppText>
-        : <EventRow event={item} onPress={onPressEvent} now={now} />)}
-      ListHeaderComponent={(
+    // Drawn whole: a programme is a few dozen short rows, and the windowed list stopped after its
+    // first eight on the web, so later events could not be reached.
+    <ScrollView style={styles.screen} contentContainerStyle={[styles.list, { paddingHorizontal: gutter }]}>
         <View>
           <AppText variant="display" accessibilityRole="header" style={styles.title}>{town || towns.length < 2 ? t('ev.title', { city: townName(town ?? towns[0] ?? home) }) : t('ev.titleAll')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.intro}>{t('ev.lead')}</AppText>
@@ -110,8 +105,10 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
             </View>
           ) : null}
         </View>
-      )}
-      ListEmptyComponent={loading ? <Spinner color={colors.accent} style={styles.loader} /> : nothing ? (
+      {list.map((item) => (item.more ? <View key={item.id} style={styles.more}><Button full={false} variant="secondary" label={t('ev.moreOn', { n: item.more })} onPress={() => setAllOn(true)} /></View> : item.heading
+        ? <AppText key={item.id} variant="heading" accessibilityRole="header" style={styles.day}>{item.heading}</AppText>
+        : <EventRow key={item.id} event={item} onPress={onPressEvent} now={now} />))}
+      {list.length ? null : loading ? <Spinner color={colors.accent} style={styles.loader} /> : nothing ? (
         <View style={styles.empty}>
           <AppText variant="title">{t(filtered ? 'ev.noneFilter' : `ev.${emptyKey}Title`)}</AppText>
           <AppText variant="body" color={colors.textLo}>{t(filtered ? 'ev.noneFilterB' : `ev.${emptyKey}Body`)}</AppText>
@@ -120,7 +117,6 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
           </View>
         </View>
       ) : null}
-      ListFooterComponent={(
         <View>
         {onPlan && events.length ? <View style={styles.plan}>
           <AppText variant="heading">{t('ev.planT')}</AppText>
@@ -133,11 +129,7 @@ export function DailyPulse({ market, onPressEvent, onExplore, onPlan, onOrganise
           <View style={styles.emptyActions}><Button full={false} variant="secondary" label={t('ev.whoA')} onPress={onOrganisers} /></View>
         </View> : null}
         </View>
-      )}
-      contentContainerStyle={[styles.list, { paddingHorizontal: gutter }]}
-      initialNumToRender={8}
-      windowSize={7}
-    />
+    </ScrollView>
   );
 }
 
