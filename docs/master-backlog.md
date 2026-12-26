@@ -6,8 +6,8 @@ merged on `design/foundation`, on prelaunch previews, awaiting a release candida
 **Open** · **Blocked** (needs owner action, credentials or money) · **Needs approval**
 (production migration or data change).
 
-Production today: Cloudflare deployment `aa01ac66` = `feature/calls-and-mobile` @ `7186d64` (26 Dec 2026), direct, group and outing calls with video on.
-Rollback: `4565fe7a` (= `57d3cd9`).
+Production today: Cloudflare deployment `107ae7eb` = `feature/call-connection` @ `009c63d` (26 Dec 2026).
+Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 
 ## Evidence base (25 Dec 2026)
 
@@ -68,7 +68,7 @@ Rollback: `4565fe7a` (= `57d3cd9`).
 
 | # | Item | Status | Evidence / note |
 |---|---|---|---|
-| 23 | Voice notes, direct and group | Done (local); needs approval + private bucket | 39 checks; not tried on a real phone or the real bucket |
+| 23 | Voice notes: direct, group, outing | Released but hidden; **Blocked** on the private bucket (owner, `calls-and-voice-handover.md`) | 39 + 16 checks; not tried on a real phone or the real bucket |
 | 24 | A published event could not be found | Done (local); needs approval | publishing stored no end, Events required one. 24 checks |
 | 25 | Exclusives have a home on Events; claim takes one real place | Done (local) | journeys suite, live drop. Waiting-list text no longer promises an SMS nothing sends |
 | 26 | Catalogue rule: 155 hidden, 148 reclassified, 110 flagged of 3,877 | Needs approval | apply, reapply and exact undo tested on 303 synthetic rows with the same ids |

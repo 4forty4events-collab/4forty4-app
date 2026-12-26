@@ -1,3 +1,19 @@
+# Call connection release
+
+**Released 26 Dec 2026** from `feature/call-connection` @ 009c63d. Web deployment `107ae7eb`.
+- Database: `20261226220000_call_connection`, `20261226230000_outing_voice`. Functions: `call-token` (v4), `voice-note` (new).
+- `call_settings` not touched: identical before and after.
+- A call says connected, and its timer runs, only once the other person's sound arrives. After 20 seconds without it: a clear failure
+  with "Try again". Fewer trips to the server; the calling library loads before it is needed.
+- Why it was slow (production logs): an iPhone's network took 3 to 5 s per trip and the app made 4 or 5 one after another.
+- Measured locally, pressing call until both hear, plus answering: both on poor networks about 40 s before, 11 s after; broadband 5.3 s, now 3.9 s.
+- Voice messages in one-to-one, group and outing chats are released but hidden until private storage exists (`calls-and-voice-handover.md`).
+- Checked live: signed-out pages, files match the build, access rules as real accounts in a transaction that was rolled back.
+  Not tested: a signed-in call on the live site, real phones, Safari, the real voice bucket.
+
+Undo: web back to `aa01ac66` (that version passed 43 of 43 call checks on the new database and function, so nothing else has to
+follow). Then, only if needed: `call-token` from `0099ed8`, `20261226230000_outing_voice.rollback.sql`, `20261226220000_call_connection.rollback.sql`.
+
 # Calls and mobile release
 
 **Released 26 Dec 2026** from `feature/calls-and-mobile` @ 7186d64. Web deployment `aa01ac66`.
