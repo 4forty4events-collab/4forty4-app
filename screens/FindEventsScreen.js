@@ -6,6 +6,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
 import { addOrganiser, editFind, getFinderSettings, listFinds, listOrganisers, listScans, publishFinds, refreshEvents, scanOrganisers, setFindState, setFinderSettings, setOrganiserStatus } from '../lib/organisers/organisersRepository';
+import { problem, reason } from '../lib/organisers/adminWords';
 import { AppText, colors, radius, space, useLayout } from '../lib/theme';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
@@ -22,11 +23,10 @@ const WHY = {
   destination_unclear: 'Destination not clear', town_unclear: 'Town not clear', year_from_weekday: 'Page gives no year: worked out from the weekday', possible_duplicate: 'Same hall and hour as another find: maybe the same event', trade: 'Looks like a trade show, not a day out', long_run: 'Runs for weeks: probably film screenings', same_as_published: 'Already published from another page', same_as_found: 'Same event found on another page',
 };
 const AUDIENCE = { trade: 'a trade show', academic: 'an academic or professional meeting', programme: "a month's programme, not one event", film: 'a cinema film', online: 'online only', abroad: 'outside Algeria' };
-const FAIL = { robots: 'The site asks not to be scanned', no_page: 'No website to scan', unreachable: 'Site did not answer', address_refused: 'Address not allowed', social_by_hand: 'Instagram and Facebook: paste the post in Add listing', unreadable: 'Page could not be read', date_gone: 'Its page no longer shows this date. Check it', too_many_redirects: 'Too many redirects' };
-const reason = (r) => FAIL[r] ?? (/^http_/.test(r ?? '') ? `Site answered ${r.slice(5)}` : r);
-const RESULT = { published: 'published', updated: 'updated', already: 'already published', over: 'already over', cancelled: 'cancelled by the source', postponed: 'postponed by the source', rejected: 'rejected earlier' };
+const RESULT = { published: 'published', updated: 'updated', already: 'already published', over: 'already over', cancelled: 'cancelled by the source', postponed: 'postponed by the source', rejected: 'rejected earlier', needs_reason: 'not published: a reason is needed' };
 const why = (n) => { const [k, v] = n.split(/:(.*)/); return k === 'date_conflict' ? `List says ${v.split('/')[0]}, its own page says ${v.split('/')[1]}` : k === 'time_conflict' ? `Page gives two start times (${v.replace('/', ' and ')})` : k === 'moved_from' ? `Date changed from ${v}` : k === 'status' ? `Source now says: ${v.split('/')[1]}` : WHY[k] ?? n; };
-const flagged = (f) => f.level === 'low' || f.verdict === 'conflict' || f.notes.some((n) => !['no_time'].includes(n)) || (f.evidence === 'listing') || ['cancelled', 'postponed'].includes(f.event_status);
+const needsReason = (f) => (f.problems ?? []).length > 0 || f.level === 'low'; // the database asks for one too
+const flagged = (f) => needsReason(f) || f.verdict === 'conflict' || f.notes.some((n) => !['no_time'].includes(n)) || (f.evidence === 'listing') || ['cancelled', 'postponed'].includes(f.event_status);
 const VIEWS = [
   { key: 'ready', label: 'Ready', match: (f) => ['new', 'updated'].includes(f.verdict) && !f.audience && !flagged(f) }, { key: 'check', label: 'Needs a look', match: (f) => f.verdict !== 'duplicate' && !f.audience && flagged(f) }, { key: 'other', label: 'Not for everyone', match: (f) => f.verdict !== 'duplicate' && !!f.audience },
   { key: 'updated', label: 'Changed', match: (f) => f.verdict === 'updated' }, { key: 'duplicate', label: 'Duplicates', match: (f) => f.verdict === 'duplicate' }, { key: 'rejected', label: 'Rejected' }, { key: 'published', label: 'Published' },
@@ -37,7 +37,7 @@ const failed = (e) => (e?.message === 'admin_only' ? 'Admins only.' : 'That did 
 function Tick({ on, label, onPress }) { return <Pressable onPress={onPress} accessibilityRole="checkbox" aria-checked={on} accessibilityLabel={label} style={styles.tick}><View style={[styles.box, on && styles.boxOn]}>{on ? <Icon name="check" size={16} color={colors.onAccent} /> : null}</View></Pressable>; }
 
 function Find({ f, on, toggle, onSave }) {
-  const [edit, setEdit] = useState(null); const locked = f.state !== 'pending';
+  const [edit, setEdit] = useState(null); const [more, setMore] = useState(false); const proof = !!f.words || Object.keys(f.quotes ?? {}).length > 0; const locked = f.state !== 'pending';
   const facts = [day(f.start_date) + (f.end_date ? ` to ${day(f.end_date)}` : ''), f.start_time, f.destination ?? f.city, f.price != null ? (Number(f.price) === 0 ? 'Free' : `${Number(f.price).toLocaleString('en-GB')} ${f.currency ?? ''}`) : null, f.category.replace('_', ' ')].filter(Boolean).join(' · ');
   const save = async () => { const p = { title: edit.title.trim(), start_time: /^\d\d:\d\d$/.test(edit.start_time) ? edit.start_time : null, destination: edit.destination.trim() || null, city: edit.city.trim() || null }; if (p.title.length < 3) return; await onSave(f.id, p); setEdit(null); };
   return (
@@ -50,12 +50,19 @@ function Find({ f, on, toggle, onSave }) {
         </View> : <>
           <AppText variant="bodySemi">{f.title}</AppText>
           <AppText variant="meta" color={colors.textLo}>{facts}</AppText>
-          <AppText variant="meta" color={colors.textLo}>{f.organiser?.name}{f.host_name ? `, for ${f.host_name}` : ''} · {f.evidence === 'structured' ? 'dates stated in page data' : f.evidence === 'page' ? 'date confirmed on its own page' : 'date from a list page'}</AppText>
+          <AppText variant="meta" color={colors.textLo}>{f.organiser?.name}{f.host_name ? `, for ${f.host_name}` : ''} · {f.evidence === 'structured' ? 'dates stated in page data' : f.evidence === 'post' ? "from the organiser's own post" : f.evidence === 'page' ? 'date confirmed on its own page' : 'date from a list page'}</AppText>
           {f.event && f.verdict === 'updated' ? <AppText variant="meta" color={colors.textLo}>Now on Purday: {f.event.title}, {day(f.event.start_time.slice(0, 10))}, {f.event.status}</AppText> : null}
           {f.event_status !== 'scheduled' ? <AppText variant="meta" color={colors.danger}>Source says {f.event_status.replace('_', ' ')}</AppText> : null}
           {f.audience ? <AppText variant="meta" color={colors.textHi}>Looks like {AUDIENCE[f.audience] ?? f.audience}.</AppText> : null}
-          {f.notes.length ? <AppText variant="meta" color={colors.textHi}>{f.notes.map(why).join('. ')}.</AppText> : null}
-          <View style={styles.line}><Pressable accessibilityRole="link" onPress={() => Linking.openURL(f.source_url)} style={styles.link}><AppText variant="label" color={colors.accent2}>Open source page</AppText></Pressable>{locked ? null : <Pressable accessibilityRole="button" onPress={() => setEdit({ title: f.title, start_time: f.start_time ?? '', destination: f.destination ?? '', city: f.city ?? '' })} style={styles.link}><AppText variant="label" color={colors.accent2}>Edit</AppText></Pressable>}</View>
+          {(f.problems ?? []).length ? <AppText variant="meta" color={colors.danger}>{f.problems.map(problem).join('. ')}.</AppText> : null}
+          {f.notes.filter((n) => !(f.problems ?? []).includes(n)).length ? <AppText variant="meta" color={colors.textHi}>{f.notes.filter((n) => !(f.problems ?? []).includes(n)).map(why).join('. ')}.</AppText> : null}
+          {(f.corrections ?? []).length ? <AppText variant="meta" color={colors.textLo}>Corrected from its page: {f.corrections.map((c) => (typeof c === 'string' ? c : `${c.field ?? c.f ?? ''} ${c.from ?? c.was ?? ''} → ${c.to ?? c.now ?? ''}`)).join('; ')}.</AppText> : null}
+          {more ? <View style={styles.proof}>
+            {Object.entries(f.quotes ?? {}).map(([k, v]) => <AppText key={k} variant="meta" color={colors.textLo}>{k.replace('_', ' ')}: “{String(v)}”</AppText>)}
+            {f.words ? <AppText variant="meta" color={colors.textLo}>{f.words}</AppText> : null}
+            {f.trip && Object.keys(f.trip).length ? <AppText variant="meta" color={colors.textLo}>{Object.entries(f.trip).map(([k, v]) => `${k.replace(/_/g, ' ')}: ${Array.isArray(v) ? v.join(', ') : v}`).join(' · ')}</AppText> : null}
+          </View> : null}
+          <View style={styles.line}><Pressable accessibilityRole="link" onPress={() => Linking.openURL(f.source_url)} style={styles.link}><AppText variant="label" color={colors.accent2}>Open source page</AppText></Pressable>{proof ? <Pressable accessibilityRole="button" accessibilityState={{ expanded: more }} onPress={() => setMore(!more)} style={styles.link}><AppText variant="label" color={colors.accent2}>{more ? 'Hide the original words' : 'Show the original words'}</AppText></Pressable> : null}{locked ? null : <Pressable accessibilityRole="button" onPress={() => setEdit({ title: f.title, start_time: f.start_time ?? '', destination: f.destination ?? '', city: f.city ?? '' })} style={styles.link}><AppText variant="label" color={colors.accent2}>Edit</AppText></Pressable>}</View>
         </>}
       </View>
     </View>
@@ -65,7 +72,7 @@ function Find({ f, on, toggle, onSave }) {
 export default function FindEventsScreen({ navigation }) {
   const { market } = useMarket(); const { profile } = useSession(); const { gutter } = useLayout(); const qc = useQueryClient(); const admin = !!profile?.is_admin;
   const [tab, setTab] = useState('review'); const [view, setView] = useState('ready'); const [picked, setPicked] = useState(() => new Set()); const [orgs, setOrgs] = useState(() => new Set());
-  const [text, setText] = useState(''); const [busy, setBusy] = useState(null); const [note, setNote] = useState(null); const [adding, setAdding] = useState(null);
+  const [because, setBecause] = useState(''); const [text, setText] = useState(''); const [busy, setBusy] = useState(null); const [note, setNote] = useState(null); const [adding, setAdding] = useState(null);
   const state = ['rejected', 'published'].includes(view) ? view : 'pending';
   const finds = useQuery({ queryKey: ['finds', market, state], queryFn: () => listFinds({ market, state }), enabled: admin && !!market });
   const dir = useQuery({ queryKey: ['organisersAdmin', market, text], queryFn: () => listOrganisers({ market, text, admin: true }), enabled: admin && !!market && tab === 'scan' });
@@ -86,8 +93,8 @@ export default function FindEventsScreen({ navigation }) {
   });
   const refresh = () => run('refresh', async () => { const r = await refreshEvents(); if (r.counts.updated) { setTab('review'); setView('updated'); } return `${r.counts.verified} confirmed, ${r.counts.updated} changed.${r.failures.length ? ` Check: ${r.failures.map((b) => `${b.name} (${reason(b.reason)})`).join('; ')}.` : ''}`; });
   const chosen = shown.filter((f) => picked.has(f.id));
-  const publish = () => run('publish', async () => { const r = await publishFinds(chosen.map((f) => f.id)); setPicked(new Set()); qc.invalidateQueries({ queryKey: ['organiser'] }); const n = {}; r.forEach((x) => { n[x.result] = (n[x.result] ?? 0) + 1; }); return Object.entries(n).map(([k, v]) => `${v} ${RESULT[k] ?? k}`).join(', ') + '.'; });
-  const askPublish = () => { const risky = chosen.filter(flagged).length; Alert.alert(`Publish ${chosen.length} to Purday?`, `Everyone will see ${chosen.length === 1 ? 'it' : 'them'}.${risky ? ` ${risky} still ${risky === 1 ? 'has' : 'have'} something to check.` : ''}`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Publish', onPress: publish }]); };
+  const publish = () => run('publish', async () => { const r = await publishFinds(chosen.map((f) => f.id), because.trim() || null); setBecause(''); setPicked(new Set()); qc.invalidateQueries({ queryKey: ['organiser'] }); const n = {}; r.forEach((x) => { n[x.result] = (n[x.result] ?? 0) + 1; }); return Object.entries(n).map(([k, v]) => `${v} ${RESULT[k] ?? k}`).join(', ') + '.'; });
+  const askPublish = () => { if (chosen.some(needsReason) && because.trim().length < 5) { setNote('Some of these have a problem. Say why they are right before publishing: it is kept with the decision.'); return; } const risky = chosen.filter(flagged).length; Alert.alert(`Publish ${chosen.length} to Purday?`, `Everyone will see ${chosen.length === 1 ? 'it' : 'them'}.${risky ? ` ${risky} still ${risky === 1 ? 'has' : 'have'} something to check.` : ''}`, [{ text: 'Cancel', style: 'cancel' }, { text: 'Publish', onPress: publish }]); };
   const move = (to) => run('move', async () => { await setFindState(chosen.map((f) => f.id), to); setPicked(new Set()); return to === 'rejected' ? `${chosen.length} rejected. A new scan will not bring them back.` : `${chosen.length} back in the queue.`; });
   const add = () => run('add', async () => { const url = adding.url.trim(); if (adding.name.trim().length < 2 || !/^https?:\/\/[^/]+\./.test(url)) return 'Give a name and a full web address (https://...).'; try { const id = await addOrganiser({ market, name: adding.name.trim(), kind: 'other', website: url, scan_urls: [url], sources: ['admin'] }); setOrgs(new Set([id])); setAdding(null); return 'Added and selected. Press Scan.'; } catch (e) { if (e.code === '23505') return 'That website is already in the directory.'; throw e; } });
 
@@ -110,13 +117,14 @@ export default function FindEventsScreen({ navigation }) {
           </View>
         ) : tab === 'scan' ? (
           <View style={styles.head}>
-            <AppText variant="body" color={colors.textLo}>Reads each organiser's own public pages. For Instagram, paste the post in Add listing.</AppText>
+            <AppText variant="body" color={colors.textLo}>Reads each organiser's own public pages. Instagram and Facebook posts are in Agencies.</AppText>
             <TextInput value={text} onChangeText={setText} placeholder="Find an organiser" accessibilityLabel="Find an organiser" placeholderTextColor={colors.textMute} style={styles.input} />
             {adding ? <View style={{ gap: space.sm }}>{[['name', 'Name'], ['url', 'Page with their dates (https://...)']].map(([k, l]) => <TextInput key={k} value={adding[k]} onChangeText={(v) => setAdding({ ...adding, [k]: v })} placeholder={l} accessibilityLabel={l} autoCapitalize="none" placeholderTextColor={colors.textMute} style={styles.input} />)}<View style={styles.line}><Button full={false} label="Add organiser" loading={busy === 'add'} onPress={add} /><Button full={false} variant="ghost" label="Cancel" onPress={() => setAdding(null)} /></View></View> : null}
             <View style={styles.line}>
               <Button full={false} label={orgs.size ? `Scan ${orgs.size}` : 'Scan'} disabled={!orgs.size || !!busy} loading={busy === 'scan'} onPress={scan} />
               <Button full={false} variant="secondary" label="Select shown" onPress={() => setOrgs(new Set(rows.filter((o) => o.website).slice(0, 24).map((o) => o.id)))} />
               <Button full={false} variant="secondary" label="Recheck published events" disabled={!!busy} loading={busy === 'refresh'} onPress={refresh} />
+              <Button full={false} variant="ghost" label="Agencies and their posts" onPress={() => navigation.navigate('Agencies')} />
               {adding ? null : <Button full={false} variant="ghost" label="Add an organiser" onPress={() => setAdding({ name: '', url: '' })} />}
             </View>
             {auto.data ? <View style={styles.note}>
@@ -145,6 +153,7 @@ export default function FindEventsScreen({ navigation }) {
       />
       {tab === 'review' && chosen.length ? (
         <View style={[styles.bar, pad]}>
+          {view !== 'rejected' && chosen.some(needsReason) ? <TextInput value={because} onChangeText={setBecause} placeholder="Why is it right? (kept with the decision)" accessibilityLabel="Why is it right?" placeholderTextColor={colors.textMute} style={[styles.input, { flex: 1, minWidth: 180 }]} /> : null}
           {view === 'rejected' ? <Button full={false} label={`Restore ${chosen.length}`} disabled={!!busy} onPress={() => move('pending')} /> : <><Button full={false} label={`Publish ${chosen.length}`} disabled={!!busy} loading={busy === 'publish'} onPress={askPublish} /><Button full={false} variant="secondary" label="Reject" disabled={!!busy} onPress={() => move('rejected')} /></>}
         </View>
       ) : null}
@@ -158,5 +167,5 @@ const styles = StyleSheet.create({
   tick: { width: 44, height: 44, marginStart: -10, alignItems: 'center', justifyContent: 'center' }, box: { width: 24, height: 24, borderRadius: radius.sm, borderWidth: 1.5, borderColor: colors.lineStrong, alignItems: 'center', justifyContent: 'center' }, boxOn: { backgroundColor: colors.accent, borderColor: colors.accent },
   line: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, alignItems: 'center' }, link: { minHeight: 36, justifyContent: 'center', marginEnd: space.md },
   input: { minHeight: 46, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, paddingHorizontal: space.base, fontSize: 16, color: colors.textHi },
-  bar: { flexDirection: 'row', gap: space.sm, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: colors.line, backgroundColor: colors.bgBase },
+  proof: { gap: 4, paddingVertical: space.sm, paddingStart: space.md, borderStartWidth: 1, borderStartColor: colors.lineStrong }, bar: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: colors.line, backgroundColor: colors.bgBase },
 });

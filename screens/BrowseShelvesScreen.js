@@ -39,6 +39,7 @@ import { useLocale } from '../providers/LocaleProvider';
 const ADMIN_LINKS = [
   ['Add listing', 'ParseListingTest'],
   ['Find events', 'FindEvents'],
+  ['Agencies', 'Agencies'],
   ['Import', 'ImportPlaces'],
   ['Content Review', 'Inbox'],
   ['Manage', 'Manage'],

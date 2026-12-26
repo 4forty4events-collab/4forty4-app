@@ -86,6 +86,7 @@ const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
 const OrganisersScreen = lazyScreen(() => import('./screens/OrganisersScreen'))
 const OrganiserScreen = lazyScreen(() => import('./screens/OrganiserScreen'))
 const FindEventsScreen = lazyScreen(() => import('./screens/FindEventsScreen'))
+const AgenciesScreen = lazyScreen(() => import('./screens/AgenciesScreen'))
 const CallHistoryScreen = lazyScreen(() => import('./screens/CallHistoryScreen'))
 const GroupThreadScreen = lazyScreen(() => import('./screens/GroupThreadScreen'))
 const ConversationsScreen = lazyScreen(() => import('./screens/ConversationsScreen'))
@@ -256,7 +257,7 @@ const linking = {
       Excursions: 'excursions',
       Organisers: 'organisers',
       Organiser: 'organisers/:organiserId',
-      FindEvents: 'admin/find-events',
+      FindEvents: 'admin/find-events', Agencies: 'admin/agencies',
       Now: 'now',
       Offline: 'offline',
       ComposeMoment: 'share',
@@ -419,6 +420,7 @@ function RootNavigator() {
         <Stack.Screen name="Organisers" component={OrganisersScreen} />
         <Stack.Screen name="Organiser" component={OrganiserScreen} />
         <Stack.Screen name="FindEvents" component={FindEventsScreen} />
+        <Stack.Screen name="Agencies" component={AgenciesScreen} />
         <Stack.Screen name="CallHistory" component={CallHistoryScreen} />
         <Stack.Screen name="GroupThread" component={GroupThreadScreen} />
         <Stack.Screen name="Conversations" component={ConversationsScreen} />

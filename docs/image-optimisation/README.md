@@ -1,5 +1,12 @@
 # Image optimisation (R2)
 
+**Superseded (2026-12-26).** Pre-made derivatives are no longer needed. The app asks Cloudflare for
+each photo at the size it is shown (`lib/images/variants.js`): 400/600/800 px on cards, 800 px on a
+page, 1600 px full screen, in AVIF or WebP, with the untouched original as the fallback. Measured on
+24 live covers (`scripts/images/check-live.py`): originals 1,710 KB at the median, cards 16 KB, page
+photos 45 KB, 24 of 24 delivered. The list of derivatives the app used to read is removed. What
+follows is the record of the December sample.
+
 **Status (2026-12-15): deferred to the data-population phase.** Only a sample has derivatives
 (148 originals: the 117-photo development sample plus 31 earlier; see `REPORT.md`); the full-library run was stopped on purpose. Database URLs were
 NOT changed. The app prefers a derivative where one exists (`lib/images/variants.js`) and

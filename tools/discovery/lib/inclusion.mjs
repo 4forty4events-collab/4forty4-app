@@ -35,6 +35,8 @@ const NOT_A_PLACE = [
   [/centre de diagnostic|chirurgien|sante mentale|polycliniq/, 'a medical service'],
 ];
 const RENTAL = /apartment|appartment|\bappart\b|\b[ft][2-5]\b|studio with|\bflat\b|villa (floor|beach)|close to the (metro|beach)|villa,? .*beach|min(utes)? from/;
+// Clubs and messes for serving members: a visitor is not let in. An army museum, a square or a restaurant with "army" in its name is not one.
+const FORCES = /\b(army|military|armed forces|officers?) (club|mess)\b|\b(cercle|mess|club) (national |central )?(de l.|des |de |d.)?(armee|militaires?|officiers?|garnison)|رابطه القوات المسلحه|رابطة القوات المسلحة|نادي (الجيش|الضباط)|النادي (الوطني للجيش|العسكري)/;
 const GENERIC_OUTDOOR = /^(le |la |the )?(jardin( public(que)?| publique)?|public garden|parc|park|garden|beach|plage|حديقة( عامة)?|square)$/;
 const ORG = /federation|\bligue\b|الرابطة|union sportive|\bcsa\b|\bultras\b|التراس|olympic committee|\bjeunesse sportif|\bassociation\b|الجمعية/;
 const REAL_SPORT = /piscine|\bpool\b|مسبح|omni.?sport|multi.?sport|متعددة الرياضات|olymp|tennis|padel|plong|diving|equestr|hippi|patinoire|\btir\b|complexe|five|foot center|urban foot|cityfoot|arena/;
@@ -50,6 +52,8 @@ export function classify(v, src, override) {
   const ownContact = !!(v.website || v.contact_instagram);
   // Someone at Purday or its owner has already decided.
   if (v.organizer_id || v.last_curated_at) return out('keep', 'curated', 'checked by a person or run by its owner');
+
+  if (FORCES.test(n) || (FORCES.test(g) && !/musee|museum|متحف/.test(n))) return out('hide', 'members-only', 'a club for members of the armed forces, not open to visitors');
 
   // agencies are organisers, not places (they live in the agency directory)
   if (AGENCY.test(g) && c !== 'travel') return out('recategorise', 'agency', 'a travel agency: listed with agencies', 'travel');
@@ -75,7 +79,7 @@ export function classify(v, src, override) {
     if (/غير مسموح للسباحة/.test(n)) return out('hide', 'unsafe', 'its own name says swimming is not allowed');
     if (GENERIC_OUTDOOR.test(n)) return reviews < 30 ? out('hide', 'map-point', 'an unnamed point on the map') : out('verify', 'name', 'a real place that needs its proper name');
     if (c === 'tourism' && /\bplage|beach|شاطئ/.test(n) && !/salle|club/.test(n)) return out('recategorise', 'beach', 'a beach', 'outdoor');
-    if (c === 'outdoor' && /salle des fetes/.test(n)) return out('verify', 'conflict', 'a wedding hall, not a beach or park');
+    if (c === 'outdoor' && /salle des fetes/.test(n)) return out('hide', 'not-a-place', 'a wedding hall, hired for private events');
   }
   if (c === 'nightlife') {
     if (/spa et bien|club de (sport|gym)/.test(g)) return out('recategorise', 'wellness', 'a spa or gym', 'wellness');

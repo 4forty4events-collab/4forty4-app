@@ -45,7 +45,6 @@ const FILES = [
   'lib/architect/day.js',
   'lib/architect/intents.js',
   'lib/architect/outingLink.js',
-  'lib/images/derivativeIndex.js',
 ];
 for (const f of FILES) {
   const { code } = babel.transformFileSync(f, {

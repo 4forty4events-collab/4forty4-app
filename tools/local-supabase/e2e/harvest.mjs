@@ -9,8 +9,8 @@ const ld = (o) => `<script type="application/ld+json">${JSON.stringify({ '@conte
 const pages = {
   '/robots.txt': () => 'User-agent: *\nDisallow: /prive/',
   '/agenda': () => `<a href="/e/chaabi">Nuit chaabi au Bastion</a> ${dmy(6)}, 20h30 — ${price} DA <a href="/e/djanet">Trip to Djanet</a> ${dmy(9)} 5 jours / 4 nuits 45 000 DA <a href="/e/vieux">Vieux concert</a> ${dmy(-40)} <a href="/e/annule">Soirée annulée du port</a> ${dmy(7)} ANNULÉ <a href="/e/clash">Gala de printemps</a> ${dmy(12)}`,
-  '/e/chaabi': () => ld({ name: 'Nuit chaabi au Bastion', startDate: `${day(6)}T20:30`, endDate: `${day(6)}T23:30`, eventStatus: cancelled ? 'https://schema.org/EventCancelled' : 'https://schema.org/EventScheduled', location: { name: 'Bastion 23', address: { addressLocality: 'Alger' } }, offers: { price: price.replace(' ', ''), priceCurrency: 'DZD' } }),
-  '/e/djanet': () => `<h1>Trip to Djanet</h1> Départ ${dmy(9)}`, '/e/annule': () => `<h1>Soirée annulée du port</h1> ${dmy(7)} ANNULÉ`, '/e/clash': () => ld({ name: 'Gala de printemps', startDate: `${day(13)}T19:00` }),
+  '/e/chaabi': () => `<h1>Nuit chaabi au Bastion</h1><p>${dmy(6)} de 20h30 à 23h30</p><p>Bastion 23, Alger</p><p>${price} DA</p>${cancelled ? '<p>ANNULÉ</p>' : ''}` + ld({ name: 'Nuit chaabi au Bastion', startDate: `${day(6)}T20:30`, endDate: `${day(6)}T23:30`, eventStatus: cancelled ? 'https://schema.org/EventCancelled' : 'https://schema.org/EventScheduled', location: { name: 'Bastion 23', address: { addressLocality: 'Alger' } }, offers: { price: price.replace(' ', ''), priceCurrency: 'DZD' } }),
+  '/e/djanet': () => `<h1>Trip to Djanet</h1><p>5 jours / 4 nuits</p><p>Départ : ${dmy(9)}</p><p>Retour : ${dmy(13)}</p><p>Prix : 45 000 DA</p>`, '/e/annule': () => `<h1>Soirée annulée du port</h1> ${dmy(7)} ANNULÉ`, '/e/clash': () => ld({ name: 'Gala de printemps', startDate: `${day(13)}T19:00` }),
   '/prive/agenda': () => 'secret', '/loin': null,
 };
 const site = http.createServer((q, r) => { hits.push(q.url); if (q.url === '/loin') { r.writeHead(302, { location: 'http://127.0.0.1:54321/rest/v1/' }); return r.end(); } const p = pages[q.url]; r.writeHead(p ? 200 : 404, { 'content-type': 'text/html; charset=utf-8' }); r.end(p ? p() : 'no'); }).listen(9110, '127.0.0.1');
@@ -50,7 +50,7 @@ ok('publish', 'the chosen events are published, after a confirmation', await ava
 ok('publish', 'another person finds them on Events', await bob.sees('Nuit chaabi au Bastion', 12000) && await bob.sees('Trip to Djanet'));
 ok('publish', 'the source and organiser stay attached', psql(`select source_name||'|'||(organiser_id is not null)||'|'||source_url from events where title like 'Nuit%'`) === `Test Bastion Prod|true|${base}/e/chaabi`);
 ok('publish', 'publishing the same find twice adds nothing', (await avaC.rpc('publish_finds', { p_items: psql(`select string_agg(id::text, ',') from event_finds where state='published'`).split(',') })).data?.every((x) => x.result === 'already') && psql('select count(*) from events') === '2');
-ok('publish', 'a cancelled find cannot be published', (await avaC.rpc('publish_finds', { p_items: [psql(`select id from event_finds where title like 'Soir%'`)] })).data?.[0]?.result === 'cancelled');
+ok('publish', 'a cancelled find cannot be published', (await avaC.rpc('publish_finds', { p_items: [psql(`select id from event_finds where title like 'Soir%'`)], p_reason: 'test' })).data?.[0]?.result === 'cancelled');
 ok('publish', 'an ordinary account cannot publish', !!(await dan.rpc('publish_finds', { p_items: [] })).error);
 await btn(/^Needs a look/); await A.getByRole('checkbox', { name: 'Select Soirée annulée du port' }).click(); await btn(/^Reject$/); await ava.sees('1 rejected');
 r = await fn(avaC, { action: 'scan', organiserIds: [oid('Bastion Prod')] });
@@ -67,7 +67,7 @@ await tab('History'); ok('history', 'every scan is listed', await ava.sees('Rech
 await bob.go('/organisers'); ok('directory', 'the directory opens and counts what it lists', await bob.sees(/\d+ organisers/)); await bob.shot('h06-organisers');
 await bob.page.getByLabel('Search by name or town').fill('test bastion'); await bob.page.getByText('Test Bastion Prod').click();
 ok('directory', 'an organiser shows its coming events', await bob.sees('Trip to Djanet')); await bob.shot('h07-organiser');
-await bob.page.getByText('Trip to Djanet').filter({ visible: true }).last().click(); ok('directory', 'and an event leads back to its organiser', await bob.sees('About this organiser')); await bob.shot('h08-event');
+await bob.page.getByText('Trip to Djanet').filter({ visible: true }).last().click(); ok('directory', 'and an event leads back to its organiser', await bob.sees('Organised by Test Bastion Prod')); await bob.shot('h08-event');
 // agencies: not suggested as places, still found when asked for
 psql(`delete from venues where name like 'Zz %'; insert into venues (name, market, category, city, latitude, longitude, is_stub) values ('Zz Agence Test', 'DZ', 'travel', 'Algiers', 36.7601, 3.0502, false), ('Zz Cafe Test', 'DZ', 'cafe', 'Algiers', 36.7602, 3.0503, false)`);
 const disc = async (p) => { const { data, error } = await anon.rpc('discover', { p_market: 'DZ', p_limit: 100, p_kinds: ['venue'], ...p }); if (error) throw error; return data.some((x) => /Zz Agence/.test(JSON.stringify(x))) + `/${data.length}`; };
@@ -79,7 +79,7 @@ ok('page', 'no script errors, nothing left the machine', consoleErrors.length ==
 const due = async (secret = 'local-scheduler-secret', body = { action: 'due' }) => { const r2 = await fetch('http://127.0.0.1:9103/', { method: 'POST', headers: { 'content-type': 'application/json', 'x-scheduler-secret': secret }, body: JSON.stringify(body) }); return { status: r2.status, ...(await r2.json()) }; };
 const set = (s) => psql(`update harvest_settings set ${s}`); const num = (q) => Number(psql(q));
 psql(`update organiser_directory set next_check_at = now() + interval '9 days'; delete from events; delete from event_finds; delete from event_scans`); cancelled = false;
-const only = (n) => psql(`update organiser_directory set next_check_at = case when name = 'Test ${n}' then null else now() + interval '9 days' end`);
+const only = (n) => psql(`update organiser_directory set page_hash = null, next_check_at = case when name = 'Test ${n}' then null else now() + interval '9 days' end`);
 only('Bastion Prod'); set('enabled = false, auto_publish = false');
 r = await due(); ok('schedule', 'does nothing while the switch is off', r.off === true && num('select count(*) from event_scans') === 0);
 ok('schedule', 'a wrong secret is refused', (await due('guess')).status === 401); ok('schedule', 'the secret opens nothing else', (await due(undefined, { action: 'scan', organiserIds: [oid('Bastion Prod')] })).status === 401); ok('schedule', 'an admin session cannot pose as the schedule', (await fn(avaC, { action: 'due' })).status === 400);

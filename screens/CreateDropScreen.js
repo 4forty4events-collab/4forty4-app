@@ -57,6 +57,7 @@ export default function CreateDropScreen({ navigation }) {
 
   const [submitting, setSubmitting] = useState(false);
   const [uploading, setUploading] = useState(false);
+  const [link, setLink] = useState('');
   const [notice, setNotice] = useState(null);
   const [error, setError] = useState(null);
 
@@ -84,22 +85,24 @@ export default function CreateDropScreen({ navigation }) {
     const dropAt = new Date(Date.now() + hours * 3600e3);
     const endsAt = days > 0 ? new Date(dropAt.getTime() + days * 86400e3) : null;
 
+    if (link.trim() && !/\/p\/(venue|event)\/[0-9a-f-]{36}/i.test(link)) { setError('That is not the address of a Purday place or event.'); return; }
     setSubmitting(true);
     try {
       await createDrop({
         market, title, teaser, venueName, category,
         coverImageUrl, allocation: alloc,
         dropAt: dropAt.toISOString(),
-        endsAt: endsAt ? endsAt.toISOString() : null,
+        endsAt: endsAt ? endsAt.toISOString() : null, link,
       });
       setNotice(hours > 0 ? `Drop created — goes live in ${hours}h.` : 'Drop created — live now.');
-      setTitle(''); setTeaser(''); setVenueName(''); setCoverImageUrl('');
+      setLink(''); setTitle(''); setTeaser(''); setVenueName(''); setCoverImageUrl('');
       loadList();
     } catch (e) {
       const m = e?.message || '';
       if (m === 'NOT_ADMIN') setError('You are not an admin.');
       else if (m === 'TITLE_REQUIRED') setError('Title is required.');
       else if (m === 'BAD_ALLOCATION') setError('Allocation must be a positive number.');
+      else if (m === 'LINK') { setError('The drop was created, but its place or event could not be linked.'); loadList(); }
       else setError('Could not create the drop. Try again.');
     } finally {
       setSubmitting(false);
@@ -150,6 +153,7 @@ export default function CreateDropScreen({ navigation }) {
         <Field label="TITLE" value={title} onChangeText={setTitle} placeholder="Rooftop Secret Set — Algiers" />
         <Field label="TEASER (shown while veiled)" value={teaser} onChangeText={setTeaser} placeholder="A hidden rooftop. One night. 44 spots." multiline />
         <Field label="VENUE / LOCATION LABEL" value={venueName} onChangeText={setVenueName} placeholder="Undisclosed · Algiers" />
+        <Field label="PURDAY ADDRESS OF THE PLACE OR EVENT (purday.app/p/...)" value={link} onChangeText={setLink} placeholder="https://purday.app/p/event/..." />
         <Field label="CATEGORY" value={category} onChangeText={setCategory} placeholder="nightlife" />
         <View style={styles.field}>
           <AppText variant="meta" color={colors.textLo}>COVER IMAGE</AppText>

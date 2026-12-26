@@ -64,4 +64,8 @@ r = await scanOrganiser({ website: 'https://a.dz/', kind: 'agency' }, { ...site(
 const a = { source_url: 'https://a.dz/1', title: 'Cirque Nour 2', start_date: '2026-12-26', end_date: '2026-12-27', city: 'Oran', category: 'culture', notes: [] }; const b = { ...a, source_url: 'https://b.dz/9', title: 'Spectacle pour enfants « Cirque Nour 2 »', start_date: '2026-12-27', end_date: null };
 assert.deepEqual([verdictFor(b, { events: [], items: [a] }).verdict, verdictFor({ ...b, city: 'Annaba' }, { events: [], items: [a] }).verdict], ['duplicate', 'new']);
 assert.equal(verdictFor({ ...b, title: 'Magic show', start_time: '15:00', place: 'Salle Nour' }, { events: [], items: [{ ...a, title: 'Spectacle de magie', start_date: '2026-12-27', start_time: '15:00', place: 'SALLE NOUR' }] }).note, 'possible_duplicate');
+{ // one agency's site, two titles for the same coach; another return date is another trip
+  const o = { source_url: 'https://h.dz/a', title: 'Ghardaïa, Zelfana et El Guerara', category: 'tourism', start_date: '2026-12-29', end_date: '2027-01-01', destination: 'Ghardaïa', price: 24000, notes: [], event_status: 'scheduled' }; const q = { ...o, source_url: 'https://h.dz/b', title: 'Safari à Guerrara en bus' };
+  assert.equal(verdictFor(q, { events: [], items: [o] }).note, 'same_offer'); assert.equal(verdictFor({ ...q, end_date: '2027-01-02' }, { events: [], items: [o] }).verdict, 'new'); assert.equal(verdictFor({ ...q, source_url: 'https://other.dz/b' }, { events: [], items: [o] }).verdict, 'new');
+}
 console.log('finder: all passed');

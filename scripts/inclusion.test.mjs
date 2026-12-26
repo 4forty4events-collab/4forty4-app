@@ -10,6 +10,9 @@ assert.equal(d('Sunny apartment near the beach', 'outdoor', null), 'hide'); asse
 assert.equal(d('Garmin Algerie', 'hotel', 'Fournisseur de GPS', 81), 'hide'); assert.equal(d('Hammam saad', 'wellness', 'Siège social', 2), 'verify'); // name disagrees: a person decides
 assert.equal(d('Take off travel', 'tourism', 'Voyagiste', 2), 'recategorise:travel'); assert.equal(d('Infinity gym', 'sports', 'Salle de gym', 58), 'recategorise:wellness'); assert.equal(d('Rmila Beach', 'tourism', 'Attraction touristique', 25), 'recategorise:outdoor');
 assert.equal(d('Stade', 'sports', 'Stade', 3, { organizer_id: 'x' }), 'keep'); assert.equal(d('Stade', 'sports', 'Stade', 3, { last_curated_at: '2026-01-01' }), 'keep');
+// members of the armed forces only: out. The army in a museum's or a restaurant's name: in.
+for (const [n, c, g] of [['National Army Club', 'hotel', 'رابطة القوات المسلحة'], ['Cercle de garnison', 'restaurant', null], ['Mess des officiers', 'restaurant', 'Restaurant'], ['نادي الضباط', 'culture', null]]) assert.equal(d(n, c, g, 700), 'hide', n);
+for (const [n, c, g] of [["Musée central de l'Armée", 'culture', 'Musée'], ['متحف الجيش', 'culture', 'رابطة القوات المسلحة'], ['Army Burger', 'restaurant', 'Restaurant'], ["Place de l'Armée", 'tourism', 'Attraction touristique'], ['Club des Pins', 'outdoor', 'Plage']]) assert.equal(d(n, c, g, 700), 'keep', n);
 const p = (id, name, latitude, s = 0) => ({ id, name, category: 'cafe', latitude, longitude: 3, s });
 assert.deepEqual(duplicates([p('a', 'Café Tonton', 36.7, 1), p('b', 'Tonton', 36.7005, 5), p('c', 'Tonton', 36.8)], (x) => x.s).map((x) => [x.row.id, x.keep.id]), [['a', 'b']]);
 console.log('inclusion: all passed');
