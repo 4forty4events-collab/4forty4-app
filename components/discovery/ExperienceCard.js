@@ -1,3 +1,4 @@
+import { isFromPrice } from '../../lib/architect/day';
 import React from 'react';
 import { formatMoney } from '../../lib/money';
 import { View, Pressable, StyleSheet } from 'react-native';
@@ -39,6 +40,7 @@ function priceLine(item, tr = (k) => ({ 'ui.free': 'Free', 'ui.pp': '/pp' }[k]))
   // An estimate of zero is a missing price, not a free place.
   if (item.pricePerPerson != null && !(item.priceEstimated && Number(item.pricePerPerson) === 0)) {
     const cur = item.currency ?? (item.market === 'ZW' ? 'USD' : 'DZD');
+    if (isFromPrice(item)) return tr('exc.from', { p: formatMoney(item.pricePerPerson, cur) });
     return `${item.priceEstimated ? '≈ ' : ''}${formatMoney(item.pricePerPerson, cur)}${tr('ui.pp')}`;
   }
   return null;

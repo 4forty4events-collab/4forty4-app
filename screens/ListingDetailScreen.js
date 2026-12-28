@@ -1,3 +1,4 @@
+import { isFromPrice } from '../lib/architect/day';
 import React, { useCallback, useEffect, useState } from 'react';
 import { leave } from '../lib/leave';
 import {
@@ -764,7 +765,7 @@ export default function ListingDetailScreen({ route, navigation }) {
             {isEvent && price && <AppText variant="num" color={colors.accent} style={styles.priceNum}>{price}</AppText>}
             {perPersonPrice && (
               <AppText variant="num" color={colors.accent} style={styles.priceNum}>
-                {perPersonPrice} <AppText variant="caption" color={colors.textLo}>{t('place.perPerson')}</AppText>
+                {isFromPrice(item) ? t('exc.from', { p: perPersonPrice }) : <>{perPersonPrice} <AppText variant="caption" color={colors.textLo}>{t('place.perPerson')}</AppText></>}
               </AppText>
             )}
           </View>

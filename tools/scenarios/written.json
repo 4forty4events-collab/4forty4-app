@@ -1,0 +1,328 @@
+[
+ {
+  "text": "escape game",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "games"
+   ]
+  }
+ },
+ {
+  "text": "glace",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "sweet"
+   ]
+  }
+ },
+ {
+  "text": "quiet cafe",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "coffee"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "hammam pour femmes",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "hammam"
+   ]
+  }
+ },
+ {
+  "text": "sushi hydra",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "sushi"
+   ],
+   "a": "hydra"
+  }
+ },
+ {
+  "text": "kebab bab ezzouar",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "grill"
+   ],
+   "a": "babezzouar"
+  }
+ },
+ {
+  "text": "قهوة في القبة",
+  "lang": "ar",
+  "from": "written",
+  "expect": {
+   "k": [
+    "coffee"
+   ],
+   "a": "kouba"
+  }
+ },
+ {
+  "text": "win nakel fi cheraga",
+  "lang": "dz",
+  "from": "written",
+  "expect": {
+   "k": [
+    "food"
+   ],
+   "a": "cheraga"
+  }
+ },
+ {
+  "text": "something to do in El Harrach",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "a": "elharrach"
+  }
+ },
+ {
+  "text": "resto pas cher Bordj El Kiffan",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "food"
+   ],
+   "a": "bordjelkiffan",
+   "c": 1
+  }
+ },
+ {
+  "text": "coffee between 15:00 and 17:00 in Belouizdad",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "coffee"
+   ],
+   "a": "belouizdad",
+   "t": "15:00"
+  }
+ },
+ {
+  "text": "dinner in Kouba tomorrow at 20:00 for 4 people",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "dinner"
+   ],
+   "a": "kouba",
+   "d": "2026-12-29",
+   "t": "20:00",
+   "n": 4
+  }
+ },
+ {
+  "text": "déjeuner à Hussein Dey vendredi",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "lunch"
+   ],
+   "a": "husseindey",
+   "d": "2027-01-01"
+  }
+ },
+ {
+  "text": "restaurant but not pizza",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "food"
+   ],
+   "x": [
+    "pizza"
+   ]
+  }
+ },
+ {
+  "text": "resto sans fast food, pas de burger",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "food"
+   ],
+   "x": [
+    "burger"
+   ]
+  }
+ },
+ {
+  "text": "something fun but no escape game",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "x": [
+    "games"
+   ]
+  }
+ },
+ {
+  "text": "day trip outside Algiers by car",
+  "lang": "en",
+  "from": "written",
+  "expect": {}
+ },
+ {
+  "text": "sortie hors d'Alger avec les enfants samedi",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "w": "family",
+   "d": "2027-01-02"
+  }
+ },
+ {
+  "text": "new year's eve dinner for two",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "dinner"
+   ],
+   "n": 2,
+   "d": "2026-12-31"
+  }
+ },
+ {
+  "text": "réveillon du nouvel an à Alger",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "d": "2026-12-31"
+  }
+ },
+ {
+  "text": "سهرة رأس السنة",
+  "lang": "ar",
+  "from": "written",
+  "expect": {
+   "d": "2026-12-31"
+  }
+ },
+ {
+  "text": "bored",
+  "lang": "en",
+  "from": "written",
+  "expect": {}
+ },
+ {
+  "text": "je m'ennuie",
+  "lang": "fr",
+  "from": "written",
+  "expect": {}
+ },
+ {
+  "text": "مليت من الدار",
+  "lang": "dz",
+  "from": "written",
+  "expect": {}
+ },
+ {
+  "text": "rainy sunday afternoon with kids",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "w": "family",
+   "s": "indoor",
+   "d": "2027-01-03"
+  }
+ },
+ {
+  "text": "museum then lunch in the Casbah",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "museum",
+    "lunch"
+   ],
+   "a": "casbah"
+  }
+ },
+ {
+  "text": "plage et poisson à Aïn Benian",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "beach",
+    "fish"
+   ]
+  }
+ },
+ {
+  "text": "walk by the sea then ice cream",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "walk",
+    "sweet"
+   ]
+  }
+ },
+ {
+  "text": "under 1000 DZD lunch Bab El Oued",
+  "lang": "en",
+  "from": "written",
+  "expect": {
+   "k": [
+    "lunch"
+   ],
+   "b": 1000,
+   "a": "babeloued"
+  }
+ },
+ {
+  "text": "petit déjeuner ouvert tôt à Dely Ibrahim",
+  "lang": "fr",
+  "from": "written",
+  "expect": {
+   "k": [
+    "breakfast"
+   ],
+   "a": "delyibrahim"
+  }
+ },
+ {
+  "text": "gym for women in Birkhadem",
+  "lang": "en",
+  "from": "written",
+  "expect": {}
+ },
+ {
+  "text": "نحوس على مسمكة رخيصة",
+  "lang": "dz",
+  "from": "written",
+  "expect": {
+   "k": [
+    "fish"
+   ],
+   "c": 1
+  }
+ }
+]
