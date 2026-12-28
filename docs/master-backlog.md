@@ -1,13 +1,94 @@
 # Purday master backlog
 
-One prioritised list for the whole product. Updated as work lands; nothing here is claimed
-beyond the evidence column. Status: **Done (prod)** live on purday.app · **Done (preview)**
-merged on `design/foundation`, on prelaunch previews, awaiting a release candidate ·
-**Open** · **Blocked** (needs owner action, credentials or money) · **Needs approval**
-(production migration or data change).
+One list for the whole product. **Part 1** is everything still to do, each with its state,
+what it waits for and how we will know it is finished. **Part 2** is the record of what was
+delivered, item by item, with evidence; its numbers never change.
 
-Production today: Cloudflare deployment `77ff78c8` = `release/discover-rc3` @ `1f11d41` (28 Dec 2026).
-Rollback: `11ca12b7` (= RC2).
+Nothing is called finished because code exists. The words mean:
+**Open** not started · **In work** · **Built** code exists, not fully tested ·
+**Tested** built and proved on this computer, not on purday.app · **Live** on purday.app and
+checked there · **Owner** waits for something only the owner can do · **Approval** a production
+change that needs a yes.
+
+Production today: Cloudflare deployment `77ff78c8` = `1f11d41` (28 Dec 2026), rollback `11ca12b7`.
+GitHub `master` = `1f11d41`, the same commit, since 28 Dec.
+
+Standing limits: scheduled collection, automatic publishing and agency watching stay off; no paid
+collection or service; no Google photo service; Import from Google not used until 56 is fixed; no
+Tipaza or Boumerdès import; call settings untouched; Google-origin covers are swapped, never
+removed together; no production database, data, function or web change without a new yes.
+
+# Part 1: still to do
+
+## A. The owner's instructions of 28 December
+
+These came as a short list. Only the list reached this project: any longer version written
+elsewhere has not been seen, so the acceptance criteria below are my reading of it.
+
+| # | Item | Status | Depends on | Finished when |
+|---|---|---|---|---|
+| 70 | Discover: "This evening" becomes "Around you"; Tonight stays | In work | nothing | between 17:00 and 21:00, and as "next" in the afternoon, the section reads Around you in EN, FR and AR; nearest first when the location is shared; says plainly when it is not; Tonight unchanged from 21:00; no second "Around you" on the page |
+| 71 | Discover: "View all" on every shelf, and better category browsing | In work | nothing | every shelf of places has View all; it opens the same list in full, pages to the end, survives a refresh and a shared link; kinds can be switched, sorted and limited to open now; phone and desktop; three languages |
+| 72 | Hidden gems without hotels | In work | nothing in the app; a database rule only if other apps read it | no hotel in Hidden gems on Discover, its View all, or the Feed, by stored category or by name; checked on the real catalogue |
+| 73 | Feed: photo-led editorial event posts, each event with its own look | In work | openly licensed photos, since 0 of 61 live events has one | events in the Feed lead with a picture or a designed poster; a photo of a destination says it is one and names its author; different kinds look different; same event always looks the same; no invented fact |
+| 74 | Outings: photo-led presentation | In work | 73 | organised outings and people's outings lead with the picture; facts readable without opening; no movement while loading |
+| 75 | Finished events leave public discovery by themselves; organisers keep their history | In work | nothing | one end rule for every public list, search, map, saved list and shelf, tested at the minute an event ends; page still opens and says it is over; organiser's page and organiser tools still list it |
+| 76 | Experience intelligence: plain-language search, filters, recommendations, combinations | In work | richer catalogue (50) sets the ceiling | a sentence in EN, FR or AR becomes filters the person can see and remove; results obey them; what cannot be known is said; "dinner then a view" gives a timed plan in that order; measured by 77 |
+| 77 | Persistent scenario library, run against the real catalogue | In work | nothing | library kept in the repository, grows without repeats, runs with one command, reports failures by cause, fixed ones stay fixed |
+| 78 | ChatGPT-assisted research, 48 hours, in the owner's browser | In work | ChatGPT's own limits and terms | what was asked and used is recorded; nothing private sent; nothing claimed that did not run. See the note under this table |
+| 79 | Feed is slow to open (over 8 s seen) | In work | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
+| 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | In work | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
+
+Note on 78: a session here does not stay awake for 48 hours, and OpenAI's terms forbid automatic
+extraction from ChatGPT, so an unattended two-day loop is not something to run on the owner's
+account. The library (77) does not depend on it.
+
+## B. Known faults and unfinished requests
+
+| # | Item | Status | Depends on | Finished when |
+|---|---|---|---|---|
+| 11, 20 | First visit still heavy (1.96 MB of script; about 15 catalogue calls) | Open, part live | 79 shares the cause | first words and last call measured again and lower |
+| 15 | Unknown addresses open Discover without a word | Open | explicit addresses for screens that only have automatic ones | a wrong address says so and offers Discover; no working address breaks on refresh |
+| 41 | Google Maps covers: replaced one at a time | Running: 24 done, 989 left | openly licensed or owners' photos | each swap looked at, credited, reversible; never hidden together |
+| 50 | Few opening hours (735), menus (39) and prices (6) among about 3,100 places | Open | owners, places' own sites, people's reports | the planner's real limit; count rises from first-party sources only |
+| 55 | About 2,640 public places never had a photo | Open | as 41 | as 41 |
+| 56 | Paid "Import from Google" copies Google photos without the photographer | Open | nothing | it stores no photo; proved by a test; stays unused until then |
+| 57 | A Dar Mustapha Pacha gallery photo is titled Dar Hassan Pacha; some descriptions show "&amp;amp;" | Open | Approval for the photo row | the app never shows raw entities; the row is corrected |
+| 60 | Demonstration video (5 to 8 minutes), a short version, script, captions, thumbnail | Open | the screens of section A settled | files delivered, showing only real screens |
+| 61 | Compare the AI model with OpenAI and Gemini | Open | Owner: an OpenRouter key on this computer; costs a little | table of the same requests on each model, with cost |
+| 62 | Live broadcasts | Open, plan only | a decision on cost | `docs/live-video-architecture.md` |
+| 63 | Direct and group chat: reply, edit, photos, typing, online or last seen, sending an outing | Open | Approval: database change | each works between two people, respects blocks, in groups too |
+| 64 | Tell people when an event they saved is cancelled, postponed or moved | Open | Approval: database change | one notice per change, only to those who saved it |
+| 65 | Radar: similar places, and why each is suggested | Open | nothing | each reason is a stored fact |
+| 66 | Maps still use public OpenStreetMap servers | Open | a tile provider: cost decision | `docs/infrastructure-backlog.md`, INFRA-1 |
+| 68 | Admin tools are English only | Open, low | nothing | same words check as the visitors' screens |
+| 69 | Nothing arrives while the site is closed (no web push) | Open | Owner: a real phone to prove it; Approval | a notice reaches a phone with the site closed |
+| 81 | `trip_messages` gives more table rights than it needs (row rules refuse them already) | Open | Approval | rights removed, chat suite passes |
+
+## C. Built and live, never proved in real use
+
+| # | Item | Status | Depends on | Finished when |
+|---|---|---|---|---|
+| 58 | Calls: no production call has ever connected (5 attempts, before the fix) | Owner | two people, two devices | one call of each kind connects; `calls.connected_at` is filled |
+| 82 | Real phones: iPhone, a modest Android, mobile networks. Browser phone sizes do not count | Owner | phones | list in `docs/calls-and-voice-handover.md` and the release notes done on each |
+| 83 | Group conversations: 0 exist in production | Owner | three real people | one group used for a day |
+| 23 | Voice notes: live but hidden | Owner | two `VOICE_R2_*` keys on the server | one note sent and heard on two phones |
+| 84 | Device notifications: 0 devices registered | Owner | native build, FCM and APNs | one notice received |
+| 85 | Exclusives: the shelf is live and empty | Owner | a real offer from a real place | one published and claimed |
+| 86 | Store payment details: real rows are shown to buyers | Owner | nothing | the owner confirms the accounts are theirs |
+
+## D. Supply and accounts only the owner can open
+
+| # | Item | Status | Depends on |
+|---|---|---|---|
+| 87 | Event supply: 61 now, 24 last beyond 3 January. Collection is off, so the list runs down | Owner | a yes to read organisers' pages again and publish what is checked |
+| 33 | "Timedouine Outdoor" has no date | Owner | its real date |
+| 34, 51 | Instagram reading | Owner | a Meta app: `IG_GRAPH_TOKEN`, `IG_BUSINESS_USER_ID` |
+| 42 | DZ Event's free official feed | Owner | an account there |
+| 88 | Tipaza, Boumerdès | On hold | an explicit go |
+| 89 | iPhone and Android apps | Not started for release | store accounts, 82 |
+
+# Part 2: record of what was delivered
 
 ## Evidence base (25 Dec 2026)
 
@@ -109,9 +190,9 @@ Rollback: `11ca12b7` (= RC2).
 | 56 | Paid "Import from Google" still copies Google photos into storage, without the photographer | Open (switch or change it before it is used again) | asks before it runs, since RC3 |
 | 57 | A gallery photo of Dar Mustapha Pacha is titled as Dar Hassan Pacha; some descriptions show "&amp;amp;" | Open | seen on 28 Dec |
 | 58 | No call in production has ever been recorded as connected (5 attempts, 26 Dec, before the fix) | Open: needs one real call between two people | `calls.connected_at` |
-| 59 | Feed sidebar "Coming up" shows 00:00 and events that began days ago | Open | seen live 28 Dec |
+| 59 | Feed sidebar "Coming up" shows 00:00 and events that began days ago | Now 80 | seen live 28 Dec |
 
-## Asked for and still not delivered (whole history reconciled 28 Dec)
+## Requests found undelivered on 28 Dec (current state in Part 1)
 
 Found by reading every request since 14 December against the code and production. Items already numbered above are not repeated.
 
@@ -124,7 +205,7 @@ Found by reading every request since 14 December against the code and production
 | 64 | Tell people when an event they saved is cancelled, postponed or moved | **Not built** | statuses are shown; no such notice exists |
 | 65 | Similar places and reasons in Radar | **Not built** | asked 24 and 25 Dec |
 | 66 | Map tiles and Around here still use public OpenStreetMap services | Open | INFRA-1, before real traffic |
-| 67 | `master` is 126 commits behind production | Open | fast-forward possible; owner's go |
+| 67 | `master` was 126 commits behind production | **Done** 28 Dec | fast-forwarded to `1f11d41`, the released commit; no deployment started |
 | 68 | Admin tools are English only | Open | visitors' screens are translated |
 | 69 | Nothing rings and no notice arrives while the site is closed (no web push) | **Not built** | no device is registered in `push_tokens` |
 
