@@ -50,6 +50,16 @@ t('events: on now vs starting soon', () => {
   assert.equal(rows.find((r) => r.id === 'now').timing.text, 'On now');
   assert.equal(rows.find((r) => r.id === 'soon').timing.text, 'Starts in 30 min');
 });
+t('an event with only a date never gets an hour', () => {
+  const [e] = R.buildResults({ catalog: [{ kind: 'event', id: 'd', name: 'd', category: 'culture', lat: 36.75, lng: 3.05, distance_m: 9, bearing_deg: 0, starts_at: '2026-12-15T23:00:00Z', ends_at: null }], now: new Date('2026-12-15T18:30:00Z') });
+  assert.equal(e.timing.tk, 'radar.tomorrow');
+});
+t('reasons are facts the row holds; similar places are the same kind, close, and not closed', () => {
+  const rows = R.buildResults({ now: NOW, catalog: [venue({ id: 'a', lat: 36.75, lng: 3.05, hours: allWeek('8 AM–11 PM'), d: 200 }), venue({ id: 'near', lat: 36.751, lng: 3.05 }), venue({ id: 'open', lat: 36.755, lng: 3.05, hours: allWeek('8 AM–11 PM') }), venue({ id: 'shut', lat: 36.7501, lng: 3.05, hours: allWeek('6 AM–10 AM') }), venue({ id: 'other', lat: 36.7502, lng: 3.05, category: 'hotel' }), venue({ id: 'far', lat: 36.80, lng: 3.05 })] });
+  const by = (id) => rows.find((r) => r.id === id);
+  assert.deepEqual(R.similarTo(rows, by('a')).map((x) => x.row.id), ['open', 'near']);
+  assert.ok(R.whyHere(by('a')).some((w) => w.tk === 'place.openNow')); assert.deepEqual(R.whyHere({ rating: 5, reviewCount: 3 }), []);
+});
 t('lanes: each result once, events first, closed standouts not promoted, OSM last', () => {
   const rows = R.buildResults({ catalog: [
     venue({ id: 'gem', gem: true, hours: allWeek('8 AM–11 PM'), d: 500 }),

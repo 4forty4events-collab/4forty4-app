@@ -11,12 +11,14 @@ import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
 import { Button } from '../components/ui/Button';
+import { eventWhen } from '../lib/events/status';
+import { intlLocale } from '../lib/i18n/intl';
 
 // Social (person-driven) types vs system (discovery-driven) types. Drives the tabs
 // and whether a row renders an actor avatar.
 const ACTIVITY_TYPES = new Set(['message', 'story_like', 'new_follower', 'trip_invite', 'trip_joined', 'trip_message', 'birthday', 'group_message', 'group_added', 'call_missed', 'message_request', 'tag_request', 'tag_accepted']);
 const TYPE_ICON = {
-  event_reminder: 'clock', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
+  event_reminder: 'clock', event_change: 'calendar', nearby_alert: 'pin', recommendation: 'spark', organizer_update: 'bell',
   radar_alert: 'radar', registration_closing: 'calendar', date_approaching: 'calendar', feedback_prompt: 'edit',
   message: 'comment', story_like: 'heart', new_follower: 'plus', trip_invite: 'compass', trip_joined: 'people', trip_message: 'comment', birthday: 'gift',
   group_message: 'people', group_added: 'people', call_missed: 'phone', message_request: 'comment', tag_request: 'people', tag_accepted: 'people',
@@ -35,7 +37,11 @@ function relativeTime(iso, t) {
 
 // The server writes these in English. When we know who acted, say it in the app's language.
 const PERSON_KEYS = { new_follower: 'ntf.follower', message: 'ntf.message', story_like: 'ntf.storyLike', trip_invite: 'ntf.invite', birthday: 'ntf.birthday', call_missed: 'call.missedFrom' };
-function wording(n, actor, t) {
+function wording(n, actor, t, locale) {
+  if (n.change?.change) {
+    const c = n.change; const at = (iso, known) => eventWhen({ startTime: iso, startTimeKnown: known, market: n.market }, locale);
+    return { title: t(`ntf.ev_${c.change}`, { e: c.event }), body: c.change === 'moved' && c.from && c.to ? t('ntf.ev_movedBody', { a: at(c.from, c.fromKnown), b: at(c.to, c.toKnown) }) : null };
+  }
   const key = n.type === 'message' && /request$/.test(n.title ?? '') ? 'ntf.request' : PERSON_KEYS[n.type];
   if (n.type === 'trip_joined' && actor?.name) return { title: t(n.others > 0 ? 'ntf.joinedN' : 'ntf.joined', { name: actor.name, n: n.others }), body: n.tripTitle ?? null };
   if (n.type === 'trip_message' && n.tripTitle) return { title: n.tripTitle, body: t('ntf.tripMsg') };
@@ -45,7 +51,7 @@ function wording(n, actor, t) {
 
 export default function NotificationsScreen({ navigation }) {
   const { session } = useSession();
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const userId = session?.user?.id ?? null;
 
   const [tab, setTab] = useState('all');
@@ -73,7 +79,7 @@ export default function NotificationsScreen({ navigation }) {
 
   const renderItem = ({ item: n }) => {
     const actor = n.actorId ? actors[n.actorId] : null;
-    const { title, body } = wording(n, actor, t);
+    const { title, body } = wording(n, actor, t, intlLocale(language));
     return (
       <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${n.isRead ? '' : `${t('pp.unread')}. `}${title}${body ? `. ${body}` : ''}`} style={[styles.card, !n.isRead && styles.cardUnread]} onPress={() => onPressItem(n)} activeOpacity={0.7}>
         {actor ? (

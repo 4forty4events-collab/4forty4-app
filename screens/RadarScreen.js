@@ -13,7 +13,7 @@ import { useIsFocused } from '@react-navigation/native';
 import { useSaveToggle, saveKey } from '../lib/useSaveToggle';
 import { SaveMark } from '../components/ui/SaveMark';
 import { useRadarAlertsSetting } from '../lib/radar/useRadarAlerts';
-import { RADIUS_OPTIONS, laneResults, categoriesIn, ageParts } from '../lib/radar/radarModel';
+import { RADIUS_OPTIONS, laneResults, categoriesIn, ageParts, similarTo, whyHere } from '../lib/radar/radarModel';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { formatDistance } from '../lib/geo';
 import { useUpdateSettings } from '../lib/profile/hooks';
@@ -357,14 +357,29 @@ export default function RadarScreen({ navigation }) {
     </View>
   );
 
+  const why = selected ? whyHere(selected) : []; const alike = selected ? similarTo(results, selected) : [];
   const selectedCard = selected ? (
-    <Pressable onPress={() => open(selected)} style={styles.selected} accessibilityRole="button">
-      <AppText variant="bodySemi" numberOfLines={1}>{selected.name}</AppText>
-      <AppText variant="meta" color={colors.textLo}>
-        {catLabel(selected.category)} · {selected.approxLocation ? t('radar.approx') : selected.distanceText}{selected.walkMins ? ` · ${t('radar.minWalk', { n: selected.walkMins })}` : ''}
-      </AppText>
-      <AppText variant="caption" color={colors.textMute}>{L(selected.sourceInfo)}</AppText>
-    </Pressable>
+    <View style={styles.selected}>
+      <Pressable onPress={() => open(selected)} style={styles.selectedMain} accessibilityRole="button">
+        <AppText variant="bodySemi" numberOfLines={1}>{selected.name}</AppText>
+        <AppText variant="meta" color={colors.textLo}>
+          {catLabel(selected.category)} · {selected.approxLocation ? t('radar.approx') : selected.distanceText}{selected.walkMins ? ` · ${t('radar.minWalk', { n: selected.walkMins })}` : ''}
+        </AppText>
+        {why.length ? <AppText variant="meta" color={colors.accent2}>{why.map((w) => t(w.tk, w.tv)).join(' · ')}</AppText> : null}
+        <AppText variant="caption" color={colors.textMute}>{L(selected.sourceInfo)}</AppText>
+      </Pressable>
+      {alike.length ? (
+        <View style={styles.alike}>
+          <AppText variant="label" color={colors.textLo}>{t('radar.similar')}</AppText>
+          {alike.map(({ row, apartM }) => (
+            <Pressable key={row.key} onPress={() => open(row)} style={styles.alikeRow} accessibilityRole="button">
+              <AppText variant="bodySemi" numberOfLines={1}>{row.name}</AppText>
+              <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{[t('radar.whySame', { kind: catLabel(row.category), d: formatDistance(apartM) }), ...whyHere(row).slice(0, 2).map((w) => t(w.tk, w.tv))].join(' · ')}</AppText>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+    </View>
   ) : null;
 
   const scopeBlock = (
@@ -431,5 +446,6 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
   dot: { width: 10, height: 10, borderRadius: 1 },
   rowAction: { minWidth: 36, minHeight: 36, alignItems: 'center', justifyContent: 'center' },
+  selectedMain: { minHeight: 44, gap: 2 }, alike: { marginTop: space.sm, paddingTop: space.sm, borderTopWidth: 1, borderTopColor: colors.line }, alikeRow: { minHeight: 44, justifyContent: 'center', paddingVertical: 6 },
   selected: { padding: space.md, borderRadius: radius.md, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.bgElevated, gap: 2 },
 });

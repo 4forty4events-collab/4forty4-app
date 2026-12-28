@@ -4,10 +4,8 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 // Admin-only. Pulls venues (restaurants, cafés, hotels, places) so we don't seed
 // them by hand. Events stay on the Instagram→AI pipeline. Cost discipline:
 //  • every Google call sends a tight X-Goog-FieldMask (extra fields bill higher).
-//  • each photo is fetched ONCE here and pushed to our own R2; we store the R2
-//    URL, never hot-link Google's photo for feed rendering.
-//  • only NEW venues (not already in our DB by google_place_id) get a photo
-//    fetched — a re-import of an area costs nothing for venues we already have.
+//  • no photo is asked for or stored: Google does not allow keeping one, and its
+//    photographer must be named. place-photo is the only route for those.
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -65,85 +63,6 @@ const PRICE_LEVEL_SMALLINT: Record<string, number> = {
   PRICE_LEVEL_EXPENSIVE: 3, PRICE_LEVEL_VERY_EXPENSIVE: 4,
 };
 
-// ── R2 upload (AWS SigV4, Web Crypto) — mirrors r2-presign, but the function
-// itself fetches the photo bytes and PUTs them, server-side. ───────────────────
-const enc = new TextEncoder();
-const hex = (buf: ArrayBuffer) =>
-  [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
-const sha256Hex = async (msg: string) =>
-  hex(await crypto.subtle.digest("SHA-256", enc.encode(msg)));
-async function hmac(key: ArrayBuffer | Uint8Array, msg: string): Promise<ArrayBuffer> {
-  const k = await crypto.subtle.importKey("raw", key, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  return crypto.subtle.sign("HMAC", k, enc.encode(msg));
-}
-const uriEncode = (s: string) =>
-  encodeURIComponent(s).replace(/[!*'()]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase());
-
-const EXT: Record<string, string> = {
-  "image/jpeg": "jpg", "image/jpg": "jpg", "image/png": "png", "image/webp": "webp",
-};
-
-async function presignPutUrl(opts: {
-  accountId: string; bucket: string; key: string; contentType: string;
-  accessKey: string; secretKey: string;
-}): Promise<string> {
-  const { accountId, bucket, key, contentType, accessKey, secretKey } = opts;
-  const host = `${accountId}.r2.cloudflarestorage.com`;
-  const region = "auto", service = "s3";
-  const now = new Date();
-  const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, "");
-  const dateStamp = amzDate.slice(0, 8);
-  const scope = `${dateStamp}/${region}/${service}/aws4_request`;
-  const canonicalUri = "/" + uriEncode(bucket) + "/" + key.split("/").map(uriEncode).join("/");
-  const signedHeaders = "content-type;host";
-  const query: Record<string, string> = {
-    "X-Amz-Algorithm": "AWS4-HMAC-SHA256",
-    "X-Amz-Credential": `${accessKey}/${scope}`,
-    "X-Amz-Date": amzDate,
-    "X-Amz-Expires": "300",
-    "X-Amz-SignedHeaders": signedHeaders,
-  };
-  const canonicalQs = Object.keys(query).sort()
-    .map((k) => `${uriEncode(k)}=${uriEncode(query[k])}`).join("&");
-  const canonicalHeaders = `content-type:${contentType}\nhost:${host}\n`;
-  const canonicalRequest = ["PUT", canonicalUri, canonicalQs, canonicalHeaders, signedHeaders, "UNSIGNED-PAYLOAD"].join("\n");
-  const stringToSign = ["AWS4-HMAC-SHA256", amzDate, scope, await sha256Hex(canonicalRequest)].join("\n");
-  const kDate = await hmac(enc.encode(`AWS4${secretKey}`), dateStamp);
-  const kRegion = await hmac(kDate, region);
-  const kService = await hmac(kRegion, service);
-  const kSigning = await hmac(kService, "aws4_request");
-  const signature = hex(await hmac(kSigning, stringToSign));
-  return `https://${host}${canonicalUri}?${canonicalQs}&X-Amz-Signature=${signature}`;
-}
-
-// Fetch a Google photo by its resource name, push to R2, return the public URL.
-// Returns null on any failure — a missing photo must not abort the whole import.
-async function importPhoto(photoName: string, apiKey: string, r2: {
-  accountId: string; bucket: string; accessKey: string; secretKey: string; publicBase: string;
-}): Promise<string | null> {
-  try {
-    // maxWidthPx caps the billed resolution; fetch follows the redirect to the bytes.
-    const mediaUrl = `https://places.googleapis.com/v1/${photoName}/media?maxWidthPx=1080&key=${apiKey}`;
-    const resp = await fetch(mediaUrl, { headers: { "X-Ios-Bundle-Identifier": IOS_BUNDLE_ID } });
-    if (!resp.ok) return null;
-    const ct = (resp.headers.get("content-type") ?? "image/jpeg").split(";")[0].trim();
-    const ext = EXT[ct] ?? "jpg";
-    const bytes = new Uint8Array(await resp.arrayBuffer());
-    if (bytes.byteLength === 0) return null;
-
-    const key = `listings/google/${crypto.randomUUID()}.${ext}`;
-    const uploadUrl = await presignPutUrl({
-      accountId: r2.accountId, bucket: r2.bucket, key,
-      contentType: ct, accessKey: r2.accessKey, secretKey: r2.secretKey,
-    });
-    const put = await fetch(uploadUrl, { method: "PUT", headers: { "content-type": ct }, body: bytes });
-    if (!put.ok) return null;
-    return `${r2.publicBase}/${key}`;
-  } catch {
-    return null;
-  }
-}
-
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
 
@@ -179,7 +98,7 @@ Deno.serve(async (req) => {
         "X-Goog-Api-Key": apiKey,
         "X-Ios-Bundle-Identifier": IOS_BUNDLE_ID,
         "X-Goog-FieldMask":
-          "places.id,places.displayName,places.formattedAddress,places.location,places.types,places.priceLevel,places.photos",
+          "places.id,places.displayName,places.formattedAddress,places.location,places.types,places.priceLevel",
       },
       body: JSON.stringify({ textQuery, regionCode, languageCode: "en" }),
     });
@@ -198,7 +117,7 @@ Deno.serve(async (req) => {
       Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
     );
 
-    // Which of these do we already have? Skip them entirely — no photo re-fetch.
+    // Which of these do we already have? Skip them entirely.
     const ids = places.map((p) => p.id).filter(Boolean);
     const { data: existing } = await admin
       .from("venues").select("google_place_id").in("google_place_id", ids);
@@ -213,18 +132,6 @@ Deno.serve(async (req) => {
       const level: string | undefined = p.priceLevel;
       const hasPrice = !!level && level in priceMap;
 
-      let coverImageUrl: string | null = null;
-      const photoName = p.photos?.[0]?.name;
-      if (photoName) {
-        coverImageUrl = await importPhoto(photoName, apiKey, {
-          accountId: Deno.env.get("R2_ACCOUNT_ID")!,
-          bucket: Deno.env.get("R2_BUCKET_NAME")!,
-          accessKey: Deno.env.get("R2_ACCESS_KEY_ID")!,
-          secretKey: Deno.env.get("R2_SECRET_ACCESS_KEY")!,
-          publicBase: Deno.env.get("R2_PUBLIC_BASE_URL")!.replace(/\/+$/, ""),
-        });
-      }
-
       rows.push({
         google_place_id: p.id,
         source: "google",
@@ -235,7 +142,8 @@ Deno.serve(async (req) => {
         category: mapCategory(p.types),
         market,
         city,
-        cover_image_url: coverImageUrl,
+        // No photo: Google's terms do not allow storing one, and its photographer must be named.
+        cover_image_url: null,
         is_stub: false,
         duration_days: 1,
         price_per_person: hasPrice ? priceMap[level!] : null,

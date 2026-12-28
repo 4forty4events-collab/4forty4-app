@@ -84,6 +84,7 @@ const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScre
 const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
 const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
 const PlacesScreen = lazyScreen(() => import('./screens/PlacesScreen'))
+const NotFoundScreen = lazyScreen(() => import('./screens/NotFoundScreen'))
 const OrganisersScreen = lazyScreen(() => import('./screens/OrganisersScreen'))
 const OrganiserScreen = lazyScreen(() => import('./screens/OrganiserScreen'))
 const FindEventsScreen = lazyScreen(() => import('./screens/FindEventsScreen'))
@@ -282,6 +283,30 @@ const linking = {
       About: 'about',
       Support: 'help',
       SignIn: 'sign-in',
+      // The rest had automatic addresses (/ScreenName); those keep working.
+      AddToPlan: { path: 'plans/add', alias: ['AddToPlan'] },
+      AdminIngest: { path: 'admin/add', alias: ['AdminIngest'] },
+      CollectionDetail: { path: 'collection', alias: ['CollectionDetail'] },
+      CreateDrop: { path: 'admin/drop', alias: ['CreateDrop'] },
+      CreatePlan: { path: 'plans/new', alias: ['CreatePlan'] },
+      Harvest: { path: 'admin/harvest', alias: ['Harvest'] },
+      ImportPlaces: { path: 'admin/import', alias: ['ImportPlaces'] },
+      Inbox: { path: 'admin/inbox', alias: ['Inbox'] },
+      ListingAnalytics: { path: 'organiser-tools/figures', alias: ['ListingAnalytics'] },
+      Manage: { path: 'admin/manage', alias: ['Manage'] },
+      MerchManager: { path: 'admin/store', alias: ['MerchManager'] },
+      MerchOrders: { path: 'admin/orders', alias: ['MerchOrders'] },
+      OrganizerHub: { path: 'organiser-tools', alias: ['OrganizerHub'] },
+      OrganizerProfileEditor: { path: 'organiser-tools/profile', alias: ['OrganizerProfileEditor'] },
+      ParseListingTest: { path: 'admin/read-caption', alias: ['ParseListingTest'] },
+      PhoneEntry: { path: 'sign-in/phone', alias: ['PhoneEntry'] },
+      PlanDetail: { path: 'plans/one', alias: ['PlanDetail'] },
+      Plans: { path: 'plans', alias: ['Plans'] },
+      ReviewListing: { path: 'admin/listing', alias: ['ReviewListing'] },
+      SeedVenues: { path: 'admin/seed', alias: ['SeedVenues'] },
+      VerifyOtp: { path: 'sign-in/code', alias: ['VerifyOtp'] },
+      Feed: { path: 'feed-old', alias: ['Feed'] },
+      NotFound: '*',
     },
   },
 }
@@ -290,7 +315,7 @@ const linking = {
 // navigation.setOptions({ title }) (place pages use the place's name).
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
-  Architect: 'Plan an outing', DailyPulse: 'Events', Excursions: 'Organised outings', Now: 'Right now', Places: 'Places', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
+  Architect: 'Plan an outing', DailyPulse: 'Events', Excursions: 'Organised outings', Now: 'Right now', Places: 'Places', NotFound: 'Page not found', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', MessageRequests: 'Message requests', TagRequests: 'Tag requests', Activity: 'Activity', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', Join: 'Invitation', BlueprintPreview: 'Plan to copy', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
@@ -477,6 +502,7 @@ function RootNavigator() {
         <Stack.Screen name="MerchOrders" component={MerchOrdersScreen} />
         <Stack.Screen name="About" component={AboutScreen} />
         <Stack.Screen name="Support" component={SupportScreen} />
+        <Stack.Screen name="NotFound" component={NotFoundScreen} />
       </Stack.Navigator>
       </View>
       </View>
