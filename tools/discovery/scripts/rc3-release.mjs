@@ -7,11 +7,13 @@ const write = (n, s) => fs.writeFileSync(path.join(root, 'release', n), s); cons
 const note = (field) => `insert into public.venue_attributions (venue_id, field, source, source_ref, licence, retrieved_at)\nselect id, '${field}', 'purday_review', why, null, now() from u\non conflict (venue_id, field) do update set source = excluded.source, source_ref = excluded.source_ref || ' | previous: ' || venue_attributions.source || ' ' || coalesce(venue_attributions.source_ref, ''), retrieved_at = excluded.retrieved_at;`;
 
 // 1. the queue: hidden or moved with a reason, the rest confirmed. Curated and claimed places are never touched.
-const queue = load('rc3/queue.json'); const by = (d) => queue.filter((x) => x.decision === d); const free = 'v.organizer_id is null and v.last_curated_at is null'; const covers = ['266ecea5-99ba-47ae-b275-e36c08a29f5c', 'af582a69-ac9a-459c-81ad-4a98bb26e82f'];
-write('rc3-catalogue.sql', `-- NOT APPLIED. ${by('hide').length} hidden, ${by('move').length} moved, ${by('keep').length} kept, 2 covers of unknown rights taken off display. Nothing is deleted. Undo: rc3-catalogue.rollback.sql
+const queue = load('rc3/queue.json'); const by = (d) => queue.filter((x) => x.decision === d); const free = 'v.organizer_id is null and v.last_curated_at is null';
+write('rc3-catalogue.sql', `-- NOT APPLIED. ${by('hide').length} hidden, ${by('move').length} moved, ${by('keep').length} kept (photos: rc3-photos.sql, which goes first). Nothing is deleted. Undo: rc3-catalogue.rollback.sql
 begin;
-create table if not exists public.rc3_venues_before as select id, is_stub, category, needs_review, cover_image_url from public.venues where id in (${[...queue.map((x) => x.id), ...covers].map(q).join(',')});
+create table if not exists public.rc3_venues_before as select id, is_stub, category, needs_review from public.venues where id in (${queue.map((x) => q(x.id)).join(',')});
 alter table public.rc3_venues_before enable row level security; revoke all on public.rc3_venues_before from anon, authenticated;
+create table if not exists public.rc3_notes_before as select a.* from public.venue_attributions a join public.rc3_venues_before b on b.id = a.venue_id where a.field in ('visibility', 'category', 'review');
+alter table public.rc3_notes_before enable row level security; revoke all on public.rc3_notes_before from anon, authenticated;
 with h(id, was, why) as (values
 ${rows(by('hide'), (x) => `${q(x.id)}::uuid, ${q(x.was)}, ${q(`${TAG} hidden (is_stub = true; record kept): ${x.why}`)}`)}),
 u as (update public.venues v set is_stub = true, needs_review = false from h where v.id = h.id and not v.is_stub and v.category = h.was and ${free} returning v.id, h.why)
@@ -24,21 +26,20 @@ with k(id, why) as (values
 ${rows(by('keep'), (x) => `${q(x.id)}::uuid, ${q(`${TAG} kept: ${x.why}`)}`)}),
 u as (update public.venues v set needs_review = false from k where v.id = k.id and v.needs_review and ${free} returning v.id, k.why)
 ${note('review')}
--- Two covers that came from Google Maps, with no licence on record: off display, address kept in rc3_venues_before.
-with u as (update public.venues v set cover_image_url = null from public.rc3_venues_before b where v.id = b.id and v.id in (${covers.map(q).join(',')}) and v.cover_image_url = b.cover_image_url and v.cover_image_url like '%/listings/google/%' returning v.id, ${q(`${TAG} taken off display: from Google Maps, no licence on record`)}::text why)
-${note('cover_review')}
 commit;
 `);
 write('rc3-catalogue.rollback.sql', `begin;
-update public.venues v set is_stub = b.is_stub, category = b.category, needs_review = b.needs_review, cover_image_url = coalesce(v.cover_image_url, b.cover_image_url) from public.rc3_venues_before b where v.id = b.id and v.last_curated_at is null;
-update public.venue_attributions set source_ref = 'undone: ' || source_ref where source_ref like '${TAG}%';
+update public.venues v set is_stub = b.is_stub, category = b.category, needs_review = b.needs_review from public.rc3_venues_before b where v.id = b.id and v.last_curated_at is null;
+delete from public.venue_attributions where source_ref like '${TAG}%';
+insert into public.venue_attributions select n.* from public.rc3_notes_before n join public.venues v on v.id = n.venue_id on conflict (venue_id, field) do nothing;
+drop table public.rc3_venues_before; drop table public.rc3_notes_before;
 commit;
 `);
 
 // 2. facts the first reading missed on events that are live
 const ev = load('rc3/events.json'); const set = (s) => [s.price ? `price = ${s.price}, currency = 'DZD', price_dzd = ${s.price}` : null, s.free ? `price = 0, currency = 'DZD', price_dzd = 0, is_free = true` : null, s.end ? `end_time = ('${s.end}'::date + 1)::timestamp at time zone 'Africa/Algiers', duration_days = ${s.days}` : null].filter(Boolean).join(', ');
 write('rc3-events.sql', `-- NOT APPLIED. ${ev.length} live events: a price, free entry or last day their own page states. Undo: rc3-events.rollback.sql\nbegin;\ncreate table if not exists public.rc3_events_before as select id, price, currency, price_dzd, is_free, end_time, duration_days from public.events where id in (${ev.map((x) => q(x.id)).join(',')});\nalter table public.rc3_events_before enable row level security; revoke all on public.rc3_events_before from anon, authenticated;\n${ev.map((x) => `update public.events set ${set(x.set)} where id = ${q(x.id)} and ${x.set.end ? 'duration_days = ' + (x.set.days - 1) : 'price is null'};`).join('\n')}\ncommit;\n`);
-write('rc3-events.rollback.sql', `begin;\nupdate public.events e set price = b.price, currency = b.currency, price_dzd = b.price_dzd, is_free = b.is_free, end_time = b.end_time, duration_days = b.duration_days from public.rc3_events_before b where e.id = b.id;\ncommit;\n`);
+write('rc3-events.rollback.sql', `begin;\nupdate public.events e set price = b.price, currency = b.currency, price_dzd = b.price_dzd, is_free = b.is_free, end_time = b.end_time, duration_days = b.duration_days from public.rc3_events_before b where e.id = b.id;\ndrop table public.rc3_events_before;\ncommit;\n`);
 
 // 3. agencies: profiles their own websites link to, and ones found by search (kept out of the public directory until a person looks)
 const NOT = new Set(load('rc3/not-theirs.json')); const dir = load('agencies/directory.json'); const taken = new Set(dir.map((d) => d.instagram).filter(Boolean)); const profiles = Object.entries(load('agencies/profiles.json')); const uses = {}; for (const [, p] of profiles) if (p.instagram) uses[p.instagram.value] = (uses[p.instagram.value] ?? 0) + 1;
@@ -58,7 +59,7 @@ ${rows(fresh, (a, first) => [a.name, a.kind, a.city, a.instagram, a.facebook, a.
 where not exists (select 1 from public.organiser_directory t where t.market = 'DZ' and (t.instagram = n.ig or lower(t.facebook) = lower(n.fb))) on conflict do nothing;
 commit;
 `);
-write('rc3-agencies.rollback.sql', `begin;\nupdate public.organiser_directory o set instagram = b.instagram, facebook = b.facebook, phone = b.phone, email = b.email, confidence = b.confidence, found_via = b.found_via, verification = b.verification from public.rc3_agencies_before b where o.id = b.id;\nupdate public.organiser_directory set status = 'hidden' where sources @> '["${TAG}"]'::jsonb; -- kept, out of sight: posts already read may point at them\ncommit;\n`);
+write('rc3-agencies.rollback.sql', `begin;\nupdate public.organiser_directory o set instagram = b.instagram, facebook = b.facebook, phone = b.phone, email = b.email, confidence = b.confidence, found_via = b.found_via, verification = b.verification from public.rc3_agencies_before b where o.id = b.id;\n-- ours alone go; one that an event, a find or a post already points at stays, hidden\ndelete from public.organiser_directory o where o.sources = '["${TAG}"]'::jsonb and not exists (select 1 from public.events e where e.organiser_id = o.id) and not exists (select 1 from public.event_finds f where f.organiser_id = o.id) and not exists (select 1 from public.agency_posts p where p.organiser_id = o.id);\nupdate public.organiser_directory set status = 'hidden' where sources @> '["${TAG}"]'::jsonb;\ndrop table public.rc3_agencies_before;\ncommit;\n`);
 
 // 4. where each menu came from and when it was read; what a place's own site says about its evenings and mornings
 const moments = load('rc3/moments.json');

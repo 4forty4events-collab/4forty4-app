@@ -3,6 +3,7 @@ import { leave } from '../lib/leave';
 import { View, TextInput, ScrollView, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { askPaid } from '../lib/paidAction';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
@@ -80,6 +81,9 @@ export default function SeedVenuesScreen({ navigation }) {
   const seed = async () => {
     if (!keyword.trim()) { setError('Enter a keyword, e.g. "restaurants" or "cafes".'); return; }
     if (!Number.isFinite(Number(lat)) || !Number.isFinite(Number(long))) { setError('Latitude and longitude must be numbers.'); return; }
+    askPaid('places', `Search “${keyword.trim()}” around ${city.trim() || market}.`, startSeed);
+  };
+  const startSeed = async () => {
     setLoading(true);
     setError(null);
     setResult(null);

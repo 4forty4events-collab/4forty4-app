@@ -9,6 +9,7 @@ import { useFocusEffect } from '@react-navigation/native';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
+import { askPaid } from '../lib/paidAction';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
@@ -51,6 +52,9 @@ export default function InboxScreen({ navigation }) {
       setPullError('Add at least one Instagram profile URL (one per line).');
       return;
     }
+    askPaid('posts', `Pull posts from ${profiles.length} ${profiles.length === 1 ? 'profile' : 'profiles'}.`, () => doPull(profiles));
+  };
+  const doPull = async (profiles) => {
     setPulling(true);
     setPullError(null);
     setPullResult(null);

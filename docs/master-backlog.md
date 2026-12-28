@@ -91,7 +91,7 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 38 | Misleading covers: 12 off, 2 replaced | **Live** 26 Dec | looked at one by one |
 | 39 | Agency offers: 12 of 695 "current" ones print a future departure | Done (local) | rules in `lib/offers.mjs` |
 | 40 | Discover by kind of day out; trips around Algeria | **Live** 26 Dec | EN, FR, AR |
-| 41 | Rights to the 1,092 covers from Google Maps | **Decision** (owner) | live since before this work |
+| 41 | Rights to the covers from Google Maps (1,089 places) | Done (RC3, not deployed): all off display, kept in a private register | **live in production until the release**. To bring one back: record who gave the right |
 | 42 | DZ Event has a free official API | **Blocked** (owner) | needs the owner's account; its pages are read meanwhile |
 | 43 | Covers are stored at full size (one is 4.1 MB) | **No change needed** | delivered as AVIF at the size shown: 16 KB on cards, 45 KB on pages (24 of 24 measured) |
 | 44 | Event reader: ranges without a year, per-departure price and return, hall in the text, repeats, contradictions | Done (RC3, not deployed) | 82 judged pages: nothing wrong published, 3 held too strictly |
@@ -102,6 +102,10 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 49 | About 510 invented category prices shown as "≈" | Done (RC3, not deployed) | hidden in the app, rows kept |
 | 50 | Few hours (735), menus (39) and prices (6) | Open: the planner's real limit | needs owners, menus read from own sites, or people's reports |
 | 51 | Instagram on a schedule | **Blocked** (owner) | Meta app: `IG_GRAPH_TOKEN`, `IG_BUSINESS_USER_ID` |
+| 52 | Outings page moved while loading (292 to 665 px), so taps missed | Done (RC3, not deployed) | fills in from the top; `steady.mjs`, four orders of slow answers |
+| 53 | A missing import builds without a word and crashes its screen | Guarded | `scripts/undefined-names.test.mjs` |
+| 54 | Paid admin actions started on one tap | Done (RC3, not deployed) | asks first, names the service |
+| 55 | 3,621 public places have no photo | Open | needs owners' own photos or openly licensed ones |
 
 ## Release candidates
 

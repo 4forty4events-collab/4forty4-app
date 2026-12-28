@@ -64,3 +64,13 @@ Tear down: `npx supabase stop --no-backup` (from this folder).
 | 12 | sender unsends | message gone for everyone, notification preview gone |
 | 13 | 1:1 messages and outing chat between ava and ben | unchanged |
 | 14 | rollback script on the populated database | succeeds; DMs, outings, notifications intact; app hides groups again |
+
+## Rehearsing a release and its undo
+
+On a throwaway copy of production (its structure and rows from a backup folder outside the repository, no network):
+
+    python tools/local-supabase/rehearse-release.py <backup folder>      # forward, checks, all the way back, forward again
+    python tools/local-supabase/rehearse-older-undo.py <backup folder>   # the steps released since 25 December (replaces row 14 above)
+    node tools/local-supabase/check-planner.mjs <backup folder>/after-release-venues.json
+
+The backup folder holds `public-data.json` (from `snapshot.sql`) and `structure.json` (from `structure.sql`; both queries are in `schema/backup/`).

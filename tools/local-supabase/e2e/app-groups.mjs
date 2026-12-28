@@ -103,7 +103,7 @@ ok(9, 'nothing new reaches his open thread', !(await dan.sees('dan has left', 25
 const t9 = Date.now(); const cleared = await dan.gone('hello 3', 40000);
 ok(9, 'his open thread empties', cleared && Date.now() - t9 < 15000, `${Math.round((Date.now() - t9) / 1000)} s after removal`); await dan.shot('09-removed-dan');
 ok(9, 'and says the group is gone', await dan.sees("This group no longer exists, or you've left it.", 3000));
-await dan.go('/messages'); await dan.sees('Ava Test'); ok(9, 'the group is out of his inbox', await dan.text(G).count() === 0);
+await dan.go('/messages'); await dan.sees('Ava Test'); { const t9 = Date.now(); while (await dan.text(G).count() && Date.now() - t9 < 3000) await sleep(100); ok(9, 'the group is out of his inbox', await dan.text(G).count() === 0, `${Date.now() - t9} ms after the inbox showed`); }
 
 // 11: rate limit, as displayed
 const sent = Number(psql(`select count(*) from group_messages where sender_id='${id('ava')}' and created_at > now() - interval '1 minute'`));

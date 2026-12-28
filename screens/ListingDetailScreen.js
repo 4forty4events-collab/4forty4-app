@@ -34,6 +34,7 @@ import { EveningFromHere } from '../components/moment/EveningFromHere';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyOrganizers, useClaimVenue } from '../lib/organizer/hooks';
 import { ReportModal } from '../components/safety/ReportModal';
+import { askPaid } from '../lib/paidAction';
 import { supabase } from '../lib/supabase';
 import { AppText, colors, space, radius, useLayout, tint } from '../lib/theme';
 import { GettingThere } from '../components/listing/GettingThere';
@@ -550,7 +551,8 @@ export default function ListingDetailScreen({ route, navigation }) {
     }
   };
 
-  const enrich = async () => {
+  const enrich = () => askPaid('places', `Collect the details of ${item.title ?? 'this place'} again.`, startEnrich);
+  const startEnrich = async () => {
     setEnriching(true);
     setEnrichStatus('Starting…');
     enrichTriesRef.current = 0;

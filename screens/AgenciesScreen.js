@@ -6,6 +6,7 @@ import { leave } from '../lib/leave';
 import { useMarket } from '../providers/MarketProvider';
 import { useSession } from '../providers/SessionProvider';
 import { addAgency, collectPosts, eventReport, listAgencies, listPosts, pastePost, setOrganiserStatus, updateOrganiser } from '../lib/organisers/organisersRepository';
+import { askPaid } from '../lib/paidAction';
 import { FAIL, PROBLEM, reason } from '../lib/organisers/adminWords';
 import { AppText, colors, radius, space, useLayout } from '../lib/theme';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
@@ -30,7 +31,7 @@ const Line = ({ children }) => <AppText variant="meta" color={colors.textLo}>{ch
 
 function Agency({ o, open, onOpen, run, busy }) {
   const posts = useQuery({ queryKey: ['agencyPosts', o.id], queryFn: () => listPosts(o.id), enabled: open }); const [paste, setPaste] = useState(null); const failing = o.postsTriedAt && (!o.postsReadAt || o.postsTriedAt > o.postsReadAt) && FAIL[o.postsResult];
-  const collect = () => run(o.id, async () => { const r = await collectPosts([o.id]); return r.failures.length ? `${o.name}: ${reason(r.failures[0].reason)}.` : `${o.name}: ${said(r.counts)}.`; });
+  const collect = () => askPaid('posts', `Collect the latest posts of ${o.name}.`, () => run(o.id, async () => { const r = await collectPosts([o.id]); return r.failures.length ? `${o.name}: ${reason(r.failures[0].reason)}.` : `${o.name}: ${said(r.counts)}.`; }));
   const sendPaste = () => run(o.id, async () => { const r = await pastePost({ organiserId: o.id, ...paste }); setPaste(null); return `${o.name}: ${said(r.counts)}.`; });
   return (
     <View style={styles.row}>
@@ -44,7 +45,7 @@ function Agency({ o, open, onOpen, run, busy }) {
           {o.about || o.foundVia ? <Line>{[o.foundVia ? `Found: ${o.foundVia}` : null, o.confidence != null ? `match ${Math.round(o.confidence * 100)}%` : null, o.about].filter(Boolean).join('. ')}</Line> : null}
           <View style={styles.line}>{[o.instagram ? ['Instagram', `https://www.instagram.com/${o.instagram}/`] : null, o.facebook ? ['Facebook', o.facebook] : null, o.website ? ['Website', o.website] : null].filter(Boolean).map(([l, u]) => <Pressable key={l} accessibilityRole="link" onPress={() => Linking.openURL(u)} style={styles.link}><AppText variant="label" color={colors.accent2}>{l}</AppText></Pressable>)}</View>
           <View style={styles.line}>
-            <Button full={false} label="Collect latest posts" disabled={!o.instagram || !!busy} loading={busy === o.id} onPress={collect} />
+            <Button full={false} label="Collect latest posts (can cost money)" disabled={!o.instagram || !!busy} loading={busy === o.id} onPress={collect} />
             <Button full={false} variant="secondary" label="Paste a post" onPress={() => setPaste(paste ? null : { url: '', caption: '', postedAt: '' })} />
             <Button full={false} variant="secondary" label={o.watch ? 'Pause watching' : 'Watch'} disabled={!o.instagram || !!busy} onPress={() => run('watch', async () => { await updateOrganiser(o.id, { watch: !o.watch, posts_next_at: null }); return o.watch ? `${o.name} is paused.` : `${o.name} will be read on schedule, once the schedule is on.`; })} />
             {o.status === 'unverified' ? <Button full={false} variant="secondary" label="List publicly" disabled={!!busy} onPress={() => run('list', async () => { await setOrganiserStatus(o.id, 'listed'); return `${o.name} is now in the public directory.`; })} /> : null}

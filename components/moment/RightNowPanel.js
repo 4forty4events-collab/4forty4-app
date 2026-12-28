@@ -44,7 +44,7 @@ function Section({ s, now, onPressItem, taste }) {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: gutter, gap: space.md }}>
           {s.picks.map((p) => (
             <Pressable key={p.item.id} onPress={() => onPressItem(p.item)} accessibilityRole="button" accessibilityLabel={`${p.item.title}, ${kind(p)}, ${line(p)}`} style={({ pressed }) => [{ width: cardW }, pressed && { opacity: 0.85 }]}>
-              <CoverImage uri={p.item.imageUrl} style={styles.img} fallbackColor={CATEGORY_COLORS[p.item.category] ?? CATEGORY_COLORS.other} />
+              <CoverImage uri={p.item.imageUrl} label={kind(p)} style={styles.img} fallbackColor={CATEGORY_COLORS[p.item.category] ?? CATEGORY_COLORS.other} />
               <View style={styles.body}>
                 {isForYou(taste, p.item.category) ? <ForYouTag /> : null}
                 <AppText variant="heading" numberOfLines={1}>{p.item.title}</AppText>

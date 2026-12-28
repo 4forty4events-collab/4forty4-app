@@ -5,6 +5,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { askPaid } from '../lib/paidAction';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
@@ -335,7 +336,7 @@ export default function HarvestScreen({ navigation }) {
               ))}
             </View>
 
-            <Button label="Start sweep" loading={busy} onPress={start} style={styles.primaryBtn} />
+            <Button label="Start sweep" loading={busy} onPress={() => askPaid('places', `Start a sweep of up to ${Math.max(parseInt(cap, 10) || 100, 1)} places.`, start)} style={styles.primaryBtn} />
           </>
         )}
 
@@ -362,13 +363,13 @@ export default function HarvestScreen({ navigation }) {
                 <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.pauseBtn]} onPress={pause} disabled={busy}><AppText variant="label" color="#fff">Pause</AppText></TouchableOpacity>
               )}
               {!ticking && run.status === 'paused' && (
-                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={resume} disabled={busy}><AppText variant="label" color="#fff">Resume</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={() => askPaid('places', 'Go on with this sweep.', resume)} disabled={busy}><AppText variant="label" color="#fff">Resume</AppText></TouchableOpacity>
               )}
               {!ticking && isCapped && (
-                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={raiseAndResume} disabled={busy}><AppText variant="label" color="#fff">Raise cap + continue</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resumeBtn]} onPress={() => askPaid('places', 'Raise the limit and go on with this sweep.', raiseAndResume)} disabled={busy}><AppText variant="label" color="#fff">Raise cap + continue</AppText></TouchableOpacity>
               )}
               {!ticking && (isTerminal || isCapped || run.status === 'paused') && (
-                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.retryBtn]} onPress={retryFailed} disabled={busy}><AppText variant="label" color="#fff">Retry failed sectors</AppText></TouchableOpacity>
+                <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.retryBtn]} onPress={() => askPaid('places', 'Try the failed areas again.', retryFailed)} disabled={busy}><AppText variant="label" color="#fff">Retry failed sectors</AppText></TouchableOpacity>
               )}
               {!ticking && (
                 <TouchableOpacity accessibilityRole="button" style={[styles.smallBtn, styles.resetBtn]} onPress={reset} disabled={busy}><AppText variant="label" color={colors.textHi}>{isTerminal ? 'New run' : 'Close'}</AppText></TouchableOpacity>

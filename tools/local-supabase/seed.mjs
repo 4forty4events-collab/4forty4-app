@@ -16,7 +16,8 @@ const NAMES = ['ava', 'ben', 'cleo', 'dan', 'eve', 'fay'];
 const accFile = path.join(here, '.accounts.json');
 const accounts = fs.existsSync(accFile) ? JSON.parse(fs.readFileSync(accFile, 'utf8')) : {};
 for (const n of NAMES) {
-  if (accounts[n]?.id) continue;
+  // a suite that deletes somebody on purpose may have been stopped before writing it down: ask the server
+  if (accounts[n]?.id && (await fetch(`${API}/auth/v1/admin/users/${accounts[n].id}`, { headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}` } })).ok) continue;
   const email = `${n}@purday.test`; const password = crypto.randomBytes(18).toString('base64url');
   const r = await fetch(`${API}/auth/v1/admin/users`, { method: 'POST', headers: { apikey: SERVICE, Authorization: `Bearer ${SERVICE}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ email, password, email_confirm: true, user_metadata: { full_name: n[0].toUpperCase() + n.slice(1) + ' Test' } }) });

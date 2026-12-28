@@ -3,6 +3,7 @@ import { leave } from '../lib/leave';
 import { View, TextInput, ScrollView, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { KeyboardAwareView } from '../components/ui/KeyboardAwareView';
+import { askPaid } from '../lib/paidAction';
 import { supabase } from '../lib/supabase';
 import { useMarket } from '../providers/MarketProvider';
 import { AppText, colors, space, radius, fonts, tint } from '../lib/theme';
@@ -24,6 +25,9 @@ export default function ImportPlacesScreen({ navigation }) {
 
   const run = async () => {
     if (!city.trim()) { setError('Enter a city.'); return; }
+    askPaid('google', `Search for places in ${city.trim()}.`, startImport);
+  };
+  const startImport = async () => {
     setLoading(true);
     setError(null);
     setResult(null);

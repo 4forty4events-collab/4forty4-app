@@ -1,4 +1,4 @@
-import React, { useCallback, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { View, ScrollView, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { MessagesButton } from '../components/social/MessagesButton';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -8,6 +8,8 @@ import { useSession } from '../providers/SessionProvider';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useMyTrips, useOutingEnrichment } from '../lib/coordination/hooks';
+import { useOpenOutings } from '../lib/coordination/joining';
+import { useUpcomingBirthdays } from '../lib/birthdays';
 import { CreateTripModal } from '../components/coordination/CreateTripModal';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius, useLayout, CONTENT_MAX } from '../lib/theme';
@@ -18,7 +20,7 @@ import { Appear } from '../components/motion';
 import { BirthdaysAhead } from '../components/birthdays/BirthdaysAhead';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
-import { ExcursionsAhead } from '../components/feed/Happening';
+import { ExcursionsAhead, useProgramme } from '../components/feed/Happening';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { OfflineBanner } from '../components/offline/OfflineBanner';
 
@@ -118,6 +120,8 @@ function OutingLead({ card, onPress, wide }) {
   );
 }
 
+const WAIT_MS = 4000;
+
 // Outings — the single home for everything you've planned, as rich, today-aware
 // experience cards. (Legacy budget plans are retired from the UI; see below.)
 export default function TripsScreen({ navigation }) {
@@ -132,7 +136,14 @@ export default function TripsScreen({ navigation }) {
   // reads or writes them any more.
   const [createOpen, setCreateOpen] = useState(false);
 
-  const { tripsMap } = useOutingEnrichment(trips.map((tr) => tr.id), []);
+  const { tripsMap, isLoading: detailsLoading } = useOutingEnrichment(trips.map((tr) => tr.id), []);
+  // The page fills in from the top down and nothing already shown moves: pictures, routes and people
+  // are part of an outing's row from its first frame, and a section waits for the ones above it. All
+  // of them load at the same time. A slow connection gets the plain rows after WAIT_MS.
+  const programme = useProgramme(market); const openOnes = useOpenOutings({ market, hostId: null, userId, limit: 12 }); const birthdaysQ = useUpcomingBirthdays(userId);
+  const [late, setLate] = useState(false); useEffect(() => { const id = setTimeout(() => setLate(true), WAIT_MS); return () => clearTimeout(id); }, []);
+  const listReady = !userId || (!tripsLoading && (!detailsLoading || late));
+  const showTrips = listReady && (!programme.isLoading || late); const showOpen = showTrips && (!openOnes.isLoading || late); const showRest = showOpen && (!birthdaysQ.isLoading || late);
 
   const openTrip = (tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole });
 
@@ -191,7 +202,6 @@ export default function TripsScreen({ navigation }) {
     { key: 'noDate', items: cards.filter((c) => !c.past && !c.date) },
     { key: 'past', items: cards.filter((c) => c.past) },
   ].filter((g) => g.items.length);
-  const isLoading = tripsLoading;
   const { isDesktop, gutter } = useLayout();
   const frame = isDesktop ? { paddingHorizontal: gutter, width: '100%', maxWidth: CONTENT_MAX + gutter * 2, alignSelf: 'center' } : null;
 
@@ -222,7 +232,7 @@ export default function TripsScreen({ navigation }) {
       <AppText variant="body" color={colors.textLo}>{t('out.guestBody')}</AppText>
       <Button label={t('pp.signIn')} onPress={() => navigation.navigate('SignIn')} full={false} style={styles.noteBtn} />
     </View>
-  ) : tripsLoading ? (
+  ) : !listReady ? (
     <View style={styles.center}><ActivityIndicator accessibilityLabel={t('out.loading')} size="large" color={colors.accent} /></View>
   ) : cards.length === 0 ? (
     <View style={styles.note}>
@@ -249,7 +259,7 @@ export default function TripsScreen({ navigation }) {
     </>
   );
 
-  const open = <><ExcursionsAhead market={market} navigation={navigation} /><OpenOutings navigation={navigation} market={market} userId={userId} showEmpty hideJoined /></>;
+  const open = <>{showTrips ? <ExcursionsAhead market={market} navigation={navigation} /> : null}{showOpen ? <OpenOutings navigation={navigation} market={market} userId={userId} showEmpty hideJoined /> : null}</>;
   const birthdays = userId ? <BirthdaysAhead userId={userId} market={market} navigation={navigation} /> : null;
 
   return (
@@ -263,7 +273,7 @@ export default function TripsScreen({ navigation }) {
           {userId ? <Button full={false} icon="plus" label={t('out.newOuting')} onPress={() => setCreateOpen(true)} /> : null}
         </View>
         <OfflineBanner savedAt={tripsOfflineAt} style={{ marginHorizontal: 0 }} />
-        {cards.length ? <>{list}{open}{birthdays}{starts}</> : <>{list}{open}{birthdays}{starts}</>}
+        {list}{open}{showRest ? <>{birthdays}{starts}</> : null}
       </ScrollView>
 
       <CreateTripModal visible={createOpen} onClose={() => setCreateOpen(false)} userId={userId} market={market} onCreated={(tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: 'owner', justCreated: true })} />
