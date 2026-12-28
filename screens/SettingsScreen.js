@@ -142,6 +142,13 @@ export default function SettingsScreen({ navigation }) {
               </View>
             </View>
 
+            {s.showOnline !== undefined ? (
+              <>
+                <View style={styles.divider} />
+                <SettingRow label={t('chat.setOnline')} description={t('chat.setOnlineDesc')} value={!!s.showOnline} onValueChange={set('showOnline')} />
+              </>
+            ) : null}
+
             {callsOn && s.allowCalls !== null ? (
               <>
                 <View style={styles.divider} />

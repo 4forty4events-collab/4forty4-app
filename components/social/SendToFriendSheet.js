@@ -4,7 +4,12 @@ import { Sheet } from '../ui/Sheet';
 import { Spinner } from '../ui/Spinner';
 import { Avatar } from './PostCard';
 import { AppText, colors, space, radius } from '../../lib/theme';
-import { useConversations, useShareToConversation } from '../../lib/social/hooks';
+import { useQueryClient } from '@tanstack/react-query';
+import { useConversations } from '../../lib/social/hooks';
+import { useMyGroups } from '../../lib/social/groupHooks';
+import { sendExtra } from '../../lib/chat/extras';
+import { errorText } from '../../lib/i18n/errors';
+import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 
 // "Send to a friend" from a place or event page. Lists only the people the viewer already
@@ -14,7 +19,8 @@ import { useLocale } from '../../providers/LocaleProvider';
 export function SendToFriendSheet({ visible, onClose, meId, listing }) {
   const { t } = useLocale();
   const { data: convos = [], isLoading } = useConversations(visible ? meId : null);
-  const share = useShareToConversation(meId);
+  const { data: groups = [] } = useMyGroups(visible ? meId : null);
+  const qc = useQueryClient(); const [busyId, setBusyId] = useState(null);
   const [sentTo, setSentTo] = useState(null);
   const [error, setError] = useState(null);
   const title = listing?.title ?? listing?.name ?? '';
@@ -25,22 +31,16 @@ export function SendToFriendSheet({ visible, onClose, meId, listing }) {
   const close = () => { onClose?.(); };
 
   const send = (c) => {
-    if (!listing?.id || share.isPending) return;
-    setError(null);
-    share.mutate(
-      {
-        otherId: c.otherId,
-        body: t('dm.shareBody', { title }),
-        venueId: listing.kind === 'event' ? null : listing.id,
-        eventId: listing.kind === 'event' ? listing.id : null,
-      },
-      {
-        onSuccess: () => { setSentTo(c.name || t('dm.chat')); setTimeout(close, 1400); },
-        onError: () => setError(t('dm.shareFail')),
-      },
-    );
+    if (!listing?.id || busyId) return;
+    setError(null); setBusyId(c.key);
+    const what = listing.kind === 'outing' ? { trip: listing } : listing.kind === 'event' ? { eventId: listing.id } : { venueId: listing.id };
+    sendExtra({ meId, to: c.group ? { groupId: c.id } : { peerId: c.id }, body: t('dm.shareBody', { title }), ...what }).then(() => {
+      setSentTo(c.name || t('dm.chat')); setTimeout(close, 1400);
+      [['dmThread'], ['conversations'], ['groupMessages'], ['myGroups']].forEach((queryKey) => qc.invalidateQueries({ queryKey }));
+    }, (e) => setError(e?.code && listing.kind === 'outing' ? errorText(e, t) : t('dm.shareFail'))).finally(() => setBusyId(null));
   };
 
+  const people = [...convos.map((c) => ({ key: c.otherId, id: c.otherId, name: c.name, avatarUrl: c.avatarUrl, at: c.lastAt })), ...groups.map((g) => ({ key: `g${g.id}`, id: g.id, name: g.name, group: true, at: g.lastAt }))].sort((a, b) => String(b.at).localeCompare(String(a.at)));
   return (
     <Sheet visible={visible} onClose={close} title={t('dm.pickPerson', { title })} avoidKeyboard={false}>
       {sentTo ? (
@@ -49,22 +49,22 @@ export function SendToFriendSheet({ visible, onClose, meId, listing }) {
         </View>
       ) : isLoading ? (
         <View style={styles.center}><Spinner color={colors.accent} /></View>
-      ) : convos.length === 0 ? (
+      ) : people.length === 0 ? (
         <View style={styles.center}>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>{t('dm.noConvos')}</AppText>
         </View>
       ) : (
         <FlatList
-          data={convos}
-          keyExtractor={(c) => c.otherId}
+          data={people}
+          keyExtractor={(c) => c.key}
           style={styles.list}
           renderItem={({ item: c }) => {
-            const busy = share.isPending && share.variables?.otherId === c.otherId;
+            const busy = busyId === c.key;
             return (
-              <Pressable onPress={() => send(c)} disabled={share.isPending} accessibilityRole="button"
+              <Pressable onPress={() => send(c)} disabled={!!busyId} accessibilityRole="button"
                 accessibilityLabel={`${t('dm.send')}: ${c.name || t('dm.chat')}`}
                 style={({ pressed, hovered }) => [styles.row, (pressed || hovered) && styles.rowOn]}>
-                <Avatar url={c.avatarUrl} name={c.name} size={40} />
+                {c.group ? <View style={styles.groupIcon}><Icon name="people" size={20} color={colors.accent2} /></View> : <Avatar url={c.avatarUrl} name={c.name} size={40} />}
                 <AppText variant="bodySemi" numberOfLines={1} style={styles.name}>{c.name || t('dm.chat')}</AppText>
                 {busy ? <Spinner color={colors.accent} /> : null}
               </Pressable>
@@ -84,5 +84,6 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingVertical: space.md, paddingHorizontal: space.sm, borderRadius: radius.md },
   rowOn: { backgroundColor: colors.bgElevated },
   name: { flex: 1 },
+  groupIcon: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line },
   error: { textAlign: 'center', marginTop: space.sm },
 });

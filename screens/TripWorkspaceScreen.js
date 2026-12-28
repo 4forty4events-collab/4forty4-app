@@ -49,6 +49,11 @@ import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { CallButtons } from '../components/calls/CallButtons';
 import { Icon } from '../components/ui/Icon';
 import { KeyboardAwareView, fitSheet } from '../components/ui/KeyboardAwareView';
+import { useComposer } from '../lib/chat/useComposer';
+import { useTyping } from '../lib/chat/live';
+import { purgePhotos } from '../lib/chat/photos';
+import { canEditNow } from '../lib/chat/extras';
+import { ComposerNote, Edited, PhotoBubble, PlusButton, Presence } from '../components/chat/Extras';
 import { VoiceBubble } from '../components/voice/VoiceBubble';
 import { VoiceComposer } from '../components/voice/VoiceComposer';
 import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
@@ -224,8 +229,12 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   // For the Chat tab: what others wrote after my last look. Nothing until my marker has loaded.
   const myRead = chatReads.find((r) => r.userId === userId)?.lastReadAt ?? null;
   const unreadChat = !chatVisible && readsLoaded ? messages.filter((m) => m.userId !== userId && (!myRead || Date.parse(m.createdAt) > Date.parse(myRead))).length : 0;
-  const mineList = useMemo(() => messages.map((m) => ({ id: m.id, body: m.body, mine: m.userId === userId && !m.isAiResponse })), [messages, userId]);
-  const box = useOutbox((v) => send.mutateAsync({ body: v.body, askAi: false, replyTo: v.replyTo }), mineList);
+  const mineList = useMemo(() => messages.map((m) => ({ id: m.id, body: m.body, photoId: m.photoId, mine: m.userId === userId && !m.isAiResponse })), [messages, userId]);
+  const x = useComposer({ where: 'trip', meId: userId, to: { tripId }, messages, keys: [['tripMessages', tripId]], enabled: canChat });
+  const { typing = [], ping } = useTyping(x.on && chatVisible ? `chat:trip:${tripId}` : null, userId);
+  const type = (v) => { setDraft(v); if (!x.edit) ping(v); };
+  const typingNames = useMemo(() => new Map(Object.entries(participantNames)), [participantNames]);
+  const box = useOutbox((v) => (v.photo ? x.send({ photo: v.photo }) : send.mutateAsync({ body: v.body, askAi: false, replyTo: v.replyTo })), mineList);
   const chat = useChatScroll(messages.length + box.items.length, `${lastMine?.id ?? ''}${box.items.length}`);
   const insets = useSafeAreaInsets();
   // On a phone the conversation gets the room: the photo and the owner's tools step aside.
@@ -498,7 +507,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
   const submitMessage = (askAi) => {
     if (!userId) { navigation.navigate('SignIn'); return; }
     const body = draft.trim();
+    if (!askAi && x.photo) { const { photo } = x; x.clear(); box.push({ photo }); }
     if (!body) return;
+    if (!askAi && x.edit) { setDraft(''); x.saveEdit(body).then((ok) => { if (!ok) setDraft((cur) => cur || body); }); return; }
+    ping('');
     // Clear at once, so anything typed next is a NEW message. Each send has its own
     // promise (mutateAsync), so overlapping sends each finish or fail on their own; a
     // failed one puts its text back in front of whatever has been typed since.
@@ -675,7 +687,8 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               </AppText>
             </View>
           ) : null}
-          {m.voiceId ? <VoiceBubble note={voices?.get(m.voiceId)} mine={mine} /> : <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>}
+          {m.voiceId ? <VoiceBubble note={voices?.get(m.voiceId)} mine={mine} /> : m.photoId ? <PhotoBubble id={m.photoId} meta={x.shapes?.get(m.photoId)} name={m.author?.name} /> : <AppText variant="body" color={mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>}
+          <Edited m={m} mine={mine} />
           {m.pinnedAt ? <AppText variant="caption" color={mine ? colors.onAccent : colors.textMute}>{t('coordination.pinned')}</AppText> : null}
         </Pressable>
         {m.reactions?.length ? (
@@ -704,9 +717,14 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setReplyTo(m); setActionMsgId(null); }}>
               <AppText variant="caption" color={colors.textHi}>{t('out.reply')}</AppText>
             </TouchableOpacity>
+            {mine && x.on && !m.payload && canEditNow({ ...m, tripId: null }) ? (
+              <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setActionMsgId(null); setReplyTo(null); x.setEdit(m); setDraft(m.body); }}>
+                <AppText variant="caption" color={colors.textHi}>{t('chat.edit')}</AppText>
+              </TouchableOpacity>
+            ) : null}
             {mine ? (
               <TouchableOpacity accessibilityRole="button" style={styles.reactChip} onPress={() => { setActionMsgId(null); if (m.voiceId) stopVoice(m.voiceId);
-                deleteTripMessage(m.id).then(() => { if (m.voiceId) purgeVoice(); }, (e) => Alert.alert(errorText(e, t))).finally(() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })); }}>
+                deleteTripMessage(m.id).then(() => { if (m.voiceId) purgeVoice(); if (m.photoId) purgePhotos(); }, (e) => Alert.alert(errorText(e, t))).finally(() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })); }}>
                 <AppText variant="caption" color={colors.danger}>{t('dm.unsend')}</AppText>
               </TouchableOpacity>
             ) : null}
@@ -866,14 +884,18 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               </TouchableOpacity>
             </View>
           ) : null}
+          {typing.length ? <View style={styles.replyBar}><Presence typing={typing} names={typingNames} /></View> : null}
+          {x.note ? <AppText variant="caption" color={colors.danger} style={styles.replyBar} role="alert">{x.note}</AppText> : null}
+          <ComposerNote edit={x.edit} photo={x.photo} onCancel={() => { if (x.edit) setDraft(''); x.clear(); }} />
           <View {...composerData} style={[styles.composer, { paddingBottom: space.md + insets.bottom }, !canChat && styles.hiddenComposer]}>
             {canEdit && !recording ? (
               <TouchableOpacity accessibilityRole="button" style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
-            {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={setDraft} onSend={onSend} placeholder={t(voiceOn ? 'dm.placeholder' : 'out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
-            {voiceOn && !draft.trim() ? <VoiceComposer target={voiceTarget} senderId={userId} onActive={setRecording} onSent={() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })} /> : null}
+            {canChat && !recording && !x.edit ? <PlusButton meId={userId} canPhoto={x.photosOn} canOuting={false} onPhoto={x.setPhoto} onError={x.setNote} /> : null}
+            {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={type} onSend={onSend} placeholder={t(voiceOn ? 'dm.placeholder' : 'out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
+            {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={voiceTarget} senderId={userId} onActive={setRecording} onSent={() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })} /> : null}
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
                 posts a plain group message (free). Return defaults to the free Send. */}
             {recording ? null : <><TouchableOpacity {...keepFocus} accessibilityRole="button"
@@ -885,9 +907,9 @@ export default function TripWorkspaceScreen({ route, navigation }) {
               {send.isPending ? <ActivityIndicator accessibilityLabel={t('out.loading')} color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
             <TouchableOpacity {...keepFocus} accessibilityRole="button"
-              style={[styles.sendBtn, !draft.trim() && styles.composerDisabled]}
+              style={[styles.sendBtn, !draft.trim() && !x.photo && styles.composerDisabled]}
               onPress={onSend}
-              disabled={!draft.trim()}
+              disabled={!draft.trim() && !x.photo}
               accessibilityLabel={t('out.send')}
             >
               <Icon name="send" size={18} color={colors.onAccent} />

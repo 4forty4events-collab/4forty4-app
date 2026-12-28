@@ -1,6 +1,6 @@
 import React, { forwardRef, useCallback, useImperativeHandle, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { onlineManager } from '@tanstack/react-query';
-import { Platform, Pressable, StyleSheet, TextInput, View, useWindowDimensions } from 'react-native';
+import { Image, Platform, Pressable, StyleSheet, TextInput, View, useWindowDimensions } from 'react-native';
 import { Icon } from '../ui/Icon';
 import { Spinner } from '../ui/Spinner';
 import { AppText, colors, fonts, radius, space } from '../../lib/theme';
@@ -92,7 +92,7 @@ export function useOutbox(sendFn, messages) {
   const push = (vars) => { const item = { key: (next.current += 1), vars, failed: false, known: new Set(latest.current.map((m) => m.id)) }; setItems((l) => [...l, item]); run(item); };
   const retry = (item) => { const again = { ...item, failed: false, known: new Set(latest.current.map((m) => m.id)) }; patch(item.key, again); run(again); };
   // The live update can bring the stored copy before our own request returns: don't show both.
-  const shown = items.filter((x) => x.failed || !messages.some((m) => m.mine && m.body === x.vars.body && !x.known.has(m.id)));
+  const shown = items.filter((x) => x.failed || !messages.some((m) => m.mine && (x.vars.photo ? m.photoId === x.vars.photo.id : m.body === x.vars.body && !x.known.has(m.id))));
   return { items: shown, push, retry, drop };
 }
 const watchOnline = (f) => onlineManager.subscribe(f);
@@ -103,7 +103,7 @@ export function Outbox({ box }) {
     <View style={styles.outbox}>
       {box.items.map((x) => (
         <View key={x.key} style={styles.outItem}>
-          <View style={[styles.bubble, !x.failed && styles.sending]}><AppText variant="body" color={colors.onAccent}>{x.vars.body}</AppText></View>
+          <View style={[styles.bubble, !x.failed && styles.sending]}>{x.vars.photo ? <Image source={{ uri: x.vars.photo.uri }} style={styles.outPhoto} accessibilityLabel={t('chat.aPhoto')} /> : <AppText variant="body" color={colors.onAccent}>{x.vars.body}</AppText>}</View>
           {x.failed ? (
             <View style={styles.failed} accessibilityLiveRegion="polite">
               <AppText variant="caption" color={colors.danger}>{t('dm.notSent')}</AppText>
@@ -125,6 +125,6 @@ const styles = StyleSheet.create({
   send: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.accent, alignItems: 'center', justifyContent: 'center' }, off: { opacity: 0.45 },
   belowWrap: { height: 0, alignItems: 'center', zIndex: 5 }, below: { position: 'absolute', bottom: 10, flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: space.base, borderRadius: 20, backgroundColor: colors.accent },
   outbox: { gap: space.sm, paddingTop: space.sm }, outItem: { alignItems: 'flex-end', gap: 2 },
-  bubble: { maxWidth: '80%', borderRadius: radius.lg, borderBottomEndRadius: radius.sm, paddingVertical: 10, paddingHorizontal: 14, backgroundColor: colors.accent }, sending: { opacity: 0.6 },
+  bubble: { maxWidth: '80%', borderRadius: radius.lg, borderBottomEndRadius: radius.sm, paddingVertical: 10, paddingHorizontal: 14, backgroundColor: colors.accent }, sending: { opacity: 0.6 }, outPhoto: { width: 160, height: 160, borderRadius: radius.md },
   failed: { flexDirection: 'row', alignItems: 'center', gap: space.xs }, act: { minHeight: 44, justifyContent: 'center', paddingHorizontal: space.sm },
 });

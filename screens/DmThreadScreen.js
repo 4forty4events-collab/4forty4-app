@@ -9,7 +9,7 @@ import { contextText } from '../lib/social/context';
 import { PersonLink } from '../components/common/PersonLink';
 import { SignInNeeded } from '../components/common/SignInNeeded';
 import { usePublicProfile, useThread, useSendMessage, useMarkThreadRead, useDeleteMessage, useSharedCards } from '../lib/social/hooks';
-import { CoverImage } from '../components/ui/CoverImage';
+import { SharedCard } from '../components/chat/SharedCard';
 import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { PersonSafetySheet } from '../components/safety/PersonSafetySheet';
@@ -25,6 +25,11 @@ import { stop as stopVoice } from '../lib/voice/player';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { canCall } from '../lib/calls/callsRepository';
 import { ComposerInput, SendButton, useChatScroll, NewBelow, useOutbox, Outbox, composerData } from '../components/chat/Composer';
+import { useComposer } from '../lib/chat/useComposer';
+import { dmTopic, useIsOnline, useTyping } from '../lib/chat/live';
+import { purgePhotos } from '../lib/chat/photos';
+import { ComposerNote, Edited, hasCard, MessageActions, MoreButton, OnlineAsk, OutingBubble, PhotoBubble, PlusButton, Presence, Quote } from '../components/chat/Extras';
+import { useSettings, useUpdateSettings } from '../lib/profile/hooks';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Lightweight 1:1 DM thread. Reached from "Ask about this" on an experience, a story
@@ -72,11 +77,17 @@ export default function DmThreadScreen({ navigation, route }) {
   const sendRequest = useSendMessageRequest();
   const mode = messages.length > 0 ? 'allowed' : (perm?.state ?? 'allowed');
   const lastMineIs = [...messages].reverse().find((m) => m.mine)?.id ?? null;
-  const box = useOutbox((v) => send.mutateAsync({ body: v.body, postId: v.postId }), messages);
+  const x = useComposer({ where: 'direct', meId, to: { peerId: otherUserId }, messages, keys: [['dmThread', meId, otherUserId], ['conversations', meId]] });
+  const box = useOutbox((v) => (v.photo ? x.send({ photo: v.photo }) : send.mutateAsync({ body: v.body, postId: v.postId, replyTo: v.replyTo })), messages);
   const chat = useChatScroll(messages.length + box.items.length, `${lastMineIs}${box.items.length}`);
   // Calls: they have written to me, or accepted my request. Anyone can see that for themselves.
   const theyWrote = messages.some((m) => !m.mine);
   const { data: canRing } = useQuery({ queryKey: ['canCall', otherUserId, messages.length], queryFn: () => canCall(otherUserId), enabled: !!meId && !!otherUserId && !isLoading && !theyWrote, staleTime: 30_000 });
+  // Both have written: only then can either see typing, or (if both said yes) that the other is here.
+  const talking = x.on && theyWrote && messages.some((m) => m.mine);
+  const { data: settings } = useSettings(meId); const saveSettings = useUpdateSettings(meId);
+  const { typing, ping } = useTyping(talking ? dmTopic(meId, otherUserId) : null, meId);
+  const online = useIsOnline(otherUserId, talking && settings?.showOnline === true);
   const insets = useSafeAreaInsets();
   const { market } = useMarket();
 
@@ -121,10 +132,16 @@ export default function DmThreadScreen({ navigation, route }) {
     });
   };
 
-  const submit = () => {
+  const type = (v) => { setDraft(v); if (!x.edit) ping(v); };
+  const startEdit = (m) => { setPicked(null); x.setEdit(m); setDraft(m.body); };
+  const cancelNote = () => { if (x.edit) setDraft(''); x.clear(); };
+  const submit = async () => {
     if (mode === 'request') { submitRequest(); return; }
     const body = draft.trim();
+    if (x.photo) { const { photo } = x; x.clear(); box.push({ photo }); if (!body) return; }
     if (!body || !meId || !otherUserId) return;
+    if (x.edit) { setDraft(''); if (!await x.saveEdit(body)) setDraft((cur) => cur || body); return; }
+    const replyTo = x.reply?.id ?? null; x.clear(); ping('');
     setDraft('');
     setLocked(null);
     // The origin only rides the FIRST message — after that the thread exists and the
@@ -133,7 +150,7 @@ export default function DmThreadScreen({ navigation, route }) {
     // A refusal goes back into the box with its reason; a message that just didn't get
     // through stays in the conversation with "Try again".
     const refused = (text) => { setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body)); setLocked(text); return true; };
-    box.push({ body, postId, onRefused: (e) => {
+    box.push({ body, postId, replyTo, onRefused: (e) => {
       const msg = String(e?.message ?? '');
       // A block, in whichever direction. Deliberately not phrased as "you were blocked": the
       // person on the other side may be the one who blocked, and confirming that is exactly
@@ -153,33 +170,8 @@ export default function DmThreadScreen({ navigation, route }) {
     if (!m.mine) return;
     Alert.alert(t('dm.unsendTitle'), t('dm.unsendBody'), [
       { text: t('common.cancel'), style: 'cancel' },
-      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onSuccess: () => { setPicked(null); if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } }, onError: () => setLocked(t('dm.unsendFail')) }) },
+      { text: t('dm.unsend'), style: 'destructive', onPress: () => unsend.mutate(m.id, { onSuccess: () => { setPicked(null); if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } if (m.photoId) purgePhotos(); }, onError: () => setLocked(t('dm.unsendFail')) }) },
     ]);
-  };
-
-  const openCard = (card) => navigation.navigate('ListingDetail', { kind: card.kind, id: card.id }); // loads the full listing by id
-
-  // A shared place/event renders as a tappable card. If the listing has since been removed
-  // (the link is cleared server-side) or hasn't loaded, nothing is drawn rather than a
-  // placeholder pretending to be a place.
-  const sharedCard = (item) => {
-    const key = item.venueId ? `venue:${item.venueId}` : item.eventId ? `event:${item.eventId}` : null;
-    const card = key ? cards?.get(key) : null;
-    if (!card) return null;
-    return (
-      <Pressable onPress={() => openCard(card)} accessibilityRole="link" accessibilityLabel={t('dm.openShared', { title: card.title })}
-        style={({ pressed, hovered }) => [styles.card, (pressed || hovered) && styles.cardOn]}>
-        {/* No photo on file: a plain icon tile, never the title squeezed into 52px. */}
-        {card.coverImageUrl
-          ? <CoverImage uri={card.coverImageUrl} style={styles.cardImg} />
-          : <View style={[styles.cardImg, styles.cardIcon]}><Icon name={card.kind === 'event' ? 'calendar' : 'pin'} size={20} color={colors.textLo} /></View>}
-        <View style={styles.cardText}>
-          <AppText variant="caption" color={colors.textMute}>{card.kind === 'event' ? t('dm.sharedEvent') : t('dm.sharedPlace')}</AppText>
-          <AppText variant="bodySemi" color={colors.textHi} numberOfLines={2}>{card.title}</AppText>
-          {card.sub ? <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{card.sub}</AppText> : null}
-        </View>
-      </Pressable>
-    );
   };
 
   // Read receipt: only under the newest message I sent, from its real read_at. "Seen"
@@ -190,25 +182,33 @@ export default function DmThreadScreen({ navigation, route }) {
   const renderItem = ({ item }) => (
     <View>
     <View style={[styles.row, item.mine ? styles.rowMine : styles.rowTheirs]}>
+      {item.mine && x.on && hasCard(item) ? <MoreButton onPress={() => setPicked((p) => (p === item.id ? null : item.id))} /> : null}
       {/* Tap (or click) my own message to show its Unsend action; press-and-hold goes
           straight to the confirmation. A mouse user would never find a long-press alone. */}
-      <Pressable onPress={item.mine ? () => setPicked((p) => (p === item.id ? null : item.id)) : undefined}
+      <Pressable onPress={item.mine || x.on ? () => setPicked((p) => (p === item.id ? null : item.id)) : undefined}
         onLongPress={item.mine ? () => confirmUnsend(item) : undefined} delayLongPress={400}
         accessibilityActions={item.mine ? [{ name: 'unsend', label: t('dm.unsend') }] : undefined}
         onAccessibilityAction={item.mine ? (e) => { if (e.nativeEvent.actionName === 'unsend') confirmUnsend(item); } : undefined}
-        style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
+        style={[styles.bubble, item.mine ? styles.bubbleMine : styles.bubbleTheirs, (item.photoId || item.tripId) && styles.bubbleCard]}>
         {(item.storyId || item.postId) ? (
           <AppText variant="caption" color={item.mine ? tint(colors.shade, 0.6) : colors.textMute} style={styles.storyTag}>
             {item.postId ? t('dm.aboutExp') : t('dm.replyStory')}
           </AppText>
         ) : null}
-        {sharedCard(item)}
+        {item.replyTo ? <Quote m={x.byId.get(item.replyTo)} mine={item.mine} name={x.byId.get(item.replyTo)?.mine ? t('grp.you') : otherName} /> : null}
+        <SharedCard m={item} cards={cards} navigation={navigation} />
         {item.voiceId
           ? <VoiceBubble note={voices?.get(item.voiceId)} mine={item.mine} />
+          : item.photoId ? <PhotoBubble id={item.photoId} meta={x.shapes?.get(item.photoId)} name={item.mine ? t('grp.you') : otherName} />
+          : item.tripId ? <OutingBubble m={item} meId={meId} navigation={navigation} />
           : <AppText variant="body" color={item.mine ? colors.onAccent : colors.textHi}>{item.body}</AppText>}
+        <Edited m={item} mine={item.mine} />
       </Pressable>
+      {!item.mine && x.on && hasCard(item) ? <MoreButton onPress={() => setPicked((p) => (p === item.id ? null : item.id))} /> : null}
     </View>
-    {item.mine && picked === item.id ? (
+    {picked === item.id && x.on && mode === 'allowed' ? (
+      <MessageActions m={item} mine={item.mine} onReply={() => { setPicked(null); x.setReply(item); }} onEdit={() => startEdit(item)} onUnsend={() => confirmUnsend(item)} />
+    ) : item.mine && picked === item.id ? (
       <Pressable onPress={() => confirmUnsend(item)} accessibilityRole="button" hitSlop={8} style={styles.unsendBtn}>
         <AppText variant="label" color={colors.danger}>{t('dm.unsend')}</AppText>
       </Pressable>
@@ -226,7 +226,7 @@ export default function DmThreadScreen({ navigation, route }) {
       <KeyboardAwareView style={styles.flex}>
         <View style={styles.header}>
           {route?.params?.embedded ? <View style={{ width: 12 }} /> : <Pressable onPress={() => leave(navigation)} hitSlop={12} accessibilityRole="button" accessibilityLabel={t('ppl.back')}><AppText variant="label" color={colors.textHi}>‹ {t('common.back')}</AppText></Pressable>}
-          <PersonLink userId={otherUserId} name={otherName} style={{ flex: 1 }}><AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText></PersonLink>
+          <PersonLink userId={otherUserId} name={otherName} style={{ flex: 1 }}><AppText variant="heading" numberOfLines={1} style={styles.headerTitle}>{otherName}</AppText><View style={{ alignItems: 'center', minHeight: talking ? 17 : 0 }}><Presence typing={typing} online={online} /></View></PersonLink>
           {mode === 'refused' ? null : <CallButtons kind="direct" target={otherUserId !== meId ? otherUserId : null} title={otherName}
             ready={isLoading || theyWrote || canRing !== false} onNotReady={() => setLocked(t('call.notYet', { name: otherName }))} />}
           {otherUserId && otherUserId !== meId ? (
@@ -247,6 +247,8 @@ export default function DmThreadScreen({ navigation, route }) {
           </View>
         ) : null}
 
+        {talking && settings?.showOnline === null ? <OnlineAsk onAnswer={(yes) => saveSettings.mutate({ showOnline: yes })} /> : null}
+        {x.note ? <View style={styles.lockedBar} role="alert"><AppText variant="caption" color={colors.danger}>{x.note}</AppText></View> : null}
         {locked ? (
           <View style={styles.lockedBar}>
             <AppText variant="caption" color={colors.textLo} style={styles.lockedText}>{locked}</AppText>
@@ -312,12 +314,16 @@ export default function DmThreadScreen({ navigation, route }) {
             </AppText>
           </View>
         ) : (
+        <>
+        <ComposerNote reply={x.reply} replyName={x.reply?.mine ? t('grp.you') : otherName} edit={x.edit} photo={x.photo} onCancel={cancelNote} />
         <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-          {recording ? null : <ComposerInput value={draft} onChangeText={setDraft} onSend={submit} maxLength={1000}
+          {recording || x.edit || mode !== 'allowed' ? null : <PlusButton meId={meId} canPhoto={x.photosOn && (theyWrote || canRing === true)} canOuting={x.on && messages.length > 0} onPhoto={x.setPhoto} onOuting={x.sendOuting} onError={x.setNote} />}
+          {recording ? null : <ComposerInput value={draft} onChangeText={type} onSend={submit} maxLength={1000}
             placeholder={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} accessibilityLabel={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} />}
-          {voiceOn && !draft.trim() ? <VoiceComposer target={{ peerId: otherUserId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
-          {recording ? null : <SendButton onPress={submit} disabled={!draft.trim() || sendRequest.isPending} busy={sendRequest.isPending} />}
+          {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={{ peerId: otherUserId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
+          {recording ? null : <SendButton onPress={submit} disabled={(!draft.trim() && !x.photo) || sendRequest.isPending} busy={sendRequest.isPending} />}
         </View>
+        </>
         )}
       </KeyboardAwareView>
     </SafeAreaView>
@@ -336,20 +342,16 @@ const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 4 },
   emptyText: { textAlign: 'center' },
   listContent: { padding: space.base, gap: space.sm },
-  row: { flexDirection: 'row' },
+  row: { flexDirection: 'row', alignItems: 'center' },
   rowMine: { justifyContent: 'flex-end' },
   rowTheirs: { justifyContent: 'flex-start' },
   bubble: { maxWidth: '80%', borderRadius: radius.lg, paddingVertical: 10, paddingHorizontal: 14 },
   bubbleMine: { backgroundColor: colors.accent, borderBottomRightRadius: radius.sm },
   bubbleTheirs: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line, borderBottomLeftRadius: radius.sm },
+  bubbleCard: { paddingVertical: 5, paddingHorizontal: 5 },
   storyTag: { marginBottom: 3 },
   unsendBtn: { alignSelf: 'flex-end', marginTop: 4, marginEnd: 4, paddingVertical: 4, paddingHorizontal: 8 },
   receipt: { textAlign: 'right', marginTop: 3, marginEnd: 4 },
-  card: { flexDirection: 'row', gap: space.sm, alignItems: 'center', padding: 8, marginBottom: 8, borderRadius: radius.md, backgroundColor: colors.bgBase, borderWidth: 1, borderColor: colors.line, minWidth: 220 },
-  cardOn: { borderColor: colors.accent },
-  cardImg: { width: 52, height: 52, borderRadius: radius.sm },
-  cardIcon: { alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
-  cardText: { flex: 1, gap: 1 },
   originBar: { flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: space.base, marginTop: space.sm, paddingVertical: 8, paddingHorizontal: 12, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   originText: { flex: 1 },
   lockedBar: { marginHorizontal: space.base, marginTop: space.sm, padding: 12, borderRadius: radius.md, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.bgElevated },

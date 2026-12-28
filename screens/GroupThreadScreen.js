@@ -20,6 +20,12 @@ import { VoiceComposer } from '../components/voice/VoiceComposer';
 import { useVoiceAvailable, useVoiceMeta } from '../lib/voice/hooks';
 import { purgeVoice } from '../lib/voice/voiceRepository';
 import { stop as stopVoice } from '../lib/voice/player';
+import { useComposer } from '../lib/chat/useComposer';
+import { useTyping } from '../lib/chat/live';
+import { purgePhotos } from '../lib/chat/photos';
+import { ComposerNote, Edited, hasCard, MessageActions, MoreButton, OutingBubble, PhotoBubble, PlusButton, Presence, Quote } from '../components/chat/Extras';
+import { useSharedCards } from '../lib/social/hooks';
+import { SharedCard } from '../components/chat/SharedCard';
 import { errorText } from '../lib/i18n/errors';
 import { ComposerInput, SendButton, useChatScroll, NewBelow, useOutbox, Outbox, composerData } from '../components/chat/Composer';
 import {
@@ -58,13 +64,21 @@ export default function GroupThreadScreen({ navigation, route }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [groupId, meId, lastId]));
 
-  const box = useOutbox((v) => send.mutateAsync({ groupId, senderId: meId, body: v.body }), messages);
+  const x = useComposer({ where: 'group', meId, to: { groupId }, messages, keys: [['groupMessages', groupId], ['myGroups']] });
+  const { typing, ping } = useTyping(x.on && group ? `chat:group:${groupId}` : null, meId);
+  const { data: cards } = useSharedCards(messages);
+  const nameOf = (m) => (m?.mine ? t('grp.you') : names.get(m?.senderId) ?? t('dm.someone'));
+  const box = useOutbox((v) => (v.photo ? x.send({ photo: v.photo }) : send.mutateAsync({ groupId, senderId: meId, body: v.body, replyTo: v.replyTo })), messages);
   const chat = useChatScroll(messages.length + box.items.length, `${[...messages].reverse().find((m) => m.mine)?.id ?? ''}${box.items.length}`);
-  const submit = () => {
-    const body = draft.trim();
+  const type = (v) => { setDraft(v); if (!x.edit) ping(v); };
+  const submit = async () => {
+    const body = draft.trim(); setError(null);
+    if (x.photo) { const { photo } = x; x.clear(); box.push({ photo }); if (!body) return; }
     if (!body || !meId) return;
-    setDraft(''); setError(null);
-    box.push({ body, onRefused: (e) => { if (!e?.code) return false; setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body)); setError(errorText(e, t)); return true; } });
+    if (x.edit) { setDraft(''); if (!await x.saveEdit(body)) setDraft((cur) => cur || body); return; }
+    const replyTo = x.reply?.id ?? null; x.clear(); ping('');
+    setDraft('');
+    box.push({ body, replyTo, onRefused: (e) => { if (!e?.code) return false; setDraft((cur) => (cur.trim() ? `${body} ${cur}` : body)); setError(errorText(e, t)); return true; } });
   };
 
   if (!groupLoading && !group) {
@@ -84,13 +98,24 @@ export default function GroupThreadScreen({ navigation, route }) {
     return (
       <View style={[styles.row, m.mine ? styles.rowMine : styles.rowTheirs]}>
         {showName ? <PersonLink userId={m.senderId} name={names.get(m.senderId)}><AppText variant="caption" color={colors.textLo} style={styles.author}>{names.get(m.senderId) ?? t('dm.someone')}</AppText></PersonLink> : null}
-        <Pressable onPress={m.mine ? () => setPicked((p) => (p === m.id ? null : m.id)) : undefined} accessibilityRole={m.mine && !m.voiceId ? 'button' : undefined}
-          style={[styles.bubble, m.mine ? styles.bubbleMine : styles.bubbleTheirs]}>
+        <View style={{ flexDirection: m.mine ? 'row-reverse' : 'row', alignItems: 'center', maxWidth: '100%' }}>
+        <Pressable onPress={m.mine || x.on ? () => setPicked((p) => (p === m.id ? null : m.id)) : undefined} accessibilityRole={(m.mine || x.on) && !m.voiceId && !m.photoId && !m.tripId && !m.venueId && !m.eventId ? 'button' : undefined}
+          style={[styles.bubble, m.mine ? styles.bubbleMine : styles.bubbleTheirs, (m.photoId || m.tripId) && styles.bubbleCard]}>
+          {m.replyTo ? <Quote m={x.byId.get(m.replyTo)} mine={m.mine} name={nameOf(x.byId.get(m.replyTo))} /> : null}
+          <SharedCard m={m} cards={cards} navigation={navigation} />
           {m.voiceId
             ? <VoiceBubble note={voices?.get(m.voiceId)} mine={m.mine} />
+            : m.photoId ? <PhotoBubble id={m.photoId} meta={x.shapes?.get(m.photoId)} name={nameOf(m)} />
+            : m.tripId ? <OutingBubble m={m} meId={meId} navigation={navigation} />
             : <AppText variant="body" color={m.mine ? colors.onAccent : colors.textHi}>{m.body}</AppText>}
+          <Edited m={m} mine={m.mine} />
         </Pressable>
-        {picked === m.id ? (
+        {x.on && hasCard(m) ? <MoreButton onPress={() => setPicked((p) => (p === m.id ? null : m.id))} /> : null}
+        </View>
+        {picked === m.id && x.on ? (
+          <MessageActions m={m} mine={m.mine} onReply={() => { setPicked(null); x.setReply(m); }} onEdit={() => { setPicked(null); x.setEdit(m); setDraft(m.body); }}
+            onUnsend={() => { setPicked(null); unsend.mutate({ id: m.id, groupId }, { onSuccess: () => { if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } if (m.photoId) purgePhotos(); } }); }} />
+        ) : picked === m.id && m.mine ? (
           <Pressable style={TAP} accessibilityRole="button" onPress={() => { setPicked(null); unsend.mutate({ id: m.id, groupId }, { onSuccess: () => { if (m.voiceId) { stopVoice(m.voiceId); purgeVoice(); } } }); }}>
             <AppText variant="caption" color={colors.danger}>{t('dm.unsend')}</AppText>
           </Pressable>
@@ -109,7 +134,7 @@ export default function GroupThreadScreen({ navigation, route }) {
         </Pressable>
         <Pressable style={styles.titleBtn} onPress={() => setInfoOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.info')}>
           <AppText variant="heading" numberOfLines={1}>{group?.name ?? ''}</AppText>
-          <AppText variant="caption" color={colors.textLo}>{t('grp.memberN', { n: group?.members?.length ?? 0 })}</AppText>
+          <Presence typing={typing} names={names}><AppText variant="caption" color={colors.textLo}>{t('grp.memberN', { n: group?.members?.length ?? 0 })}</AppText></Presence>
         </Pressable>
         {group ? <CallButtons kind="group" target={group.id} title={group.name} /> : null}
         <Pressable style={TAP} onPress={() => setInfoOpen(true)} accessibilityRole="button" accessibilityLabel={t('grp.info')}>
@@ -124,11 +149,13 @@ export default function GroupThreadScreen({ navigation, route }) {
       )}
 
       <NewBelow show={chat.below} onPress={() => chat.toEnd(true)} />
-      {error ? <AppText variant="caption" color={colors.danger} style={styles.error}>{error}</AppText> : null}
+      {error || x.note ? <AppText variant="caption" color={colors.danger} style={styles.error} role="alert">{error ?? x.note}</AppText> : null}
+      <ComposerNote reply={x.reply} replyName={nameOf(x.reply)} edit={x.edit} photo={x.photo} onCancel={() => { if (x.edit) setDraft(''); x.clear(); }} />
       <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
-        {recording ? null : <ComposerInput value={draft} onChangeText={setDraft} onSend={submit} placeholder={t('dm.placeholder')} maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
-        {voiceOn && !draft.trim() ? <VoiceComposer target={{ groupId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
-        {recording ? null : <SendButton onPress={submit} disabled={!draft.trim()} />}
+        {recording || x.edit ? null : <PlusButton meId={meId} canPhoto={x.photosOn} canOuting={x.on} onPhoto={x.setPhoto} onOuting={x.sendOuting} onError={x.setNote} />}
+        {recording ? null : <ComposerInput value={draft} onChangeText={type} onSend={submit} placeholder={t('dm.placeholder')} maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
+        {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={{ groupId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
+        {recording ? null : <SendButton onPress={submit} disabled={!draft.trim() && !x.photo} />}
       </View>
 
       <GroupInfoSheet visible={infoOpen} onClose={() => setInfoOpen(false)} group={group} meId={meId}
@@ -249,7 +276,8 @@ const styles = StyleSheet.create({
   rowMine: { alignSelf: 'flex-end', alignItems: 'flex-end' },
   rowTheirs: { alignSelf: 'flex-start', alignItems: 'flex-start' },
   author: { marginStart: space.sm },
-  bubble: { paddingHorizontal: space.md, paddingVertical: space.sm, borderRadius: radius.lg },
+  bubble: { flexShrink: 1, paddingHorizontal: space.md, paddingVertical: space.sm, borderRadius: radius.lg },
+  bubbleCard: { paddingHorizontal: 5, paddingVertical: 5 },
   bubbleMine: { backgroundColor: colors.accent },
   bubbleTheirs: { backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   error: { paddingHorizontal: space.base },

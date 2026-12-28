@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
 import { CallHost } from './components/calls/CallHost'
 import { useState } from 'react'
+import { SayOnline } from './components/chat/SayOnline'
 import { Easing, View, Platform, ActivityIndicator } from 'react-native'
 import { useFonts } from 'expo-font'
 import * as SplashScreen from 'expo-splash-screen'
@@ -575,6 +576,7 @@ export default function App() {
           <MarketProvider>
             <LocationProvider>
               <CallHost>
+                <SayOnline />
                 <RootNavigator />
                 <DialogHost />
               </CallHost>

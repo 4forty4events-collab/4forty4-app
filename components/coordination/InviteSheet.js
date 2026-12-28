@@ -8,6 +8,9 @@ import { useLocale } from '../../providers/LocaleProvider';
 import { intlLocale } from '../../lib/i18n/intl';
 import { errorText } from '../../lib/i18n/errors';
 import { shareContent, copyText } from '../../lib/share';
+import { useSession } from '../../providers/SessionProvider';
+import { useChatExtras } from '../../lib/chat/extras';
+import { SendToFriendSheet } from '../social/SendToFriendSheet';
 import { inviteLink, outingLink, useOutingInvite, useResetInvite } from '../../lib/coordination/joining';
 
 // The outing's link: share it or copy it. Organisers share the invitation (it works whether or
@@ -30,6 +33,10 @@ export function InviteSheet({ visible, onClose, tripId, title, isPublic, canMana
     { text: t('join.reset'), onPress: () => reset.mutate(undefined, { onSuccess: () => setNote(t('join.resetDone')), onError: (e) => setNote(errorText(e, t)) }) },
   ]);
 
+  const { session } = useSession(); const meId = session?.user?.id ?? null; const [sending, setSending] = useState(false);
+  const canSend = useChatExtras(visible && !!meId);
+  if (sending) return <SendToFriendSheet visible={visible} onClose={() => { setSending(false); onClose(); }} meId={meId} listing={{ kind: 'outing', id: tripId, title, isPublic }} />;
+
   return (
     <Sheet visible={visible} onClose={() => { setNote(null); onClose(); }} title={t(justCreated ? 'join.createdT' : 'join.inviteT')}>
       <AppText variant="body" color={colors.textLo}>{t(isPublic ? 'join.inviteBPub' : 'join.inviteB')}</AppText>
@@ -41,6 +48,7 @@ export function InviteSheet({ visible, onClose, tripId, title, isPublic, canMana
           <View style={styles.row}>
             <Button label={t('join.share')} icon="share" onPress={share} style={styles.btn} />
             {Platform.OS === 'web' ? <Button label={t('join.copyLink')} icon="link" variant="secondary" onPress={copy} style={styles.btn} /> : null}
+            {canSend ? <Button label={t('chat.sendInChat')} icon="comment" variant="secondary" onPress={() => setSending(true)} style={styles.btn} /> : null}
           </View>
           {useToken && data?.expiresAt ? <AppText variant="meta" color={colors.textLo} style={styles.gap}>{t('join.until', { date: new Date(data.expiresAt).toLocaleDateString(intlLocale(language), { day: 'numeric', month: 'long' }) })}</AppText> : null}
         </>

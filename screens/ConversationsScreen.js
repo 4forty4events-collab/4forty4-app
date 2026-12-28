@@ -69,7 +69,7 @@ export default function ConversationsScreen({ navigation }) {
           <AppText variant="caption" color={colors.textMute}>{timeAgo(g.lastAt, t)}</AppText>
         </View>
         <AppText variant="label" color={g.unread > 0 ? colors.textHi : colors.textLo} numberOfLines={1} style={styles.preview}>
-          {g.lastBody ?? t('grp.groupTag')}
+          {(g.lastBody === '📷' ? `📷 ${t('chat.aPhoto')}` : g.lastBody) ?? t('grp.groupTag')}
         </AppText>
       </View>
       {g.unread > 0 ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{g.unread}</AppText></View> : null}
@@ -96,7 +96,7 @@ export default function ConversationsScreen({ navigation }) {
           numberOfLines={1}
           style={styles.preview}
         >
-          {c.lastMine ? t('dm.you') : ''}{c.lastBody}
+          {c.lastMine ? t('dm.you') : ''}{c.lastBody === '📷' ? `📷 ${t('chat.aPhoto')}` : c.lastBody}
         </AppText>
       </View>
       {c.unread > 0 ? <View style={styles.badge}><AppText variant="caption" color={colors.onAccent}>{c.unread}</AppText></View> : null}
