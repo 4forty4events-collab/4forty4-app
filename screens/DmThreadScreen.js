@@ -318,7 +318,7 @@ export default function DmThreadScreen({ navigation, route }) {
         <ComposerNote reply={x.reply} replyName={x.reply?.mine ? t('grp.you') : otherName} edit={x.edit} photo={x.photo} onCancel={cancelNote} />
         <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
           {recording || x.edit || mode !== 'allowed' ? null : <PlusButton meId={meId} canPhoto={x.photosOn && (theyWrote || canRing === true)} canOuting={x.on && messages.length > 0} onPhoto={x.setPhoto} onOuting={x.sendOuting} onError={x.setNote} />}
-          {recording ? null : <ComposerInput value={draft} onChangeText={type} onSend={submit} maxLength={1000}
+          {recording ? null : <ComposerInput focusOn={x.reply?.id ?? x.edit?.id} value={draft} onChangeText={type} onSend={submit} maxLength={1000}
             placeholder={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} accessibilityLabel={mode === 'request' ? t('dm.introduce') : t('dm.placeholder')} />}
           {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={{ peerId: otherUserId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
           {recording ? null : <SendButton onPress={submit} disabled={(!draft.trim() && !x.photo) || sendRequest.isPending} busy={sendRequest.isPending} />}

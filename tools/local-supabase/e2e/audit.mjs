@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 // Walks every addressable screen as a guest and signed in, on phone, narrow phone and
 // desktop, in three languages. Reports what a user would hit: sideways scroll, controls with
 // no name, dead ends with no way back, script errors, raw translation keys, axe violations.
@@ -9,7 +10,9 @@ seedCatalogue();
 const day = (n) => new Date(Date.now() + 3600e3 + n * 864e5).toISOString().slice(0, 10);
 psql(`update profiles set is_admin = (id = '${id('ava')}'); delete from events where source_name = 'Essai'; insert into events (title, market, category, start_time, end_time, start_time_known, duration_days, city, destination, venue_id, source_name, price, currency) values
  ('Essai concert', 'DZ', 'music_event', '${day(0)} 23:00+01', null, true, 1, 'Algiers', null, (select id from venues where name like 'Essai Galerie%' limit 1), 'Essai', 1500, 'DZD'), ('Essai trip to Taghit', 'DZ', 'tourism', '${day(3)} 00:00+01', null, false, 3, null, 'Taghit', null, 'Essai', 25000, 'DZD')`);
-const venue = psql(`select id from venues where name like 'Essai Café%' limit 1`); const ev = psql(`select id from events where title = 'Essai concert'`); const org = psql(`select id from organiser_directory where status='listed' limit 1`); const trip = psql(`select id from collaborative_trips where created_by = '${id('ava')}' limit 1`);
+const venue = psql(`select id from venues where name like 'Essai Café%' limit 1`); const ev = psql(`select id from events where title = 'Essai concert'`); const org = psql(`select id from organiser_directory where status='listed' limit 1`); // An outing with stops: their buttons exist only then.
+const gone = () => psql(`delete from collaborative_trips where title = 'Audit with stops'`); gone(); const trip = randomUUID();
+psql(`begin; set local session_replication_role = replica; insert into collaborative_trips (id, title, market, start_date, created_by, is_public) values ('${trip}', 'Audit with stops', 'DZ', current_date + 3, '${id('ava')}', false); insert into trip_participants (trip_id, user_id, role) values ('${trip}', '${id('ava')}', 'owner'); insert into trip_items (trip_id, sort_order, start_time, duration_mins, custom_place, added_by, day_date) values ('${trip}', 0, '10:00', 45, '{"name":"First stop"}', '${id('ava')}', current_date + 3), ('${trip}', 1, '11:30', 60, '{"name":"Second stop"}', '${id('ava')}', current_date + 3); commit`);
 const PUBLIC = ['/', '/feed', '/outings', '/saved', '/you', '/search', '/now', '/nearby', '/radar', '/events', '/organisers', `/organisers/${org}`, `/p/venue/${venue}`, `/p/event/${ev}`, '/plan', '/blueprints', '/store', '/safety', '/about', '/help', '/settings', '/sign-in'];
 const MINE = ['/', '/feed', '/outings', ...(trip ? [`/outings/${trip}`] : []), '/saved', '/you', '/notifications', '/messages', '/calls', '/calendar', '/enquiries', '/settings', '/settings/hidden', '/admin/find-events', `/p/venue/${venue}`, `/p/event/${ev}`, `/u/${id('dan')}`];
 const axe = fs.readFileSync(process.env.AXE ?? path.join(process.env.TEMP, 'ev/axe/axe.min.js'), 'utf8'); const report = []; const TABS = ['/', '/feed', '/outings', '/saved', '/you'];
@@ -36,4 +39,4 @@ const runs = [
 ];
 for (let i = 0; i < runs.length; i += 2) await Promise.all(runs.slice(i, i + 2).map(async ([tag, open, urls, o]) => { const p = await open(); for (const u of urls) await look(p, u, tag, o).catch((e) => ok(tag, u, false, e.message.split('\n')[0])); await p.ctx.close(); }));
 fs.writeFileSync(path.join(evidence, 'audit.json'), JSON.stringify(report, null, 1));
-await close(); finish('audit');
+await close(); gone(); finish('audit');

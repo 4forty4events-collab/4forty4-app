@@ -19,13 +19,15 @@ import { CoverImage } from '../ui/CoverImage';
 import { Icon } from '../ui/Icon';
 import { Spinner } from '../ui/Spinner';
 
+const PART_WORDS = ['morning', 'afternoon', 'evening', 'tonight'];
 const dayOf = (date, language) => new Intl.DateTimeFormat(intlLocale(language), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${date}T12:00:00Z`));
 
 export function wishChips(u, { t, language, market, area }) {
   const out = u.wants.map((w) => [`want:${w}`, t(`wish.w_${w}`)]); const add = (k, label) => out.push([k, label]);
   if (u.dated) add('dated', t(`wish.d_${u.dated.kind}`)); u.avoid.forEach((w) => add(`avoid:${w}`, t('wish.no', { x: t(`wish.w_${w}`) })));
   if (u.area) add('area', [areaName(area, language), u.altArea ? areaName(AREAS[market]?.find((a) => a.key === u.altArea), language) : null].filter(Boolean).join(' / ')); else if (u.place) add('place', u.place); if (u.notArea) add('notArea', t('wish.notIn', { x: areaName(area, language) })); if (u.near) add('near', t('wish.near'));
-  if (u.date) add('date', u.weekend ? t('wish.weekend') : dayOf(u.date, language)); if (u.start) add('start', t('wish.at', { time: u.start })); if (u.open) add('open', t('places.open'));
+  if (u.date) add('date', u.weekend ? t('wish.weekend') : dayOf(u.date, language)); if (u.start) add('start', u.partHour && PART_WORDS.includes(u.part) ? t(`pl.p_${u.part}`) : t('wish.at', { time: u.start })); // an hour nobody said is not shown as theirs
+  if (u.open) add('open', t('places.open'));
   if (u.who) add('who', t(`arch.w_${u.who}`)); if (u.people > 1) add('people', t('pl.nN', { n: u.people })); if (u.occasion) add('occasion', t(`pl.o_${u.occasion}`));
   u.moods?.filter((m) => m !== 'quiet').forEach((m) => add(`mood:${m}`, t(`wish.m_${m}`))); if (u.unknown.includes('quiet')) add('mood:quiet', t('wish.m_quiet')); if (u.setting) add('setting', t(`wish.s_${u.setting}`)); if (u.transport) add('transport', t(`wish.t_${u.transport}`));
   if (u.free) add('free', t('wish.free')); else if (u.budget != null) add('budget', t('wish.under', { p: formatMoney(u.budget, defaultCurrency(market)) })); else if (u.cheap) add('cheap', t('wish.cheap')); return out;

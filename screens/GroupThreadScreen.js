@@ -153,7 +153,7 @@ export default function GroupThreadScreen({ navigation, route }) {
       <ComposerNote reply={x.reply} replyName={nameOf(x.reply)} edit={x.edit} photo={x.photo} onCancel={() => { if (x.edit) setDraft(''); x.clear(); }} />
       <View {...composerData} style={[styles.composer, { paddingBottom: space.base + insets.bottom }]}>
         {recording || x.edit ? null : <PlusButton meId={meId} canPhoto={x.photosOn} canOuting={x.on} onPhoto={x.setPhoto} onOuting={x.sendOuting} onError={x.setNote} />}
-        {recording ? null : <ComposerInput value={draft} onChangeText={type} onSend={submit} placeholder={t('dm.placeholder')} maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
+        {recording ? null : <ComposerInput focusOn={x.reply?.id ?? x.edit?.id} value={draft} onChangeText={type} onSend={submit} placeholder={t('dm.placeholder')} maxLength={2000} accessibilityLabel={t('dm.placeholder')} />}
         {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={{ groupId }} senderId={meId} onSent={voiceSent} onActive={setRecording} /> : null}
         {recording ? null : <SendButton onPress={submit} disabled={!draft.trim() && !x.photo} />}
       </View>

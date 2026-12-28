@@ -48,6 +48,7 @@ import { PeopleSheet } from '../components/coordination/PeopleSheet';
 import { SegmentedTabs } from '../components/ui/SegmentedTabs';
 import { CallButtons } from '../components/calls/CallButtons';
 import { Icon } from '../components/ui/Icon';
+import { Spinner } from '../components/ui/Spinner';
 import { KeyboardAwareView, fitSheet } from '../components/ui/KeyboardAwareView';
 import { useComposer } from '../lib/chat/useComposer';
 import { useTyping } from '../lib/chat/live';
@@ -608,10 +609,10 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         </Pressable>
         {canEdit && !inert ? (
           <View style={styles.itemControls}>
-            <TouchableOpacity accessibilityRole="button" onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
+            <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${t('coordination.moveUp')}: ${it.title ?? ''}`} onPress={() => moveStop(list, idx, -1)} hitSlop={6} disabled={first}>
               <Icon name="chevronUp" size={17} color={first ? colors.textMute : colors.textLo} />
             </TouchableOpacity>
-            <TouchableOpacity accessibilityRole="button" onPress={() => moveStop(list, idx, 1)} hitSlop={6} disabled={last}>
+            <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${t('coordination.moveDown')}: ${it.title ?? ''}`} onPress={() => moveStop(list, idx, 1)} hitSlop={6} disabled={last}>
               <Icon name="chevronDown" size={17} color={last ? colors.textMute : colors.textLo} />
             </TouchableOpacity>
             <TouchableOpacity onPress={() => openEdit(it)} hitSlop={6} accessibilityRole="button" accessibilityLabel={t('common.edit')}><Icon name="edit" size={16} color={colors.textLo} /></TouchableOpacity>
@@ -781,7 +782,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             </View>
           ) : null}
 
-          {days.length === 0 ? (
+          {!itin ? <Spinner style={styles.empty} /> : days.length === 0 ? (
             <AppText variant="body" color={colors.textLo} style={styles.empty}>{t('coordination.noItems')}</AppText>
           ) : days.map(([day, items]) => {
             const showTimes = items.some((it) => it.startTime);

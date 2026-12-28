@@ -1,0 +1,30 @@
+// The detailed tour (5 to 8 minutes):  run.sh tour <scene,scene>  films those only; two can run at once, but
+// not two that use the example accounts.  run.sh tour join  puts the filmed scenes together.
+import fs from 'node:fs'; import path from 'node:path'; import { OUT, sleep, ff, length, speak, film, png, shut, logo, captions } from './lib.mjs'; import { browser, real, glide, glideTo } from './stage.mjs'; import { SCENES } from './scenes.mjs';
+const only = process.argv[2]?.split(','); const W = 1920; const H = 1080; const dir = (s) => path.join(OUT, 'tour', s);
+const PH = { x: 1210, y: 60, w: 444, h: 960, r: 44 }; const DK = { x: 96, y: 150, w: 1160, h: 725, r: 14 };
+const box = (s) => (s.kind === 'desktop' ? { x: 640, y: 150, w: 1200, h: 750, r: 14 } : PH);
+const face = (s, text) => { const b = box(s); const left = s.kind === 'desktop' ? 72 : 120; const wide = s.kind === 'desktop' ? 510 : 940;
+  return `<div style="position:absolute;left:${b.x}px;top:${b.y}px;width:${b.w}px;height:${b.h}px;border-radius:${b.r}px;box-shadow:0 0 0 3000px #FBFAF3;"></div><div style="position:absolute;left:${b.x - 8}px;top:${b.y - 8}px;width:${b.w + 16}px;height:${b.h + 16}px;border-radius:${b.r + 8}px;border:8px solid #161D17"></div>
+  <img src="${logo}" style="position:absolute;left:${left}px;top:64px;height:56px"><div style="position:absolute;left:${left}px;top:${s.kind === 'desktop' ? 250 : 300}px;width:${wide}px"><div style="font:700 ${s.kind === 'desktop' ? 52 : 76}px/1.08 A;letter-spacing:-1px">${s.title}</div>${s.tag ? `<div style="font:600 24px/1.3 P;color:#5C6B12;margin-top:20px">${s.tag}</div>` : ''}<div style="font:400 ${s.kind === 'desktop' ? 32 : 40}px/1.4 P;margin-top:36px;min-height:200px;color:#2B332C">${text}</div></div>`; };
+const card = (s, text) => `<div style="width:1920px;height:1080px;background:#1D4A31;color:#fff;padding:150px 160px;position:relative"><div style="position:absolute;right:-60px;top:-100px;width:240px;height:1300px;background:#CBE94A;transform:skewX(-22deg)"></div><img src="${logo}" style="height:110px"><div style="font:700 104px/1.05 A;letter-spacing:-2px;margin-top:60px;width:1250px">${s.title}</div><div style="font:400 42px/1.4 P;margin-top:44px;width:1150px">${text}</div></div>`;
+
+const wav = speak(SCENES.flatMap((s) => s.steps.map((x) => x.say ?? x[0])), path.join(OUT, 'tour/voice')); let vi = 0; const rows = []; const parts = []; let clock = 0; const GAP = 0.45;
+for (const s of SCENES) {
+  const lines = s.steps.map((x) => x[0]); const v = wav.slice(vi, vi + lines.length); vi += lines.length; const d = dir(s.id); fs.mkdirSync(d, { recursive: true }); const part = path.join(OUT, 'tour', `${s.id}.mp4`); const meta = path.join(OUT, 'tour', `${s.id}.json`);
+  if (!only || only.includes(s.id)) {
+    let marks = []; let total = 0; const voice = (m) => { const a = []; const f = []; v.forEach((x, i) => { a.push('-i', x.file); f.push(`[${i}]aresample=48000,adelay=${Math.round(m[i] * 1000)}:all=1[v${i}]`); }); ff(...a, '-filter_complex', `${f.join(';')};${v.map((_, i) => `[v${i}]`).join('')}amix=inputs=${v.length}:normalize=0,apad=whole_dur=${total}[a]`, '-map', '[a]', '-ac', '2', path.join(d, 'voice.wav')); };
+    if (s.kind === 'card') { let t = 0.5; marks = v.map((x) => { const m = t; t += x.s + GAP; return m; }); total = t + 0.4; }
+    else { const page = await s.setup({ real, glide, glideTo }); const r = await film(page, path.join(d, 'frames'), async () => { const t0 = Date.now(); const ms = []; await sleep(400); for (let i = 0; i < s.steps.length; i += 1) { const t = Date.now(); ms.push((t - t0) / 1000); await s.steps[i][1]?.(page, { glide, glideTo }); await sleep(Math.max(0, (v[i].s + GAP) * 1000 - (Date.now() - t))); } await sleep(300); return ms; }); marks = r.marks; total = r.s; await s.done?.(page); await page.context().close(); console.log(`   ${s.id}: ${r.frames} frames`); }
+    voice(marks); const inputs = []; for (let i = 0; i < lines.length; i += 1) { const f = path.join(d, `t${i}.png`); await png(s.kind === 'card' ? card(s, lines[i]) : face(s, lines[i]), W, H, f); inputs.push('-loop', '1', '-t', String(total), '-i', f); }
+    const b = box(s); const n = lines.length; const from = (i) => (i ? marks[i].toFixed(3) : 0); let g = s.kind === 'card' ? `color=c=0x1D4A31:s=${W}x${H}:r=30:d=${total}[c0]` : `[${n + 1}]fps=30,scale=${b.w}:${b.h}:flags=lanczos,setsar=1,pad=${W}:${H}:${b.x}:${b.y}:color=0xFBFAF3[c0]`;
+    for (let i = 0; i < n; i += 1) g += `;[c${i}][${i}]overlay=enable='gte(t,${from(i)})${i < n - 1 ? `*lt(t,${from(i + 1)})` : ''}'[c${i + 1}]`;
+    ff(...inputs, '-i', path.join(d, 'voice.wav'), ...(s.kind === 'card' ? [] : ['-f', 'concat', '-safe', '0', '-i', path.join(d, 'frames/list.txt')]), '-filter_complex', `${g};[c${n}]format=yuv420p,fade=t=in:d=0.25,fade=t=out:st=${(total - 0.25).toFixed(2)}:d=0.25[v]`, '-map', '[v]', '-map', `${n}:a`, '-t', String(total), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', part);
+    fs.writeFileSync(meta, JSON.stringify({ marks, total })); fs.rmSync(path.join(d, 'frames'), { recursive: true, force: true }); console.log(`${s.id}: ${total.toFixed(1)} s`);
+  }
+  if (!fs.existsSync(meta)) continue; const { marks, total } = JSON.parse(fs.readFileSync(meta)); lines.forEach((text, i) => rows.push({ text, from: clock + marks[i], to: clock + (marks[i + 1] ?? total - 0.3) - 0.05 })); parts.push(part); clock += length(part);
+}
+await browser.close(); await shut().catch(() => {}); fs.rmSync(path.join(OUT, `_card-${process.pid}.html`), { force: true });
+if (only && only[0] !== 'join') process.exit(0);
+fs.writeFileSync(path.join(OUT, 'tour/list.txt'), parts.map((p) => `file '${p.replaceAll('\\', '/')}'`).join('\n')); ff('-f', 'concat', '-safe', '0', '-i', path.join(OUT, 'tour/list.txt'), '-c', 'copy', '-movflags', '+faststart', path.join(OUT, 'purday-tour.mp4')); fs.writeFileSync(path.join(OUT, 'purday-tour.en.srt'), captions(rows));
+console.log(`tour: ${(clock / 60).toFixed(2)} min, ${parts.length} of ${SCENES.length} scenes`); process.exit(0);

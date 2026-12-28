@@ -1,4 +1,4 @@
-import React, { forwardRef, useCallback, useImperativeHandle, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
+import React, { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { onlineManager } from '@tanstack/react-query';
 import { Image, Platform, Pressable, StyleSheet, TextInput, View, useWindowDimensions } from 'react-native';
 import { Icon } from '../ui/Icon';
@@ -13,10 +13,12 @@ const mouse = () => WEB && window.matchMedia('(pointer: fine)').matches;
 // The box people type in, shared by every conversation. It grows with the message up to about
 // five lines (less when little of the screen is left), then scrolls inside itself. With a
 // keyboard and mouse Enter sends and Shift+Enter starts a line; on a phone Enter starts a line.
-export const ComposerInput = forwardRef(function ComposerInput({ value, onChangeText, onSend, style, ...rest }, ref) {
+export const ComposerInput = forwardRef(function ComposerInput({ value, onChangeText, onSend, style, focusOn, ...rest }, ref) {
   const el = useRef(null); const { isRTL } = useLocale(); const { height } = useWindowDimensions();
   const max = Math.max(44, Math.min(132, Math.round(height * 0.3)));
   useImperativeHandle(ref, () => el.current);
+  // Choosing Reply or Edit means the next thing is writing: the box is ready for it.
+  useEffect(() => { if (focusOn) el.current?.focus(); }, [focusOn]);
   useLayoutEffect(() => {
     const n = el.current; if (!WEB || !n?.style) return;
     n.style.height = '0px'; const want = n.scrollHeight + 2;
