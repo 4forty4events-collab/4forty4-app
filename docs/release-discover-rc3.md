@@ -1,5 +1,9 @@
 # Release candidate 3: one app, every plan
 
+> **LIVE since 28 December 2026.** Commit `1f11d41`, web deployment `77ff78c8` (previous: `11ca12b7`), function `harvest-events` version 2, both migrations, five data files, all switches off. Backup taken just before: `purday-backups/2026-12-28-release-final`, outside the repository. Function deployments need `--use-api`; without it the command waits for a large Docker image.
+> Checked on purday.app: 15 pages as a visitor (phone and desktop size, English, French, Arabic), two plans, two events, sign-in as far as Google, 11 new covers with credits, 12 kept Google covers; signed in as the owner, looking only: You, Messages, Calls, Outings, Feed, Agencies, Discover. Messaging rules ran in the live database in a cancelled transaction. 37 member tables are unchanged.
+> **Not proved:** a real call in production. None of the five attempts of 26 December connected; they were before that day's fix, and nobody has called since. Real phones are untested.
+
 Branch `release/discover-rc3`. **Not deployed. Nothing here has been applied to production.** Files that
 name businesses are in `tools/discovery/release/` on the owner's computer only (the repository is public).
 
@@ -87,7 +91,7 @@ Speed on this machine, short of memory that day: Discover settles in 3.1 to 5.4 
 **After the photo revision** (same day) these ran again on the new build and pass: 35 unit suites, the release rehearsal on a fresh production backup, planner coverage, every page in three languages, 158 screen checks, Outings, events, agencies, planner, exclusives, messaging, call rules, touch, landscape and languages. New: `photos.mjs`, with the real catalogue. At the same depth Discover shows 58 photos by day and 49 at 22:20; the live site showed 51 to 52. All 11 new covers load with their credit. The sound, video and voice suites were not run again: nothing they use changed. The page suite failed once while the computer was slow (ten pages still loading) and passed when run alone. Commons photos usually arrive in about a second, but some took 5 to 17 while many were loading; a card then shows its category colour until the photo comes.
 
 ## Not tested
-Real phones; collecting from real Instagram profiles; Meta's API; production with this version.
+Real phones; collecting from real Instagram profiles; Meta's API; a live call between two people.
 
 ## Tipaza and Boumerdès: prepared, not started
 Production has one place in each. The catalogue store already holds 821 records in Tipaza and 1,924 in Boumerdès, found while covering Algiers, none imported.
