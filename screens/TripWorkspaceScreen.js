@@ -888,12 +888,13 @@ export default function TripWorkspaceScreen({ route, navigation }) {
           {x.note ? <AppText variant="caption" color={colors.danger} style={styles.replyBar} role="alert">{x.note}</AppText> : null}
           <ComposerNote edit={x.edit} photo={x.photo} onCancel={() => { if (x.edit) setDraft(''); x.clear(); }} />
           <View {...composerData} style={[styles.composer, { paddingBottom: space.md + insets.bottom }, !canChat && styles.hiddenComposer]}>
-            {canEdit && !recording ? (
+            {/* While something is being written the box takes the room: attaching comes back after. */}
+            {canEdit && !recording && !draft.trim() && !x.photo ? (
               <TouchableOpacity accessibilityRole="button" style={styles.plusBtn} onPress={() => setPickerOpen(true)} accessibilityLabel={t('coordination.addStop')}>
                 <Icon name="plus" size={20} color={colors.textLo} />
               </TouchableOpacity>
             ) : null}
-            {canChat && !recording && !x.edit ? <PlusButton meId={userId} canPhoto={x.photosOn} canOuting={false} onPhoto={x.setPhoto} onError={x.setNote} /> : null}
+            {canChat && !recording && !x.edit && !draft.trim() ? <PlusButton meId={userId} canPhoto={x.photosOn} canOuting={false} onPhoto={x.setPhoto} onError={x.setNote} /> : null}
             {recording ? null : <ComposerInput ref={composerRef} value={draft} onChangeText={type} onSend={onSend} placeholder={t(voiceOn ? 'dm.placeholder' : 'out.askPh')} accessibilityLabel={t('out.askPh')} style={styles.composerInput} />}
             {voiceOn && !draft.trim() && !x.photo && !x.edit ? <VoiceComposer target={voiceTarget} senderId={userId} onActive={setRecording} onSent={() => qc.invalidateQueries({ queryKey: ['tripMessages', tripId] })} /> : null}
             {/* Two deliberate actions: the spark asks the AI curator (spends); the arrow
@@ -906,14 +907,15 @@ export default function TripWorkspaceScreen({ route, navigation }) {
             >
               {send.isPending ? <ActivityIndicator accessibilityLabel={t('out.loading')} color="#fff" size="small" /> : <Icon name="spark" size={18} fill color="#fff" strokeWidth={1.4} />}
             </TouchableOpacity>
-            <TouchableOpacity {...keepFocus} accessibilityRole="button"
+            {/* An empty box offers the microphone; Send comes with the first letter. */}
+            {voiceOn && !draft.trim() && !x.photo ? null : <TouchableOpacity {...keepFocus} accessibilityRole="button"
               style={[styles.sendBtn, !draft.trim() && !x.photo && styles.composerDisabled]}
               onPress={onSend}
               disabled={!draft.trim() && !x.photo}
               accessibilityLabel={t('out.send')}
             >
               <Icon name="send" size={18} color={colors.onAccent} />
-            </TouchableOpacity></>}
+            </TouchableOpacity>}</>}
           </View>
         </KeyboardAvoidingView>
   );

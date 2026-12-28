@@ -10,7 +10,7 @@ const instrument = (p) => p.page.addInitScript(() => { const R = window.RTCPeerC
 const [ava, eve, cleo] = await Promise.all([person('ava', 8081, true), person('eve', 8082, false, { signedOut: true }), person('cleo', 8082)]); await Promise.all([ava, eve, cleo].map(instrument));
 const see = (p, re, ms = 10000) => p.page.getByText(re).filter({ visible: true }).first().waitFor({ timeout: ms }).then(() => true, () => false);
 const tap = (p, re) => p.page.getByRole('button', { name: re }).filter({ visible: true }).first().click();
-const chat = async (p, text) => { const tab = p.page.getByRole('tab', { name: 'Chat' }); if (await tab.count()) await tab.click(); if (text) { await p.page.getByPlaceholder(/Message|Ask/).filter({ visible: true }).last().fill(text); await tap(p, /^Send/); } };
+const chat = async (p, text) => { const tab = p.page.getByRole('tab', { name: 'Chat' }); if (await tab.count()) await tab.click(); if (text) { await p.page.getByPlaceholder(/Message|Ask/).filter({ visible: true }).last().fill(text); await tap(p, /^Send(?! a )/); } };
 const url = (p) => new URL(p.page.url());
 
 // ---- create, and the invitation is the next thing you see

@@ -610,7 +610,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   // pins them in a side panel that stays in view while you read.
   const actionsEl = (
     <>
-          <Button label={t('coordination.addToTrip')} icon="plus" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />
+          {status?.id === 'ended' || status?.id === 'cancelled' ? null : <Button label={t('coordination.addToTrip')} icon="plus" onPress={() => (session ? setAddToTripOpen(true) : navigation.navigate('SignIn'))} style={styles.primaryAction} />}
           <View style={styles.quiet}>
             {[
               { key: 'wish', icon: 'heart', on: isWishlist, label: isWishlist ? t('place.wishlisted') : t('place.wishlist'), go: onToggleWishlist },

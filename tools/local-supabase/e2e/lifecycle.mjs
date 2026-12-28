@@ -21,8 +21,8 @@ await sleep(Math.max(0, ends - Date.now()) + 2500);
 const after = await lists(); for (const [k, v] of Object.entries(after)) ok('after', `${k} has let it go`, !v.includes(T));
 ok('after', 'the page that was open lets it go without a refresh', await until(async () => await dan.text(T).count() === 0, 65000).then((x) => !!x, () => false));
 for (const u of ['/', '/feed', '/events', '/excursions']) { await dan.go(u); await sleep(2500); ok('after', `not on ${u}`, await dan.text(T).count() === 0); }
-await dan.go(`/event/${probe}`); await dan.sees(T); ok('history', 'its own page still opens and says it is over', /over|ended|finished|passed/i.test(await dan.page.locator('body').innerText())); await dan.shot('lifecycle-over');
-ok('history', 'the row is untouched', psql(`select count(*) from events where id='${probe}'`) === '1');
+await dan.go(`/p/event/${probe}`); await dan.sees(T); ok('history', 'its own page still opens and says it is over', await dan.sees('Ended')); await dan.shot('lifecycle-over');
+ok('history', 'and no longer offers to be added to an outing', await dan.btn('Add to outing').count() === 0); ok('history', 'the row is untouched', psql(`select count(*) from events where id='${probe}'`) === '1');
 ok('history', 'the organiser has it among past events', (await c.from('events').select('title').eq('organiser_id', org).lt('visible_until', new Date().toISOString())).data.some((e) => e.title === T));
 const errs = consoleErrors; ok('quiet', 'no page errors', !errs.length, errs);
 psql(`delete from events where title like 'Lifecycle%'; delete from organiser_directory where name='Lifecycle organiser'`); await close(); finish('lifecycle suite');
