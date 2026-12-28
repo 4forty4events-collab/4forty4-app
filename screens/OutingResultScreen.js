@@ -25,7 +25,7 @@ import { catText, durationText } from '../components/moment/RouteTimeline';
 const costText = (c, cur, t) => (c.amount == null ? t('pl.c_unknown') : c.kind === 'free' ? t('pl.c_free') : t(`pl.c_${c.kind}`, { p: formatMoney(c.amount, cur) }));
 
 // One stop: when you get there, whether it is open then, and how well its price is known.
-// Stops after dark sit on the night ground, without a photo taken in daylight.
+// Stops after dark sit on the night ground.
 function StopRow({ s, date, currency, onPress }) {
   const { t, language } = useLocale(); const item = s.item; const night = isDark(atMin(date, s.arrive)); const fg = night ? colors.onPhoto : colors.textHi; const lo = night ? colors.onPhotoLo : colors.textLo;
   const open = s.open.state === 'open' ? (s.open.closes ? t('pl.openTill', { time: s.open.closes }) : t('pl.openThen')) : t(s.open.state === 'closed' ? 'pl.closed' : 'pl.noHours');
@@ -42,7 +42,7 @@ function StopRow({ s, date, currency, onPress }) {
           <AppText variant="meta" color={lo}>{costText(s.cost, currency, t)}</AppText>
           {s.meal ? <AppText variant="meta" color={lo}>{t('pl.dish', { items: s.meal.items.map((d) => d.name).filter(Boolean).join(sep) })}</AppText> : null}
         </View>
-        {!night && item.imageUrl ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} /> : null}
+        {item.imageUrl ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} /> : null}
       </Pressable>
     </>
   );

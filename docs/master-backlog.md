@@ -91,7 +91,7 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 38 | Misleading covers: 12 off, 2 replaced | **Live** 26 Dec | looked at one by one |
 | 39 | Agency offers: 12 of 695 "current" ones print a future departure | Done (local) | rules in `lib/offers.mjs` |
 | 40 | Discover by kind of day out; trips around Algeria | **Live** 26 Dec | EN, FR, AR |
-| 41 | Rights to the covers from Google Maps (1,089 places) | Done (RC3, not deployed): all off display, kept in a private register | **live in production until the release**. To bring one back: record who gave the right |
+| 41 | Covers from Google Maps: replace one by one, never remove together (owner, 24 and 28 Dec) | **Running**: 13 replaced live, 11 more in RC3, 989 public ones left | rights still open; swaps with `cover-swaps.mjs` |
 | 42 | DZ Event has a free official API | **Blocked** (owner) | needs the owner's account; its pages are read meanwhile |
 | 43 | Covers are stored at full size (one is 4.1 MB) | **No change needed** | delivered as AVIF at the size shown: 16 KB on cards, 45 KB on pages (24 of 24 measured) |
 | 44 | Event reader: ranges without a year, per-departure price and return, hall in the text, repeats, contradictions | Done (RC3, not deployed) | 82 judged pages: nothing wrong published, 3 held too strictly |
@@ -105,7 +105,9 @@ Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
 | 52 | Outings page moved while loading (292 to 665 px), so taps missed | Done (RC3, not deployed) | fills in from the top; `steady.mjs`, four orders of slow answers |
 | 53 | A missing import builds without a word and crashes its screen | Guarded | `scripts/undefined-names.test.mjs` |
 | 54 | Paid admin actions started on one tap | Done (RC3, not deployed) | asks first, names the service |
-| 55 | 3,621 public places have no photo | Open | needs owners' own photos or openly licensed ones |
+| 55 | About 2,640 public places never had a photo | Open | needs owners' own photos or openly licensed ones |
+| 56 | Paid "Import from Google" still copies Google photos into storage, without the photographer | Open (switch or change it before it is used again) | asks before it runs, since RC3 |
+| 57 | A gallery photo of Dar Mustapha Pacha is titled as Dar Hassan Pacha; some descriptions show "&amp;amp;" | Open | seen on 28 Dec |
 
 ## Release candidates
 

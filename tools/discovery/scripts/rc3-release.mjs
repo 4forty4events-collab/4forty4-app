@@ -8,7 +8,7 @@ const note = (field) => `insert into public.venue_attributions (venue_id, field,
 
 // 1. the queue: hidden or moved with a reason, the rest confirmed. Curated and claimed places are never touched.
 const queue = load('rc3/queue.json'); const by = (d) => queue.filter((x) => x.decision === d); const free = 'v.organizer_id is null and v.last_curated_at is null';
-write('rc3-catalogue.sql', `-- NOT APPLIED. ${by('hide').length} hidden, ${by('move').length} moved, ${by('keep').length} kept (photos: rc3-photos.sql, which goes first). Nothing is deleted. Undo: rc3-catalogue.rollback.sql
+write('rc3-catalogue.sql', `-- NOT APPLIED. ${by('hide').length} hidden, ${by('move').length} moved, ${by('keep').length} kept. No photo is touched. Nothing is deleted. Undo: rc3-catalogue.rollback.sql
 begin;
 create table if not exists public.rc3_venues_before as select id, is_stub, category, needs_review from public.venues where id in (${queue.map((x) => q(x.id)).join(',')});
 alter table public.rc3_venues_before enable row level security; revoke all on public.rc3_venues_before from anon, authenticated;

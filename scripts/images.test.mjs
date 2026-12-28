@@ -29,7 +29,7 @@ t('a plain img.purday.app URL is resized too', () => assert.equal(V.imageVariant
 t('an already-resized URL is never resized twice', () => assert.equal(V.imageVariant(T(400), 'full'), T(400)));
 t('external and odd inputs pass through untouched', () => {
   for (const u of [
-    'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/x.jpg/1280px-x.jpg',
+    'https://upload.wikimedia.org/wikipedia/commons/7/7f/x.jpg', // an original, not a thumbnail
     'https://hotelbestnight2.com/mymedia_mdj/2023/01/013A8998-2560x1707.jpg',
     'https://lh3.googleusercontent.com/places/abc=s1600',
     'https://pub-other.r2.dev/listings/x.jpg',
@@ -39,6 +39,11 @@ t('external and odd inputs pass through untouched', () => {
 t('sources: resized first, r2.dev original as fallback', () => {
   assert.deepEqual(V.imageSources(R2 + P, 'hero'), [T(800), R2 + P]);
   assert.deepEqual(V.imageSources(IMG + P, 'card'), [T(400), R2 + P]);
+});
+t('a Commons thumbnail is asked for smaller, never larger, with itself as fallback', () => {
+  const C = (w) => `https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/x.jpg/${w}px-x.jpg?utm_source=commons.wikimedia.org`;
+  assert.equal(V.imageVariant(C(1280), 'card'), C(500)); assert.equal(V.imageVariant(C(1280), 'hero'), C(960)); assert.equal(V.imageVariant(C(1280), 'full'), C(1280));
+  assert.equal(V.imageVariant(C(330), 'card'), C(330)); assert.deepEqual(V.imageSources(C(1280), 'card'), [C(500), C(1280)]);
 });
 t('sources: external has only itself; empty has none', () => {
   assert.deepEqual(V.imageSources('https://example.com/a.jpg'), ['https://example.com/a.jpg']);

@@ -20,7 +20,7 @@ const walk = async (label, port, desktop, locale, lang) => {
     await p.go(u); let t = []; await until(async () => { t = await texts(p); return t.join('').length > 60 && await p.page.locator('[role=progressbar]:visible').count() === 0; }, 7000, 250); await sleep(350); t = await texts(p); seen[label][u] = t;
     const wide = await p.page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth); const keys = t.filter((s) => /^[a-z]{2,8}\.[a-zA-Z0-9_]+$/.test(s) || /undefined|\[object|NaN|â€|Ã./.test(s));
     await p.shot(`n-${label}-${u.split('/').slice(1, 3).join('_').slice(0, 24) || 'home'}`);
-    if (t.join('').length < 25 || wide > 1 || keys.length) ok(label, `${u} opens properly`, false, { chars: t.join('').length, wide, keys });
+    if (t.join('').length < 25 || wide > 1 || keys.length) ok(label, `${u} opens properly`, false, { chars: t.join('').length, text: t.join(' | ').slice(0, 60), wide, keys });
   }
   return p;
 };
