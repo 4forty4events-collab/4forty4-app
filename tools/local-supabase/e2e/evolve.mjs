@@ -30,8 +30,8 @@ await a.page.getByText('Outings', { exact: true }).filter({ visible: true }).fir
 };
 const hours = async () => {
 // ---- Discover by the hour (the browser's clock is moved; the server's is not)
-for (const [h, head, yes, no] of [[8, 'This morning', 'Café Matin', 'Lune Lounge'], [14, 'This afternoon', 'Palais des Arts', null], [18, 'This evening', 'Table du Port', 'Jardin Haut'], [22, 'Tonight', 'Lune Lounge', 'Fast Nuit'], [0, 'Tonight', 'Lune Lounge', 'Quille Bowling']]) {
-  const p = await person('dan', 8082, h === 22, { signedOut: true }); await p.page.clock.setFixedTime(at(h, 20)); await p.go('/'); const seen = await p.page.getByRole('heading', { name: head, exact: true }).first().waitFor({ timeout: 15000 }).then(() => true, () => false); const sec = p.page.getByRole('heading', { name: head, exact: true }).first().locator('xpath=../..'); const s = seen ? await sec.innerText() : '';
+for (const [h, head, yes, no] of [[8, 'This morning', 'Café Matin', 'Lune Lounge'], [14, 'This afternoon', 'Palais des Arts', null], [18, 'Around you', 'Table du Port', 'Jardin Haut'], [22, 'Tonight', 'Lune Lounge', 'Fast Nuit'], [0, 'Tonight', 'Lune Lounge', 'Quille Bowling']]) {
+  const p = await person('dan', 8082, h === 22, { signedOut: true }); await p.page.clock.setFixedTime(at(h, 20)); await p.go('/'); const seen = await p.page.getByRole('heading', { name: head, exact: true }).first().waitFor({ timeout: 15000 }).then(() => true, () => false); const sec = p.page.getByRole('heading', { name: head, exact: true }).first().locator('xpath=../../..'); const s = seen ? await sec.innerText() : '';
   ok('hours', `${h}:20 says "${head}" with places that suit it`, seen && s.includes(yes) && (!no || !s.includes(no)), s.replace(/\n/g, ' | ').slice(0, 260)); if (h === 22) ok('hours', 'a night place without hours says so', /Étoile Rooftop[\s\S]*Hours not confirmed/.test(s), s.replace(/\n/g, ' | ').slice(0, 500)); if (seen) await sec.scrollIntoViewIfNeeded(); await p.shot(`ev-hour-${h}`); await p.ctx.close();
 }
 };

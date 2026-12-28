@@ -1,0 +1,808 @@
+[
+ {
+  "text": "On cherche une sortie sympa à deux samedi soir vers Hydra ou Sidi Yahia, budget 3000 DA chacun, pas de resto trop bruyant.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "hydra",
+   "b": 3000,
+   "n": 2,
+   "d": "2027-01-02",
+   "t": "18:30",
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "Je suis seule à Alger-Centre cet après-midi, envie de découvrir un café joli avec une belle vue, max 1500 DA.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "centre",
+   "b": 1500,
+   "w": "solo",
+   "k": [
+    "coffee",
+    "view"
+   ],
+   "t": "14:30"
+  }
+ },
+ {
+  "text": "On est un couple avec une petite fille de 5 ans, que faire dimanche à Ben Aknoun sans trop marcher ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "benaknoun",
+   "w": "family",
+   "d": "2027-01-03"
+  }
+ },
+ {
+  "text": "Des idées de sortie entre copines vendredi soir à Dely Ibrahim ? On veut manger, prendre des photos et finir par un dessert, 4000 DA chacune.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "delyibrahim",
+   "b": 4000,
+   "w": "friends",
+   "d": "2027-01-01",
+   "k": [
+    "food",
+    "sweet"
+   ]
+  }
+ },
+ {
+  "text": "Il fait super beau aujourd'hui, je cherche un endroit en bord de mer vers El Biar ou Bologhine pour me détendre.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "elbiar|bologhine",
+   "k": [
+    "beach"
+   ],
+   "d": "2026-12-28",
+   "s": "outdoor"
+  }
+ },
+ {
+  "text": "On est 4 étudiants à Bab Ezzouar, budget total 5000 DA, une sortie sympa après les cours sans dépenser beaucoup.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "babezzouar",
+   "b": 1250,
+   "n": 4
+  }
+ },
+ {
+  "text": "Je visite Alger pour la première fois avec ma sœur, on veut voir des endroits authentiques, manger local et faire quelques achats.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "o": "visitors",
+   "k": [
+    "monument",
+    "traditional",
+    "shopping"
+   ]
+  }
+ },
+ {
+  "text": "Une activité originale pour un couple demain après-midi à Sidi Fredj, autre chose qu'un simple restaurant ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Sidi Fredj",
+   "w": "date",
+   "d": "2026-12-29",
+   "t": "14:30",
+   "m": [
+    "unusual"
+   ],
+   "x": [
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "Je cherche une sortie familiale avec deux enfants de 6 et 9 ans vers Ben Aknoun, si possible parc et glace, budget 5000 DA.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "benaknoun",
+   "b": 5000,
+   "w": "family",
+   "k": [
+    "park",
+    "sweet"
+   ]
+  }
+ },
+ {
+  "text": "On veut sortir ce soir à Alger-Centre, ambiance chic mais pas trop chère, pas de boîte de nuit.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "centre",
+   "d": "2026-12-28",
+   "m": [
+    "chic"
+   ],
+   "x": [
+    "night"
+   ],
+   "c": 1
+  }
+ },
+ {
+  "text": "Je suis avec mes parents âgés, proposez une balade tranquille à Alger avec un endroit pour boire un café et s'asseoir.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "k": [
+    "walk",
+    "coffee"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "Il pleut aujourd'hui à Alger, où sortir avec mon copain sans rester dehors ? Budget 2500 DA par personne.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 2500,
+   "w": "date",
+   "d": "2026-12-28",
+   "s": "indoor"
+  }
+ },
+ {
+  "text": "On est 3 touristes étrangers, on aimerait visiter la Casbah, déjeuner dans un endroit traditionnel et voir le coucher du soleil.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "casbah",
+   "n": 3,
+   "o": "visitors",
+   "k": [
+    "monument",
+    "lunch",
+    "view"
+   ]
+  }
+ },
+ {
+  "text": "Besoin d'une idée de sortie solo après le travail vers 18h à Kouba, un endroit calme pour lire ou prendre un café.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "kouba",
+   "w": "solo",
+   "k": [
+    "coffee"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "On est 6 amis, samedi on veut faire bowling, manger un truc et trouver un endroit sympa pour discuter, max 3500 DA chacun.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 3500,
+   "n": 6,
+   "w": "friends",
+   "d": "2027-01-02",
+   "k": [
+    "bowling",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "Je cherche une activité pour occuper mes enfants pendant les vacances vers Alger, pas de cinéma svp.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "x": [
+    "cinema"
+   ]
+  }
+ },
+ {
+  "text": "Un bon plan pour un premier date à Alger ? Plutôt romantique, calme, budget 3000 DA pour deux.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 1500,
+   "w": "date",
+   "m": [
+    "romantic",
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "On arrive à Alger vers 10h avec des amis, on a toute la journée pour visiter, manger et faire une activité avant 19h.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "friends",
+   "t": "10:00",
+   "k": [
+    "food",
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "On veut profiter de la plage demain à Ain Taya puis manger quelque part pas loin, budget 2000 DA chacun.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Aïn Taya",
+   "b": 2000,
+   "d": "2026-12-29",
+   "k": [
+    "beach",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "Je suis étudiant à USTHB, je cherche un endroit pas loin de Bab Ezzouar pour sortir avec des amis sans dépasser 1000 DA.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "babezzouar",
+   "b": 1000,
+   "w": "friends"
+  }
+ },
+ {
+  "text": "Looking for a nice date spot in Algiers tonight, somewhere around Hydra or El Biar, quiet atmosphere and under 5000 DZD for two.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "hydra|elbiar",
+   "b": 2500,
+   "n": 2,
+   "w": "date",
+   "d": "2026-12-28",
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "I'm alone in Algiers this Sunday. Any interesting places to explore around the city centre without spending much?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "centre",
+   "w": "solo",
+   "d": "2027-01-03",
+   "c": 1
+  }
+ },
+ {
+  "text": "We're a family with two kids, looking for something fun near Ben Aknoun this afternoon, preferably outdoors.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "benaknoun",
+   "w": "family",
+   "s": "outdoor",
+   "k": [
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "Four of us are visiting from abroad. We'd like to see the Casbah, try local food and find a good sunset spot.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "casbah",
+   "n": 4,
+   "o": "visitors",
+   "k": [
+    "traditional",
+    "view"
+   ]
+  }
+ },
+ {
+  "text": "Where can three friends go after university near Bab Ezzouar? We have around 1500 DZD each and don't want a mall.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "babezzouar",
+   "b": 1500,
+   "n": 3,
+   "w": "friends",
+   "x": [
+    "mall"
+   ]
+  }
+ },
+ {
+  "text": "It's really hot today. Looking for somewhere with air conditioning in Algiers where my girlfriend and I can chill for a few hours.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "date",
+   "d": "2026-12-28",
+   "s": "indoor"
+  }
+ },
+ {
+  "text": "Any affordable activities for a group of six teenagers around Kouba this weekend? Food and something fun would be great.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "kouba",
+   "n": 6,
+   "k": [
+    "food",
+    "fun"
+   ],
+   "c": 1
+  }
+ },
+ {
+  "text": "I have my parents visiting tomorrow. Can you suggest a relaxed day out with a nice lunch and some sightseeing?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "d": "2026-12-29",
+   "k": [
+    "lunch",
+    "monument"
+   ]
+  }
+ },
+ {
+  "text": "Looking for a family-friendly place in Sidi Fredj this Friday, somewhere the kids can play while we relax.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Sidi Fredj",
+   "w": "family",
+   "d": "2027-01-01",
+   "k": [
+    "kids"
+   ]
+  }
+ },
+ {
+  "text": "We have a free afternoon in Algiers, want to visit a museum, grab coffee and walk somewhere scenic. Budget 2000 DZD each.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 2000,
+   "k": [
+    "museum",
+    "coffee",
+    "walk"
+   ],
+   "t": "14:30"
+  }
+ },
+ {
+  "text": "Is there anything open late around Alger-Centre tonight? We're two girls looking for dessert and a safe place to hang out.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "centre",
+   "n": 2,
+   "d": "2026-12-28",
+   "k": [
+    "sweet"
+   ]
+  }
+ },
+ {
+  "text": "My friends and I want an adventurous day tomorrow, maybe hiking around Bouchaoui followed by a cheap lunch.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Bouchaoui",
+   "w": "friends",
+   "d": "2026-12-29",
+   "k": [
+    "hike",
+    "lunch"
+   ],
+   "c": 1
+  }
+ },
+ {
+  "text": "I'm on a tight student budget, anything interesting to do around Ben Aknoun for less than 800 DZD?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "benaknoun",
+   "b": 800
+  }
+ },
+ {
+  "text": "We are a couple with a baby, looking for a stroller-friendly walk near the waterfront, then somewhere to eat.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "k": [
+    "walk",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "It's raining and we're tourists staying near Audin. What indoor activities can we do today without spending over 3000 DZD each?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Audin",
+   "b": 3000,
+   "s": "indoor",
+   "o": "visitors",
+   "d": "2026-12-28"
+  }
+ },
+ {
+  "text": "Want a chill solo evening in Algiers, good coffee, nice atmosphere, maybe a bookshop. No loud music.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "solo",
+   "k": [
+    "coffee",
+    "library"
+   ],
+   "t": "18:30"
+  }
+ },
+ {
+  "text": "rani wahdi f Alger centre, win n9der nkharej chwia w nchrob café b 1000 da bark ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "centre",
+   "b": 1000,
+   "w": "solo",
+   "k": [
+    "coffee"
+   ]
+  }
+ },
+ {
+  "text": "ana w sa7bi habin nkharjo samedi, chi blasa romantique f Hydra w matkonch ghaliya bezaf.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "hydra",
+   "d": "2027-01-02",
+   "m": [
+    "romantic"
+   ],
+   "c": 1
+  }
+ },
+ {
+  "text": "rani m3a 3 drari sghar, win nroh bihom dimanche yel3bo w n9adro naklo f nafs lblasa ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "d": "2027-01-03",
+   "k": [
+    "kids",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "hna 5 s7ab f Bab Ezzouar, 1500 da kol wahed, habin activité w makan mli7.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "babezzouar",
+   "b": 1500,
+   "n": 5,
+   "w": "friends",
+   "k": [
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "kayen chi blasa chaba f Sidi Fredj bach netfarjo f coucher soleil w naklo poisson?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Sidi Fredj",
+   "k": [
+    "view",
+    "fish"
+   ],
+   "m": [
+    "beautiful"
+   ]
+  }
+ },
+ {
+  "text": "ma nhebch les malls, habin sortie naturelle f Alger demain, parc wela plage.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "d": "2026-12-29",
+   "k": [
+    "park",
+    "beach"
+   ],
+   "x": [
+    "mall"
+   ],
+   "s": "outdoor"
+  }
+ },
+ {
+  "text": "ana touriste f dzayer, hab nktachef la Casbah w les bons restos traditionnels, win nebda ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "casbah",
+   "o": "visitors",
+   "k": [
+    "traditional"
+   ]
+  }
+ },
+ {
+  "text": "rani kharjet mel khdma, hab ndir tour f Kouba w nchrob haja, win kayen blassa hadi'a ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "kouba",
+   "k": [
+    "walk",
+    "coffee"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "lyoum skhana bezaf, win n9dro nroho ana w ma femme blasa climatisee w fiha activité ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "date",
+   "d": "2026-12-28",
+   "s": "indoor",
+   "k": [
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "saha, 4 filles habin sortie vendredi soir f Dely Brahim, photos, dessert w ambiance chaba, 3000 da chacune.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "delyibrahim",
+   "b": 3000,
+   "n": 4,
+   "d": "2027-01-01",
+   "k": [
+    "sweet"
+   ],
+   "m": [
+    "beautiful"
+   ]
+  }
+ },
+ {
+  "text": "wach kayen activité pour enfants f Alger pendant les vacances ? budget ma yfootech 2000 da.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "b": 2000,
+   "k": [
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "ana w mes parents habin ndekhlou l musée w ndirou balade tranquille, ma y9drouch yemchiw bezaf.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "k": [
+    "museum",
+    "walk"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "ghodwa kayen chte, win n9dro nkharjo f Alger bla ma neb9aw lbarra ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "d": "2026-12-29",
+   "s": "indoor"
+  }
+ },
+ {
+  "text": "habin sortie aventure ana w les amis, randonnée wela kayak, budget 2500 da par personne.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 2500,
+   "w": "friends",
+   "k": [
+    "hike"
+   ]
+  }
+ },
+ {
+  "text": "rani étudiant w ma3andich budget kbir, 500 da bark, wach n9der ndir f Alger cet après-midi ?",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 500,
+   "t": "14:30"
+  }
+ },
+ {
+  "text": "n7ab nroh l plage m3a ma famille f Ain Taya, ba3d naklo w nrawho 9bel lil.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Aïn Taya",
+   "w": "family",
+   "k": [
+    "beach",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "نحب نخرج وحدي اليوم في الجزائر العاصمة، وين نقدر نروح نشرب قهوة ونبدل الجو بميزانية 1000 دج؟",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 1000,
+   "w": "solo",
+   "d": "2026-12-28",
+   "k": [
+    "coffee"
+   ]
+  }
+ },
+ {
+  "text": "راني مع مرتي وطفلين، حابين بلاصة فيها ألعاب للصغار ومطعم مليح قريب لبن عكنون.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "benaknoun",
+   "w": "family",
+   "k": [
+    "kids",
+    "food"
+   ]
+  }
+ },
+ {
+  "text": "حنا جماعة صحاب 6، حابين نخرجو الجمعة بالليل في حيدرة، ناكلو ونلقاو نشاط نديروه، 3000 دج لكل واحد.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "hydra",
+   "b": 3000,
+   "n": 6,
+   "w": "friends",
+   "d": "2027-01-01",
+   "k": [
+    "food",
+    "fun"
+   ]
+  }
+ },
+ {
+  "text": "أنا سائح في العاصمة، حاب نزور القصبة ونشوف البحر ونجرب الماكلة التقليدية، واش تقترحو؟",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "casbah",
+   "o": "visitors",
+   "k": [
+    "monument",
+    "traditional",
+    "beach"
+   ]
+  }
+ },
+ {
+  "text": "كاين وين نخرجو أنا وخطيبتي غدوة؟ نحب بلاصة هادئة ورومانسية وما تكونش غالية بزاف.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "date",
+   "d": "2026-12-29",
+   "m": [
+    "romantic",
+    "quiet"
+   ],
+   "c": 1
+  }
+ },
+ {
+  "text": "اليوم الشتا قوية، وين نقدر نخرج مع صحابي في العاصمة بلا ما نقعدو برا؟ الميزانية 2000 دج.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "b": 2000,
+   "w": "friends",
+   "d": "2026-12-28",
+   "s": "indoor"
+  }
+ },
+ {
+  "text": "نحب ندي الوالدين في خرجة هادئة، قهوة ومكان مليح للتمشية وما يكونش فيه طلوع بزاف.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "w": "family",
+   "k": [
+    "coffee",
+    "walk"
+   ],
+   "m": [
+    "quiet"
+   ]
+  }
+ },
+ {
+  "text": "راني قريب لباب الزوار مع زوج صحابي، عندنا ساعتين قبل ما نروحو، واش كاين حاجة نديروها؟",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "babezzouar",
+   "h": 2,
+   "w": "friends"
+  }
+ },
+ {
+  "text": "غدوة الجو مليح، حابين نديرو نهار كامل في سيدي فرج، نتمشاو وناكلو ونشوفو الغروب.",
+  "from": "chatgpt 2026-12-28",
+  "asked_on": "2026-12-28",
+  "expect": {
+   "a": "Sidi Fredj",
+   "d": "2026-12-29",
+   "k": [
+    "walk",
+    "food",
+    "view"
+   ]
+  }
+ }
+]

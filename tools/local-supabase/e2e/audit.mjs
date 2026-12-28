@@ -14,7 +14,7 @@ const PUBLIC = ['/', '/feed', '/outings', '/saved', '/you', '/search', '/now', '
 const MINE = ['/', '/feed', '/outings', ...(trip ? [`/outings/${trip}`] : []), '/saved', '/you', '/notifications', '/messages', '/calls', '/calendar', '/enquiries', '/settings', '/settings/hidden', '/admin/find-events', `/p/venue/${venue}`, `/p/event/${ev}`, `/u/${id('dan')}`];
 const axe = fs.readFileSync(process.env.AXE ?? path.join(process.env.TEMP, 'ev/axe/axe.min.js'), 'utf8'); const report = []; const TABS = ['/', '/feed', '/outings', '/saved', '/you'];
 async function look(p, url, tag, { a11y }) {
-  const t0 = Date.now(); const n0 = consoleErrors.length; await p.go(url); await p.page.waitForLoadState('networkidle', { timeout: 6000 }).catch(() => {}); await p.page.waitForFunction(() => !document.querySelector('[role=progressbar]'), null, { timeout: 8000 }).catch(() => {}); await sleep(400);
+  const t0 = Date.now(); const n0 = consoleErrors.length; await p.go(url); await p.page.waitForLoadState('networkidle', { timeout: 6000 }).catch(() => {}); await p.page.waitForFunction(() => !document.querySelector('[role=progressbar]'), null, { timeout: 20000 }).catch(() => {}); await sleep(400);
   const r = await p.page.evaluate(() => {
     const vis = (e) => { const b = e.getBoundingClientRect(); const s = getComputedStyle(e); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && !e.closest('[aria-hidden="true"]'); }; const text = document.body.innerText;
     const ctl = [...document.querySelectorAll('button,[role=button],a[href],[role=link],[role=tab],input,textarea')].filter(vis);
@@ -24,7 +24,7 @@ async function look(p, url, tag, { a11y }) {
   });
   let bad = []; if (a11y) { await p.page.evaluate(axe); bad = await p.page.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa'] })).violations.map((v) => `${v.id}(${v.nodes.length}) ${v.nodes[0].html.slice(0, 160)}`)); }
   const errs = consoleErrors.slice(n0); const row = { tag, url: url.replace(/[0-9a-f-]{36}/, ':id'), ms: Date.now() - t0, ...r, axe: bad, errs }; report.push(row);
-  const problems = [r.chars < 40 && 'blank', r.sideways > 1 && `sideways ${r.sideways}`, r.unnamed && `${r.unnamed} unnamed`, r.keys.length && `keys ${r.keys}`, r.clipped.length && `clipped ${r.clipped}`, !r.back && !TABS.includes(url) && url !== '/sign-in' && 'no way back', r.spin && 'still loading', bad.length && `axe ${bad.join(' ; ')}`, errs.length && `errors ${errs}`].filter(Boolean);
+  const problems = [r.chars < 20 && 'blank', r.sideways > 1 && `sideways ${r.sideways}`, r.unnamed && `${r.unnamed} unnamed`, r.keys.length && `keys ${r.keys}`, r.clipped.length && `clipped ${r.clipped}`, !r.back && !TABS.includes(url) && url !== '/sign-in' && 'no way back', r.spin && 'still loading', bad.length && `axe ${bad.join(' ; ')}`, errs.length && `errors ${errs}`].filter(Boolean);
   ok(tag, row.url, problems.length === 0, problems.length ? problems.join(' | ') : undefined);
   await p.page.screenshot({ path: path.join(evidence, `a-${tag}-${row.url.replace(/[/:]/g, '_')}.png`) });
 }

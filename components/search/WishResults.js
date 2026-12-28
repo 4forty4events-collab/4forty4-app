@@ -10,7 +10,7 @@ import { hhmm } from '../../lib/architect/day';
 import { formatMoney } from '../../lib/money';
 import { defaultCurrency } from '../../lib/plans';
 import { outingParams } from '../../lib/architect/outingLink';
-import { areaName } from '../../lib/search/areaList';
+import { AREAS, areaName } from '../../lib/search/areaList';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 import { EventRow } from '../events/EventRow';
@@ -24,14 +24,15 @@ const dayOf = (date, language) => new Intl.DateTimeFormat(intlLocale(language), 
 export function wishChips(u, { t, language, market, area }) {
   const out = u.wants.map((w) => [`want:${w}`, t(`wish.w_${w}`)]); const add = (k, label) => out.push([k, label]);
   if (u.dated) add('dated', t(`wish.d_${u.dated.kind}`)); u.avoid.forEach((w) => add(`avoid:${w}`, t('wish.no', { x: t(`wish.w_${w}`) })));
-  if (u.area) add('area', areaName(area, language)); else if (u.place) add('place', u.place); if (u.notArea) add('notArea', t('wish.notIn', { x: areaName(area, language) })); if (u.near) add('near', t('wish.near'));
+  if (u.area) add('area', [areaName(area, language), u.altArea ? areaName(AREAS[market]?.find((a) => a.key === u.altArea), language) : null].filter(Boolean).join(' / ')); else if (u.place) add('place', u.place); if (u.notArea) add('notArea', t('wish.notIn', { x: areaName(area, language) })); if (u.near) add('near', t('wish.near'));
   if (u.date) add('date', u.weekend ? t('wish.weekend') : dayOf(u.date, language)); if (u.start) add('start', t('wish.at', { time: u.start })); if (u.open) add('open', t('places.open'));
   if (u.who) add('who', t(`arch.w_${u.who}`)); if (u.people > 1) add('people', t('pl.nN', { n: u.people })); if (u.occasion) add('occasion', t(`pl.o_${u.occasion}`));
+  u.moods?.filter((m) => m !== 'quiet').forEach((m) => add(`mood:${m}`, t(`wish.m_${m}`))); if (u.unknown.includes('quiet')) add('mood:quiet', t('wish.m_quiet')); if (u.setting) add('setting', t(`wish.s_${u.setting}`)); if (u.transport) add('transport', t(`wish.t_${u.transport}`));
   if (u.free) add('free', t('wish.free')); else if (u.budget != null) add('budget', t('wish.under', { p: formatMoney(u.budget, defaultCurrency(market)) })); else if (u.cheap) add('cheap', t('wish.cheap')); return out;
 }
 // The same wish with one part taken away.
 export function without(u, keys) {
-  if (!u || !keys.size) return u; const v = { ...u }; for (const k of keys) { const [a, b] = k.split(':'); if (a === 'want') { v.wants = v.wants.filter((w) => w !== b); v.steps = v.steps.map((s) => s.filter((w) => w !== b)).filter((s) => s.length); v.one = v.one?.filter((w) => w !== b); } else if (a === 'avoid') v.avoid = v.avoid.filter((w) => w !== b); else if (a === 'date') { v.date = null; v.weekend = false; } else if (a === 'start') { v.start = null; v.part = null; v.meal = null; } else v[a] = typeof v[a] === 'boolean' ? false : null; }
+  if (!u || !keys.size) return u; const v = { ...u }; for (const k of keys) { const [a, b] = k.split(':'); if (a === 'want') { v.wants = v.wants.filter((w) => w !== b); v.steps = v.steps.map((s) => s.filter((w) => w !== b)).filter((s) => s.length); v.one = v.one?.filter((w) => w !== b); } else if (a === 'avoid') v.avoid = v.avoid.filter((w) => w !== b); else if (a === 'mood') { v.moods = v.moods.filter((x) => x !== b); if (b === 'quiet') v.unknown = v.unknown.filter((x) => x !== 'quiet'); } else if (a === 'area') { v.area = null; v.altArea = null; } else if (a === 'date') { v.date = null; v.weekend = false; } else if (a === 'start') { v.start = null; v.part = null; v.meal = null; } else v[a] = typeof v[a] === 'boolean' ? false : null; }
   if (v.steps.length < 2) v.steps = []; if (!v.one?.length) v.one = null; return v;
 }
 
@@ -39,7 +40,7 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
   const { t, language } = useLocale(); const { isDesktop } = useLayout(); const L = plan.laid; const total = L.cost;
   return (
     <View style={styles.plan}>
-      <AppText variant="title" accessibilityRole="header">{t('wish.plan')}</AppText>
+      <AppText variant="title" accessibilityRole="header">{t(plan.idea ? 'wish.planIdea' : 'wish.plan')}</AppText>
       <AppText variant="body" color={colors.textLo}>{`${dayOf(plan.date, language)}, ${hhmm(L.stops[0].arrive)}–${hhmm(L.stops.at(-1).leave)}`}{plan.moved ? ` · ${t('wish.moved')}` : ''}</AppText>
       <View style={[styles.stops, isDesktop && styles.stopsDesk]}>
         {L.stops.map((s, i) => (
@@ -81,7 +82,7 @@ export function WishResults({ u, chips, state, market, now, coords, onDrop, onTo
   const { t } = useLocale(); const { isDesktop, contentW, gutter } = useLayout(); const { found, dated, plan, isLoading, isError, retry } = state;
   const side = isDesktop ? gutter + Math.max(0, (contentW - CONTENT_MAX) / 2) : space.base; const inner = contentW - side * 2; const cols = isDesktop ? columnsFor(inner, 250, 20, 5) : 1; const w = cols > 1 ? Math.floor((inner - 20 * (cols - 1)) / cols) : null;
   const places = found?.items ?? []; const wantsPlaces = u.wants.length || !u.dated; const forNow = !found?.asked;
-  const notes = found && wantsPlaces ? [...found.relaxed.filter((k) => k !== 'extra' || !u.steps.length).map((k) => t(`wish.r_${k}`)), u.unknown.length ? t('wish.cant', { x: u.unknown.map((k) => t(`wish.u_${k}`)).join(t('wish.sep')) }) : null, found.noPrice ? t('wish.noPrice', { n: found.noPrice, m: places.length }) : null, u.rest.length ? t('wish.rest', { x: u.rest.join(' ') }) : null].filter(Boolean) : [];
+  const notes = found && wantsPlaces ? [...found.relaxed.filter((k) => k !== 'extra' || !u.steps.length).map((k) => t(`wish.r_${k}`)), u.unknown.length ? t('wish.cant', { x: u.unknown.map((k) => t(`wish.u_${k}`)).join(t('wish.sep')) }) : null, u.moods?.some((m) => m !== 'quiet') ? t('wish.moodNote') : null, found.noPrice ? t('wish.noPrice', { n: found.noPrice, m: places.length }) : null, u.rest.length ? t('wish.rest', { x: u.rest.join(' ') }) : null].filter(Boolean) : [];
   const header = (
     <View style={{ gap: space.lg, paddingBottom: space.lg, paddingHorizontal: cols > 1 ? side : 0 }}>
       <View style={styles.chips} accessibilityLabel={t('wish.understood')}>
@@ -96,7 +97,7 @@ export function WishResults({ u, chips, state, market, now, coords, onDrop, onTo
       </View>
       {found?.needsPlace ? <Pressable onPress={onLocate} accessibilityRole="button" style={styles.link}><AppText variant="label" color={colors.accent2}>{`${t('srch.nearNeedsLoc')} ${t('srch.useLocation')}`}</AppText></Pressable> : null}
       {notes.length ? <View style={{ gap: 4 }}>{notes.map((n) => <AppText key={n} variant="body" color={colors.textHi}>{n}</AppText>)}</View> : null}
-      {plan?.laid ? <Plan plan={plan} u={u} market={market} onPressItem={onPressItem} onOpen={(p) => navigation.navigate('OutingResult', p)} /> : plan ? <AppText variant="body">{plan.missing?.length ? t('wish.noStep', { x: plan.missing.map((k) => t(`wish.w_${k}`)).join(t('wish.sep')) }) : t('wish.noPlan')}</AppText> : null}
+      {plan?.laid ? <Plan plan={plan} u={u} market={market} onPressItem={onPressItem} onOpen={(p) => navigation.navigate('OutingResult', p)} /> : plan && !plan.idea ? <AppText variant="body">{plan.missing?.length ? t('wish.noStep', { x: plan.missing.map((k) => t(`wish.w_${k}`)).join(t('wish.sep')) }) : t('wish.noPlan')}</AppText> : null}
       {u.dated && dated ? (
         <View>
           <AppText variant="title" accessibilityRole="header">{t(`wish.d_${u.dated.kind}`)}</AppText>

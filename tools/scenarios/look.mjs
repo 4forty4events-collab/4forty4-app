@@ -1,0 +1,5 @@
+// What the engine makes of each collected sentence, to be read by a person.  node tools/scenarios/look.mjs [from]
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import { createRequire } from 'node:module';
+const out = fs.mkdtempSync(path.join(os.tmpdir(), 'purday-look-')); if (spawnSync(process.execPath, ['scripts/_build-cjs.mjs', out], { stdio: 'ignore' }).status) process.exit(1);
+const U = createRequire(path.join(out, 'x.js'))(path.join(out, 'lib/search/understand.js')); const from = Number(process.argv[2] ?? 0);
+JSON.parse(fs.readFileSync('tools/scenarios/collected.json', 'utf8')).forEach(({ text }, i) => { if (i < from) return; const u = U.understand(text, { now: new Date(2026, 11, 28, 18, 30) }); const o = {}; for (const [k, v] of Object.entries(u)) if (v != null && v !== false && v !== '' && !(Array.isArray(v) && !v.length) && !['text', 'raw', 'market', 'dated'].includes(k)) o[k] = v; console.log(`${i} ${U.isWish(u) ? '' : 'NOT A WISH '}${text.slice(0, 80)}\n    ${JSON.stringify(o)}`); });
