@@ -8,10 +8,10 @@ import { AppText, colors, space, radius } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { Button } from '../ui/Button';
 import { useActiveTravelers } from '../../lib/social/hooks';
-import { discoveryService } from '../../lib/discovery/services/discoveryService';
-import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
+import { useProgramme } from '../../lib/events/useProgramme';
+import { eventBucket, eventWhen, eventWhere } from '../../lib/events/status';
+import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
-import { formatEventDate } from '../discovery/ExperienceCard';
 import { imageVariant } from '../../lib/images/variants';
 
 function Card({ title, children, action }) {
@@ -29,8 +29,8 @@ function Card({ title, children, action }) {
 export function FeedSidebar({ navigation, userId, market, onCreate }) {
   const { t, isRTL, language } = useLocale();
   const { data: people = [] } = useActiveTravelers(market, userId);
-  const tonightQuery = useMemo(() => discoveryService.weekend({ market }), [market]);
-  const { items: events = [] } = useDiscovery(tonightQuery, { staleTime: 120_000 });
+  // The programme the rest of the Feed reads: what is still ahead, soonest first.
+  const { data } = useProgramme(market); const events = useMemo(() => (data ?? []).filter((e) => ['today', 'week', 'later'].includes(eventBucket(e))), [data]);
 
   return (
     <ScrollView style={styles.col} contentContainerStyle={styles.colContent} showsVerticalScrollIndicator={false}>
@@ -55,7 +55,7 @@ export function FeedSidebar({ navigation, userId, market, onCreate }) {
               <View style={{ flex: 1, minWidth: 0 }}>
                 <AppText variant="bodySemi" numberOfLines={1}>{e.title}</AppText>
                 <AppText variant="caption" color={colors.textMute} numberOfLines={1}>
-                  {[e.startTime ? formatEventDate(e.startTime, e.market, language) : null, e.venueName].filter(Boolean).join(' · ')}
+                  {[eventWhen(e, intlLocale(language)), eventWhere(e, t)].filter(Boolean).join(' · ')}
                 </AppText>
               </View>
             </Pressable>

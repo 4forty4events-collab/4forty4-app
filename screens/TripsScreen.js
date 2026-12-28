@@ -85,16 +85,17 @@ function Leaf({ card, size }) {
 
 // One outing as a diary entry: its day, its name, its route, who is coming.
 function OutingRow({ card, onPress }) {
+  const photo = !!card.cover && !card.past; // still ahead: its picture leads; a past one is a line in the diary
   return (
-    <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed, hovered }) => [styles.row, (pressed || hovered) && styles.rowOn]}>
-      <Leaf card={card} />
+    <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed, hovered }) => [styles.row, photo && styles.rowPhoto, (pressed || hovered) && styles.rowOn]}>
+      {photo ? <View><CoverImage uri={card.cover} style={styles.photo} fallbackColor={colors.forest} />{card.date ? <View style={styles.photoLeaf}><Leaf card={card} /></View> : null}</View> : <Leaf card={card} />}
       <View style={styles.rowWords}>
         <Badge badge={card.badge} />
         <AppText variant="heading" numberOfLines={2}>{card.title}</AppText>
         {card.meta ? <AppText variant="meta" color={colors.textLo}>{card.meta}</AppText> : null}
         <RouteMark stops={card.places} style={styles.route} />
       </View>
-      {card.cover ? <CoverImage uri={card.cover} style={styles.thumb} fallbackColor={colors.forest} /> : null}
+      {card.cover && !photo ? <CoverImage uri={card.cover} style={styles.thumb} fallbackColor={colors.forest} /> : null}
     </Pressable>
   );
 }
@@ -302,6 +303,7 @@ const styles = StyleSheet.create({
 
   row: { flexDirection: 'row', gap: space.base, paddingVertical: space.base, borderTopWidth: 1, borderTopColor: colors.line },
   rowOn: { borderTopColor: colors.textHi },
+  rowPhoto: { flexDirection: 'column', gap: space.md, borderTopWidth: 0 }, photo: { width: '100%', height: 200, borderRadius: radius.sm }, photoLeaf: { position: 'absolute', top: space.md, start: space.md },
   rowWords: { flex: 1, minWidth: 0, gap: 3 },
   route: { marginTop: 6 },
   thumb: { width: 84, height: 84, borderRadius: radius.sm },

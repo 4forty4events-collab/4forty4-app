@@ -146,6 +146,7 @@ const HOOKS = {
   useHeaderHeight: () => 0,
   useBottomTabBarHeight: () => 0,
   useReducedMotion: () => false,
+  useMarketClock: () => new Date(2026, 11, 28, 18, 30),
   useFonts: () => [true],
   useLiveLocation: () => ({ coords: null, status: 'idle' }),
   // Radar: first-load shape (nothing scanned yet).

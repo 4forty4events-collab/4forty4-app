@@ -1,12 +1,11 @@
 import React from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius } from '../../lib/theme';
-import { CATEGORY_COLORS } from '../../lib/categories';
 import { dateUnsure, eventStatus, isJustAdded, eventDateParts, eventDays, eventWhen, eventWhere, isRunning } from '../../lib/events/status';
 import { formatMoney } from '../../lib/money';
 import { intlLocale } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
-import { CoverImage } from '../ui/CoverImage';
+import { EventVisual } from './EventVisual';
 import { EventStatus } from './EventStatus';
 
 // The date slab: how you tell an event from a place anywhere in Purday, before reading.
@@ -50,7 +49,7 @@ export function EventRow({ event, onPress, now }) {
         {event.organiserName ? <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{t('exc.by', { name: event.organiserName })}</AppText> : null}
         {dateUnsure(event) ? <AppText variant="meta" color={colors.textHi}>{t('ev.checkDate')}</AppText> : null}
       </View>
-      {event.imageUrl ? <CoverImage uri={event.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} /> : null}
+      <EventVisual event={event} size="s" style={styles.thumb} />
     </Pressable>
   );
 }
@@ -61,15 +60,12 @@ export function EventLead({ event, onPress, wide, now }) {
   const status = eventStatus(event, now);
   const price = eventPrice(event, t);
   return (
-    <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={[styles.lead, wide && styles.leadWide, !event.imageUrl && styles.leadPlain]}>
-      {/* No poster: the date leaf stands on its own, not on an empty block of colour. */}
-      {!event.imageUrl ? <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} size="lg" /> : (
+    <Pressable onPress={() => onPress?.(event)} accessibilityRole="button" style={[styles.lead, wide && styles.leadWide]}>
       <View style={wide ? styles.leadImgWide : null}>
-        <CoverImage uri={event.imageUrl} style={[styles.leadImg, wide && { height: 380 }]} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} />
+        <EventVisual event={event} size="l" style={[styles.leadImg, wide && { height: 380 }]} />
         <DateSlab iso={event.startTime} market={event.market} hot={isHot(status)} size="lg" style={styles.leadSlab} />
       </View>
-      )}
-      <View style={[styles.leadText, (wide || !event.imageUrl) && styles.leadTextWide]}>
+      <View style={[styles.leadText, wide && styles.leadTextWide]}>
         <View style={styles.badges}>
           <EventStatus status={status} />
           {isJustAdded(event, now) ? <EventStatus status={{ id: 'justAdded' }} /> : null}
@@ -94,10 +90,9 @@ const styles = StyleSheet.create({
   thumb: { width: 76, height: 76, borderRadius: radius.sm },
   lead: { marginBottom: space.xl },
   leadWide: { flexDirection: 'row', gap: space.xxl, alignItems: 'center' },
-  leadPlain: { flexDirection: 'row', alignItems: 'flex-start', gap: space.base, paddingVertical: space.base, borderTopWidth: 2, borderTopColor: colors.textHi },
   leadImgWide: { flex: 1.35 },
   leadImg: { width: '100%', height: 260, borderRadius: radius.sm },
-  leadSlab: { position: 'absolute', bottom: -18, start: space.base },
-  leadText: { gap: space.sm, paddingTop: space.xxl },
+  leadSlab: { position: 'absolute', top: space.base, start: space.base },
+  leadText: { gap: space.sm, paddingTop: space.base },
   leadTextWide: { flex: 1, paddingTop: 0 },
 });

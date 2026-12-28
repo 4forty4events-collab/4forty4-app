@@ -23,9 +23,9 @@ export function OpenOutings({ navigation, market = null, hostId = null, userId =
       <AppText variant="meta" color={colors.textLo} style={styles.sub}>{t(rows.length ? 'join.findSub' : 'join.findNone')}</AppText>
       <View style={isDesktop ? styles.grid : null}>
         {rows.map((o) => (
-          <Pressable key={o.id} onPress={() => navigation.navigate('TripWorkspace', { tripId: o.id })} accessibilityRole="button" style={({ hovered, pressed }) => [styles.row, isDesktop && styles.cell, (hovered || pressed) && styles.on]}>
-            {o.cover ? <CoverImage uri={o.cover} style={styles.pic} fallbackColor={colors.forest} /> : <View style={[styles.pic, styles.noPic]}><Icon name="people" size={24} color={colors.onForest ?? colors.onPhoto} /></View>}
-            <View style={styles.words}>
+          <Pressable key={o.id} onPress={() => navigation.navigate('TripWorkspace', { tripId: o.id })} accessibilityRole="button" style={({ hovered, pressed }) => [styles.row, o.cover && styles.rowPhoto, isDesktop && styles.cell, (hovered || pressed) && styles.on]}>
+            {o.cover ? <CoverImage uri={o.cover} style={styles.photo} fallbackColor={colors.forest} /> : <View style={[styles.pic, styles.noPic]}><Icon name="people" size={24} color={colors.onForest ?? colors.onPhoto} /></View>}
+            <View style={[styles.words, o.cover && { flexGrow: 0, flexBasis: 'auto' }]}>
               <AppText variant="heading" numberOfLines={2}>{o.title}</AppText>
               <AppText variant="meta" color={colors.textLo}>{[when(o), o.people === 1 ? t('join.going1') : t('join.goingN', { n: o.people })].join(' · ')}</AppText>
               <View style={styles.host}><Avatar url={o.host.avatarUrl} name={o.host.name} size={22} /><AppText variant="meta" numberOfLines={1} style={{ flexShrink: 1 }}>{o.host.name ?? t('ppl.explorer')}</AppText></View>
@@ -44,6 +44,7 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', columnGap: space.xxl },
   cell: { flexGrow: 1, flexBasis: '45%', maxWidth: '49%' },
   row: { flexDirection: 'row', alignItems: 'center', gap: space.base, paddingVertical: space.base, borderTopWidth: 1, borderTopColor: colors.line },
+  rowPhoto: { flexDirection: 'column', alignItems: 'stretch', gap: space.md, borderTopWidth: 0 }, photo: { width: '100%', height: 190, borderRadius: radius.sm },
   on: { borderTopColor: colors.textHi },
   pic: { width: 72, height: 72, borderRadius: radius.sm },
   noPic: { backgroundColor: colors.forest, alignItems: 'center', justifyContent: 'center' },

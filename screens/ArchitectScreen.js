@@ -34,6 +34,7 @@ export default function ArchitectScreen({ navigation }) {
   const currency = defaultCurrency(market);
   const presets = budgetPresets(market);
 
+  const [say, setSay] = useState(''); const ask = () => { if (say.trim()) navigation.navigate('Search', { q: say.trim() }); };
   const [who, setWho] = useState(null);
   const [vibe, setVibe] = useState('surprise');
   // The day and hour the outing is FOR. Everything is judged then, whatever the time is now.
@@ -78,6 +79,12 @@ export default function ArchitectScreen({ navigation }) {
         <View style={styles.hero}>
           <AppText variant="display" style={styles.heroTitle}>{t('arch.hero')}</AppText>
           <AppText variant="body" color={colors.textLo}>{t('arch.heroSub')}</AppText>
+        </View>
+
+        <AppText variant="heading" style={styles.label}>{t('wish.say')}</AppText>
+        <View style={styles.budgetInputRow}>
+          <TextInput dataSet={{ field: 'big' }} style={[styles.sayInput, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]} value={say} onChangeText={setSay} onSubmitEditing={ask} returnKeyType="search" placeholder={t('wish.sayPh')} placeholderTextColor={colors.textMute} accessibilityLabel={t('wish.say')} />
+          <Button full={false} label={t('wish.sayGo')} onPress={ask} disabled={!say.trim()} />
         </View>
 
         <AppText variant="heading" style={styles.label}>{t('pl.day')}</AppText>
@@ -162,6 +169,7 @@ const styles = StyleSheet.create({
   label: { marginTop: space.lg, marginBottom: space.sm },
   budgetInputRow: { flexDirection: 'row', alignItems: 'center', gap: space.sm, marginBottom: space.sm, paddingHorizontal: space.base, paddingVertical: 10, borderWidth: 1, borderColor: colors.line, borderRadius: radius.md, backgroundColor: colors.bgElevated },
   budgetInput: { flex: 1, minWidth: 0, color: colors.textHi, fontSize: 20, fontFamily: fonts.displaySemi, padding: 0 },
+  sayInput: { flex: 1, minWidth: 0, color: colors.textHi, fontSize: 16, fontFamily: fonts.body, paddingVertical: 8 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   stepper: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', marginTop: space.md, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md },
   step: { width: 48, height: 48, alignItems: 'center', justifyContent: 'center' }, stepValue: { minWidth: 96, textAlign: 'center' },

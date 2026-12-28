@@ -1,0 +1,12 @@
+// An event's look: stable, readable, from the event's own words; and photos that are really there.
+import { createRequire } from 'node:module'; import path from 'node:path'; import fs from 'node:fs'; import assert from 'node:assert';
+const R = createRequire(path.join(process.argv[2], 'x.js')); const { eventKind, eventLook, LOOKS } = R(path.join(process.argv[2], 'lib/events/identity.js')); const S = R(path.join(process.argv[2], 'lib/events/scenes.js')); let n = 0; const eq = (a, b, m) => { assert.deepStrictEqual(a, b, m); n += 1; };
+const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+for (const [k, [g]] of Object.entries(LOOKS)) { assert.ok(1.05 / (lum(g) + 0.05) >= 4.5, `${k}: white on ${g}`); n += 1; }
+const E = (title, category, more = {}) => ({ id: title, title, category, sourceUrl: 'x', ...more });
+eq(eventKind(E('Semi-marathon de Taghit', 'sports')), 'race'); eq(eventKind(E('Foire du livre', 'culture')), 'book'); eq(eventKind(E('Journées du théâtre pour enfants', 'culture')), 'kids'); eq(eventKind(E('Taghit en bus', 'tourism')), 'trip'); eq(eventKind(E('Festival', 'festival')), 'festival'); eq(eventKind(E('Rencontre', 'culture')), 'date');
+eq(eventLook(E('A', 'culture')), eventLook(E('A', 'culture')), 'the same event always looks the same');
+eq(S.sceneKey(E('x', 'tourism', { destination: 'Boussaâda' })), 'bousaada'); eq(S.sceneKey(E('x', 'culture', { eventCity: 'Sidi Bel Abbès' })), 'sba'); eq(S.sceneKey(E('Semi-marathon de Taghit', 'sports', { eventCity: 'Béchar' })), 'taghit'); eq(S.sceneKey(E('Exposition Oran', 'culture', { eventCity: 'Algiers' })), 'algiers', 'a title does not move an exhibition'); eq(S.sceneKey(E('x', 'culture', { eventCity: 'Algiers', sourceUrl: null })), null, 'a town nobody stated is not illustrated'); eq(S.sceneKey(E('x', 'culture', { eventCity: 'Nowhere' })), null);
+const two = [1, 2, 3].map((i) => ({ ...E('t', 'tourism', { destination: 'Tlemcen' }), id: `${i}` })); eq([...S.turns(two).values()], [0, 1, false], 'a photo is not repeated in one list'); eq(S.sceneFor(two[2], false), null);
+for (const l of Object.values(S.SCENES)) for (const s of l) { for (const f of [`${s.id}.webp`, `${s.id}-s.webp`]) assert.ok(fs.existsSync(`public/scenes/${f}`), f); assert.ok(s.author && s.licence && s.page.startsWith('https://commons.wikimedia.org/'), s.id); n += 1; }
+console.log(`events look: ${n} checks passed`);

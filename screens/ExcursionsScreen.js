@@ -15,7 +15,8 @@ import { ScreenHeader } from '../components/ui/ScreenHeader';
 import { Button } from '../components/ui/Button';
 import { Chip } from '../components/ui/Chip';
 import { Spinner } from '../components/ui/Spinner';
-import { EventRow } from '../components/events/EventRow';
+import { EventStories } from '../components/events/EventStory';
+import { turns } from '../lib/events/scenes';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 
 // Outings somebody organises: agencies' and clubs' trips by date, then outings people on
@@ -40,8 +41,9 @@ export default function ExcursionsScreen({ navigation, route }) {
     </View>
   );
   const set = Object.keys(EMPTY).filter((k) => f[k] !== EMPTY[k]).length; const first = groups.slice(0, 2); const rest = groups.slice(2); const pad = { paddingHorizontal: gutter };
-  let last = null; const list = [];
-  for (const e of shown) { const p = eventDateParts(e.startTime, e.market, intlLocale(language)); const key = Date.parse(e.startTime) <= now ? 'now' : p.key; if (key !== last) { list.push(<AppText key={`d${key}`} variant="heading" accessibilityRole="header" style={styles.day}>{key === 'now' ? t('ev.onNow') : p.long}</AppText>); last = key; } list.push(<EventRow key={e.id} event={e} now={now} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />); }
+  const days = []; const turn = turns(shown); // one count for the whole page: a photo is not shown again the next day
+  for (const e of shown) { const p = eventDateParts(e.startTime, e.market, intlLocale(language)); const key = Date.parse(e.startTime) <= now ? 'now' : p.key; if (days.at(-1)?.key !== key) days.push({ key, title: key === 'now' ? t('ev.onNow') : p.long, items: [] }); days.at(-1).items.push(e); }
+  const list = days.map((d) => <View key={d.key}><AppText variant="heading" accessibilityRole="header" style={styles.day}>{d.title}</AppText><EventStories events={d.items} turn={turn} now={now} onOpen={(e) => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} /></View>);
   return (
     <SafeAreaView style={styles.page} edges={['top', 'left', 'right']}>
       <ScreenHeader title={t('exc.title')} onBack={() => leave(navigation)} />

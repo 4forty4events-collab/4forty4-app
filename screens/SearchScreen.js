@@ -19,7 +19,10 @@ import { getSavedSearches, saveSearch, removeSavedSearch } from '../lib/discover
 import { useVoiceSearch } from '../lib/voice/useVoiceSearch';
 import { useMarketClock } from '../lib/moment/hooks';
 import { INTENTS, intentOf, openNowFilter } from '../lib/search/intents';
-import { useAreaCounts, areaName, AREA_RADIUS_M } from '../lib/search/areas';
+import { useAreaCounts, areaName, AREAS, AREA_RADIUS_M } from '../lib/search/areas';
+import { understand, isWish } from '../lib/search/understand';
+import { useWish } from '../lib/search/useWish';
+import { WishResults, wishChips, without } from '../components/search/WishResults';
 import { catText } from '../components/moment/RouteTimeline';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { AppText, colors, space, radius, fonts, useLayout, TAP } from '../lib/theme';
@@ -40,9 +43,9 @@ export default function SearchScreen({ navigation, route }) {
   const { data: areas = [] } = useAreaCounts(market);
   const now = useMarketClock(market);
 
-  const [raw, setRaw] = useState('');
+  const [raw, setRaw] = useState(route.params?.q ?? '');
   const [focused, setFocused] = useState(false);
-  const [text, setText] = useState('');           // debounced/committed term
+  const [text, setText] = useState(route.params?.q ?? '');           // debounced/committed term
   // Discover's index opens Search on one kind of place.
   const asked = route.params?.category;
   const [filters, setFilters] = useState(() => (asked ? { ...DEFAULT_FILTERS, category: asked } : DEFAULT_FILTERS));
@@ -92,8 +95,17 @@ export default function SearchScreen({ navigation, route }) {
     return discoveryService.search({ market, text: text.length >= 2 ? text : '', near, categories, kinds, sort });
   }, [market, text, coords, filters, intent, areaKey, area?.lat]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // A sentence that says what someone wants is answered as one; a name is looked up as before.
+  const [exact, setExact] = useState(null); const [dropped, setDropped] = useState(() => new Set()); const [added, setAdded] = useState(() => new Set());
+  useEffect(() => { setDropped(new Set()); setAdded(new Set()); }, [text]);
+  const minute = Math.floor(now.getTime() / 300e3); const read = useMemo(() => (text.length >= 3 ? understand(text, { now, market }) : null), [text, market, minute]); // eslint-disable-line react-hooks/exhaustive-deps
+  const wishing = !!read && exact !== text && isWish(read) && !it && !area && filterCount === 0;
+  const wish = useMemo(() => { if (!wishing) return null; const u = without(read, dropped); return added.size ? { ...u, ...Object.fromEntries([...added].map((k) => [k, true])) } : u; }, [wishing, read, dropped, added]);
+  const answer = useWish(wish, { market, coords, now });
+  const wishArea = wish ? areas.find((a) => a.key === (wish.area ?? wish.notArea)) ?? AREAS[market]?.find((a) => a.key === (wish.area ?? wish.notArea)) : null;
+
   const filterItems = useMemo(() => (it?.openNow ? openNowFilter(now) : null), [intent, now]); // eslint-disable-line react-hooks/exhaustive-deps
-  const mapData = useDiscovery(query, { enabled: active && view === 'map' && !peopleOnly });
+  const mapData = useDiscovery(query, { enabled: active && !wish && view === 'map' && !peopleOnly });
   const mapItems = useMemo(() => {
     const items = mapData.items ?? [];
     return (filterItems ? items.filter(filterItems) : items).filter((x) => x.latitude != null);
@@ -223,11 +235,11 @@ export default function SearchScreen({ navigation, route }) {
         ) : null}
       </View>
 
-      {intentRow}
+      {wish ? null : intentRow}
 
       {active ? (
         <>
-          {suggestions.length > 0 && text.length >= 2 && (
+          {suggestions.length > 0 && text.length >= 2 && !(wish && wish.concepts > 1) && (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.suggestStrip} contentContainerStyle={styles.suggestContent}>
               {suggestions.slice(0, 6).map((s) => (
                 <TouchableOpacity key={`${s.kind}-${s.id}`} style={styles.suggestPill} onPress={() => onPressItem(s)} accessibilityRole="link">
@@ -237,7 +249,7 @@ export default function SearchScreen({ navigation, route }) {
               ))}
             </ScrollView>
           )}
-          {showPeople && people.length > 0 ? (
+          {showPeople && !wish && people.length > 0 ? (
             <View style={styles.peopleWrap}>
               <AppText variant="meta" color={colors.textMute} style={styles.sectionLabel}>{t('srch.people')}</AppText>
               {people.map((u) => (
@@ -249,8 +261,11 @@ export default function SearchScreen({ navigation, route }) {
               ))}
             </View>
           ) : null}
-          {contextBar}
-          {results}
+          {wish ? null : contextBar}
+          {wish ? (
+            <WishResults u={wish} chips={wishChips(wish, { t, language, market, area: wishArea })} state={answer} market={market} now={now} coords={coords} navigation={navigation} onPressItem={onPressItem} onLocate={() => requestLocation?.()}
+              onDrop={(k) => { if (added.has(k)) setAdded(new Set([...added].filter((x) => x !== k))); else setDropped(new Set([...dropped, k])); }} onToggle={(k) => setAdded(new Set([...added, k]))} onExact={() => setExact(text)} />
+          ) : results}
         </>
       ) : (
         <ScrollView style={styles.body} contentContainerStyle={styles.bodyContent} keyboardShouldPersistTaps="handled">

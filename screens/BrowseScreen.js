@@ -7,7 +7,6 @@ import { useSession } from '../providers/SessionProvider';
 import { useLocation } from '../providers/LocationProvider';
 import { discoveryService } from '../lib/discovery/services/discoveryService';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
-import { useForYou } from '../lib/discovery/hooks/useForYou';
 import { useFeedPosts } from '../lib/community/hooks';
 import { setHelpful, fetchMyHelpful } from '../lib/community/communityRepository';
 import { useActivityFeed, useMomentPosts, useDeletePost, useFollowList, useActiveTravelers, useActiveStories, useLivePulse } from '../lib/social/hooks';
@@ -34,7 +33,7 @@ import { ExperienceCard } from '../components/discovery/ExperienceCard';
 import { Happening, useProgramme } from '../components/feed/Happening';
 import { EMPTY, filterExcursions, isExcursion } from '../lib/events/excursions';
 import { eventBucket } from '../lib/events/status';
-import { EventRow } from '../components/events/EventRow';
+import { EventStory } from '../components/events/EventStory';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { StoriesBar } from '../components/feed/StoriesBar';
 import { FeedHeroCard } from '../components/feed/FeedHeroCard';
@@ -96,7 +95,7 @@ export default function BrowseScreen({ navigation, route }) {
       default: return discoveryService.feed({ market, categories: [pill] });
     }
   }, [pill, market, coords]);
-  const { items: listingItems = [], isLoading: listingLoading, fetchNextPage, hasNextPage, isFetchingNextPage } = useDiscovery(pillQuery);
+  const { items: listingItems = [], isLoading: listingLoading, fetchNextPage, hasNextPage, isFetchingNextPage } = useDiscovery(pillQuery, { enabled: false }); // every pill has its own source now; this one is only the empty default
 
   // The moments feed = real user posts + reviews-with-photos, newest first.
   const { data: reviewPosts = [], isLoading: reviewLoading } = useFeedPosts(market);
@@ -127,14 +126,13 @@ export default function BrowseScreen({ navigation, route }) {
   // Times how long posts sit in the viewport -> content_views (dwell), feeding the ranker.
   const dwellPairs = useDwellTracker({ userId, market });
   const del = useDeletePost();
-  const { items: recItems = [] } = useForYou({ userId, market, near: coords });
   const activity = useActivityFeed(!!session);
   const activityRows = useMemo(() => (activity.data?.pages ?? []).flatMap((p) => p.rows), [activity.data]);
 
   // People for the stories row: who you follow, falling back to recently-active travelers.
   const followList = useFollowList(userId, 'following');
   const followingIds = useMemo(() => new Set((followList.data ?? []).map((p) => p.id)), [followList.data]);
-  const travelers = useActiveTravelers(market, userId);
+  const travelers = useActiveTravelers(market, userId, !userId || followList.isSuccess && !followList.data?.length);
   const people = useMemo(() => {
     const src = (followList.data?.length ? followList.data : travelers.data) ?? [];
     return src.slice(0, 12).map((p) => ({ id: p.id, name: p.full_name, avatarUrl: p.avatar_url }));
@@ -349,7 +347,7 @@ export default function BrowseScreen({ navigation, route }) {
   }, [isFriends, activity, renderKind, hasNextPage, isFetchingNextPage, fetchNextPage]);
 
   const renderItem = useCallback(({ item }) => {
-    if (renderKind === 'dated') return <View style={{ paddingHorizontal: space.base }}><EventRow event={item} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: 'event' })} /></View>;
+    if (renderKind === 'dated') return <View style={{ paddingHorizontal: space.base, marginBottom: space.xl }}><EventStory event={item} wide={isDesktop} onPress={() => navigation.navigate('ListingDetail', { id: item.id, kind: 'event' })} /></View>;
     if (renderKind === 'activity') return <ActivityRow activity={item} onOpen={onOpenActivity} onOpenActor={onOpenActor} />;
     if (renderKind === 'post') {
       const savedKey = item.place ? `${item.place.kind}-${item.place.id}` : null;
@@ -385,7 +383,7 @@ export default function BrowseScreen({ navigation, route }) {
         onToggleSave={onToggleSave}
       />
     );
-  }, [renderKind, navigation, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
+  }, [renderKind, isDesktop, navigation, likedMap, savedMap, userId, coords, tagsByPost, onDeletePost, onReport, onManagePerson, onToggleLike, onToggleSave, openPlace, onShare, onAskAboutPost, onOpenActivity, onOpenActor]);
 
   const heroLikeKey = feed.hero ? `${feed.hero.source}-${feed.hero.id}` : null;
   const heroSaveKey = feed.hero?.place ? `${feed.hero.place.kind}-${feed.hero.place.id}` : null;

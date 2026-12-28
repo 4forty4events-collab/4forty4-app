@@ -13,22 +13,6 @@ import { Icon } from '../ui/Icon';
 import { unit } from '../../lib/i18n/intl';
 import { useLocale } from '../../providers/LocaleProvider';
 
-const MARKET_UTC_OFFSET_HOURS = { DZ: 1, ZW: 2 };
-const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-
-const INTL_LOCALE = { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' };
-export function formatEventDate(iso, market, language = 'en') {
-  const offset = MARKET_UTC_OFFSET_HOURS[market] ?? 0;
-  const d = new Date(new Date(iso).getTime() + offset * 3600 * 1000);
-  const hh = String(d.getUTCHours()).padStart(2, '0');
-  const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  let day;
-  try { day = new Intl.DateTimeFormat(INTL_LOCALE[language] ?? 'en-GB', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }).format(d); }
-  catch { day = `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`; }
-  return `${day} · ${hh}:${mm}`;
-}
-
 function formatDistance(m) {
   if (m == null) return null;
   if (m < 1000) return `${Math.round(m)} ${unit('m')}`;

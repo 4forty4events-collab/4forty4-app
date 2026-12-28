@@ -1,16 +1,15 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { View, Pressable, StyleSheet } from 'react-native';
-import { useQuery } from '@tanstack/react-query';
-import { fetchProgramme } from '../../lib/events/eventsRepository';
+import { useProgramme } from '../../lib/events/useProgramme';
 import { happening } from '../../lib/events/happening';
 import { EMPTY, filterExcursions, isExcursion } from '../../lib/events/excursions';
 import { AppText, colors, space } from '../../lib/theme';
 import { useLocale } from '../../providers/LocaleProvider';
 import { useDrops } from '../../lib/discovery/hooks/useDrops';
 import { InlineDrop } from '../discovery/InlineDrop';
-import { EventRow } from '../events/EventRow';
+import { EventStories } from '../events/EventStory';
 
-export const useProgramme = (market) => useQuery({ queryKey: ['comingUp', market], queryFn: () => fetchProgramme(market), enabled: !!market, staleTime: 5 * 60e3 });
+export { useProgramme };
 
 function Head({ title, sub, all, onAll }) {
   return (
@@ -31,7 +30,7 @@ export function Happening({ market, navigation, taste }) {
   return (
     <View style={styles.wrap}>
       {drops.length ? <View style={styles.part}><Head title={t('ev.exclusives')} sub={t('ev.exclusivesB')} /><InlineDrop market={market} /></View> : null}
-      {parts.map((p) => <View key={p.key} style={styles.part}><Head title={HEAD[p.key][0]} sub={HEAD[p.key][1]} all={HEAD[p.key][2]} onAll={HEAD[p.key][3]} />{p.items.map((e) => <EventRow key={e.id} event={e} now={now} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />)}</View>)}
+      {parts.map((p) => <View key={p.key} style={styles.part}><Head title={HEAD[p.key][0]} sub={HEAD[p.key][1]} all={HEAD[p.key][2]} onAll={HEAD[p.key][3]} /><EventStories max={2} events={p.items} lead={p.key !== 'added'} now={now} onOpen={(e) => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} /></View>)}
     </View>
   );
 }
@@ -40,7 +39,7 @@ export function Happening({ market, navigation, taste }) {
 export function ExcursionsAhead({ market, navigation, limit = 4, style }) {
   const { t } = useLocale(); const { data } = useProgramme(market); const rows = useMemo(() => filterExcursions(data ?? [], { ...EMPTY, open: true }, Date.now()).filter((e) => Date.parse(e.startTime) > Date.now()), [data]);
   if (!rows.length) return null;
-  return <View style={[styles.part, style]}><Head title={t('exc.teaser')} sub={t('exc.teaserB')} all={t('exc.seeAll', { n: filterExcursions(data, EMPTY).length })} onAll={() => navigation.navigate('Excursions')} />{rows.slice(0, limit).map((e) => <EventRow key={e.id} event={e} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />)}</View>;
+  return <View style={[styles.part, style]}><Head title={t('exc.teaser')} sub={t('exc.teaserB')} all={t('exc.seeAll', { n: filterExcursions(data, EMPTY).length })} onAll={() => navigation.navigate('Excursions')} /><EventStories events={rows.slice(0, limit)} lead onOpen={(e) => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} /></View>;
 }
 export { isExcursion };
 const styles = StyleSheet.create({ wrap: { paddingHorizontal: space.base }, part: { marginBottom: space.xl }, head: { flexDirection: 'row', alignItems: 'flex-end', gap: space.base, marginBottom: space.xs }, all: { minHeight: 44, justifyContent: 'center' } });

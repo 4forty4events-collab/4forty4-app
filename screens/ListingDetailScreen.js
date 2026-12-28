@@ -53,6 +53,8 @@ import { TripFacts } from '../components/events/TripFacts';
 import { EventsHere } from '../components/events/EventsHere';
 import { isExcursion } from '../lib/events/excursions';
 import { DateSlab, isHot } from '../components/events/EventRow';
+import { EventVisual } from '../components/events/EventVisual';
+import { SceneCredit } from '../components/events/SceneCredit';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
 import { shareContent, placeLink } from '../lib/share';
@@ -202,8 +204,8 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
   return (
     <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
       {gallery.length === 0 && isEvent ? (
-        // An event with no poster starts with its date, not with an empty block.
-        <View style={styles.noPoster} />
+        // No poster of its own: a credited photo of where it is, or its drawn identity.
+        <EventVisual event={item} size="l" style={[styles.headerImage, { height: isDesktop ? 360 : 260 }]} />
       ) : gallery.length === 0 ? (
         // No photo of its own: Google Maps photos (credited, fetched one at a time); failing
         // those, the business's own Instagram posts through Instagram's embed.
@@ -238,6 +240,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
           onPage={setPhotoAt}
         />
       )}
+      {isEvent && gallery.length === 0 ? <SceneCredit event={item} /> : null}
       {!isEvent && gallery.length > 0 ? <PhotoCredit venueId={item.id} url={gallery[photoAt] ?? gallery[0]} isCover={(photoAt ?? 0) === 0} /> : null}
 
       {/* Overlay sits inside the screen's top safe area (handled at root), so it

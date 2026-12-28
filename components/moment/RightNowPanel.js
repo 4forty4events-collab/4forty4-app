@@ -18,16 +18,20 @@ import { useTaste } from '../../lib/taste/useTaste';
 import { ForYouTag } from '../taste/TasteNote';
 import { catText } from './RouteTimeline';
 
-function Section({ s, now, onPressItem, taste }) {
-  const { t } = useLocale(); const { gutter, isDesktop, contentW } = useLayout(); const night = s.part === 'tonight';
+function Section({ s, now, onPressItem, taste, located, onLocate, onAround }) {
+  const { t, language } = useLocale(); const { gutter, isDesktop, contentW } = useLayout(); const night = s.part === 'tonight'; const around = s.part === 'evening';
   const cardW = isDesktop ? Math.min(260, (contentW - gutter * 2 - space.md * 3) / 4) : 200;
   const line = (p) => (p.open.state === 'unknown' ? t('dp.hours') : !s.now ? t('dp.opens') : p.open.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, p.open.closesInMins) }));
-  const kind = (p) => [night && p.reasons.length ? null : catText(p.item.category, t), ...p.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)), s.now && p.distM != null && p.distM <= 2500 ? t('now.walk', { n: walkMins(p.distM) }) : null].filter(Boolean).join(' · ');
+  const kind = (p) => [night && p.reasons.length ? null : catText(p.item.category, t), ...p.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)), (s.now || around) && p.distM != null ? (p.distM <= 2500 ? t('now.walk', { n: walkMins(p.distM) }) : around ? t('dp.km', { n: (p.distM / 1000).toLocaleString(language, { maximumFractionDigits: p.distM < 10000 ? 1 : 0 }) }) : null) : null].filter(Boolean).join(' · ');
   return (
     <View style={[styles.wrap, night && styles.night]}>
       <View style={[styles.head, { paddingHorizontal: gutter }]}>
-        <AppText variant="title" accessibilityRole="header" color={night ? colors.onPhoto : undefined}>{t(`dp.h_${s.part}`)}</AppText>
-        <AppText variant="meta" color={night ? colors.onPhotoLo : colors.textLo}>{s.now ? t('dp.sub', { time: clockAt(now) }) : t('dp.subNext')}</AppText>
+        <View style={styles.headRow}>
+          <AppText variant="title" accessibilityRole="header" color={night ? colors.onPhoto : undefined} style={{ flex: 1 }}>{t(`dp.h_${s.part}`)}</AppText>
+          {around && located ? <Pressable onPress={onAround} accessibilityRole="button" hitSlop={12}><AppText variant="label" color={colors.accent2}>{t('discover.seeAll')}</AppText></Pressable> : null}
+        </View>
+        <AppText variant="meta" color={night ? colors.onPhotoLo : colors.textLo}>{around ? t(`dp.around${s.now ? 'Now' : 'Later'}${located ? '' : 'All'}`, { time: clockAt(now) }) : s.now ? t('dp.sub', { time: clockAt(now) }) : t('dp.subNext')}</AppText>
+        {around && !located ? <Pressable onPress={onLocate} accessibilityRole="button" style={styles.locate}><AppText variant="label" color={colors.accent2}>{t('dp.locate')}</AppText></Pressable> : null}
       </View>
       {night ? (
         <View style={[isDesktop && styles.cols, { paddingHorizontal: gutter }]}>
@@ -59,20 +63,20 @@ function Section({ s, now, onPressItem, taste }) {
   );
 }
 
-export function RightNowPanel({ market, onPressItem, onPlan }) {
-  const { t } = useLocale(); const { gutter } = useLayout(); const now = useMarketClock(market); const { coords } = useLocation(); const pool = useDayPlaces(market); const { taste } = useTaste();
+export function RightNowPanel({ market, onPressItem, onPlan, onAround }) {
+  const { t } = useLocale(); const { gutter } = useLayout(); const now = useMarketClock(market); const { coords, request } = useLocation(); const pool = useDayPlaces(market); const { taste } = useTaste();
   const distance = useCallback((p) => (coords && p.latitude != null ? haversineM(coords, { lat: p.latitude, lng: p.longitude }) : null), [coords]);
   const parts = useMemo(() => (pool.data ? dayAhead(pool.data, { now, distance, boost: (p) => tasteFit(taste, p.category) * 1.5 }) : []), [pool.data, now, distance, taste]);
   if (!parts.length) return null;
   return (
     <View>
-      {parts.map((s) => <Section key={s.part} s={s} now={now} onPressItem={onPressItem} taste={taste} />)}
+      {parts.map((s) => <Section key={s.part} s={s} now={now} onPressItem={onPressItem} taste={taste} located={!!coords} onLocate={() => request?.()} onAround={onAround} />)}
       <View style={{ paddingHorizontal: gutter, marginBottom: space.xxl }}><Button full={false} label={t('now.planNext')} onPress={onPlan} style={styles.cta} /></View>
     </View>
   );
 }
 const styles = StyleSheet.create({
-  wrap: { marginBottom: space.xl }, head: { marginBottom: space.md }, img: { width: '100%', height: 132, borderRadius: radius.sm }, body: { paddingTop: 10, gap: 3 }, cta: { alignSelf: 'flex-start' },
+  wrap: { marginBottom: space.xl }, headRow: { flexDirection: 'row', alignItems: 'baseline', gap: space.md }, locate: { alignSelf: 'flex-start', minHeight: 44, justifyContent: 'center' }, head: { marginBottom: space.md }, img: { width: '100%', height: 132, borderRadius: radius.sm }, body: { paddingTop: 10, gap: 3 }, cta: { alignSelf: 'flex-start' },
   night: { backgroundColor: colors.shade, paddingVertical: space.xl }, cols: { flexDirection: 'row', flexWrap: 'wrap', columnGap: space.xxl }, col: { flexGrow: 1, flexBasis: '45%', maxWidth: '49%' },
   line: { flexDirection: 'row', alignItems: 'center', gap: space.base, minHeight: 60, paddingVertical: space.md, borderTopWidth: 1, borderTopColor: colors.glassBorder }, when: { flexShrink: 0 }, thumb: { width: 56, height: 56, borderRadius: radius.sm }, note: { width: '100%', paddingTop: space.md },
 });

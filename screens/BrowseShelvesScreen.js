@@ -33,6 +33,7 @@ import { UnreadBadge } from '../components/ui/UnreadBadge';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
+import { useMarketClock } from '../lib/moment/hooks';
 import { WelcomeIntro } from '../components/discovery/WelcomeIntro';
 import { useLocale } from '../providers/LocaleProvider';
 
@@ -149,6 +150,10 @@ export default function BrowseShelvesScreen({ navigation }) {
     (item) => navigation.navigate('ListingDetail', { item }),
     [navigation],
   );
+
+  const all = (list) => () => navigation.navigate('Places', { list });
+  // From noon to nine the time-aware panel has its own "Around you"; this shelf takes the other hours.
+  const hour = useMarketClock(market).getHours(); const nearShelf = coords && !(hour >= 12 && hour < 21);
 
   const mainQuery = useMemo(() => discoveryService.feed({ market, categories: null }), [market]);
   const nearbyQuery = useMemo(() => discoveryService.nearby({ market, near: coords }), [market, coords]);
@@ -330,35 +335,35 @@ export default function BrowseShelvesScreen({ navigation }) {
         <>
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
-        <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} />
+        <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} onAround={() => navigation.navigate('Nearby')} />
         <ComingUp market={market} onPressEvent={onPressItem} onSeeAll={() => navigation.navigate('DailyPulse')} />
         <LazyShelf estHeight={260}><View style={{ paddingHorizontal: gutter }}><InlineDrop market={market} /></View></LazyShelf>
 
         {/* For you: guests and members, from what they really save, plan and open (lib/taste). */}
         <LazyShelf><TasteShelf market={market} coords={coords} onPressItem={onPressItem} /></LazyShelf>
-        {coords && (
+        {nearShelf && (
           <LazyShelf>
             <Shelf title={t('discover.aroundYou')} subtitle={t('discover.shortWalk')} query={nearbyQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Nearby')} />
           </LazyShelf>
         )}
 
         {/* Rating weighed by how many people gave it, so that is what the title says. */}
-        <LazyShelf estHeight={320}><Shelf title={t('home.loved')} subtitle={t('home.lovedB')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf estHeight={320}><Shelf onSeeAll={all('loved')} title={t('home.loved')} subtitle={t('home.lovedB')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
 
-        <LazyShelf><Shelf title={t('home.outdoor')} query={outdoorQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf title={t('home.culture')} query={cultureQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf title={t('home.fun')} query={funQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf onSeeAll={all('outdoor')} title={t('home.outdoor')} query={outdoorQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf onSeeAll={all('culture')} title={t('home.culture')} query={cultureQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf onSeeAll={all('fun')} title={t('home.fun')} query={funQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf estHeight={300}><TripMakers market={market} onOpen={(o) => navigation.navigate('Organiser', { organiserId: o.id })} onSeeAll={() => navigation.navigate('Organisers', { group: 'trips' })} /></LazyShelf>
 
         <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
 
-        <LazyShelf><Shelf title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf onSeeAll={all('gems')} title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf><Shelf onSeeAll={all('season')} title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
 
         <LazyShelf estHeight={320}>
           <View style={styles.block}>
             <AppText variant="title" accessibilityRole="header" style={[styles.blockTitle, { paddingHorizontal: gutter }]}>{t('home.byKind')}</AppText>
-            <VibeCollections market={market} onPick={(category) => navigation.navigate('Search', { category })} />
+            <VibeCollections market={market} onPick={(category) => navigation.navigate('Places', { list: `kind-${category}` })} />
           </View>
         </LazyShelf>
 

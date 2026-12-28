@@ -83,6 +83,7 @@ const OutingResultScreen = lazyScreen(() => import('./screens/OutingResultScreen
 const ComposeMomentScreen = lazyScreen(() => import('./screens/ComposeMomentScreen'))
 const ComposeStoryScreen = lazyScreen(() => import('./screens/ComposeStoryScreen'))
 const DmThreadScreen = lazyScreen(() => import('./screens/DmThreadScreen'))
+const PlacesScreen = lazyScreen(() => import('./screens/PlacesScreen'))
 const OrganisersScreen = lazyScreen(() => import('./screens/OrganisersScreen'))
 const OrganiserScreen = lazyScreen(() => import('./screens/OrganiserScreen'))
 const FindEventsScreen = lazyScreen(() => import('./screens/FindEventsScreen'))
@@ -256,6 +257,7 @@ const linking = {
       DailyPulse: { path: 'events', alias: ['tonight'] },
       Excursions: 'excursions',
       Organisers: 'organisers',
+      Places: 'places/:list',
       Organiser: 'organisers/:organiserId',
       FindEvents: 'admin/find-events', Agencies: 'admin/agencies',
       Now: 'now',
@@ -288,7 +290,7 @@ const linking = {
 // navigation.setOptions({ title }) (place pages use the place's name).
 const PAGE_TITLES = {
   BrowseTab: 'Discover', FeedTab: 'Feed', TripsTab: 'Outings', SavedTab: 'Saved', ProfileTab: 'You',
-  Architect: 'Plan an outing', DailyPulse: 'Events', Excursions: 'Organised outings', Now: 'Right now', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
+  Architect: 'Plan an outing', DailyPulse: 'Events', Excursions: 'Organised outings', Now: 'Right now', Places: 'Places', Offline: 'Available offline', Merch: 'Store', SignIn: 'Sign in',
   Support: 'Help & support', Conversations: 'Messages', MessageRequests: 'Message requests', TagRequests: 'Tag requests', Activity: 'Activity', Enquiries: 'Your enquiries', DmThread: 'Messages', GroupThread: 'Group', CallHistory: 'Calls', Organisers: 'Organisers', Organiser: 'Organiser', FindEvents: 'Find events', HiddenPeople: 'Hidden people',
   TripWorkspace: 'Outing', Join: 'Invitation', BlueprintPreview: 'Plan to copy', ListingDetail: 'Place', PublicProfile: 'Profile',
   PublicCollection: 'Collection', CollectionDetail: 'Collection', OutingResult: 'Your outing',
@@ -417,6 +419,7 @@ function RootNavigator() {
         <Stack.Screen name="ComposeStory" component={ComposeStoryScreen} />
         <Stack.Screen name="DmThread" component={DmThreadScreen} />
         <Stack.Screen name="Excursions" component={ExcursionsScreen} />
+        <Stack.Screen name="Places" component={PlacesScreen} />
         <Stack.Screen name="Organisers" component={OrganisersScreen} />
         <Stack.Screen name="Organiser" component={OrganiserScreen} />
         <Stack.Screen name="FindEvents" component={FindEventsScreen} />

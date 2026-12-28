@@ -3,21 +3,11 @@ import { View, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { imageVariant } from '../lib/images/variants';
+import { eventWhen } from '../lib/events/status';
+import { intlLocale } from '../lib/i18n/intl';
+import { useLocale } from '../providers/LocaleProvider';
 
-// Shared feed card (dark) — used by Saved. Time logic mirrors the feed:
-// place-anchored wall clock via fixed market offsets, never device tz.
-const MARKET_UTC_OFFSET_HOURS = { DZ: 1, ZW: 2 };
-const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-
-function formatEventDate(iso, market) {
-  const offset = MARKET_UTC_OFFSET_HOURS[market] ?? 0;
-  const d = new Date(new Date(iso).getTime() + offset * 3600 * 1000);
-  const hh = String(d.getUTCHours()).padStart(2, '0');
-  const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${WEEKDAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} · ${hh}:${mm}`;
-}
-
+// Shared feed card, used by saved plans. The date says only what is known (lib/events/status.js).
 // Fixed precedence: a real price always wins over the free tag, which wins over
 // a freeform note. Free is price=null + 'free' tag, never 0.
 function priceLine(item) {
@@ -57,6 +47,7 @@ function TagChip({ label }) {
 }
 
 function EventCard({ item, imageHeight, onPress }) {
+  const { language } = useLocale();
   const price = priceLine(item);
   return (
     <TouchableOpacity accessibilityRole="button" style={styles.card} onPress={onPress} activeOpacity={0.85}>
@@ -64,7 +55,7 @@ function EventCard({ item, imageHeight, onPress }) {
         <ImageBlock item={item} height={imageHeight} />
         {item.startTime && (
           <View style={styles.dateBadge}>
-            <AppText variant="caption" color={colors.textHi}>{formatEventDate(item.startTime, item.market)}</AppText>
+            <AppText variant="caption" color={colors.textHi}>{eventWhen(item, intlLocale(language))}</AppText>
           </View>
         )}
         <View style={styles.kindPill}>
