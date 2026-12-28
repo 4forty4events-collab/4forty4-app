@@ -39,9 +39,10 @@ elsewhere has not been seen, so the acceptance criteria below are my reading of 
 | 79 | Feed is slow to open (over 8 s seen) | Built, on the branch (second visit 2.7-4.4 s live, 1.0-1.7 s new build served locally) | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
 | 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | Built, on the branch | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
 
-Note on 78: a session here does not stay awake for 48 hours, and OpenAI's terms forbid automatic
-extraction from ChatGPT, so an unattended two-day loop is not something to run on the owner's
-account. The library (77) does not depend on it.
+Note on 78: the owner asked for this run three times and authorised it, so it runs, in hourly batches
+of one or two questions while the working session stays open. It is not 48 hours of continuous
+questioning, and only the log says what was really received. OpenAI's terms forbid automated
+extraction, so the owner's account carries some risk; they were told on 28 December.
 
 ## B. Known faults and unfinished requests
 
