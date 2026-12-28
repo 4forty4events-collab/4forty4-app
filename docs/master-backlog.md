@@ -6,8 +6,8 @@ merged on `design/foundation`, on prelaunch previews, awaiting a release candida
 **Open** · **Blocked** (needs owner action, credentials or money) · **Needs approval**
 (production migration or data change).
 
-Production today: Cloudflare deployment `107ae7eb` = `feature/call-connection` @ `009c63d` (26 Dec 2026).
-Rollback: `aa01ac66` (= `feature/calls-and-mobile`).
+Production today: Cloudflare deployment `77ff78c8` = `release/discover-rc3` @ `1f11d41` (28 Dec 2026).
+Rollback: `11ca12b7` (= RC2).
 
 ## Evidence base (25 Dec 2026)
 
