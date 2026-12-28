@@ -7,8 +7,12 @@ Asked for by the owner on 28 December 2026: up to 48 hours, in their own browser
 - `batches/`: each answer as received. `rules.json`: advice on combining stops.
 - `ingest.mjs`: files an answer, refuses repeats (80% of the words shared with an earlier one).
 
-How: temporary chats only, one question at a time, nothing personal and no project name in a question; stop at any
-limit, sign-in or bot check and continue later. OpenAI's terms forbid automated extraction, so the owner's account
-carries some risk; they were told on 28 December.
+**Stopped on 28 December 2026 at 21:42.** Four answers (62 scenarios) and one set of 24 rules were collected between
+20:53 and 21:01 by driving the browser. OpenAI's terms forbid automated extraction, and the owner then asked for permitted
+methods only. This is about eight minutes of collection, not a 48-hour study.
+
+Permitted ways to add more: the owner asks ChatGPT themselves and saves the answer to a file, which `ingest.mjs` files;
+scenarios written by hand (`../written.mjs`); requests real visitors type, once there are some.
+The question to paste is in `question.md`.
 
 Then `node tools/scenarios/measure.mjs` marks the search engine on everything collected, and `judge.mjs` prints the answers.
