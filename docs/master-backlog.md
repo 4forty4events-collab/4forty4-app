@@ -27,17 +27,17 @@ elsewhere has not been seen, so the acceptance criteria below are my reading of 
 
 | # | Item | Status | Depends on | Finished when |
 |---|---|---|---|---|
-| 70 | Discover: "This evening" becomes "Around you"; Tonight stays | In work | nothing | between 17:00 and 21:00, and as "next" in the afternoon, the section reads Around you in EN, FR and AR; nearest first when the location is shared; says plainly when it is not; Tonight unchanged from 21:00; no second "Around you" on the page |
-| 71 | Discover: "View all" on every shelf, and better category browsing | In work | nothing | every shelf of places has View all; it opens the same list in full, pages to the end, survives a refresh and a shared link; kinds can be switched, sorted and limited to open now; phone and desktop; three languages |
-| 72 | Hidden gems without hotels | In work | nothing in the app; a database rule only if other apps read it | no hotel in Hidden gems on Discover, its View all, or the Feed, by stored category or by name; checked on the real catalogue |
-| 73 | Feed: photo-led editorial event posts, each event with its own look | In work | openly licensed photos, since 0 of 61 live events has one | events in the Feed lead with a picture or a designed poster; a photo of a destination says it is one and names its author; different kinds look different; same event always looks the same; no invented fact |
-| 74 | Outings: photo-led presentation | In work | 73 | organised outings and people's outings lead with the picture; facts readable without opening; no movement while loading |
-| 75 | Finished events leave public discovery by themselves; organisers keep their history | In work | nothing | one end rule for every public list, search, map, saved list and shelf, tested at the minute an event ends; page still opens and says it is over; organiser's page and organiser tools still list it |
-| 76 | Experience intelligence: plain-language search, filters, recommendations, combinations | In work | richer catalogue (50) sets the ceiling | a sentence in EN, FR or AR becomes filters the person can see and remove; results obey them; what cannot be known is said; "dinner then a view" gives a timed plan in that order; measured by 77 |
-| 77 | Persistent scenario library, run against the real catalogue | In work | nothing | library kept in the repository, grows without repeats, runs with one command, reports failures by cause, fixed ones stay fixed |
-| 78 | ChatGPT-assisted research, 48 hours, in the owner's browser | In work | ChatGPT's own limits and terms | what was asked and used is recorded; nothing private sent; nothing claimed that did not run. See the note under this table |
-| 79 | Feed is slow to open (over 8 s seen) | In work | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
-| 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | In work | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
+| 70 | Discover: "This evening" becomes "Around you"; Tonight stays | Built, on the branch | nothing | between 17:00 and 21:00, and as "next" in the afternoon, the section reads Around you in EN, FR and AR; nearest first when the location is shared; says plainly when it is not; Tonight unchanged from 21:00; no second "Around you" on the page |
+| 71 | Discover: "View all" on every shelf, and better category browsing | Built, on the branch | nothing | every shelf of places has View all; it opens the same list in full, pages to the end, survives a refresh and a shared link; kinds can be switched, sorted and limited to open now; phone and desktop; three languages |
+| 72 | Hidden gems without hotels | Built, on the branch | nothing in the app; a database rule only if other apps read it | no hotel in Hidden gems on Discover, its View all, or the Feed, by stored category or by name; checked on the real catalogue |
+| 73 | Feed: photo-led editorial event posts, each event with its own look | Built, on the branch | openly licensed photos, since 0 of 61 live events has one | events in the Feed lead with a picture or a designed poster; a photo of a destination says it is one and names its author; different kinds look different; same event always looks the same; no invented fact |
+| 74 | Outings: photo-led presentation | Built, on the branch | 73 | organised outings and people's outings lead with the picture; facts readable without opening; no movement while loading |
+| 75 | Finished events leave public discovery by themselves; organisers keep their history | Built, on the branch (two boundary tests to add) | nothing | one end rule for every public list, search, map, saved list and shelf, tested at the minute an event ends; page still opens and says it is over; organiser's page and organiser tools still list it |
+| 76 | Experience intelligence: plain-language search, filters, recommendations, combinations | In work: 61 of 61 collected and 62 of 62 research sentences recognised; prices are the ceiling (published price near the top for 1 request in 4) | richer catalogue (50) sets the ceiling | a sentence in EN, FR or AR becomes filters the person can see and remove; results obey them; what cannot be known is said; "dinner then a view" gives a timed plan in that order; measured by 77 |
+| 77 | Persistent scenario library, run against the real catalogue | Built: `tools/scenarios` (measure.mjs, judge.mjs, all.sh) | nothing | library kept in the repository, grows without repeats, runs with one command, reports failures by cause, fixed ones stay fixed |
+| 78 | ChatGPT-assisted research, 48 hours, in the owner's browser | Running since 28 Dec 20:53, in paced batches; true totals only in `tools/scenarios/research/log.jsonl` | ChatGPT's own limits and terms | what was asked and used is recorded; nothing private sent; nothing claimed that did not run. See the note under this table |
+| 79 | Feed is slow to open (over 8 s seen) | Built, on the branch (second visit 2.7-4.4 s live, 1.0-1.7 s new build served locally) | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
+| 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | Built, on the branch | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
 
 Note on 78: a session here does not stay awake for 48 hours, and OpenAI's terms forbid automatic
 extraction from ChatGPT, so an unattended two-day loop is not something to run on the owner's
@@ -48,22 +48,22 @@ account. The library (77) does not depend on it.
 | # | Item | Status | Depends on | Finished when |
 |---|---|---|---|---|
 | 11, 20 | First visit still heavy (1.96 MB of script; about 15 catalogue calls) | Open, part live | 79 shares the cause | first words and last call measured again and lower |
-| 15 | Unknown addresses open Discover without a word | Open | explicit addresses for screens that only have automatic ones | a wrong address says so and offers Discover; no working address breaks on refresh |
+| 15 | Unknown addresses open Discover without a word | Built, on the branch | explicit addresses for screens that only have automatic ones | a wrong address says so and offers Discover; no working address breaks on refresh |
 | 41 | Google Maps covers: replaced one at a time | Running: 24 done, 989 left | openly licensed or owners' photos | each swap looked at, credited, reversible; never hidden together |
 | 50 | Few opening hours (735), menus (39) and prices (6) among about 3,100 places | Open | owners, places' own sites, people's reports | the planner's real limit; count rises from first-party sources only |
 | 55 | About 2,640 public places never had a photo | Open | as 41 | as 41 |
-| 56 | Paid "Import from Google" copies Google photos without the photographer | Open | nothing | it stores no photo; proved by a test; stays unused until then |
-| 57 | A Dar Mustapha Pacha gallery photo is titled Dar Hassan Pacha; some descriptions show "&amp;amp;" | Open | Approval for the photo row | the app never shows raw entities; the row is corrected |
+| 56 | Paid "Import from Google" copies Google photos without the photographer | Built, not deployed: Approval for the function | nothing | it stores no photo; proved by a test; stays unused until then |
+| 57 | A Dar Mustapha Pacha gallery photo is titled Dar Hassan Pacha; some descriptions show "&amp;amp;" | Raw codes fixed on the branch; the photo row still needs Approval | Approval for the photo row | the app never shows raw entities; the row is corrected |
 | 60 | Demonstration video (5 to 8 minutes), a short version, script, captions, thumbnail | Open | the screens of section A settled | files delivered, showing only real screens |
 | 61 | Compare the AI model with OpenAI and Gemini | Open | Owner: an OpenRouter key on this computer; costs a little | table of the same requests on each model, with cost |
 | 62 | Live broadcasts | Open, plan only | a decision on cost | `docs/live-video-architecture.md` |
 | 63 | Direct and group chat: reply, edit, photos, typing, online or last seen, sending an outing | Open | Approval: database change | each works between two people, respects blocks, in groups too |
-| 64 | Tell people when an event they saved is cancelled, postponed or moved | Open | Approval: database change | one notice per change, only to those who saved it |
-| 65 | Radar: similar places, and why each is suggested | Open | nothing | each reason is a stored fact |
+| 64 | Tell people when an event they saved is cancelled, postponed or moved | Built, tested locally: Approval for the migration | Approval: database change | one notice per change, only to those who saved it |
+| 65 | Radar: similar places, and why each is suggested | Built, on the branch | nothing | each reason is a stored fact |
 | 66 | Maps still use public OpenStreetMap servers | Open | a tile provider: cost decision | `docs/infrastructure-backlog.md`, INFRA-1 |
 | 68 | Admin tools are English only | Open, low | nothing | same words check as the visitors' screens |
 | 69 | Nothing arrives while the site is closed (no web push) | Open | Owner: a real phone to prove it; Approval | a notice reaches a phone with the site closed |
-| 81 | `trip_messages` gives more table rights than it needs (row rules refuse them already) | Open | Approval | rights removed, chat suite passes |
+| 81 | `trip_messages` gives more table rights than it needs (row rules refuse them already) | Built, tested locally: Approval (same migration as 64) | Approval | rights removed, chat suite passes |
 
 ## C. Built and live, never proved in real use
 

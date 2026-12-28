@@ -4,7 +4,7 @@ import { ok, finish, sleep } from './lib.mjs';
 const [dan, ava] = await Promise.all([person('dan', 8082), person('ava', 8081, true)]);
 const url = (p) => new URL(p.page.url()); const body = (p) => p.page.locator('body').innerText();
 for (const [who, p] of [['phone', dan], ['desktop', ava]]) {
-  await p.go('/'); await sleep(3000); const all = p.page.getByText('View all', { exact: true }).filter({ visible: true }); const n = await all.count(); ok('discover', `${who}: View all on the shelves`, n >= 1, n);
+  await p.go('/'); await sleep(3000); const all = p.page.getByText('View all', { exact: true }).filter({ visible: true }); await all.first().waitFor({ timeout: 15000 }).catch(() => {}); const n = await all.count(); ok('discover', `${who}: View all on the shelves`, n >= 1, n);
   await all.last().scrollIntoViewIfNeeded(); await all.last().click(); await sleep(2000); ok('places', `${who}: it opens a list with its own address`, /\/places\//.test(url(p).pathname), url(p).pathname);
   const here = url(p).pathname; const words = await body(p); await p.page.reload(); await sleep(2500); ok('places', `${who}: a refresh keeps the same list`, url(p).pathname === here && (await body(p)).slice(0, 60) === words.slice(0, 60));
   await p.go('/places/gems'); await sleep(2500); ok('gems', `${who}: no hotel among hidden gems`, !/\bHotel\b|\bHôtel\b/i.test((await body(p)).replace(/Hidden gems/g, '')));

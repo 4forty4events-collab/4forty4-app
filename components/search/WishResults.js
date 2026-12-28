@@ -55,7 +55,7 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
         ))}
       </View>
       {total?.unknown || u.budget != null ? <AppText variant="meta" color={colors.textLo}>{t('wish.planPrice')}</AppText> : null}
-      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ vibe: 'surprise', market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: u.who, occasion: u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
+      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ vibe: 'surprise', market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), at: plan.stops.map((s) => s.arrive), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: u.who, occasion: u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
     </View>
   );
 }

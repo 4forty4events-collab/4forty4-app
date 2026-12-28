@@ -1,0 +1,511 @@
+[
+ {
+  "text": "Start with the main reason for going out, then choose supporting stops that extend the same experience rather than competing with it.",
+  "good": [
+   "main attraction or activity",
+   "nearby complementary experience",
+   "food or refreshment stop"
+  ],
+  "bad": [
+   "unrelated attractions scattered across several neighbourhoods"
+  ],
+  "who": "Everyone",
+  "when": null,
+  "max_travel_minutes": 20,
+  "typical_minutes": {
+   "main attraction": "60–120",
+   "complementary experience": "30–60",
+   "refreshment stop": "30–45"
+  },
+  "why": "A coherent purpose makes the itinerary feel intentional rather than like a collection of random destinations.",
+  "unsure": "Opening hours, actual travel time, admission requirements."
+ },
+ {
+  "text": "Plan meals around the activity schedule, not simply wherever a restaurant happens to be available.",
+  "good": [
+   "morning attraction",
+   "lunch restaurant",
+   "afternoon activity"
+  ],
+  "bad": [
+   "heavy lunch immediately before strenuous physical activity"
+  ],
+  "who": "Everyone, especially families and active groups",
+  "when": "Breakfast, lunch and dinner periods",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "meal": "45–90",
+   "light snack": "15–30",
+   "activity": "60–120"
+  },
+  "why": "Well-timed meals maintain energy and prevent unnecessary backtracking or rushed experiences.",
+  "unsure": "Restaurant service hours, waiting times, dietary options."
+ },
+ {
+  "text": "Treat sunset as a fixed anchor and arrange nearby activities around the actual sunset time.",
+  "good": [
+   "afternoon scenic attraction",
+   "sunset viewpoint",
+   "nearby dinner or café"
+  ],
+  "bad": [
+   "distant attraction immediately before a sunset-dependent visit"
+  ],
+  "who": "Couples, photographers, visitors and nature enthusiasts",
+  "when": "Clear evenings; particularly spring and autumn",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "afternoon attraction": "60–90",
+   "sunset viewpoint": "30–45",
+   "dinner": "60–90"
+  },
+  "why": "Sunset cannot be delayed, so nearby stops protect the most time-sensitive part of the outing.",
+  "unsure": "Sunset time, visibility, access restrictions, traffic."
+ },
+ {
+  "text": "After dinner, choose a short, well-lit and comfortable walk rather than sending people on another demanding excursion.",
+  "good": [
+   "dinner restaurant",
+   "illuminated promenade",
+   "dessert café"
+  ],
+  "bad": [
+   "long uphill hike after a heavy dinner"
+  ],
+  "who": "Couples, families, older visitors and friends",
+  "when": "Mild evenings",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "dinner": "60–90",
+   "evening walk": "15–35",
+   "dessert café": "30–45"
+  },
+  "why": "A gentle post-meal walk extends the evening without exhausting guests.",
+  "unsure": "Lighting, pedestrian safety, weather, late transport."
+ },
+ {
+  "text": "For outings with young children, keep activities short, accessible and close to toilets, food and resting facilities.",
+  "good": [
+   "family park",
+   "children's activity area",
+   "family restaurant"
+  ],
+  "bad": [
+   "long walking tour followed by several distant attractions"
+  ],
+  "who": "Families with toddlers and young children",
+  "when": "Morning or early afternoon; avoid extreme temperatures",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "children's activity": "45–75",
+   "park visit": "30–60",
+   "family meal": "45–60"
+  },
+  "why": "Short transitions and nearby facilities accommodate changing energy, feeding and bathroom needs.",
+  "unsure": "Changing tables, toilets, stroller access, child admission policies."
+ },
+ {
+  "text": "For older visitors, prioritise seating, accessible entrances, manageable distances and one major activity rather than an ambitious itinerary.",
+  "good": [
+   "accessible cultural attraction",
+   "comfortable restaurant",
+   "scenic seating area"
+  ],
+  "bad": [
+   "steep heritage walk followed by multiple stair-heavy attractions"
+  ],
+  "who": "Older adults and visitors with limited mobility",
+  "when": "Any season; particularly hot or cold days",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "cultural attraction": "45–75",
+   "restaurant": "60–90",
+   "seated scenic stop": "20–40"
+  },
+  "why": "Comfortable pacing protects energy while preserving meaningful opportunities to explore.",
+  "unsure": "Lift access, ramps, toilet accessibility, seating, walking surfaces."
+ },
+ {
+  "text": "For romantic dates, alternate conversation-friendly places with one memorable shared experience instead of filling every minute.",
+  "good": [
+   "intimate café",
+   "shared activity or scenic experience",
+   "quiet dinner"
+  ],
+  "bad": [
+   "multiple loud venues with constant movement and little conversation"
+  ],
+  "who": "First dates, couples and anniversary celebrations",
+  "when": "Afternoons and evenings",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "café": "45–60",
+   "shared activity": "60–90",
+   "dinner": "75–120"
+  },
+  "why": "A relaxed rhythm leaves room for genuine interaction and creates memorable moments.",
+  "unsure": "Privacy, noise levels, seating, reservations."
+ },
+ {
+  "text": "For groups, choose venues that can accommodate everyone together before adding activities that require splitting into smaller teams.",
+  "good": [
+   "group-friendly activity centre",
+   "large restaurant",
+   "shared dessert or café"
+  ],
+  "bad": [
+   "small cafés with limited seating followed by incompatible individual activities"
+  ],
+  "who": "Friend groups, colleagues and celebrations",
+  "when": "Weekends and public holidays",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "group activity": "60–120",
+   "group meal": "75–105",
+   "café": "30–45"
+  },
+  "why": "Group capacity and shared experiences reduce coordination problems and keep everyone included.",
+  "unsure": "Group booking policies, capacity, deposits, minimum spending."
+ },
+ {
+  "text": "When rain is expected, build the outing around indoor venues and treat outdoor stops as optional rather than essential.",
+  "good": [
+   "indoor museum",
+   "covered shopping or cultural space",
+   "nearby indoor restaurant"
+  ],
+  "bad": [
+   "beach visit followed by exposed coastal walking during heavy rain"
+  ],
+  "who": "Everyone, especially families and visitors without cars",
+  "when": "Rainy days and winter storms",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "museum": "60–90",
+   "covered attraction": "45–75",
+   "restaurant": "60–90"
+  },
+  "why": "Indoor clustering reduces exposure, transport disruption and the chance of losing the entire outing to weather.",
+  "unsure": "Rainfall severity, flooding, road closures, venue opening hours."
+ },
+ {
+  "text": "During extreme heat, schedule outdoor activities early or late and place air-conditioned stops between them.",
+  "good": [
+   "early outdoor attraction",
+   "air-conditioned museum or mall",
+   "shaded café"
+  ],
+  "bad": [
+   "midday exposed hiking followed by an unshaded waterfront walk"
+  ],
+  "who": "Families, older adults, children and outdoor enthusiasts",
+  "when": "Summer and heatwave days",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "outdoor morning activity": "30–60",
+   "indoor attraction": "60–90",
+   "shaded café": "30–45"
+  },
+  "why": "Alternating cooler indoor environments and shorter outdoor visits limits heat exposure.",
+  "unsure": "Heat alerts, air-conditioning, drinking-water access, shade."
+ },
+ {
+  "text": "In winter, prioritise warm indoor activities and reserve outdoor sightseeing for shorter daylight periods.",
+  "good": [
+   "indoor cultural attraction",
+   "warm traditional restaurant",
+   "short scenic outdoor stop"
+  ],
+  "bad": [
+   "extended exposed coastal excursion followed by an outdoor dinner"
+  ],
+  "who": "Families, older visitors, couples and tourists",
+  "when": "Winter; particularly cold or windy days",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "indoor attraction": "60–90",
+   "warm meal": "60–90",
+   "outdoor scenic stop": "15–30"
+  },
+  "why": "Warm indoor anchors make winter outings comfortable without abandoning opportunities to explore outside.",
+  "unsure": "Wind chill, rainfall, heating, daylight and transport schedules."
+ },
+ {
+  "text": "On Fridays, account for congregational prayer and local business schedules before assigning lunch, shopping or cultural visits.",
+  "good": [
+   "morning attraction",
+   "prayer-time buffer",
+   "afternoon cultural visit",
+   "late lunch"
+  ],
+  "bad": [
+   "tight lunch reservations or shopping appointments during prayer-time closures"
+  ],
+  "who": "Muslim visitors, families and groups",
+  "when": "Friday",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "morning attraction": "60–90",
+   "prayer and buffer": "60–90",
+   "afternoon visit": "45–90",
+   "meal": "60"
+  },
+  "why": "Friday schedules can differ substantially, so realistic buffers prevent missed appointments and closed-door stops.",
+  "unsure": "Local prayer times, business closures, restaurant service hours."
+ },
+ {
+  "text": "During Ramadan, distinguish between pre-iftar, iftar and post-iftar experiences instead of treating the evening as one continuous schedule.",
+  "good": [
+   "short pre-iftar activity",
+   "iftar meal",
+   "Ramadan evening event",
+   "late dessert or tea"
+  ],
+  "bad": [
+   "demanding outdoor activity immediately before iftar without food or hydration"
+  ],
+  "who": "Fasting visitors, families and Ramadan social groups",
+  "when": "Ramadan; especially after sunset",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "pre-iftar activity": "30–45",
+   "iftar meal": "75–120",
+   "evening event": "60–120",
+   "dessert stop": "30–45"
+  },
+  "why": "Distinct Ramadan phases account for fasting, meal timing, changing business hours and evening social traditions.",
+  "unsure": "Iftar time, prayer schedules, restaurant reservations, public transport availability."
+ },
+ {
+  "text": "When using public transport, build the itinerary around metro, tram and bus corridors rather than choosing destinations independently.",
+  "good": [
+   "metro-accessible attraction",
+   "nearby tram-connected district",
+   "restaurant close to a transport interchange"
+  ],
+  "bad": [
+   "multiple remote attractions requiring repeated cross-city transfers"
+  ],
+  "who": "Students, visitors, budget travellers and people without cars",
+  "when": "Every day; especially rush hours and evenings",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "attraction": "60–90",
+   "transport interchange": "10–20",
+   "meal": "45–75"
+  },
+  "why": "Transport-aligned stops reduce waiting, walking, unnecessary fares and the risk of missing connections.",
+  "unsure": "Service frequency, disruptions, fares, last departures, station accessibility."
+ },
+ {
+  "text": "For small budgets, prioritise free public experiences and spend selectively on one worthwhile paid activity.",
+  "good": [
+   "free public garden or heritage area",
+   "one affordable paid attraction",
+   "inexpensive local food stop"
+  ],
+  "bad": [
+   "multiple paid attractions followed by expensive restaurant dining"
+  ],
+  "who": "Students, young adults and budget-conscious families",
+  "when": "Any day; especially weekends",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "free attraction": "45–90",
+   "paid activity": "45–75",
+   "inexpensive meal": "30–60"
+  },
+  "why": "One paid highlight preserves the feeling of a complete outing without exhausting the budget.",
+  "unsure": "Admission fees, student discounts, transport fares, current menu prices."
+ },
+ {
+  "text": "For luxury outings, prioritise quality, service and exclusivity over the number of places visited.",
+  "good": [
+   "premium wellness or leisure experience",
+   "upscale restaurant",
+   "exclusive scenic or hospitality setting"
+  ],
+  "bad": [
+   "many inexpensive stops with long transfers and waiting times"
+  ],
+  "who": "Luxury travellers, couples, business guests and special celebrations",
+  "when": "Special occasions and planned leisure days",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "premium experience": "90–150",
+   "upscale meal": "90–120",
+   "exclusive lounge": "45–75"
+  },
+  "why": "Fewer carefully selected experiences create a more polished and less stressful premium outing.",
+  "unsure": "Service quality, package inclusions, dress codes, availability, final prices."
+ },
+ {
+  "text": "Adventure itineraries should place the most physically demanding activity early, with food, recovery and optional lighter activities afterwards.",
+  "good": [
+   "morning guided adventure",
+   "recovery meal",
+   "relaxed scenic stop"
+  ],
+  "bad": [
+   "strenuous hike after a long meal followed by another demanding activity"
+  ],
+  "who": "Sporty friends, couples and outdoor groups",
+  "when": "Cool mornings; suitable weather and daylight",
+  "max_travel_minutes": 20,
+  "typical_minutes": {
+   "guided adventure": "90–180",
+   "recovery meal": "45–75",
+   "light scenic activity": "30–60"
+  },
+  "why": "Energy levels, daylight and recovery needs are easier to manage when physical effort comes first.",
+  "unsure": "Fitness requirements, equipment, instructor qualifications, safety conditions, weather."
+ },
+ {
+  "text": "Do not combine distant neighbourhoods simply because each contains an attractive venue; geographic proximity should determine stop order.",
+  "good": [
+   "neighbourhood attraction",
+   "nearby restaurant",
+   "local café or secondary attraction"
+  ],
+  "bad": [
+   "Casbah visit followed by a distant attraction and another cross-city return"
+  ],
+  "who": "Tourists, families, groups and people on short visits",
+  "when": "Rush hours and busy weekends",
+  "max_travel_minutes": 20,
+  "typical_minutes": {
+   "neighbourhood attraction": "60–90",
+   "local meal": "45–75",
+   "nearby café": "30–45"
+  },
+  "why": "Geographically coherent routes reduce traffic exposure and preserve time for actual experiences.",
+  "unsure": "Live traffic, roadworks, parking, public transport connections."
+ },
+ {
+  "text": "Always allow a realistic buffer between stops instead of assuming map distances translate directly into arrival times.",
+  "good": [
+   "first attraction",
+   "travel and parking buffer",
+   "timed reservation",
+   "flexible final stop"
+  ],
+  "bad": [
+   "back-to-back reservations with zero travel or waiting allowance"
+  ],
+  "who": "Everyone, particularly business guests and families",
+  "when": "Rush hours, weekends and public holidays",
+  "max_travel_minutes": null,
+  "typical_minutes": {
+   "travel buffer": "15–30",
+   "parking and arrival": "10–20",
+   "reservation check-in": "10–15"
+  },
+  "why": "Algiers traffic, parking and unpredictable queues can make apparently short journeys take considerably longer.",
+  "unsure": "Live traffic, parking availability, road closures, queue times."
+ },
+ {
+  "text": "Keep at least one flexible stop that can be shortened, replaced or removed without breaking the entire itinerary.",
+  "good": [
+   "fixed main attraction",
+   "flexible café or market",
+   "optional secondary activity"
+  ],
+  "bad": [
+   "a route where every stop depends on the previous booking finishing exactly on time"
+  ],
+  "who": "Families, tourists, large groups and spontaneous travellers",
+  "when": "Busy weekends, holidays and unpredictable weather",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "main attraction": "60–90",
+   "flexible stop": "20–45",
+   "optional activity": "30–60"
+  },
+  "why": "Flexibility absorbs delays, changing moods and unexpected discoveries without ruining the outing.",
+  "unsure": "Venue cancellation rules, operating hours, nearby alternatives."
+ },
+ {
+  "text": "For photography outings, choose locations with different visual character rather than repeating similar viewpoints.",
+  "good": [
+   "architectural heritage area",
+   "colourful street or market",
+   "scenic waterfront or sunset viewpoint"
+  ],
+  "bad": [
+   "three nearly identical viewpoints requiring long transfers"
+  ],
+  "who": "Photographers, content creators and creative travellers",
+  "when": "Early morning and golden hour",
+  "max_travel_minutes": 15,
+  "typical_minutes": {
+   "architectural photography": "30–60",
+   "street photography": "30–60",
+   "sunset photography": "30–45"
+  },
+  "why": "Contrasting textures, architecture and natural scenery produce a more diverse photographic experience.",
+  "unsure": "Photography permissions, lighting, access, sunset visibility."
+ },
+ {
+  "text": "For food-focused outings, organise tasting stops from light savoury portions towards heavier dishes and finish with sweets.",
+  "good": [
+   "local bakery or savoury snack",
+   "traditional main dish",
+   "regional sweet shop"
+  ],
+  "bad": [
+   "several heavy full meals followed by another large dinner"
+  ],
+  "who": "Food lovers, tourists and friend groups",
+  "when": "Late morning, afternoon and early evening",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "bakery tasting": "15–25",
+   "main meal": "60–90",
+   "sweet shop": "20–35"
+  },
+  "why": "Progressive tasting allows people to sample more local food without becoming uncomfortable too early.",
+  "unsure": "Portion sizes, ingredient availability, food hygiene, opening hours."
+ },
+ {
+  "text": "When planning for mixed-age groups, choose a shared central activity with optional alternatives rather than forcing everyone into identical activities.",
+  "good": [
+   "accessible shared attraction",
+   "optional age-appropriate activity",
+   "common restaurant or meeting point"
+  ],
+  "bad": [
+   "a full itinerary built exclusively around toddlers or exclusively around teenagers"
+  ],
+  "who": "Multigenerational families and mixed-age groups",
+  "when": "Weekends and school holidays",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "shared attraction": "45–75",
+   "optional activity": "30–60",
+   "shared meal": "60–90"
+  },
+  "why": "A shared anchor preserves togetherness while optional activities respect different interests and abilities.",
+  "unsure": "Age restrictions, mobility needs, child supervision, meeting-point access."
+ },
+ {
+  "text": "End long outings near a reliable return-transport connection instead of discovering that the final venue is far from home.",
+  "good": [
+   "final attraction",
+   "nearby dinner or refreshment",
+   "metro, tram or major bus connection"
+  ],
+  "bad": [
+   "remote final stop after the last practical public transport departure"
+  ],
+  "who": "Students, solo visitors, families and people without private transport",
+  "when": "Evenings, weekends and public holidays",
+  "max_travel_minutes": 10,
+  "typical_minutes": {
+   "final attraction": "45–75",
+   "refreshment stop": "20–40",
+   "return connection buffer": "15–30"
+  },
+  "why": "A transport-aware ending protects visitors from expensive last-minute taxis and difficult late journeys.",
+  "unsure": "Last departures, service disruptions, station access, night bus availability."
+ }
+]
