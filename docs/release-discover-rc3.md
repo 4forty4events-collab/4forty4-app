@@ -4,7 +4,7 @@
 > Checked on purday.app: 15 pages as a visitor (phone and desktop size, English, French, Arabic), two plans, two events, sign-in as far as Google, 11 new covers with credits, 12 kept Google covers; signed in as the owner, looking only: You, Messages, Calls, Outings, Feed, Agencies, Discover. Messaging rules ran in the live database in a cancelled transaction. 37 member tables are unchanged.
 > **Not proved:** a real call in production. None of the five attempts of 26 December connected; they were before that day's fix, and nobody has called since. Real phones are untested.
 
-Branch `release/discover-rc3`. **Not deployed. Nothing here has been applied to production.** Files that
+Branch `release/discover-rc3`. Files that
 name businesses are in `tools/discovery/release/` on the owner's computer only (the repository is public).
 
 ## What changes for people
