@@ -2,6 +2,17 @@
 
 Counted on what a visitor can see on purday.app (read only): 3,674 public places and 61 public events, against 155 written wishes: 123 collected in ChatGPT conversations on 28 December before that automation was stopped (a few hours of one day, not a study), and 32 written by hand the same evening. Every number comes from `node tools/scenarios/gaps.mjs` or the catalogue copy it reads; nothing is estimated. "Asked" is how many of the 123 wishes name that thing.
 
+## Since then, 29 December
+
+- **Ready, not applied: opening hours for 30 places**, copied from OpenStreetMap (ODbL, credited). Each was matched by name and within 100 m. Places with hours would go from 759 to 789 of all rows. Script and undo rehearsed on a copy of production.
+- **Ready, not applied: 25 corrections** taken from the record's own address or name: 21 towns, 2 kinds, 2 doubles hidden (not deleted). One licensed photo goes back to its own palace. Script and undo rehearsed the same way.
+- **Public transport is no longer a gap for rail:** 19 metro and 37 tram stops are known, and "near the metro" is checked. Buses and cable cars are still unknown, and the app says so.
+- **Fast food, shisha, Levantine, Turkish, Indian and Asian** food can be asked for, read from the places' own names.
+- The app no longer shows map codes in addresses or "Algiers Metro" as a town. The rows are unchanged.
+- **Checked by hand and left alone:** the El Kettani diving centre, Fédération Équestre, Algiers TRAVEL, TRAM SHAKIBE, A1 and LM. The record alone does not prove what they are.
+
+Prices did not move: 24% of wishes with a budget meet a published price in the first eight answers.
+
 ## In short
 
 1. **Prices are the biggest hole.** Six places out of 3,674 have a price of their own and 39 have a menu. A wish with a budget is answered with a published price in the first eight results only 24% of the time.
@@ -50,7 +61,7 @@ Counted on what a visitor can see on purday.app (read only): 3,674 public places
 
 "Lunch", "dinner" and "food" are the same 1,195 restaurants. "Fun" is every leisure place that is not food.
 
-**Asked for and not held at all** (number of wishes): somewhere quiet 17, little walking 5, near public transport 4, no alcohol served 3, a workshop or class 3, air conditioning 2, safe for someone alone 2, women-only hours or rooms 2, step-free access 1, vegan food 1. The app answers with the closest places and says it cannot check that point.
+**Asked for and not held at all** (number of wishes): somewhere quiet 17, little walking 5, near public transport 4 (now answered for metro and tram), no alcohol served 3, a workshop or class 3, air conditioning 2, safe for someone alone 2, women-only hours or rooms 2, step-free access 1, vegan food 1. The app answers with the closest places and says it cannot check that point.
 
 ## Categories
 

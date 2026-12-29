@@ -42,11 +42,13 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
 
   return (
     <View style={styles.wrap}>
-      <Pressable style={styles.card} onPress={place?.id ? () => onOpenPlace?.(place) : undefined} disabled={!place?.id} accessibilityRole={place?.id ? 'button' : undefined}>
+      {/* The card opens the place; the author and Follow are controls of their own beside it, never inside it. */}
+      <View style={styles.card}>
         {uri ? <Image source={{ uri: imageVariant(uri, 'hero') }} style={styles.bg} resizeMode="cover" /> : <View style={[styles.bg, { backgroundColor: accent }]} />}
+        {place?.id ? <Pressable style={styles.bg} onPress={() => onOpenPlace?.(place)} accessibilityRole="button" accessibilityLabel={where ?? body} /> : null}
 
         {/* Author, top */}
-        <View style={styles.top}>
+        <View style={[styles.top, { pointerEvents: 'box-none' }]}>
           <PersonLink userId={authorId} name={author?.name} style={styles.who}>
           <Avatar url={author?.avatarUrl} name={author?.name} size={34} />
           <View style={styles.topText}>
@@ -62,7 +64,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
         </View>
 
         {/* Caption scrim, bottom */}
-        <LinearGradient colors={[tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.94)]} style={styles.scrim}>
+        <LinearGradient colors={[tint(colors.shade, 0), tint(colors.shade, 0.35), tint(colors.shade, 0.94)]} style={[styles.scrim, { pointerEvents: 'none' }]}>
           {where ? (
             <View style={styles.locRow}>
               <Icon name="pin" size={13} color={colors.mark} fill />
@@ -74,7 +76,7 @@ export function FeedHeroCard({ post, liked, saved, onToggleLike, onToggleSave, o
           {body ? <AppText variant="heading" color="#fff" numberOfLines={2} style={styles.title}>{body}</AppText> : null}
           {place?.category ? <AppText variant="label" color="rgba(255,255,255,0.75)" numberOfLines={1}>{tr(`now.c_${place.category}`)}</AppText> : null}
         </LinearGradient>
-      </Pressable>
+      </View>
 
       {/* Engagement */}
       <View style={styles.actions}>

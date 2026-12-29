@@ -1,16 +1,26 @@
 # Release: experience intelligence (branch `feature/experience-intelligence`)
 
-Nothing here is in production. Live is still RC3 (`1f11d41`, web `77ff78c8`).
+The web app here is **not** in production; the database and two functions are. Live is still RC3 (`1f11d41`, web `77ff78c8`).
 
-## Order, once approved
+## Where each part stands, 29 December
 
-1. Migrations, one at a time, each checked after: `20261229090000_radar_event_end` (Radar uses the common end rule),
-   `20261229100000_saved_event_changes` (notices to savers; unused rights on `trip_messages` removed; undo in its header),
-   `20261229110000_chat_extras` (replies, edits, photos, outing cards, typing, online; rollback file in `supabase/rollbacks`).
-2. Functions: `chat-photo` (new; needs the private bucket and `VOICE_R2_*` keys; without them photos cannot be sent, the rest of chat is unaffected) and
-   `import-places` (no longer stores Google photos; still not to be used without a decision).
-3. Web build, preview, then promotion. Rollback: promote `77ff78c8`.
-4. Separate, optional data changes: `docs/catalogue-gaps.md`, "Records that look wrong".
+| Part | State |
+|---|---|
+| Migrations `20261229090000`, `20261229100000`, `20261229110000` | **Live**, applied one at a time and checked |
+| Functions `chat-photo` (new), `import-places` | **Live**. Photos stay off until the `VOICE_R2_*` keys are set. `import-places` is paid: not to be run without a decision |
+| Web app | **Preview only**: https://preview-experience.purday.pages.dev |
+| `osm-facts.sql`, `catalogue-fixes.sql` | Prepared and rehearsed, **not applied**, kept outside the public repository |
+
+## To release the web app, once approved
+
+1. Build from the approved commit: `npm run build:web`, `npm run scan:web`.
+2. Deploy to the production branch (`--branch master`), then `npm run verify:web`.
+3. **Undo:** promote deployment `77ff78c8` again. RC3 keeps working on the new database.
+
+## To undo the rest
+
+- Database: `supabase/rollbacks/20261229110000…`, then `…100000…`, then `…090000…`, newest first. The chat one removes replies, photos and outing cards sent since.
+- Functions: delete `chat-photo`; deploy `import-places` again from `master`.
 
 ## Evidence, 29 December (local stack, headless Chrome)
 

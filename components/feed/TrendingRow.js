@@ -43,6 +43,13 @@ function EventCard({ event, onOpen }) {
   );
 }
 
+// The whole card opens the post, and the author's name opens their profile: two controls side by
+// side, never one inside the other. Everything drawn above this one lets the press through.
+function OpenPost({ post, onOpen }) {
+  const { t } = useLocale();
+  return <Pressable style={styles.bg} onPress={() => onOpen?.(post)} accessibilityRole="button" accessibilityLabel={post.body || t('feed.aMoment')} />;
+}
+
 // CAROUSEL — a real post with multiple photos. Pagination dots + arrow helper hint the
 // gallery; tapping opens the post's place.
 function CarouselCard({ post, onOpen }) {
@@ -50,24 +57,25 @@ function CarouselCard({ post, onOpen }) {
   const uri = post.photoUrls[0];
   const n = post.photoUrls.length;
   return (
-    <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
+    <View style={styles.card}>
       {uri ? <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
-      <View style={styles.arrow}><Icon name="forward" size={18} color="#fff" /></View>
-      <LinearGradient colors={[tint(colors.shade, 0.55), 'transparent', tint(colors.shade, 0.95)]} style={styles.fullScrim}>
-        <View style={styles.byline}>
+      <OpenPost post={post} onOpen={onOpen} />
+      <View style={[styles.arrow, styles.through]}><Icon name="forward" size={18} color="#fff" /></View>
+      <LinearGradient colors={[tint(colors.shade, 0.55), 'transparent', tint(colors.shade, 0.95)]} style={[styles.fullScrim, styles.around]}>
+        <View style={[styles.byline, styles.around]}>
           <PersonLink userId={post.ownerId ?? post.author?.id} name={post.author?.name}><AppText variant="caption" color="rgba(255,255,255,0.85)">{handleOf(post.author?.name, t)}</AppText></PersonLink>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
-          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.7)" style={styles.through}>· {timeAgo(post.createdAt, t)}</AppText>
         </View>
-        <View style={styles.grow} />
-        <View style={styles.dots}>
+        <View style={[styles.grow, styles.through]} />
+        <View style={[styles.dots, styles.through]}>
           {Array.from({ length: Math.min(n, 5) }).map((_, i) => (
             <View key={i} style={[styles.dot, i === 0 && styles.dotOn]} />
           ))}
         </View>
-        <AppText variant="bodySemi" color="#fff" numberOfLines={2}>{post.body || t('feed.aMoment')}</AppText>
+        <AppText variant="bodySemi" color="#fff" numberOfLines={2} style={styles.through}>{post.body || t('feed.aMoment')}</AppText>
       </LinearGradient>
-    </Pressable>
+    </View>
   );
 }
 
@@ -76,22 +84,23 @@ function PhotoCard({ post, onOpen }) {
   const { t } = useLocale();
   const uri = post.photoUrls[0];
   return (
-    <Pressable style={styles.card} onPress={() => onOpen?.(post)} accessibilityRole="button">
+    <View style={styles.card}>
       {uri ? <Image source={{ uri: imageVariant(uri, 'card') }} style={styles.bg} /> : <View style={[styles.bg, styles.bgFallback]} />}
-      <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={styles.footScrim}>
-        <View style={styles.byline}>
+      <OpenPost post={post} onOpen={onOpen} />
+      <LinearGradient colors={['transparent', tint(colors.shade, 0.95)]} style={[styles.footScrim, styles.around]}>
+        <View style={[styles.byline, styles.around]}>
           <Avatar url={post.author?.avatarUrl} name={post.author?.name} size={22} />
           <PersonLink userId={post.ownerId ?? post.author?.id} name={post.author?.name}><AppText variant="caption" color="rgba(255,255,255,0.85)" numberOfLines={1}>{handleOf(post.author?.name, t)}</AppText></PersonLink>
           {isVerified(post) ? <VerifiedBadge size={12} /> : null}
-          <AppText variant="caption" color="rgba(255,255,255,0.7)">· {timeAgo(post.createdAt, t)}</AppText>
+          <AppText variant="caption" color="rgba(255,255,255,0.7)" style={styles.through}>· {timeAgo(post.createdAt, t)}</AppText>
         </View>
-        <AppText variant="bodySemi" color="#fff" numberOfLines={1}>{post.body || t('feed.aMoment')}</AppText>
-        <View style={styles.metaRow}>
+        <AppText variant="bodySemi" color="#fff" numberOfLines={1} style={styles.through}>{post.body || t('feed.aMoment')}</AppText>
+        <View style={[styles.metaRow, styles.through]}>
           <View style={styles.meta}><Icon name="heart" size={13} color="rgba(255,255,255,0.85)" /><AppText variant="caption" color="rgba(255,255,255,0.85)">{post.helpfulCount ?? 0}</AppText></View>
           <View style={styles.meta}><Icon name="comment" size={13} color="rgba(255,255,255,0.85)" /><AppText variant="caption" color="rgba(255,255,255,0.85)">{post.commentCount ?? 0}</AppText></View>
         </View>
       </LinearGradient>
-    </Pressable>
+    </View>
   );
 }
 
@@ -118,6 +127,8 @@ const styles = StyleSheet.create({
   footScrim: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: space.base, gap: 5 },
   fullScrim: { ...StyleSheet.absoluteFillObject, padding: space.base, justifyContent: 'flex-start' },
   grow: { flex: 1 },
+  through: { pointerEvents: 'none' },
+  around: { pointerEvents: 'box-none' },
   joinBtn: { alignSelf: 'flex-start', marginTop: 4, backgroundColor: colors.accent, borderRadius: radius.sm, paddingVertical: 7, paddingHorizontal: 16 },
   byline: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   metaRow: { flexDirection: 'row', gap: space.md, marginTop: 2 },

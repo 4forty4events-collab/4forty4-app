@@ -20,8 +20,10 @@ const hold = async (p, ms, move) => { const [x, y] = await center(p); await p.pa
 await Promise.all([openDm(ava, 'Dan Test'), openDm(dan, 'Ava Test')]); await sleep(2500);
 // The browser's first opening of the audio device can take most of a second (765 ms measured, then 20): not what is timed here.
 await ava.page.evaluate(async () => { const m = await navigator.mediaDevices.getUserMedia({ audio: true }); m.getTracks().forEach((x) => x.stop()); });
-const holding = hold(ava, 2600); await sleep(1500); await ava.shot('v01-holding');
-ok('record', 'timer and live level show while talking', await ava.page.getByText('0:01').first().isVisible()); await holding;
+// Read the clock first, then take the picture: a picture takes half a second, and by then it says 0:02.
+const says = (x) => ava.page.getByText(x, { exact: true }).first().waitFor({ timeout: 2400 }).then(() => true, () => false);
+const holding = hold(ava, 2600); const one = await says('0:01'); const two = await says('0:02'); await ava.shot('v01-holding');
+ok('record', 'timer and live level show while talking', one && two, { one, two }); await holding;
 const t0 = Date.now(); await plays(dan).first().waitFor({ timeout: 15000 }).catch(() => {});
 ok('dm', 'releasing sends it and it arrives live', await plays(dan).count() === 1, `${Date.now() - t0} ms after release`);
 const [n1] = JSON.parse(psql(`select json_agg(v) from (select id, mime, bytes, duration_ms, waveform, status from voice_notes) v`));
