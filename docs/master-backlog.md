@@ -12,6 +12,7 @@ change that needs a yes.
 
 Production today: Cloudflare deployment `77ff78c8` = `1f11d41` (28 Dec 2026), rollback `11ca12b7`.
 GitHub `master` = `1f11d41`, the same commit, since 28 Dec.
+Waiting for approval: `feature/experience-intelligence`; order and evidence in `docs/release-experience-intelligence.md`.
 
 Standing limits: scheduled collection, automatic publishing and agency watching stay off; no paid
 collection or service; no Google photo service; Import from Google not used until 56 is fixed; no

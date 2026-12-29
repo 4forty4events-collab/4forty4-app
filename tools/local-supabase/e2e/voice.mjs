@@ -18,6 +18,8 @@ const hold = async (p, ms, move) => { const [x, y] = await center(p); await p.pa
 
 // 1:1, press and hold
 await Promise.all([openDm(ava, 'Dan Test'), openDm(dan, 'Ava Test')]); await sleep(2500);
+// The browser's first opening of the audio device can take most of a second (765 ms measured, then 20): not what is timed here.
+await ava.page.evaluate(async () => { const m = await navigator.mediaDevices.getUserMedia({ audio: true }); m.getTracks().forEach((x) => x.stop()); });
 const holding = hold(ava, 2600); await sleep(1500); await ava.shot('v01-holding');
 ok('record', 'timer and live level show while talking', await ava.page.getByText('0:01').first().isVisible()); await holding;
 const t0 = Date.now(); await plays(dan).first().waitFor({ timeout: 15000 }).catch(() => {});
