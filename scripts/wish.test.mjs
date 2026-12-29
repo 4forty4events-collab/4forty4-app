@@ -41,4 +41,18 @@ const oran = P('oran', 'Escape Oran', 'entertainment', 35.7, { longitude: -0.63 
 // a menu's cheapest line is where prices start, never what a person pays; a place's own name says who it is for
 const { priceOf, isFromPrice } = at('lib/architect/day.js'); const crave = { pricePerPerson: 30, menuStatus: 'manual' }; eq(priceOf(crave), { kind: 'unknown', amount: null, from: 30 }); ok(isFromPrice(crave)); eq(priceOf({ pricePerPerson: 700 }), { kind: 'listed', amount: 700 });
 const gyms = [P('g1', 'Iron Gym', 'sports', 36.75, { rating: 4.9 }), P('g2', 'Lady Club', 'sports', 36.75, { rating: 4 })]; eq(ids(recommend(gyms, U('gym for women only'), { now, menus }))[0], 'g2'); eq(ids(recommend(gyms, U('gym'), { now, menus }))[0], 'g1');
+// one slip in a long word, everyday words, exceptions; two hours are not two people
+eq(U('un restaurent romantiqe ce soir').wants, ['food']); eq(U('un restaurent romantiqe ce soir').moods, ['romantic']); eq(U('Pizza Romantiqa').moods, [], 'a short name is not corrected');
+u = U('we have 2 hours before our train'); eq([u.hours, u.people], [2, null]); eq(U('dinner for 2').people, 2); eq(U('dinner for two at 8pm').people, 2);
+eq(U('un café sans chicha').avoid, ['shisha']); eq(U('un dîner, pas de fast food').avoid, ['fastfood']); eq(U('museum in the morning, lunch by the sea, then the casbah').steps, [['museum'], ['lunch', 'view'], ['monument']]);
+eq(U('dinner near the casbah').wants, ['dinner'], 'near a district is not a visit to it'); eq(U('walk, eat and watch the sunset').steps, [['walk'], ['food'], ['view']]);
+// metro and tram: stops are known, bus lines are not; free entry nobody confirmed is said
+const { STATIONS, nearestStation } = at('lib/travel/stations.js'); eq(STATIONS.filter((s) => s.kind === 'metro').length, 19); const hm = STATIONS.find((s) => s.name === 'Hamma');
+const by = [P('near', 'Pizza du Métro', 'restaurant', hm.lat + 0.002, { longitude: hm.lng }), P('away', 'Pizza du Bois', 'restaurant', 36.70, { longitude: 2.9 })]; let rt = recommend(by, U('pizza near the metro'), { now, menus }); eq(ids(rt), ['near']); ok(rt.items[0].stop.distM < 300); ok(!U('pizza near the metro').unknown.includes('transit')); ok(U('pizza by bus').unknown.includes('transit'));
+rt = recommend(by.slice(1), U('pizza near the metro'), { now, menus }); eq([ids(rt), rt.relaxed], [['away'], ['transit']]); eq(nearestStation({ latitude: null, longitude: null }), null); eq(nearestStation(by[1]), null);
+const fm = recommend([P('fm', 'Musée du Port', 'culture', 36.75)], U('a free museum'), { now, menus }); eq([ids(fm), fm.relaxed], [['fm'], ['price']], 'a museum whose price is unknown is shown and said'); eq(ids(recommend([P('fm2', 'Musée du Port', 'culture', 36.75, { pricePerPerson: 500, menuStatus: 'manual', priceSource: 'manual' })], U('a free museum'), { now, menus })).length <= 1, true);
+// kitchens the catalogue holds, a plain head count, cycling is said to be unknown, a proposal is for two
+eq([U('restorant libanais').wants, U('مطعم سوري').wants, U('un resto turc').wants, U('indian food').wants, U('chinese noodles').wants].map((x) => x[0]), ['levant', 'levant', 'turkish', 'indian', 'asian']);
+u = U('we are 6 and hungry, 1000 each, hydra'); eq([u.people, u.budget, u.wants], [6, 1000, ['food']]); eq(U('escape game pour 5').people, 5); eq(U('museum for 2 hours').people, null); ok(U('une balade à vélo').unknown.includes('bike'));
+u = U('demande en mariage, un endroit avec vue'); eq([u.who, u.moods, u.wants], ['date', ['romantic'], ['view']]); eq(U('un endroit calme pour réviser').wants, ['coffee']); eq(U('cheap sushi hydra tomorow').date, '2026-12-29');
 console.log(`wish: ${n} checks passed`);

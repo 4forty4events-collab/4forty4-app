@@ -10,4 +10,4 @@ export function SceneCredit({ event }) {
   const { t } = useLocale(); const s = sceneFor(event); if (!s) return null;
   return <Pressable onPress={() => Linking.openURL(s.page)} accessibilityRole="link" style={styles.row}><AppText variant="meta" color={colors.textLo}>{t('ev.sceneNote', { title: s.title, a: s.author, l: s.licence })}</AppText></Pressable>;
 }
-const styles = StyleSheet.create({ row: { minHeight: 44, justifyContent: 'center', paddingHorizontal: space.base } });
+const styles = StyleSheet.create({ row: { minHeight: 44, justifyContent: 'center', paddingVertical: space.sm, backgroundColor: colors.bgBase } });

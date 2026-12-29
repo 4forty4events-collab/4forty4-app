@@ -4,6 +4,7 @@
 // Honesty: every count is from the last download's own record; progress shows the real
 // step and count ("Saving outings… 2 of 3"), never a percentage; age is always shown and
 // past three days the screen says plainly that details may have changed.
+import { streetAddress } from '../lib/format';
 import React, { useCallback, useState } from 'react';
 import { leave } from '../lib/leave';
 import { View, ScrollView, Pressable, Linking, StyleSheet, Platform } from 'react-native';
@@ -155,7 +156,7 @@ export default function OfflineScreen({ navigation }) {
           <CoverImage uri={p.imageUrl} style={styles.thumb} fallbackColor={CATEGORY_COLORS[p.category] ?? CATEGORY_COLORS.other} />
           <View style={{ flex: 1, minWidth: 0 }}>
             <AppText variant="bodySemi" numberOfLines={1}>{p.title}</AppText>
-            <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{[catText(p.category, t), p.address].filter(Boolean).join(' · ')}</AppText>
+            <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{[catText(p.category, t), streetAddress(p.address)].filter(Boolean).join(' · ')}</AppText>
             {hours ? <AppText variant="meta" color={colors.textMute} numberOfLines={1}>{t('off.hoursToday', { hours })}</AppText> : null}
           </View>
         </Pressable>
@@ -184,7 +185,7 @@ export default function OfflineScreen({ navigation }) {
                 <AppText variant="label" color={s.startTime ? colors.accent2 : colors.textMute} style={styles.stopTime}>{s.startTime ? s.startTime.slice(0, 5) : t('off.untimed')}</AppText>
                 <View style={{ flex: 1, minWidth: 0 }}>
                   <AppText variant="bodySemi" numberOfLines={1}>{s.title}</AppText>
-                  {s.address ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{s.address}</AppText> : null}
+                  {s.address ? <AppText variant="meta" color={colors.textLo} numberOfLines={2}>{streetAddress(s.address)}</AppText> : null}
                 </View>
                 {dir ? <Pressable onPress={() => Linking.openURL(dir)} accessibilityRole="link" accessibilityLabel={t('off.directionsA11y', { name: s.title })} hitSlop={6} style={styles.iconAct}><Icon name="directions" size={18} color={colors.accent} /></Pressable> : null}
               </View>

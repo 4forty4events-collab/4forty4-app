@@ -1,3 +1,4 @@
+import { streetAddress } from '../lib/format';
 import React from 'react';
 import { View, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -76,7 +77,7 @@ function EventCard({ item, imageHeight, onPress }) {
 }
 
 function VenueCard({ item, imageHeight, onPress }) {
-  const location = [item.city, item.address].filter(Boolean).join(' · ');
+  const location = [item.city, streetAddress(item.address)].filter(Boolean).join(' · ');
   return (
     <TouchableOpacity accessibilityRole="button" style={styles.card} onPress={onPress} activeOpacity={0.85}>
       <View style={[styles.imageArea, { height: imageHeight }]}>

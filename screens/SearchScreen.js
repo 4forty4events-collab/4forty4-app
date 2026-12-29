@@ -20,8 +20,9 @@ import { useVoiceSearch } from '../lib/voice/useVoiceSearch';
 import { useMarketClock } from '../lib/moment/hooks';
 import { INTENTS, intentOf, openNowFilter } from '../lib/search/intents';
 import { useAreaCounts, areaName, AREAS, AREA_RADIUS_M } from '../lib/search/areas';
-import { understand, isWish } from '../lib/search/understand';
+import { understand, isWish, fold } from '../lib/search/understand';
 import { useWish } from '../lib/search/useWish';
+import { useSession } from '../providers/SessionProvider';
 import { WishResults, wishChips, without } from '../components/search/WishResults';
 import { catText } from '../components/moment/RouteTimeline';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -41,7 +42,7 @@ export default function SearchScreen({ navigation, route }) {
   const { t, language, isRTL } = useLocale();
   const { data: facets = [] } = useCategoryFacets(market);
   const { data: areas = [] } = useAreaCounts(market);
-  const now = useMarketClock(market);
+  const now = useMarketClock(market); const { session } = useSession();
 
   const [raw, setRaw] = useState(route.params?.q ?? '');
   const [focused, setFocused] = useState(false);
@@ -79,7 +80,7 @@ export default function SearchScreen({ navigation, route }) {
   // suppresses the venue/event list rather than being passed to the discover RPC.
   const peopleOnly = filters.kind === 'people';
   const showPeople = (filters.kind === 'all' || peopleOnly) && text.length >= 2;
-  const { data: people = [] } = useSearchPeople(text, showPeople);
+  const { data: people = [] } = useSearchPeople(text, showPeople && !!session);
 
   const filterCount = (filters.kind !== 'all' ? 1 : 0) + (filters.category !== 'all' ? 1 : 0) + (filters.sort !== 'relevance' ? 1 : 0);
 
@@ -239,7 +240,7 @@ export default function SearchScreen({ navigation, route }) {
 
       {active ? (
         <>
-          {suggestions.length > 0 && text.length >= 2 && !(wish && wish.concepts > 1) && (
+          {suggestions.length > 0 && text.length >= 2 && (!(wish && wish.concepts > 1) || suggestions.some((s) => fold(s.title) === fold(text))) && (
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.suggestStrip} contentContainerStyle={styles.suggestContent}>
               {suggestions.slice(0, 6).map((s) => (
                 <TouchableOpacity key={`${s.kind}-${s.id}`} style={styles.suggestPill} onPress={() => onPressItem(s)} accessibilityRole="link">

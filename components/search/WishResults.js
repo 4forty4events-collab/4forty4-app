@@ -12,6 +12,7 @@ import { defaultCurrency } from '../../lib/plans';
 import { outingParams } from '../../lib/architect/outingLink';
 import { AREAS, areaName } from '../../lib/search/areaList';
 import { intlLocale } from '../../lib/i18n/intl';
+import { stationName } from '../../lib/travel/stations';
 import { useLocale } from '../../providers/LocaleProvider';
 import { EventRow } from '../events/EventRow';
 import { Button } from '../ui/Button';
@@ -65,6 +66,7 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
 function Place({ x, width, onPress, now }) {
   const { t, language } = useLocale(); const p = x.item;
   const why = x.why.filter((w) => w.from !== 'category').map((w) => t(`wish.f_${w.from}`, { x: t(`wish.w_${w.want}`) }));
+  if (x.stop) why.push(t(`travel.near_${x.stop.kind}`, { x: stationName(x.stop, language), n: walkMins(x.stop.distM) }));
   const far = x.distM == null ? null : x.distM <= 2500 ? t('now.walk', { n: walkMins(x.distM) }) : t('dp.km', { n: (x.distM / 1000).toLocaleString(language, { maximumFractionDigits: 1 }) });
   const open = x.open.skip ? null : x.open.state === 'open' ? (now ? (x.open.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, x.open.closesInMins) })) : t('wish.openThen')) : x.open.state === 'closed' ? t('wish.closedNow') : t('dp.hours');
   return (

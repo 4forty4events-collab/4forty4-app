@@ -39,8 +39,8 @@ export function EventPoster({ event, style }) {
 export const visualOf = (event, turn) => (event.imageUrl ? { own: true } : ownLookOnly(event) ? {} : { scene: sceneFor(event, turn) });
 
 // size: 's' a thumbnail (no words on it), 'm' a card, 'l' the lead. `turn` lets a list with several
-// events in one town show a different photo of it each time.
-export function EventVisual({ event, size = 'm', style, turn }) {
+// events in one town show a different photo of it each time. `credit` off only where it is written underneath.
+export function EventVisual({ event, size = 'm', style, turn, credit = true }) {
   const { t } = useLocale(); const { own, scene } = visualOf(event, turn); const look = eventLook(event);
   if (own) return <CoverImage uri={event.imageUrl} variant={size === 'l' ? 'hero' : 'card'} style={style} fallbackColor={CATEGORY_COLORS[event.category] ?? CATEGORY_COLORS.other} />;
   if (!scene) return <EventPoster event={event} style={style} />;
@@ -48,7 +48,7 @@ export function EventVisual({ event, size = 'm', style, turn }) {
   return (
     <View style={[style, { overflow: 'hidden' }]}>
       <CoverImage uri={sceneUri(scene, size === 's' ? 's' : size)} style={StyleSheet.absoluteFill} fallbackColor={look.ground} />
-      {size === 's' ? null : <View style={styles.credit}><AppText variant="caption" color="#FFFFFF" numberOfLines={1}>{t('ev.placePhoto', { place: town === 'Algiers' ? t('pp.cityDZ') : town, a: scene.author, l: scene.licence })}</AppText></View>}
+      {size === 's' || !credit ? null : <View style={styles.credit}><AppText variant="caption" color="#FFFFFF" numberOfLines={1}>{t('ev.placePhoto', { place: town === 'Algiers' ? t('pp.cityDZ') : town, a: scene.author, l: scene.licence })}</AppText></View>}
       <View style={[styles.band, { backgroundColor: look.ink }]} />
     </View>
   );

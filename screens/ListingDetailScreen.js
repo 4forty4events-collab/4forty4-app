@@ -55,6 +55,7 @@ import { EventsHere } from '../components/events/EventsHere';
 import { isExcursion } from '../lib/events/excursions';
 import { DateSlab, isHot } from '../components/events/EventRow';
 import { EventVisual } from '../components/events/EventVisual';
+import { streetAddress } from '../lib/format';
 import { SceneCredit } from '../components/events/SceneCredit';
 import { EventStatus } from '../components/events/EventStatus';
 import { OpeningHours, OpenLine } from '../components/listing/OpeningHours';
@@ -206,7 +207,7 @@ function ImageHeader({ item, onBack, onEdit, onDelete, canEdit, saved, onToggleS
     <View style={[styles.headerArea, isDesktop && styles.headerDesk, isDesktop && { marginHorizontal: gutter }]}>
       {gallery.length === 0 && isEvent ? (
         // No poster of its own: a credited photo of where it is, or its drawn identity.
-        <EventVisual event={item} size="l" style={[styles.headerImage, { height: isDesktop ? 360 : 260 }]} />
+        <EventVisual event={item} size="l" credit={false} style={[styles.headerImage, { height: isDesktop ? 360 : 260 }]} />
       ) : gallery.length === 0 ? (
         // No photo of its own: Google Maps photos (credited, fetched one at a time); failing
         // those, the business's own Instagram posts through Instagram's embed.
@@ -317,6 +318,7 @@ export default function ListingDetailScreen({ route, navigation }) {
   useEffect(() => { if (item?.title) navigation.setOptions({ title: item.title }); }, [item?.title, navigation]);
   const [loading, setLoading] = useState(!passedItem);
   const [error, setError] = useState(null);
+  const [tries, setTries] = useState(0);
 
   useFocusEffect(
     useCallback(() => {
@@ -328,7 +330,7 @@ export default function ListingDetailScreen({ route, navigation }) {
         .catch(() => { if (active) setError(t('place.loadError')); })
         .finally(() => { if (active) setLoading(false); });
       return () => { active = false; };
-    }, [passedItem, routeId, routeKind]),
+    }, [passedItem, routeId, routeKind, tries]),
   );
 
   // Capture a 'view' once we have a signed-in user and a resolved item — the
@@ -384,8 +386,14 @@ export default function ListingDetailScreen({ route, navigation }) {
   if (error || !item) {
     return (
       <SafeAreaView style={[styles.container, styles.center]} edges={['top', 'left', 'right']}>
-        <AppText variant="body" color={colors.textLo} style={styles.centerText}>{error ?? t('place.notFound')}</AppText>
-        <Button label={t('place.goBack')} variant="secondary" full={false} onPress={() => leave(navigation)} />
+        <View style={styles.lost}>
+          <AppText variant="title" accessibilityRole="header">{t(error ? 'place.loadTitle' : 'place.notFound')}</AppText>
+          <AppText variant="body" color={colors.textLo}>{error ?? t('place.notFoundBody')}</AppText>
+          <View style={styles.lostRow}>
+            {error ? <Button label={t('err.retry')} full={false} onPress={() => setTries((n) => n + 1)} /> : <Button label={t('lost.find')} full={false} onPress={() => navigation.replace('Search')} />}
+            <Button label={t('place.goBack')} variant="secondary" full={false} onPress={() => leave(navigation)} />
+          </View>
+        </View>
       </SafeAreaView>
     );
   }
@@ -694,7 +702,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           onToggleSave={onToggleSave}
         />
 
-        <View style={isDesktop ? [styles.deskRow, { paddingHorizontal: gutter - space.base }] : null}>
+        <View style={isDesktop ? [styles.deskRow, { paddingHorizontal: gutter, paddingStart: gutter - space.base }] : null}>
         <View style={[styles.body, isDesktop && styles.deskMain]}>
           <View style={styles.titleRow}>
             {isEvent && item.startTime ? <DateSlab iso={item.startTime} market={item.market} hot={isHot(status)} size="lg" /> : null}
@@ -840,7 +848,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           {item.address ? (
             <View style={styles.addressBlock}>
               <AppText variant="heading" accessibilityRole="header">{t('place.address')}</AppText>
-              <AppText variant="body" color={colors.textLo}>{item.address}</AppText>
+              <AppText variant="body" color={colors.textLo}>{streetAddress(item.address) ?? item.city}</AppText>
             </View>
           ) : null}
 
@@ -923,6 +931,7 @@ const styles = StyleSheet.create({
   quietLink: { alignSelf: 'flex-start', paddingVertical: space.sm, marginTop: space.xs },
   guestNote: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.sm, padding: space.md, borderRadius: radius.md, backgroundColor: colors.bgElevated, borderWidth: 1, borderColor: colors.line },
   deskRow: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl, maxWidth: 1320, width: '100%', alignSelf: 'center' },
+  lost: { gap: space.md, padding: space.xl, maxWidth: 560, width: '100%' }, lostRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.md, paddingTop: space.sm },
   deskMain: { flex: 1, minWidth: 0 },
   deskSide: { width: 360, paddingTop: space.lg, ...(Platform.OS === 'web' ? { position: 'sticky', top: space.base } : null) },
   deskSideInner: { gap: space.sm },

@@ -1,3 +1,4 @@
+import { streetAddress } from '../../lib/format';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   View, ScrollView, Image, TextInput, Pressable, TouchableOpacity, ActivityIndicator, Alert, Switch, StyleSheet,
@@ -175,7 +176,7 @@ export function StopSheet({
         <Row label={t('stop.kTime')} value={stop.startTime ? `${stop.startTime}${stop.durationMins ? ` · ${t('stop.mins', { n: stop.durationMins })}` : ''}` : (stop.durationMins ? t('stop.mins', { n: stop.durationMins }) : null)} />
         <Row label={t('stop.kCost')} value={cost.amount != null ? `${formatMoney(cost.amount, currency)} · ${t(`stop.src_${cost.source}`)}` : t('stop.noPriceRecord')} tone={cost.amount == null ? colors.textMute : undefined} />
         <Row label={t('stop.kHours')} value={hoursText ? `${hs?.open === false ? t('stop.closedNowDot') : ''}${hoursText}` : null} tone={hs?.open === false ? colors.danger : undefined} />
-        <Row label={t('stop.kAddress')} value={stop.address} />
+        <Row label={t('stop.kAddress')} value={streetAddress(stop.address)} />
         {stop.customPlace ? (
           <AppText variant="caption" color={colors.textMute} style={styles.unverified}>
             {t('stop.addedByYouNote')}

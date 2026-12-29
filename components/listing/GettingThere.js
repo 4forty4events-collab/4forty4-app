@@ -16,6 +16,8 @@ import { AppText, colors, space, radius, fonts } from '../../lib/theme';
 import { Icon } from '../ui/Icon';
 import { useLocation } from '../../providers/LocationProvider';
 import { haversineM, formatDistance, walkMinutes } from '../../lib/geo';
+import { nearestStation, stationName } from '../../lib/travel/stations';
+import { streetAddress } from '../../lib/format';
 import { useLocale } from '../../providers/LocaleProvider';
 
 const MODES = [
@@ -42,7 +44,7 @@ export function directionsUrl({ lat, lng, query }, mode) {
 
 export function GettingThere({ item, style }) {
   const { coords } = useLocation();
-  const { t } = useLocale();
+  const { t, language } = useLocale();
   const lat = item.latitude ?? null;
   const lng = item.longitude ?? null;
   const query = item.address || [item.venueName ?? item.title, item.city].filter(Boolean).join(', ');
@@ -51,7 +53,7 @@ export function GettingThere({ item, style }) {
   const [driverOpen, setDriverOpen] = useState(false);
   const [copyNote, setCopyNote] = useState(null);
   const placeName = item.venueName ?? item.title;
-  const address = item.address || (item.city ?? null);
+  const address = streetAddress(item.address) || (item.city ?? null);
   const onCopy = async () => {
     const ok = await copyText([placeName, address].filter(Boolean).join('\n'));
     setCopyNote(ok ? t('travel.copied') : t('travel.copyFailed'));
@@ -60,6 +62,7 @@ export function GettingThere({ item, style }) {
 
   const meters = coords && lat != null ? haversineM(coords, { lat, lng }) : null;
   const walk = walkMinutes(meters);
+  const stop = nearestStation(item);
 
   return (
     <View style={[styles.wrap, style]} accessibilityRole="summary">
@@ -73,6 +76,9 @@ export function GettingThere({ item, style }) {
         <AppText variant="meta" color={colors.textLo}>{t('travel.locationOff')}</AppText>
       )}
       {meters != null ? <AppText variant="caption" color={colors.textMute}>{t('travel.straightLine')}</AppText> : null}
+      {stop ? (
+        <AppText variant="body" color={colors.textHi}>{t(`travel.near_${stop.kind}`, { x: stationName(stop, language), n: walkMinutes(stop.distM) })}</AppText>
+      ) : null}
       <View style={styles.modes}>
         {MODES.map((m) => (
           <Pressable
