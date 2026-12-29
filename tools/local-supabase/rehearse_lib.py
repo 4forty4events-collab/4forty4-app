@@ -14,7 +14,7 @@ class Box:
         return r.stdout.decode().replace('\r', '')
     def one(self, s): return self.q(s).strip()
     def file(self, p): return self.q((R / p).read_text(encoding='utf8'))
-    def start(self):
+    def start(self, schema=None):
         """Production's structure as dumped on 26 December at 00:41, before anything released since."""
         run('docker', 'rm', '-f', self.N); run('docker', 'run', '-d', '--name', self.N, '--network', 'none', '-e', 'POSTGRES_PASSWORD=throwaway', 'public.ecr.aws/supabase/postgres:17.6.1.134')
         for _ in range(120):
@@ -25,7 +25,7 @@ class Box:
         self.q('create schema if not exists extensions; grant usage on schema extensions to public; create extension postgis; create extension pg_trgm; create extension unaccent; create extension "uuid-ossp" schema extensions; create extension pgcrypto schema extensions; create publication supabase_realtime; alter publication supabase_realtime owner to postgres; grant all on schema public to postgres, anon, authenticated, service_role;', user='supabase_admin')
         # a stand-in for the scheduler: jobs are written down, never run
         self.q("create schema if not exists cron; create table cron.job (jobid bigserial, jobname text, schedule text, command text, active boolean default true); create function cron.schedule(a text, b text, c text) returns bigint language sql as $$ insert into cron.job (jobname, schedule, command) values (a, b, c) returning jobid $$; create function cron.unschedule(a text) returns boolean language sql as $$ delete from cron.job where jobname = a returning true $$; create function cron.unschedule(a bigint) returns boolean language sql as $$ delete from cron.job where jobid = a returning true $$; grant all on schema cron to postgres; grant all on all tables in schema cron to postgres; grant all on all sequences in schema cron to postgres", user='supabase_admin')
-        self.q((self.D.parent / '2026-12-26-before-rc3' / 'schema.sql').read_text(encoding='utf8'), stop=False, user='supabase_admin')
+        self.q((schema or self.D.parent / "2026-12-26-before-rc3" / "schema.sql").read_text(encoding='utf8'), stop=False, user='supabase_admin')
     def since(self, upto): return [f.name[:-4] for f in sorted((R / 'supabase/migrations').glob('*.sql')) if '20261225170000' <= f.name[:14] < upto]
     def has(self, t): return self.one(f"select to_regclass('public.{t}') is not null") == 't'
     def structure(self):

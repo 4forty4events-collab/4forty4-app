@@ -64,6 +64,7 @@ Deno.serve(async (req) => {
     const s = store();
     if (b.action === "status") return json({ available: !!s && await reachable(s) });
     if (!s) return json({ error: "not_configured" }, 503);
+    if (b.action === "create" && !await reachable(s)) return json({ error: "not_configured" }, 503); // keys that can't open the bucket count as none
     const admin = createClient(url, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
     if (b.action === "purge") return json({ removed: await purge(admin, s) });
     if (!UUID.test(String(b.id ?? ""))) return json({ error: "bad_request" }, 400);
