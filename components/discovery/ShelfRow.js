@@ -19,7 +19,7 @@ const VARIANTS = {
 // Desktop: bigger cards (the screen can afford them) and the page gutter as the lead.
 const DESKTOP_W = { default: 300, poster: 230, new: 250 };
 
-export function ShelfRow({ data, onPressItem, variant = 'default' }) {
+export function ShelfRow({ data, onPressItem, variant = 'default', inset }) {
   const reduced = useReducedMotion();
   const { isDesktop, gutter, contentW } = useLayout();
   const scrollX = useRef(new Animated.Value(0)).current;
@@ -34,7 +34,7 @@ export function ShelfRow({ data, onPressItem, variant = 'default' }) {
 
   const spec = VARIANTS[variant] ?? VARIANTS.default;
   const CARD_W = isDesktop ? (DESKTOP_W[variant] ?? DESKTOP_W.default) : spec.width;
-  const lead = isDesktop ? gutter : LEAD;
+  const lead = inset ? 0 : isDesktop ? gutter : LEAD;
   const STEP = CARD_W + GAP;
 
   const onScroll = Animated.event(

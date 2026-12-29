@@ -55,4 +55,5 @@ const fm = recommend([P('fm', 'Musée du Port', 'culture', 36.75)], U('a free mu
 eq([U('restorant libanais').wants, U('مطعم سوري').wants, U('un resto turc').wants, U('indian food').wants, U('chinese noodles').wants].map((x) => x[0]), ['levant', 'levant', 'turkish', 'indian', 'asian']);
 u = U('we are 6 and hungry, 1000 each, hydra'); eq([u.people, u.budget, u.wants], [6, 1000, ['food']]); eq(U('escape game pour 5').people, 5); eq(U('museum for 2 hours').people, null); ok(U('une balade à vélo').unknown.includes('bike'));
 u = U('demande en mariage, un endroit avec vue'); eq([u.who, u.moods, u.wants], ['date', ['romantic'], ['view']]); eq(U('un endroit calme pour réviser').wants, ['coffee']); eq(U('cheap sushi hydra tomorow').date, '2026-12-29');
+for (const q of ['عشاء قرب المترو', 'مقهى قريب من الترام']) { ok(isWish(U(q)), q); eq(U(q).transport, 'transit', q); }
 console.log(`wish: ${n} checks passed`);

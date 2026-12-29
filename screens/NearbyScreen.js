@@ -29,7 +29,8 @@ export default function NearbyScreen({ navigation, route }) {
   const { market } = useMarket();
   const { t } = useLocale();
   const kmLabel = (m) => t('near.km', { n: m / 1000 });
-  const catLabel = (c) => t(`taste.pl_${c}`);
+  const catLabel = (c) => t(`taste.pl_${c}`); // inside a sentence
+  const catChip = (c) => { const w = catLabel(c); return w.charAt(0).toUpperCase() + w.slice(1); };
   const { coords: deviceCoords, status, request, error } = useLocation();
   const { isDesktop } = useLayout();
   // Without location, the user can still explore the market's city centre. It is
@@ -182,8 +183,8 @@ export default function NearbyScreen({ navigation, route }) {
         {RADII.map((m) => {
           const on = radiusM === m;
           return (
-            <TouchableOpacity accessibilityRole="button" key={m} style={[styles.radiusChip, on && styles.radiusChipActive]} onPress={() => setRadiusM(m)}>
-              <AppText variant="label" color={on ? colors.onAccent : colors.textLo}>{kmLabel(m)}</AppText>
+            <TouchableOpacity accessibilityRole="button" aria-pressed={on} key={m} style={[styles.radiusChip, on && styles.radiusChipActive]} onPress={() => setRadiusM(m)}>
+              <AppText variant="label" color={on ? colors.onMark : colors.textHi}>{kmLabel(m)}</AppText>
             </TouchableOpacity>
           );
         })}
@@ -211,7 +212,7 @@ export default function NearbyScreen({ navigation, route }) {
             <View style={styles.panelChips}>
               <Chip label={t('near.all')} selected={category === 'all'} onPress={() => setCategory('all')} />
               {facets.map(({ category: c }) => (
-                <Chip key={c} label={catLabel(c)} tint={CATEGORY_COLORS[c]} selected={category === c} onPress={() => setCategory(c)} />
+                <Chip key={c} label={catChip(c)} tint={CATEGORY_COLORS[c]} selected={category === c} onPress={() => setCategory(c)} />
               ))}
             </View>
         <DiscoveryList
@@ -233,7 +234,7 @@ export default function NearbyScreen({ navigation, route }) {
           <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipScroll} contentContainerStyle={styles.chipScrollContent}>
             <Chip label={t('near.all')} selected={category === 'all'} onPress={() => setCategory('all')} />
             {facets.map(({ category: c }) => (
-              <Chip key={c} label={catLabel(c)} tint={CATEGORY_COLORS[c]} selected={category === c} onPress={() => setCategory(c)} />
+              <Chip key={c} label={catChip(c)} tint={CATEGORY_COLORS[c]} selected={category === c} onPress={() => setCategory(c)} />
             ))}
           </ScrollView>
         </View>
@@ -290,7 +291,7 @@ const styles = StyleSheet.create({
   radiusChip: { flex: 1, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.sm, paddingVertical: 8, alignItems: 'center' },
   radiusChipActive: { backgroundColor: colors.mark, borderColor: colors.mark },
   controlsRow: { flexDirection: 'row', alignItems: 'center', marginBottom: 2 },
-  railWrap: { flex: 1, height: 44 },
+  railWrap: { flex: 1, minWidth: 0, height: 44, marginEnd: space.sm },
   chipScroll: { flexGrow: 0 },
   chipScrollContent: { paddingHorizontal: space.base, paddingVertical: 6, gap: space.sm, alignItems: 'center' },
   toggle: { flexDirection: 'row', marginEnd: space.base, borderWidth: 1, borderColor: colors.lineStrong, borderRadius: radius.md, overflow: 'hidden' },

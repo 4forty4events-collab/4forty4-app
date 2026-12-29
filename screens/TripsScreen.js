@@ -122,6 +122,7 @@ function OutingLead({ card, onPress, wide }) {
 }
 
 const WAIT_MS = 4000;
+const NO_DETAILS = {};
 
 // Outings — the single home for everything you've planned, as rich, today-aware
 // experience cards. (Legacy budget plans are retired from the UI; see below.)
@@ -137,14 +138,19 @@ export default function TripsScreen({ navigation }) {
   // reads or writes them any more.
   const [createOpen, setCreateOpen] = useState(false);
 
-  const { tripsMap, isLoading: detailsLoading } = useOutingEnrichment(trips.map((tr) => tr.id), []);
+  const { tripsMap: details, isLoading: detailsLoading } = useOutingEnrichment(trips.map((tr) => tr.id), []);
   // The page fills in from the top down and nothing already shown moves: pictures, routes and people
   // are part of an outing's row from its first frame, and a section waits for the ones above it. All
-  // of them load at the same time. A slow connection gets the plain rows after WAIT_MS.
+  // of them load at the same time. A slow connection gets the plain rows after WAIT_MS, and they stay
+  // plain until the next visit: a picture that arrives late would push the row somebody is reaching for.
   const programme = useProgramme(market); const openOnes = useOpenOutings({ market, hostId: null, userId, limit: 12 }); const birthdaysQ = useUpcomingBirthdays(userId);
   const [late, setLate] = useState(false); useEffect(() => { const id = setTimeout(() => setLate(true), WAIT_MS); return () => clearTimeout(id); }, []);
   const listReady = !userId || (!tripsLoading && (!detailsLoading || late));
-  const showTrips = listReady && (!programme.isLoading || late); const showOpen = showTrips && (!openOnes.isLoading || late); const showRest = showOpen && (!birthdaysQ.isLoading || late);
+  const [plain, setPlain] = useState(false); const shownPlain = !!userId && late && !tripsLoading && trips.length > 0 && detailsLoading;
+  useEffect(() => { if (shownPlain) setPlain(true); }, [shownPlain]); useFocusEffect(useCallback(() => () => setPlain(false), []));
+  const tripsMap = plain ? NO_DETAILS : details;
+  // Below the outings each section waits for the one above it, however long: nothing is put in between.
+  const showTrips = listReady && !programme.isLoading; const showOpen = showTrips && !openOnes.isLoading; const showRest = showOpen && !birthdaysQ.isLoading;
 
   const openTrip = (tr) => navigation.navigate('TripWorkspace', { tripId: tr.id, title: tr.title, myRole: tr.myRole });
 

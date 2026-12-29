@@ -76,7 +76,7 @@ function Place({ x, width, onPress, now }) {
         <AppText variant="heading" numberOfLines={2}>{p.title}</AppText>
         <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{[t(`now.c_${p.category}`), p.rating && p.reviewCount ? `★ ${Number(p.rating).toLocaleString(language, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} (${p.reviewCount.toLocaleString(language)})` : null, x.price.amount ? t('wish.meal', { p: formatMoney(x.price.amount, defaultCurrency(p.market)) }) : null].filter(Boolean).join(' · ')}</AppText>
         {why.length ? <AppText variant="meta" color={colors.textHi} numberOfLines={2}>{[...new Set(why)].join(' · ')}</AppText> : null}
-        <AppText variant="meta" color={x.open.state === 'open' ? colors.success : colors.textLo} numberOfLines={1}>{[open, far].filter(Boolean).join(' · ')}</AppText>
+        <AppText variant="meta" color={x.open.state === 'open' ? colors.success : colors.textLo} numberOfLines={2}>{[open, far].filter(Boolean).join(' · ')}</AppText>
       </View>
     </Pressable>
   );
@@ -110,7 +110,7 @@ export function WishResults({ u, chips, state, market, now, coords, onDrop, onTo
           <Pressable onPress={() => navigation.navigate('DailyPulse')} accessibilityRole="link" style={styles.link}><AppText variant="label" color={colors.accent2}>{t('wish.allEvents')}</AppText></Pressable>
         </View>
       ) : null}
-      {places.length && wantsPlaces ? <View><AppText variant="title" accessibilityRole="header">{t(found.total === 1 ? 'wish.n1' : 'wish.nN', { n: found.total })}</AppText>{found.noHours ? <AppText variant="meta" color={colors.textLo}>{t('wish.noHours', { n: found.noHours, m: places.length })}</AppText> : null}</View> : null}
+      {places.length && wantsPlaces ? <View><AppText variant="title" accessibilityRole="header">{t(found.total === 1 ? 'wish.n1' : 'wish.nN', { n: found.total })}</AppText>{found.total > places.length ? <AppText variant="meta" color={colors.textLo}>{t('wish.firstN', { n: places.length })}</AppText> : null}{found.noHours ? <AppText variant="meta" color={colors.textLo}>{t('wish.noHours', { n: found.noHours, m: places.length })}</AppText> : null}</View> : null}
     </View>
   );
   const empty = isLoading ? <Spinner size="large" color={colors.accent} style={{ marginVertical: space.xxl }} /> : isError ? <View style={styles.empty}><AppText variant="body">{t('near.loadFail')}</AppText><Button full={false} variant="secondary" label={t('err.retry')} onPress={() => retry()} /></View> : wantsPlaces ? <AppText variant="body" style={styles.empty}>{t('wish.none')}</AppText> : null;

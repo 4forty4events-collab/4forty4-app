@@ -1,4 +1,6 @@
 import React, { useMemo } from 'react';
+import { View } from 'react-native';
+import { space } from '../../lib/theme';
 import { useDiscovery } from '../../lib/discovery/hooks/useDiscovery';
 import { discoveryService } from '../../lib/discovery/services/discoveryService';
 import { ShelfView } from './ShelfView';
@@ -34,12 +36,13 @@ export function NearThisShelf({ item, market, onPressItem }) {
     .slice(0, 12);
 
   return (
-    <ShelfView
+    <View style={{ marginTop: space.xl }}><ShelfView
+      inset
       title={t('place.nearHere')}
       subtitle={t('place.shortWalk')}
       items={around}
       isLoading={isLoading}
       onPressItem={onPressItem}
-    />
+    /></View>
   );
 }

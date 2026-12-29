@@ -36,6 +36,8 @@ const runs = [
   ['guest-phone', () => guest({}), PUBLIC, { a11y: true }], ['guest-desktop', () => guest({ desktop: true }), PUBLIC, { a11y: true }], ['me-phone', () => person('ava', 8081), MINE, { a11y: true }], ['me-desktop', () => person('ava', 8081, true), MINE, {}],
   ['me-320', () => person('ava', 8081, false, { viewport: { width: 320, height: 640 } }), MINE, {}], ['guest-320', () => guest({ viewport: { width: 320, height: 640 } }), PUBLIC, {}],
   ['fr-320', () => guest({ viewport: { width: 320, height: 640 }, locale: 'fr-FR' }), PUBLIC, {}], ['ar-phone', () => guest({ locale: 'ar-DZ' }), PUBLIC, {}],
+  // with location on, and with results on the page: controls that a visitor without a position never sees
+  ...[['here-phone', {}], ['here-desktop', { desktop: true }], ['here-ar', { locale: 'ar-DZ' }]].map(([k, o]) => [k, () => guest({ ...o, geolocation: { latitude: 36.7538, longitude: 3.0588 }, permissions: ['geolocation'] }), ['/', '/nearby', '/now', '/radar', '/search?q=dinner%20then%20a%20walk%20tomorrow', '/search?q=caf%C3%A9'], { a11y: true }]),
 ];
 for (let i = 0; i < runs.length; i += 2) await Promise.all(runs.slice(i, i + 2).map(async ([tag, open, urls, o]) => { const p = await open(); for (const u of urls) await look(p, u, tag, o).catch((e) => ok(tag, u, false, e.message.split('\n')[0])); await p.ctx.close(); }));
 fs.writeFileSync(path.join(evidence, 'audit.json'), JSON.stringify(report, null, 1));

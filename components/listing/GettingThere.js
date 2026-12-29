@@ -72,9 +72,9 @@ export function GettingThere({ item, style }) {
           {t('travel.fromYou', { d: formatDistance(meters) })}
           {walk ? <AppText variant="body" color={colors.textLo}>{`  ·  ${t('travel.walkMins', { n: walk })}`}</AppText> : null}
         </AppText>
-      ) : (
+      ) : lat != null && !coords ? (
         <AppText variant="meta" color={colors.textLo}>{t('travel.locationOff')}</AppText>
-      )}
+      ) : null /* a town without an address has no distance, location on or off */}
       {meters != null ? <AppText variant="caption" color={colors.textMute}>{t('travel.straightLine')}</AppText> : null}
       {stop ? (
         <AppText variant="body" color={colors.textHi}>{t(`travel.near_${stop.kind}`, { x: stationName(stop, language), n: walkMinutes(stop.distM) })}</AppText>

@@ -8,8 +8,8 @@ import { useLocale } from '../../providers/LocaleProvider';
 // Dumb, presentational horizontal shelf: a title/See-all header over a static card row
 // (ShelfRow — Netflix-style swipe, no auto-motion). Renders NOTHING when empty (and not
 // loading) so a dead shelf never leaves a dangling header. Images-first ordering: listings
-// with a real cover lead; imageless placeholders are relegated to the far end.
-export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSeeAll, variant }) {
+// with a real cover lead (`inset`: the parent already gives the margins); imageless placeholders are relegated to the far end.
+export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSeeAll, variant, inset }) {
   const { gutter } = useLayout();
   const { t } = useLocale();
   // Images-first so a placeholder card is never among the first things seen; the static row
@@ -20,7 +20,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
 
   return (
     <View style={styles.wrap}>
-      <View style={[styles.header, { paddingHorizontal: gutter }]}>
+      <View style={[styles.header, { paddingHorizontal: inset ? 0 : gutter }]}>
         <View style={styles.headingBlock}>
           <AppText variant="title" accessibilityRole="header">{title}</AppText>
           {subtitle ? <AppText variant="meta" color={colors.textLo} style={styles.subtitle}>{subtitle}</AppText> : null}
@@ -32,7 +32,7 @@ export function ShelfView({ title, subtitle, items, isLoading, onPressItem, onSe
         ) : null}
       </View>
 
-      <ShelfRow data={data} onPressItem={onPressItem} variant={variant} />
+      <ShelfRow data={data} onPressItem={onPressItem} variant={variant} inset={inset} />
     </View>
   );
 }
