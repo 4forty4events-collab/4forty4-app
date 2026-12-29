@@ -2,7 +2,7 @@
 // Nothing here is paid and nothing leaves the machine except the catalogue reads the app itself makes.
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process'; import { createHash } from 'node:crypto'; import { createRequire } from 'node:module'; import { pathToFileURL } from 'node:url';
 const R = createRequire(path.join(process.env.PW_DIR, 'x.js')); export const { chromium } = R('playwright-core');
-export const ROOT = path.resolve(import.meta.dirname, '../..'); export const OUT = path.join(ROOT, 'dist-local/videos'); fs.mkdirSync(OUT, { recursive: true });
+export const ROOT = path.resolve(import.meta.dirname, '../..'); export const OUT = path.join(ROOT, 'dist-local/videos', process.env.CLEARED ? 'cleared' : ''); fs.mkdirSync(OUT, { recursive: true });
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const ff = (...a) => { const r = spawnSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', ...a], { encoding: 'utf8' }); if (r.status) throw new Error(r.stderr.slice(-1500)); };
 export const length = (f) => Number(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], { encoding: 'utf8' }).stdout);

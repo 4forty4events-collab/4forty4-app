@@ -1,6 +1,6 @@
 // The detailed tour (5 to 8 minutes):  run.sh tour <scene,scene>  films those only; two can run at once, but
 // not two that use the example accounts.  run.sh tour join  puts the filmed scenes together.
-import fs from 'node:fs'; import path from 'node:path'; import { OUT, sleep, ff, length, speak, film, png, shut, logo, captions } from './lib.mjs'; import { browser, real, glide, glideTo } from './stage.mjs'; import { SCENES } from './scenes.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { OUT, sleep, ff, length, speak, film, png, shut, logo, captions } from './lib.mjs'; import { browser, real, glide, glideTo, used } from './stage.mjs'; import { SCENES } from './scenes.mjs';
 const only = process.argv[2]?.split(','); const W = 1920; const H = 1080; const dir = (s) => path.join(OUT, 'tour', s);
 const PH = { x: 1210, y: 60, w: 444, h: 960, r: 44 }; const DK = { x: 96, y: 150, w: 1160, h: 725, r: 14 };
 const box = (s) => (s.kind === 'desktop' ? { x: 640, y: 150, w: 1200, h: 750, r: 14 } : PH);
@@ -24,7 +24,7 @@ for (const s of SCENES) {
   }
   if (!fs.existsSync(meta)) continue; const { marks, total } = JSON.parse(fs.readFileSync(meta)); lines.forEach((text, i) => rows.push({ text, from: clock + marks[i], to: clock + (marks[i + 1] ?? total - 0.3) - 0.05 })); parts.push(part); clock += length(part);
 }
-await browser.close(); await shut().catch(() => {}); fs.rmSync(path.join(OUT, `_card-${process.pid}.html`), { force: true });
+if (used.size) fs.appendFileSync(path.join(OUT, 'photos-used.txt'), `${[...used].join('\n')}\n`); await browser.close(); await shut().catch(() => {}); fs.rmSync(path.join(OUT, `_card-${process.pid}.html`), { force: true });
 if (only && only[0] !== 'join') process.exit(0);
 fs.writeFileSync(path.join(OUT, 'tour/list.txt'), parts.map((p) => `file '${p.replaceAll('\\', '/')}'`).join('\n')); ff('-f', 'concat', '-safe', '0', '-i', path.join(OUT, 'tour/list.txt'), '-c', 'copy', '-movflags', '+faststart', path.join(OUT, 'purday-tour.mp4')); fs.writeFileSync(path.join(OUT, 'purday-tour.en.srt'), captions(rows));
 console.log(`tour: ${(clock / 60).toFixed(2)} min, ${parts.length} of ${SCENES.length} scenes`); process.exit(0);

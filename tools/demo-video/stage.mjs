@@ -1,9 +1,12 @@
 // The app on the real public catalogue, reads only, and how a person moves through it.
-import { chromium, sleep, dot } from './lib.mjs'; const REAL = 'http://localhost:8083';
+import { chromium, sleep, dot } from './lib.mjs'; const REAL = 'http://localhost:8083'; export const used = new Set();
 export const browser = await chromium.launch({ channel: 'chrome', headless: true });
 export async function real({ lang = 'en', dark = false, desktop = false, at = '15:30', pos = [36.765, 3.053], vp } = {}) {
   const ctx = await browser.newContext({ viewport: vp ?? (desktop ? { width: 1440, height: 900 } : { width: 390, height: 844 }), deviceScaleFactor: desktop ? 1.5 : 2, timezoneId: 'Africa/Algiers', locale: { en: 'en-GB', fr: 'fr-FR', ar: 'ar-DZ' }[lang], colorScheme: dark ? 'dark' : 'light', geolocation: { latitude: pos[0], longitude: pos[1] }, permissions: ['geolocation'], serviceWorkers: 'block' });
   await ctx.route(/supabase\.co/, (r) => { const q = r.request(); const u = new URL(q.url()); const read = ['GET', 'HEAD', 'OPTIONS'].includes(q.method()) || (q.method() === 'POST' && /\/rpc\/(discover|list_open_outings|live_pulse|outing_card|list_blueprints|radar_scan|suggested_explorers)$/.test(u.pathname)); return read ? r.continue() : r.fulfill({ status: 403, body: '{}' }); });
+  // CLEARED=1: only photos whose licence is known (Wikimedia Commons, credited) and Purday's own drawings are let in.
+  // Every other place shows its plain category tile, as the app does for a place without a photo.
+  if (process.env.CLEARED) await ctx.route((u) => u.hostname !== 'localhost', (r) => { const u = decodeURIComponent(r.request().url()); if (r.request().resourceType() !== 'image') return r.fallback(); if (/wikimedia\.org\//.test(u)) { used.add(u.slice(u.lastIndexOf('https://'))); return r.continue(); } return r.abort(); });
   await ctx.addInitScript(([l, d]) => { localStorage.setItem('purday.language', l); localStorage.setItem('app.language', l); if (d) localStorage.setItem('app.theme', 'dark'); }, [lang, dark]); await dot(ctx);
   const page = await ctx.newPage(); page.setDefaultTimeout(20000); const [h, m] = at.split(':').map(Number); const d = new Date(); d.setUTCHours(h - 1, m, 0, 0); await page.clock.install({ time: d }); await page.clock.resume();
   page.open = async (u) => { await page.goto(`${REAL}/${u}`, { waitUntil: 'domcontentloaded', timeout: 60000 }); await page.waitForFunction(() => !document.querySelector('[role=progressbar]') && document.body.innerText.length > 200, null, { timeout: 25000 }).catch(() => {}); await sleep(1500); for (const y of [900, 1800, 2700, 3600, 0]) { await glide(page, y, 250); await sleep(500); } await sleep(1200); }; return page;

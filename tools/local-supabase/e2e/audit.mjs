@@ -29,7 +29,7 @@ async function look(p, url, tag, { a11y }) {
   const errs = consoleErrors.slice(n0); const row = { tag, url: url.replace(/[0-9a-f-]{36}/, ':id'), ms: Date.now() - t0, ...r, axe: bad, errs }; report.push(row);
   const problems = [r.chars < 20 && 'blank', r.sideways > 1 && `sideways ${r.sideways}`, r.unnamed && `${r.unnamed} unnamed`, r.keys.length && `keys ${r.keys}`, r.clipped.length && `clipped ${r.clipped}`, !r.back && !TABS.includes(url) && url !== '/sign-in' && 'no way back', r.spin && 'still loading', bad.length && `axe ${bad.join(' ; ')}`, errs.length && `errors ${errs}`].filter(Boolean);
   ok(tag, row.url, problems.length === 0, problems.length ? problems.join(' | ') : undefined);
-  await p.page.screenshot({ path: path.join(evidence, `a-${tag}-${row.url.replace(/[/:]/g, '_')}.png`) });
+  await p.page.screenshot({ path: path.join(evidence, `a-${tag}-${row.url.replace(/[^\w.-]/g, '_')}.png`) });
 }
 const guest = async (o) => { const p = await person('ava', 8082, o.desktop, o); await p.ctx.addInitScript(() => localStorage.removeItem('sb-127-auth-token')); return p; };
 const runs = [
@@ -37,7 +37,7 @@ const runs = [
   ['me-320', () => person('ava', 8081, false, { viewport: { width: 320, height: 640 } }), MINE, {}], ['guest-320', () => guest({ viewport: { width: 320, height: 640 } }), PUBLIC, {}],
   ['fr-320', () => guest({ viewport: { width: 320, height: 640 }, locale: 'fr-FR' }), PUBLIC, {}], ['ar-phone', () => guest({ locale: 'ar-DZ' }), PUBLIC, {}],
   // with location on, and with results on the page: controls that a visitor without a position never sees
-  ...[['here-phone', {}], ['here-desktop', { desktop: true }], ['here-ar', { locale: 'ar-DZ' }]].map(([k, o]) => [k, () => guest({ ...o, geolocation: { latitude: 36.7538, longitude: 3.0588 }, permissions: ['geolocation'] }), ['/', '/nearby', '/now', '/radar', '/search?q=dinner%20then%20a%20walk%20tomorrow', '/search?q=caf%C3%A9'], { a11y: true }]),
+  ...[['here-phone', {}], ['here-desktop', { desktop: true }], ['here-ar', { locale: 'ar-DZ' }]].map(([k, o]) => [k, () => guest(o).then(async (p) => { await p.ctx.grantPermissions(['geolocation']); await p.ctx.setGeolocation({ latitude: 36.7538, longitude: 3.0588 }); return p; }), ['/', '/nearby', '/now', '/radar', '/search?q=dinner%20then%20a%20walk%20tomorrow', '/search?q=caf%C3%A9'], { a11y: true }]),
 ];
 for (let i = 0; i < runs.length; i += 2) await Promise.all(runs.slice(i, i + 2).map(async ([tag, open, urls, o]) => { const p = await open(); for (const u of urls) await look(p, u, tag, o).catch((e) => ok(tag, u, false, e.message.split('\n')[0])); await p.ctx.close(); }));
 fs.writeFileSync(path.join(evidence, 'audit.json'), JSON.stringify(report, null, 1));

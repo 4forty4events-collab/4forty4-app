@@ -1,12 +1,12 @@
 // The short promotional video, upright for a phone (1080 x 1920, under a minute):  run.sh promo
 // One idea per scene, real screens on the real catalogue, no example accounts.
-import fs from 'node:fs'; import path from 'node:path'; import { OUT, sleep, ff, length, speak, film, png, shut, logo, captions } from './lib.mjs'; import { browser, real, glide, glideTo } from './stage.mjs'; import { warm } from './scenes.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { OUT, sleep, ff, length, speak, film, png, shut, logo, captions } from './lib.mjs'; import { browser, real, glide, glideTo, used } from './stage.mjs'; import { warm } from './scenes.mjs';
 const W = 1080; const H = 1920; const dir = path.join(OUT, 'promo'); const B = { x: 165, y: 400, w: 750, h: 1624, r: 64 };
 const press = (p, l) => l.filter({ visible: true }).first().click({ timeout: 8000 }).catch((e) => console.log('   could not press:', e.message.split('\n')[0]));
 const S = [
   { id: '1-open', card: true, big: 'Where are we going today?', say: 'Where are we going today?' },
   { id: '2-discover', big: 'Start with what is open', say: 'Purday starts with what is open, in Algiers, right now.', url: '', do: async (p) => { await glideTo(p, 'This afternoon', 70); } },
-  { id: '3-search', big: 'Say it your way', say: 'Say what you feel like, in your own words. English, French, Arabic or Darja.', url: 'search', opt: { at: '10:00' }, setup: warm, do: async (p) => { await press(p, p.getByRole('textbox')); await p.keyboard.type('museum then lunch in the Casbah', { delay: 45 }); await p.getByText('Open this outing', { exact: true }).first().waitFor({ timeout: 20000 }).catch(() => {}); await sleep(600); await glide(p, 150, 1500); await sleep(900); } },
+  { id: '3-search', big: 'Say it your way', say: 'Say what you feel like, in your own words. English, French, Arabic or Darja.', url: 'search', opt: { at: '10:00' }, setup: (p) => warm(p, 'museum then lunch in the Casbah'), do: async (p) => { await press(p, p.getByRole('textbox')); await p.keyboard.type('museum then lunch in the Casbah', { delay: 45 }); await p.getByText('Open this outing', { exact: true }).first().waitFor({ timeout: 20000 }).catch(() => {}); await sleep(600); await glide(p, 150, 1500); await sleep(900); } },
   { id: '4-now', big: 'Two free hours? Go.', say: 'Two free hours? Get a walk where every stop is open when you arrive.', url: 'now', do: async (p) => { await sleep(500); await glide(p, 300, 1800); } },
   { id: '5-events', big: 'See what is on', say: 'Find exhibitions, matches, concerts and trips.', url: 'events', do: (p) => glide(p, 700, 2600) },
   { id: '6-arabic', big: 'بالعربية أيضا', say: 'In Arabic, French and English.', url: '', opt: { lang: 'ar', dark: true, at: '18:30' }, do: (p) => glide(p, 600, 2200) },
@@ -22,5 +22,5 @@ for (const [i, s] of S.entries()) {
   ff('-loop', '1', '-t', String(total), '-i', f, '-i', wav[i].file, ...(s.card ? [] : ['-f', 'concat', '-safe', '0', '-i', path.join(d, 'frames/list.txt')]), '-filter_complex', `${g},format=yuv420p[v];[1]aresample=48000,adelay=350:all=1,apad=whole_dur=${total}[a]`, '-map', '[v]', '-map', '[a]', '-t', String(total), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-ac', '2', '-b:a', '160k', '-ar', '48000', part);
   fs.rmSync(path.join(d, 'frames'), { recursive: true, force: true }); rows.push({ text: s.say, from: clock + 0.35, to: clock + total - 0.1 }); parts.push(part); clock += length(part); console.log(`${s.id}: ${total.toFixed(1)} s`);
 }
-await browser.close(); await shut().catch(() => {}); fs.rmSync(path.join(OUT, `_card-${process.pid}.html`), { force: true });
+if (used.size) fs.appendFileSync(path.join(OUT, 'photos-used.txt'), `${[...used].join('\n')}\n`); await browser.close(); await shut().catch(() => {}); fs.rmSync(path.join(OUT, `_card-${process.pid}.html`), { force: true });
 fs.writeFileSync(path.join(dir, 'list.txt'), parts.map((p) => `file '${p.replaceAll('\\', '/')}'`).join('\n')); ff('-f', 'concat', '-safe', '0', '-i', path.join(dir, 'list.txt'), '-c', 'copy', '-movflags', '+faststart', path.join(OUT, 'purday-short.mp4')); fs.writeFileSync(path.join(OUT, 'purday-short.en.srt'), captions(rows)); console.log(`short: ${clock.toFixed(1)} s`); process.exit(0);

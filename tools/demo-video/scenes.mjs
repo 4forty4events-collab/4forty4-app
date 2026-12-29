@@ -4,7 +4,7 @@ import { sleep } from './lib.mjs';
 const tap = (page, l) => l.filter({ visible: true }).first().click({ timeout: 8000 }).catch((e) => console.log('   could not press:', String(l), e.message.split('\n')[0]));
 const type = async (page, l, text, d = 55) => { await tap(page, l); await page.keyboard.type(text, { delay: d }); };
 // The catalogue is read before filming, so the video shows answers and not a first load.
-export const warm = async (p) => { await p.open('search'); const b = p.getByRole('textbox').first(); await b.fill('museum'); await p.getByText(/^\d+ (places|مكان|أماكن)/).first().waitFor({ timeout: 40000 }).catch(() => console.log('   no answers yet')); await b.fill(''); await sleep(1200); };
+export const warm = async (p, ask = 'museum') => { await p.open('search'); const b = p.getByRole('textbox').first(); await b.fill(ask); await p.getByText(/^\d+ (places|مكان|أماكن)/).first().waitFor({ timeout: 40000 }).catch(() => console.log('   no answers yet')); await sleep(2500); /* its photos too */ await b.fill(''); await sleep(1200); };
 export const SCENES = [
   { id: '01-hello', kind: 'card', title: 'Purday', steps: [['Purday helps you decide where to go in Algiers, and go there together.'], ['This is a tour of the next version. Every screen is the real app, with the real places it knows.']] },
   { id: '02-discover', title: 'Start with today', tag: 'Discover', setup: async ({ real }) => { const p = await real(); await p.open(''); await tap(p, p.getByText('Got it', { exact: true })); await sleep(1200); return p; }, steps: [
@@ -12,12 +12,12 @@ export const SCENES = [
     ['It is half past three, so it starts with this afternoon: places whose published hours say they are open now.', (p, { glideTo }) => glideTo(p, 'This afternoon', 70)],
     ['Below that are events, outings to join, and lesser known places. Every row opens into its full list.', async (p, { glide }) => { await glide(p, 1500, 2600); await sleep(900); await glide(p, 2500, 2600); }],
     ['Radar looks at what is around you. Hidden gems are well rated places that few people have written about.', async (p, { glide }) => { await glide(p, 3500, 2600); }]] },
-  { id: '03-search', title: 'Say it in your own words', tag: 'Search', setup: async ({ real }) => { const p = await real(); await warm(p); return p; }, steps: [
+  { id: '03-search', title: 'Say it in your own words', tag: 'Search', setup: async ({ real }) => { const p = await real(); await warm(p, 'quiet cafe in Hydra this afternoon'); return p; }, steps: [
     ['Search takes a whole sentence, in English, French, Arabic or Darja.', (p) => type(p, p.getByRole('textbox'), 'quiet cafe in Hydra this afternoon')],
     ['It shows what it understood. Take any part away and the answer changes.', async () => { await sleep(1500); }],
     ['Nobody has recorded how quiet these cafés are. So it says it cannot check that, instead of guessing.', (p, { glide }) => glide(p, 160)],
     ['Each answer gives its reasons: the rating, whether it is open then, and how long the walk is.', (p, { glide }) => glide(p, 620, 2600)]] },
-  { id: '04-programme', title: 'Two wishes, one route', tag: 'Search', setup: async ({ real }) => { const p = await real({ at: '10:00' }); await warm(p); return p; }, steps: [
+  { id: '04-programme', title: 'Two wishes, one route', tag: 'Search', setup: async ({ real }) => { const p = await real({ at: '10:00' }); await warm(p, 'museum then lunch in the Casbah'); return p; }, steps: [
     ['Ask for more than one thing, and you get a programme.', (p) => type(p, p.getByRole('textbox'), 'museum then lunch in the Casbah', 60)],
     ['It puts the stops in order, with the time you would arrive and the walk between them.', async (p, { glide }) => { await p.getByText('Open this outing', { exact: true }).first().waitFor({ timeout: 20000 }).catch(() => console.log('   no programme')); await sleep(800); await glide(p, 90, 1200); }],
     ['It checks opening hours at the minute you would get there. When hours are not known, it tells you to check.', async (p, { glide }) => { await sleep(1500); await glide(p, 230, 2000); }]] },
@@ -37,8 +37,8 @@ export const SCENES = [
     ['A trip lists what the organiser published, and names what is missing, so you know what to ask before you book.', async (p, { glide }) => { await p.evaluate(() => {}); await tap(p, p.getByText(/Ghardaïa|Taghit|Djanet|Timimoun/).filter({ visible: true })); await sleep(2600); await glide(p, 420, 2200); }]] },
   { id: '08-looks', title: 'Each event has its own look', tag: 'Example events', setup: async () => { const { looks } = await import('./local.mjs'); return looks(); }, steps: [
     ['Some events come without a picture. Purday draws one from what the event is.'],
-    ['Neon belongs to a night out. A match gets a pitch, a concert gets a stage, a tasting gets a table.', async (p, { glide }) => { await glide(p, 700, 2600); await sleep(600); await glide(p, 1150, 2200); }],
-    ['They are drawings, never fake photographs of a crowd that was not there.', (p, { glide }) => glide(p, 1650, 2400)]], done: async () => (await import('./local.mjs')).tidy() },
+    ['Neon belongs to a night out. A match gets a pitch, a concert gets a stage, a tasting gets a table.', async (p, { glide }) => { await glide(p, 420, 2600); await sleep(1500); await glide(p, 700, 2200); }],
+    ['They are drawings, never fake photographs of a crowd that was not there.', (p, { glide }) => glide(p, 1100, 2400)]], done: async () => (await import('./local.mjs')).tidy() },
   { id: '09-feed', title: "See what's happening", tag: 'Feed', setup: async ({ real }) => { const p = await real(); await p.open('feed'); await p.evaluate(() => document.fonts.ready); const { glideTo } = await import('./stage.mjs'); await glideTo(p, 'Happening now', 20); return p; /* past the stories: they belong to real people */ }, steps: [
     ['The feed brings it together: what is on now, this week, and which outings are looking for people.'],
     ['Every post says when and where, and the price when there is a published one.', async (p, { glide }) => { await glide(p, 1000, 2600); await sleep(600); await glide(p, 1950, 2600); }]] },
@@ -51,12 +51,12 @@ export const SCENES = [
     ['Undecided? Put places to a vote.', async (p) => { await tap(p, p.getByRole('tab', { name: 'Decide' }).or(p.getByRole('button', { name: 'Decide', exact: true }))); }],
     ['Money keeps track of who paid and who owes what. It only records. Purday never moves your money.', async (p, { glide }) => { await tap(p, p.getByRole('tab', { name: 'Money' }).or(p.getByRole('button', { name: 'Money', exact: true }))); await sleep(2500); await glide(p, 380, 1800); }]], done: async () => (await import('./local.mjs')).tidy() },
   { id: '12-chat', title: 'Talk where you plan', tag: 'Messages · example accounts', setup: async () => { const { chat } = await import('./local.mjs'); return chat(); }, steps: [
-    ['Messages are new in this version. You can see when the other person is typing.', async () => (await import('./local.mjs')).other('Shall we go to the Casbah on Friday?')],
+    ['Messages do more in this version. You can see when the other person is typing.', async () => (await import('./local.mjs')).other('Shall we go to the Casbah on Friday?')],
     ['Answer one message in particular, and the question stays with your answer.', async (p) => { await tap(p, p.getByText('Shall we go to the Casbah on Friday?', { exact: true })); await sleep(700); await tap(p, p.getByRole('button', { name: 'Reply', exact: true })); await sleep(500); await p.keyboard.type('Yes, Friday at ten', { delay: 45 }); await tap(p, p.getByRole('button', { name: 'Send message' })); }],
     ['Made a mistake? You have fifteen minutes to correct it, and it is marked as edited.', async (p) => { await sleep(600); await tap(p, p.getByText('Yes, Friday at ten', { exact: true })); await sleep(700); await tap(p, p.getByRole('button', { name: 'Edit', exact: true })); await sleep(300); await p.getByRole('textbox', { name: 'Message…' }).fill('Yes, Friday at eleven'); await sleep(700); await tap(p, p.getByRole('button', { name: 'Send message' })); }],
     ['And an outing can be sent as a card, so your friend can open it and join.', async (p) => { await tap(p, p.getByRole('button', { name: 'Add to the conversation' })); await sleep(800); await tap(p, p.getByRole('button', { name: /^Send an outing/ })); await sleep(1100); await tap(p, p.getByRole('button', { name: /^Friday in the Casbah/ })); await sleep(1800); }],
     ['Online status is off until both people say yes. When you were online is never written down.']], done: async () => (await import('./local.mjs')).tidy() },
-  { id: '13-arabic', title: 'Arabic, French, English', tag: 'Every screen, light or dark', setup: async ({ real }) => { const p = await real({ lang: 'ar', dark: true, at: '18:30' }); await warm(p); await p.open(''); await tap(p, p.getByText('حسنًا', { exact: true })); await sleep(1200); return p; }, steps: [
+  { id: '13-arabic', title: 'Arabic, French, English', tag: 'Every screen, light or dark', setup: async ({ real }) => { const p = await real({ lang: 'ar', dark: true, at: '18:30' }); await warm(p, 'مطعم سمك هذا المساء'); await p.open(''); await tap(p, p.getByText('حسنًا', { exact: true })); await sleep(1200); return p; }, steps: [
     ['The whole app reads from right to left in Arabic, and follows your light or dark setting.'],
     ['You can write your wish in Arabic too, the way you would say it.', async (p) => { await tap(p, p.getByRole('textbox').or(p.getByText('ابحث عن مكان أو فعالية'))); await sleep(900); await type(p, p.getByRole('textbox'), 'مطعم سمك هذا المساء', 70); await sleep(5000); }]] },
   { id: '14-desktop', kind: 'desktop', title: 'On a computer', tag: 'The same app, wider', setup: async ({ real }) => { const p = await real({ desktop: true }); await p.open(''); return p; }, steps: [
