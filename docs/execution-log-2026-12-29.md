@@ -46,3 +46,12 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - 18:06 Algiers: purday.app moved from `6100ae1f` to `55cd5350`, the same files as preview `492216f4`. Visitor checks on purday.app: 62 / 60 / 62.
 - The French Radar failure was OpenStreetMap's mirror answering 504, reproduced without Purday. Radar with failing servers: `e2e/radar-osm.mjs`, 30 of 30 in three languages.
 - Several runs stopped on this PC's connection (the same page took 2 to 16 s); each was repeated until a complete run was clean.
+
+## 30 December, last two privacy gaps (not applied, waiting for approval)
+
+- Written and tested on the test copy: `20261230120000_no_answers_in_others_names` (backlog 105) and `20261230130000_post_outing_private` (106). Production was only read.
+- Found while tracing them: the same door told who had blocked whom, whether someone had earned chat, and that an outing was a surprise; two people's posts carrying one outing id showed they were there together. An earlier note here and in the handover said the id showed only the author's own tie: wrong.
+- `e2e/contact-post-rights.mjs`: 25 of 54 pass without the fixes, 54 of 54 with them. `sql/live-contact-posts.sql` (cancels itself): 5 of 28 without, 28 of 28 with, on functions whose fingerprints equal production's.
+- Rehearsal caught two faults in the script before it went anywhere: production keeps two functions with Windows line endings, and a function changed in two steps was refused half way. Both fixed, rehearsed again.
+- Undo compared line by line: functions, rights, rules, triggers, tables and rows identical to before.
+- Production has 2 posts, neither with an outing: applying it changes no existing row.
