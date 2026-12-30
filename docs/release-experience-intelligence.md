@@ -22,13 +22,22 @@ The web app here is **not** in production; the database and two functions are. L
 - Database: `supabase/rollbacks/20261229110000…`, then `…100000…`, then `…090000…`, newest first. The chat one removes replies, photos and outing cards sent since.
 - Functions: delete `chat-photo`; deploy `import-places` again from `master`.
 
-## Evidence, 29 December (local stack, headless Chrome)
+## Evidence, 29 and 30 December (local stack, headless Chrome)
 
-38 of 38 unit suites. 35 browser and database suites, 890 checks, 0 failed: chat 53, evolve 35, touch 19, audit 161, photos 7,
-expiry 28, event looks 13, notices 19, lifecycle 24, events 24, refine 19, journeys 31, joining 31, agencies 18, pages 2, steady 9, policies 1,
-server 39, groups 43 + 9, newcomer 22, look 21, landscape 19, voice 39 + 16, calls 32 + 6 + 43 + 13, keyboard 94.
-Most ran on the build one label change before the last; audit, voice, photos, expiry and keyboard ran on the last.
-Not rerun: calls-video, calls-speed, calls-rules, join (server part), events-many, feed-speed (green on 28 December).
+38 of 38 unit suites. Every browser and database suite is green, the six left over on the 29th included.
+
+On the final app code (30 December): steady 11, journeys 31, joining 31, photos 7, touch 19, refine 19, lifecycle 24, landscape 19,
+audit 179, evolve 35, newcomer 22.
+On the build just before it, which differs only in how a failed place photo looks: calls-video 30, calls-rules 28, calls-speed 10, join (server) 52, events-many 4.
+On 29 December, not repeated since: chat 53, expiry 28, event looks 13, notices 19, events 24, agencies 18, pages 2, policies 1, server 39,
+groups 43 + 9, look 21, voice 39 + 16, calls 32 + 6 + 43 + 13, keyboard 94.
+
+Failures met on 30 December and their causes: three suites pressed or expected something another suite had left behind, two read the page before
+it was ready. All were faults of the tests, corrected and run again. One real fault was found while checking the films and fixed: a place photo
+that failed to load left a blank square in a plan.
+
+Feed, second visit with the browser's own cache: everything asked for has arrived after about 1.1 s on the preview, 1.6 s on purday.app
+(one reading each, same evening). `feed-speed` itself switches that cache off, so on a slow line it measures the 600 kB script instead.
 
 Wishes: 123 measured on 3,674 real places: 122 answered, 0 over a known budget, 0 known closed; a published price in the first eight answers 24% of the time.
 

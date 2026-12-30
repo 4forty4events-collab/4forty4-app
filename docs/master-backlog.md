@@ -65,6 +65,8 @@ answers the owner pastes, our own writing, or public sources. `tools/scenarios/r
 | 69 | Nothing arrives while the site is closed (no web push) | Open | Owner: a real phone to prove it; Approval | a notice reaches a phone with the site closed |
 | 81 | `trip_messages` gives more table rights than it needs (row rules refuse them already) | **Done**, database live 29 Dec | nothing | rights removed, chat suite passes |
 
+Note on 60, 30 December: a second set with cleared photos only is in `dist-local/videos/cleared`, with its photo credits. It has no Google photo and is the one to publish, after the release.
+
 Note on 60: the videos show the version on the branch, not what is on purday.app today, and some place photos
 come from Google Maps (item 41), so their rights are open. Publish after the release, once the owner accepts that.
 The voice is Windows' own; the script has the times for a person to record over it. Accounts on screen are invented.
@@ -103,6 +105,7 @@ is shown as "Afternoon", not as an hour nobody said; an outing still loading no 
 | 96 | A place that is gone gave one bare line | Fixed, on the preview | says so, offers search; a failed load offers to try again |
 | 97 | Guests' searches asked for people and were refused (401) | Fixed, on the preview | `preview.mjs` |
 | 98 | Feed: the author's link sat inside the card's button (screen readers reach only one of them) | Fixed, on the preview | found by the accessibility check on real posts; now two controls side by side |
+| 99 | A place photo that failed to load left a blank square in plans, outings, maps, collections and the place picker | Fixed, on the preview (30 Dec) | every photo refused: each stop shows its category colour |
 
 # Part 2: record of what was delivered
 

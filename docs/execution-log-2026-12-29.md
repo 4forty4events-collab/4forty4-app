@@ -6,3 +6,10 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Applied to production, one at a time, each checked: `20261229090000`, `20261229100000`, `20261229110000`. Counts, call settings and switches unchanged.
 - Functions deployed: `chat-photo` (new; now also refuses an upload while the keys can't open the private bucket), `import-places` (asks for and stores no photo). Deployed code compared with the repository: identical.
 - Preview: https://preview-experience.purday.pages.dev (`20b922d5`, commit `0523487`). purday.app checked before and after: same files.
+
+## 30 December, finishing
+
+- The run stopped on the 29th at 08:14 inside `calls-video`, which had hung. Stopped, restarted: 30 of 30. The other suites not yet repeated passed too.
+- Films made again on the current version with cleared photos only: `dist-local/videos/cleared` (tour 5 min 15 s, short 38 s, captions, `credits.md`). Places without a cleared photo show their category colour.
+- Found while checking them: a place photo that failed to load left a blank square. Fixed in plans, outings, maps, collections and the place picker.
+- Preview: https://preview-experience.purday.pages.dev (`75e2bfcd`). purday.app unchanged (`77ff78c8`).
