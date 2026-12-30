@@ -19,6 +19,7 @@ if [ "${1:-build}" = build ]; then
   POSTHOG_API_KEY= POSTHOG_HOST= CLOUDFLARE_API_TOKEN= CLOUDFLARE_ACCOUNT_ID= \
   EXPO_PUBLIC_SUPABASE_URL="$LOCAL_API_URL" EXPO_PUBLIC_SUPABASE_ANON_KEY="$LOCAL_ANON_KEY" \
     npx expo export --platform web --output-dir "tools/local-supabase/.dist"
+  node scripts/web/link-languages.mjs tools/local-supabase/.dist
 fi
 # Refuse to serve a bundle that points at a hosted project or misses the local URL.
 if grep -rqE 'https?://[a-z0-9.-]+\.supabase\.(co|in)' "$OUT"; then die "bundle contains a hosted Supabase URL"; fi

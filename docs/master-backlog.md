@@ -28,17 +28,17 @@ elsewhere has not been seen, so the acceptance criteria below are my reading of 
 
 | # | Item | Status | Depends on | Finished when |
 |---|---|---|---|---|
-| 70 | Discover: "This evening" becomes "Around you"; Tonight stays | On the preview (29 Dec) | nothing | between 17:00 and 21:00, and as "next" in the afternoon, the section reads Around you in EN, FR and AR; nearest first when the location is shared; says plainly when it is not; Tonight unchanged from 21:00; no second "Around you" on the page |
-| 71 | Discover: "View all" on every shelf, and better category browsing | On the preview (29 Dec) | nothing | every shelf of places has View all; it opens the same list in full, pages to the end, survives a refresh and a shared link; kinds can be switched, sorted and limited to open now; phone and desktop; three languages |
-| 72 | Hidden gems without hotels | On the preview (29 Dec) | nothing in the app; a database rule only if other apps read it | no hotel in Hidden gems on Discover, its View all, or the Feed, by stored category or by name; checked on the real catalogue |
-| 73 | Feed: photo-led editorial event posts, each event with its own look | On the preview (29 Dec), tested: looks checked on real event screens (`eventlooks` suite) | openly licensed photos, since 0 of 61 live events has one | events in the Feed lead with a picture or a designed poster; a photo of a destination says it is one and names its author; different kinds look different; same event always looks the same; no invented fact |
-| 74 | Outings: photo-led presentation | On the preview (29 Dec) | 73 | organised outings and people's outings lead with the picture; facts readable without opening; no movement while loading |
-| 75 | Finished events leave public discovery by themselves; organisers keep their history | On the preview (29 Dec), tested, with the boundary minute in the app and in the database (`expiry.mjs`) | nothing | one end rule for every public list, search, map, saved list and shelf, tested at the minute an event ends; page still opens and says it is over; organiser's page and organiser tools still list it |
-| 76 | Experience intelligence: plain-language search, filters, recommendations, combinations | On the preview (29 Dec), tested: 123 of 123 collected wishes and 32 of 32 written ones recognised; prices and hours are the ceiling (`docs/catalogue-gaps.md`) | richer catalogue (50) sets the ceiling | a sentence in EN, FR or AR becomes filters the person can see and remove; results obey them; what cannot be known is said; "dinner then a view" gives a timed plan in that order; measured by 77 |
-| 77 | Persistent scenario library, run against the real catalogue | On the preview (29 Dec), tested: `tools/scenarios` (measure.mjs, judge.mjs, gaps.mjs, all.sh), 155 wishes | nothing | library kept in the repository, grows without repeats, runs with one command, reports failures by cause, fixed ones stay fixed |
+| 70 | Discover: "This evening" becomes "Around you"; Tonight stays | Live 30 Dec | nothing | between 17:00 and 21:00, and as "next" in the afternoon, the section reads Around you in EN, FR and AR; nearest first when the location is shared; says plainly when it is not; Tonight unchanged from 21:00; no second "Around you" on the page |
+| 71 | Discover: "View all" on every shelf, and better category browsing | Live 30 Dec | nothing | every shelf of places has View all; it opens the same list in full, pages to the end, survives a refresh and a shared link; kinds can be switched, sorted and limited to open now; phone and desktop; three languages |
+| 72 | Hidden gems without hotels | Live 30 Dec | nothing in the app; a database rule only if other apps read it | no hotel in Hidden gems on Discover, its View all, or the Feed, by stored category or by name; checked on the real catalogue |
+| 73 | Feed: photo-led editorial event posts, each event with its own look | Live 30 Dec, tested: looks checked on real event screens (`eventlooks` suite) | openly licensed photos, since 0 of 61 live events has one | events in the Feed lead with a picture or a designed poster; a photo of a destination says it is one and names its author; different kinds look different; same event always looks the same; no invented fact |
+| 74 | Outings: photo-led presentation | Live 30 Dec | 73 | organised outings and people's outings lead with the picture; facts readable without opening; no movement while loading |
+| 75 | Finished events leave public discovery by themselves; organisers keep their history | Live 30 Dec, tested, with the boundary minute in the app and in the database (`expiry.mjs`) | nothing | one end rule for every public list, search, map, saved list and shelf, tested at the minute an event ends; page still opens and says it is over; organiser's page and organiser tools still list it |
+| 76 | Experience intelligence: plain-language search, filters, recommendations, combinations | Live 30 Dec, tested: 123 of 123 collected wishes and 32 of 32 written ones recognised; prices and hours are the ceiling (`docs/catalogue-gaps.md`) | richer catalogue (50) sets the ceiling | a sentence in EN, FR or AR becomes filters the person can see and remove; results obey them; what cannot be known is said; "dinner then a view" gives a timed plan in that order; measured by 77 |
+| 77 | Persistent scenario library, run against the real catalogue | Live 30 Dec, tested: `tools/scenarios` (measure.mjs, judge.mjs, gaps.mjs, all.sh), 155 wishes | nothing | library kept in the repository, grows without repeats, runs with one command, reports failures by cause, fixed ones stay fixed |
 | 78 | ChatGPT-assisted research, 48 hours, in the owner's browser | **Stopped** by the owner, 28 Dec 21:42. Really received: 62 scenarios in 4 batches, plus 61 sentences and 24 rules before; about an evening, not a 48-hour study | ChatGPT's own limits and terms | what was asked and used is recorded; nothing private sent; nothing claimed that did not run. See the note under this table |
-| 79 | Feed is slow to open (over 8 s seen) | On the preview (29 Dec) (second visit 2.7-4.4 s live, 1.0-1.7 s new build served locally) | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
-| 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | On the preview (29 Dec) | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
+| 79 | Feed is slow to open (over 8 s seen) | Live 30 Dec (second visit 2.7-4.4 s live, 1.0-1.7 s new build served locally) | nothing | cause measured, before and after figures on the same machine, no block waits for another it does not need |
+| 80 | Event times: 00:00 for events with no known hour, and events that began days ago listed as coming (was 59) | Live 30 Dec | nothing | no 00:00 where the hour is unknown; "Coming up" lists only what is still to come; every place that prints an event time tested |
 
 Note on 78: OpenAI's terms forbid automated extraction, so the owner ended it. New scenarios come only from
 answers the owner pastes, our own writing, or public sources. `tools/scenarios/research/log.jsonl` is the record.
@@ -48,18 +48,18 @@ answers the owner pastes, our own writing, or public sources. `tools/scenarios/r
 | # | Item | Status | Depends on | Finished when |
 |---|---|---|---|---|
 | 11, 20 | First visit still heavy (1.96 MB of script; about 15 catalogue calls) | Open, part live | 79 shares the cause | first words and last call measured again and lower |
-| 15 | Unknown addresses open Discover without a word | Built, on the branch | explicit addresses for screens that only have automatic ones | a wrong address says so and offers Discover; no working address breaks on refresh |
+| 15 | Unknown addresses open Discover without a word | Live 30 Dec | explicit addresses for screens that only have automatic ones | a wrong address says so and offers Discover; no working address breaks on refresh |
 | 41 | Google Maps covers: replaced one at a time | Running: 24 done, 989 left | openly licensed or owners' photos | each swap looked at, credited, reversible; never hidden together |
-| 50 | Few opening hours (735), menus (39) and prices (6) among about 3,100 places | Open: the planner's real limit | 30 places can gain hours from OpenStreetMap: script with undo rehearsed, **waits for approval** |
+| 50 | Few opening hours (735), menus (39) and prices (6) among about 3,100 places | Open: the planner's real limit | 8 hours from OpenStreetMap applied 30 Dec; 22 held (typed 2014-2022, no second source) |
 | 55 | About 2,640 public places never had a photo | Open | as 41 | as 41 |
 | 56 | Paid "Import from Google" copies Google photos without the photographer | **Fixed, function live** 29 Dec | `import-places` asks Google for no photo and stores none; deployed code compared with the repository. Still paid: not to be run without a decision |
-| 57 | A Dar Mustapha Pacha gallery photo is titled Dar Hassan Pacha; some descriptions show "&amp;amp;" | Shown correctly on the preview; row correction **waits for approval** | codes shown as characters; the photo moves to its own palace in `catalogue-fixes.sql` |
+| 57 | A Dar Mustapha Pacha gallery photo is titled Dar Hassan Pacha; some descriptions show "&amp;amp;" | Text live 30 Dec; photo move held (changes two galleries) | codes shown as characters; the photo moves to its own palace in `catalogue-fixes.sql` |
 | 60 | Demonstration video (5 to 8 minutes), a short version, script, captions, thumbnail | **Done** 29 Dec: tour 5 min 14 s, short 38 s, captions, script, thumbnail in `dist-local/videos` (not in the repository). Made by `tools/demo-video`. Before publishing them: see the note under this table | the screens of section A settled | files delivered, showing only real screens |
 | 61 | Compare the AI model with OpenAI and Gemini | Open | Owner: an OpenRouter key on this computer; costs a little | table of the same requests on each model, with cost |
 | 62 | Live broadcasts | Open, plan only | a decision on cost | `docs/live-video-architecture.md` |
-| 63 | Direct and group chat: reply, edit, photos, typing, online or last seen, sending an outing | Database and function live 29 Dec; web on the preview | photos stay off until the two `VOICE_R2_*` keys are set |
-| 64 | Tell people when an event they saved is cancelled, postponed or moved | Database live 29 Dec; web on the preview | 19 checks; the live site already shows the notice with its title |
-| 65 | Radar: similar places, and why each is suggested | Built, on the branch | nothing | each reason is a stored fact |
+| 63 | Direct and group chat: reply, edit, photos, typing, online or last seen, sending an outing | Database and function live 29 Dec; web live 30 Dec | photos stay off until the two `VOICE_R2_*` keys are set |
+| 64 | Tell people when an event they saved is cancelled, postponed or moved | Database live 29 Dec; web live 30 Dec | 19 checks; the live site already shows the notice with its title |
+| 65 | Radar: similar places, and why each is suggested | Live 30 Dec | nothing | each reason is a stored fact |
 | 66 | Maps still use public OpenStreetMap servers | Open | a tile provider: cost decision | `docs/infrastructure-backlog.md`, INFRA-1 |
 | 68 | Admin tools are English only | Open, low | nothing | same words check as the visitors' screens |
 | 69 | Nothing arrives while the site is closed (no web push) | Open | Owner: a real phone to prove it; Approval | a notice reaches a phone with the site closed |
@@ -96,16 +96,20 @@ is shown as "Afternoon", not as an hour nobody said; an outing still loading no 
 | 42 | DZ Event's free official feed | Owner | an account there |
 | 88 | Tipaza, Boumerdès | On hold | an explicit go |
 | 89 | iPhone and Android apps | Not started for release | store accounts, 82 |
-| 90 | Wishes with typing slips, everyday words or exceptions were not understood | On the preview | unseen wishes understood: 73% before, 83% after on a new set; 38 of 38 unit suites |
-| 91 | "Near the metro" could not be checked | On the preview | 19 metro and 37 tram stops from OpenStreetMap; buses and cable cars still unknown, and said |
-| 92 | "For 2 hours" was read as two people | Fixed, on the preview | unit test |
-| 93 | Outings: on a very slow connection late pictures pushed the list 300 px | Fixed, on the preview | `steady.mjs`, a fifth order with answers after 5 and 7 seconds |
-| 94 | Map page: chosen distance white on lime; category names in lower case | Fixed, on the preview | the audit now also runs with location on |
-| 95 | 559 addresses showed the map's grid code; 21 places the town "Algiers Metro" | Shown correctly on the preview; towns **wait for approval** in the data | `streetAddress`, `townOf` |
-| 96 | A place that is gone gave one bare line | Fixed, on the preview | says so, offers search; a failed load offers to try again |
-| 97 | Guests' searches asked for people and were refused (401) | Fixed, on the preview | `preview.mjs` |
-| 98 | Feed: the author's link sat inside the card's button (screen readers reach only one of them) | Fixed, on the preview | found by the accessibility check on real posts; now two controls side by side |
-| 99 | A place photo that failed to load left a blank square in plans, outings, maps, collections and the place picker | Fixed, on the preview (30 Dec) | every photo refused: each stop shows its category colour |
+| 90 | Wishes with typing slips, everyday words or exceptions were not understood | Live 30 Dec | unseen wishes understood: 73% before, 83% after on a new set; 38 of 38 unit suites |
+| 91 | "Near the metro" could not be checked | Live 30 Dec | 19 metro and 37 tram stops from OpenStreetMap; buses and cable cars still unknown, and said |
+| 92 | "For 2 hours" was read as two people | Fixed, live 30 Dec | unit test |
+| 93 | Outings: on a very slow connection late pictures pushed the list 300 px | Fixed, live 30 Dec | `steady.mjs`, a fifth order with answers after 5 and 7 seconds |
+| 94 | Map page: chosen distance white on lime; category names in lower case | Fixed, live 30 Dec | the audit now also runs with location on |
+| 95 | 559 addresses showed the map's grid code; 21 places the town "Algiers Metro" | Live 30 Dec; 21 towns corrected in the data | `streetAddress`, `townOf` |
+| 96 | A place that is gone gave one bare line | Fixed, live 30 Dec | says so, offers search; a failed load offers to try again |
+| 97 | Guests' searches asked for people and were refused (401) | Fixed, live 30 Dec | `preview.mjs` |
+| 98 | Feed: the author's link sat inside the card's button (screen readers reach only one of them) | Fixed, live 30 Dec | found by the accessibility check on real posts; now two controls side by side |
+| 99 | A place photo that failed to load left a blank square in plans, outings, maps, collections and the place picker | Fixed, live 30 Dec | every photo refused: each stop shows its category colour |
+| 100 | Anyone could move another person's Radar position and send them notices | Fixed in production 30 Dec | `radar-rights.mjs` 16 of 16; refused with the public key on the live database |
+| 101 | The database answers three questions the app never lets anyone ask: a private Passport, who restricted whom, who edits an outing | Fix tested locally, **needs approval** | `20261230090000`, with undo, in `dist-local/approval`; 12 of 12 |
+| 102 | 328 places use OpenStreetMap data without its credit; hours did not say where they came from | On the preview (30 Dec) | credit and source under the hours, three languages |
+| 103 | French and Arabic words started downloading after the app; one dropped download left the visit in English; a guest could not choose a language | On the preview (30 Dec) | `language.mjs` 15 of 15; French 0.8 s after the app instead of 1.8 s on a slowed line |
 
 # Part 2: record of what was delivered
 

@@ -26,3 +26,9 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 
 - Migration `20261229120000`: `evaluate_radar_proximity` may be run by the server only. Live, recorded in the history. One function's rights changed; no definition, policy, table right or row did (compared before and after).
 - New suite `e2e/radar-rights.mjs`, 16 of 16; with the old rights the same attacks succeed. Undo is in `supabase/rollbacks`, but it reopens the hole.
+
+## 30 December, after the release
+
+- Tested locally, not applied: `20261230090000_private_stays_private` (backlog 101). Chat, calls, groups, lifecycle and the comment rule pass with it.
+- On the preview (`492216f4`), not on purday.app: source and OpenStreetMap credit under opening hours (102); language files start with the app, are asked for again after a dropped download, and guests can choose a language (103).
+- `app-groups` failed after a run that stopped half way left its group behind; it now clears its own leftovers first. Same result with and without the new migration.

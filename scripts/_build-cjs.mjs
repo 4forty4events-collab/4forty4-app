@@ -30,6 +30,7 @@ const FILES = [
   'lib/discovery/searchIntent.js',
   'lib/live/progress.js',
   'lib/live/venueHours.js',
+  'lib/live/placeSources.js',
   'lib/live/companion.js',
   'lib/safety/visibility.js',
   'lib/planit/scenario.js',

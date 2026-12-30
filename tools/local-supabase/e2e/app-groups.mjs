@@ -5,6 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const G = 'Saturday';
+// A run that stopped half way leaves its group behind, and this one would then see two.
+psql(`delete from notifications where payload->>'name' = '${G}'; delete from group_chats where name = '${G}'`);
 const [ava, ben, cleo, dan] = await Promise.all([person('ava', 8081, true), person('ben', 8082), person('cleo', 8081), person('dan', 8082)]);
 const notes = (who, type = 'group_message') => psql(`select coalesce(string_agg(body, ' | '), '') from notifications where user_id='${id(who)}' and type='${type}' and read_at is null and payload->>'name'='${G}'`);
 const roles = () => psql(`select string_agg(p.full_name||':'||m.role, ', ' order by p.full_name) from group_members m join profiles p on p.id=m.user_id where m.group_id='${gid}'`);

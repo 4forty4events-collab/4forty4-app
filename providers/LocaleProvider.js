@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
+import React, { createContext, useContext, useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { I18nManager, Platform, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import en from '../lib/i18n/strings.en';
@@ -14,6 +14,18 @@ const KNOWN = new Set(['en', ...Object.keys(LOADERS)]);
 function loadCatalog(lang) {
   if (catalogs[lang]) return Promise.resolve(catalogs[lang]);
   return LOADERS[lang]().then((m) => (catalogs[lang] = m.default ?? m));
+}
+// A dropped download must not leave a French or Arabic reader in English for the whole visit: ask again,
+// less and less often, for about a minute, for as long as that language is still the one wanted.
+const AGAIN_MS = [1000, 3000, 8000, 20000, 30000];
+async function loadUntilHere(lang, stillWanted) {
+  for (let i = 0; ; i += 1) {
+    try { await loadCatalog(lang); return stillWanted(); } catch (e) {
+      if (i >= AGAIN_MS.length) return false;
+      await new Promise((r) => setTimeout(r, AGAIN_MS[i]));
+      if (!stillWanted()) return false;
+    }
+  }
 }
 import { setIntlLanguage } from '../lib/i18n/intl';
 
@@ -55,6 +67,12 @@ export function LocaleProvider({ children }) {
   const [language, setLang] = useState('en');
   // null until storage is read; then whether someone picked a language on this device.
   const [chosenHere, setChosenHere] = useState(null);
+  // The language asked for last: one that arrives late never replaces a newer choice.
+  const wanted = useRef(null);
+  const show = useCallback((lang) => {
+    wanted.current = lang;
+    loadUntilHere(lang, () => wanted.current === lang).then((ok) => { if (ok) setLang(lang); });
+  }, []);
   // Dates and times follow the chosen language (set during render so the first paint matches).
   setIntlLanguage(language);
   // Web: tell assistive tech which language the page is in (screen readers pick the voice
@@ -68,20 +86,21 @@ export function LocaleProvider({ children }) {
 
   useEffect(() => {
     AsyncStorage.getItem(STORAGE_KEY).then((v) => {
+      if (wanted.current) return; // chosen while storage was being read
       const known = !!(v && KNOWN.has(v));
       setChosenHere(known);
       // Switch only once the catalog is here, so the screen never shows raw keys.
       const lang = known ? v : deviceLanguage();
-      if (lang !== 'en') loadCatalog(lang).then(() => setLang(lang), () => {});
+      if (lang !== 'en') show(lang);
     }).catch(() => setChosenHere(false));
-  }, []);
+  }, [show]);
 
   const setLanguage = useCallback((lang) => {
     if (!KNOWN.has(lang)) return;
     setChosenHere(true);
     AsyncStorage.setItem(STORAGE_KEY, lang).catch(() => {});
-    loadCatalog(lang).then(() => setLang(lang), () => {});
-  }, []);
+    show(lang);
+  }, [show]);
 
   const t = useCallback(
     (key, vars) => {

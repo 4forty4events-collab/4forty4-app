@@ -44,6 +44,7 @@ import { imageVariant } from '../lib/images/variants';
 import { HeroGallery } from '../components/listing/HeroGallery';
 import { GoogleGallery } from '../components/listing/GoogleGallery';
 import { PhotoCredit } from '../components/listing/PhotoCredit';
+import { PlaceSource } from '../components/listing/PlaceSource';
 import { ParentPlace } from '../components/listing/ParentPlace';
 import { MenuSource } from '../components/listing/MenuSource';
 import { InstagramPosts } from '../components/listing/InstagramPosts';
@@ -853,6 +854,7 @@ export default function ListingDetailScreen({ route, navigation }) {
           ) : null}
 
           {!isEvent ? <OpeningHours hours={item.hours} market={item.market} /> : null}
+          {!isEvent ? <PlaceSource venueId={item.id} hours={item.hours} /> : null}
 
           {!isDesktop ? actionsEl : null}
 

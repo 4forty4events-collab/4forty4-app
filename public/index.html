@@ -22,15 +22,19 @@
     <!-- Web fonts (scripts/web/make-webfonts.py): WOFF2, subset per script. Only the four faces
          the first frame waits for (App.js useWebFontsReady) are preloaded — preloading all six
          competed with the app bundle for bandwidth; the rest load via @font-face when used. Arabic faces are preloaded only
-         when Arabic is the chosen language; otherwise they load if Arabic text needs them. -->
+         when Arabic is the reader's language; otherwise they load if Arabic text needs them. -->
     <link rel="preload" href="/fonts/Alexandria_700Bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/IBMPlexSans_400Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/IBMPlexSans_500Medium.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/IBMPlexSans_600SemiBold.woff2" as="font" type="font/woff2" crossorigin />
     <script>
-      try { if (localStorage.getItem('app.language') === 'ar') ['400Regular', '600SemiBold', '700Bold'].forEach(function (w) {
-        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous';
-        l.href = '/fonts/IBMPlexSansArabic_' + w + '.woff2'; document.head.appendChild(l); }); } catch (e) {}
+      // The reader's language (same rule as providers/LocaleProvider.js): its words, and Arabic's letters, start
+      // downloading with the app. The file names are filled in by scripts/web/link-languages.mjs.
+      try { var F = /*languages*/{}, K = { en: 1, fr: 1, ar: 1 }, L = localStorage.getItem('app.language');
+        if (!K[L]) L = (navigator.languages && navigator.languages.length ? [].slice.call(navigator.languages) : [navigator.language]).map(function (l) { return String(l).slice(0, 2).toLowerCase(); }).filter(function (l) { return K[l]; })[0];
+        var P = function (as, href) { var l = document.createElement('link'); l.rel = 'preload'; l.as = as; if (as === 'font') { l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; } l.href = href; document.head.appendChild(l); };
+        if (F[L]) P('script', F[L]);
+        if (L === 'ar') ['400Regular', '600SemiBold', '700Bold'].forEach(function (w) { P('font', '/fonts/IBMPlexSansArabic_' + w + '.woff2'); }); } catch (e) {}
     </script>
     <style id="purday-fonts">
       @font-face { font-family: 'Alexandria_600SemiBold'; src: url('/fonts/Alexandria_600SemiBold.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-218F, U+2190-21FF, U+2212, U+2215, U+2713, U+FEFF, U+FFFD, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF; }
