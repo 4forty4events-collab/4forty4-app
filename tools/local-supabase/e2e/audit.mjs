@@ -39,6 +39,8 @@ const runs = [
   // with location on, and with results on the page: controls that a visitor without a position never sees
   ...[['here-phone', {}], ['here-desktop', { desktop: true }], ['here-ar', { locale: 'ar-DZ' }]].map(([k, o]) => [k, () => guest(o).then(async (p) => { await p.ctx.grantPermissions(['geolocation']); await p.ctx.setGeolocation({ latitude: 36.7538, longitude: 3.0588 }); return p; }), ['/', '/nearby', '/now', '/radar', '/search?q=dinner%20then%20a%20walk%20tomorrow', '/search?q=caf%C3%A9'], { a11y: true }]),
 ];
-for (let i = 0; i < runs.length; i += 2) await Promise.all(runs.slice(i, i + 2).map(async ([tag, open, urls, o]) => { const p = await open(); for (const u of urls) await look(p, u, tag, o).catch((e) => ok(tag, u, false, e.message.split('\n')[0])); await p.ctx.close(); }));
+// audit:me-phone,me-320  only those; and one after the other, for a computer short of memory
+const only = process.argv[2]?.split(','); if (only) runs.splice(0, runs.length, ...runs.filter(([t]) => only.includes(t))); const side = only ? 1 : 2;
+for (let i = 0; i < runs.length; i += side) await Promise.all(runs.slice(i, i + side).map(async ([tag, open, urls, o]) => { const p = await open(); for (const u of urls) await look(p, u, tag, o).catch((e) => ok(tag, u, false, e.message.split('\n')[0])); await p.ctx.close(); }));
 fs.writeFileSync(path.join(evidence, 'audit.json'), JSON.stringify(report, null, 1));
 await close(); gone(); finish('audit');
