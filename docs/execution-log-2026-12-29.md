@@ -32,3 +32,9 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Tested locally, not applied: `20261230090000_private_stays_private` (backlog 101). Chat, calls, groups, lifecycle and the comment rule pass with it.
 - On the preview (`492216f4`), not on purday.app: source and OpenStreetMap credit under opening hours (102); language files start with the app, are asked for again after a dropped download, and guests can choose a language (103).
 - `app-groups` failed after a run that stopped half way left its group behind; it now clears its own leftovers first. Same result with and without the new migration.
+
+## 30 December, privacy fix
+
+- Migration `20261230090000` live and recorded. Changed: rights on four functions, one rule (comments readable, same meaning), one new schema with one function. No table right, trigger or row changed (95 tables compared).
+- The review before applying found it incomplete: `is_trip_editor`, `trip_role` and `is_trip_participant` still answer anyone. Fix written and tested (backlog 104), not applied: it was not part of what was approved.
+- On this PC, busy with other programs, some timing checks failed at random with and without the change; each suite was repeated alone until it ran fully green.
