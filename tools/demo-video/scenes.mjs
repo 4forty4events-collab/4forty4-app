@@ -6,7 +6,7 @@ const type = async (page, l, text, d = 55) => { await tap(page, l); await page.k
 // The catalogue is read before filming, so the video shows answers and not a first load.
 export const warm = async (p, ask = 'museum') => { await p.open('search'); const b = p.getByRole('textbox').first(); await b.fill(ask); await p.getByText(/^\d+ (places|مكان|أماكن)/).first().waitFor({ timeout: 40000 }).catch(() => console.log('   no answers yet')); await sleep(2500); /* its photos too */ await b.fill(''); await sleep(1200); };
 export const SCENES = [
-  { id: '01-hello', kind: 'card', title: 'Purday', steps: [['Purday helps you decide where to go in Algiers, and go there together.'], ['This is a tour of the next version. Every screen is the real app, with the real places it knows.']] },
+  { id: '01-hello', kind: 'card', title: 'Purday', steps: [['Purday helps you decide where to go in Algiers, and go there together.'], ['This is a tour of Purday. Every screen is the real app, with the real places it knows.']] },
   { id: '02-discover', title: 'Start with today', tag: 'Discover', setup: async ({ real }) => { const p = await real(); await p.open(''); await tap(p, p.getByText('Got it', { exact: true })); await sleep(1200); return p; }, steps: [
     ['Discover opens on the day in front of you. You can look around without an account.'],
     ['It is half past three, so it starts with this afternoon: places whose published hours say they are open now.', (p, { glideTo }) => glideTo(p, 'This afternoon', 70)],

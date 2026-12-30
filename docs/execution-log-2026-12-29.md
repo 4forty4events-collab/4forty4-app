@@ -13,3 +13,11 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Films made again on the current version with cleared photos only: `dist-local/videos/cleared` (tour 5 min 15 s, short 38 s, captions, `credits.md`). Places without a cleared photo show their category colour.
 - Found while checking them: a place photo that failed to load left a blank square. Fixed in plans, outings, maps, collections and the place picker.
 - Preview: https://preview-experience.purday.pages.dev (`75e2bfcd`). purday.app unchanged (`77ff78c8`).
+
+## 30 December, release
+
+- Every suite run again on the released code: all green (list in `docs/release-experience-intelligence.md`). One recovery check read the page too early; test corrected.
+- 12:01 Algiers: purday.app moved from `77ff78c8` to `6100ae1f` (application code `e418a5d`). Visitor checks on purday.app: 62 / 60 / 62.
+- Data, in one transaction with its own checks: 25 catalogue corrections and 8 of the 30 opening hours. The other 22 were typed between 2014 and 2022 and confirmed nowhere; the page would have stated them as fact.
+- Not applied: the Dar Hassan Pacha photo move (changes two galleries, outside the 25).
+- The tour no longer says "the next version".

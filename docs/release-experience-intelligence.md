@@ -1,28 +1,39 @@
-# Release: experience intelligence (branch `feature/experience-intelligence`)
+# Release: experience intelligence
 
-The web app here is **not** in production; the database and two functions are. Live is still RC3 (`1f11d41`, web `77ff78c8`).
+**Live on purday.app since 30 December 2026, 12:01 Algiers time.** Application code `e418a5d` (later commits touch only tests and documents), deployment `6100ae1f`, main script `index-e093f207…`. Before it: RC3, deployment `77ff78c8`.
 
-## Where each part stands, 29 December
+## Where each part stands, 30 December
 
 | Part | State |
 |---|---|
-| Migrations `20261229090000`, `20261229100000`, `20261229110000` | **Live**, applied one at a time and checked |
-| Functions `chat-photo` (new), `import-places` | **Live**. Photos stay off until the `VOICE_R2_*` keys are set. `import-places` is paid: not to be run without a decision |
-| Web app | **Preview only**: https://preview-experience.purday.pages.dev |
-| `osm-facts.sql`, `catalogue-fixes.sql` | Prepared and rehearsed, **not applied**, kept outside the public repository |
+| Web app | **Live**, the same files that were tested on the preview |
+| Migrations `20261229090000`, `20261229100000`, `20261229110000` | **Live** since 29 December |
+| Functions `chat-photo`, `import-places` | **Live** since 29 December. Photos stay off until the `VOICE_R2_*` keys are set. `import-places` is paid: not to be run without a decision |
+| 25 catalogue corrections | **Applied**: 21 towns, 2 kinds, 2 doubles hidden (nothing deleted; no saved place, outing, message or other row referred to either) |
+| Opening hours from OpenStreetMap | **8 of 30 applied**: typed since 2023, or confirmed elsewhere. 22 held: typed between 2014 and 2022 and confirmed nowhere; one of them is contradicted by another listing |
+| The Dar Hassan Pacha photo move | **Not applied**: it changes two galleries and was not among the 25 |
 
-## To release the web app, once approved
+Before and after were compared row by row: 33 places changed, 8 credits added, nothing else.
 
-1. Build from the approved commit: `npm run build:web`, `npm run scan:web`.
-2. Deploy to the production branch (`--branch master`), then `npm run verify:web`.
-3. **Undo:** promote deployment `77ff78c8` again. RC3 keeps working on the new database.
+## To undo
+
+- **Web:** promote deployment `77ff78c8` again. RC3 works on the new database.
+- **Data:** `undo.sql` in the backup folder `2026-12-30-before-data` (rehearsed on a copy of production: every row back as it was).
 
 ## To undo the rest
 
 - Database: `supabase/rollbacks/20261229110000…`, then `…100000…`, then `…090000…`, newest first. The chat one removes replies, photos and outing cards sent since.
 - Functions: delete `chat-photo`; deploy `import-places` again from `master`.
 
-## Evidence, 29 and 30 December (local stack, headless Chrome)
+## Evidence, final round on the released code, 30 December (local stack, headless Chrome)
+
+38 of 38 unit suites. Chat 53, groups 43 + 9, server 39, voice 39 + 16, keyboard 94, calls 43 + 32 + 6, recovery 13 + 9 + 13, rules 28, video 30, speed 10,
+journeys 31, joining 31 + 52, lifecycle 24, refine 19, steady 11, newcomer 22, notices 19, expiry 28, events 24 + 4, event looks 13, agencies 18 + 27, harvest 51,
+pages 2, policies 1, look 21, touch 19, landscape 19, evolve 35, photos 7, audit 179: 0 failed. One recovery check failed once: it read the page's log before the
+last step was noted. The test was corrected and passed twice.
+Visitor checks: preview 62 / 60 / 62 and, after the release, purday.app 62 / 60 / 62 in English, French and Arabic.
+
+## Earlier evidence, 29 and 30 December
 
 38 of 38 unit suites. Every browser and database suite is green, the six left over on the 29th included.
 
