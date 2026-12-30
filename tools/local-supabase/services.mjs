@@ -10,7 +10,7 @@ if (!/^http:\/\/127\.0\.0\.1/.test(env.API_URL)) throw new Error('refusing: not 
 const only = process.env.ONLY; // ONLY=chat-photo adds one function beside a set that is already running
 if (!only) await s3.serve(9100);
 const deno = process.env.DENO ?? path.join(process.env.USERPROFILE ?? process.env.HOME, '.deno/bin/deno');
-export const PORTS = { 'voice-note': 9101, 'call-token': 9102, 'harvest-events': 9103, 'chat-photo': 9104 };
+export const PORTS = { 'voice-note': 9101, 'call-token': 9102, 'harvest-events': 9103, 'chat-photo': 9104, 'radar-scan': 9105 };
 const local = {
   SUPABASE_URL: env.API_URL, SUPABASE_ANON_KEY: env.ANON_KEY, SUPABASE_SERVICE_ROLE_KEY: env.SERVICE_ROLE_KEY,
   R2_BUCKET_NAME: 'public-photos', R2_PRIVATE_BUCKET_NAME: 'voice-private', R2_ACCESS_KEY_ID: s3.KEY, R2_SECRET_ACCESS_KEY: s3.SECRET, VOICE_S3_ENDPOINT: 'http://127.0.0.1:9100',

@@ -21,3 +21,8 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Data, in one transaction with its own checks: 25 catalogue corrections and 8 of the 30 opening hours. The other 22 were typed between 2014 and 2022 and confirmed nowhere; the page would have stated them as fact.
 - Not applied: the Dar Hassan Pacha photo move (changes two galleries, outside the 25).
 - The tour no longer says "the next version".
+
+## 30 December, Radar rights
+
+- Migration `20261229120000`: `evaluate_radar_proximity` may be run by the server only. Live, recorded in the history. One function's rights changed; no definition, policy, table right or row did (compared before and after).
+- New suite `e2e/radar-rights.mjs`, 16 of 16; with the old rights the same attacks succeed. Undo is in `supabase/rollbacks`, but it reopens the hole.
