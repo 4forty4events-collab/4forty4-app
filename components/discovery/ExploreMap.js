@@ -1,5 +1,5 @@
 import React, { useCallback, useMemo, useRef, useState } from 'react';
-import { View, Image, Pressable, StyleSheet } from 'react-native';
+import { View, Pressable, StyleSheet } from 'react-native';
 import Constants from 'expo-constants';
 import { AppText, colors, space, radius } from '../../lib/theme';
 import { CATEGORY_COLORS, categoryLabel } from '../../lib/categories';
@@ -7,7 +7,7 @@ import { Icon } from '../ui/Icon';
 import { useLocale } from '../../providers/LocaleProvider';
 import { darkMapStyle } from './mapStyle';
 import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
-import { imageVariant } from '../../lib/images/variants';
+import { CoverImage } from '../ui/CoverImage';
 
 // react-native-maps has NO Expo Go support (the native view is not bundled), so
 // importing/rendering it there crashes. We therefore load it only OUTSIDE Expo Go,
@@ -163,7 +163,7 @@ export function ExploreMap({
       {selected && !selectedExp && (
         <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)}>
           {selected.imageUrl ? (
-            <Image source={{ uri: imageVariant(selected.imageUrl, 'card') }} style={styles.cardImg} />
+            <CoverImage uri={selected.imageUrl} style={styles.cardImg} fallbackColor={CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other} />
           ) : (
             <View style={[styles.cardImg, { backgroundColor: CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other }]} />
           )}

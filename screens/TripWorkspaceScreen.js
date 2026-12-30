@@ -71,6 +71,8 @@ import { planTotals, scheduleConflicts, stopBadges, stopCost, placementOps, appl
 import { sanitizeCustomPlace } from '../lib/planit/planitRepository';
 import { formatMoney } from '../lib/money';
 import { imageVariant } from '../lib/images/variants';
+import { CoverImage } from '../components/ui/CoverImage';
+import { CATEGORY_COLORS } from '../lib/categories';
 import { TripShortlistPanel } from '../components/coordination/TripShortlistPanel';
 import { AroundPlanPanel } from '../components/coordination/AroundPlanPanel';
 
@@ -585,7 +587,7 @@ export default function TripWorkspaceScreen({ route, navigation }) {
         <Pressable style={styles.stopMain} disabled={inert} onPress={() => setSheetStop({ id: it.id, page: 'main' })}
           accessibilityRole="button" accessibilityLabel={t('out.openStop', { s: it.title ?? '' })}>
           {it.coverImageUrl ? (
-            <Image source={{ uri: imageVariant(it.coverImageUrl, 'card') }} style={styles.stopThumb} />
+            <CoverImage uri={it.coverImageUrl} style={styles.stopThumb} fallbackColor={CATEGORY_COLORS[it.category] ?? CATEGORY_COLORS.other} />
           ) : (
             <View style={[styles.stopThumb, styles.thumbFallback]}><Icon name={isEvent ? 'calendar' : 'pin'} size={20} color={colors.textMute} /></View>
           )}

@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { leave } from '../lib/leave';
-import { View, Image, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, ScrollView, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { errorText } from '../lib/i18n/errors';
 import { useSession } from '../providers/SessionProvider';
@@ -17,7 +17,8 @@ import { createGroupTrip, addTripItems, setTripBudget } from '../lib/coordinatio
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
-import { imageVariant } from '../lib/images/variants';
+import { CoverImage } from '../components/ui/CoverImage';
+import { CATEGORY_COLORS } from '../lib/categories';
 import { shareContent } from '../lib/share';
 import { useLocale } from '../providers/LocaleProvider';
 import { catText, durationText } from '../components/moment/RouteTimeline';
@@ -42,7 +43,7 @@ function StopRow({ s, date, currency, onPress }) {
           <AppText variant="meta" color={lo}>{costText(s.cost, currency, t)}</AppText>
           {s.meal ? <AppText variant="meta" color={lo}>{t('pl.dish', { items: s.meal.items.map((d) => d.name).filter(Boolean).join(sep) })}</AppText> : null}
         </View>
-        {item.imageUrl ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.stopImg} /> : null}
+        {item.imageUrl ? <CoverImage uri={item.imageUrl} style={styles.stopImg} fallbackColor={CATEGORY_COLORS[item.category] ?? CATEGORY_COLORS.other} /> : null}
       </Pressable>
     </>
   );

@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { Modal, View, TextInput, TouchableOpacity, FlatList, Image, ActivityIndicator, StyleSheet } from 'react-native';
+import { Modal, View, TextInput, TouchableOpacity, FlatList, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocale } from '../../providers/LocaleProvider';
 import { usePickerVenueSearch } from '../../lib/coordination/hooks';
 import { CATEGORY_COLORS, categoryInk } from '../../lib/categories';
 import { AppText, colors, space, radius, fonts } from '../../lib/theme';
-import { imageVariant } from '../../lib/images/variants';
+import { CoverImage } from '../ui/CoverImage';
 
 // Catalog browser for the manual "+ Add stop": search real venues in the trip's
 // market and pick one. Deterministic CRUD — no AI. onPick receives { id, name }.
@@ -49,7 +49,7 @@ export function VenuePickerModal({ visible, onClose, market, onPick, busy }) {
               return (
                 <TouchableOpacity accessibilityRole="button" style={styles.row} onPress={() => !busy && onPick?.(v)} disabled={!!busy} activeOpacity={0.7}>
                   {v.coverImageUrl
-                    ? <Image source={{ uri: imageVariant(v.coverImageUrl, 'card') }} style={styles.thumb} />
+                    ? <CoverImage uri={v.coverImageUrl} style={styles.thumb} fallbackColor={accent} />
                     : <View style={[styles.thumb, { backgroundColor: accent }]} />}
                   <View style={{ flex: 1 }}>
                     <AppText variant="bodySemi" numberOfLines={1}>{v.name}</AppText>

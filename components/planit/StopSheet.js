@@ -1,7 +1,7 @@
 import { streetAddress } from '../../lib/format';
 import React, { useEffect, useMemo, useState } from 'react';
 import {
-  View, ScrollView, Image, TextInput, Pressable, TouchableOpacity, ActivityIndicator, Alert, Switch, StyleSheet,
+  View, ScrollView, TextInput, Pressable, TouchableOpacity, ActivityIndicator, Alert, Switch, StyleSheet,
 } from 'react-native';
 import { Sheet } from '../ui/Sheet';
 import { Button } from '../ui/Button';
@@ -25,7 +25,8 @@ import { todayHoursText, hoursStatus } from '../../lib/live/venueHours';
 import { CustomPlaceForm } from './CustomPlaceForm';
 import { useLocale } from '../../providers/LocaleProvider';
 import { errorText } from '../../lib/i18n/errors';
-import { imageVariant } from '../../lib/images/variants';
+import { CoverImage } from '../ui/CoverImage';
+import { CATEGORY_COLORS } from '../../lib/categories';
 
 // One stop, everything you can do about it, without leaving the itinerary.
 //
@@ -163,7 +164,7 @@ export function StopSheet({
     <>
       <View style={styles.head}>
         {stop.coverImageUrl
-          ? <Image source={{ uri: imageVariant(stop.coverImageUrl, 'card') }} style={styles.cover} />
+          ? <CoverImage uri={stop.coverImageUrl} style={styles.cover} fallbackColor={CATEGORY_COLORS[stop.category] ?? CATEGORY_COLORS.other} />
           : <View style={[styles.cover, styles.coverEmpty]}><Icon name="pin" size={22} color={colors.textMute} /></View>}
         <View style={{ flex: 1 }}>
           {stop.note ? <AppText variant="caption" color={colors.accent2}>{stop.note}</AppText> : null}
@@ -232,7 +233,7 @@ export function StopSheet({
     const impact = switchImpact(items, stop.id, a);
     return (
       <View key={a.id ?? a.targetId} style={styles.altRow}>
-        {a.coverImageUrl ? <Image source={{ uri: imageVariant(a.coverImageUrl, 'card') }} style={styles.altThumb} /> : <View style={[styles.altThumb, styles.coverEmpty]} />}
+        {a.coverImageUrl ? <CoverImage uri={a.coverImageUrl} style={styles.altThumb} fallbackColor={CATEGORY_COLORS[a.category] ?? CATEGORY_COLORS.other} /> : <View style={[styles.altThumb, styles.coverEmpty]} />}
         <View style={{ flex: 1, gap: 2 }}>
           <AppText variant="bodySemi" numberOfLines={1}>{a.title ?? t('stop.placeFallback')}</AppText>
           <AppText variant="caption" color={colors.textLo} numberOfLines={1}>

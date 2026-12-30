@@ -1,6 +1,7 @@
 // A phone on its side: chats, forms, sheets and calls, with and without a keyboard's height gone.
 import { person, close, consoleErrors } from './ui.mjs'; import { id, ok, finish, psql, sleep } from './lib.mjs';
 psql(`delete from calls; delete from call_token_requests; update call_settings set enabled=true, allowed_kinds='{direct,group,outing}', video_allowed=true; delete from collaborative_trips where title='Couchée'`);
+psql(`set session_replication_role = replica; insert into direct_messages (sender_id, recipient_id, body) values ('${id('dan')}', '${id('ava')}', 'landscape: hello back')`); // calling needs both people to have written
 const trip = psql(`insert into collaborative_trips (title, created_by) values ('Couchée', '${id('ava')}') returning id`).split('\n')[0]; psql(`insert into trip_participants (trip_id, user_id, role) values ('${trip}', '${id('ava')}', 'owner'), ('${trip}', '${id('dan')}', 'viewer') on conflict do nothing`);
 const V = { width: 844, height: 390 }; const a = await person('ava', 8081, false, { touch: true, viewport: V }); const d = await person('dan', 8082, false, { touch: true, viewport: V }); const P = a.page;
 const side = () => P.evaluate(() => document.documentElement.scrollWidth - innerWidth); const inside = async (l, h = 390) => { const b = await l.boundingBox(); return !!b && b.y >= 0 && b.y + b.height <= h + 1 && b.x >= 0 && b.x + b.width <= 845; };

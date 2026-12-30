@@ -11,7 +11,7 @@
 // should move to a paid tile provider (one URL change below). Tiles are darkened with a
 // CSS filter so the map sits in Purday's night palette without a custom style server.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { View, Image, Pressable, StyleSheet } from 'react-native';
+import { View, Pressable, StyleSheet } from 'react-native';
 // Leaflet is only needed once a map is on screen, so it loads as its own chunk
 // instead of riding in the main bundle every visitor downloads.
 let L = null;
@@ -21,7 +21,7 @@ import { CATEGORY_COLORS } from '../../lib/categories';
 import { Icon } from '../ui/Icon';
 import { unit } from '../../lib/i18n/intl';
 import { ExperienceMarkerCard, experienceStyle } from './ExperienceMarkerCard';
-import { imageVariant } from '../../lib/images/variants';
+import { CoverImage } from '../ui/CoverImage';
 import { useLocale } from '../../providers/LocaleProvider';
 
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
@@ -229,7 +229,7 @@ export function ExploreMap({
       {selected && !selectedExp ? (
         <Pressable style={styles.card} onPress={() => onOpenItem?.(selected)} accessibilityRole="button" accessibilityLabel={t('travel.openPlace', { title: selected.title })}>
           {selected.imageUrl ? (
-            <Image source={{ uri: imageVariant(selected.imageUrl, 'card') }} style={styles.cardImg} />
+            <CoverImage uri={selected.imageUrl} style={styles.cardImg} fallbackColor={CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other} />
           ) : (
             <View style={[styles.cardImg, { backgroundColor: CATEGORY_COLORS[selected.category] ?? CATEGORY_COLORS.other }]} />
           )}

@@ -1,13 +1,13 @@
 import React from 'react';
 import { leave } from '../lib/leave';
-import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { CATEGORY_COLORS } from '../lib/categories';
 import { useCollectionItems, useCollectionBySlug } from '../lib/collections/hooks';
 import { AppText, colors, space, radius, useLayout, columnsFor, CONTENT_MAX } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Scrim } from '../components/ui/Scrim';
-import { imageVariant } from '../lib/images/variants';
+import { CoverImage } from '../components/ui/CoverImage';
 import { useLocale } from '../providers/LocaleProvider';
 
 // Read-only view of someone's SHARED collection (RLS lets non-owners read public
@@ -66,7 +66,7 @@ export default function PublicCollectionScreen({ route, navigation }) {
             return (
               <Pressable style={[styles.tile, { width: tileW }]} onPress={() => navigation.navigate('ListingDetail', { item })} accessibilityRole="link" accessibilityLabel={item.title}>
                 {item.imageUrl
-                  ? <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.tileImage} />
+                  ? <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
                   : <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}><AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText></View>}
                 <Scrim style={{ top: '40%' }} />
                 <View style={styles.tileCaption}><AppText variant="bodySemi" numberOfLines={2}>{item.title}</AppText></View>

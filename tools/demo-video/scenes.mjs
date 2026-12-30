@@ -33,7 +33,7 @@ export const SCENES = [
   { id: '07-events', title: "What's on", tag: 'Events', setup: async ({ real }) => { const p = await real(); await p.open('events'); return p; }, steps: [
     ['Events have a date, a place and an organiser. What is on now comes first, then what is next.'],
     ['Exhibitions, matches, concerts and trips leave the list by themselves, at the minute they end.', (p, { glide }) => glide(p, 1000, 3000)],
-    ['Trips from agencies and clubs have their own filter.', async (p, { glide }) => { await glide(p, 0, 1000); await tap(p, p.getByText('Trips', { exact: true })); await sleep(900); await glide(p, 480, 1600); }],
+    ['Trips from agencies and clubs have their own filter.', async (p, { glide }) => { await glide(p, 0, 1000); await tap(p, p.getByText('Trips', { exact: true })); await p.getByText(/Ghardaïa|Taghit|Djanet|Timimoun/).filter({ visible: true }).nth(1).waitFor({ timeout: 15000 }).catch(() => console.log('   no trips yet')); await sleep(900); await glide(p, 480, 1600); }],
     ['A trip lists what the organiser published, and names what is missing, so you know what to ask before you book.', async (p, { glide }) => { await p.evaluate(() => {}); await tap(p, p.getByText(/Ghardaïa|Taghit|Djanet|Timimoun/).filter({ visible: true })); await sleep(2600); await glide(p, 420, 2200); }]] },
   { id: '08-looks', title: 'Each event has its own look', tag: 'Example events', setup: async () => { const { looks } = await import('./local.mjs'); return looks(); }, steps: [
     ['Some events come without a picture. Purday draws one from what the event is.'],
@@ -44,7 +44,7 @@ export const SCENES = [
     ['Every post says when and where, and the price when there is a published one.', async (p, { glide }) => { await glide(p, 1000, 2600); await sleep(600); await glide(p, 1950, 2600); }]] },
   { id: '10-plan', title: 'Build a day out', tag: 'Plan an outing', setup: async ({ real }) => { const p = await real({ at: '10:00' }); await p.open('plan'); return p; }, steps: [
     ['Or let Purday lay out a day. Choose when, how long, and who is coming.', async (p, { glide }) => { await sleep(500); await glide(p, 330, 1500); await tap(p, p.getByText('Friends', { exact: true })); }],
-    ['It works from real hours and real distances, and shows the plan stop by stop.', async (p) => { await tap(p, p.getByText('Plan my outing', { exact: true })); await sleep(3000); }],
+    ['It works from real hours and real distances, and shows the plan stop by stop.', async (p) => { await tap(p, p.getByText('Plan my outing', { exact: true })); await p.getByText('Reshuffle', { exact: true }).filter({ visible: true }).waitFor({ timeout: 25000 }).catch(() => console.log('   no plan yet')); await sleep(2600); }],
     ['Not what you wanted? Reshuffle gives you another plan. When you like it, save it as an outing.', (p, { glide }) => glide(p, 520, 2800)]] },
   { id: '11-outing', title: 'Go together', tag: 'Outings · example accounts', setup: async () => { const { outing } = await import('./local.mjs'); return outing(); }, steps: [
     ['An outing is shared. Everyone sees the same plan and the same times.'],

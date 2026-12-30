@@ -4,7 +4,7 @@
 import { person, close, consoleErrors } from './ui.mjs';
 import { id, ok, finish, psql, sleep } from './lib.mjs';
 const PIC = 'http://localhost:8081/icons/icon-192.png';
-psql(`delete from events where title like 'Calme %'; delete from venues where name like 'Calme %'; delete from collaborative_trips where title like 'Calme %' or title like 'Chat test%'`);
+psql(`delete from events where title like 'Calme %'; delete from venues where name like 'Calme %'; delete from collaborative_trips where title like 'Calme %' or title like 'Chat test%' or title like 'Clavier %' or title like 'Audit %' or title ~ '^Outing [a-z0-9]{8}$'`); // other suites' outings would push the row off the screen
 psql(`insert into venues (name, market, category, city, latitude, longitude, cover_image_url) values ('Calme Musée', 'DZ', 'culture', 'Algiers', 36.76, 3.05, '${PIC}'), ('Calme Café', 'DZ', 'cafe', 'Algiers', 36.761, 3.051, '${PIC}');
 insert into events (title, market, category, start_time, duration_days, city, destination, source_name, source_url) values ('Calme Dunes de Taghit', 'DZ', 'outdoor', now() + interval '6 days', 4, 'Algiers', 'Taghit', 'x', 'https://x.example/1')`);
 const { data } = await (await import('./lib.mjs')).signIn('ben').then((c) => c.rpc('create_group_trip', { p_title: 'Calme sortie', p_market: 'DZ' })); const trip = (Array.isArray(data) ? data[0] : data).id;

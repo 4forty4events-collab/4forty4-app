@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { leave } from '../lib/leave';
-import { View, Image, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
+import { View, FlatList, TouchableOpacity, Pressable, ActivityIndicator, Alert, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useSession } from '../providers/SessionProvider';
 import { CATEGORY_COLORS } from '../lib/categories';
@@ -13,7 +13,7 @@ import {
   useSetCollectionPublic,
 } from '../lib/collections/hooks';
 import { CollectionFormModal } from '../components/collections/CollectionFormModal';
-import { imageVariant } from '../lib/images/variants';
+import { CoverImage } from '../components/ui/CoverImage';
 import { shareContent, collectionLink } from '../lib/share';
 import { useLocale } from '../providers/LocaleProvider';
 import { errorText } from '../lib/i18n/errors';
@@ -24,7 +24,7 @@ function Tile({ item, width, onOpen, onRemove }) {
   return (
     <Pressable style={[styles.tile, { width }]} onPress={onOpen} accessibilityRole="link" accessibilityLabel={item.title}>
       {item.imageUrl ? (
-        <Image source={{ uri: imageVariant(item.imageUrl, 'card') }} style={styles.tileImage} />
+        <CoverImage uri={item.imageUrl} style={styles.tileImage} fallbackColor={catColor} label={t(`now.c_${item.category ?? 'other'}`)} />
       ) : (
         <View style={[styles.tileImage, styles.tileFallback, { backgroundColor: catColor }]}>
           <AppText variant="label" color="#FFFFFF">{t(`now.c_${item.category ?? 'other'}`)}</AppText>
