@@ -38,3 +38,11 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Migration `20261230090000` live and recorded. Changed: rights on four functions, one rule (comments readable, same meaning), one new schema with one function. No table right, trigger or row changed (95 tables compared).
 - The review before applying found it incomplete: `is_trip_editor`, `trip_role` and `is_trip_participant` still answer anyone. Fix written and tested (backlog 104), not applied: it was not part of what was approved.
 - On this PC, busy with other programs, some timing checks failed at random with and without the change; each suite was repeated alone until it ran fully green.
+
+## 30 December, outing privacy and second release
+
+- Migrations `20261230100000` and `20261230110000` live and recorded. The second was added because the first left three routes open: `taggable_people` listed a whole outing to anyone who named it in a post, and two refusals differed for people who were on it. Live checks 55 of 55; 95 tables unchanged.
+- To undo: the `110000` rollback first, then `100000`. Either reopens what it closed.
+- 18:06 Algiers: purday.app moved from `6100ae1f` to `55cd5350`, the same files as preview `492216f4`. Visitor checks on purday.app: 62 / 60 / 62.
+- The French Radar failure was OpenStreetMap's mirror answering 504, reproduced without Purday. Radar with failing servers: `e2e/radar-osm.mjs`, 30 of 30 in three languages.
+- Several runs stopped on this PC's connection (the same page took 2 to 16 s); each was repeated until a complete run was clean.

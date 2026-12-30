@@ -108,9 +108,11 @@ is shown as "Afternoon", not as an hour nobody said; an outing still loading no 
 | 99 | A place photo that failed to load left a blank square in plans, outings, maps, collections and the place picker | Fixed, live 30 Dec | every photo refused: each stop shows its category colour |
 | 100 | Anyone could move another person's Radar position and send them notices | Fixed in production 30 Dec | `radar-rights.mjs` 16 of 16; refused with the public key on the live database |
 | 101 | The database answered questions the app never lets anyone ask: a private Passport, who restricted whom, who edits an outing | Passport, restrictions and `can_edit_trip` closed in production 30 Dec | `20261230090000`; checked on the live database as guest, other person, restricted person, author and server |
-| 104 | Two older functions (`is_trip_editor`, `trip_role`) and `is_trip_participant` still tell anyone who edits, or is in, an outing, given both ids | Fix tested locally, **needs approval** | `20261230100000_outing_roles_private` with undo in `dist-local/approval`; `private-rights.mjs` 26 of 26 |
-| 102 | 328 places use OpenStreetMap data without its credit; hours did not say where they came from | On the preview (30 Dec) | credit and source under the hours, three languages |
-| 103 | French and Arabic words started downloading after the app; one dropped download left the visit in English; a guest could not choose a language | On the preview (30 Dec) | `language.mjs` 15 of 15; French 0.8 s after the app instead of 1.8 s on a slowed line |
+| 104 | Who is on an outing, and in what role, could be learnt by people who are not on it | Closed in production 30 Dec | `20261230100000` and `20261230110000`; five routes, two of them found while checking; `sql/live-private-rights.sql` 55 of 55 on the live database |
+| 105 | A signed-in person can learn from an error message whether two others have written to each other (needs both ids) | Open, needs a database change | `enforce_explorer_chat` runs before the access rule; seen on the test copy |
+| 106 | A published post carries the id of the outing it was written from, private ones included | Open, needs a decision on how the post keeps its link | gives the author's own tie to that outing, not who else is on it |
+| 102 | 328 places use OpenStreetMap data without its credit; hours did not say where they came from | Live 30 Dec | credit and source under the hours, three languages |
+| 103 | French and Arabic words started downloading after the app; one dropped download left the visit in English; a guest could not choose a language | Live 30 Dec | `language.mjs` 15 of 15; French 0.8 s after the app instead of 1.8 s on a slowed line |
 
 # Part 2: record of what was delivered
 
