@@ -51,8 +51,8 @@ export function circles(geometry, places, { near = 2500, wide = 12000, min = 6 }
 }
 
 // Breadth first: a term's busiest circle in every province before any province's second one, so an interrupted run
-// leaves the whole country begun rather than one city finished. The cities Purday already offers have a head start.
-export const orderOf = (p, i, rank, firsts) => p * 1e6 + (Math.min(i, 90) + (rank > firsts ? 3 : 0)) * 1000 + rank * 10;
+// leaves the whole country begun rather than one city finished. At equal rank the cities Purday already offers go first.
+export const orderOf = (p, i, rank) => p * 1e6 + Math.min(i, 90) * 1000 + rank * 10;
 
 export function plan(db, { only = null, maxP = 3, log = console.log } = {}) {
   const cfg = config(); const P = provinces().filter((p) => p.id !== 'algiers' && (!only || only.includes(p.id))); const first = cfg.first.map(slug); const adm3 = JSON.parse(fs.readFileSync(path.join(DATA, 'boundaries', 'DZA-ADM3.geojson'), 'utf8')).features.map((f) => ({ name: f.properties.shapeName, g: f.geometry, c: centroidOf(f.geometry) })).filter((x) => x.c); const out = {};
@@ -61,7 +61,7 @@ export function plan(db, { only = null, maxP = 3, log = console.log } = {}) {
     tx(db, () => { const ic = db.prepare('insert or ignore into communes(region_id, name, geometry, lat, lng) values (?,?,?,?,?)'); if (!db.prepare('select 1 from communes where region_id = ?').get(p.id)) for (const c of communes) ic.run(p.id, c.name, JSON.stringify(c.g), c.c.lat, c.c.lng);
       const kw = db.prepare('insert into keywords(category, term, lang, priority) values (?,?,?,?) on conflict(term) do nothing'); const kid = db.prepare('select id from keywords where term = ?'); const cs = db.prepare('insert into cells(region_id, lat, lng, radius_m, level, commune) values (?,?,?,?,0,?)'); const near = db.prepare('select id, lat, lng from cells where region_id = ? and level = 0 and radius_m = ?'); const ij = db.prepare("insert or ignore into jobs(cell_id, keyword_id, priority, status) values (?,?,?,'pending')");
       for (const [list, r, terms] of [[C.near, 2500, cfg.near], [C.wide, 12000, cfg.wide]]) { const have = near.all(p.id, r).filter((h) => !db.prepare("select 1 from jobs where cell_id = ? and error = 'parked' limit 1").get(h.id)); list.sort((a, b) => b.n - a.n).forEach((c, i) => { const id = have.find((h) => metres(h, c) < r * 0.4)?.id ?? cs.run(p.id, c.lat, c.lng, r, of(c)).lastInsertRowid; for (const t of terms) { if (t.p > maxP || (t.sea && !sea)) continue; kw.run(t.c, t.t, t.l, t.p); 
-            jobs += ij.run(id, kid.get(t.t).id, orderOf(t.p, i, rank, first.length)).changes; } }); } });
+            jobs += ij.run(id, kid.get(t.t).id, orderOf(t.p, i, rank)).changes; } }); } });
     for (const t of [...cfg.near, ...cfg.wide]) db.prepare("update jobs set priority = priority % 1000000 + ? where status = 'pending' and priority < 4000000 and keyword_id = (select id from keywords where term = ?) and cell_id in (select id from cells where region_id = ?)").run(t.p * 1e6, t.t, p.id);
     out[p.id] = { near: C.near.length, wide: C.wide.length, jobs, open: open.length }; }
   log(`plan: ${Object.keys(out).length} provinces, ${Object.values(out).reduce((s, x) => s + x.jobs, 0)} searches`); return out;
