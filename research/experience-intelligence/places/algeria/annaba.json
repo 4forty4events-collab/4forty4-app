@@ -1,0 +1,3809 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "researcher_notes": "Coverage: Sheraton venues with official hours (Hugo Lounge Bar with DJ, Al Pesto, Feast, pool bar), Cours de la Révolution and corniche evening life, Hippo/basilica heritage, Seraïdi cable car (reopened 2025) and village, beaches, Cap de Garde. Gaps: individual cafés/glaciers on the Cours and corniche are not named in any source found; beach pins mostly missing; Seybouse and Sabri hotel bars/nightclub unverified; Belvédère beach and Palais de la culture catalogue rows not re-recorded for lack of a source; Seraïdi hotel evidence dates from 2020.",
+ "records": [
+  {
+   "id": "dz-annaba-cours-de-la-revolution",
+   "name": "Cours de la Révolution",
+   "name_alt": {
+    "fr": "Cours de la Révolution",
+    "ar": "ساحة الثورة (الكور)"
+   },
+   "record_type": "district",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.90004,
+    "lng": 7.760509,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "cafe",
+    "promenade",
+    "evening"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "cff31b49-2095-55d9-a68c-85c326ea8fbe",
+   "short_reason": "Annaba's central esplanade of arcades, café terraces and century-old trees, where families and young people gather in the evening.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "colonial-era"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "tourists",
+    "young_children",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "terrace": true,
+    "kids": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/annaba-se-reveille-la-nuit/",
+     "title": "Annaba se réveille la nuit - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s1"
+     ],
+     "note": "terraces full after iftar in Ramadan (2015)"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "names of individual cafés on the Cours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-corniche",
+   "name": "Annaba Corniche (seafront)",
+   "name_alt": {
+    "fr": "Corniche d'Annaba / front de mer",
+    "ar": "كورنيش عنابة"
+   },
+   "record_type": "district",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Boulevard du 1er-Novembre to Chapuis and Cap de Garde",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "promenade",
+    "beach",
+    "evening"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The seafront from the Cours de la Révolution along boulevard du 1er-Novembre to Chapuis, lined with restaurants, pizzerias and ice-cream sellers and busiest after 20:00.",
+   "atmosphere": [
+    "breezy",
+    "lively",
+    "summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "teenagers",
+    "tourists"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "view": true,
+    "sunset": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/front-de-mer-de-annaba-fenetre-sur-la-mediterranee",
+     "title": "Front de mer de Annaba - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/annaba-se-reveille-la-nuit/",
+     "title": "Annaba se réveille la nuit - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s5"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "activity picks up after 20:00 (2018 article)"
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "linear promenade; no pin"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current names of seafront cafés and restaurants"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-basilica-saint-augustine",
+   "name": "Basilica of Saint Augustine",
+   "name_alt": {
+    "fr": "Basilique Saint-Augustin",
+    "ar": "كنيسة القديس أوغسطين"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Hippone hill",
+   "address": null,
+   "location": {
+    "lat": 36.88194,
+    "lng": 7.74472,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage",
+    "viewpoint",
+    "architecture"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "b39a366d-1f4c-5f88-a9bd-91266d2cec96",
+   "short_reason": "A hilltop basilica (1881–1900) blending Roman, Byzantine and Moorish styles above the ruins of Hippo, with Carrara marble, stained glass and a relic of Augustine.",
+   "atmosphere": [
+    "serene",
+    "panoramic",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "families",
+    "solo",
+    "photography",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free entry with voluntary donation (Le Mag Voyage)"
+   },
+   "hours": {
+    "text": "Daily 09:00–11:30 and 14:30–16:30, shorter Fri and Sun (Wikivoyage)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "interior": 2,
+    "view": 2,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia materials and style; Routard mentions panoramic view"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Augustine_(Annaba)",
+     "title": "Basilica of Saint Augustine (Annaba) - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current visiting hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hippo-regius-ruins",
+   "name": "Hippo Regius ruins",
+   "name_alt": {
+    "fr": "Site archéologique d'Hippone",
+    "ar": "موقع هيبون الأثري"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Hippone, about 3 km from the centre",
+   "address": null,
+   "location": {
+    "lat": 36.8825,
+    "lng": 7.75,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "ec6c9bbc-6a7a-5686-a2df-68bafa5c7ed0",
+   "short_reason": "Ruins of the Roman city where Saint Augustine was bishop and died in 430: forum, theatre, baths, villas, columns and mosaics below the basilica.",
+   "atmosphere": [
+    "open",
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo",
+    "photography",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Hippo_Regius",
+     "title": "Hippo Regius - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entry fee"
+    ]
+   },
+   "notes": "Allow 2–3 h with the museum (Le Mag Voyage)."
+  },
+  {
+   "id": "dz-annaba-hippo-museum",
+   "name": "Hippo Regius Museum",
+   "name_alt": {
+    "fr": "Musée d'Hippone",
+    "ar": "متحف هيبون"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Hippone site, rue d'El Hadjar entrance",
+   "address": null,
+   "location": {
+    "lat": 36.882073501,
+    "lng": 7.751675702,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "archaeology",
+    "mosaics"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "0fe439fa-39bf-5ea4-a4f5-9158a6fe0d91",
+   "short_reason": "On-site museum with mosaics, statues, ceramics and coins excavated at Hippo.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 130,
+    "max_dzd": 130,
+    "note": "Wikivoyage: DA130 (date unknown)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current ticket price",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sidi-bou-merouane-mosque",
+   "name": "Sidi Bou Merouane Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi Bou Merouane",
+    "ar": "مسجد سيدي أبو مروان"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 36.898874,
+    "lng": 7.764599,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "8582265b-1b1f-5a0d-ad94-188f4b58ac1b",
+   "short_reason": "Historic mosque of Annaba's old town (Kasbah), its best-known monument.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Modest dress",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-Muslims",
+     "construction date"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-salah-bey-mosque",
+   "name": "Salah Bey Mosque",
+   "name_alt": {
+    "fr": "Mosquée Salah Bey",
+    "ar": "مسجد صالح باي"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman-era mosque built in 1792 (Wikivoyage).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location",
+     "visiting rules"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-old-town",
+   "name": "Old town (Place d'Armes)",
+   "name_alt": {
+    "fr": "Vieille ville / place d'Armes",
+    "ar": "المدينة القديمة (ساحة السلاح)"
+   },
+   "record_type": "district",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Vieille ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "heritage",
+    "market",
+    "walk"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's historic core around Place d'Armes: narrow streets, markets, older buildings and traces of the Ottoman period.",
+   "atmosphere": [
+    "lived-in",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "street safety advice"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-seraidi-cable-car",
+   "name": "Annaba – Seraïdi cable car",
+   "name_alt": {
+    "fr": "Téléphérique Annaba – Seraïdi",
+    "ar": "المصعد الهوائي عنابة - سرايدي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba centre to Seraïdi via Sidi Harb",
+   "address": null,
+   "location": {
+    "lat": 36.89578305,
+    "lng": 7.72095859,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "transport",
+    "activity",
+    "nature"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "3fdcdc92-60cb-5aa5-ae0e-1a8aed86ae93",
+   "short_reason": "A 4,150 m cable car, put back into service in 2025, climbing from Annaba to Seraïdi on the Edough massif in about 20 minutes.",
+   "atmosphere": [
+    "scenic",
+    "aerial"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "tourists",
+    "photography",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true,
+    "play": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "landscape": 3,
+    "basis": "Climbs from the coast to about 860 m (Wikipedia Seraïdi altitude; APS line length)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202507230134.html",
+     "title": "Remise en service du téléphérique Annaba-Seraïdi - AllAfrica/APS",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Sera%C3%AFdi",
+     "title": "Seraïdi - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "reopened July 2025 per APS/AllAfrica"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row; lower station unverified"
+    },
+    "hours": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "price": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "fare",
+     "station pins",
+     "weather closures"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-seraidi-village",
+   "name": "Seraïdi village and viewpoints",
+   "name_alt": {
+    "fr": "Seraïdi (ex-Bugeaud)",
+    "ar": "سرايدي"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Edough massif, 13 km north of Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.91667,
+    "lng": 7.66667,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "village",
+    "hiking",
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Mountain village at about 860–900 m in the Edough oak forest above Annaba, with sea panoramas and a starting point for hikes.",
+   "atmosphere": [
+    "cool",
+    "green",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "landscape": 3,
+    "basis": "Routard and algeria.com describe forest and Mediterranean panoramas"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Sera%C3%AFdi",
+     "title": "Seraïdi - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.algeria.com/blog/cap-de-garde",
+     "title": "Cap de Garde - algeria.com",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "town-level coordinates"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named viewpoints and cafés in the village"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-edough-massif",
+   "name": "Edough massif",
+   "name_alt": {
+    "fr": "Massif de l'Edough",
+    "ar": "جبال الإيدوغ"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "West of Annaba",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "forest",
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Coastal mountain range rising to about 1,000 m behind Annaba, with forest trails and views over the Mediterranean.",
+   "atmosphere": [
+    "wild",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "marked trails",
+     "fire-season closures"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cap-de-garde-lighthouse",
+   "name": "Cap de Garde lighthouse",
+   "name_alt": {
+    "fr": "Phare du Cap de Garde",
+    "ar": "منارة رأس الحمراء"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Cap de Garde (Ras El Hamra)",
+   "address": null,
+   "location": {
+    "lat": 36.967423,
+    "lng": 7.783363,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "lighthouse",
+    "coast"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "c0d0ad70-1ac9-53d2-abae-0a21ecbc8f2a",
+   "short_reason": "An 1884 lighthouse on the cape at the far end of the corniche, its light 143 m above the sea, where the evening seafront drive ends.",
+   "atmosphere": [
+    "windswept",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "photography",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "landscape": 2,
+    "photogenic": 2,
+    "basis": "Wikipedia: focal height 143 m on the cape"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether the lighthouse grounds are open to visitors"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-ain-achir-beach",
+   "name": "Aïn Achir beach",
+   "name_alt": {
+    "fr": "Plage d'Aïn Achir",
+    "ar": "شاطئ عين عشير"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche, towards Cap de Garde",
+   "address": null,
+   "location": {
+    "lat": 36.9571394,
+    "lng": 7.7802166,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "summer_events"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "62f10e78-b8dc-5701-a6f0-b2dd90de0773",
+   "short_reason": "One of Annaba's main swimming beaches on the corniche, which has hosted open-air summer evening concerts.",
+   "atmosphere": [
+    "summer",
+    "family"
+   ],
+   "music_entertainment": "Open-air summer galas reported in 2016; not a regular programme",
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "2016"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-rizzi-amor-beach",
+   "name": "Rizzi Amor beach (Chapuis)",
+   "name_alt": {
+    "fr": "Plage Rizzi Amor (ex-Chapuis)",
+    "ar": "شاطئ رزي عمر (شابوي)"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Chapuis, end of the central seafront",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront",
+    "evening"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The town beach at the end of the central seafront walk; the Chapuis 'La Corniche' area comes alive at night with restaurants.",
+   "atmosphere": [
+    "lively",
+    "summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/front-de-mer-de-annaba-fenetre-sur-la-mediterranee",
+     "title": "Front de mer de Annaba - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-annaba-en-2-jours-3-jours-itineraire-court-sejour/",
+     "title": "Que faire à Annaba en 2-3 jours - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s3",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "names of the restaurants and clubs Wikivoyage refers to"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-saint-cloud-beach",
+   "name": "Saint-Cloud beach",
+   "name_alt": {
+    "fr": "Plage de Saint-Cloud",
+    "ar": "شاطئ سان كلو"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "family"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Corniche beach with a small children's play park, also used for open-air summer evening galas.",
+   "atmosphere": [
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/annaba-que-du-bonheur-sur-la-corniche-bonoise/",
+     "title": "Annaba : que du bonheur sur la corniche bônoise - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/front-de-mer-de-annaba-fenetre-sur-la-mediterranee",
+     "title": "Front de mer de Annaba - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "current state of children's park"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-la-caroube-beach",
+   "name": "La Caroube beach and marina",
+   "name_alt": {
+    "fr": "Plage de la Caroube",
+    "ar": "شاطئ لاكاروب"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche, Refes Zahouane",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "marina",
+    "water_sports"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach on the corniche with a small marina and summer parasols and jet-skis.",
+   "atmosphere": [
+    "summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/front-de-mer-de-annaba-fenetre-sur-la-mediterranee",
+     "title": "Front de mer de Annaba - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.travelocity.com/Annaba-Hotels-Sabri-Hotel.h5387920.Hotel-Information",
+     "title": "Sabri Hotel - Travelocity",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "jet-ski rental operators"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-forest-adventure-park",
+   "name": "Forest Adventure Annaba (Aïn Achir treetop park)",
+   "name_alt": {
+    "fr": "Parc Accrobranche d'Aïn Achir",
+    "ar": "حديقة المغامرات بغابة عين عشير"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Aïn Achir urban forest",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "ropes_course",
+    "kids"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Treetop ropes park opened in 2022 in the Aïn Achir forest, with five adult courses 3–12 m high and two ground-level courses for children aged 3 to 8.",
+   "atmosphere": [
+    "active",
+    "outdoor"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerie-eco.com/2022/07/27/annaba-le-parc-daventure-accrobranche-un-lieu-de-loisirs-et-decotourisme/",
+     "title": "Annaba : le parc d'aventure Accrobranche - Algérie Eco",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single 2022 source"
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "still operating",
+     "prices",
+     "hours",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-amusement-park",
+   "name": "Amusement park (Les Allemands)",
+   "name_alt": {
+    "fr": "Parc d'attractions (quartier des Allemands)",
+    "ar": "حديقة التسلية (حي الألمان)"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Les Allemands",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family amusement park in the Les Allemands neighbourhood suited to young children (Wikivoyage).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "undated listing"
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "name",
+     "still operating",
+     "hours",
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sheraton-hotel",
+   "name": "Sheraton Annaba Hotel",
+   "name_alt": {
+    "fr": "Sheraton Annaba Hotel",
+    "ar": "فندق شيراتون عنابة"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Boulevard Victor Hugo",
+   "address": "123 Boulevard Victor Hugo, Annaba 23000",
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "pool",
+    "dining",
+    "nightlife"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's largest and newest hotel, home to the 19th-floor Al Pesto, the all-day Feast, a pool bar and the Hugo Lounge Bar with a DJ.",
+   "atmosphere": [
+    "modern",
+    "international"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "families",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true,
+    "dj": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue rows for the hotel's outlets"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "room rates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hugo-lounge-bar",
+   "name": "Hugo Lounge Bar",
+   "name_alt": {
+    "fr": "Hugo Lounge Bar",
+    "ar": "هوغو لاونج بار"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sheraton Annaba",
+   "address": "Sheraton Annaba Hotel, 123 Boulevard Victor Hugo",
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "dj",
+    "dance_floor",
+    "sports_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": "451ec472-c771-5652-af32-4979860e6b70",
+   "short_reason": "The Sheraton's lounge bar with a DJ stand, dance floor, billiards and sports on TV, open until 02:00 on Thursdays and Fridays.",
+   "atmosphere": [
+    "trendy",
+    "social",
+    "late-night"
+   ],
+   "music_entertainment": "DJ stand and dance floor (official); sports screenings",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "couples",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Wed, Sat–Sun 18:00–00:00; Thu–Fri 18:00–02:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "a hotel bar; drinks list not published"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "drinks served and prices",
+     "DJ nights schedule",
+     "entry policy"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-al-pesto",
+   "name": "Al Pesto",
+   "name_alt": {
+    "fr": "Al Pesto",
+    "ar": "آل بيستو"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sheraton Annaba, 19th floor",
+   "address": null,
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "view",
+    "fine_dining"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "be5ff4c3-71eb-537a-aea5-2dfaa01a9489",
+   "short_reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+   "atmosphere": [
+    "elegant",
+    "high-up",
+    "romantic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "business",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Tue–Sat 19:00–23:30; closed Sun and Mon",
+    "opening_days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "basis": "Official: 19th floor, harbour view"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "view": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "menu prices",
+     "booking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-feast",
+   "name": "Feast (Sheraton Annaba)",
+   "name_alt": {
+    "fr": "Feast",
+    "ar": "فيست"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sheraton Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "all_day",
+    "mediterranean",
+    "buffet"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "befcfe05-4a38-5e6d-aa6b-1a44a84f1d4d",
+   "short_reason": "The Sheraton's all-day Mediterranean restaurant with a show kitchen and city views, open 06:30–23:30.",
+   "atmosphere": [
+    "stylish",
+    "busy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 06:30–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sheraton-pool-bar",
+   "name": "Sheraton Annaba Pool Bar",
+   "name_alt": {
+    "fr": "Pool Bar du Sheraton",
+    "ar": "بار المسبح - شيراتون"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sheraton Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "poolside"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Poolside bar serving meals and drinks daily from 10:00 to 23:30, whether or not the pool is open.",
+   "atmosphere": [
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "drinks menu",
+     "access for non-guests"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-seybouse-hotel",
+   "name": "Seybouse Hotel & SPA",
+   "name_alt": {
+    "fr": "Hôtel Seybouse",
+    "ar": "فندق سيبوس"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Boulevard du 1er-Novembre (seafront)",
+   "address": "1 Boulevard du 1er Novembre 1954, Annaba 23000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "bar",
+    "lounge",
+    "spa",
+    "pool"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Long-standing seafront hotel with a bar/lounge, café, poolside bar, spa with sauna, indoor pool and a seasonal outdoor pool.",
+   "atmosphere": [
+    "classic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hotels.com/ho3397383488/seybouse-hotel-spa/",
+     "title": "Seybouse Hotel & SPA - Hotels.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bar name and hours",
+     "whether non-guests can use the bar",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sabri-hotel",
+   "name": "Sabri Hotel",
+   "name_alt": {
+    "fr": "Hôtel Sabri",
+    "ar": "فندق صبري"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Refes Zahouane, Cap de Garde road",
+   "address": "Route du Cap de Garde-plage, Refes Zahouan, Annaba",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "nightclub",
+    "rooftop_restaurant",
+    "pool"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Corniche hotel near La Caroube beach listed with three restaurants (one panoramic on the top floor), a nightclub and a seasonal pool.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "rooftop": true,
+    "dancing": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.travelocity.com/Annaba-Hotels-Sabri-Hotel.h5387920.Hotel-Information",
+     "title": "Sabri Hotel - Travelocity",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "nightclub": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "booking-site amenity listing only"
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether the nightclub operates and its name",
+     "restaurant names",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-el-mountazah",
+   "name": "Hotel El Mountazah (Seraïdi)",
+   "name_alt": {
+    "fr": "Hôtel El Mountazah",
+    "ar": "فندق المنتزه سرايدي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": "Seraidi Village El Mountazah, Annaba 23015",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "pool",
+    "view"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in Seraïdi with an outdoor pool overlooking mountains and the sea, and an on-site restaurant.",
+   "atmosphere": [
+    "mountain",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.uk/Annaba-Hotels-Hotel-El-Mountazah.h37740955.Hotel-Information",
+     "title": "Hotel El Mountazah - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "latest reviews 2020"
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "operating status",
+     "restaurant open to non-guests",
+     "coordinates"
+    ]
+   },
+   "notes": "Listing's 'nearby' section suggests a downtown position, conflicting with the Seraïdi address; verify."
+  },
+  {
+   "id": "dz-annaba-la-caravelle",
+   "name": "La Caravelle",
+   "name_alt": {
+    "fr": "Restaurant La Caravelle",
+    "ar": "مطعم لا كارافيل"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": "Rue Frères Saadane, Annaba",
+   "location": {
+    "lat": 36.9085084,
+    "lng": 7.7752455,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "53d33562-dcfa-5b95-abf3-53ddc17884f2",
+   "short_reason": "Seafood and fish restaurant listed by Petit Futé at moderate prices.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "hours",
+     "menu prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-le-pecheur",
+   "name": "Le Pêcheur",
+   "name_alt": {
+    "fr": "Le Pêcheur",
+    "ar": "لو بيشور"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "About 1.3 km from the Sheraton",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Relaxed restaurant open for lunch and dinner, recommended by the Sheraton among nearby options.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed on Marriott page as nearby dining"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "cuisine (name suggests fish)",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-dar-el-bey",
+   "name": "Dar El Bey",
+   "name_alt": {
+    "fr": "Dar El Bey",
+    "ar": "دار الباي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Central Annaba",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Italian restaurant in central Annaba, open for dinner, listed by the Sheraton among nearby dining.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sunstar-coffee",
+   "name": "Sunstar Coffee",
+   "name_alt": {
+    "fr": "Sunstar Coffee",
+    "ar": "صن ستار كوفي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "About 2.6 km from the Sheraton",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "coffee_house"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee house listed by the Sheraton among nearby options.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": "https://sunstarcoffee.co",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining",
+     "title": "Dining at Sheraton Annaba Hotel (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Annaba-Hotels-Hotel-El-Mountazah.h37740955.Hotel-Information",
+     "title": "Hotel El Mountazah - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "hours",
+     "whether it is a chain with several branches"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-el-kala-national-park",
+   "name": "El Kala National Park (day trip)",
+   "name_alt": {
+    "fr": "Parc national d'El Kala",
+    "ar": "الحظيرة الوطنية للقالة"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "El Tarf",
+   "neighbourhood": "El Tarf wilaya, about an hour east",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "lakes",
+    "birdwatching",
+    "day_trip"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "UNESCO biosphere reserve of over 76,000 ha about an hour east of Annaba, with lakes Tonga and Oubeira, forests and marshes known for birdlife.",
+   "atmosphere": [
+    "wild",
+    "tranquil"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/guide_voyage_lieu/3886-annaba.htm",
+     "title": "Visiter Annaba - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor centre",
+     "access points"
+    ]
+   },
+   "notes": "Located in El Tarf wilaya; listed here as a day trip from Annaba."
+  }
+ ]
+}

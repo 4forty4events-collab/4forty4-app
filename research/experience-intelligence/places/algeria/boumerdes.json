@@ -1,0 +1,1897 @@
+{
+ "city": "boumerdes",
+ "city_name": "Boumerdès",
+ "wilaya": "Boumerdès",
+ "generated": "2026-12-31",
+ "researcher_notes": "Seafront, beaches, Corso forest and Dellys heritage covered. Named restaurants not found in sources (existing rows Khaima Chaye, Il Paradosso and the laser game could not be sourced). One beach club (Ushuaia, Thénia/Zemmouri coast) recorded at low confidence.",
+ "records": [
+  {
+   "id": "dz-boumerdes-seafront",
+   "name": "Boumerdès seafront (front de mer)",
+   "name_alt": {
+    "fr": "Front de mer de Boumerdès",
+    "ar": "الواجهة البحرية لبومرداس"
+   },
+   "record_type": "district",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.7673,
+    "lng": 3.4716,
+    "precision": "approximate",
+    "source_id": "bsb"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "beach",
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The city-centre promenade along a 2 km sandy beach, refreshed in 2024, lined with ice-cream shops, pizzerias and restaurants and busy on summer evenings.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "teenagers",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free promenade; beach services paid"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "kids": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 2,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Beachsearcher/Horizons descriptions of a straight sandy seafront"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hor",
+     "url": "https://www.horizons.dz/2024/06/lete-a-boumerdes/",
+     "title": "L'été à Boumerdès (Horizons, 30 Jun 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "bsb",
+     "url": "https://beachsearcher.fr/fr/beach/12201094/plage-de-boumerdes",
+     "title": "Plage de Boumerdès — Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hor",
+      "bsb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "bsb"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "bsb",
+      "hor"
+     ],
+     "note": "Lively evenings; tourist train 'Zahi' runs along the seafront (2024)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named cafés and restaurants"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-central-beach",
+   "name": "Boumerdès central beach",
+   "name_alt": {
+    "fr": "Plage centrale de Boumerdès",
+    "ar": "الشاطئ المركزي لبومرداس"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.7673,
+    "lng": 3.4716,
+    "precision": "approximate",
+    "source_id": "bsb"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Wide, shallow sandy beach in the city centre with showers, loungers, a café and lifeguards in season.",
+   "atmosphere": [
+    "family",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free sand access; paid beach entrance areas"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "bsb",
+     "url": "https://beachsearcher.fr/fr/beach/12201094/plage-de-boumerdes",
+     "title": "Plage de Boumerdès — Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hor",
+     "url": "https://www.horizons.dz/2024/06/lete-a-boumerdes/",
+     "title": "L'été à Boumerdès (Horizons, 30 Jun 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "bsb",
+      "zb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "bsb"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "bsb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cleanliness"
+    ]
+   },
+   "notes": "Purday row 'Grand Bleu beach' (be96e20b-c557-56dc-ab3c-1a97026ed9ef) sits ~0.1 km away and may be the same or adjacent beach; not linked because names differ."
+  },
+  {
+   "id": "dz-boumerdes-plage-delphine-water-park",
+   "name": "Plage Delphine water play area",
+   "name_alt": {
+    "fr": "Parc aquatique de la plage Delphine",
+    "ar": "الحديقة المائية بشاطئ دلفين"
+   },
+   "record_type": "seasonal_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "beach"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Free summer water games for children set up on Delphine beach in the city centre (2024 season).",
+   "atmosphere": [
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "young_children",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free (2024)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hor",
+     "url": "https://www.horizons.dz/2024/06/lete-a-boumerdes/",
+     "title": "L'été à Boumerdès (Horizons, 30 Jun 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hor"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hor"
+     ],
+     "note": "Free and open to all (2024)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "whether installed in current season",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-plaza-hotel",
+   "name": "Boumerdès Plaza Hotel & Spa",
+   "name_alt": {
+    "fr": "Hôtel Boumerdès Plaza",
+    "ar": "فندق بومرداس بلازا"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Front de mer",
+   "address": "Front de mer, Boumerdès 35000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "spa",
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Four-star seafront hotel with 103 rooms, two restaurants, a spa, a terrace and a seasonal outdoor pool; many rooms face the sea.",
+   "atmosphere": [
+    "seaside",
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "terrace": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://uk.hotels.com/ho3429147104/"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "plaza",
+     "url": "https://uk.hotels.com/ho3429147104/?equalTargetTab=tab-0",
+     "title": "Hôtel Boumerdès Plaza — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "plaza",
+      "zb"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "plaza"
+     ],
+     "note": "Pool open 1 Jul–30 Sep; no bar listed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant access for non-residents",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-le-figuier-beach",
+   "name": "Le Figuier beach",
+   "name_alt": {
+    "fr": "Plage du Figuier",
+    "ar": "شاطئ الفيقييه"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Figuier",
+   "address": null,
+   "location": {
+    "lat": 36.77329,
+    "lng": 3.506367,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "32d6f753-af37-5570-ad62-19bf43e385a9",
+   "short_reason": "Family beach east of the city with fish restaurants nearby.",
+   "atmosphere": [
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "names of fish restaurants"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-les-sablieres-beach",
+   "name": "Les Sablières beach",
+   "name_alt": {
+    "fr": "Plage des Sablières",
+    "ar": "شاطئ لي سابليار"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Family-friendly beach with fish restaurants.",
+   "atmosphere": [
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "restaurant names"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-zemmouri-el-bahri",
+   "name": "Zemmouri El Bahri beach",
+   "name_alt": {
+    "fr": "Plage de Zemmouri El Bahri",
+    "ar": "شاطئ زموري البحري"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.809221,
+    "lng": 3.593416,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "a8f7b9c6-ce8f-5aa5-a3aa-2e060b293779",
+   "short_reason": "Popular seaside resort, formerly Courbet Marine, with tourist complexes and a recreational forest close to the sea.",
+   "atmosphere": [
+    "family",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hor",
+     "url": "https://www.horizons.dz/2024/06/lete-a-boumerdes/",
+     "title": "L'été à Boumerdès (Horizons, 30 Jun 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zb",
+      "hor"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named complexes"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-sghirat-beach",
+   "name": "Sghirat beach",
+   "name_alt": {
+    "fr": "Plage de Sghirat",
+    "ar": "شاطئ الصغيرات"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Thénia",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Developed beach about 1.5 km long at Thénia, between El Karma and Zemmouri.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "sand",
+     "url": "https://sandee.com/algeria/boumerdes/zemmouri/ushuaia-beach-club",
+     "title": "Ushuaia Beach Club — Sandee",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zb",
+      "sand"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-ushuaia-beach-club",
+   "name": "Ushuaia Beach Club",
+   "name_alt": {
+    "fr": "Ushuaia Beach Club",
+    "ar": "نادي أوشوايا الشاطئي"
+   },
+   "record_type": "seasonal_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Thénia / Zemmouri",
+   "address": "Plage Ben Younes (plus code QGQW+G6), Thénia",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "beach"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Summer beach club near Sghirat beach on the Thénia–Zemmouri coast, cited for summer-season events and beach parties.",
+   "atmosphere": [
+    "party",
+    "seaside"
+   ],
+   "music_entertainment": "Summer events and beach parties (no programme found)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "dj": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "sand",
+     "url": "https://sandee.com/algeria/boumerdes/zemmouri/ushuaia-beach-club",
+     "title": "Ushuaia Beach Club — Sandee",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "sand",
+      "zb"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "zb",
+      "sand"
+     ],
+     "note": "Summer events / beach parties; no line-ups found"
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "sand"
+     ],
+     "note": "Directory gives contradictory amenity data"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current operation",
+     "entry fee",
+     "alcohol policy",
+     "music nights",
+     "official social account"
+    ]
+   },
+   "notes": "Unrelated to the Ibiza venue of the same name."
+  },
+  {
+   "id": "dz-boumerdes-corso-forest",
+   "name": "Corso recreational forest",
+   "name_alt": {
+    "fr": "Forêt récréative de Corso",
+    "ar": "الغابة الترفيهية بقورصو"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Corso",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "beach",
+    "family"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Pine forest just over 2 ha with 600 m of beach frontage 3 km west of Boumerdès, with paths, play areas and pony rides.",
+   "atmosphere": [
+    "family",
+    "shaded"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true,
+    "play": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ech",
+     "url": "https://www.echoroukonline.com/boumerdes-la-foret-recreative-de-corso-retrouve-son-lustre-dantan",
+     "title": "Boumerdès : la forêt récréative de Corso retrouve son lustre d'antan (Echorouk, 2012)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hor",
+     "url": "https://www.horizons.dz/2024/06/lete-a-boumerdes/",
+     "title": "L'été à Boumerdès (Horizons, 30 Jun 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ech",
+      "hor"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "ech"
+     ],
+     "note": "2012 renovation: paths, toilets, playgrounds, promenade"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current facilities (main source 2012)",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-casbah-of-dellys",
+   "name": "Casbah of Dellys",
+   "name_alt": {
+    "fr": "Casbah de Dellys",
+    "ar": "قصبة دلس"
+   },
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.913216,
+    "lng": 3.902011,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "9b59711d-655c-5096-acd1-5a4b252f831c",
+   "short_reason": "Largely 16th-century Ottoman old town of about 200–250 historic houses above the sea, damaged in 2003 and under restoration since 2007–2009.",
+   "atmosphere": [
+    "historic",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": null,
+    "basis": "Ottoman houses and walls described by Wikipedia and Algérie360"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpcd",
+     "url": "https://en.wikipedia.org/wiki/Casbah_of_Dellys",
+     "title": "Casbah of Dellys — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360d",
+     "url": "https://www.algerie360.com/la-casbah-de-dellys-entre-legende-et-realite",
+     "title": "La casbah de Dellys, entre légende et réalité (Algérie360, 2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpcd",
+      "a360d"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    },
+    "condition": {
+     "status": "secondary",
+     "source_ids": [
+      "a360d",
+      "wpcd"
+     ],
+     "note": "Earthquake damage 2003; restoration phases 2009–2011"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "which streets are open during works"
+    ]
+   },
+   "notes": "Sidi Omar madrasa and Sidi al-Harfi mausoleum inside; gates Bab al-Aswaf, Bab al-Bustan, Bab al-Qaba'il."
+  },
+  {
+   "id": "dz-boumerdes-port-of-dellys",
+   "name": "Port of Dellys",
+   "name_alt": {
+    "fr": "Port de Dellys",
+    "ar": "ميناء دلس"
+   },
+   "record_type": "district",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915261,
+    "lng": 3.916912,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": "ab6cc93a-1af1-57ed-af4a-5c4026766ea2",
+   "short_reason": "Fishing and commercial port below the casbah, with an old Turkish harbour under Cap Bengut.",
+   "atmosphere": [
+    "working_port",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360d",
+     "url": "https://www.algerie360.com/la-casbah-de-dellys-entre-legende-et-realite",
+     "title": "La casbah de Dellys, entre légende et réalité (Algérie360, 2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zb",
+      "a360d"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "seafood restaurants nearby"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-cap-bengut-lighthouse",
+   "name": "Cap Bengut lighthouse",
+   "name_alt": {
+    "fr": "Phare du Cap Bengut",
+    "ar": "منارة رأس بنقوت"
+   },
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.92231,
+    "lng": 3.893266,
+    "precision": "exact",
+    "source_id": "lh"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "ddf13fb5-72a8-531f-a95b-208aaf1606c5",
+   "short_reason": "Lighthouse on the headland about 2 km east of the Dellys casbah, 63 m above the sea.",
+   "atmosphere": [
+    "coastal",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Interior access not documented",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lh",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpcd",
+     "url": "https://en.wikipedia.org/wiki/Casbah_of_Dellys",
+     "title": "Casbah of Dellys — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360d",
+     "url": "https://www.algerie360.com/la-casbah-de-dellys-entre-legende-et-realite",
+     "title": "La casbah de Dellys, entre légende et réalité (Algérie360, 2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "lh",
+      "a360d"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public access to headland"
+    ]
+   },
+   "notes": "Wikipedia list gives 2010 for the current tower."
+  },
+  {
+   "id": "dz-boumerdes-cap-djinet",
+   "name": "Cap Djinet",
+   "name_alt": {
+    "fr": "Cap Djinet",
+    "ar": "رأس جنات"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.883333,
+    "lng": 3.716667,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "cb7426f1-49d9-57b3-aac3-b5cedd4c5b94",
+   "short_reason": "Cape about 50 km east of Algiers with a fishing port and wild beaches.",
+   "atmosphere": [
+    "wild",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpcdj",
+     "url": "https://www.wikiwand.com/en/articles/Cap_Djinet",
+     "title": "Cap Djinet — Wikipedia (via Wikiwand)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpcdj",
+      "zb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "beach access points"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-zemmouri-mausoleum",
+   "name": "Sidi Ahmed Benabes mausoleum, Zemmouri",
+   "name_alt": {
+    "fr": "Mausolée de Sidi Ahmed Benabes",
+    "ar": "ضريح سيدي أحمد بن عباس"
+   },
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Saint's mausoleum in Zemmouri listed among the wilaya's heritage sites.",
+   "atmosphere": [
+    "spiritual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zb",
+     "url": "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/",
+     "title": "La ville de Boumerdès en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "visiting rules"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

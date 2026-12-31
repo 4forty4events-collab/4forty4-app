@@ -1,0 +1,2800 @@
+{
+ "city": "jijel",
+ "city_name": "Jijel",
+ "wilaya": "Jijel",
+ "generated": "2026-12-31",
+ "researcher_notes": "Coverage leans on press (Algérie360 2014–2018, Al Jazeera 2025, Algérie Nomades 2026) and Wikipedia; Jijel venues (restaurants, cafés, summer beach clubs) are poorly documented online and none could be sourced by name, so no nightlife or restaurant records. Most beach and cave coordinates are approximate inferences from described distances along the RN43 and must be pinned. Cave ticket price conflicts (50 vs 700 DA). Web fetch budget ran out before Commons images and the El Aouana seafront (inaugurated per Radio Algérie) could be checked.",
+ "records": [
+  {
+   "id": "dz-jijel-grottes-merveilleuses",
+   "name": "Grottes merveilleuses (Marvellous Caves)",
+   "name_alt": {
+    "fr": "Grottes merveilleuses de Ziama Mansouriah",
+    "ar": "الكهوف العجيبة"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Dar El Oued, Ziama Mansouriah (Taza national park)",
+   "address": null,
+   "location": {
+    "lat": 36.66,
+    "lng": 5.51,
+    "precision": "approximate"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "adventure"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Limestone caves found in 1917 while cutting the coast road, with stalactites and stalagmites at a steady 18°C; over a million summer visitors.",
+   "atmosphere": [
+    "cool",
+    "spectacular",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "tourists",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 50,
+    "max_dzd": 700,
+    "note": "Sources conflict: 50 DA (Dzair Tube; early-2020s per Algérie Nomades) vs 700 DA adult (Zoom Algérie)"
+   },
+   "hours": {
+    "text": "Reported 10:00–18:00 (Dzair Tube) or 09:00–17:00 (Algérie Nomades); varies by season",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Group entry over a metal footbridge; do not touch formations. Managed by Taza national park.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "distinctiveness": 3,
+    "photogenic": 2,
+    "basis": "Press descriptions of formations; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/grottes-merveilleuses-jijel/",
+     "title": "Algérie Nomades: Grottes merveilleuses de Jijel (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "dzt",
+     "url": "https://www.dzair-tube.dz/en/tourism-in-algeria-marvelous-caves-of-jijel-most-visited-tourist-attraction-photos-video",
+     "title": "Dzair Tube: Marvelous caves of Jijel most visited",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_gp",
+     "url": "https://www.algerie360.com/jijel-les-grottes-merveilleuses-et-le-parc-animalier-destination-privilegiee-des-estivants/",
+     "title": "Algérie360: Grottes merveilleuses et parc animalier (Aug 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_co",
+     "url": "https://www.algerie360.com/jijel-entre-mer-et-montagne-la-corniche-invite-au-voyage/",
+     "title": "Algérie360: Jijel, entre mer et montagne (Jul 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "an",
+      "dzt",
+      "a360_gp"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "dzt",
+      "an",
+      "zoom"
+     ],
+     "note": "conflicting"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "dzt",
+      "an"
+     ],
+     "note": "conflicting"
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_gp",
+      "dzt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current ticket price",
+     "current hours",
+     "exact pin",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-parc-national-taza",
+   "name": "Taza National Park",
+   "name_alt": {
+    "fr": "Parc national de Taza",
+    "ar": "الحظيرة الوطنية لتازة"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "West of Jijel towards Ziama Mansouriah",
+   "address": null,
+   "location": {
+    "lat": 36.6,
+    "lng": 5.5,
+    "precision": "approximate",
+    "source_id": "wp_taza"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "beach"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A 3,807-hectare UNESCO biosphere reserve where cork-oak forest and cliffs drop to the sea, home to endangered Barbary macaques.",
+   "atmosphere": [
+    "wild",
+    "forested",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "basis": "Wikipedia and press: cliffs rising from sea level to over 1,100 m above sand beaches; no photos reviewed"
+   },
+   "links": {
+    "website": "http://www.pntaza.dz",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_taza",
+     "url": "https://en.wikipedia.org/wiki/Taza_National_Park",
+     "title": "Wikipedia: Taza National Park",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_co",
+     "url": "https://www.algerie360.com/jijel-entre-mer-et-montagne-la-corniche-invite-au-voyage/",
+     "title": "Algérie360: Jijel, entre mer et montagne (Jul 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "dzt",
+     "url": "https://www.dzair-tube.dz/en/tourism-in-algeria-marvelous-caves-of-jijel-most-visited-tourist-attraction-photos-video",
+     "title": "Dzair Tube: Marvelous caves of Jijel most visited",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_taza",
+      "zoom",
+      "a360_co"
+     ]
+    },
+    "links": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trail information",
+     "park visitor centre",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-corniche-jijelienne",
+   "name": "Corniche Jijelienne (coast road)",
+   "name_alt": {
+    "fr": "Corniche jijélienne",
+    "ar": "الكورنيش الجيجلي"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "RN43 coast road west of Jijel",
+   "address": null,
+   "location": {
+    "lat": 36.8267,
+    "lng": 5.7668,
+    "precision": "approximate",
+    "source_id": "wp_cor"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "waterfront",
+    "beach"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The rocky, forested coast west of Jijel traced by the RN43, lined with coves, beaches and sea views towards Béjaïa.",
+   "atmosphere": [
+    "scenic",
+    "coastal",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "view": 3,
+    "basis": "Wikipedia and Al Jazeera describe forested massifs above the sea; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_cor",
+     "url": "https://en.wikipedia.org/wiki/Corniche_Jijelienne",
+     "title": "Wikipedia: Corniche Jijelienne",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aj",
+     "url": "https://www.aljazeera.net/travel/2025/10/13/%d8%b9%d9%84%d9%89-%d8%af%d8%b1%d9%88%d8%a8-%d8%a7%d9%84%d8%b5%d8%ae%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d8%ac%d9%8a%d8%ac%d9%84-%d8%ac%d9%88%d9%87%d8%b1%d8%a9",
+     "title": "Al Jazeera Travel: Jijel between mountain and sea (Oct 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_ph",
+     "url": "https://www.algerie360.com/jijel-la-plage-du-grand-phare-numero-1-au-hit-parade-des-plages/",
+     "title": "Algérie360: plage du Grand Phare (Aug 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_cor",
+      "aj"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_cor"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_cor"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "parking points",
+     "summer traffic",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "In summer the coast road is congested (Algérie360 2014)."
+  },
+  {
+   "id": "dz-jijel-grand-phare-ras-el-afia",
+   "name": "Grand Phare lighthouse (Ras El Afia)",
+   "name_alt": {
+    "fr": "Grand Phare de Ras El Afia",
+    "ar": "المنارة الكبيرة رأس العافية"
+   },
+   "record_type": "heritage_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "About 6–8 km west of Jijel off the RN43",
+   "address": null,
+   "location": {
+    "lat": 36.83,
+    "lng": 5.7,
+    "precision": "approximate"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage",
+    "waterfront"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "A 19th-century lighthouse on a sharp peninsula west of Jijel whose silhouette makes the neighbouring beach a sunset favourite.",
+   "atmosphere": [
+    "scenic",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "photography",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Site open; tower closed to visitors (Lighthouse Directory).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "photogenic": 3,
+    "basis": "Algérie360 notes photographers favour its sunset silhouette; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lh",
+     "url": "https://ibiblio.org/lighthouse/dzae.htm",
+     "title": "Lighthouse Directory: Jijel province lighthouses",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_co",
+     "url": "https://www.algerie360.com/jijel-entre-mer-et-montagne-la-corniche-invite-au-voyage/",
+     "title": "Algérie360: Jijel, entre mer et montagne (Jul 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_ph",
+     "url": "https://www.algerie360.com/jijel-la-plage-du-grand-phare-numero-1-au-hit-parade-des-plages/",
+     "title": "Algérie360: plage du Grand Phare (Aug 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aj",
+     "url": "https://www.aljazeera.net/travel/2025/10/13/%d8%b9%d9%84%d9%89-%d8%af%d8%b1%d9%88%d8%a8-%d8%a7%d9%84%d8%b5%d8%ae%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d8%ac%d9%8a%d8%ac%d9%84-%d8%ac%d9%88%d9%87%d8%b1%d8%a9",
+     "title": "Al Jazeera Travel: Jijel between mountain and sea (Oct 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "lh",
+      "a360_co"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "lh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Construction date given as 1865 (Algérie360, builder Charles Salva) or 1871 (Lighthouse Directory)."
+  },
+  {
+   "id": "dz-jijel-plage-grand-phare",
+   "name": "Grand Phare beach",
+   "name_alt": {
+    "fr": "Plage du Grand Phare",
+    "ar": "شاطئ المنارة الكبيرة"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Beside Ras El Afia lighthouse",
+   "address": null,
+   "location": {
+    "lat": 36.83,
+    "lng": 5.7,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A curved, roughly 2 km fine-sand beach beside the lighthouse, one of 22 supervised beaches and a summer favourite.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Beach free; parasols and chairs rented; informal parking attendants (2014)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "sunset": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_ph",
+     "url": "https://www.algerie360.com/jijel-la-plage-du-grand-phare-numero-1-au-hit-parade-des-plages/",
+     "title": "Algérie360: plage du Grand Phare (Aug 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_co",
+     "url": "https://www.algerie360.com/jijel-entre-mer-et-montagne-la-corniche-invite-au-voyage/",
+     "title": "Algérie360: Jijel, entre mer et montagne (Jul 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "bs",
+     "url": "https://beachsearcher.fr/fr/algeria/jijel",
+     "title": "Beach Searcher: Jijel province beaches",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360_ph",
+      "bs"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ph"
+     ],
+     "note": "2014"
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current facilities",
+     "lifeguard season dates",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-la-crique",
+   "name": "La Crique cove",
+   "name_alt": {
+    "fr": "La Crique",
+    "ar": "شاطئ لاكريك"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "RN43 bend near Grand Phare",
+   "address": null,
+   "location": {
+    "lat": 36.83,
+    "lng": 5.71,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A small rocky cove seen from a bend in the RN43, crowded in summer, where young swimmers dive from the rocks.",
+   "atmosphere": [
+    "lively",
+    "rocky"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_ph",
+     "url": "https://www.algerie360.com/jijel-la-plage-du-grand-phare-numero-1-au-hit-parade-des-plages/",
+     "title": "Algérie360: plage du Grand Phare (Aug 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360_ph",
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ph"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "access path safety",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-front-de-mer-kotama",
+   "name": "Kotama seafront (Plage de Casino)",
+   "name_alt": {
+    "fr": "Front de mer de Kotama",
+    "ar": "الواجهة البحرية كتامة"
+   },
+   "record_type": "district",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Kotama, near the city centre",
+   "address": null,
+   "location": {
+    "lat": 36.822,
+    "lng": 5.755,
+    "precision": "approximate"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "beach",
+    "restaurant"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Jijel's town beach and promenade, busy with families on summer nights, with terraces, pizzerias, craft tents and play areas.",
+   "atmosphere": [
+    "lively",
+    "family",
+    "late_night"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers",
+    "young_children"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Parking 100 DA; water 40–50 DA at kiosks (2018)"
+   },
+   "hours": {
+    "text": "Busiest from nightfall into the night in summer (2018)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "late_food": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_ko",
+     "url": "https://www.algerie360.com/jijel-viree-au-front-de-mer-de-kotama/",
+     "title": "Algérie360: Virée au front de mer de Kotama (Aug 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360_ko",
+      "zoom"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ko"
+     ],
+     "note": "2018"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current venues on the promenade",
+     "cleanliness",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Algérie360 (2018) criticised litter and service levels."
+  },
+  {
+   "id": "dz-jijel-hotel-kotama",
+   "name": "Hotel Kotama",
+   "name_alt": {
+    "fr": "Hôtel Kotama",
+    "ar": "فندق كتامة"
+   },
+   "record_type": "permanent_venue",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Kotama seafront",
+   "address": null,
+   "location": {
+    "lat": 36.822,
+    "lng": 5.755,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A seafront hotel on the Kotama front, named after the Berber tribe of the region.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_ko",
+     "url": "https://www.algerie360.com/jijel-viree-au-front-de-mer-de-kotama/",
+     "title": "Algérie360: Virée au front de mer de Kotama (Aug 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_ko"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether operating",
+     "rates",
+     "address",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Only mentioned in passing (Algérie360, 2018)."
+  },
+  {
+   "id": "dz-jijel-hotel-el-bey",
+   "name": "Hotel El Bey Jijel",
+   "name_alt": {
+    "fr": "Hôtel El Bey",
+    "ar": "فندق الباي جيجل"
+   },
+   "record_type": "permanent_venue",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Beach area",
+   "address": "03 partie plage, Jijel 18000",
+   "location": {
+    "lat": 36.81177,
+    "lng": 5.77754,
+    "precision": "exact",
+    "source_id": "hc_bey"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A three-class hotel near the beach in Jijel with a restaurant, gym and free breakfast, rated 7.6/10 by a handful of guests.",
+   "atmosphere": [
+    "practical",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "business"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "About USD 93 a night in an October 2026 listing"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hc_bey",
+     "url": "https://www.hotels.com/ho3428901824/",
+     "title": "Hotels.com: Hotel El Bey Jijel",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hc_bey"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hc_bey"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "DZD rates",
+     "summer rates",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-parc-animalier-kissir",
+   "name": "Kissir animal park",
+   "name_alt": {
+    "fr": "Parc animalier de Kissir",
+    "ar": "حديقة الحيوانات كيسير"
+   },
+   "record_type": "permanent_venue",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "El Aouana, RN43 about 10 km west of Jijel",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 5.67,
+    "precision": "approximate"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "garden",
+    "museum"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "A 24–25 ha animal park opened in 2006 on the coast road, with llamas, bears, monkeys and a small natural-history museum; entry was free with a guided visit.",
+   "atmosphere": [
+    "family",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free entry including guided visit (Algérie360, 2016)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_gp",
+     "url": "https://www.algerie360.com/jijel-les-grottes-merveilleuses-et-le-parc-animalier-destination-privilegiee-des-estivants/",
+     "title": "Algérie360: Grottes merveilleuses et parc animalier (Aug 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360_gp",
+      "zoom"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_gp"
+     ],
+     "note": "2016"
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_gp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_gp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_gp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_gp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_gp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current fee",
+     "animal welfare and current state",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-plage-el-aouana",
+   "name": "El Aouana beach",
+   "name_alt": {
+    "fr": "Plage d'El Aouana",
+    "ar": "شاطئ العوانة"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "El Aouana",
+   "address": null,
+   "location": {
+    "lat": 36.775,
+    "lng": 5.6,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A sand-and-stone beach at El Aouana and the departure point for boat trips to the island offshore.",
+   "atmosphere": [
+    "family",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "aj",
+     "url": "https://www.aljazeera.net/travel/2025/10/13/%d8%b9%d9%84%d9%89-%d8%af%d8%b1%d9%88%d8%a8-%d8%a7%d9%84%d8%b5%d8%ae%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d8%ac%d9%8a%d8%ac%d9%84-%d8%ac%d9%88%d9%87%d8%b1%d8%a9",
+     "title": "Al Jazeera Travel: Jijel between mountain and sea (Oct 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "bs",
+     "url": "https://beachsearcher.fr/fr/algeria/jijel",
+     "title": "Beach Searcher: Jijel province beaches",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "aj",
+      "bs"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "facilities",
+     "boat operators and prices",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-ile-el-aouana",
+   "name": "El Aouana island (Dream Island)",
+   "name_alt": {
+    "fr": "Île d'El Aouana",
+    "ar": "جزيرة العوانة (جزيرة الأحلام)"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Offshore El Aouana",
+   "address": null,
+   "location": {
+    "lat": 36.78,
+    "lng": 5.59,
+    "precision": "approximate"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "beach"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A small island off El Aouana reached by boat, with a secluded beach for swimming.",
+   "atmosphere": [
+    "secluded",
+    "adventurous"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Boat trip from El Aouana beach.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "aj",
+     "url": "https://www.aljazeera.net/travel/2025/10/13/%d8%b9%d9%84%d9%89-%d8%af%d8%b1%d9%88%d8%a8-%d8%a7%d9%84%d8%b5%d8%ae%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d8%ac%d9%8a%d8%ac%d9%84-%d8%ac%d9%88%d9%87%d8%b1%d8%a9",
+     "title": "Al Jazeera Travel: Jijel between mountain and sea (Oct 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "aj",
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "aj"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "aj"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "boat fares",
+     "safety",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-ghar-el-baz",
+   "name": "Ghar El Baz prehistory museum",
+   "name_alt": {
+    "fr": "Ghar El Baz",
+    "ar": "غار الباز"
+   },
+   "record_type": "permanent_venue",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Road to Ziama Mansouriah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A prehistoric cave ('eagle cave') on the road to Ziama Mansouriah, refitted as a museum in 2006.",
+   "atmosphere": [
+    "educational"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location",
+     "whether open",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Single source (Zoom Algérie)."
+  },
+  {
+   "id": "dz-jijel-plage-bazoul",
+   "name": "Bazoul – Beni Belaid beaches",
+   "name_alt": {
+    "fr": "Plages de Bazoul à Béni Belaid",
+    "ar": "شواطئ بازول وبني بلعيد"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "East coast",
+   "address": null,
+   "location": {
+    "lat": 36.85,
+    "lng": 5.93,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "About 23 km of continuous fine sand on the east coast from Bazoul to Beni Belaid, where forest meets the beach.",
+   "atmosphere": [
+    "open",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "bs",
+     "url": "https://beachsearcher.fr/fr/algeria/jijel",
+     "title": "Beach Searcher: Jijel province beaches",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aj",
+     "url": "https://www.aljazeera.net/travel/2025/10/13/%d8%b9%d9%84%d9%89-%d8%af%d8%b1%d9%88%d8%a8-%d8%a7%d9%84%d8%b5%d8%ae%d8%b1-%d9%88%d8%a7%d9%84%d9%85%d9%84%d8%ad-%d8%ac%d9%8a%d8%ac%d9%84-%d8%ac%d9%88%d9%87%d8%b1%d8%a9",
+     "title": "Al Jazeera Travel: Jijel between mountain and sea (Oct 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zoom",
+      "bs"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "camping rules at Beni Belaid",
+     "exact pins",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-plage-sidi-abdelaziz",
+   "name": "Sidi Abdelaziz beach",
+   "name_alt": {
+    "fr": "Plage de Sidi Abdelaziz",
+    "ar": "شاطئ سيدي عبد العزيز"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "East coast",
+   "address": null,
+   "location": {
+    "lat": 36.86,
+    "lng": 6.03,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A beige-sand beach on Jijel's east coast within the Bazoul–Beni Belaid stretch.",
+   "atmosphere": [
+    "open"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "bs",
+     "url": "https://beachsearcher.fr/fr/algeria/jijel",
+     "title": "Beach Searcher: Jijel province beaches",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "bs"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "bs"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "bs"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "bs"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "bs"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "bs"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "facilities",
+     "exact pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-plage-tassoust",
+   "name": "Tassoust beach",
+   "name_alt": {
+    "fr": "Plage de Tassoust",
+    "ar": "شاطئ تاسوست"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Tassoust, east of Jijel",
+   "address": null,
+   "location": {
+    "lat": 36.83,
+    "lng": 5.83,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "a727d24a-8393-4504-9d59-f9b8557d9107",
+   "short_reason": "A beach at Tassoust east of the city, listed among Jijel's other beaches.",
+   "atmosphere": [
+    "open"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-jijel-en-algerie/",
+     "title": "Zoom Algérie: La ville de Jijel",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "cat",
+     "url": "file://engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing catalogue snapshot 2026-12-31",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "facilities",
+     "exact pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-statue-pecheur-place-republique",
+   "name": "Fisherman statue, Place de la République",
+   "name_alt": {
+    "fr": "Statue du pêcheur raccommodant son filet",
+    "ar": "تمثال الصياد ساحة الجمهورية"
+   },
+   "record_type": "heritage_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "City centre, in front of the town hall",
+   "address": null,
+   "location": {
+    "lat": 36.8267,
+    "lng": 5.7668,
+    "precision": "approximate"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A bronze of a fisherman mending his net by sculptor Guglielmi, under old plane trees in front of the town hall.",
+   "atmosphere": [
+    "historic",
+    "urban"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public square"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "walk": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_co",
+     "url": "https://www.algerie360.com/jijel-entre-mer-et-montagne-la-corniche-invite-au-voyage/",
+     "title": "Algérie360: Jijel, entre mer et montagne (Jul 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_co"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_co"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "statue still in place (source 2016)",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-jijel-foret-guerrouch",
+   "name": "Guerrouch cork oak forest",
+   "name_alt": {
+    "fr": "Forêt de Guerrouch",
+    "ar": "غابة قروش"
+   },
+   "record_type": "natural_site",
+   "city": "jijel",
+   "wilaya": "Jijel",
+   "neighbourhood": "Taza national park",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Algeria's largest cork oak forest, inside Taza national park.",
+   "atmosphere": [
+    "forested",
+    "cool"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_taza",
+     "url": "https://en.wikipedia.org/wiki/Taza_National_Park",
+     "title": "Wikipedia: Taza National Park",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_taza"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access points",
+     "trails",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

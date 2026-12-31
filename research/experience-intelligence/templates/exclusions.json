@@ -1,0 +1,146 @@
+{
+ "version": "1.0.0",
+ "generated": "2026-12-31",
+ "description": "Context-based exclusions. Evaluated after templates' own excluded_categories.",
+ "exclusions": [
+  {
+   "id": "X01-family-mode",
+   "when": {
+    "audience_any": [
+     "families",
+     "young_children",
+     "teenagers"
+    ]
+   },
+   "exclude_primary_categories": [
+    "nightclub",
+    "bar",
+    "cabaret"
+   ],
+   "exclude_if": [
+    {
+     "field": "alcohol",
+     "equals": "serves",
+     "and_primary_category_in": [
+      "lounge",
+      "rooftop",
+      "beach_club"
+     ]
+    }
+   ],
+   "reason": "Venues centred on alcohol or late-night dancing."
+  },
+  {
+   "id": "X02-young-children-effort",
+   "when": {
+    "audience_any": [
+     "young_children",
+     "seniors"
+    ]
+   },
+   "exclude_primary_categories": [
+    "hiking",
+    "adventure"
+   ],
+   "exclude_if": [
+    {
+     "field": "entry_requirements",
+     "contains_any": [
+      "steep",
+      "climb",
+      "stairs only",
+      "4x4"
+     ]
+    }
+   ],
+   "reason": "Physical effort and access."
+  },
+  {
+   "id": "X03-low-confidence-autoplan",
+   "when": {
+    "mode": "auto_plan"
+   },
+   "exclude_if": [
+    {
+     "field": "verification.confidence",
+     "equals": "low"
+    },
+    {
+     "field": "verification.operating_status",
+     "equals": "possibly_closed"
+    }
+   ],
+   "reason": "Do not build a plan on places we could not confirm."
+  },
+  {
+   "id": "X04-out-of-season",
+   "when": {
+    "always": true
+   },
+   "exclude_if": [
+    {
+     "field": "verification.operating_status",
+     "equals": "seasonal",
+     "and": "date_outside_season"
+    }
+   ],
+   "reason": "Beach clubs and summer terraces."
+  },
+  {
+   "id": "X05-sahara-summer",
+   "when": {
+    "city_in": [
+     "ghardaia",
+     "timimoun",
+     "djanet",
+     "biskra"
+    ],
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "exclude_primary_categories": [
+    "hiking",
+    "adventure"
+   ],
+   "reason": "Extreme heat; desert circuits run October–April."
+  },
+  {
+   "id": "X06-ramadan-nightlife",
+   "when": {
+    "period": "ramadan"
+   },
+   "exclude_primary_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "beach_club"
+   ],
+   "reason": "Closed or inappropriate during Ramadan."
+  },
+  {
+   "id": "X07-romantic-noise",
+   "when": {
+    "template_group": "romantic"
+   },
+   "exclude_primary_categories": [
+    "gaming",
+    "karting",
+    "theme_park"
+   ],
+   "reason": "Conflicts with a conversation-led date (user can override)."
+  },
+  {
+   "id": "X08-religious-sites-conduct",
+   "when": {
+    "primary_category": "religious_site"
+   },
+   "action": "attach_notice",
+   "notice_en": "Dress modestly; visits outside prayer times; some sites restrict non-Muslim visitors or photography.",
+   "notice_fr": "Tenue correcte ; visites en dehors des heures de prière ; certains lieux limitent l'accès ou les photos.",
+   "notice_ar": "لباس محتشم؛ الزيارة خارج أوقات الصلاة؛ بعض الأماكن تقيّد الدخول أو التصوير."
+  }
+ ]
+}

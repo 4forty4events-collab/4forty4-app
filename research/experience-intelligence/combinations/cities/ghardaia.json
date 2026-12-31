@@ -1,0 +1,323 @@
+{
+ "city": "ghardaia",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-ghardaia-beni-isguen-afternoon-auction",
+   "title": "Beni Isguen guided walk and evening auction",
+   "city": "ghardaia",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "why_it_works": "The guided walk climbs to Boulila for the view, passes the small house museum and ends in Lalla Achou square as the auction starts, so the visit closes on the town's liveliest moment.",
+   "start_time": "15:45",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "role": "main",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-musee-beni-isguen",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-marche-criee-beni-isguen",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 250,
+    "per_person_max_dzd": 500,
+    "basis": "sourced",
+    "note": "Guide fee only (2025 posted prices); watching the auction is free"
+   },
+   "transport": "On foot inside Beni Isguen with the guide; taxi to the Bab Charki gate.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Afternoon guide slot 16:00–18:00 and auction from about 17:00 per traveller reports; same-coordinate pins so walking times are nominal"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "guide afternoon slot",
+    "auction start time",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Béni Isguen guidé et vente à la criée",
+   "title_ar": "جولة بني يزقن ومزاد الدلالة",
+   "memorable_because": "Watching licensed criers auction wool and dates in a square unchanged for centuries.",
+   "weather_note": "Avoid midsummer afternoons; best October–April."
+  },
+  {
+   "id": "combo-ghardaia-valley-morning-ksour",
+   "title": "Morning in the oldest ksour: El Atteuf to Bounoura",
+   "city": "ghardaia",
+   "template_ids": [
+    "solo-culture",
+    "tourism-authentic-local",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "students",
+    "photography"
+   ],
+   "why_it_works": "Starts at the valley's eldest ksar and its sculptural mosque in the cool morning, then works upstream through quiet Bounoura to finish in Ghardaïa's market while it is still busy.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 215,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-el-atteuf",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 8,
+      "km": 4.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-ksar-bounoura",
+     "role": "main",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 3.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-souk-place-rahba",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Guide and taxi fares not sourced in DZD"
+   },
+   "transport": "Taxi between ksour (El Atteuf is about 45 min by local bus 30 from Ghardaïa).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for El Atteuf or Bounoura"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "guide arrangements at El Atteuf",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Matinée dans les plus anciens ksour",
+   "title_ar": "صباح في أقدم القصور"
+  },
+  {
+   "id": "combo-ghardaia-melika-sunset-and-dinner",
+   "title": "Tafilelt, Melika at dusk, dinner at the guesthouse",
+   "city": "ghardaia",
+   "template_ids": [
+    "romantic-sunset",
+    "solo-photography",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "couples",
+    "photography",
+    "tourists"
+   ],
+   "why_it_works": "Contemporary Mozabite building at Tafilelt, then the white tombs of Melika as the light drops over Ghardaïa, and a home-cooked dinner nearby.",
+   "start_time": "sunset-120min",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 205,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-tafilelt-tajdite",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 2.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-cimetiere-melika-sidi-aissa",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-maison-hote-akham",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Guesthouse dinner price not published; 2022 room rate 5,000 DA with breakfast"
+   },
+   "transport": "Short taxi hops; Tafilelt and Melika are on neighbouring hills.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Dinner at the guesthouse must be arranged in advance"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "guesthouse dinner for non-residents",
+    "Melika access rules",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Tafilelt, Melika au crépuscule et dîner",
+   "title_ar": "تافيلالت ومليكة عند الغروب ثم العشاء"
+  },
+  {
+   "id": "combo-ghardaia-dunes-day-out",
+   "title": "Metlili ksar and Sebseb dunes at sunset",
+   "city": "ghardaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups",
+    "photography"
+   ],
+   "why_it_works": "A half-day south of the valley: the cliff-side ksar of Metlili, then the drive on to Sebseb's dunes for camping-style tea and sunset.",
+   "start_time": "13:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 266,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-metlili",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 26,
+      "km": 13.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-dunes-sebseb",
+     "role": "sunset",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Driver or agency fees not sourced in DZD"
+   },
+   "transport": "Private driver or agency 4x4.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "Sebseb dune pin",
+    "operator",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Ksar de Metlili et dunes de Sebseb",
+   "title_ar": "قصر متليلي وكثبان سبسب"
+  }
+ ]
+}

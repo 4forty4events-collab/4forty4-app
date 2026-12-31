@@ -1,0 +1,3356 @@
+{
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "ev-oran-festival-international-rai",
+   "name": "International Raï Music Cultural Festival",
+   "name_alt": {
+    "fr": "Festival culturel international de la musique raï"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late December",
+    "last_known_edition": "2026 (1st international edition, 26–30 December)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "First international edition of a raï music festival in Oran, opened by the Minister of Culture and Arts on 26 December 2026 and scheduled for 26–30 December.",
+   "audience": [
+    "music lovers",
+    "raï fans"
+   ],
+   "price_note": null,
+   "organiser": "Festival commissariat under the Ministry of Culture and Arts",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mxt552tz-le-festival-culturel-international-du-rai-du-26-au-30-decembre",
+     "title": "Le festival culturel international du raï du 26 au 30 décembre",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/arts/my4zuxw6-bendouda-preside-l-ouverture-officielle-de-la-premiere-edition-du-festival-culturel-international-de-la-musique-rai-a-oran",
+     "title": "Bendouda préside l'ouverture officielle de la première édition",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.aps.dz/en/culture/arts/mxtcth3g-oran-to-host-international-cultural-rai-festival-on-26-30-december",
+     "title": "Oran to host International Cultural Rai Festival on 26-30 December",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "recurrence": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "First edition; annual recurrence assumed from the 'festival culturel international' format, not yet shown."
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "whether it becomes annual",
+     "ticketing"
+    ]
+   }
+  },
+  {
+   "id": "ev-sba-festival-national-chanson-rai",
+   "name": "National Raï Song Cultural Festival",
+   "name_alt": {
+    "fr": "Festival culturel national de la chanson raï"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (August 2025; late December 2026)",
+    "last_known_edition": "2026 (15th edition, from 23 December)",
+    "next_known_dates": null
+   },
+   "city": "sidi-bel-abbes",
+   "venue_place_id": null,
+   "venue_name": "Théâtre de plein air Hasni Chakroun (Oran leg, 2025)",
+   "description": "Long-running national raï festival. The 14th edition (August 2025) ran in two parts, Sidi Bel Abbès (7–20 August) then Oran's Hasni Chakroun open-air theatre (to 22 August). The 15th edition started in Sidi Bel Abbès on 23 December 2026.",
+   "audience": [
+    "raï fans",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Ministry of Culture and Arts with the Oran Directorate of Culture and Arts (2025); commissioner Nardjes Zerhouni (2026)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508200222.html",
+     "title": "Oran – Ouverture de la deuxième partie du Festival du Raï",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/arts/mxyvpyp0-organisation-de-la-15e-edition-du-festival-culturel-national-de-la-chanson-rai-a-partir-de-mercredi",
+     "title": "Organisation de la 15e édition du festival culturel national de la chanson raï à partir de mercredi",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "August in 2025, December in 2026: dates move."
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Oran leg 2025 only."
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 venue",
+     "end date of 15th edition"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-fiofa",
+   "name": "Oran International Arab Film Festival (FIOFA)",
+   "name_alt": {
+    "fr": "Festival international d'Oran du film arabe"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "autumn/early winter (October 2025; December 2026)",
+    "last_known_edition": "2026 (14th edition, opened 18 December)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Oran's festival of Arab cinema, awarding the Wihr d'or. The 13th edition ran in October 2025; the 14th opened on 18 December 2026 under the theme 'Oran, port of Arab stories'.",
+   "audience": [
+    "cinephiles",
+    "students"
+   ],
+   "price_note": null,
+   "organiser": "FIOFA commissariat, Ministry of Culture and Arts",
+   "links": {
+    "filmfreeway": "https://filmfreeway.com/OranInternationalArabFilmFestival"
+   },
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mxtgf9qj-mme-bendouda-preside-a-distance-l-ouverture-de-la-14e-edition-du-festival-international-du-film-arabe-d-oran",
+     "title": "Bendouda préside à distance l'ouverture de la 14e édition du FIOFA",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/en/culture/arts/mhnju8du-13th-fiofa-ends-on-high-note-under-minister-bendouda",
+     "title": "13th FIOFA ends on high note",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.arabnews.pk/lifestyle/4-saudi-films-to-screen-at-oran-international-arab-film-festival-3010160",
+     "title": "4 Saudi films to screen at Oran International Arab Film Festival",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://filmfreeway.com/OranInternationalArabFilmFestival",
+     "title": "FIOFA on FilmFreeway",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "October in 2025, December in 2026."
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "screening venues",
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-festival-chanson-oranaise",
+   "name": "Local Festival of Oranese Music and Song",
+   "name_alt": {
+    "fr": "Festival culturel local de la musique et de la chanson oranaise"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (July 2025; December 2026)",
+    "last_known_edition": "2026 (17th edition, December)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": "Salle Es-Saâda",
+   "description": "Local festival and competition for Oran's own song tradition, mixing pioneers and young talents. The 17th edition was under way in December 2026 at the Es-Saâda hall; a July 2025 edition also closed in Oran.",
+   "audience": [
+    "locals",
+    "traditional music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mxhv3ddj-allier-authenticite-et-ouverture-aux-experiences-contemporaines-pour-evaluer-les-candidats",
+     "title": "Festival de la musique et de la chanson oranaise",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202507280322.html",
+     "title": "Oran – Clôture du Festival local de la musique et de la chanson oranaises",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Held July 2025 and December 2026; timing varies."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "exact dates",
+     "organiser"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-festival-musique-moderne-jeunesse",
+   "name": "National Modern Music Festival for Youth",
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (July 2024; December 2025)",
+    "last_known_edition": "2025 (22nd edition, 21–24 December)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Youth band competition with evening shows around the wilaya (Aïn El Turck, Boutlelis, Oued Tlelat). The 22nd edition ran 21–24 December 2025.",
+   "audience": [
+    "young people",
+    "bands"
+   ],
+   "price_note": null,
+   "organiser": "Oran Directorate of Youth and Sports with the League of Cultural and Artistic Activities and ONCI",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/76490",
+     "title": "Oran: Opening of the National Modern Music Festival for Youth",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202407070107.html",
+     "title": "Festival national de musique moderne des jeunes à Oran – Taritine premier prix",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "July 2024, December 2025."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition",
+     "venue"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-spectacles-humoristiques",
+   "name": "Oran Comedy Shows",
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "late August",
+    "last_known_edition": "2025 (1st edition, 25–29 August)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": "Salle de cinéma El Maghreb (conflicting report: Es-Saâda)",
+   "description": "First edition of a five-night stand-up and comedy programme at the El Maghreb cinema hall, 25–29 August 2025.",
+   "audience": [
+    "young adults",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Oran Directorate of Culture with ONCI and the APC, under the wali",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508260178.html",
+     "title": "Ouverture de la première édition des spectacles humoristiques d'Oran",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202508230240.html",
+     "title": "La première édition des Spectacles humoristiques d'Oran du 25 au 29 août",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "s2's headline names cinema Es-Sâada; s1 names El Maghreb: conflict."
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "recurrence": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "Only one edition found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "whether a 2026 edition happened",
+     "venue conflict"
+    ]
+   }
+  },
+  {
+   "id": "ev-constantine-dimajazz",
+   "name": "Dimajazz – Constantine International Jazz Festival",
+   "name_alt": {
+    "fr": "Festival international de jazz de Constantine"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies; December in 2026",
+    "last_known_edition": "2026 (9–12 December)",
+    "next_known_dates": null
+   },
+   "city": "constantine",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Constantine's long-running international jazz festival, with a 'Creative Camp' training strand. The 2026 edition ran 9–12 December with the United States as guest of honour.",
+   "audience": [
+    "jazz fans",
+    "musicians"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tsa-algerie.com/festival-dimajazz-2026-un-trio-de-virtuoses-americains-a-constantine/",
+     "title": "Festival Dimajazz 2026 : un trio de virtuoses américains à Constantine",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://africa.com/apo/united-states-is-guest-country-of-honor-at-2026-dimajazz-international-festival-in-constantine",
+     "title": "United States is guest country of honor at 2026 Dimajazz",
+     "type": "press_release",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.aps.dz/fr/culture/arts/mxjd7w0l-constantine-le-creative-camp-un-espace-de-formation-et-de-creation-au-c%C5%93ur-du-festival-dima-jazz",
+     "title": "Constantine : le Creative Camp au cœur du festival Dima Jazz",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.jazznearyou.com/algeria/festivals/dimajazz-constantine-international-jazz-festival",
+     "title": "Dimajazz directory listing",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://www.echoroukonline.com/dimajazz10e-edition-a-partir-du-14-juin-a-constantine",
+     "title": "Dimajazz 10e édition à partir du 14 juin",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s6",
+     "url": "https://www.algerie360.com/le-14e-dimajazz-du-19-au-24-novembre-a-constantine/",
+     "title": "Le 14e Dimajazz du 19 au 24 novembre",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s5",
+      "s6"
+     ],
+     "note": "December in 2026; earlier editions were held in June (10th) and November (14th)."
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "edition number",
+     "venue",
+     "organiser name",
+     "ticketing"
+    ]
+   }
+  },
+  {
+   "id": "ev-constantine-festival-malouf",
+   "name": "International Malouf Festival",
+   "name_alt": {
+    "fr": "Festival culturel international du malouf"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (December 2024; September 2025)",
+    "last_known_edition": "2025 (13th edition, September)",
+    "next_known_dates": null
+   },
+   "city": "constantine",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "International festival of malouf, Constantine's Arab-Andalusian tradition, with foreign ensembles (Turkey, Syria, Russia in 2025). The 12th edition ran 14–18 December 2024; the 13th in late September 2025.",
+   "audience": [
+    "traditional music fans",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/fr/node/71131",
+     "title": "Ouverture du 13e Festival international du Malouf",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/arts/mfz8fc5i-une-soiree-pleine-de-sonorites-andalouses-et-d-emotion-en-cloture-de-la-13e-edition",
+     "title": "Clôture de la 13e édition",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://news.radioalgerie.dz/fr/node/56563",
+     "title": "Le 12e Festival international du Malouf du 14 au 18 décembre à Constantine",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ],
+     "note": "Dates move between editions."
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition not found",
+     "venue"
+    ]
+   }
+  },
+  {
+   "id": "ev-constantine-festival-inchad",
+   "name": "International Inchad Festival",
+   "kind": "religious_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "spring/early summer",
+    "last_known_edition": "2025 (11th edition, late June)",
+    "next_known_dates": null
+   },
+   "city": "constantine",
+   "venue_place_id": "dz-constantine-theatre-regional",
+   "venue_name": "Théâtre régional Mohamed-Tahar Fergani",
+   "description": "International festival of inchad (religious and spiritual chant) at Constantine's regional theatre. The 10th edition ran 1–5 April 2024; the 11th closed on 30 June 2025.",
+   "audience": [
+    "families",
+    "spiritual music audiences"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202506260694.html",
+     "title": "Ouverture du 11e festival international de l'Inchad",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.horizons.dz/2025/07/horizons-dz-culture-cloture-en-apotheose-du-festival-international-de-linchad/",
+     "title": "Clôture en apothéose du Festival international de l'Inchad",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.horizons.dz/2024/03/festival-international-de-linchad-la-10e-edition-du-1er-au-5-avril/",
+     "title": "La 10e édition du 1er au 5 avril",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commissioner Abdelali Louahouah; Ministry of Culture represented."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition not found"
+    ]
+   }
+  },
+  {
+   "id": "ev-annaba-festival-film-mediterraneen",
+   "name": "Annaba Mediterranean Film Festival",
+   "name_alt": {
+    "fr": "Festival du film méditerranéen d'Annaba"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (September 2025; April 2026)",
+    "last_known_edition": "2026 (6th edition, 24–30 April)",
+    "next_known_dates": null
+   },
+   "city": "annaba",
+   "venue_place_id": null,
+   "venue_name": "Théâtre régional Azzedine Medjoubi and Cinémathèque d'Annaba",
+   "description": "Competitive festival of Mediterranean cinema. The 5th edition ran 24–30 September 2025 (Spain guest of honour); the 6th ran 24–30 April 2026 with 55 films from 20 countries.",
+   "audience": [
+    "cinephiles"
+   ],
+   "price_note": null,
+   "organiser": "Festival commissariat (commissioner Mohamed Allal)",
+   "links": {
+    "filmfreeway": "https://filmfreeway.com/AnnabaMediterranneanFilmFestival"
+   },
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/84342",
+     "title": "Annaba Mediterranean Film Festival: 55 Films from 20 Countries to Compete in 6th Edition",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/71690",
+     "title": "Couronnement des meilleures œuvres de la 5ème édition",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://cineuropa.org/fr/newsdetail/461446",
+     "title": "Cineuropa news item",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://filmfreeway.com/AnnabaMediterranneanFilmFestival",
+     "title": "Annaba Mediterranean Film Festival on FilmFreeway",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Late September in 2025, late April in 2026."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-annaba-festival-bouna-musique",
+   "name": "Bouna National Music Festival",
+   "name_alt": {
+    "fr": "Festival culturel national Bouna pour la musique"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "December (2026)",
+    "last_known_edition": "2026 (18th edition, opened 12 December)",
+    "next_known_dates": null
+   },
+   "city": "annaba",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "National music festival in Annaba with artists from several wilayas; the 18th edition opened on Saturday 12 December 2026.",
+   "audience": [
+    "locals",
+    "music lovers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mxkyc2dd-ouverture-de-la-18e-edition-du-festival-culturel-national-bouna-pour-la-musique-avec-la-participation-d-artistes-de-plusieurs-wilayas",
+     "title": "Ouverture de la 18e édition du festival culturel national Bouna pour la musique",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "organiser",
+     "end date"
+    ]
+   }
+  },
+  {
+   "id": "ev-bejaia-rencontres-cinematographiques",
+   "name": "Béjaïa Film Meetings (RCB)",
+   "name_alt": {
+    "fr": "Rencontres cinématographiques de Béjaïa"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "September",
+    "last_known_edition": "2026 (21st edition, 26 September–1 October)",
+    "next_known_dates": null
+   },
+   "city": "bejaia",
+   "venue_place_id": null,
+   "venue_name": "Cinémathèque de Béjaïa (workshops at the Maison de la Culture)",
+   "description": "Independent film gathering run by the association Project'heurts, with screenings, debates and training workshops. The 20th edition ran in September 2025; the 21st ran 26 September–1 October 2026 with 32 films.",
+   "audience": [
+    "cinephiles",
+    "students",
+    "young filmmakers"
+   ],
+   "price_note": null,
+   "organiser": "Association Project'heurts (artistic director Hakim Abdelfettah)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202609280106.html",
+     "title": "Ouverture de la 21e édition des Rencontres cinématographiques",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/70705",
+     "title": "Clôture de la 20e édition des Rencontres cinématographiques de Bejaïa",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://mediterranee-audiovisuelle.com/algeria-19th-bejaia-rencontres-cinematographiques/?lang=en",
+     "title": "19th Béjaïa Rencontres cinématographiques",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "entry fee"
+    ]
+   }
+  },
+  {
+   "id": "ev-bejaia-festival-international-theatre",
+   "name": "Béjaïa International Theatre Festival (FITB)",
+   "name_alt": {
+    "fr": "Festival international du théâtre de Béjaïa"
+   },
+   "kind": "theatre_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "October",
+    "last_known_edition": "2025 (14th edition)",
+    "next_known_dates": "15–23 October 2026 (announced)"
+   },
+   "city": "bejaia",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "International theatre festival; the 14th edition (October 2025) focused on African theatre. The 15th, billed as the 'edition of the city', was announced for 15–23 October 2026.",
+   "audience": [
+    "theatre lovers",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Commissariat of the Béjaïa International Theatre Festival",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/89626",
+     "title": "Bejaia to Host 15th International Theatre Festival from October 15 to 23",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/72546",
+     "title": "Clôture de la 14e édition",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.fratmat.info/article/2637688/culture/festival-international-du-theatre-de-bejaia-algerie-2025-une-belle-apotheose-entre-hommage-et-celebration-du-theatre-africain",
+     "title": "FITB 2025 : une belle apothéose",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://gehimab.org/FITB_14_2025/Programme_FITB_14_2025.pdf",
+     "title": "Programme FITB 14 (2025)",
+     "type": "programme_pdf",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "next_known_dates": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Announced in March 2026; held status not checked."
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "confirm 15th edition took place",
+     "venues"
+    ]
+   }
+  },
+  {
+   "id": "ev-tizi-ouzou-fete-bijou-ath-yenni",
+   "name": "Ath Yenni Jewellery Festival",
+   "name_alt": {
+    "fr": "Fête du bijou d'Ath Yenni"
+   },
+   "kind": "fair",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late July–early August",
+    "last_known_edition": "2026 (20th edition, 30 July–8 August)",
+    "next_known_dates": null
+   },
+   "city": "tizi-ouzou",
+   "venue_place_id": "dz-tizi-ouzou-beni-yenni-silver",
+   "venue_name": "Ath Yenni (Beni Yenni) village centre",
+   "description": "Summer fair of the silver jewellery made in Ath Yenni (Beni Yenni), organised by the commune's festival committee. The 20th edition was set for 30 July–8 August 2026.",
+   "audience": [
+    "families",
+    "craft buyers",
+    "tourists"
+   ],
+   "price_note": null,
+   "organiser": "Comité communal des fêtes d'Ath Yenni",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202607060631.html",
+     "title": "Fête du bijou d'Ath Yenni – ouverture des inscriptions le 10 juillet",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/baisser-de-rideau-sur-la-fete-du-bijou-de-beni-yenni-30-000-visiteurs-en-une-semaine/",
+     "title": "Baisser de rideau sur la fête du bijou de Beni Yenni",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tsa-algerie.com/ath-yenni-tizi-ouzou-la-fete-du-bijou-berbere-lancee-video/",
+     "title": "Ath Yenni : la fête du bijou berbère lancée",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "next_known_dates": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "exact venue",
+     "confirm 2026 held"
+    ]
+   }
+  },
+  {
+   "id": "ev-tizi-ouzou-raconte-arts",
+   "name": "Raconte-Arts",
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "July (historically)",
+    "last_known_edition": "unclear; a 2022 return was reported",
+    "next_known_dates": null
+   },
+   "city": "tizi-ouzou",
+   "venue_place_id": null,
+   "venue_name": "Rotating Kabyle villages",
+   "description": "Travelling arts festival hosted each summer by a different Kabyle village for nearly twenty years. A 2025 report says it has stopped, with no festival for several years.",
+   "audience": [
+    "artists",
+    "backpackers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://maghrebemergent.news/fr/les-belles-nuits-etoilees-dat-yani-la-culture-renait-en-kabylie/",
+     "title": "Les Belles Nuits Étoilées d'At Yani : la culture renaît en Kabylie",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.middleeasteye.net/features/berber-village-indie-haven-arts-festival-brings-algerians-together",
+     "title": "Berber village indie haven arts festival",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://observalgerie.com/2022/05/08/societe/festival-raconte-arts-retour-kabylie/",
+     "title": "Festival Raconte-Arts : retour en Kabylie",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    },
+    "status": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Reported as no longer held (August 2025)."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "discontinued",
+    "needs_verification": [
+     "year of last edition"
+    ]
+   }
+  },
+  {
+   "id": "ev-tizi-ouzou-belles-nuits-etoilees-at-yani",
+   "name": "Belles Nuits Étoilées of At Yani",
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "late August",
+    "last_known_edition": "2025 (1st edition, 19–23 August)",
+    "next_known_dates": null
+   },
+   "city": "tizi-ouzou",
+   "venue_place_id": "dz-tizi-ouzou-taourirt-mimoun",
+   "venue_name": "Agouni Ahmed, Taourirt El Hedjadj, Aït Lahcène, Aït Larbaâ and Taourirt Mimoun villages",
+   "description": "First edition (19–23 August 2025) of a village arts festival in five At Yani villages: theatre, poetry, music, storytelling and a street-art night.",
+   "audience": [
+    "families",
+    "culture travellers"
+   ],
+   "price_note": null,
+   "organiser": "APC of Aït Yani with the Maison de la Culture Mouloud Mammeri",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://maghrebemergent.news/fr/les-belles-nuits-etoilees-dat-yani-la-culture-renait-en-kabylie/",
+     "title": "Les Belles Nuits Étoilées d'At Yani",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "recurrence": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "Only the first edition found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "2026 edition"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-sila",
+   "name": "Algiers International Book Fair (SILA)",
+   "name_alt": {
+    "fr": "Salon international du livre d'Alger"
+   },
+   "kind": "fair",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late October–early November",
+    "last_known_edition": "2026 (29th edition, 28 October–7 November)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Palais des expositions des Pins Maritimes",
+   "description": "Algeria's biggest book fair, with about 1,500 publishers from 51 countries in 2026. The 29th edition ran 28 October–7 November 2026 at the Pins Maritimes exhibition centre.",
+   "audience": [
+    "readers",
+    "families",
+    "students"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/edition/mvs6izpa-charge-par-le-president-de-la-republique-m-nasri-preside-l-inauguration-de-la-29e-edition-du-sila",
+     "title": "Inauguration de la 29e édition du SILA",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/es/cultura/edicion/mvfh6kac-la-29-%C2%AA-edicion-del-sila-se-celebrara-del-28-de-octubre-al-7-de-noviembre",
+     "title": "La 29.ª edición del SILA del 28 de octubre al 7 de noviembre",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://maghrebemergent.news/fr/sila-2026-affluence-et-retrouvailles-pour-cette-29e-edition/",
+     "title": "SILA 2026 : affluence et retrouvailles",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.aps.dz/fr/culture/edition/mvfl2r60-participation-attendue-de-1-567-editeurs-representant-51-pays",
+     "title": "Participation attendue de 1 567 éditeurs représentant 51 pays",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "entry fee",
+     "organising body name"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-fibda",
+   "name": "Algiers International Comics Festival (FIBDA)",
+   "name_alt": {
+    "fr": "Festival international de la bande dessinée d'Alger"
+   },
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "early October",
+    "last_known_edition": "2026 (18th edition, 1–5 October)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Esplanade de Riadh El Feth",
+   "description": "International comic-book festival with exhibitions, competitions and guest artists. The 17th edition (2025) honoured Egypt; the 18th ran 1–5 October 2026 on the Riadh El Feth esplanade.",
+   "audience": [
+    "families",
+    "comics fans",
+    "young people"
+   ],
+   "price_note": null,
+   "organiser": "FIBDA commissariat (commissioner Salim Brahimi)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.afrik.com/fibda-2026-un-camerounais-et-un-tunisien-sur-le-podium-d-alger-la-bd-congolaise-raconte-sa-survie",
+     "title": "FIBDA 2026 : un Camerounais et un Tunisien sur le podium",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/arts/mg9agq48-bendouda-supervise-l-ouverture-de-la-17e-edition-du-festival-international-de-la-bande-dessinee",
+     "title": "Ouverture de la 17e édition du FIBDA",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Algiers_International_Comics_Festival",
+     "title": "Algiers International Comics Festival – Wikipedia",
+     "type": "encyclopedia",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "entry fee"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-aiff",
+   "name": "Algiers International Film Festival (AIFF)",
+   "name_alt": {
+    "fr": "Festival international du film d'Alger"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "early December",
+    "last_known_edition": "2026 (13th edition, 5–12 December)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-opera-boualem-bessaih",
+   "venue_name": "Opéra d'Alger Boualem Bessaïh (opening)",
+   "description": "Competitive international film festival with a film market (Souk AIFF). The 12th edition ran 4–10 December 2025; the 13th opened at the Algiers Opera on 5 December 2026 and ran to 12 December with the Czech Republic as guest of honour.",
+   "audience": [
+    "cinephiles",
+    "film professionals"
+   ],
+   "price_note": null,
+   "organiser": "AIFF, under the patronage of the Ministry of Culture and Arts",
+   "links": {
+    "official_domain": "https://ficinema.dz"
+   },
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202612070414.html",
+     "title": "Ouverture de la 13e édition du Festival international du film d'Alger",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/75757",
+     "title": "Clôture de la 12e édition du Festival international du film d'Alger",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.ficinema.dz/wp-content/uploads/2025/07/Press-Release-Call-for-Films-12-AIFF-2025.pdf",
+     "title": "Press release – Call for films, 12th AIFF",
+     "type": "official",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Opening venue only."
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "screening venues",
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-festival-europeen-musique",
+   "name": "European Music Festival",
+   "name_alt": {
+    "fr": "Festival européen de musique"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "June",
+    "last_known_edition": "2026 (26th edition, 13–16 June)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-tna-mahieddine-bachtarzi",
+   "venue_name": "Théâtre national algérien Mahieddine Bachtarzi (TNA)",
+   "description": "EU Delegation-run festival of European bands and musicians at the National Theatre. The 25th edition ran 26 June–1 July 2025; the 26th ran 13–16 June 2026.",
+   "audience": [
+    "music lovers",
+    "expats",
+    "young adults"
+   ],
+   "price_note": null,
+   "organiser": "Delegation of the European Union to Algeria",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.horizons.dz/2026/06/ouverture-du-festival-europeen-de-la-musique-au-tna/",
+     "title": "Ouverture du Festival européen de la musique au TNA",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/en/node/88328",
+     "title": "26th Edition of the European Music Festival to Take Place June 13–16 in Algiers",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.eeas.europa.eu/node/465283_en",
+     "title": "Le rideau est tombé sur le 26e Festival européen de musique",
+     "type": "official",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "venue_name": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "organiser": {
+     "status": "official",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "ticket price"
+    ]
+   }
+  },
+  {
+   "id": "ev-national-festival-film-europeen",
+   "name": "European Film Festival in Algeria",
+   "name_alt": {
+    "fr": "Festival du film européen"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (May 2025; November 2026)",
+    "last_known_edition": "2026 (10th edition, 20–26 November)",
+    "next_known_dates": null
+   },
+   "city": "national",
+   "venue_place_id": null,
+   "venue_name": "French, Spanish and Italian cultural institutes (multi-city)",
+   "description": "Festival of recent European films organised by EUNIC Algeria. The 10th edition (20–26 November 2026) showed 17 films in Algiers, Oran, Tlemcen, Constantine and Annaba at the French, Spanish and Italian cultural institutes; earlier editions ran in May.",
+   "audience": [
+    "cinephiles",
+    "students",
+    "expats"
+   ],
+   "price_note": null,
+   "organiser": "EUNIC Algérie, with EU Delegation support",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.eeas.europa.eu/node/469616_ar",
+     "title": "Le cinéma européen à l'honneur dans cinq villes algériennes",
+     "type": "official",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/64236",
+     "title": "9e Festival du film européen : 18 films à l'affiche du 10 au 19 mai",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "venue_name": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "May in 2025, November in 2026."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "per-city venues",
+     "entry policy"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-festival-musique-symphonique",
+   "name": "International Symphonic Music Festival",
+   "name_alt": {
+    "fr": "Festival culturel international de musique symphonique"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late April–early May",
+    "last_known_edition": "2026 (15th edition, 30 April–7 May)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-opera-boualem-bessaih",
+   "venue_name": "Opéra d'Alger Boualem Bessaïh",
+   "description": "International festival of symphonic and chamber music at the Algiers Opera; the 15th edition ran 30 April–7 May 2026 with the Czech Republic as guest of honour.",
+   "audience": [
+    "classical music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/82095",
+     "title": "The 15th International Cultural Festival of Symphony Music",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://mzv.gov.cz/algiers/fr/x15_festival_international_de_musique.html?notify=1",
+     "title": "15e Festival international de musique symphonique 30.4.–7.5.2026",
+     "type": "official_embassy",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "organiser name",
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-festival-chaabi",
+   "name": "National Chaâbi Song Festival",
+   "name_alt": {
+    "fr": "Festival culturel national de la chanson chaâbi"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "March",
+    "last_known_edition": "2026 (15th edition, 9–12 March)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Palais de la Culture Moufdi Zakaria",
+   "description": "National festival of chaâbi, the Algiers popular song tradition. The 14th edition ran in March 2025; the 15th ran 9–12 March 2026 at the Moufdi Zakaria Palace of Culture.",
+   "audience": [
+    "chaâbi fans",
+    "older audiences",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Ministry of Culture and Arts (commissioner Abdelkader Bendameche)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/81381",
+     "title": "Opening of the 15th Edition of the National Cultural Festival of Chaâbi Song",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202503210476.html",
+     "title": "Ouverture de la 14e édition du Festival de la chanson chaâbie",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "entry fee"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-festival-sanaa",
+   "name": "National Andalusian Music Festival 'Sanâa'",
+   "name_alt": {
+    "fr": "Festival culturel national de musique andalouse Sanâa"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "July",
+    "last_known_edition": "2026 (12th edition, announced 4–9 July)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "National festival of Andalusian (sanâa) music associations; the 12th edition, with 14 associations, was announced for 4–9 July 2026 in Algiers.",
+   "audience": [
+    "traditional music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/89450",
+     "title": "14 Andalusian Music Associations to Participate in the 12th Edition of the 'Sanaa' National Festival",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/89311",
+     "title": "Quatorze associations musicales au 12e Festival culturel national de musique andalouse Sanâa",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Read from search-result headlines; article bodies were not retrievable."
+    },
+    "next_known_dates": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Dates from a related Radio Algérie headline (4–9 July)."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "confirm dates",
+     "organiser"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-festivalgerie-andalouse",
+   "name": "International Festival of Andalusian and Ancient Music",
+   "name_alt": {
+    "fr": "Festival culturel international de musique andalouse et des musiques anciennes"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "December (historically)",
+    "last_known_edition": "2018 (13th edition, 18–25 December)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Opéra d'Alger",
+   "description": "International festival of Andalusian and early music at the Algiers Opera; the latest edition found is the 13th, 18–25 December 2018. Algeria's tourism portal lists it with the next date 'to be announced'.",
+   "audience": [
+    "traditional music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tsa-algerie.com/?p=101820",
+     "title": "TSA – 13e Festivalgerie",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/13e-festival-international-de-musique-andalouse-et-des-musiques-anciennes-ahl-el-andalous-et-leurs-invites-ce-soir-a-lopera-dalger/",
+     "title": "13e festival international de musique andalouse et des musiques anciennes",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://visitalgeria.dz/en/events/international-festival-andalusian-music-algiers",
+     "title": "International festival of Andalusian music – Visit Algeria",
+     "type": "official_tourism",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "status": {
+     "status": "official",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "Tourism portal: next date to be announced; no edition after 2018 found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "whether any edition after 2018 took place"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-alge-rire",
+   "name": "Algé'Rire International Comedy Festival",
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (spring or summer)",
+    "last_known_edition": "2025 (7th edition, 17–19 July)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-opera-boualem-bessaih",
+   "venue_name": "Opéra d'Alger Boualem Bessaïh and TNA",
+   "description": "Stand-up comedy festival run by Broshing Events since 2013. The 2024 edition ran 30 April–1 May; the 7th edition ran 17–19 July 2025 at the Algiers Opera and the National Theatre.",
+   "audience": [
+    "young adults",
+    "friends",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Broshing Events",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202507140366.html",
+     "title": "Le 7e festival du rire du 17 au 19 juillet à Alger",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/algerire-2024-le-festival-de-lhumour-revient-a-alger-du-30-avril-au-1er-mai/",
+     "title": "Algé'Rire 2024 : le festival de l'humour revient à Alger",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://fr.allafrica.com/stories/202507220369.html",
+     "title": "La 7e édition du Festival international Algé'Rire s'ouvre à Alger",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Spring in 2024, July in 2025."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition not found in Algiers",
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-ete-en-musique",
+   "name": "L'Été en musique – International Summer Music Festival",
+   "name_alt": {
+    "fr": "Festival culturel international L'Été en musique"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "mid-August",
+    "last_known_edition": "2026 (9th edition, 15–21 August)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-sablettes-promenade",
+   "venue_name": "Promenade des Sablettes",
+   "description": "Free seaside evening concerts on the Sablettes promenade facing the bay. The 9th edition ran 15–21 August 2026 and closed with Bilal Sghir.",
+   "audience": [
+    "families",
+    "young adults",
+    "friends"
+   ],
+   "price_note": "Free (closing concert reported as free)",
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tsa-algerie.com/bilal-sghir-electrise-les-sablettes-pour-la-cloture-de-lete-en-musique/",
+     "title": "Bilal Sghir électrise les Sablettes pour la clôture de l'Été en musique",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.visa-algerie.com/en-images-algerie-une-foule-impressionnante-pour-lete-en-musique-a-alger/",
+     "title": "Une foule impressionnante pour l'Été en musique à Alger",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price_note": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "organiser",
+     "nightly schedule"
+    ]
+   }
+  },
+  {
+   "id": "ev-tipaza-festival-musique-actuelle",
+   "name": "National Festival of Contemporary Music (FCNMA)",
+   "name_alt": {
+    "fr": "Festival culturel national de la musique actuelle"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late August",
+    "last_known_edition": "2026 (14th edition, 27–30 August)",
+    "next_known_dates": null
+   },
+   "city": "tipaza",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "National festival of contemporary music in Tipaza; the 14th edition ran 27–30 August 2026 under the theme 'When music meets history'.",
+   "audience": [
+    "young adults",
+    "summer visitors"
+   ],
+   "price_note": null,
+   "organiser": "Ministry of Culture and Arts with the Wilaya of Tipaza (commissioner Salah Remini)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202608180606.html",
+     "title": "Le 14e Festival culturel national de la Musique actuelle, du 27 au 30 août à Tipaza",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "entry fee"
+    ]
+   }
+  },
+  {
+   "id": "ev-setif-journees-internationales-cinema",
+   "name": "Sétif International Film Days",
+   "name_alt": {
+    "fr": "Journées internationales du cinéma de Sétif"
+   },
+   "kind": "film_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "April (2026)",
+    "last_known_edition": "2026 (6th edition, April)",
+    "next_known_dates": null
+   },
+   "city": "setif",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Five-day international film event in Sétif organised by the municipality; the 6th edition opened in April 2026 with ten countries.",
+   "audience": [
+    "cinephiles",
+    "students"
+   ],
+   "price_note": null,
+   "organiser": "Culture and Tourism Office of the Municipality of Sétif",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/en/node/83365",
+     "title": "Setif Hosts 6th International Film Days with Participation of 10 Countries",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/en/culture/arts/mnrh95gb-sixth-international-film-days-open-with-10-countries-participating",
+     "title": "Sixth International Film Days open with 10 countries",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "exact dates"
+    ]
+   }
+  },
+  {
+   "id": "ev-setif-festival-djemila",
+   "name": "Djemila Arab Song Festival",
+   "name_alt": {
+    "fr": "Festival de la chanson arabe de Djemila"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "August (historically)",
+    "last_known_edition": "2015 (11th edition)",
+    "next_known_dates": null
+   },
+   "city": "setif",
+   "venue_place_id": "dz-setif-djemila-ruins",
+   "venue_name": "Cuicul Roman site, Djemila",
+   "description": "Arab-song festival staged on the Roman ruins of Cuicul at Djemila; the latest edition found is the 11th, which opened on 12 August 2015.",
+   "audience": [
+    "Arab pop fans",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/ouverture-ce-soir-de-la-11e-edition-du-festival-arabe-de-djemila/",
+     "title": "Ouverture ce soir de la 11e édition du festival arabe de Djemila",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/cloture-en-apotheose-du-7e-festival-arabe-de-djemila-saber-erribai-et-fella-ababssa-2-etoiles-dans-le-ciel-de-cuicul/",
+     "title": "Clôture du 7e festival arabe de Djemila",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "status": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "No edition after 2015 found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "whether the festival still runs"
+    ]
+   }
+  },
+  {
+   "id": "ev-tlemcen-festival-hawzi",
+   "name": "National Hawzi Music Festival",
+   "name_alt": {
+    "fr": "Festival culturel national de la musique hawzi"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "varies (December 2024; July 2026)",
+    "last_known_edition": "2026 (15th edition, opened 13 July)",
+    "next_known_dates": null
+   },
+   "city": "tlemcen",
+   "venue_place_id": "dz-tlemcen-grand-bassin",
+   "venue_name": "Grand Bassin (Sahridj Lembada)",
+   "description": "Festival of hawzi, Tlemcen's urban Andalusian-derived song. The 13th edition opened in December 2024; the 15th opened on 13 July 2026 at the Grand Bassin (Sahridj Lembada).",
+   "audience": [
+    "traditional music fans",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mrkf2oca-lancement-de-la-15e-edition-du-festival-culturel-national-de-la-musique-hawzi",
+     "title": "Lancement de la 15e édition du festival culturel national de la musique hawzi",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202412220203.html",
+     "title": "Tlemcen – Coup d'envoi de la 13e édition du Festival de la musique Hawzi",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "December 2024, July 2026."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "end date",
+     "organiser"
+    ]
+   }
+  },
+  {
+   "id": "ev-tlemcen-fete-cerise",
+   "name": "Tlemcen Cherry Festival",
+   "name_alt": {
+    "fr": "Fête de la cerise"
+   },
+   "kind": "food_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "June",
+    "last_known_edition": "2019 (reported)",
+    "next_known_dates": null
+   },
+   "city": "tlemcen",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Local-products and cherry festival in the Tlemcen region, held around the June harvest. The 5th edition (2016) involved the university, the National Park of Tlemcen and the Model Forest association; a 2019 edition was also reported.",
+   "audience": [
+    "families",
+    "food lovers"
+   ],
+   "price_note": null,
+   "organiser": "Partners in 2016: University of Tlemcen, National Park of Tlemcen, Association Forêt Modèle de Tlemcen",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.univ-tlemcen.dz/en/actualites/268/5th-edition-of-the-local-products-festival-and-the-cherry-festival",
+     "title": "5th edition of the local products festival and the cherry festival",
+     "type": "official_university",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerie-eco.com/2019/06/12/tlemcen-celebre-la-fete-de-la-cerise/",
+     "title": "Tlemcen célèbre la fête de la cerise",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "status": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "No edition after 2019 found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "exact commune",
+     "current status"
+    ]
+   }
+  },
+  {
+   "id": "ev-batna-festival-timgad",
+   "name": "Timgad International Cultural Festival",
+   "name_alt": {
+    "fr": "Festival culturel international de Timgad"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "July",
+    "last_known_edition": "2026 (43rd edition, 9–13 July)",
+    "next_known_dates": null
+   },
+   "city": "batna",
+   "venue_place_id": null,
+   "venue_name": "New open-air theatre beside the Timgad archaeological site",
+   "description": "Long-running summer music festival beside the Roman ruins of Timgad. After three years without an edition, the 43rd ran 9–13 July 2026 in a new open-air theatre beside the site.",
+   "audience": [
+    "families",
+    "young adults",
+    "summer visitors"
+   ],
+   "price_note": null,
+   "organiser": "Festival commissariat (commissioner Abdallah Bouguendoura)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mrdrf9pc-edition-speciale-du-festival-international-de-timgad-apres-3-annees-d-absence",
+     "title": "Édition spéciale du festival international de Timgad après 3 années d'absence",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/en/node/90095",
+     "title": "The 43rd Edition of the Timgad International Cultural Festival Officially Kicks Off",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "ticket prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-batna-festival-theatre-amazigh",
+   "name": "National Amazigh Theatre Festival",
+   "name_alt": {
+    "fr": "Festival culturel national du théâtre amazigh"
+   },
+   "kind": "theatre_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "November–December",
+    "last_known_edition": "2025 (14th edition, from about 23 November)",
+    "next_known_dates": null
+   },
+   "city": "batna",
+   "venue_place_id": null,
+   "venue_name": "Théâtre régional Dr Salah-Lombarkia",
+   "description": "National festival of theatre in Tamazight; the 14th edition opened around 23 November 2025 at the Salah-Lombarkia regional theatre in Batna.",
+   "audience": [
+    "theatre lovers",
+    "Amazigh culture audiences"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/es/cultura/artes/micrs4at-inaugurado-en-batna-el-14º-festival-cultural-nacional-de-teatro-amazigh",
+     "title": "Inaugurado en Batna el 14º Festival Cultural Nacional de Teatro Amazigh",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/55929",
+     "title": "Batna : ouverture de la 13ème édition du festival national de théâtre amazigh",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition"
+    ]
+   }
+  },
+  {
+   "id": "ev-djanet-sbeiba",
+   "name": "S'beiba of Djanet",
+   "name_alt": {
+    "fr": "S'beiba"
+   },
+   "kind": "religious_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "Ashura (10 Muharram); June in 2026",
+    "last_known_edition": "2026 (17th festival edition, 22–26 June)",
+    "next_known_dates": null
+   },
+   "city": "djanet",
+   "venue_place_id": null,
+   "venue_name": "Place Tedj Akel, Djanet centre",
+   "description": "Tuareg dance and drumming ritual of the Djanet oasis, running 1–10 Muharram and peaking on Ashura; inscribed by UNESCO as intangible heritage in 2014. A local cultural festival frames it; the 17th edition ran 22–26 June 2026 on Tedj Akel square.",
+   "audience": [
+    "culture travellers",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": "Festival commissariat (commissioner Naceur Bekkar)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202606230217.html",
+     "title": "Ouverture de la 17ème édition du Festival culturel de la S'beiba",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Sebiba",
+     "title": "Sebiba – Wikipedia",
+     "type": "encyclopedia",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.arabnews.com/node/2607766/amp",
+     "title": "A friendly dance competition carries on an ancient Sahara festival tradition",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s3"
+     ],
+     "note": "Tied to Ashura (10 Muharram), so the Gregorian date moves about 11 days earlier each year."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "exact 2027 dates"
+    ]
+   }
+  },
+  {
+   "id": "ev-timimoun-sbua",
+   "name": "Sbuâ of Gourara (Timimoun)",
+   "name_alt": {
+    "fr": "Sbuâ du Gourara"
+   },
+   "kind": "religious_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "Week of the Mawlid (from 12 Rabie El-Awel), ending on the 7th day",
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "timimoun",
+   "venue_place_id": "dz-timimoun-sbua-zawiya-sidi-el-hadj-belkacem",
+   "venue_name": "Zawiya of Sidi El Hadj Belkacem, central Gourara",
+   "description": "Week-long Mawlid pilgrimage of Gourara's Zenata communities, ending on the seventh day in the square of the zawiya of Sidi El Hadj Belkacem; UNESCO intangible heritage since 2015. Thousands of residents and tourists attend.",
+   "audience": [
+    "culture travellers",
+    "pilgrims",
+    "families"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ich.unesco.org/en/RL/00667",
+     "title": "Sbuâ, annual pilgrimage to the zawiya of Sidi El Hadj Belkacem in Gourara",
+     "type": "unesco",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/le-mois-hegirien-rabie-el-awel-une-periode-sacree-dans-la-wilaya-dadrar/",
+     "title": "Le mois hégirien Rabie El-Awel, une période sacrée dans la wilaya d'Adrar",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Seventh day after the Mawlid (12 Rabie El-Awel); Gregorian date moves each year."
+    },
+    "venue_name": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "2027 Gregorian dates",
+     "visitor guidance"
+    ]
+   }
+  },
+  {
+   "id": "ev-timimoun-festival-ahellil",
+   "name": "National Ahellil Festival",
+   "name_alt": {
+    "fr": "Festival culturel national d'Ahellil"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "late December",
+    "last_known_edition": "2026 (18th edition, from about 26 December)",
+    "next_known_dates": null
+   },
+   "city": "timimoun",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "National festival of ahellil, the sung poetry tradition of Gourara. The 17th edition closed in December 2025; the 18th opened around 26 December 2026 with more than 40 troupes.",
+   "audience": [
+    "culture travellers",
+    "traditional music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/my5xejy3-plus-de-40-troupes-participantes-au-18e-festival-culturel-national-d-ahellil",
+     "title": "Plus de 40 troupes participantes au 18e festival culturel national d'Ahellil",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/arts/mjpx1oiv-cloture-de-la-17e-edition-du-festival-culturel-national-d-ahellil-avec-la-distinction-des-laureats",
+     "title": "Clôture de la 17e édition du festival d'Ahellil",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "venue",
+     "organiser"
+    ]
+   }
+  },
+  {
+   "id": "ev-timimoun-festival-tourisme-saharien",
+   "name": "International Saharan Tourism Festival (FITS)",
+   "name_alt": {
+    "fr": "Festival international du tourisme saharien"
+   },
+   "kind": "cultural_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "early December",
+    "last_known_edition": "2025 (7th edition, 4–6 December)",
+    "next_known_dates": null
+   },
+   "city": "timimoun",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Ministry of Tourism showcase for the Saharan season, with more than 800 participants; the 7th edition ran 4–6 December 2025.",
+   "audience": [
+    "tourism professionals",
+    "travellers"
+   ],
+   "price_note": null,
+   "organiser": "Ministry of Tourism and Handicrafts",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerie-eco.com/2025/11/26/timimoun-entre-authenticite-et-hospitalite-accueille-le-festival-international-du-tourisme-saharien/",
+     "title": "Timimoun accueille le festival international du tourisme saharien",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/en/node/75270",
+     "title": "Saharan Tourism Festival: A Strategic Event for Promoting Algeria as a Destination",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.dzevent.com/events/fits-international-saharan-tourism-festival/",
+     "title": "FITS – dzevent listing",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2026 edition",
+     "public programme"
+    ]
+   }
+  },
+  {
+   "id": "ev-timimoun-festival-montgolfiere",
+   "name": "Timimoun Hot-Air Balloon Festival",
+   "name_alt": {
+    "fr": "Festival de la montgolfière de Timimoun"
+   },
+   "kind": "other",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "late October–early November",
+    "last_known_edition": "2026 (1st edition, 28 October–2 November)",
+    "next_known_dates": null
+   },
+   "city": "timimoun",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "First edition of a hot-air balloon festival with desert flights and night shows, 28 October–2 November 2026, with the Algerian air sports federation and local associations.",
+   "audience": [
+    "travellers",
+    "families",
+    "photographers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/festival-montgolfiere-timimoun-2026/",
+     "title": "Festival de la montgolfière Timimoun 2026",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tsa-algerie.com/tourisme-saharien-spectacle-inedit-de-montgolfieres-dans-le-ciel-de-timimoun/",
+     "title": "Spectacle inédit de montgolfières dans le ciel de Timimoun",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "recurrence": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "First edition only."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "uncertain",
+    "needs_verification": [
+     "organiser",
+     "whether it recurs",
+     "flight prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-ghardaia-fete-tapis",
+   "name": "Ghardaïa National Carpet Festival",
+   "name_alt": {
+    "fr": "Fête nationale du tapis"
+   },
+   "kind": "fair",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "March",
+    "last_known_edition": "2018 (50th edition, 17–22 March)",
+    "next_known_dates": null
+   },
+   "city": "ghardaia",
+   "venue_place_id": null,
+   "venue_name": "Palais des expositions de Ghardaïa",
+   "description": "Long-running March fair of M'zab carpets with an exhibition-sale at the exhibition centre and parades. The latest edition found is the 50th, 17–22 March 2018.",
+   "audience": [
+    "craft buyers",
+    "culture travellers"
+   ],
+   "price_note": null,
+   "organiser": "Organising committee with the Wilaya of Ghardaïa (2018)",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/ghardaia-50eme-edition-de-fete-nationale-tapis-17-22-mars/",
+     "title": "Ghardaïa : 50ème édition de la fête nationale du tapis, 17–22 mars",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/ghardaia-coup-denvoi-de-la-48eme-edition-de-la-fete-nationale-du-tapis/",
+     "title": "Coup d'envoi de la 48ème édition",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.wipo.int/en/web/office-algeria/w/news/2026/preserving-the-art-of-the-gharda%C3%AFa-carpet-an-ancestral-craft-at-the-heart-of-algeria-s-cultural-heritage",
+     "title": "Preserving the Art of the Ghardaïa Carpet (WIPO Algeria, 2026)",
+     "type": "official_intl_org",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "status": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "No edition after 2018 found; carpet craft itself documented in 2026 (s3)."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "whether editions continued after 2018"
+    ]
+   }
+  },
+  {
+   "id": "ev-bechar-festival-diwane",
+   "name": "International Diwane Music Festival",
+   "name_alt": {
+    "fr": "Festival international de la musique Diwane"
+   },
+   "kind": "music_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "October (announced 10th edition)",
+    "last_known_edition": "10th edition announced (year not confirmed)",
+    "next_known_dates": null
+   },
+   "city": "bechar",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Festival of diwane (Algerian gnawa) music in Béchar, with youth competitions and tributes to women musicians. A 10th edition was announced for October; no recent edition was confirmed.",
+   "audience": [
+    "gnawa/diwane fans",
+    "culture travellers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/fr/node/23007",
+     "title": "La 10e édition du Festival international de la musique Diwane en octobre prochain à Béchar",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/hommage-a-des-femmes-musiciennes-au-festival-de-la-musique-diwane-a-bechar/",
+     "title": "Hommage à des femmes musiciennes au festival de la musique diwane à Béchar",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/9eme-festival-diwan-la-jeune-scene-de-la-musique-diwan-recompensee/",
+     "title": "9ème festival diwan",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "last_known_edition": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Headline only; article body and date not retrievable."
+    },
+    "status": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "No dated recent edition found."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "year of last edition",
+     "current status",
+     "venue"
+    ]
+   }
+  },
+  {
+   "id": "ev-national-yennayer",
+   "name": "Yennayer – Amazigh New Year",
+   "name_alt": {
+    "fr": "Yennayer, Nouvel An amazigh"
+   },
+   "kind": "cultural_festival",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": "12 January (festivities around 11–13 January)",
+    "last_known_edition": "January 2026 (Yennayer 2976; official festivities in Béni Abbès)",
+    "next_known_dates": "12 January 2027 (Yennayer 2977)"
+   },
+   "city": "national",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "National holiday (12 January) for the Amazigh New Year, with official festivities hosted by a different wilaya each year (Béni Abbès for Yennayer 2976 in January 2026) and celebrations in Kabylie, the Aurès and nationwide.",
+   "audience": [
+    "families",
+    "everyone"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/fr/node/76581",
+     "title": "Nouvel an amazigh : un riche programme arrêté pour les festivités nationales à Béni-Abbès",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/fr/culture/patrimoine/mkbln3d3-yennayer-un-evenement-federateur-inscrit-dans-la-profondeur-historique-et-culturelle-de-la-nation-algerienne",
+     "title": "Yennayer, un événement fédérateur",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.ennaharonline.com/fr/algerie-lancement-des-festivites-officielles-et-nationales-du-nouvel-an-amazigh-2976/",
+     "title": "Lancement des festivités officielles et nationales du Nouvel an amazigh 2976",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    },
+    "typical_period": {
+     "status": "verified",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Host wilaya of the official festivities rotates."
+    },
+    "last_known_edition": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "2027 host wilaya",
+     "city-level programmes"
+    ]
+   }
+  }
+ ]
+}

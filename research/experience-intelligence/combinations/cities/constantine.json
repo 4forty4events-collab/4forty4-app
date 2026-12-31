@@ -1,0 +1,533 @@
+{
+ "city": "constantine",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-constantine-bridges-and-gorge-walk",
+   "title": "Palace, medina and the bridges walk",
+   "title_fr": "Palais, médina et promenade des ponts",
+   "title_ar": "القصر والمدينة العتيقة وجولة الجسور",
+   "city": "constantine",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-photography",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "memorable_because": "You cross the gorge on foot twice — on a 2.4 m-wide footbridge and on a 1912 suspension bridge — and end above it all at sunset.",
+   "why_it_works": "Starts indoors at the palace in the morning, walks downhill through the Souika to the footbridges, then climbs to the Monument aux Morts for late-afternoon light, which Hostelworld recommends.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "summer",
+    "winter"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-palais-ahmed-bey",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 8,
+      "km": 0.49,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-souika",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.34,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-mellah-slimane-footbridge",
+     "role": "walk",
+     "dwell_minutes": 20,
+     "alternatives": [
+      "dz-constantine-sidi-rached-viaduct"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 12,
+      "km": 0.71,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-constantine-sidi-mcid-bridge",
+     "role": "main",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.31,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 5,
+     "place_id": "dz-constantine-monument-aux-morts",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 200,
+    "per_person_max_dzd": 600,
+    "basis": "sourced_estimate",
+    "note": "Palace entry about 200 DA to 'a few hundred dinars' (Generation Voyage, Hostelworld); bridges and monument free; food extra"
+   },
+   "transport": "On foot; the climb from Sidi M'Cid to the monument is steep — a taxi is an option.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Palace often closed Fridays (Hostelworld); exact hours unpublished."
+   },
+   "weather_note": "Exposed and windy on the bridges; avoid in storms.",
+   "confidence": "medium",
+   "needs_verification": [
+    "palace opening hours",
+    "Mellah Slimane lift operation"
+   ]
+  },
+  {
+   "id": "combo-constantine-sunset-dinner-lounge",
+   "title": "Gorge sunset, shared-plate dinner, cocktail lounge",
+   "title_fr": "Coucher de soleil sur les gorges, dîner à partager, lounge",
+   "title_ar": "غروب فوق الخوانق وعشاء مشترك وصالة كوكتيل",
+   "city": "constantine",
+   "template_ids": [
+    "romantic-evening",
+    "romantic-sunset",
+    "romantic-anniversary",
+    "celebration-special-occasion"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "friends"
+   ],
+   "memorable_because": "Golden light over the Rhumel gorge, then a long Lemlema dinner and a late drink in one of the city's few cocktail lounges.",
+   "why_it_works": "Jannah opens at 19:00 and the Touareg Lounge stays open until midnight in the same hotel, so after the taxi from the viewpoint no further transport is needed.",
+   "start_time": "sunset-60min",
+   "best_days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-monument-aux-morts",
+     "role": "sunset",
+     "dwell_minutes": 50,
+     "alternatives": [
+      "dz-constantine-sidi-mcid-bridge"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 3.12,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-jannah-restaurant",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-qasar-restaurant"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-touareg-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 75,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Marriott does not publish menu prices"
+   },
+   "transport": "Taxi from the monument to the Marriott (south of the centre); the two last stops are in the same hotel.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Jannah Tue–Sat 19:00–23:30; Touareg daily 15:30–00:00 (official)."
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "reservation at Jannah"
+   ]
+  },
+  {
+   "id": "combo-constantine-museum-lunch-mosque",
+   "title": "Cirta museum, terrace lunch, Emir Abdelkader Mosque",
+   "title_fr": "Musée Cirta, déjeuner en terrasse, mosquée Émir Abdelkader",
+   "title_ar": "متحف سيرتا وغداء ثم مسجد الأمير عبد القادر",
+   "city": "constantine",
+   "template_ids": [
+    "family-educational",
+    "family-multigenerational",
+    "solo-culture",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "families",
+    "seniors",
+    "tourists",
+    "solo"
+   ],
+   "memorable_because": "Numidian and Roman finds in the morning and the scale of a 107 m-minaret mosque in the afternoon.",
+   "why_it_works": "The museum is a morning visit; Qasar's lunch service starts at 12:30; the mosque is best visited mid-afternoon outside prayer times.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-cirta-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 1.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-qasar-restaurant",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "alternatives": [
+      "dz-constantine-novotel-massinissa"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 4,
+      "km": 1.23,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-emir-abdelkader-mosque",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum entry 'a few hundred dinars' (Hostelworld); lunch prices unpublished"
+   },
+   "transport": "Short taxi rides; tram serves Emir Abdelkader station (Wikipedia).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Qasar lunch 12:30–15:00 (official); museum hours unverified; avoid prayer times at the mosque."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "mosque visitor hours"
+   ]
+  },
+  {
+   "id": "combo-constantine-old-town-flavours",
+   "title": "Great Mosque, Souika lanes, djouzia and a gorge-view lunch",
+   "title_fr": "Grande Mosquée, ruelles de la Souika, djouzia et déjeuner face aux gorges",
+   "title_ar": "الجامع الكبير وأزقة السويقة والجوزية وغداء مطل على الخوانق",
+   "city": "constantine",
+   "template_ids": [
+    "tourism-authentic-local",
+    "lifestyle-food-discovery",
+    "solo-exploration",
+    "friends-food-crawl"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "friends",
+    "couples"
+   ],
+   "memorable_because": "The smell of ground coffee in Rahbet El Djemal, honey-walnut nougat by the footbridge and a traditional lunch above the cliffs.",
+   "why_it_works": "All four stops sit along rue Larbi Ben M'hidi and the Mellah Slimane end of the old town, within a short walk.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-great-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.26,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-souika",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.34,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-djawziyat",
+     "role": "dessert",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.07,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-constantine-igherssan",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "Igherssan rated €€ by Petit Futé; no published prices"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for Igherssan or Djawziyat."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Igherssan lunch hours",
+    "Djawziyat address"
+   ]
+  },
+  {
+   "id": "combo-constantine-tiddis-half-day",
+   "title": "Half-day to the Roman ruins of Tiddis",
+   "title_fr": "Demi-journée aux ruines romaines de Tiddis",
+   "title_ar": "نصف يوم في آثار تيديس الرومانية",
+   "city": "constantine",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "solo-photography",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography",
+    "tourists"
+   ],
+   "memorable_because": "A Roman town terraced up a red mountainside, with almost no one else there.",
+   "why_it_works": "Tiddis needs a morning by car or taxi; on the way back into the centre, the cable car's Tatache station lets you finish by crossing the gorge in a cabin.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-tiddis",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 27,
+      "km": 15.67,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-cable-car",
+     "role": "activity",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Taxi fare is negotiated (Generation Voyage); cable car fare unpublished"
+   },
+   "transport": "Car with driver or negotiated taxi, about 30 km each way.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Site and cable car hours unpublished."
+   },
+   "weather_note": "No shade at Tiddis; avoid summer midday.",
+   "confidence": "medium",
+   "needs_verification": [
+    "site opening hours",
+    "cable car hours and fare"
+   ]
+  },
+  {
+   "id": "combo-constantine-centre-evening-novotel",
+   "title": "Viaduct stroll, hotel dinner and a drink in the centre",
+   "title_fr": "Balade sur le viaduc, dîner et verre au centre",
+   "title_ar": "نزهة على الجسر وعشاء ومشروب في وسط المدينة",
+   "city": "constantine",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "romantic-affordable",
+    "tourism-first-time"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "business",
+    "tourists"
+   ],
+   "memorable_because": "The 27 arches of Sidi Rached at dusk, then an easy evening in the centre without a taxi.",
+   "why_it_works": "The viaduct, Massinissa restaurant and Le Gourmet Bar are within walking distance; the Novotel bar is open daily.",
+   "start_time": "18:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-sidi-rached-viaduct",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 12,
+      "km": 0.67,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-novotel-massinissa",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-novotel-gourmet-bar",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "alternatives": [
+      "dz-constantine-ibis-bar"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Hostelworld: hotel-bar beer around 1,000 DZD; dinner prices unpublished"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bar open daily (official) but closing time unpublished; restaurant hours unpublished."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Massinissa dinner hours",
+    "bar closing time"
+   ]
+  }
+ ]
+}

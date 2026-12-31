@@ -1,0 +1,144 @@
+{
+ "city": "djanet",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-djanet-djanet-day-oasis-and-crying-cows",
+   "title": "Djanet day: the oasis, Erg Admer and the crying cows",
+   "city": "djanet",
+   "template_ids": [
+    "tourism-first-time",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "why_it_works": "A first, short day near town: the palm grove in the morning, the 7,000-year-old engravings about 25 km out, then the dunes beside them for sunset.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 310,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-djanet-djanet-oasis-oued-idjeriou",
+     "role": "opener",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-djanet-vache-qui-pleure",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-djanet-erg-admer",
+     "role": "sunset",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Agency day rate not sourced"
+   },
+   "transport": "Agency 4x4 with guide (mandatory).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No fixed hours; depends on agency programme"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "travel times (no pins for engravings or erg)",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Journée à Djanet : oasis, Erg Admer et Vache qui pleure",
+   "title_ar": "يوم في جانت: الواحة وعرق أدمر والبقرة الباكية"
+  },
+  {
+   "id": "combo-djanet-tadrart-red-dunes-day",
+   "title": "Tadrart day: canyons and the red dunes of Tin Merzouga",
+   "city": "djanet",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "romantic-sunset"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "photography"
+   ],
+   "why_it_works": "One day of a multi-day Tadrart circuit: arches and rock art by day, then the reddest dunes for sunset and a bivouac.",
+   "start_time": "08:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 440,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-djanet-tadrart-rouge",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-djanet-tin-merzouga-dunes",
+     "role": "sunset",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Multi-day agency circuits; no DZD prices sourced"
+   },
+   "transport": "Agency 4x4 with guide, driver and cook (mandatory).",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "distance from Djanet",
+    "usually part of a 3–5 day circuit",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Journée Tadrart : canyons et dunes rouges de Tin Merzouga",
+   "title_ar": "يوم في تادرارت: الأخاديد وكثبان تين مرزوقة"
+  }
+ ]
+}

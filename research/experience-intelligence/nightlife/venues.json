@@ -1,0 +1,3996 @@
+{
+ "generated": "2026-12-31",
+ "note": "Index of permanent evening/nightlife venues. Full records live in places/algeria/{city}.json under the same id.",
+ "count": 62,
+ "records": [
+  {
+   "id": "dz-algiers-sheraton-1001-nuits",
+   "name": "1001 Nuits (Sheraton Club des Pins)",
+   "city": "algiers",
+   "neighbourhood": "Club des Pins, Staouéli",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "bar",
+    "hotel"
+   ],
+   "atmosphere": [
+    "festive",
+    "live_band",
+    "resort"
+   ],
+   "music_entertainment": "Nightly live music (official); repertoire from traditional Algerian songs to rock and pop (secondary)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "couples",
+    "birthdays",
+    "tourists"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Sat 22:00–01:30; closed Sunday",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "51b2d914-590c-57e5-a423-fe1cee61049a",
+   "location": {
+    "lat": 36.768,
+    "lng": 2.874,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "prices",
+    "dress code",
+    "entry policy for non-guests",
+    "exact coordinates",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining",
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://www.tripadvisor.com/Attractions-g293718-Activities-c20-Algiers_Algiers_Province.html"
+   ]
+  },
+  {
+   "id": "dz-algiers-sofitel-bar-oasis",
+   "name": "Bar Oasis (Sofitel Algiers Hamma Garden)",
+   "city": "algiers",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "lounge",
+    "live_music",
+    "hotel"
+   ],
+   "atmosphere": [
+    "art_deco",
+    "elegant",
+    "calm"
+   ],
+   "music_entertainment": "Live piano during cocktail hour (official)",
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "business",
+    "tourists",
+    "friends"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Hotel bar; one guide describes Sofitel cocktails as roughly USD 10–15 (secondary, not a price list)"
+   },
+   "hours": {
+    "text": "Daily 07:00–00:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540/B001.bar.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "3f5335ba-f704-57d9-a19b-3d4e05b0d696",
+   "location": {
+    "lat": 36.7489,
+    "lng": 3.0717,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "price in DZD",
+    "exact coordinates",
+    "dress code",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://sofitel.accor.com/en/hotels/1540/B001.bar.html",
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-marriott-champions-tavern",
+   "name": "Champions Tavern (Algiers Marriott Bab Ezzouar)",
+   "city": "algiers",
+   "neighbourhood": "Bab Ezzouar",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel",
+    "restaurant"
+   ],
+   "atmosphere": [
+    "sports_bar",
+    "lively",
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "New Year's Eve 2026 party at the bar was priced 15,000 DZD per person (event price, not regular)"
+   },
+   "hours": {
+    "text": "Daily 16:30–01:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.marriott.com/hotels/hotel-information/restaurant/algmc-algiers-marriott-hotel-bab-ezzouar/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "ecac2dbc-74f7-4174-b7c1-b99074b4a4c9",
+   "location": {
+    "lat": 36.724,
+    "lng": 3.1855,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "regular drink prices",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/hotels/hotel-information/restaurant/algmc-algiers-marriott-hotel-bab-ezzouar/",
+    "https://voyagerdz.com/reveillon-2027-alger-prix-hotels/"
+   ]
+  },
+  {
+   "id": "dz-algiers-pianopiano",
+   "name": "PianoPiano.dz",
+   "city": "algiers",
+   "neighbourhood": "Riadh El Feth – Bois des Arcades, El Madania",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "restaurant",
+    "lounge",
+    "nightclub"
+   ],
+   "atmosphere": [
+    "pine_terrace",
+    "festive",
+    "cosmopolitan"
+   ],
+   "music_entertainment": "Parties ('soirées') on the Lounge floor (official); DJ sets and live performances (directory)",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups",
+    "birthdays"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sat–Thu from 12:00, Fri from 15:00; bar open late (official). Directory: club hours ~22:00–04:00/05:00 at weekends",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Online booking request on pianopiano.dz, confirmed by email; infoline +213 77 666 4444",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://www.pianopiano.dz/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "c95936cb-d8e0-4616-9d4e-de4fcf08ee50",
+   "location": {
+    "lat": 36.7445,
+    "lng": 3.0735,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "Lounge floor reopening date (official site: under renovation)",
+    "prices",
+    "dress code",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.pianopiano.dz/",
+    "https://kupi.com/en/explore/algeria/algiers/piano-piano",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-golden-tulip-360-rooftop",
+   "name": "360° Rooftop (Golden Tulip Opera Alger)",
+   "city": "algiers",
+   "neighbourhood": "Ouled Fayet",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "hotel",
+    "lounge"
+   ],
+   "atmosphere": [
+    "panoramic",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.736,
+    "lng": 2.928,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "prices",
+    "alcohol (only mocktails mentioned)",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger"
+   ]
+  },
+  {
+   "id": "dz-algiers-holiday-inn-bar-la-terrasse",
+   "name": "Bar La Terrasse (Holiday Inn Chéraga Tower)",
+   "city": "algiers",
+   "neighbourhood": "Chéraga",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "lounge",
+    "hotel"
+   ],
+   "atmosphere": [
+    "terrace",
+    "greenery",
+    "after_work"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business",
+    "couples"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 16:00–01:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/us/en/cheraga-alger/algct/hoteldetail/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.761,
+    "lng": 2.958,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "alcohol",
+    "prices",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.ihg.com/holidayinn/hotels/us/en/cheraga-alger/algct/hoteldetail/dining"
+   ]
+  },
+  {
+   "id": "dz-algiers-mercure-caxine-lounge",
+   "name": "Caxine Lounge (Mercure Alger Palais des Congrès)",
+   "city": "algiers",
+   "neighbourhood": "Aïn Benian",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "hotel"
+   ],
+   "atmosphere": [
+    "sea_view",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://all.accor.com/hotel/9817/index.en.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.797,
+    "lng": 2.915,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "prices",
+    "exact coordinates",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/9817/index.en.shtml",
+    "https://voyagerdz.com/reveillon-2027-alger-prix-hotels/"
+   ]
+  },
+  {
+   "id": "dz-algiers-cosmopolitain",
+   "name": "Cosmopolitain",
+   "city": "algiers",
+   "neighbourhood": "Bois des Arcades, El Madania",
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "restaurant",
+    "lounge"
+   ],
+   "atmosphere": [
+    "party",
+    "dj",
+    "dinner_and_dance"
+   ],
+   "music_entertainment": "DJs and themed party nights (secondary)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": "Phone +213 550 03 03 03 (secondary)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/restaurantcosmopolitain",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "1dba8e98-c16b-484b-a0ac-94dd888cdbb2",
+   "location": {
+    "lat": 36.744,
+    "lng": 3.0725,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "alcohol",
+    "prices",
+    "current party nights",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.arrivalguides.com/en/Travelguide/Algiers/barsandnightlife/cosmopolitain-92644",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-diamond-lounge-el-biar",
+   "name": "Diamond Lounge",
+   "city": "algiers",
+   "neighbourhood": "El Biar",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "lounge"
+   ],
+   "atmosphere": [
+    "rooftop",
+    "casual",
+    "sunset"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "students"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sun–Wed 14:00–00:00; Thu 14:00–02:00; Fri 15:00–02:00; Sat 14:00–01:00 (secondary)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/diamondloungealger",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.766,
+    "lng": 3.031,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current hours",
+    "alcohol policy",
+    "prices",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.arrivalguides.com/en/Travelguide/ALGIERS/barsandnightlife/diamond-lounge-92651",
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-le-perchoir-hydra",
+   "name": "Le Perchoir",
+   "city": "algiers",
+   "neighbourhood": "Hydra",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "atmosphere": [
+    "bookish",
+    "rooftop",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "first_date"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": 2500,
+    "max_dzd": 4000,
+    "note": "Per person estimate (guide)"
+   },
+   "hours": {
+    "text": "Daily 12:00–23:00 (directory)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "dc726646-38b5-4adb-9df9-188dd27281f0",
+   "location": {
+    "lat": 36.7401,
+    "lng": 3.0298,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://voyage-en-algerie.com/en/best-restaurants-cafes-algiers/",
+    "https://wanderlog.com/place/details/3041468"
+   ]
+  },
+  {
+   "id": "dz-algiers-le-tantra",
+   "name": "Le Tantra",
+   "city": "algiers",
+   "neighbourhood": "El Madania (near Maqam Echahid)",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "fine_dining",
+    "restaurant"
+   ],
+   "atmosphere": [
+    "lounge",
+    "plush",
+    "trendy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 12:00–00:00 (secondary)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Advance booking recommended (secondary)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "4a47a747-a6d2-4e72-83d1-4811b013357a",
+   "location": {
+    "lat": 36.745,
+    "lng": 3.07,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "prices",
+    "current hours",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://fr.hotels.com/go/algeria/best-restaurants-algiers",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-sheraton-le-tassili",
+   "name": "Le Tassili (Sheraton Club des Pins)",
+   "city": "algiers",
+   "neighbourhood": "Club des Pins, Staouéli",
+   "primary_category": "cabaret",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [
+    "oriental",
+    "dinner_show",
+    "festive"
+   ],
+   "music_entertainment": "Live band and belly dancer (official)",
+   "suitable_for": [
+    "groups",
+    "birthdays",
+    "tourists",
+    "couples",
+    "families"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 19:00–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.768,
+    "lng": 2.874,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "show nights (daily or selected)",
+    "prices",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining"
+   ]
+  },
+  {
+   "id": "dz-algiers-olya-rooftop-ralf",
+   "name": "OLYA by Ralf (Hôtel Ralf rooftop)",
+   "city": "algiers",
+   "neighbourhood": "Alger Centre (Télemly)",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "lounge",
+    "live_music"
+   ],
+   "atmosphere": [
+    "panoramic",
+    "music",
+    "stylish"
+   ],
+   "music_entertainment": "DJ + saxophone Mon–Tue; live music Thu; music every evening (official)",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "first_date",
+    "birthdays"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Music every evening; opening hours not published",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://hotelralf.com/amenities/rooftop",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "7f89beb0-126e-5fc1-a7a8-2492ee179c9b",
+   "location": {
+    "lat": 36.768,
+    "lng": 3.048,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "alcohol",
+    "prices",
+    "exact coordinates",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://hotelralf.com/amenities/rooftop",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-hyatt-palmette-bar",
+   "name": "Palmette Bar (Hyatt Regency Algiers Airport)",
+   "city": "algiers",
+   "neighbourhood": "Dar El Beïda (airport)",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "hotel"
+   ],
+   "atmosphere": [
+    "winter_garden",
+    "calm",
+    "business"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "couples",
+    "tourists"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–00:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://www.hyatt.com/hyatt-regency/en-US/algra-hyatt-regency-algiers-airport/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.7075,
+    "lng": 3.218,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "prices",
+    "exact coordinates",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.hyatt.com/hyatt-regency/en-US/algra-hyatt-regency-algiers-airport/dining"
+   ]
+  },
+  {
+   "id": "dz-algiers-salle-ibn-zeydoun",
+   "name": "Salle Ibn Zeydoun",
+   "city": "algiers",
+   "neighbourhood": "Riadh El Feth, El Madania",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "cinema",
+    "theatre"
+   ],
+   "atmosphere": [
+    "cultural"
+   ],
+   "music_entertainment": "Concerts by Algerian and international artists (secondary)",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "students"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Ticket",
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "998525bd-6f0d-448b-9409-64bdb90ab6d1",
+   "location": {
+    "lat": 36.744,
+    "lng": 3.0705,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "programme",
+    "ticket prices",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://thingstodoinalgiers.com/nightlife/"
+   ]
+  },
+  {
+   "id": "dz-algiers-seasons-rooftop-hydra",
+   "name": "Seasons Rooftop",
+   "city": "algiers",
+   "neighbourhood": "Hydra",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "cafe",
+    "tea_room"
+   ],
+   "atmosphere": [
+    "chic",
+    "panoramic",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "couples",
+    "first_date"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Rated $$$ by the directory"
+   },
+   "hours": {
+    "text": "Daily 11:00–23:00; Friday from 15:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": "Phone/WhatsApp 05 60 18 81 03 (directory)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.74758607435943,
+    "lng": 3.0262078288357124,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "alcohol (café, likely none)",
+    "prices in DZD",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.restosdz.com/restaurant/seasons-rooftop_185"
+   ]
+  },
+  {
+   "id": "dz-algiers-tamtam-sidi-fredj",
+   "name": "TamTam Pool & Lounge",
+   "city": "algiers",
+   "neighbourhood": "Sidi Fredj, Staouéli",
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "lounge"
+   ],
+   "atmosphere": [
+    "chic",
+    "poolside",
+    "summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": 4000,
+    "max_dzd": null,
+    "note": "Entry reported to 'start from 4,000 DZD' in a TikTok comment quoted by Visa-Algérie (unofficial)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.762,
+    "lng": 2.847,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "2027 season dates",
+    "official prices",
+    "evening events",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://dzerietmag.com/top-5-des-plages-privees-a-decouvrir-pres-dalger-cet-ete/",
+    "https://www.visa-algerie.com/lete-a-alger-ces-alternatives-payantes-a-la-plage-se-multiplient/"
+   ]
+  },
+  {
+   "id": "dz-algiers-el-djazair-bar-el-dey",
+   "name": "Bar El Dey (Hôtel El Djazaïr)",
+   "city": "algiers",
+   "neighbourhood": "El Mouradia",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "atmosphere": [
+    "quiet",
+    "dim",
+    "classic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "friends"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.759,
+    "lng": 3.048,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current operation",
+    "hours",
+    "prices",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-chams-beach-club-staoueli",
+   "name": "CHAMS (ex Les Voiles Beach Club)",
+   "city": "algiers",
+   "neighbourhood": "Staouéli (near Sheraton Club des Pins)",
+   "primary_category": "beach_club",
+   "secondary_categories": [],
+   "atmosphere": [
+    "dolce_vita",
+    "beach"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "8a2defd3-c8b3-4c95-a6ec-e6e1768a4649",
+   "location": {
+    "lat": 36.771,
+    "lng": 2.88,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current name and operator",
+    "prices",
+    "season dates",
+    "evening events",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://dzerietmag.com/top-5-des-plages-privees-a-decouvrir-pres-dalger-cet-ete/"
+   ]
+  },
+  {
+   "id": "dz-algiers-havana-bab-ezzouar",
+   "name": "Havana Club (Bab Ezzouar)",
+   "city": "algiers",
+   "neighbourhood": "Bab Ezzouar",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "live_music"
+   ],
+   "atmosphere": [
+    "candlelit",
+    "wooden_decor",
+    "romantic"
+   ],
+   "music_entertainment": "Occasional band / jazz player (reviews 2014–2019)",
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.7235,
+    "lng": 3.1835,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "possibly_closed",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "still operating",
+    "hours",
+    "music nights",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.tripadvisor.com/Attraction_Review-g293718-d3552828-Reviews-Havana_Club-Algiers_Algiers_Province.html",
+    "https://www.tripadvisor.com/Attractions-g293718-Activities-c20-Algiers_Algiers_Province.html"
+   ]
+  },
+  {
+   "id": "dz-algiers-le-quartier-latin-val-hydra",
+   "name": "Le Quartier Latin",
+   "city": "algiers",
+   "neighbourhood": "Val d'Hydra",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [
+    "lounge",
+    "music_nightly"
+   ],
+   "music_entertainment": "Musical atmosphere every evening (social post)",
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.743,
+    "lng": 3.04,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "address",
+    "hours",
+    "music format",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.tiktok.com/@discoveralgeria213/video/7532850576674131222"
+   ]
+  },
+  {
+   "id": "dz-algiers-el-djazair-pacha-club",
+   "name": "Pacha Club (Hôtel El Djazaïr)",
+   "city": "algiers",
+   "neighbourhood": "El Mouradia",
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "atmosphere": [
+    "clubbing",
+    "dj"
+   ],
+   "music_entertainment": "Local DJs (secondary)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Thu and Fri 23:00–05:00 (secondary)",
+    "opening_days": [
+     "thu",
+     "fri"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.759,
+    "lng": 3.048,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current operation",
+    "hours",
+    "entry and dress policy",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://www.tripadvisor.com/Attraction_Review-g293718-d3552812-Reviews-Pasha_Nightclub-Algiers_Algiers_Province.html"
+   ]
+  },
+  {
+   "id": "dz-algiers-sky-lounge-dely-ibrahim",
+   "name": "Sky Lounge",
+   "city": "algiers",
+   "neighbourhood": "Dely Ibrahim",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "nightclub"
+   ],
+   "atmosphere": [
+    "party",
+    "dj"
+   ],
+   "music_entertainment": "Techno and dance music; themed parties and DJ nights (secondary)",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "students"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 12:00–03:00 (secondary)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.755,
+    "lng": 2.985,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "existence today",
+    "address",
+    "hours",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://fr.hotels.com/go/algeria/best-algiers-nightlife"
+   ]
+  },
+  {
+   "id": "dz-algiers-white-dream",
+   "name": "White Dream",
+   "city": "algiers",
+   "neighbourhood": "Dely Ibrahim",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [
+    "relaxed",
+    "terrace"
+   ],
+   "music_entertainment": "Music (unspecified)",
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Described as affordable cocktails"
+   },
+   "hours": {
+    "text": "Happy hour daily 11:00–18:00 (secondary); closing time not listed",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "652c6539-d765-43a2-bcbe-c6e6265b253f",
+   "location": {
+    "lat": 36.753,
+    "lng": 2.99,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current operation",
+    "hours",
+    "alcohol",
+    "images (none licensed found)"
+   ],
+   "source_urls": [
+    "https://www.arrivalguides.com/en/Travelguide/Algiers/barsandnightlife/white-dream-92653"
+   ]
+  },
+  {
+   "id": "dz-annaba-hugo-lounge-bar",
+   "name": "Hugo Lounge Bar",
+   "city": "annaba",
+   "neighbourhood": "Sheraton Annaba",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "dj",
+    "dance_floor",
+    "sports_bar"
+   ],
+   "atmosphere": [
+    "trendy",
+    "social",
+    "late-night"
+   ],
+   "music_entertainment": "DJ stand and dance floor (official); sports screenings",
+   "suitable_for": [
+    "friends",
+    "groups",
+    "couples",
+    "birthdays"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Wed, Sat–Sun 18:00–00:00; Thu–Fri 18:00–02:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "451ec472-c771-5652-af32-4979860e6b70",
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "drinks served and prices",
+    "DJ nights schedule",
+    "entry policy"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining"
+   ]
+  },
+  {
+   "id": "dz-annaba-sheraton-pool-bar",
+   "name": "Sheraton Annaba Pool Bar",
+   "city": "annaba",
+   "neighbourhood": "Sheraton Annaba",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "poolside"
+   ],
+   "atmosphere": [
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.90267,
+    "lng": 7.76249,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "drinks menu",
+    "access for non-guests"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/aaesi-sheraton-annaba-hotel/dining"
+   ]
+  },
+  {
+   "id": "dz-boumerdes-ushuaia-beach-club",
+   "name": "Ushuaia Beach Club",
+   "city": "boumerdes",
+   "neighbourhood": "Thénia / Zemmouri",
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "beach"
+   ],
+   "atmosphere": [
+    "party",
+    "seaside"
+   ],
+   "music_entertainment": "Summer events and beach parties (no programme found)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current operation",
+    "entry fee",
+    "alcohol policy",
+    "music nights",
+    "official social account"
+   ],
+   "source_urls": [
+    "https://sandee.com/algeria/boumerdes/zemmouri/ushuaia-beach-club",
+    "https://zoomalgerie.com/la-ville-de-boumerdes-en-algerie/"
+   ]
+  },
+  {
+   "id": "dz-constantine-touareg-lounge-bar",
+   "name": "Touareg Lounge Bar",
+   "city": "constantine",
+   "neighbourhood": "Constantine Marriott",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "cocktails",
+    "hotel_bar"
+   ],
+   "atmosphere": [
+    "elegant",
+    "intimate",
+    "late-evening"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business",
+    "first_date"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 15:30–00:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "0f4ff16c-07b2-5e62-ae42-4b887163d4b8",
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "drink prices",
+    "whether music is played"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+    "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/"
+   ]
+  },
+  {
+   "id": "dz-constantine-novotel-gourmet-bar",
+   "name": "Le Gourmet Bar (Novotel Constantine)",
+   "city": "constantine",
+   "neighbourhood": "Square Hadj Ali, centre",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "lounge"
+   ],
+   "atmosphere": [
+    "relaxed",
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business",
+    "couples",
+    "solo"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Hostelworld: local beer around 1,000 DZD in Constantine hotel bars"
+   },
+   "hours": {
+    "text": "Open daily (hours not published)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.365219,
+    "lng": 6.606903,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "closing time",
+    "drink prices"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/6492/index.fr.shtml",
+    "https://www.hostelworld.com/blog/africa/algeria/constantine/"
+   ]
+  },
+  {
+   "id": "dz-constantine-zenith",
+   "name": "Zénith Ahmed Bey concert hall",
+   "city": "constantine",
+   "neighbourhood": "Cité Zouaghi, Aïn El Bey heights",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "theatre",
+    "concert_hall"
+   ],
+   "atmosphere": [
+    "modern",
+    "large-scale"
+   ],
+   "music_entertainment": "Concerts and festivals (e.g. Dimajazz); programme varies",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups",
+    "teenagers"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "current programme",
+    "box office"
+   ],
+   "source_urls": [
+    "https://www.algerie360.com/la-salle-zenith-de-constantine-une-prouesse-architecturale-pour-un-rayonnement-culturel-permanent/",
+    "https://www.algerie360.com/deuxieme-soiree-du-dimajazz-salif-keita-enflamme-le-zenith-de-constantine/",
+    "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/"
+   ]
+  },
+  {
+   "id": "dz-constantine-ibis-bar",
+   "name": "ibis Constantine bar",
+   "city": "constantine",
+   "neighbourhood": "Square Hadj Ali, centre",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar"
+   ],
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "business"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.365219,
+    "lng": 6.606903,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "prices",
+    "exact pin"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/6491/index.en.shtml",
+    "https://www.hostelworld.com/blog/africa/algeria/constantine/"
+   ]
+  },
+  {
+   "id": "dz-oran-cafe-cosy-four-points",
+   "name": "Café Cosy (Four Points by Sheraton Oran)",
+   "city": "oran",
+   "neighbourhood": "Route des Falaises",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "cafe",
+    "tapas",
+    "hotel_bar"
+   ],
+   "atmosphere": [
+    "relaxed",
+    "breezy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Lunch and dinner (exact times not published)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "serves",
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/ornfp-four-points-oran/dining/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "16badea8-3038-5a31-a6b9-5223b4eebdc4",
+   "location": {
+    "lat": 35.71675,
+    "lng": -0.61061,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "confidence": "high",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "exact hours",
+    "prices"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+    "purday://venues/16badea8-3038-5a31-a6b9-5223b4eebdc4"
+   ]
+  },
+  {
+   "id": "dz-oran-ain-el-turk-corniche",
+   "name": "Aïn El Turk corniche",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk – Bousfer – El Ançor",
+   "primary_category": "district",
+   "secondary_categories": [
+    "beaches",
+    "nightlife_strip"
+   ],
+   "atmosphere": [
+    "summer",
+    "party"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "which venues are open this season"
+   ],
+   "source_urls": [
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://www.algerie360.com/viree-estivale-sur-le-littoral-oranais-un-feston-de-belles-plages-de-sable-fin/",
+    "https://guides.travel.sygic.com/production/en/Oran",
+    "https://newlinesmag.com/reportage/the-bawdy-rai-music-of-oran-reflects-the-citys-pluralist-past/"
+   ]
+  },
+  {
+   "id": "dz-oran-institut-francais-oran",
+   "name": "Institut Français d'Oran",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "cultural_centre",
+    "cinema"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "programme",
+    "entry rules"
+   ],
+   "source_urls": [
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/"
+   ]
+  },
+  {
+   "id": "dz-oran-latitude-35-meridien",
+   "name": "Latitude 35 (Le Méridien Oran)",
+   "city": "oran",
+   "neighbourhood": "Les Genêts / Bir El Djir",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "terrace_bar",
+    "hotel_bar"
+   ],
+   "atmosphere": [
+    "chill_out",
+    "modern",
+    "sea_view"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 17:00–04:00 per official page (another listing on the same page says 17:00–01:00)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "serves",
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "75fc1410-37f1-5c8f-a68f-4cd3f1af65f8",
+   "location": {
+    "lat": 35.72663,
+    "lng": -0.59343,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "closing time (04:00 vs 01:00)",
+    "prices",
+    "music programming"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+    "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+    "purday://venues/75fc1410-37f1-5c8f-a68f-4cd3f1af65f8"
+   ]
+  },
+  {
+   "id": "dz-oran-le-cardinal",
+   "name": "Le Cardinal",
+   "city": "oran",
+   "neighbourhood": "Centre-ville",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "bar",
+    "seafood",
+    "rai"
+   ],
+   "atmosphere": [
+    "old_school",
+    "smoky",
+    "authentic"
+   ],
+   "music_entertainment": "Live classic raï (singer Redouane, late sets)",
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed roughly 11:00–01:00; Friday listing inconsistent",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.702565,
+    "lng": -0.647173,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "raï nights schedule",
+    "hours",
+    "prices"
+   ],
+   "source_urls": [
+    "https://newlinesmag.com/reportage/the-bawdy-rai-music-of-oran-reflects-the-citys-pluralist-past/",
+    "https://wanderlog.com/place/details/2802325/le-cardinal"
+   ]
+  },
+  {
+   "id": "dz-oran-le-modjo-lounge",
+   "name": "Le Modjo Lounge",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 14:00–03:00 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "alcohol",
+    "music",
+    "prices"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-coast/best-bars",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-le-melomane",
+   "name": "Le Mélomane",
+   "city": "oran",
+   "neighbourhood": "Centre-ville",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "bar",
+    "karaoke"
+   ],
+   "atmosphere": [
+    "festive",
+    "friendly"
+   ],
+   "music_entertainment": "Regular live band; karaoke evenings",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": 2000,
+    "note": "dishes around 2,000 DA"
+   },
+   "hours": {
+    "text": "Until midnight, sometimes later",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "alcohol",
+    "current band nights"
+   ],
+   "source_urls": [
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/1630159-le-melomane.html",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-le-pacha-bar-royal-hotel",
+   "name": "Le Pacha (Royal Hotel Oran bar)",
+   "city": "oran",
+   "neighbourhood": "Centre-ville, Boulevard de la Soummam",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "cocktail_bar"
+   ],
+   "atmosphere": [
+    "sophisticated",
+    "quiet",
+    "historic_hotel"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "solo"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": "https://mgallery.accor.com/en/hotels/9126/B001.bar.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "3e853cf5-af35-5bb3-a0ff-3155745b0481",
+   "location": {
+    "lat": 35.70341,
+    "lng": -0.64771,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "drink prices",
+    "whether music is played"
+   ],
+   "source_urls": [
+    "https://www.historichotels.org/hotels-resorts/royal-hotel-oran-mgallery-by-sofitel/dining",
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+    "purday://venues/3e853cf5-af35-5bb3-a0ff-3155745b0481"
+   ]
+  },
+  {
+   "id": "dz-oran-le-pub-hotel-oran-bay",
+   "name": "Le Pub (Hotel Oran Bay)",
+   "city": "oran",
+   "neighbourhood": "Hai Ibn Rochd, Route des Falaises",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "pub",
+    "hotel_bar"
+   ],
+   "atmosphere": [
+    "pub"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.715,
+    "lng": -0.60917,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "alcohol service",
+    "prices",
+    "effect of planned renovation/Pullman rebrand"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/B8L9/index.en.shtml",
+    "https://en.wikipedia.org/wiki/Hotel_Oran_Bay"
+   ]
+  },
+  {
+   "id": "dz-oran-le-qg-lounge",
+   "name": "Le QG Lounge",
+   "city": "oran",
+   "neighbourhood": "Bir El Djir",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "tea_house"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.72296,
+    "lng": -0.59167,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "alcohol",
+    "music",
+    "prices"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-coast/best-bars",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-neptune-club",
+   "name": "Neptune Club (Aïn El Turk)",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk",
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": "DJs mixing local and international music (directory)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.75494,
+    "lng": -0.78455,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "season",
+    "entry",
+    "alcohol"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-region/nightclub/neptune-club",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-rooftop-hotel-melissa",
+   "name": "Rooftop de l'Hôtel Mélissa",
+   "city": "oran",
+   "neighbourhood": "Centre-ville",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "cafe",
+    "alcohol_free"
+   ],
+   "atmosphere": [
+    "festive",
+    "relaxed",
+    "panoramic"
+   ],
+   "music_entertainment": "Regular musical evenings announced on its Facebook page",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "students"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Open daily (times not published)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Open to non-guests",
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "hours",
+    "prices"
+   ],
+   "source_urls": [
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/2111147-rooftop-de-l-hotel-melissa.html",
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/"
+   ]
+  },
+  {
+   "id": "dz-oran-sky-lounge-by-liberte",
+   "name": "Sky Lounge by Liberté",
+   "city": "oran",
+   "neighbourhood": "USTO / Zone des sièges",
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "lounge",
+    "cocktails"
+   ],
+   "atmosphere": [
+    "panoramic",
+    "trendy"
+   ],
+   "music_entertainment": "Background music; check for live nights",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "birthdays"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": 4000,
+    "max_dzd": 6000,
+    "note": "4,000–6,000 DA for two including drinks (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": "Daily 19:00–02:30 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Booking advised at weekends (directory)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "alcohol policy",
+    "dress code",
+    "prices per drink"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran/les-castors/nightclub/sky-lounge-by-liberte",
+    "https://evendo.com/locations/algeria/oran-coast/best-bars",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+    "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux"
+   ]
+  },
+  {
+   "id": "dz-oran-sun-club-house",
+   "name": "Sun Club House (Aïn El Turk)",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk, route de Cap Falcon",
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "disco"
+   ],
+   "atmosphere": [],
+   "music_entertainment": "Dance and electronic nights (directory)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Until about 04:00 (2026 guide)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "coordinates",
+    "season",
+    "entry price",
+    "dress code"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-region/nightclub/sun-club-house",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+    "https://guides.travel.sygic.com/production/en/Oran"
+   ]
+  },
+  {
+   "id": "dz-oran-cafe-del-mar",
+   "name": "Café Del Mar (Oran)",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "shisha"
+   ],
+   "atmosphere": [
+    "dim",
+    "intimate"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "price": {
+    "level": 2,
+    "min_dzd": 3000,
+    "max_dzd": 4500,
+    "note": "for two (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "address",
+    "hours",
+    "alcohol"
+   ],
+   "source_urls": [
+    "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux"
+   ]
+  },
+  {
+   "id": "dz-oran-djawhara-ain-el-turk",
+   "name": "Djawhara (Aïn El Turk)",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk",
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [
+    "club"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.75446,
+    "lng": -0.78395,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "listed hours 12:00–18:00 look wrong for a club",
+    "season",
+    "entry",
+    "music"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-region/nightclub/djawhara",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs"
+   ]
+  },
+  {
+   "id": "dz-oran-arena-club-hotel-oran-bay",
+   "name": "Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère)",
+   "city": "oran",
+   "neighbourhood": "Route des Falaises",
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel_club",
+    "dj"
+   ],
+   "atmosphere": [
+    "club",
+    "upscale"
+   ],
+   "music_entertainment": "DJ nights; directory mentions live performances",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "guides say it charges a premium; no figures"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart-casual (directory)",
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.715,
+    "lng": -0.60917,
+    "precision": "approximate",
+    "source_id": "s8"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "current club name (Arena Club vs Atmosphère)",
+    "whether open during renovation",
+    "nights and hours",
+    "entry price",
+    "dress code"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/B8L9/index.en.shtml",
+    "https://evendo.com/locations/algeria/oran-region/nightclub/arena-club",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+    "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+    "https://guides.travel.sygic.com/production/en/Oran",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+    "https://en.wikipedia.org/wiki/Hotel_Oran_Bay"
+   ]
+  },
+  {
+   "id": "dz-oran-kaia-pool-club",
+   "name": "Kaïa Pool Club",
+   "city": "oran",
+   "neighbourhood": "Route des Andalouses",
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "pool_club"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "described as premium; no prices found"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "exact location",
+    "prices",
+    "evening programme",
+    "alcohol",
+    "entry rules"
+   ],
+   "source_urls": [
+    "https://algerienomades.com/plage-andalouses-oran/",
+    "https://www.visa-algerie.com/algerie-kaia-pool-club-nouveau-projet-touristique-premium-dun-entrepreneur-franco-algerien-ouvre-a-oran/"
+   ]
+  },
+  {
+   "id": "dz-oran-king-discotheque-phenix",
+   "name": "King Discothèque (Hôtel Phénix)",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "possibly_closed",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "existence",
+    "hotel address"
+   ],
+   "source_urls": [
+    "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html"
+   ]
+  },
+  {
+   "id": "dz-oran-le-murdjadjo-corniche-club",
+   "name": "Le Murdjadjo (Corniche club)",
+   "city": "oran",
+   "neighbourhood": "Corniche ouest",
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "possibly_closed",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "existence",
+    "location"
+   ],
+   "source_urls": [
+    "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+    "https://guides.travel.sygic.com/production/en/Oran"
+   ]
+  },
+  {
+   "id": "dz-oran-le-titanic-bar",
+   "name": "Le Titanic",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "bar",
+   "secondary_categories": [
+    "bistro",
+    "wine"
+   ],
+   "atmosphere": [
+    "bistro",
+    "regulars"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "18:00–24:00, closed Friday (undated listing)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "still operating",
+    "coordinates",
+    "hours"
+   ],
+   "source_urls": [
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/1631147-le-titanic.html"
+   ]
+  },
+  {
+   "id": "dz-oran-les-pins-d-or-ain-el-turk",
+   "name": "Les Pins d'Or (Aïn El Turk)",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk",
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "whether the club is operating",
+    "coordinates",
+    "nights"
+   ],
+   "source_urls": [
+    "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+    "https://guides.travel.sygic.com/production/en/Oran",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+    "https://nz.trip.com/hotels/ain-el-turk-hotel-detail-28795260/hotel-les-pins-d-or"
+   ]
+  },
+  {
+   "id": "dz-oran-penelope-lounge",
+   "name": "Penelope Lounge",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.74514,
+    "lng": -0.57211,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "alcohol",
+    "music"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-coast/best-bars",
+    "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-salle-maghreb-ex-regent",
+   "name": "Salle Maghreb (ex-Régent)",
+   "city": "oran",
+   "neighbourhood": null,
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "concert_hall"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "programme",
+    "coordinates"
+   ],
+   "source_urls": [
+    "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/"
+   ]
+  },
+  {
+   "id": "dz-oran-solazur-club",
+   "name": "Solazur Club (Aïn El Turk)",
+   "city": "oran",
+   "neighbourhood": "Aïn El Turk",
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.74561,
+    "lng": -0.76383,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "season",
+    "entry",
+    "music"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/oran-region/nightclub/solazur-club",
+    "https://evendo.com/locations/algeria/oran-region/best-nightclubs"
+   ]
+  },
+  {
+   "id": "dz-setif-four-points-lounge",
+   "name": "Four Points lobby lounge bar",
+   "city": "setif",
+   "neighbourhood": "Four Points by Sheraton, 3rd floor",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe",
+    "hotel_bar"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "name",
+    "hours",
+    "drinks served"
+   ],
+   "source_urls": [
+    "https://www.hospitalitynet.org/announcement/41002603.html",
+    "https://www.expedia.co.uk/Setif-Hotels-Four-Points-By-Sheraton-Setif.h35030682.Hotel-Information",
+    "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif"
+   ]
+  },
+  {
+   "id": "dz-setif-novotel-gourmet-bar",
+   "name": "Gourmet Bar (Novotel Sétif)",
+   "city": "setif",
+   "neighbourhood": "Avenue de l'ALN, centre",
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "restaurant",
+    "terrace"
+   ],
+   "atmosphere": [
+    "relaxed",
+    "business"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.193248,
+    "lng": 5.410686,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "drinks served",
+    "prices"
+   ],
+   "source_urls": [
+    "https://all.accor.com/hotel/7964/index.id.shtml",
+    "https://en.wikivoyage.org/wiki/S%C3%A9tif"
+   ]
+  },
+  {
+   "id": "dz-tlemcen-hawzi-renaissance",
+   "name": "Hawzi café and bar (Renaissance Tlemcen)",
+   "city": "tlemcen",
+   "neighbourhood": null,
+   "primary_category": "bar",
+   "secondary_categories": [
+    "cafe",
+    "hotel_bar"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "hours",
+    "alcohol",
+    "music"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining"
+   ]
+  },
+  {
+   "id": "dz-tlemcen-palais-de-la-culture-imama",
+   "name": "Palais de la Culture Abdelkrim Dali (Imama)",
+   "city": "tlemcen",
+   "neighbourhood": "Imama",
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "cultural_centre",
+    "andalusian_music"
+   ],
+   "atmosphere": [],
+   "music_entertainment": "Andalusian music concerts",
+   "suitable_for": [
+    "couples",
+    "families",
+    "seniors"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": "2f3a15bb-28c0-47c7-98a4-a784eebddb9c",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "programme",
+    "coordinates",
+    "tickets"
+   ],
+   "source_urls": [
+    "https://www.hostelworld.com/blog/africa/algeria/tlemcen/"
+   ]
+  },
+  {
+   "id": "dz-tlemcen-renaissance-nightclub",
+   "name": "Renaissance Tlemcen nightclub",
+   "city": "tlemcen",
+   "neighbourhood": null,
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel_club"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "unknown",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening nights",
+    "entry",
+    "alcohol",
+    "coordinates"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining"
+   ]
+  },
+  {
+   "id": "dz-tlemcen-theatre-de-verdure",
+   "name": "Théâtre de Verdure (Tlemcen)",
+   "city": "tlemcen",
+   "neighbourhood": null,
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "open_air_venue"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "medium",
+   "operating_status": "seasonal",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "location",
+    "programme"
+   ],
+   "source_urls": [
+    "https://www.hostelworld.com/blog/africa/algeria/tlemcen/"
+   ]
+  }
+ ]
+}

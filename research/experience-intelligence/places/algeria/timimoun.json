@@ -1,0 +1,2177 @@
+{
+ "city": "timimoun",
+ "city_name": "Timimoun",
+ "wilaya": "Timimoun",
+ "generated": "2026-12-31",
+ "researcher_notes": "Heritage and landscape well covered (Routard, Algérie Nomades 2026, UNESCO, Horizons 2025). Accommodation: Gourara (Expedia, Dec 2026) and two guesthouses; Ksar Massine only from a 2015 blog. No restaurants or cafés sourced by name. Ksour coordinates not found (Ighzer, Faoun null). Town pin uses Wikipedia latitude with longitude corrected to east (Wikipedia shows W, contradicted by hotel pins). Timimoun is now its own wilaya (Timimoune Province).",
+ "records": [
+  {
+   "id": "dz-timimoun-ksar-timimoun",
+   "name": "Ksar of Timimoun (old town)",
+   "name_alt": {
+    "fr": "Ksar de Timimoun",
+    "ar": "قصر تيميمون"
+   },
+   "record_type": "heritage_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The still-inhabited ochre earthen ksar of the 'red oasis', a maze of shaded rammed-earth lanes above the palm grove and sebkha.",
+   "atmosphere": [
+    "historic",
+    "earthen",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Ask permission before photographing people (Algérie Nomades).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Routard and Algérie Nomades describe red earthen architecture against dunes; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360",
+     "url": "https://www.algerie360.com/timimoun-loasis-rouge-souvre-au-tourisme/",
+     "title": "Algérie360: Timimoun l'oasis rouge s'ouvre au tourisme (Dec 2009)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Wikipedia lists longitude as W; the Gourara hotel pin (0.222 E) shows the town is east of Greenwich, so 0.239 E is used."
+  },
+  {
+   "id": "dz-timimoun-hotel-gourara",
+   "name": "Hôtel Gourara",
+   "name_alt": {
+    "fr": "Hôtel Gourara",
+    "ar": "فندق قورارة"
+   },
+   "record_type": "permanent_venue",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Edge of town above the palm grove",
+   "address": "Rue Ouled Brahim, Timimoun 49000",
+   "location": {
+    "lat": 29.26264,
+    "lng": 0.22238,
+    "precision": "exact",
+    "source_id": "exp_g"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "viewpoint",
+    "heritage"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A Fernand Pouillon hotel in a horseshoe of terraced rooms above the palm grove, looking over the sebkha and dunes, with a pool.",
+   "atmosphere": [
+    "architectural",
+    "panoramic",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "From about USD 74 a night (Expedia, 31 Dec 2026); city tax 300 DA per person"
+   },
+   "hours": {
+    "text": "Breakfast 06:30–10:00 (Expedia)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "pool": true,
+    "sunset": true,
+    "historic": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "view": 3,
+    "distinctiveness": 3,
+    "basis": "Algérie360 and blog: Pouillon design overlooking dunes; reviewers call the view fantastic; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "exp_g",
+     "url": "https://www.expedia.com/Timimoun-Hotels-Gourara-Hotel.h103940600.Hotel-Information",
+     "title": "Expedia: Gourara Hotel",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360",
+     "url": "https://www.algerie360.com/timimoun-loasis-rouge-souvre-au-tourisme/",
+     "title": "Algérie360: Timimoun l'oasis rouge s'ouvre au tourisme (Dec 2009)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a4t",
+     "url": "https://algeria4tourism.blogspot.com/2015/01/timimoun-and-timimoun-hotel.html",
+     "title": "Algeria4tourism blog: Timimoun and Timimoun hotel (Jan 2015)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "exp_g",
+      "a360"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "exp_g"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "exp_g"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol service",
+     "DZD rates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Expedia lists a bar/lounge; alcohol service not confirmed. Two Expedia property ids exist for 'Gourara'."
+  },
+  {
+   "id": "dz-timimoun-hotel-oasis-rouge",
+   "name": "Hôtel de l'Oasis Rouge (arts centre)",
+   "name_alt": {
+    "fr": "Hôtel de l'Oasis Rouge",
+    "ar": "فندق الواحة الحمراء"
+   },
+   "record_type": "heritage_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Town centre",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [
+    "heritage",
+    "museum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "An early-1900s building with arched halls and a decorated courtyard, now an arts and culture centre with exhibitions; a small fossil museum next door.",
+   "atmosphere": [
+    "historic",
+    "cultural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "students",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lp",
+     "url": "https://www.lonelyplanet.com/pois/494742",
+     "title": "Lonely Planet: Hôtel de l'Oasis Rouge",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "lp"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "lp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "lp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "lp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "lp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "lp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "exhibition programme",
+     "exact pin",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-sebkha-timimoun",
+   "name": "Sebkha of Timimoun (salt flat)",
+   "name_alt": {
+    "fr": "Sebkha de Timimoun",
+    "ar": "سبخة تيميمون"
+   },
+   "record_type": "natural_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "North-west of town",
+   "address": null,
+   "location": {
+    "lat": 29.3,
+    "lng": 0.2,
+    "precision": "approximate"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A dried salt lake below the town with glittering salt crusts, giving an almost lunar foreground to the dunes beyond.",
+   "atmosphere": [
+    "vast",
+    "silent",
+    "lunar"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "sunset",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sunset": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "basis": "Routard describes crystalline salt surfaces and a lunar landscape; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Timimoun",
+     "title": "Wikipedia: Timimoun",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an",
+      "wp"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access point pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-palmeraie-timimoun",
+   "name": "Timimoun palm grove",
+   "name_alt": {
+    "fr": "Palmeraie de Timimoun",
+    "ar": "واحة نخيل تيميمون"
+   },
+   "record_type": "natural_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Around the town",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A large palm grove with fruit trees, irrigated by foggaras, that forms the green belt around the town.",
+   "atmosphere": [
+    "shaded",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-foggaras",
+   "name": "Foggaras of Timimoun",
+   "name_alt": {
+    "fr": "Foggaras de Timimoun",
+    "ar": "فقارات تيميمون"
+   },
+   "record_type": "heritage_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Ksour of the Gourara",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "workshop"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ancient underground galleries that tap groundwater and share it out to the gardens through comb-like distributors; visits only with a local guide.",
+   "atmosphere": [
+    "ingenious",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Some foggaras can be visited, but only with a local guide (Algérie Nomades); guided visits offered (Routard).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360",
+     "url": "https://www.algerie360.com/timimoun-loasis-rouge-souvre-au-tourisme/",
+     "title": "Algérie360: Timimoun l'oasis rouge s'ouvre au tourisme (Dec 2009)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hz_s",
+     "url": "https://www.horizons.dz/2025/01/horizons-dz-dossiers-ahellil-et-sbou-a-voir-et-a-ecouter/",
+     "title": "Horizons: Ahellil et Sbou (Jan 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an",
+      "a360"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "an",
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "which foggara sites receive visitors",
+     "guide contact",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-grand-erg-occidental-dunes",
+   "name": "Grand Erg Occidental dunes",
+   "name_alt": {
+    "fr": "Dunes du Grand Erg Occidental",
+    "ar": "كثبان العرق الغربي الكبير"
+   },
+   "record_type": "natural_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "North and west of Timimoun",
+   "address": null,
+   "location": {
+    "lat": 29.32,
+    "lng": 0.2,
+    "precision": "approximate"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The great dune sea on the town's edge, reached by 4x4 for red dunes, camel rides and sunset.",
+   "atmosphere": [
+    "vast",
+    "silent",
+    "desert"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "By 4x4 with a local agency or guide.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sunset": true,
+    "view": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "basis": "Routard and Algérie Nomades on red dunes at sunset; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360",
+     "url": "https://www.algerie360.com/timimoun-loasis-rouge-souvre-au-tourisme/",
+     "title": "Algérie360: Timimoun l'oasis rouge s'ouvre au tourisme (Dec 2009)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an",
+      "a360"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "operators and prices",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-ksar-ighzer",
+   "name": "Ksar Ighzer",
+   "name_alt": {
+    "fr": "Ksar d'Ighzer",
+    "ar": "قصر إغزر"
+   },
+   "record_type": "heritage_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Route des ksour",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A hilltop ksar on the route of the ksour with an impressive cave and wide views over the oasis.",
+   "atmosphere": [
+    "historic",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "distance from Timimoun",
+     "guide requirement",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-ksar-faoun",
+   "name": "Ksar Faoun",
+   "name_alt": {
+    "fr": "Ksar Faoun",
+    "ar": "قصر فاون"
+   },
+   "record_type": "heritage_site",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Gourara",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A ksar linked to a foggara, on Algérie Nomades' sample Gourara itinerary.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "students"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "access",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-sbua-zawiya-sidi-el-hadj-belkacem",
+   "name": "Sbuâ pilgrimage at the zawiya of Sidi El Hadj Belkacem",
+   "name_alt": {
+    "fr": "Sbouâ, zaouïa de Sidi El Hadj Belkacem",
+    "ar": "السبوع بزاوية سيدي الحاج بلقاسم"
+   },
+   "record_type": "recurring_event",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Central Gourara",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "religious_site"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A week-long pilgrimage for the Prophet's birthday (Mawlid), inscribed by UNESCO in 2015, ending on the seventh day before the saint's mausoleum.",
+   "atmosphere": [
+    "festive",
+    "spiritual",
+    "crowded"
+   ],
+   "music_entertainment": "Group singing, dancing and drumming; Ahellil (UNESCO 2008) is the Gourara's sung tradition",
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Annually during the week after Mawlid; date follows the Hijri calendar",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Religious gathering: dress modestly, ask before photographing; follow elders' and organisers' guidance.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "unesco",
+     "url": "https://ich.unesco.org/en/RL/00667",
+     "title": "UNESCO ICH: Sbuâ, annual pilgrimage to the zawiya of Sidi El Hadj Belkacem",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hz_s",
+     "url": "https://www.horizons.dz/2025/01/horizons-dz-dossiers-ahellil-et-sbou-a-voir-et-a-ecouter/",
+     "title": "Horizons: Ahellil et Sbou (Jan 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "unesco",
+      "hz_s"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "music_entertainment": {
+     "status": "verified",
+     "source_ids": [
+      "unesco",
+      "hz_s"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "2027 Gregorian dates",
+     "zawiya location pin",
+     "visitor guidance",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Also belongs in events/. Date moves about 11 days earlier each Gregorian year."
+  },
+  {
+   "id": "dz-timimoun-maison-hotes-akham-ntimimoun",
+   "name": "Akham N'Timimoun guesthouse",
+   "name_alt": {
+    "fr": "Maison d'hôtes Akham N'Timimoun",
+    "ar": "دار الضيافة أخام نتيميمون"
+   },
+   "record_type": "permanent_venue",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Timimoun",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "An eight-room guesthouse opened in 2012 with a palm courtyard, a terrace over the oasis and a tent for evening tea; rooms from 6,000 DA.",
+   "atmosphere": [
+    "homely",
+    "traditional",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "groups",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 6000,
+    "max_dzd": 14000,
+    "note": "6,000 DA single, 8,000 double, 9,500 triple, 14,000 for five; meals 2,000–3,500 DA (Jan 2025)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "local_food": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hz_a",
+     "url": "https://www.horizons.dz/2025/01/horizons-dz-dossiers-maison-dhotes-akham-ntimimoun-traditions-et-confort/",
+     "title": "Horizons: Maison d'hôtes Akham N'Timimoun (Jan 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hz_a"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hz_a"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "contact",
+     "2026–27 prices",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-gite-agham-azegagh",
+   "name": "Gîte Agham Azegagh",
+   "name_alt": {
+    "fr": "Gîte Agham Azegagh",
+    "ar": "نزل أغام أزقاغ"
+   },
+   "record_type": "permanent_venue",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Ouled Nouh",
+   "address": "Ouled Nouh, Timimoun 49000",
+   "location": {
+    "lat": 29.24601,
+    "lng": 0.20864,
+    "precision": "exact",
+    "source_id": "hc_aa"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "An eight-room gîte at Ouled Nouh with a restaurant, breakfast included and help arranging tours.",
+   "atmosphere": [
+    "simple",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Breakfast 07:00–10:30 (Hotels.com)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hc_aa",
+     "url": "https://uk.hotels.com/ho3290785536/gite-agham-azegagh-timimoun-algeria",
+     "title": "Hotels.com: Gîte Agham Azegagh",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hc_aa"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_aa"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "rates",
+     "reviews",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-timimoun-hotel-ksar-massine",
+   "name": "Hotel Ksar Massine",
+   "name_alt": {
+    "fr": "Hôtel Ksar Massine",
+    "ar": "فندق قصر ماسين"
+   },
+   "record_type": "permanent_venue",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A hotel in local style with deep red walls and white patterns, a pool and a restaurant, offering guided dune and ksar trips.",
+   "atmosphere": [
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a4t",
+     "url": "https://algeria4tourism.blogspot.com/2015/01/timimoun-and-timimoun-hotel.html",
+     "title": "Algeria4tourism blog: Timimoun and Timimoun hotel (Jan 2015)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a4t"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a4t"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a4t"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a4t"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a4t"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a4t"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether operating",
+     "location",
+     "rates",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Single 2015 blog source."
+  },
+  {
+   "id": "dz-timimoun-marche-traditionnel",
+   "name": "Timimoun central market",
+   "name_alt": {
+    "fr": "Marché traditionnel de Timimoun",
+    "ar": "السوق التقليدي بتيميمون"
+   },
+   "record_type": "permanent_venue",
+   "city": "timimoun",
+   "wilaya": "Timimoun",
+   "neighbourhood": "Town centre",
+   "address": null,
+   "location": {
+    "lat": 29.26278,
+    "lng": 0.23889,
+    "precision": "approximate"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "souk"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "The central market for local crafts, Berber jewellery, carpets and pottery.",
+   "atmosphere": [
+    "traditional",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/guide_voyage_lieu/17621-timimoun.htm",
+     "title": "Routard: Timimoun",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/?p=16804",
+     "title": "Algérie Nomades: Timimoun, l'oasis rouge (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "market days",
+     "exact location",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

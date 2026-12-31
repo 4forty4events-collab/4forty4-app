@@ -1,0 +1,502 @@
+{
+  "generated": "2026-12-31",
+  "records": [
+    {
+      "id": "org-ministry-culture-arts",
+      "name": "Ministry of Culture and Arts",
+      "city": "national",
+      "kind": "ministry",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/81381",
+          "title": "Chaâbi festival sponsored by the Ministry",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://www.afrik.com/l-algerie-ouvre-ses-musees-a-la-nuit-sur-les-tresors-de-dinet-a-baya",
+          "title": "Nuit des Musées",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-ministry-tourism-handicrafts",
+      "name": "Ministry of Tourism and Handicrafts",
+      "city": "national",
+      "kind": "ministry",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://algerie-eco.com/2025/11/26/timimoun-entre-authenticite-et-hospitalite-accueille-le-festival-international-du-tourisme-saharien/",
+          "title": "FITS 2025",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-eu-delegation-algeria",
+      "name": "Delegation of the European Union to Algeria",
+      "city": "algiers",
+      "kind": "cultural_body",
+      "links": {
+        "official": "https://www.eeas.europa.eu/node/465283_en"
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.eeas.europa.eu/node/465283_en",
+          "title": "26th European Music Festival",
+          "type": "official",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-eunic-algerie",
+      "name": "EUNIC Algérie",
+      "city": "algiers",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.eeas.europa.eu/node/469616_ar",
+          "title": "10th European Film Festival",
+          "type": "official",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-opera-alger",
+      "name": "Opéra d'Alger Boualem Bessaïh",
+      "city": "algiers",
+      "kind": "venue_group",
+      "links": {
+        "official": "https://operaalger.dz/en/program/ramadan-opera-evenings-hawzi/"
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://operaalger.dz/en/program/ramadan-opera-evenings-hawzi/",
+          "title": "Ramadan Opera Evenings",
+          "type": "official",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-wilaya-alger",
+      "name": "Wilaya of Algiers",
+      "city": "algiers",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.algerie360.com/la-capitale-sillumine-plus-de-400-activites-au-programme-des-soirees-ramadanesques-a-alger/",
+          "title": "Soirées ramadanesques 2026",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-aiff",
+      "name": "Algiers International Film Festival (AIFF)",
+      "city": "algiers",
+      "kind": "cultural_body",
+      "links": {
+        "official_domain": "https://ficinema.dz"
+      },
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://en.ficinema.dz/wp-content/uploads/2025/07/Press-Release-Call-for-Films-12-AIFF-2025.pdf",
+          "title": "AIFF press release",
+          "type": "official",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://fr.allafrica.com/stories/202612070414.html",
+          "title": "13th AIFF opening",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-fibda-commissariat",
+      "name": "FIBDA commissariat",
+      "city": "algiers",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.afrik.com/fibda-2026-un-camerounais-et-un-tunisien-sur-le-podium-d-alger-la-bd-congolaise-raconte-sa-survie",
+          "title": "FIBDA 2026",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-broshing-events",
+      "name": "Broshing Events",
+      "city": "algiers",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://fr.allafrica.com/stories/202507140366.html",
+          "title": "Algé'Rire 7th edition",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-project-heurts",
+      "name": "Association Project'heurts",
+      "city": "bejaia",
+      "kind": "association",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://fr.allafrica.com/stories/202609280106.html",
+          "title": "21st RCB",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "org-fitb-commissariat",
+      "name": "Commissariat of the Béjaïa International Theatre Festival",
+      "city": "bejaia",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/89626",
+          "title": "15th FITB announced",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-fiofa-commissariat",
+      "name": "FIOFA commissariat",
+      "city": "oran",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.aps.dz/fr/culture/arts/mxtgf9qj-mme-bendouda-preside-a-distance-l-ouverture-de-la-14e-edition-du-festival-international-du-film-arabe-d-oran",
+          "title": "14th FIOFA",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-dca-oran",
+      "name": "Oran Directorate of Culture and Arts",
+      "city": "oran",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://fr.allafrica.com/stories/202508200222.html",
+          "title": "Raï festival 2025",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://fr.allafrica.com/stories/202508260178.html",
+          "title": "Oran comedy shows",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-djs-oran",
+      "name": "Oran Directorate of Youth and Sports",
+      "city": "oran",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/76490",
+          "title": "Modern Music Festival for Youth",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-onci",
+      "name": "Office National de la Culture et de l'Information (ONCI)",
+      "city": "national",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/76490",
+          "title": "Modern Music Festival for Youth",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://fr.allafrica.com/stories/202508260178.html",
+          "title": "Oran comedy shows",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-annaba-film-commissariat",
+      "name": "Annaba Mediterranean Film Festival commissariat",
+      "city": "annaba",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/84342",
+          "title": "6th edition",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-timgad-commissariat",
+      "name": "Timgad International Festival commissariat",
+      "city": "batna",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.aps.dz/fr/culture/arts/mrdrf9pc-edition-speciale-du-festival-international-de-timgad-apres-3-annees-d-absence",
+          "title": "43rd Timgad",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-comite-fetes-ath-yenni",
+      "name": "Comité communal des fêtes d'Ath Yenni",
+      "city": "tizi-ouzou",
+      "kind": "association",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://fr.allafrica.com/stories/202607060631.html",
+          "title": "Fête du bijou 2026",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-apc-ait-yani",
+      "name": "APC of Aït Yani",
+      "city": "tizi-ouzou",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://maghrebemergent.news/fr/les-belles-nuits-etoilees-dat-yani-la-culture-renait-en-kabylie/",
+          "title": "Belles Nuits Étoilées",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "org-setif-culture-tourism-office",
+      "name": "Culture and Tourism Office of the Municipality of Sétif",
+      "city": "setif",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://news.radioalgerie.dz/en/node/83365",
+          "title": "6th International Film Days",
+          "type": "state_press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-sbeiba-commissariat",
+      "name": "S'beiba festival commissariat",
+      "city": "djanet",
+      "kind": "cultural_body",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://fr.allafrica.com/stories/202606230217.html",
+          "title": "17th S'beiba festival",
+          "type": "press_aggregator_aps",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "org-iema-formations",
+      "name": "IEMA Formations",
+      "city": "algiers",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.salsavida.com/fr/event/algeria/algiers/monday-salsa-class-at-ben-aknoun/",
+          "title": "Monday salsa class",
+          "type": "event_listing",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "org-between-us",
+      "name": "Between Us collective",
+      "city": "algiers",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.musicinafrica.net/node/157346",
+          "title": "Music In Africa 2021",
+          "type": "press",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://trommelmusic.com/news/anthea-and-unai-trotti-head-to-the-algerian-desert-for-a-new-festival-altri",
+          "title": "ATRI 2023",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "org-duckit",
+      "name": "Duckit collective / Duck It Records",
+      "city": "algiers",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://trommelmusic.com/news/anthea-and-unai-trotti-head-to-the-algerian-desert-for-a-new-festival-altri",
+          "title": "ATRI 2023",
+          "type": "press",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://scenenoise.com/New-Music/algerias-duck-it-records-drops-vinyl-only-minimal-techno-ep-dupa",
+          "title": "Algeria's Duck It Records vinyl EP (2025)",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "org-rebelz",
+      "name": "Rebelz (Rblz) collective",
+      "city": "oran",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.musicinafrica.net/node/157346",
+          "title": "Music In Africa 2021",
+          "type": "press",
+          "accessed": "2026-12-31"
+        },
+        {
+          "id": "s2",
+          "url": "https://guardian.ng/?p=2806197",
+          "title": "DÚDÚ Live x Rblz",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "org-algerian-techno-movement",
+      "name": "Algerian Techno Movement (ATM)",
+      "city": "national",
+      "kind": "promoter",
+      "links": {},
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://www.musicinafrica.net/node/157346",
+          "title": "Music In Africa 2021",
+          "type": "press",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "confidence": "low"
+    }
+  ]
+}

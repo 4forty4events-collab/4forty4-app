@@ -1,0 +1,1575 @@
+{
+ "city": "biskra",
+ "city_name": "Biskra",
+ "wilaya": "Biskra",
+ "generated": "2026-12-31",
+ "researcher_notes": "Key sights covered from Wikipedia, Zoom Algérie, Algérie Nomades 2026 and Horizons 2024. Hotels from Expedia (Les Zibans address and pin not captured: the web fetch budget ran out). No restaurants or cafés sourced by name. Ghoufi is in Batna wilaya and has no pin; Jardin Landon reopening after 2024 rehabilitation is unconfirmed. Existing catalogue Biskra row (Théâtre Régional Chebah El Mekki) not duplicated.",
+ "records": [
+  {
+   "id": "dz-biskra-mosquee-sidi-okba",
+   "name": "Sidi Okba Mosque",
+   "name_alt": {
+    "fr": "Mosquée de Sidi Okba",
+    "ar": "مسجد سيدي عقبة"
+   },
+   "record_type": "heritage_site",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Sidi Okba oasis, about 18–20 km south-east of Biskra",
+   "address": null,
+   "location": {
+    "lat": 34.75,
+    "lng": 5.9,
+    "precision": "approximate",
+    "source_id": "wp_so"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Founded around 686 around the tomb of Uqba ibn Nafi and described as Algeria's oldest Islamic monument, with palm-trunk columns and a carved wooden door.",
+   "atmosphere": [
+    "spiritual",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "students",
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active mosque: modest dress; visit outside prayer times.",
+   "dress_code": "Modest",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "distinctiveness": 3,
+    "basis": "Zoom Algérie describes palm-trunk columns and carved door; Wikipedia 'oldest Islamic monument'; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_so",
+     "url": "https://en.wikipedia.org/wiki/Sidi_Okba",
+     "title": "Wikipedia: Sidi Okba",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Biskra",
+     "title": "Wikipedia: Biskra",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_so",
+      "zoom",
+      "wp"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "dress_code": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_so"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_so"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-worshippers",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-hammam-salihine",
+   "name": "Hammam Salihine thermal baths",
+   "name_alt": {
+    "fr": "Hammam Salihine",
+    "ar": "حمام الصالحين"
+   },
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "About 7 km north-west of Biskra on the Batna road",
+   "address": null,
+   "location": {
+    "lat": 34.87,
+    "lng": 5.67,
+    "precision": "approximate"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "A hot spring at about 46°C known since Roman times, with collective pools, medical care spaces, two simple hotels and over 70 bungalows.",
+   "atmosphere": [
+    "relaxing",
+    "popular",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Separate time slots for men and women.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/hammam-salihine-biskra/",
+     "title": "Algérie Nomades: Hammam Salihine (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Biskra",
+     "title": "Wikipedia: Biskra",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "an",
+      "zoom"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "an"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "session times",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-jardin-landon",
+   "name": "Jardin Landon (Villa Bénévent)",
+   "name_alt": {
+    "fr": "Jardin Landon",
+    "ar": "حديقة لاندون"
+   },
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Biskra",
+   "address": null,
+   "location": {
+    "lat": 34.85,
+    "lng": 5.733,
+    "precision": "approximate",
+    "source_id": "wp"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A colonial-era garden of over 50 rare tree species around Count Landon's villa, where André Gide is said to have begun Les Nourritures terrestres.",
+   "atmosphere": [
+    "shaded",
+    "historic",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Biskra",
+     "title": "Wikipedia: Biskra",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hz",
+     "url": "https://www.horizons.dz/2024/03/biskra-le-jardin-du-1er-novembre-1954-rouvert-au-public/",
+     "title": "Horizons: Biskra, le jardin du 1er-Novembre 1954 rouvert (Mar 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zoom",
+      "wp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether open after rehabilitation",
+     "hours",
+     "fee",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Horizons (Mar 2024) lists it in a rehabilitation programme; reopening not confirmed."
+  },
+  {
+   "id": "dz-biskra-jardin-1er-novembre-1954",
+   "name": "Jardin du 1er-Novembre 1954",
+   "name_alt": {
+    "fr": "Jardin du 1er-Novembre 1954",
+    "ar": "حديقة أول نوفمبر 1954"
+   },
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Biskra",
+   "address": null,
+   "location": {
+    "lat": 34.85,
+    "lng": 5.733,
+    "precision": "approximate"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A city garden reopened in March 2024 after six months of works, with new fountains, lighting and children's play equipment.",
+   "atmosphere": [
+    "family",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hz",
+     "url": "https://www.horizons.dz/2024/03/biskra-le-jardin-du-1er-novembre-1954-rouvert-au-public/",
+     "title": "Horizons: Biskra, le jardin du 1er-Novembre 1954 rouvert (Mar 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hz"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hz"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hz"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hz"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hz"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hz"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "exact pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-gorges-el-kantara",
+   "name": "El Kantara gorge",
+   "name_alt": {
+    "fr": "Gorges d'El Kantara",
+    "ar": "مضيق القنطرة"
+   },
+   "record_type": "natural_site",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "El Kantara, 52 km north of Biskra",
+   "address": null,
+   "location": {
+    "lat": 35.2166,
+    "lng": 5.7104,
+    "precision": "approximate",
+    "source_id": "wp_ek"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage",
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The 'Mouth of the Desert': a gorge about 40 m wide with 120 m walls, a Roman bridge and an old palm grove where the Aurès open onto the Sahara.",
+   "atmosphere": [
+    "dramatic",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "distinctiveness": 2,
+    "basis": "Wikipedia and Zoom Algérie describe 120 m walls and a Roman bridge; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_ek",
+     "url": "https://en.wikipedia.org/wiki/El_Kantara",
+     "title": "Wikipedia: El Kantara",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Biskra",
+     "title": "Wikipedia: Biskra",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_ek",
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ek"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ek"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "museum hours",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-oasis-tolga",
+   "name": "Tolga oasis",
+   "name_alt": {
+    "fr": "Oasis de Tolga",
+    "ar": "واحة طولقة"
+   },
+   "record_type": "natural_site",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Tolga, west of Biskra",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "market"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Palm groves famed for Deglet Nour dates, west of Biskra.",
+   "atmosphere": [
+    "agricultural",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Biskra",
+     "title": "Wikipedia: Biskra",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt_tg",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/tolga",
+     "title": "Routard: Tolga, les palmiers dattiers",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zoom",
+      "wp"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "visitable farms",
+     "harvest season dates",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-balcons-de-ghoufi",
+   "name": "Ghoufi Balconies (Balcons de Ghoufi)",
+   "name_alt": {
+    "fr": "Balcons de Ghoufi",
+    "ar": "شرفات غوفي"
+   },
+   "record_type": "heritage_site",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "T'kout, Batna wilaya, on the Batna–Biskra road",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage",
+    "hiking"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Cliff-side Chaouia villages with cave dwellings above a 3–4 km palm-filled canyon of the Oued Abiod, about 200 m deep; free to visit.",
+   "atmosphere": [
+    "dramatic",
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "tourists",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": null,
+    "note": "Viewpoints free; small parking or local fees occasionally; optional village guide about USD 0–5 (Dec 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Open access; carry cash (no cash point noted). Summer highs 35–40°C, winter snow possible.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "view": 3,
+    "distinctiveness": 3,
+    "basis": "Wikipedia and Take Your Backpack describe 200 m cliffs over a palm oasis; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_gh",
+     "url": "https://en.wikipedia.org/wiki/Ghoufi",
+     "title": "Wikipedia: Ghoufi",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghoufi-balconies/",
+     "title": "Take Your Backpack: Visit Ghoufi Balconies (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_gh",
+      "tyb"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "distance from Biskra",
+     "opening hours",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Administratively in Batna wilaya (commune of T'kout), about 80 km south-east of Batna; included here as a Biskra-side excursion."
+  },
+  {
+   "id": "dz-biskra-hotel-les-zibans",
+   "name": "Hotel Les Zibans",
+   "name_alt": {
+    "fr": "Hôtel Les Zibans",
+    "ar": "فندق الزيبان"
+   },
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Biskra",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A 3.5-class hotel with outdoor pool and restaurant, rated 8.0/10 by 11 guests.",
+   "atmosphere": [
+    "practical"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "About USD 63–73 a night (Expedia, Jan 2027 dates)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "exp",
+     "url": "https://www.expedia.com/cn/Biskra-Hotels.d697.Travel-Guide-Hotels",
+     "title": "Expedia: Biskra hotels",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "exp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "pin",
+     "DZD rates",
+     "opening hours",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-hotel-vescera",
+   "name": "Vescera Hotel",
+   "name_alt": {
+    "fr": "Hôtel Vescera",
+    "ar": "فندق فيسكرا"
+   },
+   "record_type": "permanent_venue",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Biskra",
+   "address": "Rue Belladjbel Ali, Biskra 07000",
+   "location": {
+    "lat": 34.85326,
+    "lng": 5.72803,
+    "precision": "exact",
+    "source_id": "exp_v"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A three-class city hotel rated 8.6/10 by nine guests, with buffet breakfast and a restaurant.",
+   "atmosphere": [
+    "practical"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "About USD 92–105 a night (Expedia, Jan 2027 dates)"
+   },
+   "hours": {
+    "text": "Breakfast 06:30–10:00 (Expedia)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "exp_v",
+     "url": "https://www.expedia.com/cn/Biskra-Hotels-Hotel-Vescera.h104109825.Hotel-Information",
+     "title": "Expedia: Vescera Hotel",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "exp",
+     "url": "https://www.expedia.com/cn/Biskra-Hotels.d697.Travel-Guide-Hotels",
+     "title": "Expedia: Biskra hotels",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "exp"
+     ]
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "exp_v"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_v"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "DZD rates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-biskra-marche-aux-oiseaux",
+   "name": "Friday bird market",
+   "name_alt": {
+    "fr": "Marché aux oiseaux",
+    "ar": "سوق الطيور"
+   },
+   "record_type": "recurring_event",
+   "city": "biskra",
+   "wilaya": "Biskra",
+   "neighbourhood": "Old market",
+   "address": null,
+   "location": {
+    "lat": 34.85,
+    "lng": 5.733,
+    "precision": "approximate"
+   },
+   "primary_category": "market",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "A bird market held on Fridays in Biskra's old market.",
+   "atmosphere": [
+    "local",
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Fridays",
+    "opening_days": [
+     "fri"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-biskra-en-algerie/",
+     "title": "Zoom Algérie: La ville de Biskra",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether still held",
+     "hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

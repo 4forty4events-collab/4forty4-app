@@ -1,0 +1,2099 @@
+{
+ "city": "djanet",
+ "city_name": "Djanet",
+ "wilaya": "Illizi (Djanet wilaya since 2019)",
+ "generated": "2026-12-31",
+ "researcher_notes": "Rules recorded in entry_requirements: licensed agency mandatory, visa on arrival via agency (stamp duty 5,000–50,000 DA, 2026), guided hikes. Landscape and rock art well sourced; accommodation only from an undated Petit Futé list (low). Coordinates found only for Djanet town and the Tassili centroid; Tadrart, Erg Admer, Vache qui pleure and Essendilène have no pins. No restaurants or cafés sourced. Sefar/Tamrit/Jabbaren not confirmed in fetched sources, so not recorded separately.",
+ "records": [
+  {
+   "id": "dz-djanet-djanet-oasis-oued-idjeriou",
+   "name": "Djanet oasis and Oued Idjeriou palm grove",
+   "name_alt": {
+    "fr": "Oasis de Djanet et palmeraie de l'oued Idjeriou",
+    "ar": "واحة جانت ونخيل وادي إجريو"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Djanet town",
+   "address": null,
+   "location": {
+    "lat": 24.555,
+    "lng": 9.48528,
+    "precision": "approximate",
+    "source_id": "wp"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "travel",
+   "existing_venue_id": null,
+   "short_reason": "An oasis town at about 1,035 m whose palm grove follows the Oued Idjeriou beneath the sandstone Tassili plateau.",
+   "atmosphere": [
+    "calm",
+    "desert",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Djanet",
+     "title": "Wikipedia: Djanet",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aa",
+     "url": "https://fr.allafrica.com/stories/202507070458.html",
+     "title": "AllAfrica/APS: Djanet, S'beiba un rite pérenne (Jul 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp",
+      "rt"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "aa"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "walking access in the palm grove",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-ksar-el-mihan",
+   "name": "Ksar El Mihan",
+   "name_alt": {
+    "fr": "Ksar El Mihan",
+    "ar": "قصر الميهان"
+   },
+   "record_type": "heritage_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Djanet",
+   "address": null,
+   "location": {
+    "lat": 24.555,
+    "lng": 9.48528,
+    "precision": "approximate",
+    "source_id": "wp"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "One of Djanet's old ksour quarters, one of the two rival communities of the Sebiba.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Djanet",
+     "title": "Wikipedia: Djanet",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_s",
+     "url": "https://en.wikipedia.org/wiki/Sebiba",
+     "title": "Wikipedia: Sebiba",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "condition of old quarter",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "APS/AllAfrica spells it El-Mizane. Wikipedia lists El Mihan as a town in the Djanet valley."
+  },
+  {
+   "id": "dz-djanet-ksar-azelouaz",
+   "name": "Ksar Azelouaz",
+   "name_alt": {
+    "fr": "Ksar Azelouaz",
+    "ar": "قصر أزلواز"
+   },
+   "record_type": "heritage_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Djanet",
+   "address": null,
+   "location": {
+    "lat": 24.555,
+    "lng": 9.48528,
+    "precision": "approximate",
+    "source_id": "wp"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Old ksar quarter of Djanet whose community faces El Mihan in the Sebiba.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Djanet",
+     "title": "Wikipedia: Djanet",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_s",
+     "url": "https://en.wikipedia.org/wiki/Sebiba",
+     "title": "Wikipedia: Sebiba",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aa",
+     "url": "https://fr.allafrica.com/stories/202507070458.html",
+     "title": "AllAfrica/APS: Djanet, S'beiba un rite pérenne (Jul 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "wp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "visitor access",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-sebiba-festival",
+   "name": "Sebiba festival",
+   "name_alt": {
+    "fr": "Sebiba de Djanet",
+    "ar": "السبيبة"
+   },
+   "record_type": "recurring_event",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Djanet palm grove",
+   "address": null,
+   "location": {
+    "lat": 24.555,
+    "lng": 9.48528,
+    "precision": "approximate"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A Tuareg ritual of sword dances and women's drum songs in the first days of Muharram, peaking at Ashura; UNESCO-listed in 2014.",
+   "atmosphere": [
+    "festive",
+    "ritual",
+    "crowded"
+   ],
+   "music_entertainment": "Women's tambourine/drum songs; male dancers in warrior dress with swords",
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "groups",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "1st–10th Muharram, climax at Ashura (10 Muharram); Gregorian date shifts each year",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026). Respect the ritual space; ask before photographing.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "unesco",
+     "url": "https://ich.unesco.org/en/RL/sebeiba-rite-and-ceremonies-00665",
+     "title": "UNESCO ICH: Sebeïba, rite and ceremonies",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_s",
+     "url": "https://en.wikipedia.org/wiki/Sebiba",
+     "title": "Wikipedia: Sebiba",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "aa",
+     "url": "https://fr.allafrica.com/stories/202507070458.html",
+     "title": "AllAfrica/APS: Djanet, S'beiba un rite pérenne (Jul 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "unesco",
+      "wp_s",
+      "aa"
+     ]
+    },
+    "hours": {
+     "status": "verified",
+     "source_ids": [
+      "unesco",
+      "wp_s"
+     ]
+    },
+    "music_entertainment": {
+     "status": "verified",
+     "source_ids": [
+      "unesco",
+      "aa"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "aa"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "unesco"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "2027 Gregorian dates",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Also belongs in events/. A PATA listing gave 20–27 June 2026 for one programme (not fetched)."
+  },
+  {
+   "id": "dz-djanet-tassili-n-ajjer-plateau",
+   "name": "Tassili n'Ajjer plateau and rock art",
+   "name_alt": {
+    "fr": "Plateau du Tassili n'Ajjer",
+    "ar": "هضبة الطاسيلي ناجر"
+   },
+   "record_type": "heritage_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "North and east of Djanet",
+   "address": null,
+   "location": {
+    "lat": 25.5,
+    "lng": 9.0,
+    "precision": "approximate",
+    "source_id": "wp_t"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "hiking",
+    "nature_park"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "A UNESCO World Heritage sandstone plateau of about 72,000 km² with over 15,000 prehistoric paintings and engravings, hiked from Djanet.",
+   "atmosphere": [
+    "remote",
+    "monumental",
+    "silent"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026). Hikes need local authority approval and are guided; ask the agency which site access fees the quote includes.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "historic": true,
+    "art": true,
+    "view": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "distinctiveness": 3,
+    "basis": "UNESCO listing under natural criteria (vii); publication descriptions; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_t",
+     "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer",
+     "title": "Wikipedia: Tassili n'Ajjer",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "med",
+     "url": "https://www.mediaterranee.com/guides/voyager-dans-le-sahara-algerien-djanet-tassili-visa-saison-et-securite",
+     "title": "Médi@terranée: Voyager dans le Sahara algérien (Oct–Nov 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_t",
+      "med"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "med",
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_t"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_t"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named routes (Sefar, Tamrit, Jabbaren) not verified in fetched sources",
+     "site fees",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-tadrart-rouge",
+   "name": "Tadrart Rouge",
+   "name_alt": {
+    "fr": "Tadrart Rouge",
+    "ar": "تادرارت الحمراء"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "South-east of Djanet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint",
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+   "atmosphere": [
+    "wild",
+    "colourful",
+    "remote"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "photography",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026). A 4x4 is essential; the agency supplies guide, driver and cook.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sunset": true,
+    "view": true,
+    "art": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "distinctiveness": 3,
+    "basis": "Routard describes intensely red dunes, arches and canyons; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt_t",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/tadrart",
+     "title": "Routard: Tadrart",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Djanet",
+     "title": "Wikipedia: Djanet",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt_t",
+      "wp"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "rt_t",
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "distance and drive time from Djanet",
+     "pin",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-tin-merzouga-dunes",
+   "name": "Tin Merzouga dunes",
+   "name_alt": {
+    "fr": "Dunes de Tin Merzouga",
+    "ar": "كثبان تين مرزوقة"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Tadrart Rouge",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "adventure"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Tall, intensely red dunes in the Tadrart, at their most striking at sunset.",
+   "atmosphere": [
+    "vast",
+    "colourful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sunset": true,
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "photogenic": 3,
+    "basis": "Routard: tall red dunes striking at sunset; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt_t",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/tadrart",
+     "title": "Routard: Tadrart",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-moul-naga",
+   "name": "Moul n'Aga rock formations",
+   "name_alt": {
+    "fr": "Moul n'Aga",
+    "ar": "مول ناقة"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Tadrart Rouge",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Rock formations in the Tadrart Rouge that Routard lists as a must-see stop.",
+   "atmosphere": [
+    "sculptural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt_t",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/tadrart",
+     "title": "Routard: Tadrart",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt_t"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt_t"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "what can be seen",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-erg-admer",
+   "name": "Erg Admer",
+   "name_alt": {
+    "fr": "Erg Admer",
+    "ar": "عرق أدمر"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "West of Djanet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The nearest dune field to Djanet, about 20 km wide and 100 km long, running from the Tassili towards the Ténéré.",
+   "atmosphere": [
+    "vast",
+    "silent"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sunset": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_e",
+     "url": "https://en.wikipedia.org/wiki/Erg_Admer",
+     "title": "Wikipedia: Erg Admer",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp",
+     "url": "https://en.wikipedia.org/wiki/Djanet",
+     "title": "Wikipedia: Djanet",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_e",
+      "wp",
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_e"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_e"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_e"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_e"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_e"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_e"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access point pin",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-vache-qui-pleure",
+   "name": "La vache qui pleure (Crying Cows engravings)",
+   "name_alt": {
+    "fr": "La Vache qui pleure",
+    "ar": "البقرة الباكية"
+   },
+   "record_type": "heritage_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Tagharghart, eastern edge of Erg Admer, about 25 km from Djanet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Neolithic bas-relief engravings over 7,000 years old of cattle that seem to shed tears, about 25 km from Djanet.",
+   "atmosphere": [
+    "ancient",
+    "mysterious"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "distinctiveness": 3,
+    "basis": "Wikipedia description of deeply grooved bas-relief cattle; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_v",
+     "url": "https://en.wikipedia.org/wiki/La_vache_qui_pleure_(rock_engravings)",
+     "title": "Wikipedia: La vache qui pleure",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_e",
+     "url": "https://en.wikipedia.org/wiki/Erg_Admer",
+     "title": "Wikipedia: Erg Admer",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "vdm",
+     "url": "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyage-algerie-sahara-djanet-tassili-n-ajjer/voyage-a-djanet-et-dans-le-tassili-n-ajjer/poi6732",
+     "title": "Voyageurs du Monde: Djanet et Tassili n'Ajjer",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_v",
+      "rt",
+      "vdm"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_v"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_v"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "site access fee",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-canyon-essendilene",
+   "name": "Essendilène canyon",
+   "name_alt": {
+    "fr": "Canyon d'Essendilène",
+    "ar": "وادي إسنديلان"
+   },
+   "record_type": "natural_site",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Tassili, west of Djanet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A canyon with a permanent guelta (water pool) and oleanders, an uninhabited oasis on Tassili trekking routes.",
+   "atmosphere": [
+    "secluded",
+    "lush",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "All excursions must be organised by a licensed Algerian travel agency with local guides; foreign visitors may get a visa on arrival at Djanet only through such an agency (stamp duty 5,000–50,000 DA by length, 2026).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/sahara-algerien/illizi/djanet",
+     "title": "Routard: Djanet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "vdm",
+     "url": "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyage-algerie-sahara-djanet-tassili-n-ajjer/voyage-a-djanet-et-dans-le-tassili-n-ajjer/poi6732",
+     "title": "Voyageurs du Monde: Djanet et Tassili n'Ajjer",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_e",
+     "url": "https://en.wikipedia.org/wiki/Erg_Admer",
+     "title": "Wikipedia: Erg Admer",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "vdm"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pin",
+     "trek length",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-djanet-camping-zeriba",
+   "name": "Camping Zeriba",
+   "name_alt": {
+    "fr": "Camping Zeriba",
+    "ar": "مخيم زريبة"
+   },
+   "record_type": "permanent_venue",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Centre, behind the market",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A budget camp of traditional nomad-style huts in the centre of Djanet behind the market.",
+   "atmosphere": [
+    "simple",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "groups",
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Budget (Petit Futé €)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf",
+     "url": "https://petitfute.com/v58373-djanet/c1166-hebergement/c151-chambre-d-hotes",
+     "title": "Petit Futé: hébergements à Djanet",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether operating",
+     "rates",
+     "opening hours",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Undated directory listing."
+  },
+  {
+   "id": "dz-djanet-hotel-tenere",
+   "name": "Hotel Ténéré",
+   "name_alt": {
+    "fr": "Hôtel Ténéré",
+    "ar": "فندق تينيري"
+   },
+   "record_type": "permanent_venue",
+   "city": "djanet",
+   "wilaya": "Djanet",
+   "neighbourhood": "Heights above Djanet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A budget hotel on the heights above Djanet in a neighbourhood of large houses.",
+   "atmosphere": [
+    "simple"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Budget (Petit Futé €)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf",
+     "url": "https://petitfute.com/v58373-djanet/c1166-hebergement/c151-chambre-d-hotes",
+     "title": "Petit Futé: hébergements à Djanet",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "pf"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "pf"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether operating",
+     "rates",
+     "opening hours",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Undated directory listing; Petit Futé also lists Tenere Village chalets in Ifri, Lodge Timbeur and Auberge Caravansérail."
+  }
+ ]
+}

@@ -1,0 +1,2521 @@
+{
+ "theme": "family",
+ "generated": "2026-12-31",
+ "source": "combinations/cities/*.json",
+ "count": 32,
+ "records": [
+  {
+   "id": "combo-algiers-family-hamma-memorial-sablettes",
+   "title": "Family day: Jardin d'Essai, cable car to the Memorial, Sablettes",
+   "title_fr": "Journée en famille : Jardin d'Essai, téléphérique, Maqam Echahid, Sablettes",
+   "title_ar": "يوم عائلي: حديقة التجارب والمصعد الهوائي ومقام الشهيد والصابلات",
+   "city": "algiers",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "Giant ficus avenues and a small zoo, then a cable car up to the 96 m monument.",
+   "why_it_works": "The Mémorial cable car links the bottom of the garden to the memorial, so no taxi is needed until the afternoon move to the free Sablettes promenade with its play space and summer pools.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 390,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.29,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-cable-car-memorial",
+     "role": "activity",
+     "dwell_minutes": 15,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 0.32,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-maqam-echahid",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 16,
+      "km": 4.32,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-algiers-sablettes-promenade",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-place-el-kettani"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 500,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Garden entry is paid (amount not found); Sablettes free; food at promenade cafés."
+   },
+   "transport": "Metro/taxi to Hamma; cable car up; taxi (~10 min) to Sablettes. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Garden, cable car and museum hours not found; Sablettes open 24 h (directory)."
+   },
+   "weather_note": "Fully outdoor; avoid in heavy rain.",
+   "alternatives_note": "Place El Kettani in Bab El Oued instead of Sablettes.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Jardin d'Essai hours and fee",
+    "cable car service"
+   ]
+  },
+  {
+   "id": "combo-annaba-augustine-and-hippo",
+   "title": "Saint Augustine's basilica and the ruins of Hippo",
+   "title_fr": "Basilique Saint-Augustin et ruines d'Hippone",
+   "title_ar": "كنيسة القديس أوغسطين وآثار هيبون",
+   "city": "annaba",
+   "template_ids": [
+    "tourism-first-time",
+    "family-educational",
+    "solo-culture",
+    "tourism-one-day"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo",
+    "seniors"
+   ],
+   "memorable_because": "You stand in the basilica holding a relic of Augustine, then walk down into the Roman city where he died in 430.",
+   "why_it_works": "The basilica opens 09:00–11:30; the ruins and museum sit directly below it on the same hill, about 3 km from the centre.",
+   "start_time": "09:15",
+   "best_days": [
+    "sat",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-basilica-saint-augustine",
+     "role": "culture",
+     "dwell_minutes": 50,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 11,
+      "km": 0.62,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-hippo-museum",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.16,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-hippo-regius-ruins",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 130,
+    "per_person_max_dzd": 600,
+    "basis": "sourced_estimate",
+    "note": "Museum DA130 (Wikivoyage, undated); basilica free with donation; site fee unverified"
+   },
+   "transport": "Taxi from the centre (about 3 minutes, Le Mag Voyage) or a 37-minute walk; on foot between stops.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Basilica hours from Wikivoyage (shorter Fri/Sun); museum and site hours unverified."
+   },
+   "weather_note": "Little shade on the ruins in summer.",
+   "confidence": "high",
+   "needs_verification": [
+    "site and museum hours"
+   ]
+  },
+  {
+   "id": "combo-annaba-cable-car-to-seraidi",
+   "title": "Cable car up to Seraïdi for the view",
+   "title_fr": "Téléphérique jusqu'à Seraïdi pour la vue",
+   "title_ar": "المصعد الهوائي إلى سرايدي من أجل الإطلالة",
+   "city": "annaba",
+   "template_ids": [
+    "romantic-spontaneous",
+    "family-outdoor-day",
+    "lifestyle-outdoor",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends",
+    "photography"
+   ],
+   "memorable_because": "Twenty minutes in a cabin from the coast up to 860 m, then cool oak forest and a sea panorama.",
+   "why_it_works": "The cable car links central Annaba and Seraïdi directly, so no car is needed; afternoon light suits the sea view.",
+   "start_time": "14:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-seraidi-cable-car",
+     "role": "activity",
+     "dwell_minutes": 25,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 27,
+      "km": 5.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-seraidi-village",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Fare not published"
+   },
+   "transport": "Cable car (4,150 m, about 20 minutes per APS).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cable car hours unpublished; check last descent time."
+   },
+   "weather_note": "Cable cars may stop in high wind; Seraïdi is cooler than the coast.",
+   "confidence": "medium",
+   "needs_verification": [
+    "cable car hours and fare",
+    "last cabin down"
+   ]
+  },
+  {
+   "id": "combo-annaba-beach-and-cap-de-garde-sunset",
+   "title": "Beach afternoon at Aïn Achir, sunset at Cap de Garde",
+   "title_fr": "Après-midi plage à Aïn Achir, coucher de soleil au Cap de Garde",
+   "title_ar": "ظهيرة على شاطئ عين عشير وغروب في رأس الحمراء",
+   "city": "annaba",
+   "template_ids": [
+    "romantic-sunset",
+    "family-outdoor-day",
+    "friends-weekend",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "memorable_because": "Swimming in the afternoon and the light dropping behind the cape where the corniche ends.",
+   "why_it_works": "Aïn Achir and the Cap de Garde lighthouse are a short drive apart at the northern end of the corniche.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-ain-achir-beach",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 4,
+      "km": 1.18,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-cap-de-garde-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Free beach and cape; parasol rental and food extra, unpriced"
+   },
+   "transport": "Car or taxi along the corniche.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Open-air sites."
+   },
+   "weather_note": "Summer only for swimming; check sea conditions.",
+   "confidence": "medium",
+   "needs_verification": [
+    "lighthouse grounds access",
+    "beach lifeguard season"
+   ]
+  },
+  {
+   "id": "combo-bejaia-old-town-heritage-walk",
+   "title": "Old Béjaïa: gates, casbah and museum to the square",
+   "title_fr": "Vieux Béjaïa : portes, casbah et musée jusqu'à la place",
+   "title_ar": "بجاية القديمة: الأبواب والقصبة والمتحف حتى الساحة",
+   "city": "bejaia",
+   "template_ids": [
+    "solo-culture",
+    "tourism-first-time",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "families",
+    "students"
+   ],
+   "why_it_works": "Climbs through the medieval gates to the Almohad casbah, adds the Spanish fort museum for context, then finishes on the square's balcony over the port as the light drops.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-bab-el-fouka",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-casbah",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-bordj-moussa-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-bab-el-bahr"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum fee not published"
+   },
+   "transport": "On foot through the old town; the streets are steep.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum hours not published; check before going"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum opening hours",
+    "walking times",
+    "casbah access",
+    "travel minutes are researcher estimates"
+   ],
+   "memorable_because": "From a 12th-century citadel to the 'balcony of Béjaïa' at sunset"
+  },
+  {
+   "id": "combo-bejaia-kefrida-kherrata-road-trip",
+   "title": "Kefrida falls and the Kherrata gorges",
+   "title_fr": "Cascades de Kefrida et gorges de Kherrata",
+   "title_ar": "شلالات كفريدة ومضايق خراطة",
+   "city": "bejaia",
+   "template_ids": [
+    "family-outdoor-day",
+    "lifestyle-outdoor",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography"
+   ],
+   "why_it_works": "A swim under the 44 m fall, then the cliff road through the canyon on the way inland.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-kefrida-falls",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-kherrata-gorges",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 0,
+    "basis": "sourced",
+    "note": "Sites are free to enter per sources; transport and food not included"
+   },
+   "transport": "Car needed; Kefrida is about 50 km from Béjaïa, Kherrata on the RN9 to Sétif.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Both open-air roadside sites"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "drive time Kefrida–Kherrata",
+    "safe stopping points in the gorge",
+    "travel minutes are researcher estimates"
+   ],
+   "weather_note": "Falls are strongest after the rainy season (Routard)."
+  },
+  {
+   "id": "combo-biskra-sidi-okba-and-hot-spring",
+   "title": "Sidi Okba mosque, then a soak at Hammam Salihine",
+   "city": "biskra",
+   "template_ids": [
+    "family-multigenerational",
+    "solo-relaxation",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "why_it_works": "History in the cool of the morning, the thermal pools through the hottest hours, and the renovated city garden as the evening cools.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 301,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-biskra-mosquee-sidi-okba",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 49,
+      "km": 24.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-biskra-hammam-salihine",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 12,
+      "km": 6.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-biskra-jardin-1er-novembre-1954",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Hammam prices not published"
+   },
+   "transport": "Car or taxi (Sidi Okba about 18–20 km from Biskra).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Check men's/women's session times at the hammam"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "hammam session times",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Mosquée Sidi Okba puis bain à Hammam Salihine",
+   "title_ar": "مسجد سيدي عقبة ثم حمام الصالحين"
+  },
+  {
+   "id": "combo-blida-chiffa-macaques-lunch",
+   "title": "Chiffa gorge, macaques and lunch by the stream",
+   "city": "blida",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "why_it_works": "A short drive into the gorge, a walk along the old road between the rock walls, then the macaques and lunch on the inn's shaded terraces.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 200,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": 1.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-blida-ruisseau-des-singes",
+     "role": "main",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-blida-auberge-ruisseau-des-singes",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Inn prices not published"
+   },
+   "transport": "Car or taxi via the old RN1 from Blida (about 12 km).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Inn described as open all year; no hours"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "inn opening on the day",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Gorges de la Chiffa, magots et déjeuner au bord du ruisseau",
+   "title_ar": "مضيق الشفة والقردة وغداء قرب الجدول"
+  },
+  {
+   "id": "combo-blida-chrea-by-cable-car",
+   "title": "Up to Chréa by cable car for cedars and snow",
+   "city": "blida",
+   "template_ids": [
+    "family-outdoor-day",
+    "romantic-spontaneous",
+    "friends-adventure-day"
+   ],
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "why_it_works": "The gondola does the climbing, the village gives snow play in winter or cool air in summer, and the cedar paths finish the day under the trees.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 319,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-blida-telepherique-blida-chrea",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 35,
+      "km": 5.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-blida-station-chrea",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 54,
+      "km": 3.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-blida-parc-national-chrea",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cable car fare not published"
+   },
+   "transport": "Cable car from Beni Ali (about 35 min); fall back to the road if it is not running.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cable car hours and operation must be checked; closed on peak snow days"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cable car operating status",
+    "fares",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Monter à Chréa en téléphérique",
+   "title_ar": "الصعود إلى الشريعة بالتلفريك",
+   "weather_note": "Avoid days with snowfall forecast: roads may close."
+  },
+  {
+   "id": "combo-boumerdes-dellys-heritage",
+   "title": "Dellys: casbah, port and Cap Bengut",
+   "title_fr": "Dellys : casbah, port et cap Bengut",
+   "title_ar": "دلس: القصبة والميناء ورأس بنقوت",
+   "city": "boumerdes",
+   "template_ids": [
+    "solo-culture",
+    "tourism-one-day",
+    "solo-photography",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography",
+    "families"
+   ],
+   "why_it_works": "Ottoman lanes first, the old harbour below for lunch, then the lighthouse headland for the late light.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-casbah-of-dellys",
+     "role": "culture",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 1.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-port-of-dellys",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 2.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-cap-bengut-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No fees or meal prices found"
+   },
+   "transport": "Walk in town; car to the headland.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Casbah streets may be closed by restoration works"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "restoration closures",
+    "headland access",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-boumerdes-family-seaside",
+   "title": "Corso forest, then Boumerdès seafront",
+   "title_fr": "Forêt de Corso puis front de mer de Boumerdès",
+   "title_ar": "غابة قورصو ثم واجهة بومرداس البحرية",
+   "city": "boumerdes",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "why_it_works": "Shade and pony rides in the pine forest, an afternoon on the shallow city beach, then ice cream on the promenade.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-corso-forest",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-central-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-boumerdes-plage-delphine-water-park"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "dessert",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices found"
+   },
+   "transport": "Car or taxi from Corso (3 km west) to the centre, then on foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Seasonal beach services"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Corso facilities now (source 2012)",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-constantine-museum-lunch-mosque",
+   "title": "Cirta museum, terrace lunch, Emir Abdelkader Mosque",
+   "title_fr": "Musée Cirta, déjeuner en terrasse, mosquée Émir Abdelkader",
+   "title_ar": "متحف سيرتا وغداء ثم مسجد الأمير عبد القادر",
+   "city": "constantine",
+   "template_ids": [
+    "family-educational",
+    "family-multigenerational",
+    "solo-culture",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "families",
+    "seniors",
+    "tourists",
+    "solo"
+   ],
+   "memorable_because": "Numidian and Roman finds in the morning and the scale of a 107 m-minaret mosque in the afternoon.",
+   "why_it_works": "The museum is a morning visit; Qasar's lunch service starts at 12:30; the mosque is best visited mid-afternoon outside prayer times.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-cirta-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 1.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-qasar-restaurant",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "alternatives": [
+      "dz-constantine-novotel-massinissa"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 4,
+      "km": 1.23,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-emir-abdelkader-mosque",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum entry 'a few hundred dinars' (Hostelworld); lunch prices unpublished"
+   },
+   "transport": "Short taxi rides; tram serves Emir Abdelkader station (Wikipedia).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Qasar lunch 12:30–15:00 (official); museum hours unverified; avoid prayer times at the mosque."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "mosque visitor hours"
+   ]
+  },
+  {
+   "id": "combo-constantine-tiddis-half-day",
+   "title": "Half-day to the Roman ruins of Tiddis",
+   "title_fr": "Demi-journée aux ruines romaines de Tiddis",
+   "title_ar": "نصف يوم في آثار تيديس الرومانية",
+   "city": "constantine",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "solo-photography",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography",
+    "tourists"
+   ],
+   "memorable_because": "A Roman town terraced up a red mountainside, with almost no one else there.",
+   "why_it_works": "Tiddis needs a morning by car or taxi; on the way back into the centre, the cable car's Tatache station lets you finish by crossing the gorge in a cabin.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-tiddis",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 27,
+      "km": 15.67,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-cable-car",
+     "role": "activity",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Taxi fare is negotiated (Generation Voyage); cable car fare unpublished"
+   },
+   "transport": "Car with driver or negotiated taxi, about 30 km each way.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Site and cable car hours unpublished."
+   },
+   "weather_note": "No shade at Tiddis; avoid summer midday.",
+   "confidence": "medium",
+   "needs_verification": [
+    "site opening hours",
+    "cable car hours and fare"
+   ]
+  },
+  {
+   "id": "combo-djanet-djanet-day-oasis-and-crying-cows",
+   "title": "Djanet day: the oasis, Erg Admer and the crying cows",
+   "city": "djanet",
+   "template_ids": [
+    "tourism-first-time",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "why_it_works": "A first, short day near town: the palm grove in the morning, the 7,000-year-old engravings about 25 km out, then the dunes beside them for sunset.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 310,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-djanet-djanet-oasis-oued-idjeriou",
+     "role": "opener",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-djanet-vache-qui-pleure",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-djanet-erg-admer",
+     "role": "sunset",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Agency day rate not sourced"
+   },
+   "transport": "Agency 4x4 with guide (mandatory).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No fixed hours; depends on agency programme"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "travel times (no pins for engravings or erg)",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Journée à Djanet : oasis, Erg Admer et Vache qui pleure",
+   "title_ar": "يوم في جانت: الواحة وعرق أدمر والبقرة الباكية"
+  },
+  {
+   "id": "combo-ghardaia-beni-isguen-afternoon-auction",
+   "title": "Beni Isguen guided walk and evening auction",
+   "city": "ghardaia",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "why_it_works": "The guided walk climbs to Boulila for the view, passes the small house museum and ends in Lalla Achou square as the auction starts, so the visit closes on the town's liveliest moment.",
+   "start_time": "15:45",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "role": "main",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-musee-beni-isguen",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-marche-criee-beni-isguen",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 250,
+    "per_person_max_dzd": 500,
+    "basis": "sourced",
+    "note": "Guide fee only (2025 posted prices); watching the auction is free"
+   },
+   "transport": "On foot inside Beni Isguen with the guide; taxi to the Bab Charki gate.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Afternoon guide slot 16:00–18:00 and auction from about 17:00 per traveller reports; same-coordinate pins so walking times are nominal"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "guide afternoon slot",
+    "auction start time",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Béni Isguen guidé et vente à la criée",
+   "title_ar": "جولة بني يزقن ومزاد الدلالة",
+   "memorable_because": "Watching licensed criers auction wool and dates in a square unchanged for centuries.",
+   "weather_note": "Avoid midsummer afternoons; best October–April."
+  },
+  {
+   "id": "combo-jijel-corniche-west-day",
+   "title": "Corniche day: lighthouse, animal park and the caves",
+   "city": "jijel",
+   "template_ids": [
+    "family-outdoor-day",
+    "tourism-one-day",
+    "friends-adventure-day"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "why_it_works": "Works west along one road: the lighthouse view while it is cool, the animal park for children, a swim at El Aouana, then the cool caves in the hottest hours.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 305,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-grand-phare-ras-el-afia",
+     "role": "opener",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 8,
+      "km": 4.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-parc-animalier-kissir",
+     "role": "activity",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 13,
+      "km": 6.8,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-jijel-plage-el-aouana",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 29,
+      "km": 15.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-jijel-grottes-merveilleuses",
+     "role": "main",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": 700,
+    "basis": "sourced_estimate",
+    "note": "Cave ticket only (sources conflict 50–700 DA); park free in 2016; food and fuel extra"
+   },
+   "transport": "Car along the RN43; summer traffic heavy.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Caves reported open 09:00/10:00 to 17:00/18:00; afternoon arrival leaves margin"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cave hours on the day",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Journée corniche : phare, parc animalier et grottes",
+   "title_ar": "يوم الكورنيش: المنارة وحديقة الحيوانات والكهوف",
+   "weather_note": "On hot days the caves (about 18°C) are a refuge."
+  },
+  {
+   "id": "combo-jijel-grand-phare-sunset-kotama-night",
+   "title": "Grand Phare sunset, then Kotama seafront night",
+   "city": "jijel",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "why_it_works": "Ends the beach day at the lighthouse beach for sunset, then joins the summer crowd on the town seafront for late food and a walk.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 220,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-plage-grand-phare",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 5.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-front-de-mer-kotama",
+     "role": "nightcap",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Parking around 100 DA (2018); food at stalls and pizzerias, prices not sourced"
+   },
+   "transport": "Car or taxi (about 6–8 km).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Kotama busiest from nightfall in summer (2018 report)"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Coucher de soleil au Grand Phare puis soirée à Kotama",
+   "title_ar": "الغروب في المنارة ثم سهرة كتامة"
+  },
+  {
+   "id": "combo-jijel-east-coast-beach-day",
+   "title": "East coast sands: Bazoul to Sidi Abdelaziz",
+   "city": "jijel",
+   "template_ids": [
+    "friends-weekend",
+    "family-outdoor-day",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "groups"
+   ],
+   "why_it_works": "A quieter sandy alternative to the busy western corniche, moving along the 23 km beach strip as the day goes.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 318,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-plage-bazoul",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 18,
+      "km": 9.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-plage-sidi-abdelaziz",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown"
+   },
+   "transport": "Car east of Jijel.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Plages de l'est : de Bazoul à Sidi Abdelaziz",
+   "title_ar": "شواطئ الشرق: من بازول إلى سيدي عبد العزيز"
+  },
+  {
+   "id": "combo-oran-old-town-to-zabana",
+   "title": "Old Oran morning: Pasha Mosque, seafood lunch, Place d'Armes, Zabana",
+   "title_fr": "Matinée vieil Oran : mosquée du Pacha, déjeuner de poisson, place d'Armes, musée Zabana",
+   "title_ar": "صباح وهران القديمة: مسجد الباشا، غداء سمك، ساحة أول نوفمبر، متحف زبانة",
+   "city": "oran",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families",
+    "students"
+   ],
+   "memorable_because": "A walk from the 1797 Pasha mosque in Sidi El Houari down to the colonial square and the national museum.",
+   "why_it_works": "Hassan Pasha Mosque is visited in the morning only; Le Corsaire is a few hundred metres away in the same district for lunch; the square and theatre come next, and the Zabana museum fills the afternoon indoors.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-hassan-pasha-mosque",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.28,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-bey-palace"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-pecherie-le-corsaire",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-place-du-1er-novembre",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 13,
+      "km": 0.99,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-theatre-abdelkader-alloula"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-ahmed-zabana-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Mosque free; museum fee small (from about €0.50 per Generation Voyage); lunch price not published."
+   },
+   "transport": "On foot; the longest leg (square to museum) is about 1 km.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Mosque morning visits and no Friday visits per Generation Voyage; museum and restaurant hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "Le Corsaire lunch service"
+   ],
+   "weather_note": "Mostly outdoors until lunch; museum is the rainy-day anchor."
+  },
+  {
+   "id": "combo-oran-santa-cruz-and-seafront",
+   "title": "Santa Cruz fort and chapel, then the Front de Mer and garden",
+   "title_fr": "Fort et chapelle de Santa Cruz, puis le Front de mer et le jardin",
+   "title_ar": "حصن وكنيسة سانتا كروز ثم الواجهة البحرية والحديقة",
+   "city": "oran",
+   "template_ids": [
+    "family-multigenerational",
+    "family-outdoor-day",
+    "tourism-first-time",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "photography"
+   ],
+   "memorable_because": "Oran seen from 400 m up, then at sea level from the clifftop promenade.",
+   "why_it_works": "The fort is best in the morning light and has a midday break; the chapel is a short walk away; a taxi down brings you to the Front de Mer and the seaside garden for an easy afternoon with children.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-santa-cruz-fort",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-santa-cruz-chapel",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 14,
+      "km": 3.42,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-front-de-mer",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 2.72,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-jardin-mediterraneen-akid-lotfi",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Fort fee is described as moderate (no DA figure); the rest is free; taxi fares not sourced."
+   },
+   "transport": "Taxi up the steep switchback road to Santa Cruz and back down; cable car only if confirmed running.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Fort opens mornings, breaks midday, closes before dark (no exact times)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "fort hours and fee",
+    "taxi fares"
+   ],
+   "weather_note": "Windy and shadeless on the hill; bring water in summer."
+  },
+  {
+   "id": "combo-oran-les-andalouses-day",
+   "title": "Les Andalouses beach day and Cap Falcon on the way back",
+   "title_fr": "Journée plage aux Andalouses et Cap Falcon au retour",
+   "title_ar": "يوم شاطئ في الأندلسيات ورأس فالكون في طريق العودة",
+   "city": "oran",
+   "template_ids": [
+    "family-outdoor-day",
+    "lifestyle-outdoor",
+    "friends-weekend",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "memorable_because": "A sheltered bay of fine sand 25 km from the city, then the lighthouse cape at sunset.",
+   "why_it_works": "Les Andalouses has facilities and a free public beach; Cap Falcon lies on the coast road back toward Aïn El Turk for the sunset.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-les-andalouses",
+     "role": "main",
+     "dwell_minutes": 360,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 35,
+      "km": 11.86,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-kaia-pool-club"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-cap-falcon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 400,
+    "basis": "sourced_estimate",
+    "note": "Public beach free; private section about 200–400 DA (Algérie Nomades 2026); food and transport extra."
+   },
+   "transport": "Car or shared taxi along the western Corniche; leave early to beat summer traffic.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Beaches have no hours; lifeguard season assumed summer."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "parking fees",
+    "lifeguard dates"
+   ],
+   "weather_note": "Summer only; check sea conditions."
+  },
+  {
+   "id": "combo-setif-djemila-day-trip",
+   "title": "Djémila's mosaics and Roman town, then Aïn El Fouara at dusk",
+   "title_fr": "Mosaïques et ville romaine de Djémila, puis Aïn El Fouara au crépuscule",
+   "title_ar": "فسيفساء جميلة ومدينتها الرومانية ثم عين الفوارة عند الغروب",
+   "city": "setif",
+   "template_ids": [
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo",
+    "photography"
+   ],
+   "memorable_because": "1,700 m² of mosaics in the morning, an empty Roman forum on a mountain ridge at midday, Sétif's marble fountain in the evening.",
+   "why_it_works": "Lonely Planet advises the museum before the ruins; Djémila is about 50 km away, so you are back in Sétif centre by late afternoon.",
+   "start_time": "08:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "duration_minutes": 600,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-djemila-museum",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-djemila-ruins",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 57,
+      "km": 32.65,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Entry fee unverified (Wikivoyage mentions DA40, undated); transport extra"
+   },
+   "transport": "Car or taxi (bus via El Eulma takes about 90 min, Wikivoyage).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum may be locked at quiet times (Lonely Planet); site hours unpublished."
+   },
+   "weather_note": "Exposed site; hot in summer, cold and windy in winter.",
+   "confidence": "medium",
+   "needs_verification": [
+    "site hours",
+    "ticket price"
+   ]
+  },
+  {
+   "id": "combo-setif-family-park-and-mall",
+   "title": "Amusement park, ice rink and bowling",
+   "title_fr": "Parc d'attractions, patinoire et bowling",
+   "title_ar": "حديقة التسلية والتزلج على الجليد والبولينغ",
+   "city": "setif",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "celebration-birthday",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "memorable_because": "Pedal boats and rides outdoors, then skating on ice indoors, all within a few hundred metres.",
+   "why_it_works": "Sétifis park and Park Mall are next to each other in the centre; the park opens 08:00–23:00 and the mall's leisure centre 10:00–23:00 (Kupi).",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-park-mall-ice-rink",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "alternatives": [
+      "dz-setif-dream-games"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-park-mall-bowling",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride, rink and bowling prices unpublished"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Hours from Kupi listings (June 2025, Feb 2026)."
+   },
+   "weather_note": "Indoor second half works in rain or cold.",
+   "confidence": "medium",
+   "needs_verification": [
+    "prices",
+    "rink session times"
+   ]
+  },
+  {
+   "id": "combo-setif-centre-heritage-lunch",
+   "title": "Fountain, archaeology museum and lunch in the centre",
+   "title_fr": "Fontaine, musée d'archéologie et déjeuner au centre",
+   "title_ar": "النافورة ومتحف الآثار وغداء في وسط المدينة",
+   "city": "setif",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "seniors",
+    "solo"
+   ],
+   "memorable_because": "The Triumph of Dionysos mosaic with its giraffe, a few minutes' walk from the fountain that symbolises the city.",
+   "why_it_works": "All three stops are within walking distance in the centre.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.51,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-national-archaeology-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.17,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-bab-el-hara",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and restaurant hours unpublished."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "Bab El Hara lunch service"
+   ]
+  },
+  {
+   "id": "combo-timimoun-weekend-day2-water-and-salt",
+   "title": "Timimoun weekend, day 2: foggaras, palm grove and sebkha",
+   "city": "timimoun",
+   "template_ids": [
+    "tourism-weekend",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists"
+   ],
+   "why_it_works": "Follows the water: the underground channels, the gardens they irrigate, then the salt flat at dusk and a mardouma dinner at the guesthouse.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 312,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-timimoun-foggaras",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-timimoun-palmeraie-timimoun",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 11,
+      "km": 5.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-timimoun-sebkha-timimoun",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 11,
+      "km": 5.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-timimoun-maison-hotes-akham-ntimimoun",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3500,
+    "basis": "sourced",
+    "note": "Guesthouse meal price (Jan 2025); guide fee for foggaras not sourced"
+   },
+   "transport": "Guide's car; short distances.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "dinner for non-residents at the guesthouse",
+    "foggara guide",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Week-end à Timimoun, jour 2 : foggaras, palmeraie et sebkha",
+   "title_ar": "عطلة تيميمون، اليوم الثاني: الفقارات والنخيل والسبخة"
+  },
+  {
+   "id": "combo-tipaza-mausoleum-and-ruins",
+   "title": "Royal Mausoleum, then Tipasa",
+   "title_fr": "Mausolée royal puis Tipasa",
+   "title_ar": "الضريح الملكي ثم تيبازة",
+   "city": "tipaza",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "students"
+   ],
+   "why_it_works": "The ridge-top tomb in the cool morning, the ruins at midday, then the beach that begins at their foot.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-royal-mausoleum",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": 9.5,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-archaeological-park",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 3.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-chenoua-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Two sites from about €1.50 each (Generation Voyage)"
+   },
+   "transport": "Car; the mausoleum is about 10 km east of Tipaza.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Site hours not published"
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "site hours",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tipaza-cherchell-caesarea",
+   "title": "Cherchell: Juba II's Caesarea",
+   "title_fr": "Cherchell : la Césarée de Juba II",
+   "title_ar": "شرشال: قيصرية يوبا الثاني",
+   "city": "tipaza",
+   "template_ids": [
+    "solo-culture",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "solo",
+    "students",
+    "families",
+    "tourists"
+   ],
+   "why_it_works": "The statues in the museum make sense of the theatre's traces, the old harbour once held Rome's fleet, and the aqueduct closes the loop outside town.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-cherchell-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-cherchell-roman-theatre",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-cherchell-lighthouse",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 0.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-cherchell-aqueduct",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum fee not published"
+   },
+   "transport": "Walk in town; car to the aqueduct.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "theatre access",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-tigzirt-azeffoun-coast",
+   "title": "Tigzirt ruins and port, then Azeffoun",
+   "title_fr": "Tigzirt, ses ruines et son port, puis Azeffoun",
+   "title_ar": "آثار تيقزيرت وميناؤها ثم أزفون",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-culture",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo"
+   ],
+   "why_it_works": "Roman Iomnium and its finds in the morning, the fishing port for lunch and a swim, then the Azeffoun harbour under Cap Corbelin for the evening light.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-tigzirt-roman-ruins",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-tigzirt-museum",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-tigzirt-port-beach",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 45,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tizi-ouzou-azeffoun-port",
+     "role": "sunset",
+     "dwell_minutes": 75,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-azeffoun-old-village"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Entry fees not published"
+   },
+   "transport": "Car; Azeffoun is about 35 km east of Tigzirt (Routard).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Ruins and museum hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "drive time",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-yakouren-family-forest",
+   "title": "Yakouren forest picnic day",
+   "title_fr": "Journée pique-nique en forêt de Yakouren",
+   "title_ar": "يوم نزهة في غابة ياكوران",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "why_it_works": "A shaded walk to spot macaques, then the recreation area's cabin restaurants, play areas and lake.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-yakouren-forest",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lekhmis-forest",
+     "role": "meal",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices found"
+   },
+   "transport": "Car; about 45 km east of Tizi Ouzou via Azazga.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant hours at Lekhmis unknown"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Lekhmis restaurant names and hours",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-heritage-to-lalla-setti",
+   "title": "Great Mosque, Mechouar, cable car up to Lalla Setti",
+   "title_fr": "Grande Mosquée, Mechouar, téléphérique jusqu'à Lalla Setti",
+   "title_ar": "الجامع الكبير، المشور، المصعد الهوائي إلى لالة ستي",
+   "city": "tlemcen",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "family-multigenerational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "memorable_because": "Almoravid and Zayyanid Tlemcen on foot, then a five-minute gondola to the city's best viewpoint.",
+   "why_it_works": "The mosque and the Mechouar are side by side in the centre; the Grand Bassin cable car station is about 1 km west; the plateau at the top is free and best late in the day.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-great-mosque",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-el-mechouar",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.81,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "activity",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.49,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-lalla-setti-leisure-park"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Cable car 50 DA one way (2024 visitor); mosque free; Mechouar guide tip; return fare and meals extra."
+   },
+   "transport": "Walk in the centre; short taxi or 15-minute walk to the Grand Bassin; cable car up and down.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car 07:30–19:30, closed Sunday in a 2011 report; Friday avoided for mosque visits. Ride down before closing if staying for sunset."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "current cable car hours",
+    "mosque visiting times"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-ourit-beni-add",
+   "title": "El Ourit waterfalls and the Beni Add caves",
+   "title_fr": "Cascades d'El Ourit et grottes de Beni Add",
+   "title_ar": "شلالات الوريط ومغارات بني عاد",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "memorable_because": "A pine gorge with waterfalls in the morning and a 13 °C lit cave after lunch.",
+   "why_it_works": "El Ourit is busiest at weekends, so start early on a weekday; Beni Add is about 6 km further east near Aïn Fezza and is a good indoor stop in summer heat.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter",
+    "summer"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-el-ourit-waterfalls",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 19,
+      "km": 5.67,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-beni-add-caves",
+     "role": "activity",
+     "dwell_minutes": 75,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 80,
+    "per_person_max_dzd": 100,
+    "basis": "sourced_estimate",
+    "note": "Beni Add 50 DA + 30 DA guide (2023) or about 100 DA (2024); waterfalls free; transport extra."
+   },
+   "transport": "Car or taxi; about 7 km from Tlemcen to El Ourit, then a few km to Aïn Fezza.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cave opening hours not found."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Beni Add hours",
+    "current fee"
+   ],
+   "weather_note": "Falls are fullest after rain; the cave works in any weather."
+  },
+  {
+   "id": "combo-tlemcen-lalla-setti-family",
+   "title": "Cable car, Lalla Setti park and the plateau viewpoint",
+   "title_fr": "Téléphérique, parc de Lalla Setti et belvédère du plateau",
+   "title_ar": "المصعد الهوائي وحديقة لالة ستي ومطل الهضبة",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "romantic-affordable",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "couples"
+   ],
+   "memorable_because": "A gondola ride, rides for the children and the whole city spread below at dusk.",
+   "why_it_works": "All three are on the Grand Bassin–Lalla Setti axis; the park and the cliff paths are close together at the top.",
+   "start_time": "15:30",
+   "best_days": [
+    "sat",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "activity",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.93,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-lalla-setti-leisure-park",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.53,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Cable car 50 DA one way (2024); park ride prices not found."
+   },
+   "transport": "Cable car from the Grand Bassin; walk on the plateau.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car closing (19:30 in 2011) may come before summer sunset; taxi down as a fallback."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "park opening hours",
+    "cable car hours"
+   ]
+  }
+ ]
+}

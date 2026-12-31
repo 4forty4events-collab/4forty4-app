@@ -1,0 +1,157 @@
+{
+ "data_issues": [
+  "89 insert rows have no coordinates (is_stub=true, location geography stays null; planner cannot place them on a route)",
+  "161 insert rows have no address",
+  "26 existing rows where research purday_category differs from the production snapshot category (emitted as suggest_only, never auto-applied)",
+  "23 new records look like duplicates of existing catalogue rows (sent to review queue): dz-algiers-sheraton-la-dorade, dz-algiers-sheraton-le-tassili, dz-annaba-amusement-park, dz-annaba-saint-cloud-beach, dz-bejaia-kefrida-falls, dz-bejaia-kherrata-gorges, dz-bejaia-yemma-gouraya-shrine, dz-constantine-tiddis, dz-ghardaia-cimetiere-melika-sidi-aissa, dz-ghardaia-marche-criee-beni-isguen, dz-ghardaia-musee-beni-isguen, dz-jijel-grottes-merveilleuses, dz-oran-les-andalouses, dz-setif-maharaja, dz-setif-park-mall-bowling, dz-setif-park-mall-ice-rink, dz-tipaza-plage-des-pins, dz-tipaza-restaurant-le-dauphin, dz-tipaza-royal-mausoleum, dz-tlemcen-beni-add-caves, dz-tlemcen-mansourah, dz-tlemcen-sidi-boumediene, dz-tlemcen-theatre-de-verdure",
+  "research moment flags not in production moments vocabulary were held back: dancing, dj, pool, sunset"
+ ],
+ "generated": "2026-12-31",
+ "generator": "tools/build_ingest.py",
+ "inputs": {
+  "event_records": 59,
+  "existing_catalogue_rows": 2903,
+  "place_descriptions": 361,
+  "place_records": 460,
+  "place_records_with_existing_venue_id": 130
+ },
+ "outputs": {
+  "events_candidates": 57,
+  "events_candidates_by_confidence": {
+   "high": 19,
+   "low": 18,
+   "medium": 20
+  },
+  "events_candidates_with_venue_id": 14,
+  "venue_attributions": 2408,
+  "venue_attributions_by_field": {
+   "access": 1,
+   "accommodation": 1,
+   "activity": 2,
+   "address": 1,
+   "aesthetic": 25,
+   "alcohol": 22,
+   "altitude": 2,
+   "amenities": 1,
+   "amusement_park": 1,
+   "atmosphere": 108,
+   "category": 130,
+   "collections": 2,
+   "condition": 3,
+   "crowds": 1,
+   "date": 2,
+   "description": 745,
+   "distance": 1,
+   "diving": 1,
+   "dress_code": 18,
+   "duration": 3,
+   "entry_requirements": 53,
+   "event": 1,
+   "events": 1,
+   "existence": 616,
+   "facilities": 10,
+   "general": 32,
+   "history": 3,
+   "hours": 78,
+   "location": 210,
+   "music_entertainment": 27,
+   "operating_status": 4,
+   "parking": 1,
+   "price_level": 74,
+   "renovation": 1,
+   "reservations": 4,
+   "route": 2,
+   "seafront": 1,
+   "season": 70,
+   "size": 2,
+   "skiing": 1,
+   "status": 1,
+   "suitable_for": 70,
+   "time_of_day": 70,
+   "view": 4,
+   "website": 1,
+   "wildlife": 1
+  },
+  "venues_inserts": 219,
+  "venues_inserts_by_category": {
+   "cafe": 9,
+   "culture": 42,
+   "entertainment": 6,
+   "hotel": 22,
+   "nightlife": 20,
+   "outdoor": 55,
+   "restaurant": 26,
+   "shopping": 8,
+   "sports": 2,
+   "tourism": 24,
+   "travel": 1,
+   "wellness": 4
+  },
+  "venues_inserts_by_city": {
+   "Algiers": 17,
+   "Annaba": 10,
+   "Biskra": 9,
+   "Blida": 10,
+   "Boumerdès": 5,
+   "Béjaïa": 15,
+   "Constantine": 19,
+   "Djanet": 7,
+   "Ghardaïa": 16,
+   "Jijel": 13,
+   "Oran": 32,
+   "Sétif": 16,
+   "Timimoun": 11,
+   "Tipaza": 8,
+   "Tizi Ouzou": 13,
+   "Tlemcen": 18
+  },
+  "venues_inserts_by_confidence": {
+   "high": 57,
+   "medium": 162
+  },
+  "venues_inserts_is_stub": 112,
+  "venues_inserts_no_address": 161,
+  "venues_inserts_no_coordinates": 89,
+  "venues_inserts_no_hours": 187,
+  "venues_review_queue": 111,
+  "venues_review_queue_reasons": {
+   "confidence_low": 87,
+   "possible_duplicate_of_existing_venue": 23,
+   "possibly_closed": 6,
+   "record_type_recurring_event_may_belong_in_events": 4
+  },
+  "venues_updates": 130,
+  "venues_updates_auto_apply": 118,
+  "venues_updates_blocked": 12,
+  "venues_updates_field_counts": {
+   "contact_instagram": 1,
+   "coordinates": 20,
+   "description": 118,
+   "hours": 41,
+   "moments": 120,
+   "price_level": 83,
+   "tags": 130,
+   "website": 13
+  },
+  "venues_updates_suggestions": {
+   "category": 26,
+   "coordinates": 108
+  }
+ },
+ "skipped": [
+  {
+   "file": "events/festivals.json",
+   "reason": "verification.status discontinued",
+   "research_id": "ev-tizi-ouzou-raconte-arts"
+  },
+  {
+   "file": "nightlife/recurring-events.json",
+   "reason": "verification.status discontinued",
+   "research_id": "ev-oran-naturatek"
+  }
+ ],
+ "uuid_namespace": {
+  "base": "uuid5(NAMESPACE_URL, 'purday-research')",
+  "value": "433160b3-83e4-556e-8499-23dca89844e9"
+ }
+}

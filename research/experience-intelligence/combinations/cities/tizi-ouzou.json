@@ -1,0 +1,350 @@
+{
+ "city": "tizi-ouzou",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-tizi-ouzou-lalla-khedidja-summit",
+   "title": "Tikjda base and Lalla Khedidja summit",
+   "title_fr": "Tikjda et l'ascension du Lalla Khedidja",
+   "title_ar": "تيكجدة والصعود إلى قمة لالة خديجة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "why_it_works": "Tikjda sits at about 1,500 m, so the climb starts high and reaches the 2,308 m roof of the Tell Atlas in one long day.",
+   "start_time": "05:30",
+   "best_days": null,
+   "season": [
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 780,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-tikjda",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": 8.5,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lalla-khedidja",
+     "role": "activity",
+     "dwell_minutes": 600,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Guide fee not published"
+   },
+   "transport": "Overnight at Tikjda recommended; taxi needed to reach Tikjda (no bus reported).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Route about 7 h one way (Oryx Voyage); season late May–October"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "guide requirement",
+    "exact trailhead",
+    "travel minutes are researcher estimates"
+   ],
+   "weather_note": "Snow can linger into late spring; check conditions."
+  },
+  {
+   "id": "combo-tizi-ouzou-tigzirt-azeffoun-coast",
+   "title": "Tigzirt ruins and port, then Azeffoun",
+   "title_fr": "Tigzirt, ses ruines et son port, puis Azeffoun",
+   "title_ar": "آثار تيقزيرت وميناؤها ثم أزفون",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-culture",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo"
+   ],
+   "why_it_works": "Roman Iomnium and its finds in the morning, the fishing port for lunch and a swim, then the Azeffoun harbour under Cap Corbelin for the evening light.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-tigzirt-roman-ruins",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-tigzirt-museum",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-tigzirt-port-beach",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 45,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tizi-ouzou-azeffoun-port",
+     "role": "sunset",
+     "dwell_minutes": 75,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-azeffoun-old-village"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Entry fees not published"
+   },
+   "transport": "Car; Azeffoun is about 35 km east of Tigzirt (Routard).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Ruins and museum hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "drive time",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-ath-yenni-villages",
+   "title": "Silver and stone: Ath Yenni villages",
+   "title_fr": "Argent et pierre : les villages des Ath Yenni",
+   "title_ar": "الفضة والحجر: قرى آث يني",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "tourism-authentic-local",
+    "solo-culture",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "couples",
+    "solo",
+    "tourists"
+   ],
+   "why_it_works": "Watching enamelled silver being made, then walking the stone lanes of the village where Mouloud Mammeri was born.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-beni-yenni-silver",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-taourirt-mimoun",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Jewellery from about US$10 to over US$100 (Take Your Backpack); no DZD figure"
+   },
+   "transport": "Car or taxi from Tizi Ouzou (about 35 km).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Workshop visiting hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "workshops open to visitors",
+    "drive time between villages",
+    "travel minutes are researcher estimates"
+   ],
+   "alternatives_note": "Time it for the Fête du bijou (30 Jul–8 Aug in 2026)."
+  },
+  {
+   "id": "combo-tizi-ouzou-yakouren-family-forest",
+   "title": "Yakouren forest picnic day",
+   "title_fr": "Journée pique-nique en forêt de Yakouren",
+   "title_ar": "يوم نزهة في غابة ياكوران",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "why_it_works": "A shaded walk to spot macaques, then the recreation area's cabin restaurants, play areas and lake.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-yakouren-forest",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lekhmis-forest",
+     "role": "meal",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices found"
+   },
+   "transport": "Car; about 45 km east of Tizi Ouzou via Azazga.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant hours at Lekhmis unknown"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Lekhmis restaurant names and hours",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-city-evening",
+   "title": "Belloua sunset, then a concert in town",
+   "title_fr": "Coucher de soleil au Belloua puis concert en ville",
+   "title_ar": "غروب على جبل بلوا ثم حفل في المدينة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "solo-culture",
+    "romantic-affordable"
+   ],
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "why_it_works": "Valley views to the Djurdjura at dusk, then whatever concert or exhibition the city's cultural house is running.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-mount-belloua",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-maison-culture-mammeri",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Events usually free or about US$1–3"
+   },
+   "transport": "Taxi between the hill and the Nouvelle Ville.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Depends on the venue's programme"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "programme dates",
+    "Belloua access path",
+    "travel minutes are researcher estimates"
+   ]
+  }
+ ]
+}

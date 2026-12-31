@@ -1,0 +1,4847 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "researcher_notes": "Strong on Gouraya park, old-town heritage and the east-coast beaches (Tichy, Aokas). Restaurant, café and nightlife evidence online is thin: named restaurants are low confidence from Trip.com listings; existing Purday rows Jazz Café, Le Self, Mio-Mondo, Salvador and Tibane could not be confirmed by any source and were not recorded. Nightlife limited to hotel bar/lounges listed by booking sites (Les Hammadites, Royal); no clubs found. Many in-town pins are city-centre only.",
+ "records": [
+  {
+   "id": "dz-bejaia-gouraya-national-park",
+   "name": "Gouraya National Park",
+   "name_alt": {
+    "fr": "Parc national de Gouraya",
+    "ar": "الحظيرة الوطنية لقوراية"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Gouraya",
+   "address": null,
+   "location": {
+    "lat": 36.767,
+    "lng": 5.1,
+    "precision": "approximate",
+    "source_id": "wpgnp"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "viewpoint",
+    "beach"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "0220c699-e1e4-5b56-aaa5-7543271e2b49",
+   "short_reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+   "atmosphere": [
+    "wild",
+    "panoramic",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo",
+    "tourists",
+    "photography",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "summer",
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free entry; private guided tours are paid"
+   },
+   "hours": {
+    "text": "Trails open sunrise to sunset; park office Sun–Thu 08:30–16:30",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true,
+    "walk": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": 3,
+    "basis": "Publication descriptions of cliffs, bay views and macaques (Algérie360, Routard)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpgnp",
+     "url": "https://en.wikipedia.org/wiki/Gouraya_National_Park",
+     "title": "Gouraya National Park — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "nom",
+     "url": "https://algerienomades.com/gouraya-bejaia-randonnees/",
+     "title": "Parc national de Gouraya à Béjaïa : randonnées, singes et panoramas (Algérie Nomades, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360g",
+      "wpgnp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpgnp"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Entry free; trails need no ticket"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g",
+      "trip"
+     ],
+     "note": "Park office Sun–Thu 08:30–16:30 (Algérie360); Trip.com lists 09:00–16:00"
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360g",
+      "nom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact trailhead locations",
+     "current office hours"
+    ]
+   },
+   "notes": "Spring and autumn are recommended; in summer go early (Algérie360)."
+  },
+  {
+   "id": "dz-bejaia-fort-gouraya",
+   "name": "Fort Gouraya",
+   "name_alt": {
+    "fr": "Fort de Gouraya",
+    "ar": "حصن قوراية"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Mont Gouraya",
+   "address": null,
+   "location": {
+    "lat": 36.7667,
+    "lng": 5.08333,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "hiking"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "59191184-c158-5388-a995-c25cb4cb6aa8",
+   "short_reason": "A 16th-century Spanish fort on the 660 m summit of Mount Gouraya, reached on foot, with views over Béjaïa and the coast.",
+   "atmosphere": [
+    "panoramic",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists",
+    "photography",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "No fee reported"
+   },
+   "hours": {
+    "text": "Sunrise to sunset",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "interior": null,
+    "view": 3,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": 3,
+    "basis": "Routard and Algérie360 descriptions of panoramic summit fort"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "nom",
+     "url": "https://algerienomades.com/gouraya-bejaia-randonnees/",
+     "title": "Parc national de Gouraya à Béjaïa : randonnées, singes et panoramas (Algérie Nomades, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpfr",
+      "rtb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ],
+     "note": "Pin from existing Purday row"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Access sunrise to sunset"
+    },
+    "altitude": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g",
+      "rtb"
+     ],
+     "note": "660 m (Algérie360) vs 672 m (Routard, Wikipedia)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "fee",
+     "restoration status"
+    ]
+   },
+   "notes": "Hike of 2–3 h round trip, about +400 m, from the city (Algérie Nomades). Only one explanatory plaque, in French."
+  },
+  {
+   "id": "dz-bejaia-yemma-gouraya-shrine",
+   "name": "Yemma Gouraya shrine",
+   "name_alt": {
+    "fr": "Mausolée de Yemma Gouraya",
+    "ar": "ضريح يما قوراية"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Mont Gouraya",
+   "address": null,
+   "location": {
+    "lat": 36.7667,
+    "lng": 5.08333,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage",
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The tomb of Yemma Gouraya, the city's patron saint, sits beside the summit fort and is a long-standing pilgrimage site.",
+   "atmosphere": [
+    "spiritual",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daytime",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "nom",
+     "url": "https://algerienomades.com/gouraya-bejaia-randonnees/",
+     "title": "Parc national de Gouraya à Béjaïa : randonnées, singes et panoramas (Algérie Nomades, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360g",
+      "wpfr"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "purday_cat",
+      "nom"
+     ],
+     "note": "Next to Fort Gouraya; pin of the fort reused"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Open during the day"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact position relative to the fort",
+     "visiting etiquette"
+    ]
+   },
+   "notes": "Visit modestly; it is an active pilgrimage site."
+  },
+  {
+   "id": "dz-bejaia-cap-carbon-lighthouse",
+   "name": "Cap Carbon lighthouse viewpoint",
+   "name_alt": {
+    "fr": "Phare du Cap Carbon",
+    "ar": "منارة رأس كاربون"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Gouraya National Park",
+   "address": null,
+   "location": {
+    "lat": 36.77618,
+    "lng": 5.10412,
+    "precision": "exact",
+    "source_id": "lh"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking",
+    "heritage"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "388ec700-34bc-51de-a111-6fe4324bab75",
+   "short_reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+   "atmosphere": [
+    "dramatic",
+    "panoramic",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Lighthouse interior not open to visitors",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true,
+    "sunset": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Lighthouse at 220 m on sheer cape (Wikipedia list, Algérie360, Routard)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "lh",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpcc",
+     "url": "https://fr.wikipedia.org/wiki/Cap_Carbon",
+     "title": "Cap Carbon — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "lh",
+      "a360g"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "access": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Lighthouse closed to visitors (coast guard post); viewed from belvedere and paths"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "road/parking conditions"
+    ]
+   },
+   "notes": "Build year differs: 1851 (Wikipedia list) vs 1906/1907 (fr Wikipedia). Kupi advises weekday mornings to avoid crowds."
+  },
+  {
+   "id": "dz-bejaia-pic-des-singes",
+   "name": "Pic des Singes",
+   "name_alt": {
+    "fr": "Pic des Singes",
+    "ar": "قمة القردة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Gouraya National Park",
+   "address": null,
+   "location": {
+    "lat": 36.769383,
+    "lng": 5.095639,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint",
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "1e83b4d7-af62-52dc-a4d3-8a1df757b1ac",
+   "short_reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+   "atmosphere": [
+    "wild",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Do not feed or approach the macaques; keep bags closed",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "walk": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Descriptions of macaques and Cap Carbon view (Routard, Algérie360)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "nom",
+     "url": "https://algerienomades.com/gouraya-bejaia-randonnees/",
+     "title": "Parc national de Gouraya à Béjaïa : randonnées, singes et panoramas (Algérie Nomades, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360g",
+      "rtb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    },
+    "duration": {
+     "status": "secondary",
+     "source_ids": [
+      "nom"
+     ],
+     "note": "1 h 30–2 h round trip, about +250 m"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-les-aiguades",
+   "name": "Les Aiguades cove",
+   "name_alt": {
+    "fr": "Les Aiguades",
+    "ar": "شاطئ لي زيقاد"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Gouraya National Park",
+   "address": null,
+   "location": {
+    "lat": 36.7648774,
+    "lng": 5.1030688,
+    "precision": "approximate",
+    "source_id": "bsa"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront",
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Small pebble cove below Gouraya park with clear water and tables facing the bay; start or end point of coastal walks.",
+   "atmosphere": [
+    "coastal",
+    "rocky",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 2,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": 2,
+    "basis": "Beachsearcher description of cove between green slopes and sea"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "bsa",
+     "url": "https://beachsearcher.fr/fr/beach/12201114/les-aiguades",
+     "title": "Les Aiguades — Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "nom",
+     "url": "https://algerienomades.com/gouraya-bejaia-randonnees/",
+     "title": "Parc national de Gouraya à Béjaïa : randonnées, singes et panoramas (Algérie Nomades, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "kupi",
+     "url": "https://www.kupi.com/en-ae/explore/algeria/bejaia",
+     "title": "Explore Béjaïa — Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "bsa",
+      "a360g"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "bsa"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "bsa"
+     ],
+     "note": "Showers, toilets, loungers, café, lifeguard listed; about 50 m long"
+    },
+    "parking": {
+     "status": "secondary",
+     "source_ids": [
+      "nom"
+     ],
+     "note": "Informal parking; unofficial attendants may ask for money"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "café opening season",
+     "cleanliness"
+    ]
+   },
+   "notes": "Pebbles; water shoes advised. Beachsearcher rates cleanliness poorly."
+  },
+  {
+   "id": "dz-bejaia-place-gueydon",
+   "name": "Place Gueydon (Place du 1er Novembre)",
+   "name_alt": {
+    "fr": "Place Gueydon (Place du 1er Novembre)",
+    "ar": "ساحة أول نوفمبر (قيدون)"
+   },
+   "record_type": "district",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "district",
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The 'balcony of Béjaïa': a colonial-era square overlooking the port and bay, re-paved and reopened in June 2026.",
+   "atmosphere": [
+    "lively",
+    "historic",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "families",
+    "friends",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free public square"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "walk": true,
+    "historic": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "interior": null,
+    "view": 3,
+    "landscape": null,
+    "lighting_evening": 2,
+    "distinctiveness": null,
+    "photogenic": 3,
+    "basis": "Square on slope facing port, popular for photos (Visa Algérie, Kupi)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "va",
+     "url": "https://www.visa-algerie.com/algerie-cette-celebre-place-a-bejaia-rouvre-apres-renovation/",
+     "title": "Cette célèbre place à Béjaïa rouvre après rénovation (Visa Algérie, 23 Jun 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "kupi",
+     "url": "https://www.kupi.com/en-ae/explore/algeria/bejaia",
+     "title": "Explore Béjaïa — Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "etoile",
+     "url": "https://uk.hotels.com/ho3380739104/hotel-de-letoile",
+     "title": "Hotel de l'Étoile — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "va",
+      "wpfr"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpfr"
+     ],
+     "note": "City-centre coordinates only"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "kupi",
+      "va"
+     ],
+     "note": "Cafés and ice-cream parlours around the square; port lights at night"
+    },
+    "renovation": {
+     "status": "secondary",
+     "source_ids": [
+      "va"
+     ],
+     "note": "Granite paving; inaugurated after works, June 2026"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin"
+    ]
+   },
+   "notes": "Hôtel de l'Étoile overlooks the square."
+  },
+  {
+   "id": "dz-bejaia-bordj-moussa-museum",
+   "name": "Bordj Moussa Museum",
+   "name_alt": {
+    "fr": "Musée de Bordj Moussa",
+    "ar": "متحف برج موسى"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Vieille ville",
+   "address": null,
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Museum inside a 16th-century Spanish fort (also called Fort Barral) with prehistoric, Roman and Hafsid finds and paintings by Maurice Boitel.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "tourists",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpfr",
+      "rtb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpfr"
+     ],
+     "note": "City-centre coordinates only"
+    },
+    "collections": {
+     "status": "verified",
+     "source_ids": [
+      "wpfr",
+      "rtb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entry fee",
+     "whether open during restoration works (a Radio Algérie headline reported restoration launched; date unread)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-casbah",
+   "name": "Casbah of Béjaïa",
+   "name_alt": {
+    "fr": "Casbah de Béjaïa",
+    "ar": "قصبة بجاية"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Vieille ville",
+   "address": null,
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "12th-century Almohad citadel, later reworked by the Spanish; listed monument where Ibn Khaldun is said to have taught.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpfr",
+      "rtb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpfr"
+     ],
+     "note": "City-centre coordinates only"
+    },
+    "condition": {
+     "status": "secondary",
+     "source_ids": [
+      "rtb"
+     ],
+     "note": "Parts in ruins"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "which parts are accessible"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-bab-el-bahr",
+   "name": "Bab El Bahr (Sea Gate)",
+   "name_alt": {
+    "fr": "Bab el Bhar (Porte de la mer)",
+    "ar": "باب البحر"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Port",
+   "address": null,
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A surviving gate of the Hammadid medieval wall near the port, listed as national heritage.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Public monument"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wpfr"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpfr"
+     ],
+     "note": "City-centre coordinates only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-bab-el-fouka",
+   "name": "Bab El Fouka gate",
+   "name_alt": {
+    "fr": "Bab Fouka",
+    "ar": "باب الفوقة"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Vieille ville",
+   "address": null,
+   "location": {
+    "lat": 36.7549671,
+    "lng": 5.0812591,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "e7fa8792-dede-5735-a1d0-819ff84a6763",
+   "short_reason": "Remains of a medieval enclosure gate, listed on the national heritage list, on the walk up through the old town.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Public monument"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip2",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-1699025",
+     "title": "Béjaïa travel guide (restaurants) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpfr",
+      "trip2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-theatre-regional",
+   "name": "Théâtre Régional Abdelmalek Bouguermouh",
+   "name_alt": {
+    "fr": "Théâtre régional de Béjaïa",
+    "ar": "المسرح الجهوي عبد المالك بوقرموح"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Centre-ville",
+   "address": "Boulevard Colonel Amirouche, Béjaïa",
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "live_music"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "The city's former municipal theatre, renamed for playwright Abdelmalek Bouguermouh; home of the international theatre festival in October.",
+   "atmosphere": [
+    "cultural",
+    "historic"
+   ],
+   "music_entertainment": "Plays and concerts (Kupi); international theatre festival each autumn",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "thea",
+     "url": "https://andreas-praefcke.de/carthalia/world/dz_bejaja_theatre.htm",
+     "title": "Béjaïa: Théâtre Régional Abdelmalek Bouguermouh — Carthalia",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "thfest",
+     "url": "https://news.radioalgerie.dz/en/node/89626",
+     "title": "Bejaia to Host 15th International Theatre Festival from October 15 to 23 — Radio Algérie (headline seen in search results only)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "kupi",
+     "url": "https://www.kupi.com/en-ae/explore/algeria/bejaia",
+     "title": "Explore Béjaïa — Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "thea",
+      "kupi"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "thea"
+     ]
+    },
+    "events": {
+     "status": "secondary",
+     "source_ids": [
+      "thfest"
+     ],
+     "note": "15th International Theatre Festival announced for 15–23 October (headline only)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "ticket prices",
+     "festival edition year"
+    ]
+   },
+   "notes": "Coordinates are city-centre only."
+  },
+  {
+   "id": "dz-bejaia-promenade-fibonacci",
+   "name": "Promenade Léonardo Fibonacci",
+   "name_alt": {
+    "fr": "Promenade Léonardo Fibonacci",
+    "ar": "كورنيش ليوناردو فيبوناتشي"
+   },
+   "record_type": "district",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Front de mer",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Seafront promenade named after the mathematician who studied in medieval Bougie; travellers point to its cafés and low-priced fresh seafood.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Described as low-priced"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fib",
+     "url": "https://gr.skyscanner.com/hotels/algeria/bejaia-hotels/konta-promenade-leonardo-fibonacci-de-bejaia/pl-219393437",
+     "title": "Hotels near Promenade Léonardo Fibonacci de Béjaïa — Skyscanner (listing title)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "trip",
+      "fib"
+     ]
+    },
+    "food": {
+     "status": "secondary",
+     "source_ids": [
+      "trip"
+     ],
+     "note": "One traveller recommends cafés/restaurants for fresh seafood at low prices"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "named restaurants on the promenade",
+     "price range"
+    ]
+   },
+   "notes": "Seafood restaurants here are candidates for alternatives once named venues are verified."
+  },
+  {
+   "id": "dz-bejaia-lac-noir-akfadou",
+   "name": "Lac Noir (Agelmim Aberkan), Akfadou forest",
+   "name_alt": {
+    "fr": "Lac Noir (Agoulmim Aberkane)",
+    "ar": "البحيرة السوداء (أقلميم أبركان)"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Adekar",
+   "address": null,
+   "location": {
+    "lat": 36.6963711,
+    "lng": 4.6027409,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "7cf554eb-13ad-5b4e-a3a6-f53722534f9b",
+   "short_reason": "A dark, tree-ringed lake of 1–3 ha at about 1,250 m in the Akfadou forest above Adekar, reached by a forest road; a hiking and picnic goal.",
+   "atmosphere": [
+    "forest",
+    "quiet",
+    "cool"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Natural site"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": 2,
+    "basis": "Algérie360 descriptions of dark water reflecting dense forest"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360l",
+     "url": "https://www.algerie360.com/visiter-lalgerie-en-2024-les-plus-beaux-lacs-et-etendues-deau-du-pays/",
+     "title": "Visiter l'Algérie en 2024 : les plus beaux lacs (Algérie360, Apr 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360ak",
+     "url": "https://www.algerie360.com/randonnee-pedestre-a-la-decouverte-des-splendeurs-de-lakfadou/",
+     "title": "Randonnée pédestre à la découverte des splendeurs de l'Akfadou (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360l",
+      "a360ak"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    },
+    "size": {
+     "status": "secondary",
+     "source_ids": [
+      "a360l",
+      "a360ak"
+     ],
+     "note": "About 3 ha (2024) vs about 1 ha seasonal (2014)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether water is present in late summer",
+     "road condition"
+    ]
+   },
+   "notes": "About 60 km from Béjaïa via RN12 then a local road through Adekar (Algérie360). Barbary deer reintroduction area."
+  },
+  {
+   "id": "dz-bejaia-boulimat-beach",
+   "name": "Boulimat beach",
+   "name_alt": {
+    "fr": "Plage de Boulimat",
+    "ar": "شاطئ بوليماط"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Côte ouest",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "One of the two most popular beaches on Béjaïa's west coast, near the Île des Pisans; very crowded in high summer.",
+   "atmosphere": [
+    "busy_in_summer",
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360b",
+     "url": "https://www.algerie360.com/lile-des-pisans-de-boulimat-bejaia-si-djerba-metait-contee/",
+     "title": "L'île des Pisans de Boulimat (Algérie360, 2016, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360br",
+     "url": "https://www.algerie360.com/bejaia-les-plages-renouent-avec-le-grand-rush/",
+     "title": "Béjaïa : les plages renouent avec le grand rush (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360b",
+      "rtb"
+     ]
+    },
+    "crowds": {
+     "status": "secondary",
+     "source_ids": [
+      "a360b"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities",
+     "lifeguard season"
+    ]
+   },
+   "notes": "Heavy traffic on the west-coast road in holidays."
+  },
+  {
+   "id": "dz-bejaia-saket-beach",
+   "name": "Saket beach",
+   "name_alt": {
+    "fr": "Plage de Saket",
+    "ar": "شاطئ ساكت"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Côte ouest",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "West-coast beach named with Boulimat as the most frequented on that side of Béjaïa.",
+   "atmosphere": [
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360b",
+     "url": "https://www.algerie360.com/lile-des-pisans-de-boulimat-bejaia-si-djerba-metait-contee/",
+     "title": "L'île des Pisans de Boulimat (Algérie360, 2016, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360b"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities",
+     "current conditions"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-ile-des-pisans",
+   "name": "Île des Pisans",
+   "name_alt": {
+    "fr": "Île des Pisans",
+    "ar": "جزيرة البيزيين"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tazeboudjt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A green islet offshore near Tazeboudjt on the west coast, seen from the road to Boulimat.",
+   "atmosphere": [
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360b",
+     "url": "https://www.algerie360.com/lile-des-pisans-de-boulimat-bejaia-si-djerba-metait-contee/",
+     "title": "L'île des Pisans de Boulimat (Algérie360, 2016, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360b"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "best viewpoint"
+    ]
+   },
+   "notes": "Not a landing site; swimming out is not recommended."
+  },
+  {
+   "id": "dz-bejaia-tichy-beach",
+   "name": "Tichy beaches",
+   "name_alt": {
+    "fr": "Plages de Tichy",
+    "ar": "شواطئ تيشي"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": 36.667483,
+    "lng": 5.160085,
+    "precision": "city_centre",
+    "source_id": "wptic"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Several kilometres of sandy beach about 15 km east of Béjaïa, with a seafront of shops and restaurants that is busy in summer.",
+   "atmosphere": [
+    "family",
+    "busy_in_summer"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wptic",
+     "url": "https://en.wikipedia.org/wiki/Tichy",
+     "title": "Tichy — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tichy",
+     "title": "Visiter Tichy — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360br",
+     "url": "https://www.algerie360.com/bejaia-les-plages-renouent-avec-le-grand-rush/",
+     "title": "Béjaïa : les plages renouent avec le grand rush (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wptic",
+      "rtt"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wptic"
+     ],
+     "note": "Town coordinates"
+    },
+    "seafront": {
+     "status": "secondary",
+     "source_ids": [
+      "rtt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named restaurants on the seafront"
+    ]
+   },
+   "notes": "Routard singles out the Hammadites beach as family-friendly."
+  },
+  {
+   "id": "dz-bejaia-hotel-les-hammadites",
+   "name": "Hotel Les Hammadites",
+   "name_alt": {
+    "fr": "Hôtel Les Hammadites",
+    "ar": "فندق الحماديين"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": "Tichy, Béjaïa",
+   "location": {
+    "lat": 36.667483,
+    "lng": 5.160085,
+    "precision": "city_centre",
+    "source_id": "wptic"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "bar",
+    "beach"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Beachfront hotel at Tichy with a private beach, a restaurant and a bar/lounge — one of the few licensed-looking evening options on this coast.",
+   "atmosphere": [
+    "seaside",
+    "resort"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://uk.hotels.com/ho424446912/hotel-les-hammadites-bejaia-algeria"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hotham",
+     "url": "https://uk.hotels.com/ho424446912/hotel-les-hammadites-bejaia-algeria",
+     "title": "Hotel Les Hammadites — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip2",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-1699025",
+     "title": "Béjaïa travel guide (restaurants) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wptic",
+     "url": "https://en.wikipedia.org/wiki/Tichy",
+     "title": "Tichy — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hotham",
+      "trip2"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "hotham"
+     ],
+     "note": "Private beach, restaurant, bar/lounge, 125 rooms"
+    },
+    "alcohol": {
+     "status": "inference",
+     "source_ids": [
+      "hotham"
+     ],
+     "note": "A bar/lounge is listed; drinks list not confirmed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bar opening hours",
+     "whether non-residents may use bar/beach",
+     "alcohol service"
+    ]
+   },
+   "notes": "Location pin is Tichy town centre."
+  },
+  {
+   "id": "dz-bejaia-aokas-seafront",
+   "name": "Aokas seafront (la Croisette)",
+   "name_alt": {
+    "fr": "Front de mer d'Aokas",
+    "ar": "واجهة أوقاس البحرية"
+   },
+   "record_type": "district",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.633,
+    "lng": 5.25,
+    "precision": "city_centre",
+    "source_id": "wpaok"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "beach",
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The seaside town 25 km east of Béjaïa, with a promenade locals call the 'croisette', café terraces and the bay below Cap d'Aokas.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpaok",
+     "url": "https://en.wikipedia.org/wiki/Aokas",
+     "title": "Aokas — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360ao",
+     "url": "https://www.algerie360.com/aokas-un-bout-deden-au-coeur-de-la-kabylie/",
+     "title": "Aokas, un bout d'Éden au cœur de la Kabylie (Algérie360, 2017, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tichy",
+     "title": "Visiter Tichy — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpaok",
+      "a360ao"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wpaok"
+     ],
+     "note": "Town coordinates"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "a360ao"
+     ],
+     "note": "Promenade and café terraces"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named cafés",
+     "beach facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-cap-aokas",
+   "name": "Cap d'Aokas (paragliding take-off and lookout)",
+   "name_alt": {
+    "fr": "Cap d'Aokas",
+    "ar": "رأس أوقاس"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.633,
+    "lng": 5.25,
+    "precision": "city_centre",
+    "source_id": "wpaok"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint",
+    "hiking"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Headland about 200 m above the bay of Aokas: a 30-minute climb for the view, and the launch point for tandem paragliding flights that land on the beach.",
+   "atmosphere": [
+    "panoramic",
+    "adrenaline"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": 2,
+    "basis": "Panorama over most of the Aokas bay (Algérie360)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360ao",
+     "url": "https://www.algerie360.com/aokas-un-bout-deden-au-coeur-de-la-kabylie/",
+     "title": "Aokas, un bout d'Éden au cœur de la Kabylie (Algérie360, 2017, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "vav",
+     "url": "https://www.visa-algerie.com/vacances-a-bejaia-ici-cest-lalgerie-pas-la-thailande/",
+     "title": "Vacances à Béjaïa : ici c'est l'Algérie, pas la Thaïlande (Visa Algérie, 14 Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpaok",
+     "url": "https://en.wikipedia.org/wiki/Aokas",
+     "title": "Aokas — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360ao",
+      "vav"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "wpaok"
+     ],
+     "note": "Town coordinates; cape is nearby"
+    },
+    "activity": {
+     "status": "verified",
+     "source_ids": [
+      "vav",
+      "rtb"
+     ],
+     "note": "Paragliding from Cap Aokas to the beach"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "paragliding operator names",
+     "flight price",
+     "weather/season limits"
+    ]
+   },
+   "notes": "Climb is nearly 3 km, about 30 minutes from the turn-off (Algérie360, 2017)."
+  },
+  {
+   "id": "dz-bejaia-grottes-feeriques-aokas",
+   "name": "Grottes féeriques d'Aokas",
+   "name_alt": {
+    "fr": "Grottes féeriques d'Aokas",
+    "ar": "المغارات العجيبة بأوقاس"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "family"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Show caves on the Aokas coast that, according to a 2017 report, close to the public for nine months of the year.",
+   "atmosphere": [
+    "underground"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360ao",
+     "url": "https://www.algerie360.com/aokas-un-bout-deden-au-coeur-de-la-kabylie/",
+     "title": "Aokas, un bout d'Éden au cœur de la Kabylie (Algérie360, 2017, updated 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tichy",
+     "title": "Visiter Tichy — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360ao",
+      "rtt"
+     ],
+     "note": "Routard mentions Aokas caves"
+    },
+    "season": {
+     "status": "secondary",
+     "source_ids": [
+      "a360ao"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "opening months",
+     "entry fee",
+     "coordinates"
+    ]
+   },
+   "notes": "Distinct from the Grotte Merveilleuse, which is across the border in Jijel wilaya."
+  },
+  {
+   "id": "dz-bejaia-kefrida-falls",
+   "name": "Kefrida waterfalls",
+   "name_alt": {
+    "fr": "Cascades de Kefrida",
+    "ar": "شلالات كفريدة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Taskriout",
+   "address": null,
+   "location": {
+    "lat": 36.5707,
+    "lng": 5.2896,
+    "precision": "approximate",
+    "source_id": "kef"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Three falls on the Kefrida stream about 4 km north of Taskriout; the 44 m lower fall beside the road has a pool where people swim.",
+   "atmosphere": [
+    "fresh",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Roadside natural site"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": 3,
+    "basis": "Wondermondo description of fan-shaped falls over a cliff"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "kef",
+     "url": "https://wondermondo.com/kefrida-falls",
+     "title": "Kefrida Falls — Wondermondo",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtb",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bejaia",
+     "title": "Visiter Béjaïa — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "kef",
+      "rtb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "kef"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "kef"
+     ],
+     "note": "Souvenir, drink and sweet stalls nearby"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "water flow in late summer"
+    ]
+   },
+   "notes": "About 50 km from Béjaïa; best after the rainy season (Routard)."
+  },
+  {
+   "id": "dz-bejaia-kherrata-gorges",
+   "name": "Kherrata gorges",
+   "name_alt": {
+    "fr": "Gorges de Kherrata",
+    "ar": "مضايق خراطة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Kherrata",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Canyon several kilometres long cut by the Agrioun river in the Babors, crossed by a cliff-side road on the RN9 between Béjaïa and Sétif.",
+   "atmosphere": [
+    "dramatic",
+    "wild"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": null,
+    "basis": "Routard description of canyon and engineered road"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtk",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/atlas-tellien/kherrata",
+     "title": "Kherrata — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rtk"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "safe stopping places",
+     "monkey sightings"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-kalaa-ait-abbas",
+   "name": "Kalâa of Ait Abbas",
+   "name_alt": {
+    "fr": "Kalâa des Beni Abbès",
+    "ar": "قلعة بني عباس"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Ighil Ali",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ruined citadel-capital of the 16th-century Kingdom of Ait Abbas on a 1,000 m plateau in the Bibans, about 60 km south-west of Béjaïa.",
+   "atmosphere": [
+    "historic",
+    "remote"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpkal",
+     "url": "https://en.wikipedia.org/wiki/Kal%C3%A2a_of_Ait_Abbas",
+     "title": "Kalâa of Ait Abbas — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip2",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-1699025",
+     "title": "Béjaïa travel guide (restaurants) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpkal",
+      "trip2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "road access",
+     "guiding"
+    ]
+   },
+   "notes": "Car access ends at a rampart near the village entrance (Wikipedia)."
+  },
+  {
+   "id": "dz-bejaia-hotel-de-letoile",
+   "name": "Hôtel de l'Étoile",
+   "name_alt": {
+    "fr": "Hôtel de l'Étoile",
+    "ar": "فندق النجمة"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Place Gueydon",
+   "address": "Place du 1er Novembre (ex Place Gueydon), Béjaïa",
+   "location": {
+    "lat": 36.75,
+    "lng": 5.0667,
+    "precision": "city_centre",
+    "source_id": "wpfr"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "heritage"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Historic 22-room hotel on Place Gueydon whose rooms look over the harbour; Portuguese ex-president Teixeira Gomes lived his last years here.",
+   "atmosphere": [
+    "historic",
+    "central"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://uk.hotels.com/ho3380739104/hotel-de-letoile"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "etoile",
+     "url": "https://uk.hotels.com/ho3380739104/hotel-de-letoile",
+     "title": "Hotel de l'Étoile — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "va",
+     "url": "https://www.visa-algerie.com/algerie-cette-celebre-place-a-bejaia-rouvre-apres-renovation/",
+     "title": "Cette célèbre place à Béjaïa rouvre après rénovation (Visa Algérie, 23 Jun 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "vav",
+     "url": "https://www.visa-algerie.com/vacances-a-bejaia-ici-cest-lalgerie-pas-la-thailande/",
+     "title": "Vacances à Béjaïa : ici c'est l'Algérie, pas la Thaïlande (Visa Algérie, 14 Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpfr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ja%C3%AFa",
+     "title": "Béjaïa — Wikipédia (fr)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "etoile",
+      "trip"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "va"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "etoile"
+     ],
+     "note": "On-site restaurant; harbour-view rooms"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant access for non-residents"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-royal-hotel",
+   "name": "Royal Béjaïa hotel",
+   "name_alt": {
+    "fr": "Hôtel Royal",
+    "ar": "فندق رويال"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Ihaddadene",
+   "address": "Route de l'Université, Ihaddadene, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "City hotel on the university road with a restaurant, a coffee shop and a bar/lounge, listed by booking sites.",
+   "atmosphere": [
+    "business"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://travelocity.ca/Bejaia-Hotels-Hotel-Royal.h13239167.Hotel-Information"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "royal",
+     "url": "https://travelocity.ca/Bejaia-Hotels-Hotel-Royal.h13239167.Hotel-Information",
+     "title": "Royal Béjaïa — Travelocity",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "royal"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "royal"
+     ],
+     "note": "Restaurant, bar/lounge, coffee shop; no pool"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bar hours",
+     "alcohol service",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-hotel-brahmi-restaurant",
+   "name": "Hotel Brahmi restaurant",
+   "name_alt": {
+    "fr": "Restaurant de l'Hôtel Brahmi",
+    "ar": "مطعم فندق براهمي"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Centre-ville",
+   "address": "25 Rue de la Liberté, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Hotel restaurant on Rue de la Liberté in central Béjaïa; listed with a phone number but no reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "brahmi",
+     "url": "https://uk.trip.com/travel-guide/foods/Bejaia-20445-restaurant/Hotel%20Brahmi%20Restaurant-19853520",
+     "title": "Hotel Brahmi Restaurant — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "brahmi",
+      "trip"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "brahmi"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-infinity-seafood",
+   "name": "Infinity (seafood restaurant)",
+   "name_alt": {
+    "fr": "Infinity",
+    "ar": "إنفينيتي"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Edimco",
+   "address": "Bd Krim Belkacem, Edimco, entrée du marché, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant listed at the market entrance on Boulevard Krim Belkacem (Edimco).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "infin",
+     "url": "https://uk.trip.com/travel-guide/foods/Bejaia-20445-restaurant/Infinity-19853525",
+     "title": "Infinity (seafood) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "infin"
+     ]
+    },
+    "cuisine": {
+     "status": "secondary",
+     "source_ids": [
+      "infin"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "still operating",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Seafood option; candidate alternative for coastal combinations once verified."
+  },
+  {
+   "id": "dz-bejaia-le-rima-restaurant",
+   "name": "Le Rima restaurant",
+   "name_alt": {
+    "fr": "Restaurant Le Rima",
+    "ar": "مطعم الريما"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Centre-ville",
+   "address": "09 Place Lumumba, Béjaïa 06000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed on Place Lumumba in central Béjaïa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "trip"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices",
+     "still operating"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-monte-carlo",
+   "name": "Béjaïa Monte-Carlo",
+   "name_alt": {
+    "fr": "Monte-Carlo",
+    "ar": "مونتي كارلو"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Place Gueydon",
+   "address": "Place Gueydon, face à la Grande Poste, Béjaïa 06000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed on Place Gueydon facing the main post office.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "trip2",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-1699025",
+     "title": "Béjaïa travel guide (restaurants) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "trip2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices",
+     "still operating"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-hotel-saldae",
+   "name": "Hôtel Saldae",
+   "name_alt": {
+    "fr": "Hôtel Saldae",
+    "ar": "فندق صلداي"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel mentioned by travellers for its 270-degree view over the city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip2",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-1699025",
+     "title": "Béjaïa travel guide (restaurants) — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "trip",
+      "trip2"
+     ]
+    },
+    "view": {
+     "status": "secondary",
+     "source_ids": [
+      "trip"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "whether the viewpoint/terrace is open to non-residents"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-hotel-golden-h",
+   "name": "Hotel Golden H",
+   "name_alt": {
+    "fr": "Hôtel Golden H",
+    "ar": "فندق غولدن إتش"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": null,
+   "address": "Rue Frères Tabet, Béjaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "rooftop"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel on Rue Frères Tabet with a terrace that reviewers say has a good view.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "trip",
+     "url": "https://uk.trip.com/travel-guide/destination/bejaia-20445",
+     "title": "Béjaïa travel guide — Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "trip"
+     ]
+    },
+    "terrace": {
+     "status": "secondary",
+     "source_ids": [
+      "trip"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "terrace access for non-residents",
+     "food/drink service"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-ecomuseum-sidi-ahmed",
+   "name": "Ecomuseum of local know-how",
+   "name_alt": {
+    "fr": "Écomusée des savoir-faire locaux",
+    "ar": "المتحف البيئي للمعارف المحلية"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Sidi Ahmed",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "workshop"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Small Gouraya park museum on the Sidi Ahmed heights showing the region's crafts and farming, open seven days a week.",
+   "atmosphere": [
+    "educational"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily (times not published)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Open seven days a week"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening times",
+     "coordinates",
+     "fee"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-geology-museum",
+   "name": "Gouraya geology museum",
+   "name_alt": {
+    "fr": "Musée de géologie du Parc de Gouraya",
+    "ar": "متحف الجيولوجيا بقوراية"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Sidi Ouali",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Opened in 2003 at Sidi Ouali near the Bois sacré, reportedly Algeria's first geology museum, with two rooms and a library; mainly group visits.",
+   "atmosphere": [
+    "educational"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Generally 09:00–16:00 on weekdays",
+    "opening_days": [
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Mainly school and university groups; individual access unconfirmed",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360g"
+     ],
+     "note": "Generally 09:00–16:00 on weekdays"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "individual visitor access",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-lac-mezaia",
+   "name": "Lake Mézaïa",
+   "name_alt": {
+    "fr": "Lac Mézaïa",
+    "ar": "بحيرة مزاية"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Gouraya National Park",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Small lake listed among the sites of Gouraya National Park.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpgnp",
+     "url": "https://en.wikipedia.org/wiki/Gouraya_National_Park",
+     "title": "Gouraya National Park — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360g",
+     "url": "https://www.algerie360.com/parc-national-gouraya-bejaia-cap-carbon-guide/",
+     "title": "Parc national de Gouraya à Béjaïa : Cap Carbon, Pic des Singes, sentiers, le guide de visite (Algérie360, 29 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wpgnp"
+     ],
+     "note": "Algérie360 mentions 'un petit lac' in the park without naming it"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "access",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-ritaj-mall",
+   "name": "Ritaj Mall",
+   "name_alt": {
+    "fr": "Ritaj Mall",
+    "ar": "ريتاج مول"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [
+    "family"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre with a large supermarket, shops and a food court.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "kupi",
+     "url": "https://www.kupi.com/en-ae/explore/algeria/bejaia",
+     "title": "Explore Béjaïa — Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "kupi"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "card payment"
+    ]
+   },
+   "notes": "Kupi gives contradictory statements on card acceptance."
+  }
+ ]
+}

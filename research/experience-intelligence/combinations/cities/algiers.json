@@ -1,0 +1,685 @@
+{
+ "city": "algiers",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-algiers-romantic-sunset-notre-dame-rooftop",
+   "title": "Sunset over the bay at Notre-Dame d'Afrique, then a rooftop",
+   "title_fr": "Coucher de soleil à Notre-Dame d'Afrique puis rooftop",
+   "title_ar": "غروب الشمس في السيدة الإفريقية ثم سهرة على السطح",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-evening",
+    "romantic-first-date"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date"
+   ],
+   "memorable_because": "The cable car ride up from Bologhine and the view from a 124 m cliff over the bay at golden hour.",
+   "why_it_works": "The short cable car turns the climb into part of the date; the basilica esplanade gives the sunset, and the OLYA rooftop keeps the panorama going with music after dark.",
+   "start_time": "sunset-75min",
+   "best_days": [
+    "mon",
+    "tue",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-cable-car-notre-dame",
+     "role": "opener",
+     "dwell_minutes": 15,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 0.27,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-notre-dame-dafrique",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 14,
+      "km": 3.71,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-olya-rooftop-ralf",
+     "role": "nightcap",
+     "dwell_minutes": 150,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-diamond-lounge-el-biar",
+      "dz-algiers-seasons-rooftop-hydra"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for OLYA or the cable car fare."
+   },
+   "transport": "Taxi to Bologhine lower station; cable car up; taxi (~15–20 min) to Hôtel Ralf. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "OLYA programmes music every evening (DJ+sax Mon–Tue, live Thu) but publishes no hours; basilica and cable car hours not found."
+   },
+   "weather_note": "Outdoor at both main stops; on wind or rain swap the rooftop for Bar Oasis (Sofitel).",
+   "alternatives_note": "Diamond Lounge (El Biar) or Seasons Rooftop (Hydra) are alcohol-free rooftop alternatives.",
+   "confidence": "medium",
+   "needs_verification": [
+    "cable car operating hours",
+    "basilica esplanade access at sunset",
+    "OLYA opening hours and prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-friends-night-bois-des-arcades",
+   "title": "Dinner under the pines, DJs, then a weekend club",
+   "title_fr": "Dîner sous les pins, DJ puis boîte de nuit",
+   "title_ar": "عشاء تحت الصنوبر ثم دي جي وملهى ليلي",
+   "city": "algiers",
+   "template_ids": [
+    "friends-night-out",
+    "friends-clubbing",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "Two venues a short walk apart in the Bois des Arcades woods, then a late club in a historic hotel.",
+   "why_it_works": "PianoPiano's terrace and bar handle dinner and the first drinks; Cosmopolitain next door brings DJs and themed nights; Pacha Club at the Hôtel El Djazaïr runs until 05:00 on Thursday and Friday.",
+   "start_time": "20:00",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-pianopiano",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.11,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-cosmopolitain",
+     "role": "nightlife",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 2.75,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-el-djazair-pacha-club",
+     "role": "nightlife",
+     "dwell_minutes": 150,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-sky-lounge-dely-ibrahim"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices."
+   },
+   "transport": "Taxi to Riadh El Feth; walk between the two Bois des Arcades venues; taxi (~10–15 min) to El Mouradia. Licensed taxis/apps advised late at night (directory). Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "PianoPiano open from 12:00 (Fri from 15:00), bar late (official); Pacha Thu–Fri 23:00–05:00 (secondary only); Cosmopolitain hours not published."
+   },
+   "weather_note": "Mostly indoor after dinner; PianoPiano has an indoor bar if the terrace is cold.",
+   "alternatives_note": "If Pacha is not operating, end at Sky Lounge (Dely Ibrahim, listed until 03:00, low confidence).",
+   "confidence": "low",
+   "needs_verification": [
+    "Pacha Club current operation",
+    "Cosmopolitain party nights",
+    "PianoPiano Lounge floor reopening"
+   ]
+  },
+  {
+   "id": "combo-algiers-birthday-le-101",
+   "title": "Birthday dinner 101 m up, then the terrace bar",
+   "title_fr": "Dîner d'anniversaire à 101 m puis bar en terrasse",
+   "title_ar": "عشاء عيد ميلاد على ارتفاع 101 م ثم بار الشرفة",
+   "city": "algiers",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-special-occasion",
+    "romantic-anniversary"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "A panoramic dining room on the 25th floor of the Chéraga Tower.",
+   "why_it_works": "Both stops are in the same hotel, so the group never leaves the building: revisited Algerian cuisine with the view, then sofas on the green second-floor terrace until 01:00.",
+   "start_time": "19:30",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-holiday-inn-le-101",
+     "role": "meal",
+     "dwell_minutes": 135,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-el-boustene-el-harrach",
+      "dz-algiers-signature-el-biar"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-holiday-inn-bar-la-terrasse",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices."
+   },
+   "transport": "Taxi or car to Holiday Inn Chéraga Tower; both stops in the building.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Le 101 dinner Mon–Sat 19:00–23:00; Bar La Terrasse daily 16:00–01:00 (official)."
+   },
+   "weather_note": "Bar La Terrasse has an indoor lounge for bad weather (official).",
+   "alternatives_note": "Signature (El Biar, open to 02:00) for a later dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "cake/birthday arrangements",
+    "prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-first-day-casbah-bab-el-oued",
+   "title": "First day: Casbah palaces, a home-style lunch, Bab El Oued seafront",
+   "title_fr": "Premier jour : palais de la Casbah, déjeuner traditionnel, front de mer de Bab El Oued",
+   "title_ar": "اليوم الأول: قصور القصبة وغداء تقليدي وواجهة باب الوادي",
+   "city": "algiers",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "tourism-authentic-local",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "memorable_because": "Corsair palaces by the sea, a 1798 palace of half a million tiles, and lunch on a Casbah terrace over the bay.",
+   "why_it_works": "The stops sit within about 1 km at the foot of the Casbah, so it works on foot; lunch falls inside Dar Yemma's 11:30–18:00 service, and the afternoon ends on the redeveloped El Kettani seafront next door.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "duration_minutes": 390,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-palais-des-rais-bastion-23",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.39,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-ketchaoua-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.07,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-dar-mustapha-pacha",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.23,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-algiers-dar-yemma-casbah",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.76,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-cafe-malakoff"
+     ]
+    },
+    {
+     "order": 5,
+     "place_id": "dz-algiers-place-el-kettani",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3500,
+    "basis": "sourced_estimate",
+    "note": "Lunch 2,000–3,000 DZD (guide); museum fees not found, small allowance added."
+   },
+   "transport": "On foot; Casbah lanes are steep and stepped. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Dar Yemma Sat–Thu 11:30–18:00, closed Friday (directory); palace and mosque visiting hours not found."
+   },
+   "weather_note": "Summer midday heat in the lanes; in rain the lanes are slippery.",
+   "alternatives_note": "Café Malakoff for mint tea instead of a full lunch.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Bastion 23 and Dar Mustapha Pacha hours and fees",
+    "Ketchaoua visiting times for non-worshippers"
+   ]
+  },
+  {
+   "id": "combo-algiers-family-hamma-memorial-sablettes",
+   "title": "Family day: Jardin d'Essai, cable car to the Memorial, Sablettes",
+   "title_fr": "Journée en famille : Jardin d'Essai, téléphérique, Maqam Echahid, Sablettes",
+   "title_ar": "يوم عائلي: حديقة التجارب والمصعد الهوائي ومقام الشهيد والصابلات",
+   "city": "algiers",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "Giant ficus avenues and a small zoo, then a cable car up to the 96 m monument.",
+   "why_it_works": "The Mémorial cable car links the bottom of the garden to the memorial, so no taxi is needed until the afternoon move to the free Sablettes promenade with its play space and summer pools.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 390,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.29,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-cable-car-memorial",
+     "role": "activity",
+     "dwell_minutes": 15,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 0.32,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-maqam-echahid",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 16,
+      "km": 4.32,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-algiers-sablettes-promenade",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-place-el-kettani"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 500,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Garden entry is paid (amount not found); Sablettes free; food at promenade cafés."
+   },
+   "transport": "Metro/taxi to Hamma; cable car up; taxi (~10 min) to Sablettes. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Garden, cable car and museum hours not found; Sablettes open 24 h (directory)."
+   },
+   "weather_note": "Fully outdoor; avoid in heavy rain.",
+   "alternatives_note": "Place El Kettani in Bab El Oued instead of Sablettes.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Jardin d'Essai hours and fee",
+    "cable car service"
+   ]
+  },
+  {
+   "id": "combo-algiers-rainy-date-hamma",
+   "title": "Rainy-day date: fine arts, piano cocktails, dinner over the garden",
+   "title_fr": "Rendez-vous un jour de pluie : Beaux-Arts, piano-bar, dîner",
+   "title_ar": "موعد في يوم ممطر: الفنون الجميلة ثم البيانو ثم العشاء",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-rainy-day",
+    "romantic-evening",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "couples"
+   ],
+   "memorable_because": "8,000 works from Racim to Dutch masters, then live piano over the bay at cocktail hour.",
+   "why_it_works": "All three are indoors in the Hamma within walking distance; Bar Oasis's piano plays at cocktail hour, and El Mordjane's windows look over the Jardin d'Essai.",
+   "start_time": "14:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-musee-national-beaux-arts",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.39,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-sofitel-bar-oasis",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-el-mordjane-sofitel",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-le-bardo-restaurant"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 6000,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Dinner 6,000–10,000 DZD (guide); drinks and museum fee not priced."
+   },
+   "transport": "Walk (short distances in Hamma), taxi as needed in rain. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bar Oasis 07:00–00:00 daily (official); museum and El Mordjane hours not found."
+   },
+   "weather_note": "Designed for rain: every stop is indoors.",
+   "alternatives_note": "Le Bardo for dinner (daily 19:00–22:30) instead.",
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "El Mordjane dinner hours"
+   ]
+  },
+  {
+   "id": "combo-algiers-luxury-evening-club-des-pins",
+   "title": "Luxury evening by the sea at Club des Pins",
+   "title_fr": "Soirée de luxe au bord de la mer au Club des Pins",
+   "title_ar": "سهرة فاخرة على البحر في نادي الصنوبر",
+   "city": "algiers",
+   "template_ids": [
+    "lifestyle-luxury",
+    "romantic-luxury",
+    "tourism-premium"
+   ],
+   "suitable_for": [
+    "couples",
+    "business",
+    "friends"
+   ],
+   "memorable_because": "Dinner facing the Mediterranean and a private beach, then a live band until 01:30.",
+   "why_it_works": "Both venues are inside the Sheraton resort: dinner at La Brasserie (open to 23:30), then 1001 Nuits opens at 22:00 with nightly live music.",
+   "start_time": "19:30",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-sheraton-la-brasserie",
+     "role": "meal",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-sheraton-le-tassili",
+      "dz-algiers-sheraton-la-dorade"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-sheraton-1001-nuits",
+     "role": "nightlife",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices."
+   },
+   "transport": "Car or taxi to Club des Pins, Staouéli (~25 km west of the centre); both stops in the resort.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "La Brasserie 06:00–23:30 daily; 1001 Nuits Mon–Sat 22:00–01:30 (official)."
+   },
+   "weather_note": "Book a sea-view table in summer; indoors otherwise.",
+   "alternatives_note": "Le Tassili (live band and belly dancer) for an oriental dinner show; La Dorade (Tue–Sat) for seafood.",
+   "confidence": "medium",
+   "needs_verification": [
+    "access for non-guests",
+    "prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-budget-evening-centre",
+   "title": "Budget evening: Didouche café, sea terrace, Grande Poste at night",
+   "title_fr": "Soirée petit budget : café Didouche, terrasse sur la mer, Grande Poste",
+   "title_ar": "سهرة اقتصادية: مقهى ديدوش وشرفة البحر والبريد المركزي",
+   "city": "algiers",
+   "template_ids": [
+    "tourism-budget",
+    "friends-relaxed-evening",
+    "romantic-affordable"
+   ],
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples",
+    "tourists"
+   ],
+   "memorable_because": "Sunset from the new Bounetta sea terrace and the late café crowd around the Grande Poste.",
+   "why_it_works": "Everything is on foot in the centre and alcohol-free; the Bounetta terrace fills in the evening and the Grande Poste terraces stay busy past midnight.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-le-audin-cafe",
+     "role": "opener",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 18,
+      "km": 1.42,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-terrasse-bounetta",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 14,
+      "km": 1.04,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-grande-poste-cafe-terraces",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 200,
+    "per_person_max_dzd": 1500,
+    "basis": "inference",
+    "note": "Two café stops; prices not sourced."
+   },
+   "transport": "On foot. Distances are straight-line (haversine) between record pins, several of which are approximate; minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Grande Poste terraces busy ~21:00 to past midnight (secondary); others unknown."
+   },
+   "weather_note": "Outdoor terraces; skip in rain.",
+   "alternatives_note": "Café Malakoff (Lower Casbah) for a more traditional tea.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Le Audin hours"
+   ]
+  }
+ ]
+}

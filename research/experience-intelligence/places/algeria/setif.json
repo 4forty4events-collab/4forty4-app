@@ -1,0 +1,3236 @@
+{
+ "city": "setif",
+ "city_name": "Sétif",
+ "wilaya": "Sétif",
+ "generated": "2026-12-31",
+ "researcher_notes": "Coverage: Aïn El Fouara and centre heritage, archaeology museum, Sétifis amusement park, Park Mall leisure (bowling, ice rink, Dream Games), Novotel and Four Points venues, Djémila day trip, Mont Mégres, Hammam Guergour. Gaps: restaurants come only from Tripadvisor listings (no addresses/hours); no confirmed independent bars or live-music venues; Four Points position inside the Park Mall tower is inferred; L'Hacienda (catalogue row) not re-recorded for lack of a source.",
+ "records": [
+  {
+   "id": "dz-setif-ain-el-fouara",
+   "name": "Aïn El Fouara fountain",
+   "name_alt": {
+    "fr": "Fontaine d'Aïn El Fouara",
+    "ar": "نافورة عين الفوارة"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Place de l'Indépendance",
+   "address": null,
+   "location": {
+    "lat": 36.18944,
+    "lng": 5.405,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "monument",
+    "fountain"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "ec72e3e8-a3a8-5da8-ac24-9e8698b8a181",
+   "short_reason": "Sétif's emblem: an 1898 white-marble fountain statue by Francis de Saint-Vidal in the middle of Place de l'Indépendance, fed by a spring.",
+   "atmosphere": [
+    "civic",
+    "busy",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "distinctiveness": 3,
+    "photogenic": 2,
+    "basis": "Wikipedia and Routard describe the marble statue and its role as the city symbol"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Ain_El_Fouara_Fountain",
+     "title": "Ain El Fouara Fountain - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": "Damaged in 1997 and 2017 and restored (Wikipedia). Year given as 1898 (Wikipedia, Routard) or 1899 (Wikivoyage)."
+  },
+  {
+   "id": "dz-setif-place-de-l-independance",
+   "name": "Place de l'Indépendance",
+   "name_alt": {
+    "fr": "Place de l'Indépendance",
+    "ar": "ساحة الاستقلال"
+   },
+   "record_type": "district",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": 36.18944,
+    "lng": 5.405,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "square",
+    "promenade"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The central square around Aïn El Fouara where Sétif residents meet and stroll, next to the old El Atik mosque.",
+   "atmosphere": [
+    "lively",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Ain_El_Fouara_Fountain",
+     "title": "Ain El Fouara Fountain - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "fountain coordinates"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cafés around the square"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-national-archaeology-museum",
+   "name": "National Archaeology Museum of Sétif",
+   "name_alt": {
+    "fr": "Musée public national d'archéologie de Sétif",
+    "ar": "المتحف العمومي الوطني للآثار بسطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre, near Park Mall",
+   "address": null,
+   "location": {
+    "lat": 36.191803718,
+    "lng": 5.409916504,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "archaeology",
+    "mosaics"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "48f90b95-361c-5960-a456-3e30d42ef690",
+   "short_reason": "One of Algeria's better museums per Lonely Planet: Roman mosaics including a Triumph of Dionysos with the only known Roman North African giraffe.",
+   "atmosphere": [
+    "quiet",
+    "well-lit"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "students",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/points-of-interest/national-archaeology-museum/1561079",
+     "title": "Lonely Planet - National Archaeology Museum, Sétif",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://eng.univ-setif.dz/study-in-setif/tourist-attractions/setif-park-mall",
+     "title": "Sétif Park Mall - Université Ferhat Abbas Sétif 1",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s4"
+     ],
+     "note": "pin from Purday existing catalogue row; university page places it near Park Mall"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "ticket price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-byzantine-citadel",
+   "name": "Byzantine citadel",
+   "name_alt": {
+    "fr": "Citadelle byzantine",
+    "ar": "القلعة البيزنطية"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Inside the amusement park, rue Arab Amar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Remains of the Byzantine citadel, with its west and south walls still standing, inside Sétif's amusement park.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "access rules"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-el-atik-mosque",
+   "name": "El Atik Mosque",
+   "name_alt": {
+    "fr": "Mosquée El Atik",
+    "ar": "المسجد العتيق"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Near Aïn El Fouara",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Built around 1845 in Ottoman style near Aïn El Fouara, described by Routard as the region's oldest Muslim place of worship.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Modest dress",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "visiting hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-jardin-epigraphique",
+   "name": "Emir Abdelkader epigraphic garden",
+   "name_alt": {
+    "fr": "Jardin épigraphique de l'Émir Abdelkader",
+    "ar": "الحديقة الأثرية الأمير عبد القادر"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre (former Jardin d'Orléans)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "heritage",
+    "archaeology"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The former Jardin d'Orléans, now displaying Roman stelae, carved stones and inscriptions among the trees.",
+   "atmosphere": [
+    "shaded",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-sitifis-roman-circus",
+   "name": "Sitifis Roman circus",
+   "name_alt": {
+    "fr": "Cirque romain de Sitifis",
+    "ar": "ميدان سباق سيتيفيس الروماني"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The visible curved southern end of ancient Sitifis' chariot-racing circus; the rest lies under the modern city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "whether it can be visited"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-parc-attractions-setifis",
+   "name": "Sétifis amusement park",
+   "name_alt": {
+    "fr": "Parc d'attractions de Sétif (Sétifis)",
+    "ar": "حديقة التسلية سطيفيس"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre, next to Park Mall",
+   "address": null,
+   "location": {
+    "lat": 36.1930121,
+    "lng": 5.4066569,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "garden",
+    "zoo",
+    "lakes"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": "15752e8a-067d-57f8-a2a5-9a77fea21106",
+   "short_reason": "A 47-hectare park opened in 1985 with rides, a Ferris wheel, a small zoo, two lakes with pedal boats and the Byzantine citadel inside.",
+   "atmosphere": [
+    "family",
+    "green",
+    "busy at weekends"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 08:00–23:00 (Kupi, checked June 2025)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true,
+    "garden": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://kupi.com/en/explore/algeria/setif/setifis-park",
+     "title": "Setifis Park - Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "pin from Purday existing catalogue row; Kupi gives plus code 5CR4+FR2"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "ride prices",
+     "hours outside summer"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-park-mall",
+   "name": "Park Mall Sétif",
+   "name_alt": {
+    "fr": "Park Mall Sétif",
+    "ar": "بارك مول سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [
+    "leisure",
+    "cinema",
+    "bowling"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": "2ef9ec2a-3de1-5db4-a523-223588389f28",
+   "short_reason": "A 14-floor mall opened in 2016 with two 85 m towers, a hypermarket, panoramic restaurants, a bowling hall, an ice rink and a 7D cinema.",
+   "atmosphere": [
+    "modern",
+    "busy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free entry; leisure activities paid (Le Mag Voyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": "https://www.parkmallsetif-dz.com/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://eng.univ-setif.dz/study-in-setif/tourist-attractions/setif-park-mall",
+     "title": "Sétif Park Mall - Université Ferhat Abbas Sétif 1",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Wikipedia gives minute-level coordinates; catalogue pin used"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "cinema programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-park-mall-bowling",
+   "name": "Park Mall bowling",
+   "name_alt": {
+    "fr": "Bowling du Park Mall",
+    "ar": "بولينغ بارك مول"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, 3rd floor",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "bowling",
+   "secondary_categories": [
+    "gaming"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Bowling alley in Park Mall's leisure floor, one of the few in eastern Algeria.",
+   "atmosphere": [
+    "fun",
+    "social"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families",
+    "birthdays",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–23:00 (Kupi listing for the mall's leisure centre)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://kupi.com/en-ae/explore/algeria/setif/dream-games-parkmall-setif",
+     "title": "Dream Games Park Mall Sétif - Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://eng.univ-setif.dz/study-in-setif/tourist-attractions/setif-park-mall",
+     "title": "Sétif Park Mall - Université Ferhat Abbas Sétif 1",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "inside Park Mall"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "lane price",
+     "lane count"
+    ]
+   },
+   "notes": "Wikipedia says 10 lanes; Kupi says 8."
+  },
+  {
+   "id": "dz-setif-park-mall-ice-rink",
+   "name": "Park Mall ice rink",
+   "name_alt": {
+    "fr": "Patinoire du Park Mall",
+    "ar": "حلبة التزلج بارك مول"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "ice_skating",
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "A 400 m² indoor ice rink inside Park Mall, a rare winter-sports outing in Algeria.",
+   "atmosphere": [
+    "playful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–23:00 (Kupi)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://eng.univ-setif.dz/study-in-setif/tourist-attractions/setif-park-mall",
+     "title": "Sétif Park Mall - Université Ferhat Abbas Sétif 1",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://kupi.com/en-ae/explore/algeria/setif/dream-games-parkmall-setif",
+     "title": "Dream Games Park Mall Sétif - Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "inside Park Mall"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "session prices",
+     "skate hire"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-dream-games",
+   "name": "Dream Games (Park Mall)",
+   "name_alt": {
+    "fr": "Dream Games – Park Mall",
+    "ar": "دريم غيمز بارك مول"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "laser_maze",
+    "simulators"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "A 3,700 m² family entertainment centre in Park Mall with a laser maze, high-tech simulators, bowling and the ice rink.",
+   "atmosphere": [
+    "noisy",
+    "fun"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–23:00 (Kupi, checked Feb 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kupi.com/en-ae/explore/algeria/setif/dream-games-parkmall-setif",
+     "title": "Dream Games Park Mall Sétif - Kupi",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "holiday hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-novotel-gourmet-bar",
+   "name": "Gourmet Bar (Novotel Sétif)",
+   "name_alt": {
+    "fr": "Gourmet Bar – Novotel Sétif",
+    "ar": "غورميه بار - نوفوتيل سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Avenue de l'ALN, centre",
+   "address": "Avenue de l'ALN, Sétif Centre, 19000 Sétif",
+   "location": {
+    "lat": 36.193248,
+    "lng": 5.410686,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "restaurant",
+    "terrace"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "The Novotel's combined bar and dining spot with a terrace, serving whenever guests want; one of Sétif's few hotel bars.",
+   "atmosphere": [
+    "relaxed",
+    "business"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/7964/index.id.shtml",
+     "title": "Novotel Setif (Accor official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "listed as a bar; drinks list not published"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "drinks served",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-four-points-hotel",
+   "name": "Four Points by Sheraton Sétif",
+   "name_alt": {
+    "fr": "Four Points by Sheraton Sétif",
+    "ar": "فور بوينتس باي شيراتون سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Avenue de l'ALN, centre",
+   "address": "Avenue de l'Armée de Libération Nationale, Sétif 19000",
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s4"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "pool",
+    "dining"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Marriott hotel opened in 2018–2019 with the 17th-floor Brezza restaurant, Zitoune all-day dining, a lobby lounge bar and an outdoor pool.",
+   "atmosphere": [
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hospitalitynet.org/announcement/41002603.html",
+     "title": "Marriott announces Four Points by Sheraton Setif - Hospitality Net",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Setif-Hotels-Four-Points-By-Sheraton-Setif.h35030682.Hotel-Information",
+     "title": "Four Points by Sheraton Setif - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s4"
+     ],
+     "note": "Wikipedia says Park Mall's tower holds a 192-room Marriott-chain hotel; assumed to be this one"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm it is the hotel in the Park Mall tower",
+     "exact pin"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-brezza",
+   "name": "Brezza (17th floor)",
+   "name_alt": {
+    "fr": "Brezza",
+    "ar": "بريزا"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Four Points by Sheraton, 17th floor",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s4"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "tapas",
+    "view"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Italian restaurant with tapas on the Four Points' 17th floor, looking out over Sétif; Tripadvisor's top-listed restaurant in the city.",
+   "atmosphere": [
+    "high-up",
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "friends",
+    "business",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "basis": "17th-floor city views (Marriott announcement)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hospitalitynet.org/announcement/41002603.html",
+     "title": "Marriott announces Four Points by Sheraton Setif - Hospitality Net",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Setif-Hotels-Four-Points-By-Sheraton-Setif.h35030682.Hotel-Information",
+     "title": "Four Points by Sheraton Setif - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "view": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "hotel pin assumed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "prices",
+     "reservations"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-zitoune",
+   "name": "Zitoune (Four Points)",
+   "name_alt": {
+    "fr": "Zitoune",
+    "ar": "زيتون"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Four Points by Sheraton",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "all_day",
+    "maghreb"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "All-day restaurant at the Four Points serving Maghreb-inspired cooking.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hospitalitynet.org/announcement/41002603.html",
+     "title": "Marriott announces Four Points by Sheraton Setif - Hospitality Net",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Setif-Hotels-Four-Points-By-Sheraton-Setif.h35030682.Hotel-Information",
+     "title": "Four Points by Sheraton Setif - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-four-points-lounge",
+   "name": "Four Points lobby lounge bar",
+   "name_alt": {
+    "fr": "Lounge bar du Four Points",
+    "ar": "صالة البهو - فور بوينتس"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Four Points by Sheraton, 3rd floor",
+   "address": null,
+   "location": {
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "cafe",
+    "hotel_bar"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Lobby coffee on the ground floor and a lounge bar on the 3rd floor of the Four Points.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hospitalitynet.org/announcement/41002603.html",
+     "title": "Marriott announces Four Points by Sheraton Setif - Hospitality Net",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Setif-Hotels-Four-Points-By-Sheraton-Setif.h35030682.Hotel-Information",
+     "title": "Four Points by Sheraton Setif - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "name",
+     "hours",
+     "drinks served"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-bab-el-hara",
+   "name": "Restaurant Bab El Hara",
+   "name_alt": {
+    "fr": "Restaurant Bab El Hara",
+    "ar": "مطعم باب الحارة"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": 36.1903256,
+    "lng": 5.409626,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "oriental"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "f7029874-3e1d-50f5-ab50-498f4686cf85",
+   "short_reason": "Mid-to-upper-priced restaurant among Tripadvisor's most-viewed in Sétif (20 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor: mid-range to fine dining"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-maharaja",
+   "name": "Maharaja",
+   "name_alt": {
+    "fr": "Maharaja",
+    "ar": "مهراجا"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "indian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Indian restaurant, among Sétif's most-reviewed on Tripadvisor (41 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor: mid-range"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-machaoui-hallab",
+   "name": "Machaoui Hallab",
+   "name_alt": {
+    "fr": "Machaoui Hallab",
+    "ar": "مشاوي حلاب"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "lebanese",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Lebanese-Mediterranean grill restaurant listed among Sétif's top restaurants on Tripadvisor (28 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor: mid-range"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-le-lisboa",
+   "name": "Le Lisboa",
+   "name_alt": {
+    "fr": "Le Lisboa",
+    "ar": "لو ليشبوا"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "european",
+    "portuguese"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "European and Portuguese-style restaurant on Tripadvisor's Sétif list (19 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor: mid-range"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "still operating"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-havana-cafe",
+   "name": "Havana Café",
+   "name_alt": {
+    "fr": "Havana Café",
+    "ar": "مقهى هافانا"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "gastropub"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café listed under pub/gastropub on Tripadvisor's Sétif page (7 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "what it serves",
+     "still operating"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-pizza-pino",
+   "name": "Pizza Pino Sétif",
+   "name_alt": {
+    "fr": "Pizza Pino Sétif",
+    "ar": "بيتزا بينو سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "budget"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria rated 4.2 from 34 Tripadvisor reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor: cheap eats"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Restaurants in Setif - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-djemila-ruins",
+   "name": "Djémila (Cuicul) Roman ruins",
+   "name_alt": {
+    "fr": "Djémila – site antique de Cuicul",
+    "ar": "جميلة - موقع كويكول الأثري"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "About 46–50 km north-east of Sétif",
+   "address": null,
+   "location": {
+    "lat": 36.317,
+    "lng": 5.733,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology",
+    "unesco",
+    "day_trip"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "UNESCO-listed (1982) Roman mountain town: forum, Arch of Caracalla, Temple of Septimia, theatre, basilicas and baptistery on a ridge.",
+   "atmosphere": [
+    "monumental",
+    "mountain",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Wikivoyage mentions DA40 (unlabelled, undated)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "No on-site signs; bring a map or guide (Wikivoyage). Allow at least three hours (Hostelworld).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "landscape": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "UNESCO listing; Wikipedia list of monuments"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+     "title": "Djémila - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "minute-level coordinates"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current ticket price",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-djemila-museum",
+   "name": "Djémila Museum",
+   "name_alt": {
+    "fr": "Musée de Djémila",
+    "ar": "متحف جميلة"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Djémila site entrance",
+   "address": null,
+   "location": {
+    "lat": 36.317,
+    "lng": 5.733,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "mosaics"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Site museum with about 1,700 m² of mosaics on floors and walls, including the Legend of Dionysos and the 10 m Mosaic of the Donkey.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "May be locked at quiet times; ask at the site entrance (Lonely Planet).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "interior": 2,
+    "distinctiveness": 3,
+    "basis": "Lonely Planet description of mosaic coverage"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/pois/1561076",
+     "title": "Lonely Planet - Djemila Museum",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+     "title": "Djémila - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "site coordinates used"
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "ticket price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-mont-megres",
+   "name": "Mont Mégres",
+   "name_alt": {
+    "fr": "Mont Mégres",
+    "ar": "جبل مقرس"
+   },
+   "record_type": "natural_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "A few minutes from the city",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint",
+    "mountain"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A mountain over 1,700 m near Sétif, popular for hikes with panoramic views.",
+   "atmosphere": [
+    "open",
+    "windy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trailheads",
+     "coordinates",
+     "winter snow"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-hammam-guergour",
+   "name": "Hammam Guergour",
+   "name_alt": {
+    "fr": "Hammam Guergour",
+    "ar": "حمام قرقور"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "About 50 km from Sétif",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_springs",
+    "day_trip"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Thermal spa about 50 km from Sétif, known for natural hot water in a mountain setting.",
+   "atmosphere": [
+    "restorative",
+    "mountain"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "which establishments operate",
+     "prices",
+     "separate hours for men/women"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

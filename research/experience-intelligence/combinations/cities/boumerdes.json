@@ -1,0 +1,230 @@
+{
+ "city": "boumerdes",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-boumerdes-dellys-heritage",
+   "title": "Dellys: casbah, port and Cap Bengut",
+   "title_fr": "Dellys : casbah, port et cap Bengut",
+   "title_ar": "دلس: القصبة والميناء ورأس بنقوت",
+   "city": "boumerdes",
+   "template_ids": [
+    "solo-culture",
+    "tourism-one-day",
+    "solo-photography",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography",
+    "families"
+   ],
+   "why_it_works": "Ottoman lanes first, the old harbour below for lunch, then the lighthouse headland for the late light.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-casbah-of-dellys",
+     "role": "culture",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 1.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-port-of-dellys",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 2.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-cap-bengut-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No fees or meal prices found"
+   },
+   "transport": "Walk in town; car to the headland.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Casbah streets may be closed by restoration works"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "restoration closures",
+    "headland access",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-boumerdes-family-seaside",
+   "title": "Corso forest, then Boumerdès seafront",
+   "title_fr": "Forêt de Corso puis front de mer de Boumerdès",
+   "title_ar": "غابة قورصو ثم واجهة بومرداس البحرية",
+   "city": "boumerdes",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "why_it_works": "Shade and pony rides in the pine forest, an afternoon on the shallow city beach, then ice cream on the promenade.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-corso-forest",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-central-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-boumerdes-plage-delphine-water-park"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "dessert",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices found"
+   },
+   "transport": "Car or taxi from Corso (3 km west) to the centre, then on foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Seasonal beach services"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Corso facilities now (source 2012)",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-boumerdes-east-beaches",
+   "title": "Zemmouri and Le Figuier beaches",
+   "title_fr": "Plages de Zemmouri et du Figuier",
+   "title_ar": "شاطئا زموري والفيقييه",
+   "city": "boumerdes",
+   "template_ids": [
+    "friends-weekend",
+    "lifestyle-outdoor",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "why_it_works": "A morning on the Zemmouri sands, a fish lunch near Le Figuier, then the city seafront's evening crowd.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-zemmouri-el-bahri",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 8.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-le-figuier-beach",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 3.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Fish restaurant prices not found"
+   },
+   "transport": "Car along the coast road.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant names at Le Figuier unknown"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "named fish restaurants",
+    "drive times",
+    "travel minutes are researcher estimates"
+   ]
+  }
+ ]
+}

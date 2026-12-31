@@ -1,0 +1,4198 @@
+{
+ "city": "ghardaia",
+ "city_name": "Ghardaïa",
+ "wilaya": "Ghardaïa",
+ "generated": "2026-12-31",
+ "researcher_notes": "M'zab pentapolis well covered from 2022–2026 publications, the valley conservation office (OPVM) and booking listings. Restaurants are thin: only two traveller-named restaurants (low confidence); no café or tea room could be sourced by name. Carpet cooperatives exist but none named. Coordinates for ksour use Wikipedia town points or catalogue pins (approximate). Beni Isguen rules recorded in entry_requirements. Fête du tapis latest dated edition found is 2018. Web fetch budget ran out before Commons images could be gathered.",
+ "records": [
+  {
+   "id": "dz-ghardaia-ksar-ghardaia",
+   "name": "Ksar of Ghardaïa (old town)",
+   "name_alt": {
+    "fr": "Ksar de Ghardaïa",
+    "ar": "قصر غرداية"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "approximate",
+    "source_id": "wp_gh"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district",
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The largest ksar of the UNESCO-listed M'zab valley, founded around 1048, climbing to a hilltop mosque with a tapering minaret.",
+   "atmosphere": [
+    "historic",
+    "pedestrian",
+    "conservative"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 250,
+    "max_dzd": 500,
+    "note": "Guide fee posted at tourist offices, 2025 traveller report"
+   },
+   "hours": {
+    "text": "Guided visits about 09:00–13:00 and 16:00–18:00; visitors expected out before sunset (2025 traveller report)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Upper lanes visited with a guide from the tourist office; modest dress (shoulders and knees covered); do not photograph residents, especially women.",
+   "dress_code": "Modest: shoulders and knees covered",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "UNESCO listing and multiple publication descriptions of the pyramid-shaped ksar; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_gh",
+     "url": "https://en.wikipedia.org/wiki/Gharda%C3%AFa",
+     "title": "Wikipedia: Ghardaïa",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "wp_gh",
+      "tsa"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ],
+     "note": "2025 prices"
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "dress_code": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh",
+      "tsa"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current guide fee",
+     "tourist office location and hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-souk-place-rahba",
+   "name": "Ghardaïa market square (Souk / Place Rahba)",
+   "name_alt": {
+    "fr": "Place du marché de Ghardaïa",
+    "ar": "ساحة سوق غرداية"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Foot of the old town",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "approximate"
+   },
+   "primary_category": "souk",
+   "secondary_categories": [
+    "market",
+    "heritage"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "A rectangular arcaded square below the ksar selling dates, almonds, spices, pottery and carpets, liveliest in the morning.",
+   "atmosphere": [
+    "bustling",
+    "traditional",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free to wander"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Free; photographing people is discouraged.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gwg",
+     "url": "https://gowithguide.com/algeria/tour/ghardaia-full-day-ghardaia-m-zab-valley-tour-with-desert-sunset-23916",
+     "title": "GoWithGuide: Full-day Ghardaïa & M'zab tour",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "tsa"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-grande-mosquee-ghardaia",
+   "name": "Great Mosque of Ghardaïa",
+   "name_alt": {
+    "fr": "Grande mosquée de Ghardaïa",
+    "ar": "المسجد الكبير بغرداية"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Hilltop, old town",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "approximate",
+    "source_id": "wp_gh"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The hilltop mosque whose tall, tapering pyramid-shaped minaret is the landmark of the whole M'zab valley skyline.",
+   "atmosphere": [
+    "historic",
+    "spiritual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Seen from the lanes on a guided walk of the ksar; interior access for visitors not documented.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "basis": "Publication descriptions of the pyramid-shaped minaret; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_gh",
+     "url": "https://en.wikipedia.org/wiki/Gharda%C3%AFa",
+     "title": "Wikipedia: Ghardaïa",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_gh",
+      "hw"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh",
+      "tsa"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_gh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether non-Muslim visitors may enter",
+     "exact pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-ksar-beni-isguen",
+   "name": "Ksar of Beni Isguen (At Isguen)",
+   "name_alt": {
+    "fr": "Ksar de Béni Isguen",
+    "ar": "قصر بني يزقن"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura commune",
+   "address": null,
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district",
+    "viewpoint",
+    "market"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "b592900b-da72-5982-aa38-76cf8f90e3af",
+   "short_reason": "The strictest and best-preserved M'zab ksar, walled by a rampart over 1,500 m long, visited only with a local guide from the Bab Charki office.",
+   "atmosphere": [
+    "historic",
+    "quiet",
+    "conservative",
+    "pedestrian"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 250,
+    "max_dzd": 500,
+    "note": "Guide fee per person posted in 2025 (Hostelworld); other sources give USD 2–10"
+   },
+   "hours": {
+    "text": "Guided visits about 09:00–13:00 and 16:00–18:00; visitors expected out before sunset (2025 traveller report)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Entry only with a local guide; guides' office at the eastern gate (Bab Charki), normally open daily except religious holidays. No smoking anywhere in the town. Do not photograph residents. Modest, non-tight clothing. Foreigners cannot stay overnight inside the walls; leave before sunset.",
+   "dress_code": "Modest, neither short nor tight",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "UNESCO M'zab listing; Routard and TSA descriptions of ramparts and Boulila tower; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "cat",
+     "url": "file://engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing catalogue snapshot 2026-12-31",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "rt",
+      "tsa"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "rt",
+      "tyb"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "rt"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "dress_code": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "rt"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt",
+      "tsa"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "cat"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current guide fee",
+     "summer guide-office hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-marche-criee-beni-isguen",
+   "name": "Beni Isguen auction market (Lalla Achou square)",
+   "name_alt": {
+    "fr": "Marché à la criée de Béni Isguen",
+    "ar": "سوق الدلالة ببني يزقن"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Lalla Achou square, Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "heritage",
+    "souk"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "A late-afternoon auction in Beni Isguen's market square where licensed criers sell everything from wool clothing to dates and crafts.",
+   "atmosphere": [
+    "traditional",
+    "lively",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Watching is free"
+   },
+   "hours": {
+    "text": "Late afternoon, from about 17:00 (2025 report); one guide gives 18:30",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Inside Beni Isguen: guide and town rules apply (no smoking, no photos of residents).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "rt",
+      "tsa"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ],
+     "note": "sources differ"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact start time by season",
+     "days it runs",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-bordj-boulila",
+   "name": "Boulila watchtower (Bordj Boulila)",
+   "name_alt": {
+    "fr": "Tour de guet Bordj Boulila",
+    "ar": "برج بوليلة"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Top of Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A defensive tower at the top of Beni Isguen, once used to raise the alarm, with a panorama over the palm grove, ramparts and valley.",
+   "atmosphere": [
+    "panoramic",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Reached on the guided walk of Beni Isguen; included with the guide.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "basis": "Routard and Hostelworld describe a panorama over palm grove, ramparts and valley; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_bn",
+     "url": "https://en.wikipedia.org/wiki/Bounoura",
+     "title": "Wikipedia: Bounoura",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "tsa"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-musee-beni-isguen",
+   "name": "Beni Isguen museum (old town hall)",
+   "name_alt": {
+    "fr": "Petit musée de Béni Isguen",
+    "ar": "متحف بني يزقن"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A small museum in the former town hall that reconstructs the ground floor of a traditional Mozabite house.",
+   "atmosphere": [
+    "intimate",
+    "educational"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Within Beni Isguen; visited as part of the guided tour.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "hw"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-ksar-melika",
+   "name": "Ksar of Melika (At Mlichet)",
+   "name_alt": {
+    "fr": "Ksar de Melika",
+    "ar": "قصر مليكة"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Hilltop between Ghardaïa and Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.4831,
+    "lng": 3.6867,
+    "precision": "approximate",
+    "source_id": "cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "e5049baf-a129-5785-af2f-60449b0ebe88",
+   "short_reason": "A quieter hilltop ksar between Ghardaïa and Beni Isguen, with valley views; a 2025 traveller found no guide was needed.",
+   "atmosphere": [
+    "quiet",
+    "historic",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "sunset"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free to about USD 2 (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "One 2025 traveller entered without a guide; confirm locally. Modest dress.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "cat",
+     "url": "file://engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing catalogue snapshot 2026-12-31",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "tyb",
+      "rt"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "cat"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "guide requirement",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-cimetiere-melika-sidi-aissa",
+   "name": "Melika cemetery and tomb of Sidi Aïssa",
+   "name_alt": {
+    "fr": "Cimetière de Melika (Sidi Aïssa)",
+    "ar": "مقبرة مليكة وضريح سيدي عيسى"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Melika",
+   "address": null,
+   "location": {
+    "lat": 32.4831,
+    "lng": 3.6867,
+    "precision": "approximate"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "religious_site",
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A vast whitewashed cemetery of white-domed tombs around the tomb of Sidi Aïssa, with a view back over Ghardaïa.",
+   "atmosphere": [
+    "serene",
+    "panoramic",
+    "spiritual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "sunset",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "A cemetery: behave discreetly; do not photograph mourners.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sunset": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "distinctiveness": 2,
+    "basis": "Hostelworld and Take Your Backpack describe white-domed tombs and the view; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "hw",
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-ksar-bounoura",
+   "name": "Ksar of Bounoura (At Bounour)",
+   "name_alt": {
+    "fr": "Ksar de Bounoura",
+    "ar": "قصر بونورة"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.4825,
+    "lng": 3.70361,
+    "precision": "approximate",
+    "source_id": "wp_bn"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A quiet hilltop ksar where the M'zab and Oued Azouil wadis meet, with curving lanes, an old Great Mosque and good viewpoints.",
+   "atmosphere": [
+    "quiet",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_bn",
+     "url": "https://en.wikipedia.org/wiki/Bounoura",
+     "title": "Wikipedia: Bounoura",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gwg",
+     "url": "https://gowithguide.com/algeria/tour/ghardaia-full-day-ghardaia-m-zab-valley-tour-with-desert-sunset-23916",
+     "title": "GoWithGuide: Full-day Ghardaïa & M'zab tour",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "wp_bn"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_bn"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "guide requirement",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-ksar-el-atteuf",
+   "name": "Ksar of El Atteuf (Tajnint)",
+   "name_alt": {
+    "fr": "Ksar d'El Atteuf",
+    "ar": "قصر العطف"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Atteuf, downstream end of the valley",
+   "address": null,
+   "location": {
+    "lat": 32.4775,
+    "lng": 3.74778,
+    "precision": "approximate",
+    "source_id": "wp_at"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "market"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The oldest ksar of the M'zab, founded in 1012 by Sheikh Khalifa bin Abghour, at the downstream end of the valley.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free to about USD 3; a local guide is advised (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "A local guide is advised. Reached by local bus 30 (about 45 min from Ghardaïa) or taxi.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "opvm_at",
+     "url": "https://www.opvm.dz/en/10_Articles/15_THE_CONSERVED_AREA/81_KSAR_OF_ELATTEUF/i",
+     "title": "OPVM: Ksar of El Atteuf",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_at",
+     "url": "https://en.wikipedia.org/wiki/El_Atteuf",
+     "title": "Wikipedia: El Atteuf",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "opvm_at",
+      "wp_at",
+      "hw"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb",
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_at"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+   "name": "Sidi Brahim (Sheikh Ammi Brahim) mosque and mausoleum",
+   "name_alt": {
+    "fr": "Mosquée Sidi Brahim d'El Atteuf",
+    "ar": "مسجد سيدي إبراهيم بالعطف"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "South side of El Atteuf",
+   "address": null,
+   "location": {
+    "lat": 32.4775,
+    "lng": 3.74778,
+    "precision": "approximate"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A 15th-century mausoleum-mosque below El Atteuf, said to have inspired Le Corbusier's chapel at Ronchamp.",
+   "atmosphere": [
+    "spiritual",
+    "sculptural",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "students",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Religious site; visit with a local guide and in modest dress.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "basis": "Publications link its forms to Le Corbusier's Ronchamp; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "opvm_at",
+     "url": "https://www.opvm.dz/en/10_Articles/15_THE_CONSERVED_AREA/81_KSAR_OF_ELATTEUF/i",
+     "title": "OPVM: Ksar of El Atteuf",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "opvm_at",
+      "hw"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_at"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor access to interior",
+     "exact pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "OPVM names it the Mausoleum of Sheikh Ammi Brahim; travel sources call it Sidi Brahim mosque. The Le Corbusier link is a widely repeated claim."
+  },
+  {
+   "id": "dz-ghardaia-ksar-tafilelt-tajdite",
+   "name": "Ksar Tafilelt Tajdite (eco-ksar)",
+   "name_alt": {
+    "fr": "Ksar Tafilelt Tajdite",
+    "ar": "قصر تافيلالت تاجديت"
+   },
+   "record_type": "district",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Hill south of Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.468,
+    "lng": 3.698,
+    "precision": "approximate"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A new ksar of 1,050 homes begun in 1997 by the non-profit Amidoul foundation, built in Mozabite style with bioclimatic design.",
+   "atmosphere": [
+    "contemporary",
+    "residential",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "A lived-in neighbourhood; local tours include it. Respect residents' privacy.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "c21",
+     "url": "https://www.construction21.org/city/dz/the-city-tafilelt-tajdite-a-beni-isguen.html",
+     "title": "Construction21: Tafilelt Tajdite",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gwg",
+     "url": "https://gowithguide.com/algeria/tour/ghardaia-full-day-ghardaia-m-zab-valley-tour-with-desert-sunset-23916",
+     "title": "GoWithGuide: Full-day Ghardaïa & M'zab tour",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "c21",
+      "hw",
+      "tsa"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "gwg"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "c21"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "c21"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "c21"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "c21"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "c21"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "visitor reception or guided visit contact",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-palmeraies-mzab",
+   "name": "M'zab palm groves",
+   "name_alt": {
+    "fr": "Palmeraies du M'zab",
+    "ar": "واحات نخيل ميزاب"
+   },
+   "record_type": "natural_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Outside the ksar walls",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "wp_gh"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "nature_park",
+    "walk"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Shaded palm groves outside the walls, watered by centuries-old wells and flood channels; Ghardaïa alone has nearly 60,000 palms.",
+   "atmosphere": [
+    "shaded",
+    "calm",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Many plots are private gardens; walks are arranged through guides (Routard).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_gh",
+     "url": "https://en.wikipedia.org/wiki/Gharda%C3%AFa",
+     "title": "Wikipedia: Ghardaïa",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
+     "title": "Routard: Beni Isguen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hw",
+      "wp_gh"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_gh"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named access points",
+     "which grove is best for visitors",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-musee-folklorique-mzab",
+   "name": "M'zab folk museum",
+   "name_alt": {
+    "fr": "Musée folklorique du M'zab",
+    "ar": "المتحف الشعبي لميزاب"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "approximate"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A folk museum in Ghardaïa on Mozabite daily life, named by TSA in 2022.",
+   "atmosphere": [
+    "educational"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "whether open",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Only one source (TSA, Dec 2022). Possibly the same as the 'local museum or interpretation centre' Visit Algeria mentions."
+  },
+  {
+   "id": "dz-ghardaia-hotel-belvedere-bounoura",
+   "name": "Hotel Belvédère",
+   "name_alt": {
+    "fr": "Hôtel Le Belvédère",
+    "ar": "فندق البلفيدير"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Moustadjeb, Bouhraoua (heights of Bounoura)",
+   "address": "El-Moustadjeb Bouhraoua, Bounoura 47032",
+   "location": {
+    "lat": 32.49343,
+    "lng": 3.69051,
+    "precision": "exact",
+    "source_id": "hc_be"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "spa"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A hotel on the heights above the valley, listed for its views, with an indoor pool, balconies and a garden about 1.5 km from the M'zab sights.",
+   "atmosphere": [
+    "panoramic",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "tourists",
+    "business"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 8400,
+    "max_dzd": null,
+    "note": "Rooms from 8,400 DA (TSA, Dec 2022); spa access 500 DA"
+   },
+   "hours": {
+    "text": "Indoor pool 16:00–22:00; breakfast 06:00–09:30 (Hotels.com)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "pool": true,
+    "breakfast": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hc_be",
+     "url": "https://kr.hotels.com/ho3831189792/hotel-belvedere/",
+     "title": "Hotels.com: Hotel Belvedere, Bounoura",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hc_be",
+      "tsa"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ],
+     "note": "2022 price"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hc_be"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hc_be"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current room rates",
+     "star rating",
+     "recent reviews",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "TSA (2022) called it 4-star; Hotels.com lists 3-star with 5.0/10 from 4 reviews. Spelled Belvedere/Belveder across listings."
+  },
+  {
+   "id": "dz-ghardaia-gite-tarist",
+   "name": "Gîte Tarist",
+   "name_alt": {
+    "fr": "Gîte Tarist",
+    "ar": "نزل تاريست"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Palm grove, Bounoura",
+   "address": "Palmeraie, Bounoura 47005",
+   "location": {
+    "lat": 32.4825,
+    "lng": 3.70361,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A 14-room guesthouse in the Bounoura palm grove with an outdoor pool and restaurant, convenient for Beni Isguen.",
+   "atmosphere": [
+    "calm",
+    "garden"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Around USD 57 a night (Hostelworld blog)"
+   },
+   "hours": {
+    "text": "Breakfast 06:30–10:00 (Hotels.com)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "garden": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hc_ta",
+     "url": "https://www.hotels.com/ho4110206304/",
+     "title": "Hotels.com: Gite TARIST",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hc_ta",
+      "hw"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_ta"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_ta"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hc_ta"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hc_ta"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hc_ta"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hc_ta"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "DZD rates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-hotel-el-djanoub",
+   "name": "Hotel El Djanoub",
+   "name_alt": {
+    "fr": "Hôtel El Djanoub",
+    "ar": "فندق الجنوب"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa town",
+   "address": "Rue Ahmed Talbi, Ghardaïa 47000",
+   "location": {
+    "lat": 32.49543,
+    "lng": 3.68043,
+    "precision": "exact",
+    "source_id": "hc_dj"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A mid-range town hotel with an outdoor pool and café, about 20 minutes' walk from the old town.",
+   "atmosphere": [
+    "practical"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 5600,
+    "max_dzd": null,
+    "note": "Doubles from 5,600 DA (TSA 2022); about USD 35–70 in 2025–26 listings"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hc_dj",
+     "url": "https://www.hotels.com/ho3977188384",
+     "title": "Hotels.com: El Djanoub Hotel",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "hc_dj",
+      "tsa",
+      "hw"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "tsa",
+      "hc_dj",
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_dj"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hc_dj"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hc_dj"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hc_dj"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hc_dj"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hc_dj"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-maison-hote-akham",
+   "name": "Akham (Ahkam) traditional guesthouse",
+   "name_alt": {
+    "fr": "Maison d'hôte Akham",
+    "ar": "دار الضيافة أخام"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Near Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A family-run guesthouse in Mozabite style near Beni Isguen, with home-cooked meals and a carpeted terrace.",
+   "atmosphere": [
+    "homely",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 5000,
+    "max_dzd": null,
+    "note": "5,000 DA per night with breakfast (TSA, Dec 2022)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Through the family or Oryx Voyage",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "terrace": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "oryx",
+     "url": "https://oryxvoyage.com/ahkam-traditional-guesthouse-ghardaia",
+     "title": "Oryx Voyage: Ahkam traditional guesthouse",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hz_ak",
+     "url": "https://www.horizons.dz/2025/01/horizons-dz-dossiers-maison-dhotes-akham-ntimimoun-traditions-et-confort/",
+     "title": "Horizons: Maison d'hôtes Akham N'Timimoun (Jan 2025; owner also runs a Ghardaïa guesthouse)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "oryx",
+      "tsa"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "oryx"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "oryx"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "oryx"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "oryx"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "oryx"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "oryx"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "current price",
+     "confirm Akham and Ahkam are the same house",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "TSA spells it Akham, Oryx Ahkam; treated as one property (both Ghardaïa, both family guesthouses). Horizons (2025) says the owner of Akham N'Timimoun also runs a Ghardaïa guesthouse: possibly this one."
+  },
+  {
+   "id": "dz-ghardaia-restaurant-el-djawhara",
+   "name": "Restaurant El Djawhara",
+   "name_alt": {
+    "fr": "Restaurant El Djawhara",
+    "ar": "مطعم الجوهرة"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Road towards Beni Isguen",
+   "address": null,
+   "location": {
+    "lat": 32.478288,
+    "lng": 3.6892804,
+    "precision": "approximate",
+    "source_id": "cat"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "6858d884-54c1-50c0-ad9e-7c7cf5dbc445",
+   "short_reason": "A restaurant on the road towards Beni Isguen recommended by a 2025 traveller.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "cat",
+     "url": "file://engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing catalogue snapshot 2026-12-31",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "cat"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "cat"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "menu",
+     "Ramadan hours",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Single traveller recommendation plus catalogue row. Hostelworld notes old-town restaurants close until sunset in Ramadan and alcohol is not sold in town."
+  },
+  {
+   "id": "dz-ghardaia-restaurant-khaima-hamma",
+   "name": "Restaurant Khaima Hamma",
+   "name_alt": {
+    "fr": "Restaurant Khaïma Hamma",
+    "ar": "مطعم خيمة حمة"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Near El Djawhara",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "A restaurant with a traditional Berber interior, recommended by a 2025 traveller.",
+   "atmosphere": [
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa travel guide (2025–2026 traveller reports)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "hw"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "menu",
+     "opening hours",
+     "price",
+     "coordinates",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Single traveller recommendation (Hostelworld blog)."
+  },
+  {
+   "id": "dz-ghardaia-fete-nationale-du-tapis",
+   "name": "National Carpet Festival (Fête nationale du tapis)",
+   "name_alt": {
+    "fr": "Fête nationale du tapis",
+    "ar": "عيد الزربية الوطني"
+   },
+   "record_type": "recurring_event",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Exhibition palace and streets of Ghardaïa/Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "approximate"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "market",
+    "workshop"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A March festival of hand-woven carpets with an artisans' fair, workshops and a parade of floats dressed in carpets; the 50th edition ran in 2018.",
+   "atmosphere": [
+    "festive",
+    "crafts"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Held in March; 2018 edition 17–22 March. Dates vary each year.",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360_t50",
+     "url": "https://www.algerie360.com/ghardaia-50eme-edition-de-fete-nationale-tapis-17-22-mars/",
+     "title": "Algérie360: 50e fête nationale du tapis (Feb 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wipo",
+     "url": "https://www.wipo.int/en/web/office-algeria/w/news/2026/preserving-the-art-of-the-gharda%C3%AFa-carpet-an-ancestral-craft-at-the-heart-of-algeria-s-cultural-heritage",
+     "title": "WIPO Algeria office: the Ghardaïa carpet (2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "a360_t50",
+      "tsa"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_t50"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "a360_t50"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "a360_t50"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "a360_t50"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "a360_t50"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "a360_t50"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "2027 dates",
+     "whether held recently (latest edition found: 50th, 2018)",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Also belongs in events/; recorded here as a place-linked recurring event."
+  },
+  {
+   "id": "dz-ghardaia-ksar-metlili",
+   "name": "Ksar of Metlili",
+   "name_alt": {
+    "fr": "Ksar de Metlili",
+    "ar": "قصر متليلي"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Metlili, 40 km south of Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.27278,
+    "lng": 3.6275,
+    "precision": "approximate",
+    "source_id": "wp_me"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "festival"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A national-heritage ksar (classed 1982) on a rocky knoll 40 km south of Ghardaïa, home each spring to the Mehri camel festival.",
+   "atmosphere": [
+    "historic",
+    "authentic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Day trip about USD 8–15 by shared taxi (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "opvm_me",
+     "url": "https://www.opvm.dz/en/10_Articles/63_OTHER_CLASSES_SITES/66_THE_KSAR_OF_METLILI/d",
+     "title": "OPVM: Ksar of Metlili",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_me",
+     "url": "https://en.wikipedia.org/wiki/Metlili",
+     "title": "Wikipedia: Metlili",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "opvm_me",
+      "wp_me"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_me"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "opvm_me"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_me"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_me"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_me"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "opvm_me"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "Mehri festival dates",
+     "guide requirement",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-dunes-sebseb",
+   "name": "Sebseb dunes",
+   "name_alt": {
+    "fr": "Dunes de Sebseb",
+    "ar": "كثبان سبسب"
+   },
+   "record_type": "natural_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Sebseb, about 70 km south of Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.16,
+    "lng": 3.58,
+    "precision": "approximate"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand dunes, hills and springs about 70 km south of Ghardaïa where visitors camp, take 4x4 trips or ride camels.",
+   "atmosphere": [
+    "wild",
+    "silent",
+    "desert"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Go with a local agency or driver; carry water.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sunset": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 14 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact dune area pin",
+     "operators",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-zelfana-thermal",
+   "name": "Zelfana thermal resort",
+   "name_alt": {
+    "fr": "Station thermale de Zelfana",
+    "ar": "حمامات زلفانة"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Zelfana, 67 km east of Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.4,
+    "lng": 4.23,
+    "precision": "approximate"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "A thermal resort 67 km east of Ghardaïa; TSA listed the Soleil Tour complex with suites and bungalows from 9,200 DA.",
+   "atmosphere": [
+    "relaxing"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 9200,
+    "max_dzd": 16800,
+    "note": "Soleil Tour complex suites/bungalows 9,200 DA, VIP suite 16,800 DA (TSA 2022)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa",
+     "url": "https://www.tsa-algerie.com/ghardaia-la-ville-ou-flotte-une-atmosphere-des-siecles-passes/",
+     "title": "TSA: Ghardaïa, la ville où flotte une atmosphère des siècles passés (Dec 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ],
+     "note": "2022"
+    },
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current rates",
+     "bathing hours and gender sessions",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

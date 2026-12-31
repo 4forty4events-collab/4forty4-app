@@ -1,0 +1,3348 @@
+{
+ "city": "tizi-ouzou",
+ "city_name": "Tizi Ouzou",
+ "wilaya": "Tizi Ouzou",
+ "generated": "2026-12-31",
+ "researcher_notes": "Mountain and village coverage (Djurdjura, Tikjda, Lalla Khedidja, Ath Yenni, Aït El Kaïd) plus the Tigzirt/Azeffoun coast. Tikjda and Lalla Khedidja are in Bouira wilaya but grouped here. City venues (cafés, restaurants) not documented online; existing rows Hermès Lounge Café and Redjaouna could not be sourced. Nightlife: hotel bars only (Mizrana in Tigzirt, El Arz at Tala Guilef), low confidence; live Kabyle music evidenced only at the Maison de la Culture. Most pins unknown.",
+ "records": [
+  {
+   "id": "dz-tizi-ouzou-djurdjura-national-park",
+   "name": "Djurdjura National Park",
+   "name_alt": {
+    "fr": "Parc national du Djurdjura",
+    "ar": "الحظيرة الوطنية لجرجرة"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Djurdjura",
+   "address": null,
+   "location": {
+    "lat": 36.4667,
+    "lng": 4.1333,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "65e4515f-7555-588b-aaae-6e3b31f236f7",
+   "short_reason": "Kabylie's high limestone range, a national park since 1983 and UNESCO biosphere reserve, with cedar forests, Barbary macaques and peaks above 2,300 m.",
+   "atmosphere": [
+    "alpine",
+    "wild",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "families",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Routard and Wikipedia descriptions of cedar forests, peaks and lakes"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtd",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/massif-du-djurdjura",
+     "title": "Massif du Djurdjura — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ztz",
+     "url": "https://zoomalgerie.com/la-ville-de-tizi-ouzou-en-algerie/",
+     "title": "La ville de Tizi-Ouzou en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rtd",
+      "ztz"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    },
+    "wildlife": {
+     "status": "secondary",
+     "source_ids": [
+      "rtd"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "UNESCO listing year (Routard 1983 creation; sources give 1997 for biosphere)"
+    ]
+   },
+   "notes": "Best in spring (April–mid-June) and early autumn (Routard)."
+  },
+  {
+   "id": "dz-tizi-ouzou-tikjda",
+   "name": "Tikjda mountain resort",
+   "name_alt": {
+    "fr": "Station de Tikjda",
+    "ar": "محطة تيكجدة"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Bouira",
+   "neighbourhood": "El Asnam (Bouira)",
+   "address": null,
+   "location": {
+    "lat": 36.45,
+    "lng": 4.13333,
+    "precision": "approximate",
+    "source_id": "wptik"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "hotel",
+    "nature_park",
+    "adventure"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "7f4b5dcc-2a6c-5bc4-a4c7-ca4bcdcbd9d8",
+   "short_reason": "Mountain station at about 1,500 m in the Djurdjura run by a national sports and leisure centre, base for cedar walks and the Lalla Khedidja climb.",
+   "atmosphere": [
+    "alpine",
+    "cool",
+    "forest"
+   ],
+   "music_entertainment": "Summer music and folklore evenings reported (2014, 2018)",
+   "suitable_for": [
+    "families",
+    "friends",
+    "students",
+    "teenagers",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "winter",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "2014 room rates 1,500–18,000 DA; pool 500 DA in 2018 — check current"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "pool": true,
+    "kids": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Wikipedia notes sea visible on clear days; cedar forests"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wptik",
+     "url": "https://en.wikipedia.org/wiki/Tikjda",
+     "title": "Tikjda — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360tk",
+     "url": "https://www.algerie360.com/tikjda-le-sublime-entre-ciel-et-terre/",
+     "title": "Tikjda, le sublime entre ciel et terre (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360tk2",
+     "url": "https://www.algerie360.com/la-station-climatique-de-tikjda-une-destination-de-choix-pour-les-estivants/",
+     "title": "La station climatique de Tikjda, une destination de choix (Algérie360, 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wptik",
+      "a360tk"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wptik"
+     ]
+    },
+    "skiing": {
+     "status": "secondary",
+     "source_ids": [
+      "a360tk"
+     ],
+     "note": "Chairlift and ski tow reported out of service for years (2014); current state unknown"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "a360tk2"
+     ],
+     "note": "Pool 500 DA per person (2018)"
+    },
+    "accommodation": {
+     "status": "secondary",
+     "source_ids": [
+      "a360tk"
+     ],
+     "note": "CNSLT: Tikjda unit, Hôtel Djurdjura, hostel, Kef chalet (2014)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current ski lift status",
+     "current prices",
+     "booking contact"
+    ]
+   },
+   "notes": "In Bouira wilaya but grouped with Tizi Ouzou's Djurdjura for planning. No bus service reported; taxi needed."
+  },
+  {
+   "id": "dz-tizi-ouzou-lalla-khedidja",
+   "name": "Lalla Khedidja summit hike",
+   "name_alt": {
+    "fr": "Lalla Khedidja",
+    "ar": "قمة لالة خديجة"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Bouira",
+   "neighbourhood": "Akouker",
+   "address": null,
+   "location": {
+    "lat": 36.4475,
+    "lng": 4.22833,
+    "precision": "exact",
+    "source_id": "wplk"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "adventure",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "At 2,308 m the highest summit of the Djurdjura and Tell Atlas; a long day's climb from Tikjda through cedars and limestone ridges.",
+   "atmosphere": [
+    "alpine",
+    "challenging"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Experienced hikers; a guide is recommended",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": null,
+    "basis": "Highest point of the Tell Atlas (Wikipedia)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wplk",
+     "url": "https://en.wikipedia.org/wiki/Lalla_Khedidja",
+     "title": "Lalla Khedidja — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "oryx",
+     "url": "https://oryxvoyage.com/hiking-lalla-khedidja-tikjda/",
+     "title": "Hiking Lalla Khedidja — Oryx Voyage",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtd",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/massif-du-djurdjura",
+     "title": "Massif du Djurdjura — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wplk",
+      "rtd"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wplk"
+     ]
+    },
+    "route": {
+     "status": "secondary",
+     "source_ids": [
+      "oryx"
+     ],
+     "note": "About 7 h one way from Tikjda; late May–October"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "guide requirement",
+     "snow conditions"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tala-guilef",
+   "name": "Tala Guilef resort and Hotel El Arz",
+   "name_alt": {
+    "fr": "Station de Tala Guilef — Hôtel El Arz",
+    "ar": "محطة تالة قيلف — فندق الأرز"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Boghni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "hiking",
+    "bar"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Cedar-forest resort at about 1,500 m above Boghni whose 220-bed Hotel El Arz, closed since 1995, was renovated and inaugurated in January 2024.",
+   "atmosphere": [
+    "forest",
+    "cool",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "winter",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://uk.hotels.com/de423448/hotels-tizi-ouzou-algeria"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "aetg",
+     "url": "https://algerie-eco.com/2024/01/26/station-climatique-de-tala-guilef-tizi-ouzou-reouverture-de-lhotel-el-arz/",
+     "title": "Station climatique de Tala Guilef : réouverture de l'hôtel El Arz (Algérie Eco, 26 Jan 2024)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hottz",
+     "url": "https://uk.hotels.com/de423448/hotels-tizi-ouzou-algeria",
+     "title": "Hotels in Tizi Ouzou — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360tk2",
+     "url": "https://www.algerie360.com/la-station-climatique-de-tikjda-une-destination-de-choix-pour-les-estivants/",
+     "title": "La station climatique de Tikjda, une destination de choix (Algérie360, 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "aetg",
+      "hottz"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "hottz"
+     ],
+     "note": "Bar, seasonal outdoor pool, spa, terrace listed"
+    },
+    "status": {
+     "status": "secondary",
+     "source_ids": [
+      "aetg"
+     ],
+     "note": "Inaugurated Jan 2024; operations 'soon' at the time"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current operation",
+     "ski slope status",
+     "coordinates",
+     "bar service"
+    ]
+   },
+   "notes": "A 4-hour trek links Tikjda to Tala Guilef via Lake Agoulmime (Algérie360, 2018)."
+  },
+  {
+   "id": "dz-tizi-ouzou-lac-agoulmime",
+   "name": "Lake Agoulmime (Lac Goulmim)",
+   "name_alt": {
+    "fr": "Lac Agoulmime (Tamda Ouguelmim)",
+    "ar": "بحيرة أقلميم"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Djurdjura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "One of Algeria's rare high-altitude lakes, ringed by Djurdjura peaks, on the 4-hour trek between Tikjda and Tala Guilef.",
+   "atmosphere": [
+    "alpine",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "autumn",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Routard: high-altitude lake surrounded by mountains"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtd",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/massif-du-djurdjura",
+     "title": "Massif du Djurdjura — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rtab",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/ait-bouada",
+     "title": "Aït Bouada — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360tk2",
+     "url": "https://www.algerie360.com/la-station-climatique-de-tikjda-une-destination-de-choix-pour-les-estivants/",
+     "title": "La station climatique de Tikjda, une destination de choix (Algérie360, 2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ztz",
+     "url": "https://zoomalgerie.com/la-ville-de-tizi-ouzou-en-algerie/",
+     "title": "La ville de Tizi-Ouzou en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rtd",
+      "rtab"
+     ]
+    },
+    "route": {
+     "status": "secondary",
+     "source_ids": [
+      "a360tk2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "guide requirement"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-gouffre-anou-ifflis",
+   "name": "Gouffre Anou Ifflis",
+   "name_alt": {
+    "fr": "Gouffre d'Anou Ifflis",
+    "ar": "هوة أنو إفليس"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Djurdjura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A cave abyss in the Djurdjura reported at over 1,170 m deep, described as the deepest in Africa; for organised caving only.",
+   "atmosphere": [
+    "underground",
+    "extreme"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Specialist caving only",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtd",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/massif-du-djurdjura",
+     "title": "Massif du Djurdjura — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rtd"
+     ],
+     "note": "Routard page notes it was generated with automated tools and edited"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "depth figure",
+     "access rules",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-yakouren-forest",
+   "name": "Yakouren forest",
+   "name_alt": {
+    "fr": "Forêt de Yakouren",
+    "ar": "غابة ياكوران"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Yakouren",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "About 13,000 ha of cork and zeen oak between 400 and 1,250 m east of Tizi Ouzou, home to Barbary macaques and roadside craft stalls.",
+   "atmosphere": [
+    "forest",
+    "cool",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Routard description of oak forest and springs"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rty",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/foret-de-yakouren",
+     "title": "Forêt de Yakouren — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rty"
+     ]
+    },
+    "distance": {
+     "status": "secondary",
+     "source_ids": [
+      "rty"
+     ],
+     "note": "About 45 km east of Tizi Ouzou; Azazga 10 km"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "trail map"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-lekhmis-forest",
+   "name": "Lekhmis recreational forest",
+   "name_alt": {
+    "fr": "Forêt récréative de Lekhmis",
+    "ar": "الغابة الترفيهية لخميس"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Yakouren",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "restaurant",
+    "family"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Recreational area in the heart of Yakouren forest with wooden-cabin restaurants and shops, children's play areas and a small lake.",
+   "atmosphere": [
+    "family",
+    "forest"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true,
+    "play": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rty",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/foret-de-yakouren",
+     "title": "Forêt de Yakouren — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rty"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "rty"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "restaurant names",
+     "opening times"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-hotel-tamgout",
+   "name": "Hotel Tamgout",
+   "name_alt": {
+    "fr": "Hôtel Tamgout",
+    "ar": "فندق تامقوت"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Yakouren",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel at Yakouren listed by booking sites, a base for the forest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hottz",
+     "url": "https://uk.hotels.com/de423448/hotels-tizi-ouzou-algeria",
+     "title": "Hotels in Tizi Ouzou — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hottz"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "hottz"
+     ],
+     "note": "£84/night for a sample October date"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "facilities",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tigzirt-roman-ruins",
+   "name": "Tigzirt Roman ruins (Iomnium)",
+   "name_alt": {
+    "fr": "Ruines romaines de Tigzirt",
+    "ar": "الآثار الرومانية بتيقزيرت"
+   },
+   "record_type": "heritage_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.893019,
+    "lng": 4.123269,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "8d2b039b-282c-5787-aa2f-97f608f370c9",
+   "short_reason": "Remains of Roman Iomnium in the centre of seaside Tigzirt — mosaics, baths and column fragments — 40 km from Tizi Ouzou.",
+   "atmosphere": [
+    "historic",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttz",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tigzirt",
+     "title": "Tigzirt — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rttz",
+      "tyb"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "fee"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tigzirt-museum",
+   "name": "Tigzirt archaeological museum",
+   "name_alt": {
+    "fr": "Musée archéologique de Tigzirt",
+    "ar": "المتحف الأثري لتيقزيرت"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Small museum holding sculptures, ceramics and mosaics found at the Iomnium site.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttz",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tigzirt",
+     "title": "Tigzirt — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rttz"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "fee",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tigzirt-islet",
+   "name": "Tigzirt islet",
+   "name_alt": {
+    "fr": "Îlot de Tigzirt",
+    "ar": "جزيرة تيقزيرت"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.89736,
+    "lng": 4.121141,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "f6d82a68-ff99-549b-acc7-efc38da6b303",
+   "short_reason": "The small island that gave Tigzirt its name, off the fishing port.",
+   "atmosphere": [
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttz",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tigzirt",
+     "title": "Tigzirt — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rttz"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tigzirt-port-beach",
+   "name": "Tigzirt port and beach",
+   "name_alt": {
+    "fr": "Port et plage de Tigzirt",
+    "ar": "ميناء وشاطئ تيقزيرت"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "beach",
+    "cafe"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Fishing port where boats land the catch, next to a sandy town beach; Routard suggests a coffee while watching the boats.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttz",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/tigzirt",
+     "title": "Tigzirt — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rttz",
+      "tyb"
+     ]
+    },
+    "diving": {
+     "status": "secondary",
+     "source_ids": [
+      "rttz"
+     ],
+     "note": "Clubs offer dives off the coast (unnamed)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named seafood restaurants",
+     "diving club names"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-mizrana-hotel",
+   "name": "Mizrana Hotel",
+   "name_alt": {
+    "fr": "Hôtel Mizrana",
+    "ar": "فندق ميزرانة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seaside hotel at Tigzirt listed with two bars, a restaurant, a seasonal outdoor pool and a garden.",
+   "atmosphere": [
+    "seaside",
+    "resort"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hottz",
+     "url": "https://uk.hotels.com/de423448/hotels-tizi-ouzou-algeria",
+     "title": "Hotels in Tizi Ouzou — Hotels.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hottz"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "hottz"
+     ],
+     "note": "2 bars, restaurant, seasonal pool, café, garden; 3.5-star per FAQ"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bar access for non-residents",
+     "alcohol service",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-azeffoun-old-village",
+   "name": "Old Azeffoun (Rusazus ruins)",
+   "name_alt": {
+    "fr": "Vieil Azeffoun (Thadarth Uzeffoun)",
+    "ar": "أزفون القديمة"
+   },
+   "record_type": "heritage_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Hilltop village 7 km from modern Azeffoun overlooking the sea, built among the baths, aqueduct, cisterns and ramparts of Roman Rusazus.",
+   "atmosphere": [
+    "historic",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 2,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": null,
+    "basis": "Routard: plateau overlooking the sea with Roman remains"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rta",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/azeffoun",
+     "title": "Azeffoun — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rta"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "access"
+    ]
+   },
+   "notes": "Site not fully excavated; little visitor infrastructure."
+  },
+  {
+   "id": "dz-tizi-ouzou-azeffoun-port",
+   "name": "Port of Azeffoun",
+   "name_alt": {
+    "fr": "Port d'Azeffoun",
+    "ar": "ميناء أزفون"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.903656,
+    "lng": 4.422545,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "da50f122-c701-5ce6-a1cf-0f82958ec2de",
+   "short_reason": "Busy fishing port, awarded a Pavillon Bleu for cleanliness in 2016, below the Cap Corbelin lighthouse.",
+   "atmosphere": [
+    "seaside",
+    "working_port"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rta",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/azeffoun",
+     "title": "Azeffoun — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "lh",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rta",
+      "lh"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named seafood restaurants at the port"
+    ]
+   },
+   "notes": "Cap Corbelin lighthouse (1905) at 36.9094, 4.4241 per Wikipedia list. About 1 h from Tizi Ouzou."
+  },
+  {
+   "id": "dz-tizi-ouzou-azeffoun-beach",
+   "name": "Azeffoun beach (Le Caroubier)",
+   "name_alt": {
+    "fr": "Plage d'Azeffoun (Le Caroubier)",
+    "ar": "شاطئ أزفون"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sandy town beach with easy access and some amenities.",
+   "atmosphere": [
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rta",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/azeffoun",
+     "title": "Azeffoun — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rta"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tazaghart-beach",
+   "name": "Tazaghart beach",
+   "name_alt": {
+    "fr": "Plage de Tazaghart",
+    "ar": "شاطئ تازغارت"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A wilder, quieter beach on the Azeffoun coast.",
+   "atmosphere": [
+    "wild",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rta",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/azeffoun",
+     "title": "Azeffoun — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rta"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "access road"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-ait-el-kaid",
+   "name": "Aït El Kaïd village",
+   "name_alt": {
+    "fr": "Village Aït El Kaïd",
+    "ar": "قرية آيت القايد"
+   },
+   "record_type": "heritage_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Agouni Gueghrane (Ouadhias)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Traditional Kabyle village at the foot of the Djurdjura, listed as national heritage in 2006 for its old houses; partly abandoned and fragile.",
+   "atmosphere": [
+    "historic",
+    "quiet",
+    "rural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "a360aek",
+     "url": "https://www.algerie360.com/classe-patrimoine-national-le-village-ait-el-kaid-en-attente-de-rehabilitation/",
+     "title": "Classé patrimoine national, le village Aït El Kaïd en attente de réhabilitation (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "a360aek"
+     ]
+    },
+    "condition": {
+     "status": "secondary",
+     "source_ids": [
+      "a360aek"
+     ],
+     "note": "2013: ~15 houses at risk; restoration stalled"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current state and restoration (source is 2013)",
+     "visitor etiquette",
+     "coordinates"
+    ]
+   },
+   "notes": "About 3 km from Agouni Gueghrane; residents' privacy should be respected."
+  },
+  {
+   "id": "dz-tizi-ouzou-beni-yenni-silver",
+   "name": "Beni Yenni silver jewellery workshops",
+   "name_alt": {
+    "fr": "Ateliers de bijoux d'Ath Yenni",
+    "ar": "ورشات حلي آث يني"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Beni Yenni (Ath Yenni)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "souk",
+    "heritage"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Mountain commune at about 900 m, 35 km from Tizi Ouzou, known for enamelled, coral-set silver jewellery made in family workshops.",
+   "atmosphere": [
+    "artisanal",
+    "mountain"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Small items from about US$10; large pieces over US$100 (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtby",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/beni-yenni",
+     "title": "Beni Yenni — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ztz",
+     "url": "https://zoomalgerie.com/la-ville-de-tizi-ouzou-en-algerie/",
+     "title": "La ville de Tizi-Ouzou en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "apsbij",
+     "url": "https://fr.allafrica.com/stories/202607060631.html",
+     "title": "Fête du bijou d'Ath Yenni — ouverture des inscriptions le 10 juillet (APS via AllAfrica, 6 Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rtby",
+      "ztz"
+     ]
+    },
+    "event": {
+     "status": "official",
+     "source_ids": [
+      "apsbij"
+     ],
+     "note": "20th Fête du bijou 30 Jul–8 Aug 2026, per APS"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ],
+     "note": "Pieces from about US$10 to over US$100"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "workshop names that accept visitors",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-taourirt-mimoun",
+   "name": "Taourirt Mimoun village",
+   "name_alt": {
+    "fr": "Taourirt Mimoun",
+    "ar": "تاوريرت ميمون"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Beni Yenni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ath Yenni hill village of stone houses and olive groves, birthplace of the writer Mouloud Mammeri.",
+   "atmosphere": [
+    "rural",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtby",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/beni-yenni",
+     "title": "Beni Yenni — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rtby",
+      "tyb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-taksebt-dam",
+   "name": "Taksebt dam",
+   "name_alt": {
+    "fr": "Barrage de Taksebt",
+    "ar": "سد تاقسبت"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Irdjen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A 76 m dam built 1993–2002 near Irdjen, with a reservoir backed by the often snow-capped Djurdjura.",
+   "atmosphere": [
+    "panoramic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttk",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/barrage-de-taksebt",
+     "title": "Barrage de Taksebt — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rttk"
+     ],
+     "note": "Routard page flagged as auto-generated"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public viewpoints and access rules",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-maison-culture-mammeri",
+   "name": "Maison de la Culture Mouloud Mammeri",
+   "name_alt": {
+    "fr": "Maison de la culture Mouloud Mammeri",
+    "ar": "دار الثقافة مولود معمري"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Nouvelle Ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "live_music",
+    "gallery"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou's main cultural venue for concerts, book events and exhibitions, often free or a few dollars to enter.",
+   "atmosphere": [
+    "cultural"
+   ],
+   "music_entertainment": "Concerts including Kabyle singers; exhibitions and book events",
+   "suitable_for": [
+    "friends",
+    "students",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Often free; events about US$1–3"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "live_music": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rmc",
+     "url": "https://news.radioalgerie.dz/fr/node/80835",
+     "title": "Rabah Asma enchante le public de la maison de la culture de Tizi-Ouzou — Radio Algérie (headline seen in search results only)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "tyb",
+      "rmc"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ],
+     "note": "Usually free or about US$1–3 for events"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "rmc"
+     ],
+     "note": "Concert by Rabah Asma reported (headline only)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-mount-belloua",
+   "name": "Mount Belloua viewpoint",
+   "name_alt": {
+    "fr": "Belvédère du mont Belloua",
+    "ar": "جبل بلوا"
+   },
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Hill above the city with views across the Sebaou valley to the Djurdjura; best in early or late light.",
+   "atmosphere": [
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sunset": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access path",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-haute-ville-bordj",
+   "name": "Haute Ville and Ottoman bordj",
+   "name_alt": {
+    "fr": "Haute Ville et Bordj de Tizi Ouzou",
+    "ar": "المدينة العليا وبرج تيزي وزو"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Haute Ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The old upper town of steep lanes around the fort built in 1720 by the Ottoman caïd of the Sebaou.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ztz",
+     "url": "https://zoomalgerie.com/la-ville-de-tizi-ouzou-en-algerie/",
+     "title": "La ville de Tizi-Ouzou en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ztz",
+      "tyb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether the bordj is open",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-central-market",
+   "name": "Tizi Ouzou central market streets",
+   "name_alt": {
+    "fr": "Marché central de Tizi Ouzou",
+    "ar": "السوق المركزي بتيزي وزو"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "souk"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Market streets selling olives, figs, olive oil and household goods; best in the morning.",
+   "atmosphere": [
+    "lively",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Snacks about US$1–3"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-tizi-ouzou/",
+     "title": "Visit Tizi Ouzou — Take Your Backpack (updated Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ztz",
+     "url": "https://zoomalgerie.com/la-ville-de-tizi-ouzou-en-algerie/",
+     "title": "La ville de Tizi-Ouzou en Algérie — Zoom Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "weekly_market": {
+     "status": "secondary",
+     "source_ids": [
+      "ztz"
+     ],
+     "note": "Thursday weekly market mentioned, location not given"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact streets",
+     "market days"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-bouzeguene-villages",
+   "name": "Bouzeguene villages",
+   "name_alt": {
+    "fr": "Villages de Bouzeguene",
+    "ar": "قرى بوزقن"
+   },
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Bouzeguene",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "hiking",
+    "workshop"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Award-winning clean villages at 600–800 m east of Azazga, with murals, traditional houses and summer fig, honey and forge festivals.",
+   "atmosphere": [
+    "rural",
+    "artisanal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rtbz",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/kabylie/bouzeguene",
+     "title": "Bouzeguene — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rtbz"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "festival dates",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

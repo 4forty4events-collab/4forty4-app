@@ -1,0 +1,8265 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2026-12-31",
+ "researcher_notes": "Coverage: city centre, Sidi El Houari, Santa Cruz/Murdjadjo, the cliff-top hotels (Royal MGallery, Four Points, Le Méridien, Hotel Oran Bay ex-Sheraton), Aïn El Turk corniche, Les Andalouses, Cap Falcon, Arzew (one restaurant) and the Habibas Islands. Nightlife evidence is mostly secondary (Evendo Google-listing data 2026, Petit Futé, Jarnias 2026 guide, New Lines 2025); Aïn El Turk clubs are low confidence and season-dependent. Gaps: no verified bowling/karting venue; Bousfer, Canastel and Madagh have no venue-level records; many coordinates unknown (no map source readable for those venues); cabarets were not recorded because no named, current source was found; the WebFetch budget ran out before Kaïa Pool Club's own article and several Petit Futé pages could be read. Coordinates marked from the Purday row were not re-checked.",
+ "records": [
+  {
+   "id": "dz-oran-le-pacha-bar-royal-hotel",
+   "name": "Le Pacha (Royal Hotel Oran bar)",
+   "name_alt": {
+    "fr": "Le Pacha, bar du Royal Hotel Oran",
+    "ar": "بار لو باشا - فندق رويال وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville, Boulevard de la Soummam",
+   "address": "Royal Hotel Oran MGallery, 1 Boulevard de la Soummam, Oran",
+   "location": {
+    "lat": 35.70341,
+    "lng": -0.64771,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "cocktail_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": "3e853cf5-af35-5bb3-a0ff-3155745b0481",
+   "short_reason": "Lobby bar of the historic Royal Hotel with a signature cocktail list, 'Oran in a glass', built on local flavours; a quiet, upscale place for a drink in the centre.",
+   "atmosphere": [
+    "sophisticated",
+    "quiet",
+    "historic_hotel"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "solo"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": "https://mgallery.accor.com/en/hotels/9126/B001.bar.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.historichotels.org/hotels-resorts/royal-hotel-oran-mgallery-by-sofitel/dining",
+     "title": "Historic Hotels Worldwide: Royal Hotel Oran MGallery, dining",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/3e853cf5-af35-5bb3-a0ff-3155745b0481",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "hotel coordinates from Purday row"
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "signature spirits and cocktail menu"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "inference",
+     "note": "hotel bar of a 5-star hotel"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "drink prices",
+     "whether music is played"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-ambassadeurs-royal-hotel",
+   "name": "Les Ambassadeurs (Royal Hotel Oran)",
+   "name_alt": {
+    "fr": "Restaurant Les Ambassadeurs",
+    "ar": "مطعم السفراء - فندق رويال وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "1 Boulevard de la Soummam, Oran",
+   "location": {
+    "lat": 35.70341,
+    "lng": -0.64771,
+    "precision": "approximate",
+    "source_id": "s4"
+   },
+   "primary_category": "fine_dining",
+   "secondary_categories": [
+    "mediterranean",
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "The Royal Hotel's gourmet room, mixing local know-how with international dishes; reservations are recommended and it suits business dinners and family occasions.",
+   "atmosphere": [
+    "elegant",
+    "formal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "recommended",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.historichotels.org/hotels-resorts/royal-hotel-oran-mgallery-by-sofitel/dining",
+     "title": "Historic Hotels Worldwide: Royal Hotel Oran MGallery, dining",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "purday://venues/3e853cf5-af35-5bb3-a0ff-3155745b0481",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s4"
+     ],
+     "note": "same hotel as Le Pacha row"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "menu prices",
+     "alcohol service"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-latitude-35-meridien",
+   "name": "Latitude 35 (Le Méridien Oran)",
+   "name_alt": {
+    "fr": "Latitude 35, terrasse du Méridien",
+    "ar": "لاتيتيود 35 - لو ميريديان وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Les Genêts / Bir El Djir",
+   "address": "Le Méridien Oran Hotel & Convention Centre, Les Genêts, Oran",
+   "location": {
+    "lat": 35.72663,
+    "lng": -0.59343,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "terrace_bar",
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": "75fc1410-37f1-5c8f-a68f-4cd3f1af65f8",
+   "short_reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+   "atmosphere": [
+    "chill_out",
+    "modern",
+    "sea_view"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 17:00–04:00 per official page (another listing on the same page says 17:00–01:00)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "serves",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "terrace": true,
+    "sunset": true
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+     "title": "Le Méridien Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/75fc1410-37f1-5c8f-a68f-4cd3f1af65f8",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "official page read on 2026-12-31"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "two conflicting closing times"
+    },
+    "alcohol": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "fine wines and cocktails"
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3",
+      "s2"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "closing time (04:00 vs 01:00)",
+     "prices",
+     "music programming"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-favola-meridien",
+   "name": "Favola (Le Méridien Oran)",
+   "name_alt": {
+    "fr": "Favola, restaurant italien du Méridien",
+    "ar": "مطعم فافولا - لو ميريديان"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Les Genêts",
+   "address": "Le Méridien Oran, Les Genêts, Oran",
+   "location": {
+    "lat": 35.72663,
+    "lng": -0.59343,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "9295e3f3-d8d0-57e2-a334-709f210d9217",
+   "short_reason": "Italian dinner room at the Méridien with brick, wood-fired ovens and a formal dress code; dinner only, 19:30–23:00.",
+   "atmosphere": [
+    "formal",
+    "warm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 19:30–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Formal",
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+     "title": "Le Méridien Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/9295e3f3-d8d0-57e2-a334-709f210d9217",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "official page read on 2026-12-31"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "alcohol service"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cafe-cosy-four-points",
+   "name": "Café Cosy (Four Points by Sheraton Oran)",
+   "name_alt": {
+    "fr": "Café Cosy",
+    "ar": "كافيه كوزي - فور بوينتس وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Falaises",
+   "address": "Four Points by Sheraton Oran, Boulevard du 19 Mars, Route des Falaises, Oran",
+   "location": {
+    "lat": 35.71675,
+    "lng": -0.61061,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "cafe",
+    "tapas",
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": "16badea8-3038-5a31-a6b9-5223b4eebdc4",
+   "short_reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+   "atmosphere": [
+    "relaxed",
+    "breezy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Lunch and dinner (exact times not published)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "serves",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "terrace": true,
+    "sunset": true
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/ornfp-four-points-oran/dining/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/16badea8-3038-5a31-a6b9-5223b4eebdc4",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "alcohol": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "full bar with craft cocktails"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "patio with sunset view"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-cliff-four-points",
+   "name": "Le Cliff (Four Points by Sheraton Oran)",
+   "name_alt": {
+    "fr": "Le Cliff",
+    "ar": "مطعم لو كليف"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Falaises",
+   "address": "Four Points by Sheraton Oran, Route des Falaises, Oran",
+   "location": {
+    "lat": 35.71675,
+    "lng": -0.61061,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international",
+    "breakfast"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "f894c7bb-c67b-5153-a81f-cbc04f720b99",
+   "short_reason": "Cliffside hotel restaurant with views along the Oran coastline, open from breakfast to 22:30.",
+   "atmosphere": [
+    "sea_view",
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 06:30–22:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/f894c7bb-c67b-5153-a81f-cbc04f720b99",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "official page read on 2026-12-31"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "majestic views of the coastline"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cliff-bar-four-points",
+   "name": "Cliff Bar (Four Points by Sheraton Oran)",
+   "name_alt": {
+    "fr": "Cliff Bar",
+    "ar": "كليف بار"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Falaises",
+   "address": null,
+   "location": {
+    "lat": 35.71675,
+    "lng": -0.61061,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "pastries",
+    "snacks"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": "5553836f-8f00-51e9-a87e-9b19526e8869",
+   "short_reason": "All-day hotel spot for afternoon pastries and snacks that stays open to 01:00; the hotel describes it as a family destination.",
+   "atmosphere": [
+    "casual",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:30–01:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/5553836f-8f00-51e9-a87e-9b19526e8869",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol service (not stated despite the name)",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-pub-hotel-oran-bay",
+   "name": "Le Pub (Hotel Oran Bay)",
+   "name_alt": {
+    "fr": "Le Pub, Hôtel Oran Bay (ex-Sheraton)",
+    "ar": "لو بوب - فندق وهران باي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Hai Ibn Rochd, Route des Falaises",
+   "address": "Hotel Oran Bay, Hai Ibn Rochd, Route des Falaises, Oran",
+   "location": {
+    "lat": 35.715,
+    "lng": -0.60917,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "pub",
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "English-style pub inside the 19-floor former Sheraton tower on the cliff road, now run by Accor as Hotel Oran Bay.",
+   "atmosphere": [
+    "pub"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/B8L9/index.en.shtml",
+     "title": "Hotel Oran Bay by Accor (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Oran_Bay",
+     "title": "Wikipedia: Hotel Oran Bay",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "hotel coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "'LE PUB (English bar)'"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "alcohol service",
+     "prices",
+     "effect of planned renovation/Pullman rebrand"
+    ]
+   },
+   "notes": "Wikipedia says the hotel left Sheraton in 2021, joined Accor and is due to become a Pullman after renovation."
+  },
+  {
+   "id": "dz-oran-le-ciel-d-oran",
+   "name": "Le Ciel d'Oran (Hotel Oran Bay)",
+   "name_alt": {
+    "fr": "Le Ciel d'Oran",
+    "ar": "سماء وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Falaises",
+   "address": null,
+   "location": {
+    "lat": 35.715,
+    "lng": -0.60917,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "spanish",
+    "oriental",
+    "bay_view"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed among the Oran Bay tower's dining rooms (Spanish and Oriental cuisine per Wikipedia) and described by a neighbouring hotel as elegant with bay views.",
+   "atmosphere": [
+    "elegant",
+    "bay_view"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart casual (per Four Points nearby listing)",
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Oran_Bay",
+     "title": "Wikipedia: Hotel Oran Bay",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/restaurant/algeria/oran/detail/Le%20Ciel%20D'Oran-19853453",
+     "title": "Trip.com: Le Ciel D'Oran restaurant (search result listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "bay views, elegant decor"
+    },
+    "dress_code": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "in or beside the Oran Bay hotel; Four Points lists it 0.2 km away"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "floor/whether it is the tower's top floor",
+     "hours",
+     "prices",
+     "current operation during renovation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-arena-club-hotel-oran-bay",
+   "name": "Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère)",
+   "name_alt": {
+    "fr": "Discothèque de l'Hôtel Oran Bay (Arena Club / ex-Atmosphère)",
+    "ar": "ملهى فندق وهران باي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Falaises",
+   "address": "Hotel Oran Bay, Oran",
+   "location": {
+    "lat": 35.715,
+    "lng": -0.60917,
+    "precision": "approximate",
+    "source_id": "s8"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel_club",
+    "dj"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "The Oran Bay (ex-Sheraton) lists a disco; guides long named Atmosphère there as the city's upscale DJ club, and a 2026 directory lists Arena Club at 'Hotel Bay'.",
+   "atmosphere": [
+    "club",
+    "upscale"
+   ],
+   "music_entertainment": "DJ nights; directory mentions live performances",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "guides say it charges a premium; no figures"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart-casual (directory)",
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/B8L9/index.en.shtml",
+     "title": "Hotel Oran Bay by Accor (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-region/nightclub/arena-club",
+     "title": "Evendo: Arena Club",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s6",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s7",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s8",
+     "url": "https://en.wikipedia.org/wiki/Hotel_Oran_Bay",
+     "title": "Wikipedia: Hotel Oran Bay",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s6"
+     ],
+     "note": "hotel lists a 'disco'; name unconfirmed"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s4"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s6"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s8",
+      "s2"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current club name (Arena Club vs Atmosphère)",
+     "whether open during renovation",
+     "nights and hours",
+     "entry price",
+     "dress code"
+    ]
+   },
+   "notes": "Possibly two names for one venue; Atmosphère evidence is old (expat forum c. 2010, Wikivoyage). Do not publish a name until checked."
+  },
+  {
+   "id": "dz-oran-sky-lounge-by-liberte",
+   "name": "Sky Lounge by Liberté",
+   "name_alt": {
+    "fr": "Sky Lounge by Liberté",
+    "ar": "سكاي لاونج ليبرتي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "USTO / Zone des sièges",
+   "address": "Hôtel Liberté, Zone des sièges, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "lounge",
+    "cocktails"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+   "atmosphere": [
+    "panoramic",
+    "trendy"
+   ],
+   "music_entertainment": "Background music; check for live nights",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": 4000,
+    "max_dzd": 6000,
+    "note": "4,000–6,000 DA for two including drinks (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": "Daily 19:00–02:30 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Booking advised at weekends (directory)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "rooftop": true,
+    "sunset": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran/les-castors/nightclub/sky-lounge-by-liberte",
+     "title": "Evendo: Sky Lounge By Liberté",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux",
+     "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s2",
+      "s4"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s4"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s4",
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown",
+     "note": "cocktails mentioned; alcohol policy not stated"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "alcohol policy",
+     "dress code",
+     "prices per drink"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-rooftop-hotel-melissa",
+   "name": "Rooftop de l'Hôtel Mélissa",
+   "name_alt": {
+    "fr": "Rooftop de l'Hôtel Mélissa",
+    "ar": "سطح فندق ميليسا"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "Hôtel Mélissa, 12 rue Khelloufi Houari, Oran (11th floor)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "rooftop",
+   "secondary_categories": [
+    "cafe",
+    "alcohol_free"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
+   "atmosphere": [
+    "festive",
+    "relaxed",
+    "panoramic"
+   ],
+   "music_entertainment": "Regular musical evenings announced on its Facebook page",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Open daily (times not published)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Open to non-guests",
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {
+    "view": true,
+    "rooftop": true,
+    "sunset": true,
+    "live_music": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "basis": "Petit Futé calls the 360° city and sea view one of the best in Oran; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/2111147-rooftop-de-l-hotel-melissa.html",
+     "title": "Petit Futé: Rooftop de l'Hôtel Mélissa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-melomane",
+   "name": "Le Mélomane",
+   "name_alt": {
+    "fr": "Le Mélomane",
+    "ar": "لو ميلومان"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "4 bis rue Ouahouah-Madaani (ex-Coulmiers), Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "bar",
+    "karaoke"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Friendly city-centre bar with a band playing regularly and karaoke nights, open until midnight and sometimes later; dishes around 2,000 DA.",
+   "atmosphere": [
+    "festive",
+    "friendly"
+   ],
+   "music_entertainment": "Regular live band; karaoke evenings",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": 2000,
+    "note": "dishes around 2,000 DA"
+   },
+   "hours": {
+    "text": "Until midnight, sometimes later",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/1630159-le-melomane.html",
+     "title": "Petit Futé: Le Mélomane",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "alcohol",
+     "current band nights"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-titanic-bar",
+   "name": "Le Titanic",
+   "name_alt": {
+    "fr": "Le Titanic",
+    "ar": "لو تيتانيك"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Rue Mohamed Benabdeslem, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "bistro",
+    "wine"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Long-running Parisian-style bistro bar with many regulars and a fairly good wine list; Algerian dishes in the basement restaurant.",
+   "atmosphere": [
+    "bistro",
+    "regulars"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "18:00–24:00, closed Friday (undated listing)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/1631147-le-titanic.html",
+     "title": "Petit Futé: Le Titanic",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "undated Petit Futé listing"
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "coordinates",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-cardinal",
+   "name": "Le Cardinal",
+   "name_alt": {
+    "fr": "Le Cardinal",
+    "ar": "لو كاردينال"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "Rue Djellaili, Oran (plus code P933+24G)",
+   "location": {
+    "lat": 35.702565,
+    "lng": -0.647173,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "bar",
+    "seafood",
+    "rai"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Wood-panelled old bar where classic raï singer Redouane performs late (a 00:30 set in New Lines' 2025 report); upstairs is a smoke-free family dining room for fresh fish.",
+   "atmosphere": [
+    "old_school",
+    "smoky",
+    "authentic"
+   ],
+   "music_entertainment": "Live classic raï (singer Redouane, late sets)",
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed roughly 11:00–01:00; Friday listing inconsistent",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {
+    "live_music": true,
+    "local_food": true,
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://newlinesmag.com/reportage/the-bawdy-rai-music-of-oran-reflects-the-citys-pluralist-past/",
+     "title": "New Lines Magazine: The bawdy raï music of Oran (9 Jan 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://wanderlog.com/place/details/2802325/le-cardinal",
+     "title": "Wanderlog: Le Cardinal (Google listing data)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "patrons drink whisky"
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Google Maps link"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "raï nights schedule",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Ground floor is smoky and shows football; upstairs family area is smoke-free (Wanderlog reviews)."
+  },
+  {
+   "id": "dz-oran-djawhara-ain-el-turk",
+   "name": "Djawhara (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Djawhara",
+    "ar": "الجوهرة - عين الترك"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Plus code Q638+QCM, Aïn El Turk",
+   "location": {
+    "lat": 35.75446,
+    "lng": -0.78395,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Corniche nightclub in Aïn El Turk, the most-reviewed club in the Oran region on a 2026 directory (186 Google reviews).",
+   "atmosphere": [
+    "club"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-region/nightclub/djawhara",
+     "title": "Evendo: Djawhara, Ain El Turk",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "listed hours 12:00–18:00 look wrong for a club",
+     "season",
+     "entry",
+     "music"
+    ]
+   },
+   "notes": "Directory descriptions are generic; Aïn El Turk clubs change often."
+  },
+  {
+   "id": "dz-oran-solazur-club",
+   "name": "Solazur Club (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Solazur Club",
+    "ar": "سولازور كلوب"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Plus code P6WP+6FV, Aïn El Turk",
+   "location": {
+    "lat": 35.74561,
+    "lng": -0.76383,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Aïn El Turk club with DJs and live acts listed in a 2026 directory (103 Google reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-region/nightclub/solazur-club",
+     "title": "Evendo: Solazur Club",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "season",
+     "entry",
+     "music"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-neptune-club",
+   "name": "Neptune Club (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Neptune Club",
+    "ar": "نبتون كلوب"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": "Plus code Q638+X5G, Aïn El Turk",
+   "location": {
+    "lat": 35.75494,
+    "lng": -0.78455,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Coastal club on the Aïn El Turk corniche named in a 2026 nightlife guide and listed with 99 Google reviews.",
+   "atmosphere": [],
+   "music_entertainment": "DJs mixing local and international music (directory)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-region/nightclub/neptune-club",
+     "title": "Evendo: Neptune Club",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "hours",
+     "season",
+     "entry",
+     "alcohol"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-sun-club-house",
+   "name": "Sun Club House (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Sun House / Sun Club House",
+    "ar": "صن كلوب هاوس"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk, route de Cap Falcon",
+   "address": "Route Cap Falcon, Aïn El Turk",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "disco"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Long-named Corniche disco on the Cap Falcon road, reported open until 4 am; guides from Wikivoyage to a 2026 nightlife guide list it.",
+   "atmosphere": [],
+   "music_entertainment": "Dance and electronic nights (directory)",
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Until about 04:00 (2026 guide)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dj": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-region/nightclub/sun-club-house",
+     "title": "Evendo: Sun Club House",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/oran-region/best-nightclubs",
+     "title": "Evendo: Best nightclubs in Oran region (2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s3",
+      "s1",
+      "s4"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "season",
+     "entry price",
+     "dress code"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-pins-d-or-ain-el-turk",
+   "name": "Les Pins d'Or (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Les Pins d'Or",
+    "ar": "الصنوبر الذهبي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Hotel on the Aïn El Turk corniche whose club and bar appear in every Oran nightlife round-up.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://nz.trip.com/hotels/ain-el-turk-hotel-detail-28795260/hotel-les-pins-d-or",
+     "title": "Trip.com: Hotel les Pins d'Or, Aïn El Turk (search result listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s4",
+      "s3",
+      "s1"
+     ],
+     "note": "hotel listing confirms the hotel; club named in guides"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether the club is operating",
+     "coordinates",
+     "nights"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-murdjadjo-corniche-club",
+   "name": "Le Murdjadjo (Corniche club)",
+   "name_alt": {
+    "fr": "Le Murdjadjo",
+    "ar": "المرجاجو"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Corniche ouest",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Corniche nightclub/bar named by Wikivoyage alongside Les Pins d'Or and SunHouse; no recent evidence found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "undated guide text"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "existence",
+     "location"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-king-discotheque-phenix",
+   "name": "King Discothèque (Hôtel Phénix)",
+   "name_alt": {
+    "fr": "King Discothèque, Hôtel Phénix",
+    "ar": "ملهى كينغ - فندق فينيكس"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nightclub",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Hotel nightclub recommended on an expat forum around 2010; no recent evidence.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "c. 2010 forum post"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "existence",
+     "hotel address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-qg-lounge",
+   "name": "Le QG Lounge",
+   "name_alt": {
+    "fr": "Le QG Lounge",
+    "ar": "لو كيو جي لاونج"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Bir El Djir",
+   "address": "Plus code PCF5+58P, Bir El Djir",
+   "location": {
+    "lat": 35.72296,
+    "lng": -0.59167,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "tea_house"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge and tea house in Bir El Djir named in Oran's lounge scene by a 2026 nightlife guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "alcohol",
+     "music",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-modjo-lounge",
+   "name": "Le Modjo Lounge",
+   "name_alt": {
+    "fr": "Le Modjo Lounge",
+    "ar": "لو موجو لاونج"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "522 îlot 15, Hay rue Mohamed Khemisti, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge-restaurant open from 14:00 to 03:00 daily, part of the lounge scene listed in a 2026 nightlife guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 14:00–03:00 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "alcohol",
+     "music",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-penelope-lounge",
+   "name": "Penelope Lounge",
+   "name_alt": {
+    "fr": "Penelope Lounge",
+    "ar": "بينيلوب لاونج"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Plus code PCWH+352, Oran (east)",
+   "location": {
+    "lat": 35.74514,
+    "lng": -0.57211,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Small lounge-restaurant in eastern Oran, rated 4.7 from 18 Google reviews and named in a 2026 nightlife guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "alcohol",
+     "music"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-las-palmas",
+   "name": "Las Palmas",
+   "name_alt": {
+    "fr": "Las Palmas",
+    "ar": "لاس بالماس"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Rue Patrice Lumumba, Oran (plus code P922+7XX)",
+   "location": {
+    "lat": 35.70074,
+    "lng": -0.64752,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Lively central restaurant open for lunch and late dinner to midnight, counted in Oran's bar and lounge scene by a 2026 guide.",
+   "atmosphere": [
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 12:00–14:00 and 18:00–24:00 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-cintra",
+   "name": "Le Cintra",
+   "name_alt": {
+    "fr": "Le Cintra",
+    "ar": "لو سينترا"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Front de mer / Boulevard de la Soummam",
+   "address": "14 Boulevard de la Soummam, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on Boulevard de la Soummam, a few doors from the Royal Hotel, open noon to midnight and named among Oran's evening addresses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 12:00–24:00 (Google listing via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/oran-coast/best-bars",
+     "title": "Evendo: Best bars, Oran coast (Google Business data, 2026)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/restaurant/algeria/oran/detail/Restaurant%20Cintra-19853462",
+     "title": "Trip.com: Restaurant Cintra (search result listing)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "alcohol",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-rendez-vous-des-pecheurs-ain-el-turk",
+   "name": "Rendez-vous des Pêcheurs (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Le Rendez-vous des Pêcheurs",
+    "ar": "ملتقى الصيادين - عين الترك"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "terrace"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Aïn El Turk restaurant with a lively terrace where dinner runs on into the evening (2026 guide).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "location",
+     "cuisine",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-le-mediterraneen",
+   "name": "Le Méditerranéen",
+   "name_alt": {
+    "fr": "Le Méditerranéen",
+    "ar": "المتوسطي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "french",
+    "live_music"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "French restaurant with an elegant room and live music, recommended by both the Four Points and Méridien hotels.",
+   "atmosphere": [
+    "elegant"
+   ],
+   "music_entertainment": "Live music (hotel listings)",
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual",
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+     "title": "Le Méridien Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "which nights have music",
+     "prices"
+    ]
+   },
+   "notes": "Phone listed by Le Méridien: +213 56-0004100. About 1.1 km from Four Points, 2.9 km from Le Méridien."
+  },
+  {
+   "id": "dz-oran-theatre-la-fourmi",
+   "name": "Théâtre La Fourmi",
+   "name_alt": {
+    "fr": "Théâtre La Fourmi",
+    "ar": "مسرح النملة"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "USTO, Zone des sièges",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "live_music",
+    "comedy"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Algeria's first private theatre (2021), staging concerts, one-person shows and plays; diwane singer Hasna El Becharia and Raïna Raï have played; tickets about 1,200 DA.",
+   "atmosphere": [],
+   "music_entertainment": "Concerts, raï and diwane, stand-up",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "students"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 1200,
+    "max_dzd": 1200,
+    "note": "about 1,200 DA a ticket"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c1048-spectacles/c243-theatre/2111375-theatre-la-fourmi.html",
+     "title": "Petit Futé: Théâtre La Fourmi",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "programme",
+     "current ticket prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-institut-francais-oran",
+   "name": "Institut Français d'Oran",
+   "name_alt": {
+    "fr": "Institut Français d'Algérie à Oran",
+    "ar": "المعهد الفرنسي بوهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "11 rue Larbi Ben M'hidi, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "cultural_centre",
+    "cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "City-centre cultural centre with a hall for concerts and events through the year.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "live_music": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "entry rules"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-salle-maghreb-ex-regent",
+   "name": "Salle Maghreb (ex-Régent)",
+   "name_alt": {
+    "fr": "Salle Maghreb (ex-Régent)",
+    "ar": "قاعة المغرب"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Rue Larbi Ben M'hidi, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "concert_hall"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Renovated former Régent cinema on Larbi Ben M'hidi street, now a downtown concert hall.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "live_music": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "programme",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-kaia-pool-club",
+   "name": "Kaïa Pool Club",
+   "name_alt": {
+    "fr": "Kaïa Pool Club",
+    "ar": "كايا بول كلوب"
+   },
+   "record_type": "seasonal_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Route des Andalouses",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "pool_club"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Premium pool club on the Andalouses road, opened 4 July 2026 by a Franco-Algerian entrepreneur.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "described as premium; no prices found"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerienomades.com/plage-andalouses-oran/",
+     "title": "Algérie Nomades: Plage des Andalouses (updated Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.visa-algerie.com/algerie-kaia-pool-club-nouveau-projet-touristique-premium-dun-entrepreneur-franco-algerien-ouvre-a-oran/",
+     "title": "Visa-Algérie: Kaïa Pool Club ouvre à Oran (search result title only; page not read)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "visa-algerie known from search title only"
+    },
+    "suitable_for": {
+     "status": "inference",
+     "note": "from venue type and setting"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "evening programme",
+     "alcohol",
+     "entry rules"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-front-de-mer",
+   "name": "Front de Mer (Boulevard de l'ALN)",
+   "name_alt": {
+    "fr": "Front de mer d'Oran",
+    "ar": "الواجهة البحرية بوهران"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 35.7117207,
+    "lng": -0.6255199,
+    "precision": "approximate",
+    "source_id": "s4"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "promenade",
+    "ice_cream"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "d7d24676-76fd-5a87-af2f-9cc7399fb07a",
+   "short_reason": "Palm-lined seafront boulevard on the cliff edge with cafés and ice-cream parlours; terraces fill from about 9 pm in summer and families stroll late, with views to Santa Cruz and the port.",
+   "atmosphere": [
+    "sociable",
+    "breezy",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "free to walk"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "walk": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "basis": "guides describe views over the sea, harbour, Santa Cruz and the cliffs"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/promenade-glaces-et-detente-au-boulevard-du-front-de-mer-les-plaisirs-des-belles-nuits-doran",
+     "title": "Algérie360: Promenade, glaces et détente au boulevard du Front de mer (2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "purday://venues/d7d24676-76fd-5a87-af2f-9cc7399fb07a",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "2011 article"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "names of current glaciers and terraces"
+    ]
+   },
+   "notes": "Generation Voyage gives about 2 km from rond-point Zabana to the Palais du Bey."
+  },
+  {
+   "id": "dz-oran-nouvelle-facade-maritime",
+   "name": "New seafront road (Nouvelle façade maritime)",
+   "name_alt": {
+    "fr": "Nouvelle façade maritime d'Oran",
+    "ar": "الواجهة البحرية الجديدة لوهران"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Port to Bir El Djir",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "promenade"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Over 8 km of new coastal road from the port to Bir El Djir where families gather from sunset and young people stay late on summer evenings.",
+   "atmosphere": [
+    "family",
+    "open_air"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "sunset",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "sunset": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508160014.html",
+     "title": "AllAfrica/APS: Oran, forte affluence sur la nouvelle façade maritime (Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pedestrian sections and access points",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-la-bastille-market",
+   "name": "La Bastille market (Rue des Aurès)",
+   "name_alt": {
+    "fr": "Marché La Bastille, rue des Aurès",
+    "ar": "سوق لاباستي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Near the Grande Poste",
+   "address": "Rue des Aurès, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "food",
+    "night_market"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Covered market near the Grande Poste, busy day and night and especially lively after iftar in Ramadan, for shopping and food.",
+   "atmosphere": [
+    "bustling",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://wanderlog.com/place/details/4026315",
+     "title": "Wanderlog: Disco Maghreb (Google listing data)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-andalouses",
+   "name": "Les Andalouses beach and resort",
+   "name_alt": {
+    "fr": "Plage et complexe des Andalouses",
+    "ar": "شاطئ الأندلسيات"
+   },
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "El Ançor, west corniche",
+   "address": null,
+   "location": {
+    "lat": 35.7058176,
+    "lng": -0.8932898,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "resort",
+    "beach_club"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Long sheltered bay about 21–25 km west of Oran with fine sand and clear water; free public beach beside a renovated resort with bungalows, restaurants and paid private sections (about 200–400 DA).",
+   "atmosphere": [
+    "lively",
+    "family"
+   ],
+   "music_entertainment": "Middle East Eye reports raï artists performing nightly at the complex; other sources mention occasional organised evenings",
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 0,
+    "max_dzd": 400,
+    "note": "public beach free; private beach about 200–400 DA (2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "kids": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "landscape": 2,
+    "basis": "bay beach against mountains with turquoise water per BeachSearcher description"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.com/ro/beach/12201033/les-andaluz-beach",
+     "title": "BeachSearcher: Plage les Andalouses",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerienomades.com/plage-andalouses-oran/",
+     "title": "Algérie Nomades: Plage des Andalouses (updated Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/viree-estivale-sur-le-littoral-oranais-un-feston-de-belles-plages-de-sable-fin/",
+     "title": "Algérie360: Virée estivale sur le littoral oranais (2015)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Google Maps pin"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s4",
+      "s2"
+     ],
+     "note": "sources differ on frequency"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "evening concert programme",
+     "resort operator"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-paradis-plage-ain-el-turk",
+   "name": "Paradis Plage (Aïn El Turk)",
+   "name_alt": {
+    "fr": "Paradis Plage",
+    "ar": "شاطئ الجنة - عين الترك"
+   },
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": null,
+   "location": {
+    "lat": 35.7429976,
+    "lng": -0.7546824,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Central Aïn El Turk beach about 9.5 km from Oran with a shallow first 20 m suited to children, lifeguards, jet skis and pedal boats; cleanliness is uneven.",
+   "atmosphere": [
+    "busy",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": null,
+    "note": "public beach; sunbed rental extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.com/ro/beach/12201039/paradis-plage",
+     "title": "BeachSearcher: Paradis Plage, Aïn El Turk",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/viree-estivale-sur-le-littoral-oranais-un-feston-de-belles-plages-de-sable-fin/",
+     "title": "Algérie360: Virée estivale sur le littoral oranais (2015)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current cleanliness",
+     "rental prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-ain-el-turk-corniche",
+   "name": "Aïn El Turk corniche",
+   "name_alt": {
+    "fr": "Corniche d'Aïn El Turk",
+    "ar": "كورنيش عين الترك"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk – Bousfer – El Ançor",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "beaches",
+    "nightlife_strip"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Some 20 km of beaches, hotels, bars, cabarets and nightclubs west of Oran; the backbone of the city's summer party scene, some places open all night.",
+   "atmosphere": [
+    "summer",
+    "party"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "dancing": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Cyril Jarnias, Nightlife in Algeria: where to go out at night (14 May 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/viree-estivale-sur-le-littoral-oranais-un-feston-de-belles-plages-de-sable-fin/",
+     "title": "Algérie360: Virée estivale sur le littoral oranais (2015)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://newlinesmag.com/reportage/the-bawdy-rai-music-of-oran-reflects-the-citys-pluralist-past/",
+     "title": "New Lines Magazine: The bawdy raï music of Oran (9 Jan 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "which venues are open this season"
+    ]
+   },
+   "notes": "Algérie360 (2014) reported police raids and convictions at Corniche nightclubs; some cabarets have poor reputations. Recommend vetted venues only."
+  },
+  {
+   "id": "dz-oran-santa-cruz-fort",
+   "name": "Fort de Santa Cruz",
+   "name_alt": {
+    "fr": "Fort de Santa Cruz",
+    "ar": "حصن سانتا كروز"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Djebel Murdjadjo",
+   "address": null,
+   "location": {
+    "lat": 35.70694,
+    "lng": -0.66528,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "fortress"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "fbfaea76-5e3e-5e61-a46f-6c227cc6c763",
+   "short_reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+   "atmosphere": [
+    "panoramic",
+    "historic",
+    "windy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "photography",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "moderate public fee (2026); Generation Voyage says from about €0.50"
+   },
+   "hours": {
+    "text": "Morning and afternoon with a midday break, closes before dark; varies by season and Ramadan",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "sunset": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "view": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia and Algérie Nomades on the hilltop position and 360° panorama"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Fort_of_Santa_Cruz_(Oran)",
+     "title": "Wikipedia: Fort of Santa Cruz (Oran)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerienomades.com/fort-santa-cruz-oran/",
+     "title": "Algérie Nomades: Fort Santa Cruz Oran (updated Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "no exact times"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact hours",
+     "current fee"
+    ]
+   },
+   "notes": "Access by a narrow, steep switchback road; uneven ground inside."
+  },
+  {
+   "id": "dz-oran-santa-cruz-chapel",
+   "name": "Chapel of Notre-Dame de Santa Cruz",
+   "name_alt": {
+    "fr": "Chapelle Notre-Dame de Santa Cruz (Notre-Dame du Salut)",
+    "ar": "كنيسة سانتا كروز"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Djebel Murdjadjo",
+   "address": null,
+   "location": {
+    "lat": 35.7098,
+    "lng": -0.66335,
+    "precision": "approximate",
+    "source_id": "s4"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "e9172949-b78b-5b83-a6d8-e25c718b65ff",
+   "short_reason": "Pilgrimage chapel built after the 1847 cholera epidemic, a short walk from the fort, with a tower topped by a large Virgin statue; restored and reopened in 2018.",
+   "atmosphere": [
+    "peaceful",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Fort_of_Santa_Cruz_(Oran)",
+     "title": "Wikipedia: Fort of Santa Cruz (Oran)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerienomades.com/fort-santa-cruz-oran/",
+     "title": "Algérie Nomades: Fort Santa Cruz Oran (updated Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "purday://venues/e9172949-b78b-5b83-a6d8-e25c718b65ff",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours (managed separately from the fort)"
+    ]
+   },
+   "notes": "Sidi Abdelkader's candle-lit grotto, a pilgrimage cave, is near the fort (MEE)."
+  },
+  {
+   "id": "dz-oran-cable-car",
+   "name": "Oran cable car (Murdjadjo)",
+   "name_alt": {
+    "fr": "Téléphérique d'Oran",
+    "ar": "المصعد الهوائي لوهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Place Bendaoud – Les Planteurs – Murdjadjo",
+   "address": null,
+   "location": {
+    "lat": 35.6979,
+    "lng": -0.6547,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "cable_car",
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "bbb85286-140a-57e3-a991-c5e8c4b6c70b",
+   "short_reason": "Cable car from Place Bendaoud via Les Planteurs up to the Murdjadjo, toward Santa Cruz; it has had long stoppages, so check before relying on it.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/le-telepherique-doran-de-nouveau-a-larret-panne-technique-ou-abandon-de-ce-moyen-de-transport/",
+     "title": "Algérie360: Le téléphérique d'Oran de nouveau à l'arrêt (Dec 2012)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerienomades.com/fort-santa-cruz-oran/",
+     "title": "Algérie Nomades: Fort Santa Cruz Oran (updated Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/bbb85286-140a-57e3-a991-c5e8c4b6c70b",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "whether it runs now",
+     "fare",
+     "hours"
+    ]
+   },
+   "notes": "Stopped in Dec 2012 (Algérie360); a 2026 guide only says 'when operational'."
+  },
+  {
+   "id": "dz-oran-murdjadjo",
+   "name": "Djebel Murdjadjo",
+   "name_alt": {
+    "fr": "Djebel Murdjadjo",
+    "ar": "جبل المرجاجو"
+   },
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "West of the city",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking",
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The hill above Oran that carries Santa Cruz; its trails give views over the bay and Mers El Kébir harbour.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "friends",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trail access and safety"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-sidi-el-houari",
+   "name": "Sidi El Houari old town",
+   "name_alt": {
+    "fr": "Quartier de Sidi El Houari",
+    "ar": "حي سيدي الهواري"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Oran's first historic centre, the former Casbah below Murdjadjo, with the city's oldest mosque, the patron saint's tomb, the Bey's Palace and the Hassan Pasha Mosque.",
+   "atmosphere": [
+    "historic",
+    "weathered"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://fr.wikipedia.org/wiki/Sidi_El_Houari",
+     "title": "Wikipédia (fr): Sidi El Houari",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s4",
+      "s2"
+     ],
+     "note": "oldest mosque founded 13th–14th c.; saint's tomb"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "walking route",
+     "condition of buildings"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-bey-palace",
+   "name": "Bey's Palace",
+   "name_alt": {
+    "fr": "Palais du Bey",
+    "ar": "قصر الباي"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "palace"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "18th-century residence of the Bey of the Western Beylik, built for Muhammad Bey the Great, with two Marinid towers from 1345; a 5.6 ha national heritage site.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Bey%27s_Palace",
+     "title": "Wikipedia: Bey's Palace",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "whether interiors are open (restoration)",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-hassan-pasha-mosque",
+   "name": "Hassan Pasha Mosque",
+   "name_alt": {
+    "fr": "Mosquée du Pacha",
+    "ar": "مسجد الباشا"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70441667,
+    "lng": -0.65461111,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "45626647-4bc9-5dde-ad54-b06d65d9a5be",
+   "short_reason": "Ornate mosque built in 1797 with a minaret seen from afar; visits are in the morning, not on Fridays, and the building is somewhat dilapidated.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": "Visits in the morning, except Friday",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": "Modest dress",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/45626647-4bc9-5dde-ad54-b06d65d9a5be",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact visiting hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-sacred-heart-cathedral-library",
+   "name": "Former Sacred Heart Cathedral (public library)",
+   "name_alt": {
+    "fr": "Ancienne cathédrale du Sacré-Cœur (bibliothèque)",
+    "ar": "كاتدرائية القلب المقدس سابقا (مكتبة)"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Boulevard Abderahmane Mira",
+   "address": null,
+   "location": {
+    "lat": 35.700277777,
+    "lng": -0.646388888,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "edf044eb-b1bc-53d3-ae7f-bda4fe847769",
+   "short_reason": "Catholic cathedral built in 1930 that has housed the city's public library since 1996.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/edf044eb-b1bc-53d3-ae7f-bda4fe847769",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "library hours for visitors"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-theatre-abdelkader-alloula",
+   "name": "Regional Theatre Abdelkader Alloula",
+   "name_alt": {
+    "fr": "Théâtre régional Abdelkader Alloula",
+    "ar": "المسرح الجهوي عبد القادر علولة"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Place du 1er Novembre",
+   "address": null,
+   "location": {
+    "lat": 35.703361111,
+    "lng": -0.6502,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "e0f6aff3-c300-5472-a2c2-25f9d3da5e7d",
+   "short_reason": "Early-20th-century theatre on Place du 1er Novembre, described as one of the most beautiful in Algeria, still staging productions.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "basis": "Petit Futé calls it among Algeria's most beautiful theatres"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/e0f6aff3-c300-5472-a2c2-25f9d3da5e7d",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "ticket prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-place-du-1er-novembre",
+   "name": "Place du 1er Novembre (Place d'Armes)",
+   "name_alt": {
+    "fr": "Place du 1er Novembre (ex-place d'Armes)",
+    "ar": "ساحة أول نوفمبر"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 35.7042334,
+    "lng": -0.6488619,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "square",
+    "garden"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "bc286579-242a-5439-a86c-79487baa4f2e",
+   "short_reason": "Main square of the colonial centre, beside the regional theatre, with an obelisk to Emir Abdelkader; the walkable core starts here.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/bc286579-242a-5439-a86c-79487baa4f2e",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-ahmed-zabana-museum",
+   "name": "Ahmed Zabana National Museum",
+   "name_alt": {
+    "fr": "Musée national Ahmed Zabana",
+    "ar": "المتحف الوطني أحمد زبانة"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "19 Avenue Ahmed Zabana, Oran",
+   "location": {
+    "lat": 35.69583333,
+    "lng": -0.64527778,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "a3c4ed8c-3366-5ade-ac44-924c3f11d012",
+   "short_reason": "National museum with prehistory, ancient sculpture and mosaics, Islamic arts, a section on the independence struggle, Algerian and Orientalist paintings, and a large library.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "from about €0.50 (Generation Voyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/a3c4ed8c-3366-5ade-ac44-924c3f11d012",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "fee in DA"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-mamo-modern-art-museum",
+   "name": "MAMO, Museum of Modern Art of Oran",
+   "name_alt": {
+    "fr": "Musée d'art moderne d'Oran (MAMO)",
+    "ar": "متحف الفن الحديث بوهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 35.7058,
+    "lng": -0.6494,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "gallery"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "6f991041-7dbd-5b8d-ae52-e29c56182fea",
+   "short_reason": "Modern art museum listed among Oran's sights; no details on current exhibitions were found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/6f991041-7dbd-5b8d-ae52-e29c56182fea",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening status",
+     "hours",
+     "exhibitions"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-railway-station",
+   "name": "Oran railway station",
+   "name_alt": {
+    "fr": "Gare d'Oran",
+    "ar": "محطة قطار وهران"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Boulevard Mellah-Ali / Sidi El Bachir",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "architecture"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Neo-Moorish station by Marius Toudoire, built 1908–1910 with forms borrowed from Tlemcen's medieval mosques and a minaret-shaped clock tower.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "basis": "INHA notice: 'first station designed in the purest Oriental style' in Algeria"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://imaneo-data.inha.fr/en/project/oran-railway-station/",
+     "title": "INHA Imaneo: Oran railway station",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-abdellah-ben-salem-mosque",
+   "name": "Abdellah Ben Salem Mosque (former Great Synagogue)",
+   "name_alt": {
+    "fr": "Mosquée Abdellah Ben Salem (ancienne grande synagogue)",
+    "ar": "مسجد عبد الله بن سلام"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Boulevard Maata Mohamed El Habib, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Completed in 1918 as Oran's Great Synagogue and converted into a mosque in 1975.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting rules for non-worshippers",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-medina-jedida",
+   "name": "Medina Jedida market",
+   "name_alt": {
+    "fr": "Marché de M'dina J'dida",
+    "ar": "سوق المدينة الجديدة"
+   },
+   "record_type": "district",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Medina Jedida",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "souk",
+   "secondary_categories": [
+    "market",
+    "crafts"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Bazaar-like market district at Oran's historic heart, known for its stalls and crafts.",
+   "atmosphere": [
+    "bustling",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "market days and hours",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-disco-maghreb",
+   "name": "Disco Maghreb record shop",
+   "name_alt": {
+    "fr": "Disco Maghreb",
+    "ar": "ديسكو مغرب"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Bachir / Grande Poste",
+   "address": "Rue Djaoudi Abderrahmane, Oran",
+   "location": {
+    "lat": 35.702113,
+    "lng": -0.647305,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "music_heritage",
+    "rai"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Raï record shop opened in the 1980s, made famous again by a DJ Snake video and a 2022 presidential visit; listed as temporarily closed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://acquiaprod.middleeasteye.net/node/382826",
+     "title": "Middle East Eye: 'In Oran, people live' (undated, after Aug 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://wanderlog.com/place/details/4026315",
+     "title": "Wanderlog: Disco Maghreb (Google listing data)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "reopening",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-jardin-mediterraneen-akid-lotfi",
+   "name": "Jardin Méditerranéen (Akid Lotfi)",
+   "name_alt": {
+    "fr": "Jardin citadin méditerranéen",
+    "ar": "الحديقة المتوسطية"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Akid Lotfi",
+   "address": null,
+   "location": {
+    "lat": 35.7226276,
+    "lng": -0.5985506,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "park",
+    "sea_view"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "66db8580-84fe-5f23-a635-57aafc9934c2",
+   "short_reason": "Seaside city garden with fitness trails and sea views; in summer street vendors grill skewers here.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "sea": true,
+    "walk": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/66db8580-84fe-5f23-a635-57aafc9934c2",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cinematheque",
+   "name": "Cinémathèque d'Oran",
+   "name_alt": {
+    "fr": "Cinémathèque d'Oran",
+    "ar": "سينماتيك وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "122 rue Larbi Ben M'hidi, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Film archive cinema in the former Vox building on Larbi Ben M'hidi street.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-pecherie-le-corsaire",
+   "name": "Pêcherie Le Corsaire",
+   "name_alt": {
+    "fr": "Restaurant Le Corsaire",
+    "ar": "مطعم لو كورسير"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": "09 République, Sidi El Houari, Boulevard de l'ALN, Oran",
+   "location": {
+    "lat": 35.7063259,
+    "lng": -0.6525139,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "5a7b6570-393a-5551-a264-3de2b96729d9",
+   "short_reason": "Seafood restaurant in the old town of Sidi El Houari, listed by Wikivoyage in the mid-range band.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "mid-range (Wikivoyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": "https://www.lecorsaire.net/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guides.travel.sygic.com/production/en/Oran",
+     "title": "Sygic Travel guide: Oran",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "purday://venues/5a7b6570-393a-5551-a264-3de2b96729d9",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "alcohol",
+     "prices"
+    ]
+   },
+   "notes": "Phone (Wikivoyage): +213 770 99 99 31."
+  },
+  {
+   "id": "dz-oran-le-royaume-du-couscous",
+   "name": "Le Royaume du Couscous",
+   "name_alt": {
+    "fr": "Le Royaume du Couscous",
+    "ar": "مملكة الكسكس"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "15 Rue Ho Chi Minh, Oran",
+   "location": {
+    "lat": 35.7030685,
+    "lng": -0.6387876,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "algerian",
+    "couscous"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "60da9867-6df4-5e22-abc4-2f434aead45f",
+   "short_reason": "Mid-range restaurant built around many kinds of couscous, with starters and desserts.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "mid-range (Wikivoyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Oran",
+     "title": "Wikivoyage: Oran (Kiwix mirror, Feb 2025 snapshot)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/60da9867-6df4-5e22-abc4-2f434aead45f",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-maharaja",
+   "name": "Maharaja",
+   "name_alt": {
+    "fr": "Maharaja, restaurant indien",
+    "ar": "مهراجا"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.7130754,
+    "lng": -0.6118172,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "indian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "4386e58c-02de-5c5c-a8d0-1b42ec28066a",
+   "short_reason": "Indian restaurant with a varied menu, recommended by Le Méridien; smart casual.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart casual",
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+     "title": "Le Méridien Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/4386e58c-02de-5c5c-a8d0-1b42ec28066a",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-ambiance-la-villa",
+   "name": "Ambiance La Villa",
+   "name_alt": {
+    "fr": "Ambiance La Villa",
+    "ar": "أمبيانس لا فيلا"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Quiet Italian-Mediterranean restaurant about 1 km from Four Points, recommended by two hotels for its relaxed setting.",
+   "atmosphere": [
+    "quiet",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Smart casual",
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/ornmd-le-meridien-oran-hotel-and-convention-centre/dining",
+     "title": "Le Méridien Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": "Phone (Le Méridien listing): +213 553-890541."
+  },
+  {
+   "id": "dz-oran-la-comete",
+   "name": "La Comète",
+   "name_alt": {
+    "fr": "Restaurant La Comète",
+    "ar": "لا كوميت"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "french",
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "French restaurant with Mediterranean touches in a warm, classy setting, about 4.6 km from Four Points.",
+   "atmosphere": [
+    "classy",
+    "warm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/ornfp-four-points-by-sheraton-oran/dining/",
+     "title": "Four Points by Sheraton Oran: dining (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/pois/1561073",
+     "title": "Lonely Planet: Restaurant la Comète (search result listing)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cafe-del-mar",
+   "name": "Café Del Mar (Oran)",
+   "name_alt": {
+    "fr": "Café Del Mar",
+    "ar": "كافيه ديل مار"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "shisha"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Three-room restaurant-lounge with a dim lounge, a classic room and a raised terrace over the city; Mediterranean and local dishes, shisha, about 3,000–4,500 DA for two.",
+   "atmosphere": [
+    "dim",
+    "intimate"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 3000,
+    "max_dzd": 4500,
+    "note": "for two (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "view": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux",
+     "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "alcohol"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-el-firdaous",
+   "name": "El Firdaous",
+   "name_alt": {
+    "fr": "El Firdaous",
+    "ar": "الفردوس"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "garden",
+    "pool"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant set around a pool, basins and greenery that is lit at night; reviews praise the setting more than the food. About 3,500–5,500 DA for two.",
+   "atmosphere": [
+    "garden",
+    "lit_evening"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 3500,
+    "max_dzd": 5500,
+    "note": "for two (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux",
+     "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-deylice-glaces",
+   "name": "Deylice Glaces",
+   "name_alt": {
+    "fr": "Deylice Glaces",
+    "ar": "ديليس للمثلجات"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "ice_cream"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Artisanal ice-cream shop with a terrace, rated 4.5 from 131 reviews; about 400–800 DA for two ices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": 400,
+    "max_dzd": 800,
+    "note": "for two ices (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {
+    "terrace": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux",
+     "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-gazelles-arzew",
+   "name": "Les Gazelles (Arzew)",
+   "name_alt": {
+    "fr": "Restaurant Les Gazelles",
+    "ar": "مطعم الغزلان - أرزيو"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Arzew coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "seafront"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafront fish restaurant toward Arzew where terrace tables sit by the water at sunset; grilled fish, shrimp and paella, about 4,000–6,000 DA for two.",
+   "atmosphere": [
+    "seafront",
+    "sunset"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 4000,
+    "max_dzd": 6000,
+    "note": "for two (Winrouh, 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Book a terrace table; arrive an hour before sunset",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "terrace": true,
+    "sunset": true,
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/blog/restaurants-romantiques-oran-diner-en-amoureux",
+     "title": "Winrouh: Restaurants romantiques à Oran (28 Feb 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expat.com/en/forum/africa/algeria/oran/43287-where-to-go-out-in-oran.html",
+     "title": "Expat.com forum: Where to go out in Oran (posts c. 2010)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location (Arzew per 2010 forum; 2026 article gives none)",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-havana-coffee",
+   "name": "Havana Coffee",
+   "name_alt": {
+    "fr": "Havana Coffee",
+    "ar": "هافانا كوفي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Centre-ville",
+   "address": "132 rue Larbi Ben M'hidi, Oran",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Cuban-styled downtown café with wood panelling and wrought iron, serving crêpes, waffles, cheesecake and milkshakes; family atmosphere, often full.",
+   "atmosphere": [
+    "themed",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "09:30–20:30, closed Friday",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/c182-bar-cafe/2139062-havana-coffee.html",
+     "title": "Petit Futé: Havana Coffee",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.petitfute.co.uk/v41760-oran/c1169-s-amuser-sortir/",
+     "title": "Petit Futé: S'amuser et sortir à Oran",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "Phone (Petit Futé): +213 771 39 23 15."
+  },
+  {
+   "id": "dz-oran-cap-falcon",
+   "name": "Cap Falcon",
+   "name_alt": {
+    "fr": "Cap Falcon",
+    "ar": "رأس فالكون"
+   },
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk",
+   "address": null,
+   "location": {
+    "lat": 35.772979,
+    "lng": -0.791252,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "lighthouse",
+    "coast"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "e73fc86f-397b-5d7a-a285-5cbb8a69289d",
+   "short_reason": "Cape about 5 km north-west of Aïn El Turk marking the western entrance to the Bay of Oran, with a 27 m stone lighthouse from 1868.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ibiblio.org/lighthouse/dzaw.htm",
+     "title": "Lighthouse Directory: Western Algeria",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "purday://venues/e73fc86f-397b-5d7a-a285-5cbb8a69289d",
+     "title": "Purday venues row (internal snapshot 2026-12-31; coordinates as stored, not re-checked)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public access to the lighthouse area",
+     "beach access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-habibas-islands",
+   "name": "Habibas Islands",
+   "name_alt": {
+    "fr": "Îles Habibas",
+    "ar": "جزر حبيبة"
+   },
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Off Bou Zedjar (Aïn Témouchent)",
+   "address": null,
+   "location": {
+    "lat": 35.72472,
+    "lng": -1.13333,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "marine_reserve",
+    "boat_trip",
+    "lighthouse"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Marine nature reserve 10–12 km offshore with an 1878 lighthouse and breeding Audouin's gulls and Eleonora's falcons; there is no official boat service, so trips are arranged with fishermen on calm days.",
+   "atmosphere": [
+    "wild",
+    "remote"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Generation Voyage gives 'from €20'; boat fare is negotiated"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Protected reserve (since 2003; SPAMI since 2005)",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "distinctiveness": 3,
+    "basis": "Wikipedia/BirdLife describe an uninhabited protected archipelago"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Habibas_Islands",
+     "title": "Wikipedia: Habibas Islands",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+     "title": "Generation Voyage: Visiter Oran (updated 15 Dec 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "whether landing needs a permit",
+     "legal boat operators",
+     "departure port"
+    ]
+   },
+   "notes": "Administratively in Aïn Témouchent province; included as an Oran-based day trip."
+  }
+ ]
+}

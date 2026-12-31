@@ -1,0 +1,323 @@
+{
+ "city": "tipaza",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-tipaza-ruins-camus-port",
+   "title": "Tipasa ruins, Camus stele and the port",
+   "title_fr": "Ruines de Tipasa, stèle de Camus et port",
+   "title_ar": "آثار تيبازة ونصب كامو والميناء",
+   "city": "tipaza",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "romantic-sunset"
+   ],
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "why_it_works": "Mosaics first for context, then the seaside ruins, Camus's stone facing Chenoua at golden hour, and dinner at the port.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-museum",
+     "role": "opener",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-archaeological-park",
+     "role": "culture",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-camus-stele",
+     "role": "sunset",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-fishing-port",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tipaza-pedestrian-street"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Site and museum each from about €1.50 (Generation Voyage); meal extra"
+   },
+   "transport": "On foot; museum, ruins and port are close together.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Closing time of the park not published — confirm it allows the sunset stop"
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "park closing time",
+    "travel minutes are researcher estimates"
+   ],
+   "memorable_because": "Camus's 'Noces à Tipasa' read where it was written"
+  },
+  {
+   "id": "combo-tipaza-mausoleum-and-ruins",
+   "title": "Royal Mausoleum, then Tipasa",
+   "title_fr": "Mausolée royal puis Tipasa",
+   "title_ar": "الضريح الملكي ثم تيبازة",
+   "city": "tipaza",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "students"
+   ],
+   "why_it_works": "The ridge-top tomb in the cool morning, the ruins at midday, then the beach that begins at their foot.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-royal-mausoleum",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": 9.5,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-archaeological-park",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 3.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-chenoua-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Two sites from about €1.50 each (Generation Voyage)"
+   },
+   "transport": "Car; the mausoleum is about 10 km east of Tipaza.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Site hours not published"
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "site hours",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tipaza-chenoua-beach-resort",
+   "title": "Chenoua beach and Matarès",
+   "title_fr": "Plage de Chenoua et Matarès",
+   "title_ar": "شاطئ شنوة وماتاريس",
+   "city": "tipaza",
+   "template_ids": [
+    "friends-weekend",
+    "romantic-evening",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "why_it_works": "A long day on the sand below the Chenoua massif, then dinner in Pouillon's 1960s complex next to the beach.",
+   "start_time": "11:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-chenoua-beach",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tipaza-plage-des-pins"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-matares-complex",
+     "role": "meal",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Restaurant prices not found"
+   },
+   "transport": "Walk or short drive along the Chenoua coast road.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant/bar access for non-residents unconfirmed"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Matarès restaurant opening to the public",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tipaza-cherchell-caesarea",
+   "title": "Cherchell: Juba II's Caesarea",
+   "title_fr": "Cherchell : la Césarée de Juba II",
+   "title_ar": "شرشال: قيصرية يوبا الثاني",
+   "city": "tipaza",
+   "template_ids": [
+    "solo-culture",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "solo",
+    "students",
+    "families",
+    "tourists"
+   ],
+   "why_it_works": "The statues in the museum make sense of the theatre's traces, the old harbour once held Rome's fleet, and the aqueduct closes the loop outside town.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-cherchell-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-cherchell-roman-theatre",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-cherchell-lighthouse",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 0.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-cherchell-aqueduct",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum fee not published"
+   },
+   "transport": "Walk in town; car to the aqueduct.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "theatre access",
+    "travel minutes are researcher estimates"
+   ]
+  }
+ ]
+}

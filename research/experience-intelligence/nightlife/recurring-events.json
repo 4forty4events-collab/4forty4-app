@@ -1,0 +1,1095 @@
+{
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "ev-algiers-pacha-club-dj-nights",
+   "name": "Pacha Club DJ nights (Hotel El Djazair)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "weekly",
+    "typical_period": "Thursdays and Fridays, 23:00–05:00 (guide)",
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-el-djazair-pacha-club",
+   "venue_name": "Hotel El Djazair (Pacha Club)",
+   "description": "Hotel nightclub listed by a travel guide with DJ nights on Thursdays and Fridays, 23:00–05:00; a second guide places Pacha Club and the Bar El Dey at the Hotel El Djazair.",
+   "audience": [
+    "young adults",
+    "groups of friends"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+     "title": "6 Best Algiers Nightlife – Hotels.com",
+     "type": "travel_guide",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Nightlife in Algeria: Where to Go Out at Night (May 2026)",
+     "type": "blog",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Undated guide; schedule not confirmed by the hotel."
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "alcohol": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "price_note": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "schedule from the hotel",
+     "entry policy",
+     "dress code",
+     "still operating"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-sofitel-bar-oasis-piano",
+   "name": "Live piano at cocktail hour, Bar Oasis (Sofitel Hamma Garden)",
+   "kind": "live_music_series",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "cocktail hour (days not stated); bar open daily 07:00–00:00",
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-sofitel-bar-oasis",
+   "venue_name": "Bar Oasis, Sofitel Algiers Hamma Garden",
+   "description": "The Sofitel's Bar Oasis advertises live piano at cocktail hour; the bar is open daily 07:00–midnight and serves cocktails. Days of the piano sets are not stated.",
+   "audience": [
+    "couples",
+    "business travellers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sofitel.accor.com/en/hotels/1540/B001.bar.html",
+     "title": "Bar Oasis – Sofitel Algiers Hamma Garden",
+     "type": "official",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+     "title": "6 Best Algiers Nightlife – Hotels.com",
+     "type": "travel_guide",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Cocktail hour; days not stated."
+    },
+    "alcohol": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Cocktails served."
+    },
+    "price_note": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "piano days and times",
+     "prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-sheraton-1001-nuits-live",
+   "name": "Live music at 1001 Nuits (Sheraton Club des Pins)",
+   "kind": "live_music_series",
+   "recurrence": {
+    "pattern": "irregular",
+    "typical_period": null,
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-sheraton-1001-nuits",
+   "venue_name": "1001 Nuits, Sheraton Club des Pins, Staouéli",
+   "description": "Venue at the Sheraton Club des Pins (Staouéli) listed by two guides; one says it hosts live music from traditional Algerian to rock and pop, with no set days.",
+   "audience": [
+    "groups of friends",
+    "hotel guests"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.hotels.com/go/algeria/best-algiers-nightlife",
+     "title": "6 Best Algiers Nightlife – Hotels.com",
+     "type": "travel_guide",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Nightlife in Algeria (May 2026)",
+     "type": "blog",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "venue_name": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "schedule",
+     "confirm with hotel",
+     "entry policy"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-hilton-lamiral-night-club",
+   "name": "L'Amiral night club (Hilton Algiers)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": null,
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Hilton Alger, Pins Maritimes",
+   "description": "A 2026 expat guide lists L'Amiral as a night club at the Hilton (Pins Maritimes). A separate listing shows a DJ New Year's Eve party at the Hilton's Crystal Lounge in 2019. No current schedule found.",
+   "audience": [
+    "young adults"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Nightlife in Algeria (May 2026)",
+     "type": "blog",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://ra.co/events/1201431",
+     "title": "DJ Missy Jay at Crystal Lounge Hilton, Alger (31 Dec 2019)",
+     "type": "event_listing",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Single guide; not confirmed by Hilton."
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "existence of club",
+     "schedule",
+     "entry policy"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-sheraton-atmosphere-dj",
+   "name": "DJ nights at Atmosphère (Sheraton Oran)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": null,
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": "dz-oran-arena-club-hotel-oran-bay",
+   "venue_name": "Atmosphère, Sheraton Oran",
+   "description": "An expat guide says Atmosphère at the Sheraton Oran hosts 'renowned DJs'; no schedule or hotel confirmation found.",
+   "audience": [
+    "young adults"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Nightlife in Algeria (May 2026)",
+     "type": "blog",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Single guide."
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "existence",
+     "schedule",
+     "entry policy"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-ain-el-turck-sun-house",
+   "name": "Late nights at Sun House (Aïn El Turck)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "late night (until 04:00 per guide)",
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": "Sun House Night Club, Aïn El Turck",
+   "description": "Night club on the Oran corniche at Aïn El Turck listed in a 2026 expat guide as open until 4 a.m.; the guide gives no recurring nights.",
+   "audience": [
+    "young adults",
+    "summer visitors"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/",
+     "title": "Nightlife in Algeria (May 2026)",
+     "type": "blog",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Single guide."
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "existence",
+     "opening days",
+     "season"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-opera-ramadan-evenings",
+   "name": "Ramadan Opera Evenings (Algiers Opera)",
+   "kind": "live_music_series",
+   "recurrence": {
+    "pattern": "seasonal",
+    "typical_period": "Ramadan nights, 22:00",
+    "last_known_edition": "Ramadan 2026 (e.g. 26 February 2026)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-opera-boualem-bessaih",
+   "venue_name": "Opéra d'Alger Boualem Bessaïh, Ouled Fayet",
+   "description": "Late-evening concerts after iftar during Ramadan at the Algiers Opera, each night on a different tradition (hawzi, Kabyle and others). In 2026 shows started at 22:00 with tickets at 2,000 DZD.",
+   "audience": [
+    "families",
+    "couples",
+    "traditional music fans"
+   ],
+   "price_note": "2,000 DZD (2026 hawzi night)",
+   "organiser": null,
+   "links": {
+    "official": "https://operaalger.dz/en/program/ramadan-opera-evenings-hawzi/"
+   },
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://operaalger.dz/en/program/ramadan-opera-evenings-hawzi/",
+     "title": "Ramadan Opera Evenings – Hawzi",
+     "type": "official",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://operaalger.dz/en/program/ramadan-opera-evenings-kabyle",
+     "title": "Ramadan Opera Evenings – Kabyle",
+     "type": "official",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price_note": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "status": "active",
+    "needs_verification": [
+     "2027 programme"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-ramadan-nights-village-africain",
+   "name": "Algiers Ramadan nights (Village Africain, Ben Aknoun)",
+   "kind": "themed_night",
+   "recurrence": {
+    "pattern": "seasonal",
+    "typical_period": "Ramadan nights, 20:30–01:00 (2026)",
+    "last_known_edition": "Ramadan 2026",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Village Africain, Ben Aknoun",
+   "description": "Wilaya of Algiers programme of more than 400 Ramadan-evening activities in 2026 (galas, theatre, religious gatherings, sport), with the Village Africain in Ben Aknoun as main site, open 20:30–01:00.",
+   "audience": [
+    "families",
+    "young people"
+   ],
+   "price_note": null,
+   "organiser": "Wilaya of Algiers",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/la-capitale-sillumine-plus-de-400-activites-au-programme-des-soirees-ramadanesques-a-alger/",
+     "title": "Plus de 400 activités au programme des soirées ramadanesques à Alger",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "2027 programme",
+     "entry fees"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-tna-ramadan-programme",
+   "name": "National Theatre Ramadan programme (TNA)",
+   "kind": "live_music_series",
+   "recurrence": {
+    "pattern": "seasonal",
+    "typical_period": "Ramadan evenings",
+    "last_known_edition": "Ramadan 2026",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": "dz-algiers-tna-mahieddine-bachtarzi",
+   "venue_name": "Théâtre national algérien Mahieddine Bachtarzi",
+   "description": "Radio Algérie reported an arts programme at the National Theatre for Ramadan 2026 and published the 2026 Ramadan evening show times.",
+   "audience": [
+    "families",
+    "theatre lovers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/80189",
+     "title": "برنامج فني بالمسرح الوطني الجزائري لشهر رمضان 2026",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/80192",
+     "title": "Soirées Ramadhan 2026 : les horaires dévoilés",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Read from search-result headlines; bodies not retrievable."
+    },
+    "typical_period": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "active",
+    "needs_verification": [
+     "programme details",
+     "show times",
+     "prices"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-theatre-regional-ramadan-nights",
+   "name": "Oran Regional Theatre Ramadan evenings",
+   "kind": "live_music_series",
+   "recurrence": {
+    "pattern": "seasonal",
+    "typical_period": "Ramadan evenings",
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": "Théâtre régional d'Oran",
+   "description": "Radio Algérie reported 16 musical and theatre evenings at Oran's Regional Theatre during one Ramadan; the year is not visible in the headline.",
+   "audience": [
+    "families",
+    "theatre lovers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/fr/node/60868",
+     "title": "Le Théâtre régional d'Oran : 16 soirées musicales et théâtrales programmées durant le mois du Ramadhan",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Headline only; date not retrievable."
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "year",
+     "whether repeated in 2026"
+    ]
+   }
+  },
+  {
+   "id": "ev-national-nuit-des-musees",
+   "name": "La Nuit des Musées (summer museum nights)",
+   "name_alt": {
+    "fr": "La Nuit des Musées"
+   },
+   "kind": "themed_night",
+   "recurrence": {
+    "pattern": "seasonal",
+    "typical_period": "summer evenings",
+    "last_known_edition": "summer 2025",
+    "next_known_dates": null
+   },
+   "city": "national",
+   "venue_place_id": null,
+   "venue_name": "National museums (e.g. Musée du Bardo, Musée national des Beaux-Arts, Musée Zabana, Musée Cirta)",
+   "description": "Ministry of Culture and Arts programme opening national museums every evening through the summer, launched in Algiers in June 2025. Named sites include the Antiquities, Fine Arts and Bardo museums in Algiers, Zabana in Oran and Cirta in Constantine.",
+   "audience": [
+    "families",
+    "couples",
+    "culture lovers"
+   ],
+   "price_note": null,
+   "organiser": "Ministry of Culture and Arts",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.afrik.com/l-algerie-ouvre-ses-musees-a-la-nuit-sur-les-tresors-de-dinet-a-baya",
+     "title": "L'Algérie ouvre ses musées à la nuit",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/66693",
+     "title": "Le ministre de la Culture et des Arts lance, depuis Alger, « La Nuit des Musées »",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://fr.allafrica.com/stories/202508010498.html",
+     "title": "Oran – « La Nuit des musées », une soirée à l'ambiance singulière",
+     "type": "press_aggregator_aps",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "organiser": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "recurrence": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Seen in summer 2025; 2026 repeat not confirmed."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "evening hours",
+     "2026 repeat",
+     "entry fees"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-mapping-festival-bardo",
+   "name": "Mapping Festival Algeria (Bardo Museum)",
+   "kind": "arts_festival",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "February (2026)",
+    "last_known_edition": "2026 (opened 21 February)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "Musée national du Bardo",
+   "description": "Video-mapping festival projected at the Bardo Museum, opened on the evening of 21 February 2026.",
+   "audience": [
+    "couples",
+    "families",
+    "photographers"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/arts/mlxn0uv6-ouverture-du-mapping-festival-algeria-au-musee-du-bardo-a-alger",
+     "title": "Ouverture du Mapping Festival Algeria au Musée du Bardo à Alger",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/80284",
+     "title": "Ouverture du Mapping Festival Algeria au Musée du Bardo à Alger",
+     "type": "state_press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "recurrence": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "edition number",
+     "organiser",
+     "recurrence"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-salsa-monday-ben-aknoun",
+   "name": "Monday salsa class, Ben Aknoun",
+   "kind": "other",
+   "recurrence": {
+    "pattern": "weekly",
+    "typical_period": "every Monday, 18:30–19:30",
+    "last_known_edition": null,
+    "next_known_dates": "Monday 28 December 2026 (listed)"
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": "IEMA Institut Nouveau, Ben Aknoun",
+   "description": "Weekly salsa class listed every Monday 18:30–19:30 at IEMA Institut Nouveau in Ben Aknoun, run by IEMA Formations; next listed session 28 December 2026. No social dance night is mentioned.",
+   "audience": [
+    "couples",
+    "beginners",
+    "young adults"
+   ],
+   "price_note": null,
+   "organiser": "IEMA Formations",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.salsavida.com/fr/event/algeria/algiers/monday-salsa-class-at-ben-aknoun/",
+     "title": "Cours de Salsa du Lundi à Ben Aknoun – SalsaVida",
+     "type": "event_listing",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "typical_period": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price_note": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "status": "active",
+    "needs_verification": [
+     "price",
+     "confirm with organiser"
+    ]
+   }
+  },
+  {
+   "id": "ev-algiers-between-us-parties",
+   "name": "Between Us electronic parties",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "irregular",
+    "typical_period": null,
+    "last_known_edition": "2023 (ATRI co-organiser)",
+    "next_known_dates": null
+   },
+   "city": "algiers",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Algiers electronic-music collective that runs a series of underground events in changing formats and venues (2021 report); co-organised the ATRI desert event at Taghit in 2023.",
+   "audience": [
+    "electronic music fans",
+    "young adults"
+   ],
+   "price_note": null,
+   "organiser": "Between Us collective",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.musicinafrica.net/node/157346",
+     "title": "Algerian electronic music scene (Music In Africa, 2021)",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://trommelmusic.com/news/anthea-and-unai-trotti-head-to-the-algerian-desert-for-a-new-festival-altri",
+     "title": "Anthea and Unai Trotti head to the Algerian desert for ATRI",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "venue_name": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "No fixed venue; the scene lacks permanent clubs."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "activity after 2023",
+     "official social page"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-rebelz-collective",
+   "name": "Rebelz techno collective (western Algeria)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "irregular",
+    "typical_period": null,
+    "last_known_edition": null,
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": null,
+   "description": "Western Algerian collective of seven DJs (techno, minimal, tech house) that ran a weekly Thursday podcast for two years (2021 report); later hosted parties abroad, including a 12th DÚDÚ LIVE x Rblz rave in Lagos.",
+   "audience": [
+    "techno fans"
+   ],
+   "price_note": null,
+   "organiser": "Rebelz (Rblz) collective",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.musicinafrica.net/node/157346",
+     "title": "Algerian electronic music scene (Music In Africa, 2021)",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://guardian.ng/?p=2806197",
+     "title": "DÚDÚ Live partners Algeria's Rebelz Crew for special 12th edition rave",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "city": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "'Western Algeria'; Oran assumed as hub."
+    },
+    "typical_period": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "events inside Algeria",
+     "home city",
+     "current activity"
+    ]
+   }
+  },
+  {
+   "id": "ev-bechar-atri-desert-experience",
+   "name": "ATRI Desert Experience (Taghit)",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "unknown",
+    "typical_period": "February (2023)",
+    "last_known_edition": "2023 (23–24 February)",
+    "next_known_dates": null
+   },
+   "city": "bechar",
+   "venue_place_id": null,
+   "venue_name": "Taghit dunes",
+   "description": "Electronic-music desert gathering in the Taghit dunes near Béchar, 23–24 February 2023, run by the Duckit and BetweenUs collectives with Barcelona's Checkpoint.",
+   "audience": [
+    "electronic music fans",
+    "desert travellers"
+   ],
+   "price_note": null,
+   "organiser": "Duckit and BetweenUs collectives",
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://trommelmusic.com/news/anthea-and-unai-trotti-head-to-the-algerian-desert-for-a-new-festival-altri",
+     "title": "Anthea and Unai Trotti head to the Algerian desert for ATRI",
+     "type": "press",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://qantara.de/en/article/algeria-diy-cultural-renaissance",
+     "title": "Algeria: a DIY cultural renaissance (Oct 2025)",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "recurrence": {
+     "status": "unknown",
+     "source_ids": [],
+     "note": "Only the 2023 edition found; s2 mentions DJ sets in the Taghit dunes without dates."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "uncertain",
+    "needs_verification": [
+     "later editions"
+    ]
+   }
+  },
+  {
+   "id": "ev-oran-naturatek",
+   "name": "Naturatek forest techno festival",
+   "kind": "dj_night",
+   "recurrence": {
+    "pattern": "annual",
+    "typical_period": null,
+    "last_known_edition": "2017 (2nd edition)",
+    "next_known_dates": null
+   },
+   "city": "oran",
+   "venue_place_id": null,
+   "venue_name": "Forest area, Oran region",
+   "description": "Electronic-music festival in a forest near Oran; only two editions (2016 and 2017) are reported.",
+   "audience": [
+    "electronic music fans"
+   ],
+   "price_note": null,
+   "organiser": null,
+   "links": {},
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.musicinafrica.net/node/157346",
+     "title": "Algerian electronic music scene (Music In Africa, 2021)",
+     "type": "press",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "status": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Two editions only, 2016–2017."
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "status": "discontinued",
+    "needs_verification": [
+     "confirm no later edition"
+    ]
+   }
+  }
+ ]
+}

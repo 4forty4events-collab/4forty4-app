@@ -1,0 +1,2967 @@
+{
+ "city": "tipaza",
+ "city_name": "Tipaza",
+ "wilaya": "Tipaza",
+ "generated": "2026-12-31",
+ "researcher_notes": "UNESCO ruins, museum, Mausoleum and Cherchell well covered. Hotels/complexes (Matarès, Corne d'Or) documented by publications; restaurants only from Restaurant Guru listings (low). Existing rows Casa Mia Poissonnerie, Karting Tipaza and Tipaza Park could not be sourced (Restaurant Guru lists a 'Casa Mia plus restaurant' — possible but unconfirmed match). Prices only as euro figures from Generation Voyage.",
+ "records": [
+  {
+   "id": "dz-tipaza-archaeological-park",
+   "name": "Tipasa archaeological park",
+   "name_alt": {
+    "fr": "Parc archéologique de Tipasa",
+    "ar": "الحظيرة الأثرية لتيبازة"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": 36.59194,
+    "lng": 2.44944,
+    "precision": "approximate",
+    "source_id": "wptp"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "museum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "UNESCO-listed (1982) Punic, Roman and early-Christian ruins spread over about 70 ha on headlands above the sea, with theatre, amphitheatre, baths and basilicas.",
+   "atmosphere": [
+    "historic",
+    "seaside",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "solo",
+    "tourists",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Small entry fee (from ~€1.50 per Generation Voyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true,
+    "view": true,
+    "walk": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "interior": null,
+    "view": 3,
+    "landscape": 3,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "UNESCO site on sea headlands facing Mount Chenoua (Wikipedia, Routard)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wptp",
+     "url": "https://en.wikipedia.org/wiki/Tipasa",
+     "title": "Tipasa — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wptp",
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wptp"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "From about €1.50 per Generation Voyage; DZD tariff not published"
+    },
+    "duration": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "About 2 h 30"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entry price in DZD"
+    ]
+   },
+   "notes": "Listed as World Heritage in danger 2002–2006 (Wikipedia)."
+  },
+  {
+   "id": "dz-tipaza-camus-stele",
+   "name": "Albert Camus stele",
+   "name_alt": {
+    "fr": "Stèle d'Albert Camus",
+    "ar": "نصب ألبير كامو"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Archaeological park",
+   "address": null,
+   "location": {
+    "lat": 36.59194,
+    "lng": 2.44944,
+    "precision": "approximate",
+    "source_id": "wptp"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Stone erected in 1961 inside the ruins facing the sea and Mount Chenoua, carved with a line from Camus's 'Noces à Tipasa'.",
+   "atmosphere": [
+    "contemplative",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Within the paid archaeological park",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "historic": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": 2,
+    "photogenic": 2,
+    "basis": "Faces the sea and Chenoua (Wikipedia)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wptp",
+     "url": "https://en.wikipedia.org/wiki/Tipasa",
+     "title": "Tipasa — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wptp",
+      "gvt"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "wptp"
+     ],
+     "note": "Inside the archaeological park; park pin reused"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-basilica-saint-salsa",
+   "name": "Basilica of Saint Salsa",
+   "name_alt": {
+    "fr": "Basilique Sainte-Salsa",
+    "ar": "بازيليك القديسة صالصا"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Eastern hill",
+   "address": null,
+   "location": {
+    "lat": 36.595064,
+    "lng": 2.440767,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "religious_site"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "48d6df47-f3c4-594b-ad45-d3a014a92949",
+   "short_reason": "Early-Christian basilica on Tipasa's eastern hill beside a large Punic necropolis, outside the ancient walls.",
+   "atmosphere": [
+    "historic",
+    "seaside",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wptp",
+     "url": "https://en.wikipedia.org/wiki/Tipasa",
+     "title": "Tipasa — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wptp",
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "fee"
+    ]
+   },
+   "notes": "Purday pin lies west of the town pin although sources place the basilica on the eastern hill; check coordinates."
+  },
+  {
+   "id": "dz-tipaza-museum",
+   "name": "Tipasa Museum",
+   "name_alt": {
+    "fr": "Musée de Tipasa",
+    "ar": "متحف تيبازة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": 36.593083,
+    "lng": 2.448522,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "df30b2f9-36f4-5bd7-a3e2-5e9b2b252a96",
+   "short_reason": "Museum opened in 1955 a short walk from the ruins, showing Roman and Byzantine finds and villa mosaics.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "From about €1.50 (Generation Voyage)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rttp",
+      "gvt"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "From about €1.50"
+    },
+    "duration": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "About 45 min"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price in DZD"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-royal-mausoleum",
+   "name": "Royal Mausoleum of Mauretania",
+   "name_alt": {
+    "fr": "Mausolée royal de Maurétanie (Tombeau de la Chrétienne)",
+    "ar": "الضريح الملكي الموريتاني (قبر الرومية)"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Sidi Rached",
+   "address": null,
+   "location": {
+    "lat": 36.57472,
+    "lng": 2.55333,
+    "precision": "approximate",
+    "source_id": "wprm"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Circular stone tomb from about 3 BC on a 261 m ridge above the Mitidja, some 30 m high, traditionally linked to Juba II and Cleopatra Selene.",
+   "atmosphere": [
+    "monumental",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "students",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "From about €1.50"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "interior": null,
+    "view": 2,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Monumental tumulus on a ridge (Wikipedia, Routard)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wprm",
+     "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania",
+     "title": "Royal Mausoleum of Mauretania — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wprm",
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wprm"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "From about €1.50"
+    },
+    "dimensions": {
+     "status": "secondary",
+     "source_ids": [
+      "wprm",
+      "rttp"
+     ],
+     "note": "Height ~30–32 m now; base about 60 m"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price in DZD"
+    ]
+   },
+   "notes": "About 10 km east of Tipaza."
+  },
+  {
+   "id": "dz-tipaza-fishing-port",
+   "name": "Tipaza fishing port",
+   "name_alt": {
+    "fr": "Port de pêche de Tipaza",
+    "ar": "ميناء الصيد بتيبازة"
+   },
+   "record_type": "district",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Port",
+   "address": null,
+   "location": {
+    "lat": 36.59194,
+    "lng": 2.44944,
+    "precision": "city_centre",
+    "source_id": "wptp"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Small working port of traditional boats with restaurants around it and occasional boat trips; a natural stop after the ruins.",
+   "atmosphere": [
+    "seaside",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free to stroll"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "local_food": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wptp",
+     "url": "https://en.wikipedia.org/wiki/Tipasa",
+     "title": "Tipasa — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rttp",
+      "gvt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "boat trip operators"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-pedestrian-street",
+   "name": "Tipaza pedestrian street",
+   "name_alt": {
+    "fr": "Rue piétonne de Tipaza",
+    "ar": "الشارع المخصص للمشاة بتيبازة"
+   },
+   "record_type": "district",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "restaurant",
+    "tea_room",
+    "souk"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Car-free street beside the ruins with grill restaurants, tea rooms, crêperies and craft and antique shops.",
+   "atmosphere": [
+    "lively",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free to walk"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named venues",
+     "exact street"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-assia-djebar-library",
+   "name": "Assia Djebar library (former church)",
+   "name_alt": {
+    "fr": "Bibliothèque Assia Djebar",
+    "ar": "مكتبة آسيا جبار"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A former church built in 1877 and decorated with mosaic panels, now a library named after the novelist Assia Djebar; free to visit.",
+   "atmosphere": [
+    "quiet",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "gvt"
+     ],
+     "note": "Free"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-chenoua-beach",
+   "name": "Chenoua beach",
+   "name_alt": {
+    "fr": "Plage de Chenoua",
+    "ar": "شاطئ شنوة"
+   },
+   "record_type": "natural_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua",
+   "address": null,
+   "location": {
+    "lat": 36.6034,
+    "lng": 2.4103,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "waterfront"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "882e2eed-f4b5-51ad-a498-1f3cc510ba2b",
+   "short_reason": "Nearly 2 km of sand starting at the foot of the ruins and running toward Mount Chenoua, with clear water for snorkelling.",
+   "atmosphere": [
+    "seaside",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "sunset": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 2,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Beach between ruins and Chenoua massif (Routard, Generation Voyage)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "gvt",
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "lifeguard season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-plage-des-pins",
+   "name": "Plage des Pins",
+   "name_alt": {
+    "fr": "Plage des Pins",
+    "ar": "شاطئ الصنوبر"
+   },
+   "record_type": "natural_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Quieter beach north of Chenoua beach, named with the 'plages bleues' as calmer alternatives.",
+   "atmosphere": [
+    "quiet",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "gvt",
+      "rttp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-mount-chenoua",
+   "name": "Mount Chenoua",
+   "name_alt": {
+    "fr": "Mont Chenoua",
+    "ar": "جبل شنوة"
+   },
+   "record_type": "natural_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua",
+   "address": null,
+   "location": {
+    "lat": 36.6065,
+    "lng": 2.3725,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint",
+    "adventure"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "8cf33458-e131-585f-a812-646d6b738f3c",
+   "short_reason": "The massif west of Tipaza, with trails to the summit taking a few hours and coastal views; its foothills suit cycling.",
+   "atmosphere": [
+    "panoramic",
+    "wild"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": 3,
+    "landscape": 2,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Routard: coastal views from summit trails"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trailheads",
+     "guide need"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-lighthouse",
+   "name": "Tipaza lighthouse",
+   "name_alt": {
+    "fr": "Phare de Tipaza",
+    "ar": "منارة تيبازة"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": 36.597128,
+    "lng": 2.447674,
+    "precision": "exact",
+    "source_id": "lh"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "ba999890-a838-5502-a925-debff6913a88",
+   "short_reason": "1867 lighthouse on the Tipaza headland, 34 m above the sea.",
+   "atmosphere": [
+    "coastal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Interior access not documented",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lh",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-corne-dor",
+   "name": "Corne d'Or tourist complex",
+   "name_alt": {
+    "fr": "Complexe touristique de la Corne d'Or",
+    "ar": "المركب السياحي القرن الذهبي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza Est",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "beach",
+    "restaurant",
+    "beach_club"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "1970s seaside complex about 1 km east of Tipaza built as a miniature casbah, with three beaches, restaurants, cafés and a small open-air theatre.",
+   "atmosphere": [
+    "resort",
+    "family",
+    "seaside"
+   ],
+   "music_entertainment": "Night-time events in the complex's open-air theatre (no programme found)",
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "dzt",
+     "url": "https://www.dzair-tube.dz/en/foreign-tourists-marvel-at-the-majestic-tipasas-tourist-complex-of-the-golden-horn-a-gem-in-algerian-tourism/",
+     "title": "Foreign tourists marvel at Tipasa's Golden Horn complex (Dzair Tube, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360co",
+     "url": "https://www.algerie360.com/tipaza-lifting-pour-la-corne-dor/",
+     "title": "Tipaza : « Lifting » pour la Corne d'Or (Algérie360, 31 Dec 2016; headline only)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "dzt",
+      "a360co"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "dzt"
+     ],
+     "note": "Villas/apartments, 3 beaches incl. Honolulu beach, children's pools, restaurants, night events"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "booking contact",
+     "current renovation status",
+     "coordinates",
+     "alcohol service"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-matares-complex",
+   "name": "Matarès tourist complex",
+   "name_alt": {
+    "fr": "Complexe touristique de Matarès",
+    "ar": "المركب السياحي ماتاريس"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua plage",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "bar",
+    "restaurant",
+    "beach"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Late-1960s Fernand Pouillon complex at Chenoua beach with villas, two hotels, two restaurants, a pizzeria, two bars and an outdoor pool.",
+   "atmosphere": [
+    "resort",
+    "seaside",
+    "architectural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Fernand Pouillon design (Generation Voyage)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gvl",
+     "url": "https://generationvoyage.fr/loger-tipaza/",
+     "title": "Où loger à Tipaza (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "gvt",
+     "url": "https://generationvoyage.fr/visiter-tipaza-faire-voir/",
+     "title": "Visiter Tipaza : les 7 choses incontournables (Generation Voyage)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "gvl",
+      "gvt"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "gvl"
+     ],
+     "note": "2 restaurants, pizzeria, 2 bars, outdoor pool"
+    },
+    "alcohol": {
+     "status": "inference",
+     "source_ids": [
+      "gvl"
+     ],
+     "note": "Bars listed; service not confirmed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bar opening to non-residents",
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-hotel-ben-aouda",
+   "name": "Hotel Ben Aouda & Spa",
+   "name_alt": {
+    "fr": "Hôtel Ben Aouda & Spa",
+    "ar": "فندق بن عودة وسبا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Chenoua",
+   "address": "Îlot 73, Section 47, Chenoua, Tipasa 42025",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "spa"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "20-room three-star hotel at Chenoua with a spa and hammam, restaurant and seasonal outdoor pool, about 4 km from the ruins.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": "https://es.hoteles.com/en/ho3292324032/hotel-ben-aouda-spa-tipasa-algeria/"
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "bena",
+     "url": "https://es.hoteles.com/en/ho3292324032/hotel-ben-aouda-spa-tipasa-algeria/",
+     "title": "Hotel Ben Aouda & Spa — Hoteles.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "bena"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "bena"
+     ],
+     "note": "Pool 21 Jun–20 Sep; spa, hammam, gym; no bar listed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "spa access for non-residents"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-fontaine-dor",
+   "name": "Fontaine d'Or restaurant",
+   "name_alt": {
+    "fr": "Restaurant Fontaine d'Or",
+    "ar": "مطعم النافورة الذهبية"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed with Mediterranean, French, barbecue and seafood cuisine and the highest aggregated rating on Restaurant Guru's Tipasa list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Mid-range per listing markup"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg",
+     "url": "https://restaurantguru.com/Tipasa/2",
+     "title": "Restaurants in Tipasa — Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    },
+    "cuisine": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices",
+     "views"
+    ]
+   },
+   "notes": "Restaurant Guru shows 4.9 from ~1,980 votes (aggregated). Seafood option."
+  },
+  {
+   "id": "dz-tipaza-restaurant-le-dauphin",
+   "name": "Restaurant Le Dauphin (Tipaza)",
+   "name_alt": {
+    "fr": "Restaurant Le Dauphin",
+    "ar": "مطعم الدلفين"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood and grill restaurant listed in Tipasa, tagged halal and Mediterranean.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Upper-mid per listing markup"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg",
+     "url": "https://restaurantguru.com/Tipasa/2",
+     "title": "Restaurants in Tipasa — Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    },
+    "cuisine": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Not the Algiers/Fouka restaurants of the same name."
+  },
+  {
+   "id": "dz-tipaza-restaurant-albert-camus",
+   "name": "Restaurant Albert Camus",
+   "name_alt": {
+    "fr": "Restaurant Albert Camus",
+    "ar": "مطعم ألبير كامو"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Tipasa named after the writer most associated with the town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg",
+     "url": "https://restaurantguru.com/Tipasa/2",
+     "title": "Restaurants in Tipasa — Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-restaurant-la-couronne",
+   "name": "Restaurant La Couronne",
+   "name_alt": {
+    "fr": "Restaurant La Couronne",
+    "ar": "مطعم التاج"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tipaza listed with Algerian and French cuisine.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg",
+     "url": "https://restaurantguru.com/Tipasa/2",
+     "title": "Restaurants in Tipasa — Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-cherchell-museum",
+   "name": "Cherchell archaeological museum",
+   "name_alt": {
+    "fr": "Musée de Cherchell",
+    "ar": "متحف شرشال"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": 36.608333,
+    "lng": 2.19125,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "cf1b7c02-91c5-5876-ac1c-b19b1188725b",
+   "short_reason": "Museum of ancient Caesarea, Juba II's capital, holding some of the finest Greek and Roman statues and mosaics found in Africa; 20 km west of Tipaza.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpch",
+     "url": "https://en.wikipedia.org/wiki/Cherchell",
+     "title": "Cherchell — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wpch",
+      "rttp"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "fee"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-cherchell-roman-theatre",
+   "name": "Roman theatre of Cherchell",
+   "name_alt": {
+    "fr": "Théâtre romain de Cherchell",
+    "ar": "المسرح الروماني بشرشال"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": 36.605,
+    "lng": 2.190278,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "e5205464-030e-50ee-ae91-74e3ed69e3cc",
+   "short_reason": "Theatre of Juba II's Caesarea set against the hillside; well preserved in 1840 but later quarried, with traces of the stage left.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpch",
+     "url": "https://en.wikipedia.org/wiki/Cherchell",
+     "title": "Cherchell — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wpch"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access and fee"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-cherchell-aqueduct",
+   "name": "Aqueduct of Cherchell",
+   "name_alt": {
+    "fr": "Aqueduc de Cherchell",
+    "ar": "قناة شرشال الرومانية"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Sidi Amar",
+   "address": null,
+   "location": {
+    "lat": 36.606944,
+    "lng": 2.196667,
+    "precision": "approximate",
+    "source_id": "purday_cat"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "3919b96f-3789-5a58-a0c0-ab767de44ab0",
+   "short_reason": "Remaining section of the Roman aqueduct that supplied Caesarea, outside Cherchell.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wpch",
+     "url": "https://en.wikipedia.org/wiki/Cherchell",
+     "title": "Cherchell — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "purday_cat",
+     "url": "engineering/existing-catalogue/venues-outside-core-algiers.json",
+     "title": "Purday existing venues snapshot (coordinates of matched row; original source of pin unknown)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wpch"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "purday_cat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "which section is visible",
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-cherchell-lighthouse",
+   "name": "Fort Joinville lighthouse and old port, Cherchell",
+   "name_alt": {
+    "fr": "Phare du Fort Joinville et vieux port de Cherchell",
+    "ar": "منارة حصن جوانفيل وميناء شرشال"
+   },
+   "record_type": "heritage_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": 36.611605,
+    "lng": 2.188098,
+    "precision": "exact",
+    "source_id": "lh"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [
+    "viewpoint",
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Stone lighthouse over the former Roman port that sheltered Rome's Mauretanian fleet, now partly silted.",
+   "atmosphere": [
+    "coastal",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "historic": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lh",
+     "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Algeria",
+     "title": "List of lighthouses in Algeria — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wpch",
+     "url": "https://en.wikipedia.org/wiki/Cherchell",
+     "title": "Cherchell — Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "lh",
+      "wpch"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "lh"
+     ]
+    },
+    "date": {
+     "status": "secondary",
+     "source_ids": [
+      "lh",
+      "wpch"
+     ],
+     "note": "1855 (lighthouse list) vs 1881 (Cherchell article)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tipaza-boukourdane-dam",
+   "name": "Boukourdane dam",
+   "name_alt": {
+    "fr": "Barrage de Boukourdane",
+    "ar": "سد بوكردان"
+   },
+   "record_type": "natural_site",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Sidi Amar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Large embankment dam inland of Tipaza, named by Routard as a place for outdoor activities.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": null,
+    "interior": null,
+    "view": null,
+    "landscape": null,
+    "lighting_evening": null,
+    "distinctiveness": null,
+    "photogenic": null,
+    "basis": "Not assessable from evidence gathered"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rttp",
+     "url": "https://www.routard.com/guide_voyage_lieu/6173-tipaza.htm",
+     "title": "Visiter Tipaza — Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rttp"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "permitted activities"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

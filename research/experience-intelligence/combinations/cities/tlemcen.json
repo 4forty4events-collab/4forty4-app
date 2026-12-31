@@ -1,0 +1,319 @@
+{
+ "city": "tlemcen",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-tlemcen-heritage-to-lalla-setti",
+   "title": "Great Mosque, Mechouar, cable car up to Lalla Setti",
+   "title_fr": "Grande Mosquée, Mechouar, téléphérique jusqu'à Lalla Setti",
+   "title_ar": "الجامع الكبير، المشور، المصعد الهوائي إلى لالة ستي",
+   "city": "tlemcen",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "family-multigenerational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "memorable_because": "Almoravid and Zayyanid Tlemcen on foot, then a five-minute gondola to the city's best viewpoint.",
+   "why_it_works": "The mosque and the Mechouar are side by side in the centre; the Grand Bassin cable car station is about 1 km west; the plateau at the top is free and best late in the day.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-great-mosque",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-el-mechouar",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.81,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "activity",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.49,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-lalla-setti-leisure-park"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Cable car 50 DA one way (2024 visitor); mosque free; Mechouar guide tip; return fare and meals extra."
+   },
+   "transport": "Walk in the centre; short taxi or 15-minute walk to the Grand Bassin; cable car up and down.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car 07:30–19:30, closed Sunday in a 2011 report; Friday avoided for mosque visits. Ride down before closing if staying for sunset."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "current cable car hours",
+    "mosque visiting times"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-sidi-boumediene-mansourah-sunset",
+   "title": "Sidi Boumediene in the afternoon, Mansourah minaret at sunset",
+   "title_fr": "Sidi Boumediene l'après-midi, minaret de Mansourah au coucher du soleil",
+   "title_ar": "سيدي بومدين بعد الظهر ومئذنة المنصورة عند الغروب",
+   "city": "tlemcen",
+   "template_ids": [
+    "romantic-sunset",
+    "solo-photography",
+    "solo-culture",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "couples",
+    "photography",
+    "solo"
+   ],
+   "memorable_because": "Two Marinid sites on opposite sides of town: a living Sufi shrine and a lone 38 m minaret in an open field.",
+   "why_it_works": "Sidi Boumediene is visited between afternoon prayers; Mansourah is open ground, free and best in the last light.",
+   "start_time": "sunset-150min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 180,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-sidi-boumediene",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 16,
+      "km": 4.53,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-mansourah",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Both sites free (Hostelworld); taxi fare not sourced."
+   },
+   "transport": "Taxi across town (about 4.5 km).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Mansourah has no gate; Sidi Boumediene outside prayer times."
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "taxi fare"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-ourit-beni-add",
+   "title": "El Ourit waterfalls and the Beni Add caves",
+   "title_fr": "Cascades d'El Ourit et grottes de Beni Add",
+   "title_ar": "شلالات الوريط ومغارات بني عاد",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "memorable_because": "A pine gorge with waterfalls in the morning and a 13 °C lit cave after lunch.",
+   "why_it_works": "El Ourit is busiest at weekends, so start early on a weekday; Beni Add is about 6 km further east near Aïn Fezza and is a good indoor stop in summer heat.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter",
+    "summer"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-el-ourit-waterfalls",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 19,
+      "km": 5.67,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-beni-add-caves",
+     "role": "activity",
+     "dwell_minutes": 75,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 80,
+    "per_person_max_dzd": 100,
+    "basis": "sourced_estimate",
+    "note": "Beni Add 50 DA + 30 DA guide (2023) or about 100 DA (2024); waterfalls free; transport extra."
+   },
+   "transport": "Car or taxi; about 7 km from Tlemcen to El Ourit, then a few km to Aïn Fezza.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cave opening hours not found."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Beni Add hours",
+    "current fee"
+   ],
+   "weather_note": "Falls are fullest after rain; the cave works in any weather."
+  },
+  {
+   "id": "combo-tlemcen-lalla-setti-family",
+   "title": "Cable car, Lalla Setti park and the plateau viewpoint",
+   "title_fr": "Téléphérique, parc de Lalla Setti et belvédère du plateau",
+   "title_ar": "المصعد الهوائي وحديقة لالة ستي ومطل الهضبة",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "romantic-affordable",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "couples"
+   ],
+   "memorable_because": "A gondola ride, rides for the children and the whole city spread below at dusk.",
+   "why_it_works": "All three are on the Grand Bassin–Lalla Setti axis; the park and the cliff paths are close together at the top.",
+   "start_time": "15:30",
+   "best_days": [
+    "sat",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "activity",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.93,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-lalla-setti-leisure-park",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.53,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Cable car 50 DA one way (2024); park ride prices not found."
+   },
+   "transport": "Cable car from the Grand Bassin; walk on the plateau.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car closing (19:30 in 2011) may come before summer sunset; taxi down as a fallback."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "park opening hours",
+    "cable car hours"
+   ]
+  }
+ ]
+}

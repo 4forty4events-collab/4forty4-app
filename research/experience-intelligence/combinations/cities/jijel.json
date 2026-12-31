@@ -1,0 +1,212 @@
+{
+ "city": "jijel",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-jijel-corniche-west-day",
+   "title": "Corniche day: lighthouse, animal park and the caves",
+   "city": "jijel",
+   "template_ids": [
+    "family-outdoor-day",
+    "tourism-one-day",
+    "friends-adventure-day"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "why_it_works": "Works west along one road: the lighthouse view while it is cool, the animal park for children, a swim at El Aouana, then the cool caves in the hottest hours.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 305,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-grand-phare-ras-el-afia",
+     "role": "opener",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 8,
+      "km": 4.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-parc-animalier-kissir",
+     "role": "activity",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 13,
+      "km": 6.8,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-jijel-plage-el-aouana",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 29,
+      "km": 15.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-jijel-grottes-merveilleuses",
+     "role": "main",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": 700,
+    "basis": "sourced_estimate",
+    "note": "Cave ticket only (sources conflict 50–700 DA); park free in 2016; food and fuel extra"
+   },
+   "transport": "Car along the RN43; summer traffic heavy.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Caves reported open 09:00/10:00 to 17:00/18:00; afternoon arrival leaves margin"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cave hours on the day",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Journée corniche : phare, parc animalier et grottes",
+   "title_ar": "يوم الكورنيش: المنارة وحديقة الحيوانات والكهوف",
+   "weather_note": "On hot days the caves (about 18°C) are a refuge."
+  },
+  {
+   "id": "combo-jijel-grand-phare-sunset-kotama-night",
+   "title": "Grand Phare sunset, then Kotama seafront night",
+   "city": "jijel",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "why_it_works": "Ends the beach day at the lighthouse beach for sunset, then joins the summer crowd on the town seafront for late food and a walk.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 220,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-plage-grand-phare",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 5.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-front-de-mer-kotama",
+     "role": "nightcap",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Parking around 100 DA (2018); food at stalls and pizzerias, prices not sourced"
+   },
+   "transport": "Car or taxi (about 6–8 km).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Kotama busiest from nightfall in summer (2018 report)"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Coucher de soleil au Grand Phare puis soirée à Kotama",
+   "title_ar": "الغروب في المنارة ثم سهرة كتامة"
+  },
+  {
+   "id": "combo-jijel-east-coast-beach-day",
+   "title": "East coast sands: Bazoul to Sidi Abdelaziz",
+   "city": "jijel",
+   "template_ids": [
+    "friends-weekend",
+    "family-outdoor-day",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "groups"
+   ],
+   "why_it_works": "A quieter sandy alternative to the busy western corniche, moving along the 23 km beach strip as the day goes.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 318,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-jijel-plage-bazoul",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 18,
+      "km": 9.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-jijel-plage-sidi-abdelaziz",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown"
+   },
+   "transport": "Car east of Jijel.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Plages de l'est : de Bazoul à Sidi Abdelaziz",
+   "title_ar": "شواطئ الشرق: من بازول إلى سيدي عبد العزيز"
+  }
+ ]
+}

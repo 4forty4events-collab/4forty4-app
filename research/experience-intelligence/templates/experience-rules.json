@@ -1,0 +1,153 @@
+{
+ "version": "1.0.0",
+ "generated": "2026-12-31",
+ "description": "Global planning rules applied to every template before template-specific quality_criteria.",
+ "rules": [
+  {
+   "id": "R01-confidence-floor",
+   "kind": "hard",
+   "rule": "Exclude places with verification.confidence=='low' from auto-generated plans. They may appear in browse lists with a 'check before you go' badge.",
+   "fields": [
+    "verification.confidence"
+   ]
+  },
+  {
+   "id": "R02-operating-status",
+   "kind": "hard",
+   "rule": "Exclude operating_status in ['possibly_closed']; include 'seasonal' only inside its season (beach clubs: June 15–September 15 unless the record says otherwise).",
+   "fields": [
+    "verification.operating_status",
+    "season"
+   ]
+  },
+  {
+   "id": "R03-hours",
+   "kind": "hard",
+   "rule": "When hours.text is known, each stop's slot [arrival, arrival+dwell] must fall inside opening hours. When unknown, allow only if the place is a natural_site/district/viewpoint/waterfront or the stop is optional, and label it 'hours unconfirmed'.",
+   "fields": [
+    "hours"
+   ]
+  },
+  {
+   "id": "R04-max-stops",
+   "kind": "hard",
+   "rule": "Never exceed the template's max_stops. Default 3. Prefer fewer, better stops.",
+   "fields": []
+  },
+  {
+   "id": "R05-leg-distance",
+   "kind": "soft",
+   "rule": "Within a city plan, legs over 8 km get a penalty; over 20 km require the leg to be a deliberate excursion (role 'activity' or 'sunset'). Use haversine × 1.35 for road distance when no routing is available.",
+   "fields": [
+    "location"
+   ]
+  },
+  {
+   "id": "R06-travel-time",
+   "kind": "soft",
+   "rule": "Estimate urban taxi speed 20 km/h in Algiers/Oran/Constantine peak (17:00–19:30), 30 km/h otherwise; walking 4.5 km/h. Add a 10-minute buffer between stops.",
+   "fields": []
+  },
+  {
+   "id": "R07-meal-windows",
+   "kind": "soft",
+   "rule": "Lunch 12:00–14:30, dinner 19:30–22:30 (later in summer and during Ramadan). Don't schedule two full meals within 3 hours.",
+   "fields": []
+  },
+  {
+   "id": "R08-sunset-anchor",
+   "kind": "hard",
+   "rule": "Templates with time_of_day.anchor 'sunset' compute the sunset time from the date and the sunset stop's coordinates; arrive 30–60 minutes before.",
+   "fields": [
+    "location",
+    "moments.sunset"
+   ]
+  },
+  {
+   "id": "R09-weather",
+   "kind": "soft",
+   "rule": "If precipitation probability ≥ 60% or wind > 40 km/h, apply the template's rain_fallback and drop outdoor-only stops (indoor_outdoor=='outdoor'). Summer midday heat (≥ 35°C) moves outdoor stops to before 11:00 or after 17:00; Sahara destinations (Ghardaïa, Timimoun, Djanet, Biskra) default to the October–April season.",
+   "fields": [
+    "indoor_outdoor",
+    "season"
+   ]
+  },
+  {
+   "id": "R10-ramadan",
+   "kind": "hard",
+   "rule": "During Ramadan: daytime food stops are removed unless the venue documents daytime service; the evening opens at iftar (sunset), with ftour then sahra (late cafés, tea rooms, Ramadan concerts). Nightclubs and most bars close; do not recommend them.",
+   "fields": [
+    "moments.late_food"
+   ]
+  },
+  {
+   "id": "R11-friday",
+   "kind": "soft",
+   "rule": "Friday 12:00–14:30: avoid scheduling stops at mosques for tourism and expect many shops and restaurants to close around Friday prayer. The weekend is Friday–Saturday.",
+   "fields": []
+  },
+  {
+   "id": "R12-alcohol",
+   "kind": "hard",
+   "rule": "Respect user setting alcohol_preference: 'avoid' excludes places whose primary_category is bar/nightclub/cabaret or alcohol=='serves' as the main purpose; 'neutral' shows them only when the template allows; never infer a user's preference.",
+   "fields": [
+    "alcohol",
+    "primary_category"
+   ]
+  },
+  {
+   "id": "R13-age",
+   "kind": "hard",
+   "rule": "Templates with audience.min_age 18 are hidden for users under 18 or with family mode on.",
+   "fields": []
+  },
+  {
+   "id": "R14-budget",
+   "kind": "soft",
+   "rule": "Plan budget = sum of stop price ranges. If price is unknown on any paid stop, show the plan budget as 'from X' or 'unknown', never a made-up figure.",
+   "fields": [
+    "price"
+   ]
+  },
+  {
+   "id": "R15-diversity",
+   "kind": "soft",
+   "rule": "No two stops of the same primary_category in a plan unless the template asks (friends-food-crawl). Adjacent stops should differ in role.",
+   "fields": [
+    "primary_category"
+   ]
+  },
+  {
+   "id": "R16-energy-curve",
+   "kind": "soft",
+   "rule": "Evening plans rise in energy (calm → lively) for friends/celebration templates and fall (lively → calm) for romantic templates.",
+   "fields": [
+    "atmosphere"
+   ]
+  },
+  {
+   "id": "R17-permits",
+   "kind": "hard",
+   "rule": "Places whose entry_requirements mention a guide, agency, permit or guided-only entry (Beni Isguen, Tassili/Djanet, some Saharan circuits) must be shown with that requirement and never as a spontaneous stop.",
+   "fields": [
+    "entry_requirements"
+   ]
+  },
+  {
+   "id": "R18-provenance-display",
+   "kind": "soft",
+   "rule": "Facts with evidence status 'inference' or 'estimate' are shown with softer wording ('likely', 'around'); 'unknown' fields are not shown.",
+   "fields": [
+    "evidence"
+   ]
+  },
+  {
+   "id": "R19-existing-venue-merge",
+   "kind": "hard",
+   "rule": "When existing_venue_id is set, a plan stop resolves to that venues row (so saves, trips and reviews attach to it).",
+   "fields": [
+    "existing_venue_id"
+   ]
+  }
+ ]
+}

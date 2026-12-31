@@ -1,0 +1,311 @@
+{
+ "city": "setif",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-setif-djemila-day-trip",
+   "title": "Djémila's mosaics and Roman town, then Aïn El Fouara at dusk",
+   "title_fr": "Mosaïques et ville romaine de Djémila, puis Aïn El Fouara au crépuscule",
+   "title_ar": "فسيفساء جميلة ومدينتها الرومانية ثم عين الفوارة عند الغروب",
+   "city": "setif",
+   "template_ids": [
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo",
+    "photography"
+   ],
+   "memorable_because": "1,700 m² of mosaics in the morning, an empty Roman forum on a mountain ridge at midday, Sétif's marble fountain in the evening.",
+   "why_it_works": "Lonely Planet advises the museum before the ruins; Djémila is about 50 km away, so you are back in Sétif centre by late afternoon.",
+   "start_time": "08:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "duration_minutes": 600,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-djemila-museum",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-djemila-ruins",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 57,
+      "km": 32.65,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Entry fee unverified (Wikivoyage mentions DA40, undated); transport extra"
+   },
+   "transport": "Car or taxi (bus via El Eulma takes about 90 min, Wikivoyage).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum may be locked at quiet times (Lonely Planet); site hours unpublished."
+   },
+   "weather_note": "Exposed site; hot in summer, cold and windy in winter.",
+   "confidence": "medium",
+   "needs_verification": [
+    "site hours",
+    "ticket price"
+   ]
+  },
+  {
+   "id": "combo-setif-family-park-and-mall",
+   "title": "Amusement park, ice rink and bowling",
+   "title_fr": "Parc d'attractions, patinoire et bowling",
+   "title_ar": "حديقة التسلية والتزلج على الجليد والبولينغ",
+   "city": "setif",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "celebration-birthday",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "memorable_because": "Pedal boats and rides outdoors, then skating on ice indoors, all within a few hundred metres.",
+   "why_it_works": "Sétifis park and Park Mall are next to each other in the centre; the park opens 08:00–23:00 and the mall's leisure centre 10:00–23:00 (Kupi).",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-park-mall-ice-rink",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "alternatives": [
+      "dz-setif-dream-games"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-park-mall-bowling",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride, rink and bowling prices unpublished"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Hours from Kupi listings (June 2025, Feb 2026)."
+   },
+   "weather_note": "Indoor second half works in rain or cold.",
+   "confidence": "medium",
+   "needs_verification": [
+    "prices",
+    "rink session times"
+   ]
+  },
+  {
+   "id": "combo-setif-centre-heritage-lunch",
+   "title": "Fountain, archaeology museum and lunch in the centre",
+   "title_fr": "Fontaine, musée d'archéologie et déjeuner au centre",
+   "title_ar": "النافورة ومتحف الآثار وغداء في وسط المدينة",
+   "city": "setif",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "seniors",
+    "solo"
+   ],
+   "memorable_because": "The Triumph of Dionysos mosaic with its giraffe, a few minutes' walk from the fountain that symbolises the city.",
+   "why_it_works": "All three stops are within walking distance in the centre.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.51,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-national-archaeology-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.17,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-bab-el-hara",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and restaurant hours unpublished."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "Bab El Hara lunch service"
+   ]
+  },
+  {
+   "id": "combo-setif-evening-brezza-novotel",
+   "title": "17th-floor dinner and a drink in the centre",
+   "title_fr": "Dîner au 17e étage puis un verre au centre",
+   "title_ar": "عشاء في الطابق السابع عشر ثم مشروب في وسط المدينة",
+   "city": "setif",
+   "template_ids": [
+    "romantic-evening",
+    "romantic-first-date",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "memorable_because": "City lights from the 17th floor, then an unhurried drink on a hotel terrace.",
+   "why_it_works": "Brezza and the Novotel are a short walk apart on Avenue de l'ALN in the centre.",
+   "start_time": "19:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 180,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-brezza",
+     "role": "meal",
+     "dwell_minutes": 105,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-novotel-gourmet-bar",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "alternatives": [
+      "dz-setif-four-points-lounge"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown"
+   },
+   "transport": "On foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Neither venue publishes hours."
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "Brezza dinner hours",
+    "Novotel bar hours",
+    "Four Points location in Park Mall tower"
+   ]
+  }
+ ]
+}

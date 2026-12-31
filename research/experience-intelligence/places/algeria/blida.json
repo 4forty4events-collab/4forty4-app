@@ -1,0 +1,2042 @@
+{
+ "city": "blida",
+ "city_name": "Blida",
+ "wilaya": "Blida",
+ "generated": "2026-12-31",
+ "researcher_notes": "Strong on nature (Chréa, Chiffa) from Routard, Algérie Nomades 2026, Zoom Algérie and Wikipedia; city venues thin. No Blida café, patisserie or restaurant beyond the Chiffa inn could be sourced by name (Trip.com page for Restaurant Dar El Nnouar failed to load). Chréa ski status conflicts between sources. Several centre pins are approximate (same city-centre point). Existing catalogue Blida rows (Game Space, Circuit Blida, theatre) not duplicated. Web fetch budget ran out.",
+ "records": [
+  {
+   "id": "dz-blida-parc-national-chrea",
+   "name": "Chréa National Park",
+   "name_alt": {
+    "fr": "Parc national de Chréa",
+    "ar": "الحظيرة الوطنية للشريعة"
+   },
+   "record_type": "natural_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blidean Atlas above Blida",
+   "address": null,
+   "location": {
+    "lat": 36.4,
+    "lng": 2.87,
+    "precision": "approximate",
+    "source_id": "wp_ch"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A UNESCO biosphere reserve of Atlas cedar forest in the Blidean Atlas, with Barbary macaques and Algeria's closest snow to Algiers.",
+   "atmosphere": [
+    "forested",
+    "cool",
+    "mountain"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "basis": "Wikipedia and Routard describe centuries-old cedar forest and mountain scenery; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_ch",
+     "url": "https://en.wikipedia.org/wiki/Chr%C3%A9a_National_Park",
+     "title": "Wikipedia: Chréa National Park",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/gorges-de-la-chiffa",
+     "title": "Routard: Gorges de la Chiffa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_ch",
+      "zoom",
+      "rt"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trail maps",
+     "park office contact",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Area and founding dates differ between sources (Wikipedia 260 km² / 36,985 ha, est. 1985 or 1997; Zoom Algérie 26,587 ha, 1913, biosphere 2002)."
+  },
+  {
+   "id": "dz-blida-station-chrea",
+   "name": "Chréa snow station",
+   "name_alt": {
+    "fr": "Station de Chréa",
+    "ar": "محطة الشريعة"
+   },
+   "record_type": "seasonal_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Chréa village, about 1,550 m",
+   "address": null,
+   "location": {
+    "lat": 36.427,
+    "lng": 2.877,
+    "precision": "approximate"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "A mountain station at about 1,550 m where natural snow falls in winter; crowds from Algiers arrive whenever it snows.",
+   "atmosphere": [
+    "snowy",
+    "crowded_when_snowing",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "winter"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "On snow days the road from Blida can be closed and the cable car shut because of crowds (Jan 2023); avoid days with snowfall forecast.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "play": true,
+    "kids": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_ch",
+     "url": "https://en.wikipedia.org/wiki/Chr%C3%A9a_National_Park",
+     "title": "Wikipedia: Chréa National Park",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa_n",
+     "url": "https://www.tsa-algerie.com/neige-en-algerie-ce-que-revele-la-ruee-sur-la-station-de-chrea/",
+     "title": "TSA: La ruée sur la station de Chréa (Jan 2023)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ski",
+     "url": "https://skiresort.info/ski-resort/chrea",
+     "title": "Skiresort.info: Chréa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_ch",
+      "zoom",
+      "tsa_n"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_n"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "wp_ch"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "whether any ski lift operates",
+     "road access on snow days",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Conflict: Wikipedia calls it a ski station on natural snow; TSA (2023) says the resort is not equipped for skiing and activity is limited to snow play. Skiresort.info lists lifts; their status is unverified."
+  },
+  {
+   "id": "dz-blida-telepherique-blida-chrea",
+   "name": "Blida–Chréa cable car",
+   "name_alt": {
+    "fr": "Téléphérique Blida–Chréa",
+    "ar": "تلفريك البليدة الشريعة"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Beni Ali lower station",
+   "address": null,
+   "location": {
+    "lat": 36.465,
+    "lng": 2.84,
+    "precision": "approximate"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "A 7.2 km gondola from Beni Ali up to Chréa, about 35 minutes, climbing over the Blidean Atlas.",
+   "atmosphere": [
+    "scenic",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Service is periodically suspended for maintenance; closed on very crowded snow days.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "basis": "Inferred from 7.2 km climb into the national park; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ae",
+     "url": "https://algerie-eco.com/?p=156459",
+     "title": "Algérie Eco: Reprise de la télécabine de Blida (Jul 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa_n",
+     "url": "https://www.tsa-algerie.com/neige-en-algerie-ce-que-revele-la-ruee-sur-la-station-de-chrea/",
+     "title": "TSA: La ruée sur la station de Chréa (Jan 2023)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "zoom",
+      "ae"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "ae",
+      "tsa_n"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "fares",
+     "current operating status",
+     "exact station pin",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Resumed 26 July 2022 after maintenance (Algérie Eco). Fares and hours not published in sources found."
+  },
+  {
+   "id": "dz-blida-gorges-de-la-chiffa",
+   "name": "Gorges de la Chiffa",
+   "name_alt": {
+    "fr": "Gorges de la Chiffa",
+    "ar": "مضائق الشفة"
+   },
+   "record_type": "natural_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Old RN1 towards Médéa, about 12 km south of Blida",
+   "address": null,
+   "location": {
+    "lat": 36.38,
+    "lng": 2.75,
+    "precision": "approximate"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "An 8 km gorge of the Oued Chiffa on the old RN1, with steep rock walls, waterfalls and natural pools in Chréa national park.",
+   "atmosphere": [
+    "cool",
+    "wild",
+    "scenic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Take the old RN1 (the new motorway bypasses the gorge). Rocks are slippery and currents stronger than they look.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "basis": "Routard and Algérie Nomades describe steep walls, cascades and pools; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/gorges-de-la-chiffa",
+     "title": "Routard: Gorges de la Chiffa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/gorges-chiffa-magots-blida/",
+     "title": "Algérie Nomades: Gorges de la Chiffa et magots (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an",
+      "zoom"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "aesthetic": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "old RN1 road condition",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-ruisseau-des-singes",
+   "name": "Ruisseau des Singes (Monkey Stream)",
+   "name_alt": {
+    "fr": "Ruisseau des Singes",
+    "ar": "وادي القردة"
+   },
+   "record_type": "natural_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Gorges de la Chiffa",
+   "address": null,
+   "location": {
+    "lat": 36.37,
+    "lng": 2.74,
+    "precision": "approximate"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A stream crossing the gorge road where free-living Barbary macaques gather around the inn terraces.",
+   "atmosphere": [
+    "lively",
+    "natural",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Watch from a distance; do not feed or touch the macaques; secure belongings.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/gorges-de-la-chiffa",
+     "title": "Routard: Gorges de la Chiffa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/gorges-chiffa-magots-blida/",
+     "title": "Algérie Nomades: Gorges de la Chiffa et magots (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an",
+      "zoom"
+     ]
+    },
+    "entry_requirements": {
+     "status": "verified",
+     "source_ids": [
+      "rt",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "rt"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-auberge-ruisseau-des-singes",
+   "name": "Auberge du Ruisseau des Singes",
+   "name_alt": {
+    "fr": "Auberge du Ruisseau des Singes",
+    "ar": "نزل وادي القردة"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Gorges de la Chiffa",
+   "address": null,
+   "location": {
+    "lat": 36.37,
+    "lng": 2.74,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "A rustic inn with shaded terraces and water channels at the mouth of a wooded ravine, where visitors lunch by the stream among the macaques.",
+   "atmosphere": [
+    "rustic",
+    "shaded",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Described as open all year (Algérie Nomades 2026); no hours published",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "nature": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "an",
+     "url": "https://algerienomades.com/gorges-chiffa-magots-blida/",
+     "title": "Algérie Nomades: Gorges de la Chiffa et magots (Apr 2026, upd. Jul 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom",
+      "an"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "menu and prices",
+     "phone",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-place-1er-novembre-ettout",
+   "name": "Place du 1er Novembre (Place Ettout)",
+   "name_alt": {
+    "fr": "Place du 1er-Novembre (place Ettout)",
+    "ar": "ساحة أول نوفمبر (ساحة التوت)"
+   },
+   "record_type": "district",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": 36.47,
+    "lng": 2.83,
+    "precision": "approximate"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "district"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Blida's central square, the old place d'armes, with a restored octagonal music kiosk around a large palm and a water channel.",
+   "atmosphere": [
+    "urban",
+    "historic",
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public square"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/gorges-de-la-chiffa",
+     "title": "Routard: Gorges de la Chiffa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "cafés on the square",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-imprimerie-mauguin",
+   "name": "Imprimerie Mauguin",
+   "name_alt": {
+    "fr": "Imprimerie Mauguin",
+    "ar": "مطبعة موغان"
+   },
+   "record_type": "heritage_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Arcades of Place du 1er Novembre",
+   "address": null,
+   "location": {
+    "lat": 36.47,
+    "lng": 2.83,
+    "precision": "approximate"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "A printing house founded in 1857 under the square's arcades, still working with some original presses.",
+   "atmosphere": [
+    "historic",
+    "intimate"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Visits may need an appointment.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether still operating",
+     "visit arrangement",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Single source (TSA, 2021)."
+  },
+  {
+   "id": "dz-blida-jardin-patrice-lumumba",
+   "name": "Jardin Patrice Lumumba (ex-Bizot)",
+   "name_alt": {
+    "fr": "Jardin Patrice-Lumumba",
+    "ar": "حديقة باتريس لومومبا"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blida",
+   "address": null,
+   "location": {
+    "lat": 36.47,
+    "lng": 2.83,
+    "precision": "approximate"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "A public garden founded in 1867, among the city's leisure spots in the 'city of roses'.",
+   "atmosphere": [
+    "green",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rt",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/gorges-de-la-chiffa",
+     "title": "Routard: Gorges de la Chiffa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current state",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "TSA 2021 lists it among leisure sites; Routard mentions Blida's public gardens generally."
+  },
+  {
+   "id": "dz-blida-mausolee-sidi-ahmed-el-kebir",
+   "name": "Mausoleum of Sidi Ahmed El Kebir",
+   "name_alt": {
+    "fr": "Mausolée de Sidi Ahmed El Kebir",
+    "ar": "ضريح سيدي أحمد الكبير"
+   },
+   "record_type": "heritage_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Blida",
+   "address": null,
+   "location": {
+    "lat": 36.47,
+    "lng": 2.83,
+    "precision": "approximate"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The tomb of the 16th-century founder of Blida, who settled Andalusian families here; a pilgrimage site.",
+   "atmosphere": [
+    "spiritual",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "students",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Pilgrimage site: modest dress and discretion.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tsa_r",
+     "url": "https://www.tsa-algerie.com/reportage-blida-la-ville-des-roses/",
+     "title": "TSA: Reportage, Blida la ville des roses (Jan 2021)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "tsa_r",
+      "zoom"
+     ]
+    },
+    "entry_requirements": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "tsa_r"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "visitor access",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-hammam-melouane",
+   "name": "Hammam Melouane hot spring",
+   "name_alt": {
+    "fr": "Hammam Melouane",
+    "ar": "حمام ملوان"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Hammam Melouane, about 32 km from Blida",
+   "address": null,
+   "location": {
+    "lat": 36.48667,
+    "lng": 3.045,
+    "precision": "approximate",
+    "source_id": "wp_hm"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "A riverside thermal spring with a basin above 40°C fed by the El Baraka source, popular on summer weekends.",
+   "atmosphere": [
+    "popular",
+    "rustic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "a360_hm",
+     "url": "https://www.algerie360.com/blida-hammam-melouane-change-de-look/",
+     "title": "Algérie360: Hammam Melouane change de look (Jun 2010)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_hm",
+     "url": "https://en.wikipedia.org/wiki/Hammam_Melouane",
+     "title": "Wikipedia: Hammam Melouane",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_hm"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current facilities",
+     "prices",
+     "gender sessions",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": "Most detailed source dates from 2010; Zoom Algérie gives water at 39°C."
+  },
+  {
+   "id": "dz-blida-pic-abdelkader-kef-chrea",
+   "name": "Pic Abdelkader and Kef Chréa summits",
+   "name_alt": {
+    "fr": "Pic Abdelkader et Kef Chréa",
+    "ar": "قمة عبد القادر وكاف الشريعة"
+   },
+   "record_type": "natural_site",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Chréa national park",
+   "address": null,
+   "location": {
+    "lat": 36.42,
+    "lng": 2.88,
+    "precision": "approximate"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The highest points of the Chréa area, Pic Abdelkader (1,629 m) and Kef Chréa (1,497 m), reached on park trails such as the Col des Fougères.",
+   "atmosphere": [
+    "mountain",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "zoom",
+     "url": "https://zoomalgerie.com/la-ville-de-blida-en-algerie/",
+     "title": "Zoom Algérie: La ville de Blida",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "approximate coordinates from the area described in sources; verify on a map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "zoom"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trail routes and difficulty",
+     "exact pins",
+     "opening hours",
+     "price",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-blida-hotel-ville-des-roses",
+   "name": "Hotel Ville des Roses",
+   "name_alt": {
+    "fr": "Hôtel Ville des Roses",
+    "ar": "فندق مدينة الورود"
+   },
+   "record_type": "permanent_venue",
+   "city": "blida",
+   "wilaya": "Blida",
+   "neighbourhood": "Boulevard Mohamed Boudiaf",
+   "address": "Boulevard Med Boudhiaf, Blida 09000",
+   "location": {
+    "lat": 36.47926,
+    "lng": 2.81988,
+    "precision": "exact",
+    "source_id": "exp_vdr"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A 129-room, eight-floor city hotel with indoor pool, gym and restaurant, a base for the gorge and Chréa.",
+   "atmosphere": [
+    "business",
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "From about USD 87 a night (Nov 2026 listing); city tax 500 DA per person"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "exp_vdr",
+     "url": "https://www.expedia.com/Blida-Hotels-Hotel-Ville-Des-Roses.h7731637.Hotel-Information",
+     "title": "Expedia: Hotel Ville des Roses",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "suitable_for": {
+     "status": "inference",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "time_of_day": {
+     "status": "inference",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "season": {
+     "status": "inference",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "exp_vdr"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "DZD rates",
+     "opening hours",
+     "licensed images (none linked yet)"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

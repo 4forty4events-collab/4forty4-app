@@ -1,0 +1,142 @@
+{
+ "city": "biskra",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-biskra-sidi-okba-and-hot-spring",
+   "title": "Sidi Okba mosque, then a soak at Hammam Salihine",
+   "city": "biskra",
+   "template_ids": [
+    "family-multigenerational",
+    "solo-relaxation",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "why_it_works": "History in the cool of the morning, the thermal pools through the hottest hours, and the renovated city garden as the evening cools.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 301,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-biskra-mosquee-sidi-okba",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 49,
+      "km": 24.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-biskra-hammam-salihine",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 12,
+      "km": 6.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-biskra-jardin-1er-novembre-1954",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Hammam prices not published"
+   },
+   "transport": "Car or taxi (Sidi Okba about 18–20 km from Biskra).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Check men's/women's session times at the hammam"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "hammam session times",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Mosquée Sidi Okba puis bain à Hammam Salihine",
+   "title_ar": "مسجد سيدي عقبة ثم حمام الصالحين"
+  },
+  {
+   "id": "combo-biskra-aures-gorges-road-trip",
+   "title": "Road north: El Kantara gorge and the Ghoufi balconies",
+   "city": "biskra",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-photography",
+    "tourism-one-day"
+   ],
+   "suitable_for": [
+    "friends",
+    "photography",
+    "tourists"
+   ],
+   "why_it_works": "Two canyons where the Aurès meet the desert: the Roman-bridged gorge at El Kantara, then the cliff villages of Ghoufi for the afternoon light.",
+   "start_time": "08:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 290,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-biskra-gorges-el-kantara",
+     "role": "opener",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-biskra-balcons-de-ghoufi",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Both sites free to view; fuel and driver not sourced"
+   },
+   "transport": "Car; Ghoufi lies in Batna wilaya on the Aurès road.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "Ghoufi pin and drive time from El Kantara",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Route du nord : gorges d'El Kantara et balcons de Ghoufi",
+   "title_ar": "طريق الشمال: مضيق القنطرة وشرفات غوفي"
+  }
+ ]
+}

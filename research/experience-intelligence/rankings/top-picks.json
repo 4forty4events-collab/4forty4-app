@@ -1,0 +1,5189 @@
+{
+ "generated": "2026-12-31",
+ "method": "rankings/ranking-methodology.md",
+ "collections": [
+  {
+   "id": "best-nightclubs-algiers",
+   "title": "Best nightclubs and dance venues in Algiers",
+   "scope": "algiers",
+   "criteria": "Nightclubs, beach clubs and venues with documented DJs or dancing in the wilaya of Algiers; medium/high confidence and not flagged possibly closed.",
+   "evidence_strength": "moderate",
+   "count": 6,
+   "items": [
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.8904,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-algiers-sheraton-1001-nuits",
+     "score": 0.7675,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 1.0
+     },
+     "reason": "Late-night live-music club inside the Sheraton resort by the sea, with nightly bands from Algerian songs to rock and pop.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-olya-rooftop-ralf",
+     "score": 0.7192,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel rooftop with a panoramic city view and music every evening: DJ and saxophone Mon–Tue, live music on Thursdays.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-cosmopolitain",
+     "score": 0.6275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Restaurant-nightclub in Bois des Arcades with resident DJs and themed party nights.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-algiers-tamtam-sidi-fredj",
+     "score": 0.525,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Summer pool-and-lounge club at Sidi Fredj with a private pool and high-end loungers, aimed at couples and friends.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-sheraton-le-tassili",
+     "score": 0.5062,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "id": "best-nightlife-algiers",
+   "title": "Best evenings out in Algiers",
+   "scope": "algiers",
+   "criteria": "Lounges, bars, rooftops, live-music and dance venues in Algiers; ranked by fit, confidence, evidence depth and setting.",
+   "evidence_strength": "solid",
+   "count": 12,
+   "items": [
+    {
+     "place_id": "dz-algiers-sofitel-bar-oasis",
+     "score": 0.8904,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Art-deco hotel bar with picture windows over the Bay of Algiers and live piano during cocktail hour.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-algiers-sheraton-1001-nuits",
+     "score": 0.785,
+     "components": {
+      "fit": 0.85,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 1.0
+     },
+     "reason": "Late-night live-music club inside the Sheraton resort by the sea, with nightly bands from Algerian songs to rock and pop.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.7679,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-olya-rooftop-ralf",
+     "score": 0.7367,
+     "components": {
+      "fit": 0.85,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel rooftop with a panoramic city view and music every evening: DJ and saxophone Mon–Tue, live music on Thursdays.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-algiers-diamond-lounge-el-biar",
+     "score": 0.7004,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Alcohol-free rooftop lounge in El Biar known for city views at dusk, fruit drinks, shisha and burgers.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-mercure-caxine-lounge",
+     "score": 0.6667,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Second-floor hotel bar with a panoramic Mediterranean view; drinks served with or without alcohol.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-algiers-golden-tulip-360-rooftop",
+     "score": 0.6404,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Hotel rooftop near the Algiers Opera with panoramic views, light bites and mocktails — an option before or after a show.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-algiers-marriott-champions-tavern",
+     "score": 0.625,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Sports bar of the Marriott showing the day's big matches, open until 01:00 every night.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-algiers-le-tantra",
+     "score": 0.6217,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Lounge-restaurant near the Martyrs' Memorial with plush sofas, French-Mediterranean cooking and a long wine list.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-algiers-seasons-rooftop-hydra",
+     "score": 0.5954,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "Third-floor café terrace in Hydra with a panoramic city view, serving brunch, set lunches and desserts until 23:00.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-algiers-sheraton-le-tassili",
+     "score": 0.5938,
+     "components": {
+      "fit": 0.85,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-algiers-hyatt-palmette-bar",
+     "score": 0.5862,
+     "components": {
+      "fit": 0.65,
+      "aesthetic": 0.45,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Lobby bar set in a winter garden at the airport Hyatt, serving classic cocktails until midnight.",
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "id": "best-nightlife-oran",
+   "title": "Best nightlife in Oran",
+   "scope": "oran",
+   "criteria": "Clubs, lounges, bars and live-music venues in Oran and Aïn El Turk.",
+   "evidence_strength": "moderate",
+   "count": 12,
+   "items": [
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.7462,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-latitude-35-meridien",
+     "score": 0.6963,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.6675,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-oran-rooftop-hotel-melissa",
+     "score": 0.6392,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-sun-club-house",
+     "score": 0.575,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Long-named Corniche disco on the Cap Falcon road, reported open until 4 am; guides from Wikivoyage to a 2026 nightlife guide list it.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-oran-neptune-club",
+     "score": 0.5487,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Coastal club on the Aïn El Turk corniche named in a 2026 nightlife guide and listed with 99 Google reviews.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-institut-francais-oran",
+     "score": 0.5337,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "City-centre cultural centre with a hall for concerts and events through the year.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-oran-le-melomane",
+     "score": 0.5225,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Friendly city-centre bar with a band playing regularly and karaoke nights, open until midnight and sometimes later; dishes around 2,000 DA.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-oran-le-cardinal",
+     "score": 0.5225,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Wood-panelled old bar where classic raï singer Redouane performs late (a 00:30 set in New Lines' 2025 report); upstairs is a smoke-free family dining room for fresh fish.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-oran-le-pacha-bar-royal-hotel",
+     "score": 0.5162,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Lobby bar of the historic Royal Hotel with a signature cocktail list, 'Oran in a glass', built on local flavours; a quiet, upscale place for a drink in the centre.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-oran-le-pub-hotel-oran-bay",
+     "score": 0.4975,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "English-style pub inside the 19-floor former Sheraton tower on the cliff road, now run by Accor as Hotel Oran Bay.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-oran-le-qg-lounge",
+     "score": 0.4775,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.3,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Lounge and tea house in Bir El Djir named in Oran's lounge scene by a 2026 nightlife guide.",
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "id": "best-lounges-oran",
+   "title": "Best lounges in Oran",
+   "scope": "oran",
+   "criteria": "Lounge-category venues in Oran; small list, so treat as a starting set.",
+   "evidence_strength": "moderate",
+   "count": 8,
+   "items": [
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.8162,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.7725,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-oran-latitude-35-meridien",
+     "score": 0.7662,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-oran-rooftop-hotel-melissa",
+     "score": 0.7442,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-le-pacha-bar-royal-hotel",
+     "score": 0.5513,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Lobby bar of the historic Royal Hotel with a signature cocktail list, 'Oran in a glass', built on local flavours; a quiet, upscale place for a drink in the centre.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-oran-le-pub-hotel-oran-bay",
+     "score": 0.5325,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "English-style pub inside the 19-floor former Sheraton tower on the cliff road, now run by Accor as Hotel Oran Bay.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-le-qg-lounge",
+     "score": 0.5125,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.3,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Lounge and tea house in Bir El Djir named in Oran's lounge scene by a 2026 nightlife guide.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-oran-le-modjo-lounge",
+     "score": 0.5125,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.3,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Lounge-restaurant open from 14:00 to 03:00 daily, part of the lounge scene listed in a 2026 nightlife guide.",
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "id": "most-beautiful-restaurants",
+   "title": "Most beautiful restaurants",
+   "scope": "national",
+   "criteria": "Restaurants and fine dining where views, interiors or setting are documented; aesthetic weighted double.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-annaba-al-pesto",
+     "score": 0.9213,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-setif-brezza",
+     "score": 0.755,
+     "components": {
+      "fit": 0.667,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Italian restaurant with tapas on the Four Points' 17th floor, looking out over Sétif; Tripadvisor's top-listed restaurant in the city.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-le-bardo-restaurant",
+     "score": 0.7287,
+     "components": {
+      "fit": 0.667,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Smart, romantic dining room serving traditional Algerian cuisine with a modern touch and an Algerian wine list, near the Bardo Museum.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-el-mordjane-sofitel",
+     "score": 0.6725,
+     "components": {
+      "fit": 0.667,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel restaurant cooking Algerian dishes with French technique, with picture windows over the Jardin d'Essai and a summer terrace.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-algiers-signature-el-biar",
+     "score": 0.6537,
+     "components": {
+      "fit": 0.667,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Upmarket El Biar restaurant with silver decor and Arabic calligraphy, open until 02:00 — a late dinner option.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-holiday-inn-le-101",
+     "score": 0.6462,
+     "components": {
+      "fit": 0.667,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Gourmet restaurant on the 25th floor, 101 m up, serving revisited traditional Algerian dishes with a panoramic view.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-le-ciel-d-oran",
+     "score": 0.5988,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Restaurant listed among the Oran Bay tower's dining rooms (Spanish and Oriental cuisine per Wikipedia) and described by a neighbouring hotel as elegant with bay views.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-oran-le-cliff-four-points",
+     "score": 0.5725,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Cliffside hotel restaurant with views along the Oran coastline, open from breakfast to 22:30.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-constantine-qasar-restaurant",
+     "score": 0.5575,
+     "components": {
+      "fit": 0.35,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Arab-Mediterranean buffet and à la carte restaurant whose breakfast and outdoor seating look out over Constantine.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-annaba-feast",
+     "score": 0.5312,
+     "components": {
+      "fit": 0.35,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "The Sheraton's all-day Mediterranean restaurant with a show kitchen and city views, open 06:30–23:30.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-oran-les-gazelles-arzew",
+     "score": 0.5275,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Seafront fish restaurant toward Arzew where terrace tables sit by the water at sunset; grilled fish, shrimp and paella, about 4,000–6,000 DA for two.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-constantine-al-waha-barbecue",
+     "score": 0.4675,
+     "components": {
+      "fit": 0.2,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Daytime poolside grill by the Marriott's outdoor pool: salads and pizzas on weekdays, a grill menu at weekends, fresh juices.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-constantine-novotel-massinissa",
+     "score": 0.4675,
+     "components": {
+      "fit": 0.2,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Modern hotel restaurant with a terrace: French à la carte at lunch, a dinner buffet and reworked traditional dishes.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-constantine-protea-restaurant",
+     "score": 0.4375,
+     "components": {
+      "fit": 0.35,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "All-day dining restaurant in the Protea by Marriott hotel, described with panoramic city views.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-tlemcen-sebs-garden",
+     "score": 0.4375,
+     "components": {
+      "fit": 0.35,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Upscale restaurant set in gardens in Kiffane; well rated though food quality varies by reviewer.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-romantic",
+   "title": "Best romantic places",
+   "scope": "national",
+   "criteria": "Places sources or researchers mark suitable for couples, with calm or elegant atmosphere and a view or setting.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-timimoun-hotel-gourara",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A Fernand Pouillon hotel in a horseshoe of terraced rooms above the palm grove, looking over the sebkha and dunes, with a pool.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-melika",
+     "score": 0.9175,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A quieter hilltop ksar between Ghardaïa and Beni Isguen, with valley views; a 2025 traveller found no guide was needed.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.885,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.885,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.885,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "score": 0.885,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Plateau above the city with a park, artificial lake, cafés and free cliff-edge paths; the views over Tlemcen and the plain are the best in town, especially at sunset and after dark.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-constantine-sidi-mcid-bridge",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 1912 suspension bridge strung 175 m above the Rhumel gorge; walking across it is the defining Constantine experience.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-constantine-mellah-slimane-footbridge",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 125 m pedestrian-only suspension footbridge (1925), 2.4 m wide and about 100 m above the river, with a lift up to the old town.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-djanet-tadrart-rouge",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-timimoun-sebkha-timimoun",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A dried salt lake below the town with glittering salt crusts, giving an almost lunar foreground to the dunes beyond.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-timimoun-grand-erg-occidental-dunes",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The great dune sea on the town's edge, reached by 4x4 for red dunes, camel rides and sunset.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-tipaza-archaeological-park",
+     "score": 0.8588,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "UNESCO-listed (1982) Punic, Roman and early-Christian ruins spread over about 70 ha on headlands above the sea, with theatre, amphitheatre, baths and basilicas.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-bejaia-place-gueydon",
+     "score": 0.8572,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.889,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The 'balcony of Béjaïa': a colonial-era square overlooking the port and bay, re-paved and reopened in June 2026.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-annaba-al-pesto",
+     "score": 0.8513,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-annaba-corniche",
+     "score": 0.8475,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The seafront from the Cours de la Révolution along boulevard du 1er-Novembre to Chapuis, lined with restaurants, pizzerias and ice-cream sellers and busiest after 20:00.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-rooftops",
+   "title": "Best rooftop experiences",
+   "scope": "national",
+   "criteria": "Rooftop venues or places flagged with a rooftop moment.",
+   "evidence_strength": "moderate",
+   "count": 6,
+   "items": [
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.7725,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-algiers-olya-rooftop-ralf",
+     "score": 0.7192,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel rooftop with a panoramic city view and music every evening: DJ and saxophone Mon–Tue, live music on Thursdays.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-diamond-lounge-el-biar",
+     "score": 0.7004,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Alcohol-free rooftop lounge in El Biar known for city views at dusk, fruit drinks, shisha and burgers.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-golden-tulip-360-rooftop",
+     "score": 0.6929,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Hotel rooftop near the Algiers Opera with panoramic views, light bites and mocktails — an option before or after a show.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-rooftop-hotel-melissa",
+     "score": 0.6742,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-seasons-rooftop-hydra",
+     "score": 0.6479,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "Third-floor café terrace in Hydra with a panoramic city view, serving brunch, set lunches and desserts until 23:00.",
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "id": "best-for-birthdays",
+   "title": "Best places for birthdays",
+   "scope": "national",
+   "criteria": "Group-friendly restaurants, lounges and activities; reservations documented scores higher.",
+   "evidence_strength": "solid",
+   "count": 12,
+   "items": [
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.8204,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.7725,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-djanet-tadrart-rouge",
+     "score": 0.7538,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-annaba-al-pesto",
+     "score": 0.7463,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-algiers-signature-el-biar",
+     "score": 0.7004,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Upmarket El Biar restaurant with silver decor and Arabic calligraphy, open until 02:00 — a late dinner option.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-setif-brezza",
+     "score": 0.6967,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Italian restaurant with tapas on the Four Points' 17th floor, looking out over Sétif; Tripadvisor's top-listed restaurant in the city.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-algiers-sheraton-1001-nuits",
+     "score": 0.6625,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 1.0
+     },
+     "reason": "Late-night live-music club inside the Sheraton resort by the sea, with nightly bands from Algerian songs to rock and pop.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "score": 0.6412,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.3,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "The Sheraton's lounge bar with a DJ stand, dance floor, billiards and sports on TV, open until 02:00 on Thursdays and Fridays.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-constantine-zenith",
+     "score": 0.6404,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "A 3,000-seat glass-fronted concert hall built for Constantine 2015 Arab Capital of Culture; it has hosted Dimajazz nights with Salif Keita.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-djanet-sebiba-festival",
+     "score": 0.6362,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "A Tuareg ritual of sword dances and women's drum songs in the first days of Muharram, peaking at Ashura; UNESCO-listed in 2014.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-annaba-sheraton-hotel",
+     "score": 0.635,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 0.45,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Annaba's largest and newest hotel, home to the 19th-floor Al Pesto, the all-day Feast, a pool bar and the Hugo Lounge Bar with a DJ.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-setif-park-mall-bowling",
+     "score": 0.6237,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Bowling alley in Park Mall's leisure floor, one of the few in eastern Algeria.",
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "id": "best-for-friends",
+   "title": "Best places for friends",
+   "scope": "national",
+   "criteria": "Venues suited to friends and groups: activities, lively terraces, nightlife.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.8904,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.8862,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-djanet-tadrart-rouge",
+     "score": 0.8412,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-timimoun-grand-erg-occidental-dunes",
+     "score": 0.8412,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The great dune sea on the town's edge, reached by 4x4 for red dunes, camel rides and sunset.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-latitude-35-meridien",
+     "score": 0.8362,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-sofitel-bar-oasis",
+     "score": 0.8029,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Art-deco hotel bar with picture windows over the Bay of Algiers and live piano during cocktail hour.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-les-andalouses",
+     "score": 0.7842,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Long sheltered bay about 21–25 km west of Oran with fine sand and clear water; free public beach beside a renovated resort with bungalows, restaurants and paid private sections (about 200–400 DA).",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-annaba-seraidi-village",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain village at about 860–900 m in the Edough oak forest above Annaba, with sea panoramas and a starting point for hikes.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-annaba-rizzi-amor-beach",
+     "score": 0.78,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The town beach at the end of the central seafront walk; the Chapuis 'La Corniche' area comes alive at night with restaurants.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-bejaia-pic-des-singes",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "An 8 km gorge of the Oued Chiffa on the old RN1, with steep rock walls, waterfalls and natural pools in Chréa national park.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-constantine-tiddis",
+     "score": 0.78,
+     "components": {
+      "fit": 0.5,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A Roman castellum terraced up a barren red mountainside, with gate, baths, cisterns, a Mithras sanctuary and the circular mausoleum of Lollius Urbicus.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-scenic",
+   "title": "Best scenic locations",
+   "scope": "national",
+   "criteria": "Viewpoints, waterfronts, beaches, gardens and natural sites with documented views.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-annaba-basilica-saint-augustine",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A hilltop basilica (1881–1900) blending Roman, Byzantine and Moorish styles above the ruins of Hippo, with Carrara marble, stained glass and a relic of Augustine.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-annaba-seraidi-village",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain village at about 860–900 m in the Edough oak forest above Annaba, with sea panoramas and a starting point for hikes.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-bejaia-pic-des-singes",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "An 8 km gorge of the Oued Chiffa on the old RN1, with steep rock walls, waterfalls and natural pools in Chréa national park.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-constantine-tiddis",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A Roman castellum terraced up a barren red mountainside, with gate, baths, cisterns, a Mithras sanctuary and the circular mausoleum of Lollius Urbicus.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-ghardaia",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The largest ksar of the UNESCO-listed M'zab valley, founded around 1048, climbing to a hilltop mosque with a tapering minaret.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The strictest and best-preserved M'zab ksar, walled by a rampart over 1,500 m long, visited only with a local guide from the Bab Charki office.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A defensive tower at the top of Beni Isguen, once used to raise the alarm, with a panorama over the palm grove, ramparts and valley.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-jijel-parc-national-taza",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 3,807-hectare UNESCO biosphere reserve where cork-oak forest and cliffs drop to the sea, home to endangered Barbary macaques.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-setif-djemila-ruins",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "UNESCO-listed (1982) Roman mountain town: forum, Arch of Caracalla, Temple of Septimia, theatre, basilicas and baptistery on a ridge.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-tizi-ouzou-djurdjura-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Kabylie's high limestone range, a national park since 1983 and UNESCO biosphere reserve, with cedar forests, Barbary macaques and peaks above 2,300 m.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-sunset",
+   "title": "Best places for sunset",
+   "scope": "national",
+   "criteria": "Places with a documented sunset moment or west/sea-facing views noted in sources.",
+   "evidence_strength": "solid",
+   "count": 12,
+   "items": [
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-tipaza-archaeological-park",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "UNESCO-listed (1982) Punic, Roman and early-Christian ruins spread over about 70 ha on headlands above the sea, with theatre, amphitheatre, baths and basilicas.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-bejaia-place-gueydon",
+     "score": 0.9272,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.889,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The 'balcony of Béjaïa': a colonial-era square overlooking the port and bay, re-paved and reopened in June 2026.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-annaba-corniche",
+     "score": 0.9175,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The seafront from the Cours de la Révolution along boulevard du 1er-Novembre to Chapuis, lined with restaurants, pizzerias and ice-cream sellers and busiest after 20:00.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-jijel-grand-phare-ras-el-afia",
+     "score": 0.9133,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 19th-century lighthouse on a sharp peninsula west of Jijel whose silhouette makes the neighbouring beach a sunset favourite.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-algiers-notre-dame-dafrique",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Neo-Byzantine basilica (1858–1872) on a 124 m cliff over the Bay of Algiers; its esplanade is one of the city's classic sunset views.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.8862,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-jijel-corniche-jijelienne",
+     "score": 0.88,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "The rocky, forested coast west of Jijel traced by the RN43, lined with coves, beaches and sea views towards Béjaïa.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-oran-front-de-mer",
+     "score": 0.8717,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Palm-lined seafront boulevard on the cliff edge with cafés and ice-cream parlours; terraces fill from about 9 pm in summer and families stroll late, with views to Santa Cruz and the port.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.8675,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.8675,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "id": "best-hidden-gems",
+   "title": "Hidden gems",
+   "scope": "national",
+   "criteria": "Medium/high-confidence places new to Purday's catalogue (no existing_venue_id), outside Algiers, excluding major heritage and religious monuments (which are well known), with a documented view, nature or historic setting and at most three sources. Evidence is thinner by nature.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-blida-parc-national-chrea",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A UNESCO biosphere reserve of Atlas cedar forest in the Blidean Atlas, with Barbary macaques and Algeria's closest snow to Algiers.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-constantine-rhumel-gorges",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The canyon that cuts Constantine's rock in two; the gorge-floor Chemin des Touristes has been closed since 1958, so it is seen from the bridges and the Pont des Chutes.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-djanet-tadrart-rouge",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-timimoun-sebkha-timimoun",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A dried salt lake below the town with glittering salt crusts, giving an almost lunar foreground to the dunes beyond.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-timimoun-grand-erg-occidental-dunes",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The great dune sea on the town's edge, reached by 4x4 for red dunes, camel rides and sunset.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-tizi-ouzou-lalla-khedidja",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "At 2,308 m the highest summit of the Djurdjura and Tell Atlas; a long day's climb from Tikjda through cedars and limestone ridges.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-biskra-balcons-de-ghoufi",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Cliff-side Chaouia villages with cave dwellings above a 3–4 km palm-filled canyon of the Oued Abiod, about 200 m deep; free to visit.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-blida-telepherique-blida-chrea",
+     "score": 0.8537,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 7.2 km gondola from Beni Ali up to Chréa, about 35 minutes, climbing over the Blidean Atlas.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-biskra-gorges-el-kantara",
+     "score": 0.8521,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The 'Mouth of the Desert': a gorge about 40 m wide with 120 m walls, a Roman bridge and an old palm grove where the Aurès open onto the Sahara.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-djanet-tin-merzouga-dunes",
+     "score": 0.8275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Tall, intensely red dunes in the Tadrart, at their most striking at sunset.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-oran-habibas-islands",
+     "score": 0.8275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Marine nature reserve 10–12 km offshore with an 1878 lighthouse and breeding Audouin's gulls and Eleonora's falcons; there is no official boat service, so trips are arranged with fishermen on calm days.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-tipaza-camus-stele",
+     "score": 0.8003,
+     "components": {
+      "fit": 0.867,
+      "aesthetic": 0.778,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Stone erected in 1961 inside the ruins facing the sea and Mount Chenoua, carved with a line from Camus's 'Noces à Tipasa'.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-constantine-cable-car",
+     "score": 0.7754,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Reopened in April 2025 after seven years: 10-person cabins cross the Rhumel gorge from rue Tatache to the northern heights in about 15 minutes.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-djanet-djanet-oasis-oued-idjeriou",
+     "score": 0.7677,
+     "components": {
+      "fit": 0.79,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "An oasis town at about 1,035 m whose palm grove follows the Oued Idjeriou beneath the sandstone Tassili plateau.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-biskra-jardin-landon",
+     "score": 0.7618,
+     "components": {
+      "fit": 0.88,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A colonial-era garden of over 50 rare tree species around Count Landon's villa, where André Gide is said to have begun Les Nourritures terrestres.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-for-tourists",
+   "title": "Best experiences for first-time visitors",
+   "scope": "national",
+   "criteria": "Heritage, districts, museums and landmarks marked suitable for tourists.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+     "score": 0.9738,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "A 15th-century mausoleum-mosque below El Atteuf, said to have inspired Le Corbusier's chapel at Ronchamp.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-annaba-basilica-saint-augustine",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A hilltop basilica (1881–1900) blending Roman, Byzantine and Moorish styles above the ruins of Hippo, with Carrara marble, stained glass and a relic of Augustine.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-constantine-palais-ahmed-bey",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ottoman palace built 1825–1835 for the last bey: three courtyards, orange and palm gardens, cedar doors and 2,000 m² of painted walls.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-constantine-emir-abdelkader-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Opened in 1994, with twin 107 m minarets, a 64 m dome and marble and granite halls for over 15,000 worshippers.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-constantine-tiddis",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A Roman castellum terraced up a barren red mountainside, with gate, baths, cisterns, a Mithras sanctuary and the circular mausoleum of Lollius Urbicus.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-djanet-vache-qui-pleure",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Neolithic bas-relief engravings over 7,000 years old of cattle that seem to shed tears, about 25 km from Djanet.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-ghardaia",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The largest ksar of the UNESCO-listed M'zab valley, founded around 1048, climbing to a hilltop mosque with a tapering minaret.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The strictest and best-preserved M'zab ksar, walled by a rampart over 1,500 m long, visited only with a local guide from the Bab Charki office.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A defensive tower at the top of Beni Isguen, once used to raise the alarm, with a panorama over the palm grove, ramparts and valley.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-setif-djemila-ruins",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "UNESCO-listed (1982) Roman mountain town: forum, Arch of Caracalla, Temple of Septimia, theatre, basilicas and baptistery on a ridge.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-tlemcen-great-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Almoravid mosque founded in 1082, with a ribbed dome completed in 1136 and a brick minaret from 1236; free to visit between prayers in modest dress.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-tlemcen-sidi-boumediene",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Marinid mosque of 1339 with a madrasa where Ibn Khaldun taught, the shrine of the Sufi saint Abu Madyan, a hammam and a sultans' residence, on a slope with city views.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-tlemcen-mansourah",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Remains of a Marinid city and mosque completed in 1301–1302; three sides of its 38 m minaret still stand on open ground, best at sunset and free to visit.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-affordable",
+   "title": "Best affordable outings",
+   "scope": "national",
+   "criteria": "Free or budget (price level 0–1) places with a documented reason to go.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-annaba-basilica-saint-augustine",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A hilltop basilica (1881–1900) blending Roman, Byzantine and Moorish styles above the ruins of Hippo, with Carrara marble, stained glass and a relic of Augustine.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-bejaia-pic-des-singes",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-constantine-palais-ahmed-bey",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ottoman palace built 1825–1835 for the last bey: three courtyards, orange and palm gardens, cedar doors and 2,000 m² of painted walls.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-constantine-emir-abdelkader-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Opened in 1994, with twin 107 m minarets, a 64 m dome and marble and granite halls for over 15,000 worshippers.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-ghardaia",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The largest ksar of the UNESCO-listed M'zab valley, founded around 1048, climbing to a hilltop mosque with a tapering minaret.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The strictest and best-preserved M'zab ksar, walled by a rampart over 1,500 m long, visited only with a local guide from the Bab Charki office.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-setif-djemila-ruins",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "UNESCO-listed (1982) Roman mountain town: forum, Arch of Caracalla, Temple of Septimia, theatre, basilicas and baptistery on a ridge.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-tlemcen-great-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Almoravid mosque founded in 1082, with a ribbed dome completed in 1136 and a brick minaret from 1236; free to visit between prayers in modest dress.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-tlemcen-sidi-boumediene",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Marinid mosque of 1339 with a madrasa where Ibn Khaldun taught, the shrine of the Sufi saint Abu Madyan, a hammam and a sultans' residence, on a slope with city views.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-tlemcen-mansourah",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Remains of a Marinid city and mosque completed in 1301–1302; three sides of its 38 m minaret still stand on open ground, best at sunset and free to visit.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Plateau above the city with a park, artificial lake, cafés and free cliff-edge paths; the views over Tlemcen and the plain are the best in town, especially at sunset and after dark.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-premium",
+   "title": "Best premium experiences",
+   "scope": "national",
+   "criteria": "Price level 3–4 hotels, fine dining, lounges and spas.",
+   "evidence_strength": "solid",
+   "count": 12,
+   "items": [
+    {
+     "place_id": "dz-timimoun-hotel-gourara",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A Fernand Pouillon hotel in a horseshoe of terraced rooms above the palm grove, looking over the sebkha and dunes, with a pool.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-annaba-al-pesto",
+     "score": 0.9213,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-sofitel-bar-oasis",
+     "score": 0.8321,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Art-deco hotel bar with picture windows over the Bay of Algiers and live piano during cocktail hour.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.8321,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.825,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.8162,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-latitude-35-meridien",
+     "score": 0.7925,
+     "components": {
+      "fit": 0.875,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-algiers-le-bardo-restaurant",
+     "score": 0.7871,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Smart, romantic dining room serving traditional Algerian cuisine with a modern touch and an Algerian wine list, near the Bardo Museum.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-algiers-olya-rooftop-ralf",
+     "score": 0.7308,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel rooftop with a panoramic city view and music every evening: DJ and saxophone Mon–Tue, live music on Thursdays.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-annaba-sheraton-hotel",
+     "score": 0.7137,
+     "components": {
+      "fit": 0.725,
+      "aesthetic": 0.45,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Annaba's largest and newest hotel, home to the 19th-floor Al Pesto, the all-day Feast, a pool bar and the Hugo Lounge Bar with a DJ.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-oran-les-ambassadeurs-royal-hotel",
+     "score": 0.6887,
+     "components": {
+      "fit": 0.775,
+      "aesthetic": 0.55,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "The Royal Hotel's gourmet room, mixing local know-how with international dishes; reservations are recommended and it suits business dinners and family occasions.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-constantine-qasar-restaurant",
+     "score": 0.6713,
+     "components": {
+      "fit": 0.675,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Arab-Mediterranean buffet and à la carte restaurant whose breakfast and outdoor seating look out over Constantine.",
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "id": "best-family",
+   "title": "Best family outings",
+   "scope": "national",
+   "criteria": "Places suited to families or young children, excluding venues centred on alcohol or nightlife.",
+   "evidence_strength": "solid",
+   "count": 15,
+   "items": [
+    {
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "32-hectare botanical garden founded in 1832, with avenues of plane trees, dragon trees and giant ficus, a French and an English garden, and a small zoo.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-jijel-grottes-merveilleuses",
+     "score": 0.9133,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone caves found in 1917 while cutting the coast road, with stalactites and stalagmites at a steady 18°C; over a million summer visitors.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-tizi-ouzou-tikjda",
+     "score": 0.88,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain station at about 1,500 m in the Djurdjura run by a national sports and leisure centre, base for cedar walks and the Lalla Khedidja climb.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-oran-les-andalouses",
+     "score": 0.8717,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Long sheltered bay about 21–25 km west of Oran with fine sand and clear water; free public beach beside a renovated resort with bungalows, restaurants and paid private sections (about 200–400 DA).",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-tlemcen-beni-add-caves",
+     "score": 0.8717,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Lit show cave near Aïn Fezza with about 600 m of guided passages at a steady 13 °C, a first chamber up to 18 m high and large stalagmites; 50 DA plus 30 DA for a guide in 2023.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-blida-ruisseau-des-singes",
+     "score": 0.855,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A stream crossing the gorge road where free-living Barbary macaques gather around the inn terraces.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-annaba-seraidi-village",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain village at about 860–900 m in the Edough oak forest above Annaba, with sea panoramas and a starting point for hikes.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-bejaia-pic-des-singes",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "An 8 km gorge of the Oued Chiffa on the old RN1, with steep rock walls, waterfalls and natural pools in Chréa national park.",
+     "rank": 10
+    },
+    {
+     "place_id": "dz-constantine-palais-ahmed-bey",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ottoman palace built 1825–1835 for the last bey: three courtyards, orange and palm gardens, cedar doors and 2,000 m² of painted walls.",
+     "rank": 11
+    },
+    {
+     "place_id": "dz-jijel-parc-national-taza",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 3,807-hectare UNESCO biosphere reserve where cork-oak forest and cliffs drop to the sea, home to endangered Barbary macaques.",
+     "rank": 12
+    },
+    {
+     "place_id": "dz-tizi-ouzou-djurdjura-national-park",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Kabylie's high limestone range, a national park since 1983 and UNESCO biosphere reserve, with cedar forests, Barbary macaques and peaks above 2,300 m.",
+     "rank": 13
+    },
+    {
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "score": 0.85,
+     "components": {
+      "fit": 0.7,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Plateau above the city with a park, artificial lake, cafés and free cliff-edge paths; the views over Tlemcen and the plain are the best in town, especially at sunset and after dark.",
+     "rank": 14
+    },
+    {
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "score": 0.83,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 47-hectare park opened in 1985 with rides, a Ferris wheel, a small zoo, two lakes with pedal boats and the Byzantine citadel inside.",
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "top-picks-algiers",
+   "title": "Top picks in Algiers",
+   "scope": "algiers",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "32-hectare botanical garden founded in 1832, with avenues of plane trees, dragon trees and giant ficus, a French and an English garden, and a small zoo.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-algiers-notre-dame-dafrique",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Neo-Byzantine basilica (1858–1872) on a 124 m cliff over the Bay of Algiers; its esplanade is one of the city's classic sunset views.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-algiers-maqam-echahid",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "96 m concrete memorial opened in 1982 on the heights of Algiers, overlooking the Hamma and the Jardin d'Essai, with the Museum of El Mujahid below its esplanade.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-algiers-palais-des-rais-bastion-23",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Corsair-era palaces by the sea at the foot of the Casbah, now an arts and culture centre (open since 1994) with a sea-view terrace.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-algiers-casbah",
+     "score": 0.8762,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.175
+     },
+     "reason": "UNESCO-listed (1992) Ottoman-era medina climbing from the sea to the Citadel, with palaces, mosques and terraces that mostly look over the bay.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-algiers-place-el-kettani",
+     "score": 0.8438,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Redeveloped Bab El Oued seafront square with walking paths, play areas and sports fields, next to Qaâ Essour beach.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-algiers-sofitel-bar-oasis",
+     "score": 0.8321,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Art-deco hotel bar with picture windows over the Bay of Algiers and live piano during cocktail hour.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-algiers-pianopiano",
+     "score": 0.8321,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Portuguese-themed restaurant-bar under the pines of Bois des Arcades, with a terrace, an indoor bar and party evenings.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-algiers-dar-mustapha-pacha",
+     "score": 0.8012,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "1798 palace holding about half a million antique tiles, an Italian marble fountain and cedar doors; now the capital's calligraphy museum.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-algiers-djamaa-el-djazair",
+     "score": 0.8012,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "Mosque complex on the bay whose 265 m minaret — described as the world's tallest — carries an observation deck at the top.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-annaba",
+   "title": "Top picks in Annaba",
+   "scope": "annaba",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-annaba-basilica-saint-augustine",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A hilltop basilica (1881–1900) blending Roman, Byzantine and Moorish styles above the ruins of Hippo, with Carrara marble, stained glass and a relic of Augustine.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-annaba-seraidi-village",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain village at about 860–900 m in the Edough oak forest above Annaba, with sea panoramas and a starting point for hikes.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-annaba-al-pesto",
+     "score": 0.9213,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.475
+     },
+     "reason": "Italian restaurant on the Sheraton's 19th floor with an open kitchen, indoor and outdoor seating and views over Annaba's harbour.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-annaba-corniche",
+     "score": 0.8912,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The seafront from the Cours de la Révolution along boulevard du 1er-Novembre to Chapuis, lined with restaurants, pizzerias and ice-cream sellers and busiest after 20:00.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-annaba-seraidi-cable-car",
+     "score": 0.8275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "A 4,150 m cable car, put back into service in 2025, climbing from Annaba to Seraïdi on the Edough massif in about 20 minutes.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-annaba-cap-de-garde-lighthouse",
+     "score": 0.8081,
+     "components": {
+      "fit": 0.889,
+      "aesthetic": 0.778,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "An 1884 lighthouse on the cape at the far end of the corniche, its light 143 m above the sea, where the evening seafront drive ends.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-annaba-rizzi-amor-beach",
+     "score": 0.8062,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The town beach at the end of the central seafront walk; the Chapuis 'La Corniche' area comes alive at night with restaurants.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-annaba-hippo-regius-ruins",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Ruins of the Roman city where Saint Augustine was bishop and died in 430: forum, theatre, baths, villas, columns and mosaics below the basilica.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-annaba-ain-achir-beach",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "One of Annaba's main swimming beaches on the corniche, which has hosted open-air summer evening concerts.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-annaba-saint-cloud-beach",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Corniche beach with a small children's play park, also used for open-air summer evening galas.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-bejaia",
+   "title": "Top picks in Béjaïa",
+   "scope": "bejaia",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-bejaia-gouraya-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 2,080-hectare coastal park above Béjaïa, a UNESCO biosphere reserve since 2004, with cliff trails, Barbary macaques and free entry.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone cape whose lighthouse stands about 220 m above the sea, described as the highest natural-site lighthouse; viewed from the belvedere.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-bejaia-pic-des-singes",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ridge lookout above Cap Carbon where Barbary macaques are often seen along the trail; a 1.5–2 h round-trip walk.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-bejaia-fort-gouraya",
+     "score": 0.9078,
+     "components": {
+      "fit": 0.944,
+      "aesthetic": 0.889,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 16th-century Spanish fort on the 660 m summit of Mount Gouraya, reached on foot, with views over Béjaïa and the coast.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-bejaia-place-gueydon",
+     "score": 0.9078,
+     "components": {
+      "fit": 0.944,
+      "aesthetic": 0.889,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The 'balcony of Béjaïa': a colonial-era square overlooking the port and bay, re-paved and reopened in June 2026.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-bejaia-cap-aokas",
+     "score": 0.8092,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Headland about 200 m above the bay of Aokas: a 30-minute climb for the view, and the launch point for tandem paragliding flights that land on the beach.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-bejaia-yemma-gouraya-shrine",
+     "score": 0.795,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "The tomb of Yemma Gouraya, the city's patron saint, sits beside the summit fort and is a long-standing pilgrimage site.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-bejaia-kalaa-ait-abbas",
+     "score": 0.7425,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Ruined citadel-capital of the 16th-century Kingdom of Ait Abbas on a 1,000 m plateau in the Bibans, about 60 km south-west of Béjaïa.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-bejaia-les-aiguades",
+     "score": 0.7383,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Small pebble cove below Gouraya park with clear water and tables facing the bay; start or end point of coastal walks.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-bejaia-kefrida-falls",
+     "score": 0.7331,
+     "components": {
+      "fit": 0.889,
+      "aesthetic": 0.778,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Three falls on the Kefrida stream about 4 km north of Taskriout; the 44 m lower fall beside the road has a pool where people swim.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-biskra",
+   "title": "Top picks in Biskra",
+   "scope": "biskra",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 7,
+   "items": [
+    {
+     "place_id": "dz-biskra-balcons-de-ghoufi",
+     "score": 0.9025,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Cliff-side Chaouia villages with cave dwellings above a 3–4 km palm-filled canyon of the Oued Abiod, about 200 m deep; free to visit.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-biskra-mosquee-sidi-okba",
+     "score": 0.8579,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Founded around 686 around the tomb of Uqba ibn Nafi and described as Algeria's oldest Islamic monument, with palm-trunk columns and a carved wooden door.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-biskra-gorges-el-kantara",
+     "score": 0.8579,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The 'Mouth of the Desert': a gorge about 40 m wide with 120 m walls, a Roman bridge and an old palm grove where the Aurès open onto the Sahara.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-biskra-jardin-landon",
+     "score": 0.7687,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A colonial-era garden of over 50 rare tree species around Count Landon's villa, where André Gide is said to have begun Les Nourritures terrestres.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-biskra-jardin-1er-novembre-1954",
+     "score": 0.6525,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "A city garden reopened in March 2024 after six months of works, with new fountains, lighting and children's play equipment.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-biskra-oasis-tolga",
+     "score": 0.6412,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Palm groves famed for Deglet Nour dates, west of Biskra.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-biskra-hammam-salihine",
+     "score": 0.5887,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A hot spring at about 46°C known since Roman times, with collective pools, medical care spaces, two simple hotels and over 70 bungalows.",
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "id": "top-picks-blida",
+   "title": "Top picks in Blida",
+   "scope": "blida",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 9,
+   "items": [
+    {
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "An 8 km gorge of the Oued Chiffa on the old RN1, with steep rock walls, waterfalls and natural pools in Chréa national park.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-blida-parc-national-chrea",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A UNESCO biosphere reserve of Atlas cedar forest in the Blidean Atlas, with Barbary macaques and Algeria's closest snow to Algiers.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-blida-telepherique-blida-chrea",
+     "score": 0.8537,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 7.2 km gondola from Beni Ali up to Chréa, about 35 minutes, climbing over the Blidean Atlas.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-blida-ruisseau-des-singes",
+     "score": 0.785,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A stream crossing the gorge road where free-living Barbary macaques gather around the inn terraces.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-blida-place-1er-novembre-ettout",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Blida's central square, the old place d'armes, with a restored octagonal music kiosk around a large palm and a water channel.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-blida-mausolee-sidi-ahmed-el-kebir",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "The tomb of the 16th-century founder of Blida, who settled Andalusian families here; a pilgrimage site.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-blida-station-chrea",
+     "score": 0.6038,
+     "components": {
+      "fit": 0.675,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "A mountain station at about 1,550 m where natural snow falls in winter; crowds from Algiers arrive whenever it snows.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-blida-pic-abdelkader-kef-chrea",
+     "score": 0.525,
+     "components": {
+      "fit": 0.675,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "The highest points of the Chréa area, Pic Abdelkader (1,629 m) and Kef Chréa (1,497 m), reached on park trails such as the Col des Fougères.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-blida-auberge-ruisseau-des-singes",
+     "score": 0.4875,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "A rustic inn with shaded terraces and water channels at the mouth of a wooded ravine, where visitors lunch by the stream among the macaques.",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "id": "top-picks-boumerdes",
+   "title": "Top picks in Boumerdès",
+   "scope": "boumerdes",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "moderate",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-boumerdes-casbah-of-dellys",
+     "score": 0.8133,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Largely 16th-century Ottoman old town of about 200–250 historic houses above the sea, damaged in 2003 and under restoration since 2007–2009.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-boumerdes-cap-bengut-lighthouse",
+     "score": 0.79,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Lighthouse on the headland about 2 km east of the Dellys casbah, 63 m above the sea.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-boumerdes-seafront",
+     "score": 0.7121,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "The city-centre promenade along a 2 km sandy beach, refreshed in 2024, lined with ice-cream shops, pizzerias and restaurants and busy on summer evenings.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-boumerdes-central-beach",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Wide, shallow sandy beach in the city centre with showers, loungers, a café and lifeguards in season.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-boumerdes-zemmouri-el-bahri",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Popular seaside resort, formerly Courbet Marine, with tourist complexes and a recreational forest close to the sea.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-boumerdes-corso-forest",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Pine forest just over 2 ha with 600 m of beach frontage 3 km west of Boumerdès, with paths, play areas and pony rides.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-boumerdes-port-of-dellys",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Fishing and commercial port below the casbah, with an old Turkish harbour under Cap Bengut.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-boumerdes-cap-djinet",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Cape about 50 km east of Algiers with a fishing port and wild beaches.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-boumerdes-le-figuier-beach",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Family beach east of the city with fish restaurants nearby.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-boumerdes-sghirat-beach",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Developed beach about 1.5 km long at Thénia, between El Karma and Zemmouri.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-constantine",
+   "title": "Top picks in Constantine",
+   "scope": "constantine",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-constantine-monument-aux-morts",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-constantine-palais-ahmed-bey",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ottoman palace built 1825–1835 for the last bey: three courtyards, orange and palm gardens, cedar doors and 2,000 m² of painted walls.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-constantine-emir-abdelkader-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Opened in 1994, with twin 107 m minarets, a 64 m dome and marble and granite halls for over 15,000 worshippers.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-constantine-tiddis",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A Roman castellum terraced up a barren red mountainside, with gate, baths, cisterns, a Mithras sanctuary and the circular mausoleum of Lollius Urbicus.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-constantine-sidi-mcid-bridge",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 1912 suspension bridge strung 175 m above the Rhumel gorge; walking across it is the defining Constantine experience.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-constantine-mellah-slimane-footbridge",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 125 m pedestrian-only suspension footbridge (1925), 2.4 m wide and about 100 m above the river, with a lift up to the old town.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-constantine-rhumel-gorges",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The canyon that cuts Constantine's rock in two; the gorge-floor Chemin des Touristes has been closed since 1958, so it is seen from the bridges and the Pont des Chutes.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-constantine-sidi-rached-viaduct",
+     "score": 0.8815,
+     "components": {
+      "fit": 0.944,
+      "aesthetic": 0.889,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 27-arch stone and concrete viaduct from 1912, 450 m long, linking the old town to the station over the gorge.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-constantine-cirta-museum",
+     "score": 0.83,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 1.0
+     },
+     "reason": "Opened 1930–31, it holds finds from Constantine and Tiddis, including the bronze winged Victory found in the Casbah in 1855, plus Orientalist paintings.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-constantine-bab-el-kantara-bridge",
+     "score": 0.8175,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "The gorge's oldest crossing point, rebuilt in 1792, 1863 and 1952, 125 m above the river beside the railway station.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-djanet",
+   "title": "Top picks in Djanet",
+   "scope": "djanet",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 8,
+   "items": [
+    {
+     "place_id": "dz-djanet-vache-qui-pleure",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Neolithic bas-relief engravings over 7,000 years old of cattle that seem to shed tears, about 25 km from Djanet.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-djanet-tassili-n-ajjer-plateau",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A UNESCO World Heritage sandstone plateau of about 72,000 km² with over 15,000 prehistoric paintings and engravings, hiked from Djanet.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-djanet-tadrart-rouge",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A southern extension of the Tassili with red dunes, wind-carved arches, canyons and rock art over 10,000 years old, explored by 4x4 from Djanet.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-djanet-tin-merzouga-dunes",
+     "score": 0.8275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Tall, intensely red dunes in the Tadrart, at their most striking at sunset.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-djanet-djanet-oasis-oued-idjeriou",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "An oasis town at about 1,035 m whose palm grove follows the Oued Idjeriou beneath the sandstone Tassili plateau.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-djanet-erg-admer",
+     "score": 0.7162,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The nearest dune field to Djanet, about 20 km wide and 100 km long, running from the Tassili towards the Ténéré.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-djanet-sebiba-festival",
+     "score": 0.6975,
+     "components": {
+      "fit": 0.675,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "A Tuareg ritual of sword dances and women's drum songs in the first days of Muharram, peaking at Ashura; UNESCO-listed in 2014.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-djanet-canyon-essendilene",
+     "score": 0.5137,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A canyon with a permanent guelta (water pool) and oleanders, an uninhabited oasis on Tassili trekking routes.",
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "id": "top-picks-ghardaia",
+   "title": "Top picks in Ghardaïa",
+   "scope": "ghardaia",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+     "score": 0.9738,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "A 15th-century mausoleum-mosque below El Atteuf, said to have inspired Le Corbusier's chapel at Ronchamp.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-ghardaia",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The largest ksar of the UNESCO-listed M'zab valley, founded around 1048, climbing to a hilltop mosque with a tapering minaret.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "The strictest and best-preserved M'zab ksar, walled by a rampart over 1,500 m long, visited only with a local guide from the Bab Charki office.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A defensive tower at the top of Beni Isguen, once used to raise the alarm, with a panorama over the palm grove, ramparts and valley.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-ghardaia-grande-mosquee-ghardaia",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The hilltop mosque whose tall, tapering pyramid-shaped minaret is the landmark of the whole M'zab valley skyline.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-melika",
+     "score": 0.8912,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A quieter hilltop ksar between Ghardaïa and Beni Isguen, with valley views; a 2025 traveller found no guide was needed.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-bounoura",
+     "score": 0.87,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A quiet hilltop ksar where the M'zab and Oued Azouil wadis meet, with curving lanes, an old Great Mosque and good viewpoints.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-el-atteuf",
+     "score": 0.8512,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 1.0
+     },
+     "reason": "The oldest ksar of the M'zab, founded in 1012 by Sheikh Khalifa bin Abghour, at the downstream end of the valley.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-metlili",
+     "score": 0.825,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "A national-heritage ksar (classed 1982) on a rocky knoll 40 km south of Ghardaïa, home each spring to the Mehri camel festival.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-ghardaia-ksar-tafilelt-tajdite",
+     "score": 0.7637,
+     "components": {
+      "fit": 0.775,
+      "aesthetic": 0.55,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A new ksar of 1,050 homes begun in 1997 by the non-profit Amidoul foundation, built in Mozabite style with bioclimatic design.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-jijel",
+   "title": "Top picks in Jijel",
+   "scope": "jijel",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-jijel-parc-national-taza",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 3,807-hectare UNESCO biosphere reserve where cork-oak forest and cliffs drop to the sea, home to endangered Barbary macaques.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-jijel-grottes-merveilleuses",
+     "score": 0.8842,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Limestone caves found in 1917 while cutting the coast road, with stalactites and stalagmites at a steady 18°C; over a million summer visitors.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-jijel-grand-phare-ras-el-afia",
+     "score": 0.8842,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 19th-century lighthouse on a sharp peninsula west of Jijel whose silhouette makes the neighbouring beach a sunset favourite.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-jijel-corniche-jijelienne",
+     "score": 0.88,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "The rocky, forested coast west of Jijel traced by the RN43, lined with coves, beaches and sea views towards Béjaïa.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-jijel-plage-grand-phare",
+     "score": 0.795,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "A curved, roughly 2 km fine-sand beach beside the lighthouse, one of 22 supervised beaches and a summer favourite.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-jijel-statue-pecheur-place-republique",
+     "score": 0.7162,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "A bronze of a fisherman mending his net by sculptor Guglielmi, under old plane trees in front of the town hall.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-jijel-plage-el-aouana",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "A sand-and-stone beach at El Aouana and the departure point for boat trips to the island offshore.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-jijel-plage-bazoul",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "About 23 km of continuous fine sand on the east coast from Bazoul to Beni Belaid, where forest meets the beach.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-jijel-la-crique",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "A small rocky cove seen from a bend in the RN43, crowded in summer, where young swimmers dive from the rocks.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-jijel-front-de-mer-kotama",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Jijel's town beach and promenade, busy with families on summer nights, with terraces, pizzerias, craft tents and play areas.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-oran",
+   "title": "Top picks in Oran",
+   "scope": "oran",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-oran-santa-cruz-fort",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Spanish fortress built 1577–1604 about 400 m up Djebel Murdjadjo, with a 360° panorama over the bay, the port and the old town; sunset is the favourite time.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-santa-cruz-chapel",
+     "score": 0.87,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Pilgrimage chapel built after the 1847 cholera epidemic, a short walk from the fort, with a tower topped by a large Virgin statue; restored and reopened in 2018.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-oran-habibas-islands",
+     "score": 0.8275,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Marine nature reserve 10–12 km offshore with an 1878 lighthouse and breeding Audouin's gulls and Eleonora's falcons; there is no official boat service, so trips are arranged with fishermen on calm days.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "score": 0.825,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Hotel café-bar with craft cocktails and tapas and a breezy patio that faces the sunset over the Oran shore; drinks with or without alcohol.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "score": 0.8162,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-oran-front-de-mer",
+     "score": 0.8133,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Palm-lined seafront boulevard on the cliff edge with cafés and ice-cream parlours; terraces fill from about 9 pm in summer and families stroll late, with views to Santa Cruz and the port.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-oran-les-andalouses",
+     "score": 0.8133,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Long sheltered bay about 21–25 km west of Oran with fine sand and clear water; free public beach beside a renovated resort with bungalows, restaurants and paid private sections (about 200–400 DA).",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-oran-latitude-35-meridien",
+     "score": 0.7925,
+     "components": {
+      "fit": 0.875,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-oran-theatre-abdelkader-alloula",
+     "score": 0.7871,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Early-20th-century theatre on Place du 1er Novembre, described as one of the most beautiful in Algeria, still staging productions.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-oran-hassan-pasha-mosque",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Ornate mosque built in 1797 with a minaret seen from afar; visits are in the morning, not on Fridays, and the building is somewhat dilapidated.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-setif",
+   "title": "Top picks in Sétif",
+   "scope": "setif",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-setif-djemila-ruins",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "UNESCO-listed (1982) Roman mountain town: forum, Arch of Caracalla, Temple of Septimia, theatre, basilicas and baptistery on a ridge.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-setif-ain-el-fouara",
+     "score": 0.8606,
+     "components": {
+      "fit": 0.889,
+      "aesthetic": 0.778,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Sétif's emblem: an 1898 white-marble fountain statue by Francis de Saint-Vidal in the middle of Place de l'Indépendance, fed by a spring.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-setif-djemila-museum",
+     "score": 0.8579,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Site museum with about 1,700 m² of mosaics on floors and walls, including the Legend of Dionysos and the 10 m Mosaic of the Donkey.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-setif-brezza",
+     "score": 0.8133,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Italian restaurant with tapas on the Four Points' 17th floor, looking out over Sétif; Tripadvisor's top-listed restaurant in the city.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-setif-national-archaeology-museum",
+     "score": 0.785,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "One of Algeria's better museums per Lonely Planet: Roman mosaics including a Triumph of Dionysos with the only known Roman North African giraffe.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "score": 0.7425,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "A 47-hectare park opened in 1985 with rides, a Ferris wheel, a small zoo, two lakes with pedal boats and the Byzantine citadel inside.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-setif-jardin-epigraphique",
+     "score": 0.7162,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "The former Jardin d'Orléans, now displaying Roman stelae, carved stones and inscriptions among the trees.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-setif-byzantine-citadel",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Remains of the Byzantine citadel, with its west and south walls still standing, inside Sétif's amusement park.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-setif-el-atik-mosque",
+     "score": 0.6787,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Built around 1845 in Ottoman style near Aïn El Fouara, described by Routard as the region's oldest Muslim place of worship.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-setif-park-mall",
+     "score": 0.5887,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A 14-floor mall opened in 2016 with two 85 m towers, a hypermarket, panoramic restaurants, a bowling hall, an ice rink and a 7D cinema.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-timimoun",
+   "title": "Top picks in Timimoun",
+   "scope": "timimoun",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 9,
+   "items": [
+    {
+     "place_id": "dz-timimoun-ksar-timimoun",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The still-inhabited ochre earthen ksar of the 'red oasis', a maze of shaded rammed-earth lanes above the palm grove and sebkha.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-timimoun-sebkha-timimoun",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "A dried salt lake below the town with glittering salt crusts, giving an almost lunar foreground to the dunes beyond.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-timimoun-grand-erg-occidental-dunes",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "The great dune sea on the town's edge, reached by 4x4 for red dunes, camel rides and sunset.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-timimoun-foggaras",
+     "score": 0.8062,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Ancient underground galleries that tap groundwater and share it out to the gardens through comb-like distributors; visits only with a local guide.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-timimoun-palmeraie-timimoun",
+     "score": 0.7537,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "A large palm grove with fruit trees, irrigated by foggaras, that forms the green belt around the town.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-timimoun-ksar-ighzer",
+     "score": 0.7425,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "A hilltop ksar on the route of the ksour with an impressive cave and wide views over the oasis.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-timimoun-sbua-zawiya-sidi-el-hadj-belkacem",
+     "score": 0.6713,
+     "components": {
+      "fit": 0.675,
+      "aesthetic": 0.35,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "A week-long pilgrimage for the Prophet's birthday (Mawlid), inscribed by UNESCO in 2015, ending on the seventh day before the saint's mausoleum.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-timimoun-hotel-oasis-rouge",
+     "score": 0.5887,
+     "components": {
+      "fit": 0.75,
+      "aesthetic": 0.5,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "An early-1900s building with arched halls and a decorated courtyard, now an arts and culture centre with exhibitions; a small fossil museum next door.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-timimoun-marche-traditionnel",
+     "score": 0.4875,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "The central market for local crafts, Berber jewellery, carpets and pottery.",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "id": "top-picks-tipaza",
+   "title": "Top picks in Tipaza",
+   "scope": "tipaza",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-tipaza-archaeological-park",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "UNESCO-listed (1982) Punic, Roman and early-Christian ruins spread over about 70 ha on headlands above the sea, with theatre, amphitheatre, baths and basilicas.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-tipaza-royal-mausoleum",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Circular stone tomb from about 3 BC on a 261 m ridge above the Mitidja, some 30 m high, traditionally linked to Juba II and Cleopatra Selene.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-tipaza-basilica-saint-salsa",
+     "score": 0.865,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Early-Christian basilica on Tipasa's eastern hill beside a large Punic necropolis, outside the ancient walls.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-tipaza-camus-stele",
+     "score": 0.8081,
+     "components": {
+      "fit": 0.889,
+      "aesthetic": 0.778,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Stone erected in 1961 inside the ruins facing the sea and Mount Chenoua, carved with a line from Camus's 'Noces à Tipasa'.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-tipaza-fishing-port",
+     "score": 0.7687,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Small working port of traditional boats with restaurants around it and occasional boat trips; a natural stop after the ruins.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-tipaza-lighthouse",
+     "score": 0.7637,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "1867 lighthouse on the Tipaza headland, 34 m above the sea.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-tipaza-cherchell-lighthouse",
+     "score": 0.7637,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Stone lighthouse over the former Roman port that sheltered Rome's Mauretanian fleet, now partly silted.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-tipaza-museum",
+     "score": 0.7587,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Museum opened in 1955 a short walk from the ruins, showing Roman and Byzantine finds and villa mosaics.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-tipaza-cherchell-museum",
+     "score": 0.7587,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Museum of ancient Caesarea, Juba II's capital, holding some of the finest Greek and Roman statues and mosaics found in Africa; 20 km west of Tipaza.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-tipaza-mount-chenoua",
+     "score": 0.7567,
+     "components": {
+      "fit": 0.917,
+      "aesthetic": 0.833,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "The massif west of Tipaza, with trails to the summit taking a few hours and coastal views; its foothills suit cycling.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-tizi-ouzou",
+   "title": "Top picks in Tizi Ouzou",
+   "scope": "tizi-ouzou",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "moderate",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-tizi-ouzou-djurdjura-national-park",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Kabylie's high limestone range, a national park since 1983 and UNESCO biosphere reserve, with cedar forests, Barbary macaques and peaks above 2,300 m.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-tizi-ouzou-lalla-khedidja",
+     "score": 0.9287,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "At 2,308 m the highest summit of the Djurdjura and Tell Atlas; a long day's climb from Tikjda through cedars and limestone ridges.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-tizi-ouzou-tikjda",
+     "score": 0.88,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain station at about 1,500 m in the Djurdjura run by a national sports and leisure centre, base for cedar walks and the Lalla Khedidja climb.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-tizi-ouzou-lac-agoulmime",
+     "score": 0.88,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "One of Algeria's rare high-altitude lakes, ringed by Djurdjura peaks, on the 4-hour trek between Tikjda and Tala Guilef.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-tizi-ouzou-tigzirt-roman-ruins",
+     "score": 0.7687,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Remains of Roman Iomnium in the centre of seaside Tigzirt — mosaics, baths and column fragments — 40 km from Tizi Ouzou.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-tizi-ouzou-tigzirt-islet",
+     "score": 0.7637,
+     "components": {
+      "fit": 0.925,
+      "aesthetic": 0.85,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "The small island that gave Tigzirt its name, off the fishing port.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-tizi-ouzou-taourirt-mimoun",
+     "score": 0.7425,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.35
+     },
+     "reason": "Ath Yenni hill village of stone houses and olive groves, birthplace of the writer Mouloud Mammeri.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-tizi-ouzou-beni-yenni-silver",
+     "score": 0.7312,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.7
+     },
+     "reason": "Mountain commune at about 900 m, 35 km from Tizi Ouzou, known for enamelled, coral-set silver jewellery made in family workshops.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-tizi-ouzou-azeffoun-port",
+     "score": 0.705,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Busy fishing port, awarded a Pavillon Bleu for cleanliness in 2016, below the Cap Corbelin lighthouse.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-tizi-ouzou-taksebt-dam",
+     "score": 0.695,
+     "components": {
+      "fit": 0.875,
+      "aesthetic": 0.75,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.175
+     },
+     "reason": "A 76 m dam built 1993–2002 near Irdjen, with a reservoir backed by the often snow-capped Djurdjura.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "top-picks-tlemcen",
+   "title": "Top picks in Tlemcen",
+   "scope": "tlemcen",
+   "criteria": "Best overall places in the city: confidence, evidence depth, setting and distinctiveness; hotels excluded (listed separately).",
+   "evidence_strength": "solid",
+   "count": 10,
+   "items": [
+    {
+     "place_id": "dz-tlemcen-great-mosque",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Almoravid mosque founded in 1082, with a ribbed dome completed in 1136 and a brick minaret from 1236; free to visit between prayers in modest dress.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-tlemcen-sidi-boumediene",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Marinid mosque of 1339 with a madrasa where Ibn Khaldun taught, the shrine of the Sufi saint Abu Madyan, a hammam and a sultans' residence, on a slope with city views.",
+     "rank": 2
+    },
+    {
+     "place_id": "dz-tlemcen-mansourah",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Remains of a Marinid city and mosque completed in 1301–1302; three sides of its 38 m minaret still stand on open ground, best at sunset and free to visit.",
+     "rank": 3
+    },
+    {
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "score": 0.955,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Plateau above the city with a park, artificial lake, cafés and free cliff-edge paths; the views over Tlemcen and the plain are the best in town, especially at sunset and after dark.",
+     "rank": 4
+    },
+    {
+     "place_id": "dz-tlemcen-honaine",
+     "score": 0.8888,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Former Zayyanid port about 60 km from Tlemcen with ramparts, a casbah and watchtower (a classified site since 1982) above beaches including Tafsout, Agla and Bni Kheled.",
+     "rank": 5
+    },
+    {
+     "place_id": "dz-tlemcen-el-mechouar",
+     "score": 0.87,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Zayyanid royal citadel begun in 1248; one palace was rebuilt in 2010–2011, and short guided visits and a small traditional-costume museum are offered.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-tlemcen-beni-add-caves",
+     "score": 0.8133,
+     "components": {
+      "fit": 0.833,
+      "aesthetic": 0.667,
+      "aesthetic_basis": "scored",
+      "confidence": 1.0,
+      "evidence_depth": 0.7
+     },
+     "reason": "Lit show cave near Aïn Fezza with about 600 m of guided passages at a steady 13 °C, a first chamber up to 18 m high and large stalagmites; 50 DA plus 30 DA for a guide in 2023.",
+     "rank": 7
+    },
+    {
+     "place_id": "dz-tlemcen-grand-bassin",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "14th-century reservoir and park at the foot of the cable car where people stroll in the evening; reviewers note upkeep is poor.",
+     "rank": 8
+    },
+    {
+     "place_id": "dz-tlemcen-marsa-ben-mhidi-beach",
+     "score": 0.78,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.525
+     },
+     "reason": "Busy equipped town beach of fine sand beside the Moroccan border, with lifeguards and rentals; the town's three beaches (centre, Moscarda 1 and 2) cover almost 2 km.",
+     "rank": 9
+    },
+    {
+     "place_id": "dz-tlemcen-nedroma",
+     "score": 0.7537,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.35
+     },
+     "reason": "Almohad-founded town 77 km from Tlemcen with a historic Great Mosque; on UNESCO's tentative list since 2002.",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "id": "best-weekend-destinations",
+   "title": "Best weekend destinations",
+   "scope": "national",
+   "criteria": "Cities ranked by depth of high-confidence sights (60%), recorded hotels (20%) and recorded dining (20%). Measures how well Purday can plan a weekend there today, not how good the city is.",
+   "evidence_strength": "moderate",
+   "count": 15,
+   "items": [
+    {
+     "city": "constantine",
+     "score": 0.933,
+     "high_confidence_sights": 13,
+     "hotels_recorded": 2,
+     "dining_recorded": 7,
+     "anchor_place_ids": [
+      "dz-constantine-sidi-mcid-bridge",
+      "dz-constantine-mellah-slimane-footbridge",
+      "dz-constantine-monument-aux-morts",
+      "dz-constantine-rhumel-gorges"
+     ],
+     "rank": 1
+    },
+    {
+     "city": "annaba",
+     "score": 0.813,
+     "high_confidence_sights": 10,
+     "hotels_recorded": 2,
+     "dining_recorded": 2,
+     "anchor_place_ids": [
+      "dz-annaba-basilica-saint-augustine",
+      "dz-annaba-seraidi-village",
+      "dz-annaba-corniche",
+      "dz-annaba-cap-de-garde-lighthouse"
+     ],
+     "rank": 2
+    },
+    {
+     "city": "ghardaia",
+     "score": 0.8,
+     "high_confidence_sights": 10,
+     "hotels_recorded": 4,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-ghardaia-ksar-ghardaia",
+      "dz-ghardaia-grande-mosquee-ghardaia",
+      "dz-ghardaia-ksar-beni-isguen",
+      "dz-ghardaia-bordj-boulila"
+     ],
+     "rank": 3
+    },
+    {
+     "city": "tlemcen",
+     "score": 0.8,
+     "high_confidence_sights": 11,
+     "hotels_recorded": 0,
+     "dining_recorded": 8,
+     "anchor_place_ids": [
+      "dz-tlemcen-great-mosque",
+      "dz-tlemcen-sidi-boumediene",
+      "dz-tlemcen-mansourah",
+      "dz-tlemcen-lalla-setti-plateau"
+     ],
+     "rank": 4
+    },
+    {
+     "city": "oran",
+     "score": 0.62,
+     "high_confidence_sights": 7,
+     "hotels_recorded": 0,
+     "dining_recorded": 15,
+     "anchor_place_ids": [
+      "dz-oran-santa-cruz-fort",
+      "dz-oran-santa-cruz-chapel",
+      "dz-oran-front-de-mer",
+      "dz-oran-les-andalouses"
+     ],
+     "rank": 5
+    },
+    {
+     "city": "setif",
+     "score": 0.507,
+     "high_confidence_sights": 4,
+     "hotels_recorded": 1,
+     "dining_recorded": 6,
+     "anchor_place_ids": [
+      "dz-setif-djemila-ruins",
+      "dz-setif-djemila-museum",
+      "dz-setif-ain-el-fouara",
+      "dz-setif-national-archaeology-museum"
+     ],
+     "rank": 6
+    },
+    {
+     "city": "tipaza",
+     "score": 0.493,
+     "high_confidence_sights": 6,
+     "hotels_recorded": 2,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-tipaza-archaeological-park",
+      "dz-tipaza-royal-mausoleum",
+      "dz-tipaza-basilica-saint-salsa",
+      "dz-tipaza-camus-stele"
+     ],
+     "rank": 7
+    },
+    {
+     "city": "timimoun",
+     "score": 0.44,
+     "high_confidence_sights": 4,
+     "hotels_recorded": 3,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-timimoun-ksar-timimoun",
+      "dz-timimoun-sebkha-timimoun",
+      "dz-timimoun-palmeraie-timimoun",
+      "dz-timimoun-foggaras"
+     ],
+     "rank": 8
+    },
+    {
+     "city": "bejaia",
+     "score": 0.433,
+     "high_confidence_sights": 5,
+     "hotels_recorded": 2,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-bejaia-gouraya-national-park",
+      "dz-bejaia-cap-carbon-lighthouse",
+      "dz-bejaia-pic-des-singes",
+      "dz-bejaia-fort-gouraya"
+     ],
+     "rank": 9
+    },
+    {
+     "city": "biskra",
+     "score": 0.313,
+     "high_confidence_sights": 3,
+     "hotels_recorded": 2,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-biskra-balcons-de-ghoufi",
+      "dz-biskra-mosquee-sidi-okba",
+      "dz-biskra-gorges-el-kantara"
+     ],
+     "rank": 10
+    },
+    {
+     "city": "blida",
+     "score": 0.287,
+     "high_confidence_sights": 3,
+     "hotels_recorded": 1,
+     "dining_recorded": 1,
+     "anchor_place_ids": [
+      "dz-blida-parc-national-chrea",
+      "dz-blida-gorges-de-la-chiffa",
+      "dz-blida-ruisseau-des-singes"
+     ],
+     "rank": 11
+    },
+    {
+     "city": "jijel",
+     "score": 0.247,
+     "high_confidence_sights": 3,
+     "hotels_recorded": 1,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-jijel-parc-national-taza",
+      "dz-jijel-grottes-merveilleuses",
+      "dz-jijel-grand-phare-ras-el-afia"
+     ],
+     "rank": 12
+    },
+    {
+     "city": "tizi-ouzou",
+     "score": 0.187,
+     "high_confidence_sights": 2,
+     "hotels_recorded": 1,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-tizi-ouzou-djurdjura-national-park",
+      "dz-tizi-ouzou-lalla-khedidja"
+     ],
+     "rank": 13
+    },
+    {
+     "city": "djanet",
+     "score": 0.18,
+     "high_confidence_sights": 3,
+     "hotels_recorded": 0,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-djanet-tassili-n-ajjer-plateau",
+      "dz-djanet-vache-qui-pleure",
+      "dz-djanet-djanet-oasis-oued-idjeriou"
+     ],
+     "rank": 14
+    },
+    {
+     "city": "boumerdes",
+     "score": 0.127,
+     "high_confidence_sights": 1,
+     "hotels_recorded": 1,
+     "dining_recorded": 0,
+     "anchor_place_ids": [
+      "dz-boumerdes-casbah-of-dellys"
+     ],
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "id": "best-places-tonight",
+   "title": "Best places to be tonight",
+   "scope": "per_city_dynamic",
+   "criteria": "Computed at request time: candidates with published hours that are open between now+30min and now+3h, in the user's city, plus events from events/ and nightlife/recurring-events.json happening tonight; ranked by the same score with fit = 0.6 + 0.2 late_close + 0.2 live_music/dj. Static list below is only the candidate pool (places with published hours).",
+   "evidence_strength": "moderate",
+   "count": 52,
+   "candidate_place_ids": [
+    "dz-algiers-sofitel-bar-oasis",
+    "dz-algiers-sheraton-1001-nuits",
+    "dz-algiers-sheraton-le-tassili",
+    "dz-algiers-olya-rooftop-ralf",
+    "dz-algiers-diamond-lounge-el-biar",
+    "dz-algiers-pianopiano",
+    "dz-algiers-marriott-champions-tavern",
+    "dz-algiers-hyatt-palmette-bar",
+    "dz-algiers-holiday-inn-bar-la-terrasse",
+    "dz-algiers-seasons-rooftop-hydra",
+    "dz-algiers-le-tantra",
+    "dz-algiers-erudit-connect-lounge",
+    "dz-algiers-holiday-inn-le-101",
+    "dz-algiers-marriott-jw-steak-house",
+    "dz-algiers-sheraton-la-brasserie",
+    "dz-algiers-sheraton-la-dorade",
+    "dz-algiers-le-bardo-restaurant",
+    "dz-algiers-signature-el-biar",
+    "dz-algiers-auberge-du-moulin",
+    "dz-algiers-la-palmeraie-dely-ibrahim",
+    "dz-algiers-le-perchoir-hydra",
+    "dz-algiers-dar-yemma-casbah",
+    "dz-algiers-el-marssem-sidi-yahia",
+    "dz-algiers-hyatt-palmette-restaurant",
+    "dz-annaba-hugo-lounge-bar",
+    "dz-annaba-al-pesto",
+    "dz-annaba-feast",
+    "dz-annaba-sheraton-pool-bar",
+    "dz-blida-auberge-ruisseau-des-singes",
+    "dz-constantine-touareg-lounge-bar",
+    "dz-constantine-malouf-lobby-bar",
+    "dz-constantine-qasar-restaurant",
+    "dz-constantine-jannah-restaurant",
+    "dz-constantine-al-waha-barbecue",
+    "dz-constantine-novotel-gourmet-bar",
+    "dz-oran-latitude-35-meridien",
+    "dz-oran-favola-meridien",
+    "dz-oran-cafe-cosy-four-points",
+    "dz-oran-le-cliff-four-points",
+    "dz-oran-cliff-bar-four-points",
+    "dz-oran-sky-lounge-by-liberte",
+    "dz-oran-rooftop-hotel-melissa",
+    "dz-oran-le-melomane",
+    "dz-oran-le-cardinal",
+    "dz-oran-sun-club-house",
+    "dz-oran-le-modjo-lounge",
+    "dz-oran-las-palmas",
+    "dz-oran-le-cintra",
+    "dz-oran-havana-coffee",
+    "dz-tlemcen-le-loft",
+    "dz-tlemcen-l-equinoxe",
+    "dz-tlemcen-ambiance-resto-cafe-hartoum"
+   ],
+   "items": []
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "purday/place.schema.json",
+  "title": "Purday research place record",
+  "type": "object",
+  "required": ["id", "name", "record_type", "city", "primary_category", "location", "sources", "verification", "evidence"],
+  "additionalProperties": false,
+  "$defs": {
+    "status": {
+      "description": "Provenance of a field. verified = confirmed by 2+ independent sources or an official source checked on the verification date; official = published by the venue/organiser itself; secondary = third-party publication or directory; estimate = sourced estimate (e.g. a range from reviews); inference = researcher judgement from evidence; unknown = not found.",
+      "enum": ["verified", "official", "secondary", "estimate", "inference", "unknown"]
+    },
+    "evidenceItem": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"$ref": "#/$defs/status"},
+        "source_ids": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "string"}
+      }
+    }
+  },
+  "properties": {
+    "id": {"type": "string", "pattern": "^dz-[a-z0-9-]+$", "description": "dz-{city-slug}-{name-slug}"},
+    "name": {"type": "string", "minLength": 1},
+    "name_alt": {"type": "object", "properties": {"fr": {"type": "string"}, "ar": {"type": "string"}}, "additionalProperties": false},
+    "record_type": {"enum": ["permanent_venue", "natural_site", "heritage_site", "district", "recurring_event", "seasonal_venue"]},
+    "city": {"type": "string", "description": "Canonical city slug from cities list, e.g. algiers, oran, constantine"},
+    "wilaya": {"type": "string"},
+    "neighbourhood": {"type": ["string", "null"]},
+    "address": {"type": ["string", "null"]},
+    "location": {
+      "type": "object",
+      "required": ["precision"],
+      "additionalProperties": false,
+      "properties": {
+        "lat": {"type": ["number", "null"], "minimum": 18, "maximum": 38},
+        "lng": {"type": ["number", "null"], "minimum": -9, "maximum": 12},
+        "precision": {"enum": ["exact", "approximate", "city_centre", "unknown"]},
+        "source_id": {"type": "string"}
+      }
+    },
+    "primary_category": {"enum": [
+      "nightclub", "lounge", "rooftop", "beach_club", "bar", "live_music", "cabaret",
+      "restaurant", "fine_dining", "cafe", "tea_room", "patisserie", "hotel",
+      "garden", "viewpoint", "waterfront", "beach", "museum", "gallery", "heritage", "religious_site", "market", "souk",
+      "adventure", "hiking", "nature_park", "theme_park", "gaming", "bowling", "karting", "escape_room", "cinema", "theatre", "workshop",
+      "spa", "shopping_mall", "festival", "district", "other"
+    ]},
+    "secondary_categories": {"type": "array", "items": {"type": "string"}},
+    "purday_category": {"enum": ["restaurant", "cafe", "travel", "wellness", "outdoor", "hotel", "culture", "sports", "entertainment", "shopping", "tourism", "other", "nightlife"], "description": "Mapping onto the existing venues.category values in Purday's database"},
+    "existing_venue_id": {"type": ["string", "null"], "description": "venues.id in Purday DB if this record matches an existing row"},
+    "short_reason": {"type": "string", "maxLength": 220, "description": "One factual sentence on why it is worth visiting (EN)"},
+    "atmosphere": {"type": "array", "items": {"type": "string"}},
+    "music_entertainment": {"type": ["string", "null"]},
+    "suitable_for": {"type": "array", "items": {"enum": ["couples", "first_date", "friends", "groups", "families", "young_children", "teenagers", "seniors", "solo", "tourists", "business", "birthdays", "photography", "students"]}},
+    "time_of_day": {"type": "array", "items": {"enum": ["morning", "midday", "afternoon", "sunset", "evening", "late_night"]}},
+    "season": {"type": "array", "items": {"enum": ["all_year", "spring", "summer", "autumn", "winter"]}},
+    "indoor_outdoor": {"enum": ["indoor", "outdoor", "mixed", "unknown"]},
+    "price": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "level": {"type": ["integer", "null"], "minimum": 0, "maximum": 4, "description": "0 free, 1 budget, 2 mid, 3 premium, 4 luxury"},
+        "min_dzd": {"type": ["number", "null"]},
+        "max_dzd": {"type": ["number", "null"]},
+        "note": {"type": ["string", "null"]}
+      }
+    },
+    "hours": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "text": {"type": ["string", "null"]},
+        "opening_days": {"type": ["array", "null"], "items": {"enum": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]}},
+        "late_close": {"type": ["boolean", "null"], "description": "Typically open past 23:00"}
+      }
+    },
+    "reservations": {"type": ["string", "null"]},
+    "entry_requirements": {"type": ["string", "null"]},
+    "dress_code": {"type": ["string", "null"]},
+    "alcohol": {"enum": ["serves", "alcohol_free", "unknown"]},
+    "moments": {
+      "type": "object",
+      "description": "Flags aligned with venues.moments keys already used in Purday",
+      "additionalProperties": false,
+      "properties": {
+        "view": {"type": "boolean"}, "sea": {"type": "boolean"}, "terrace": {"type": "boolean"}, "rooftop": {"type": "boolean"},
+        "garden": {"type": "boolean"}, "live_music": {"type": "boolean"}, "dj": {"type": "boolean"}, "dancing": {"type": "boolean"},
+        "historic": {"type": "boolean"}, "art": {"type": "boolean"}, "nature": {"type": "boolean"}, "kids": {"type": "boolean"},
+        "late_food": {"type": "boolean"}, "breakfast": {"type": "boolean"}, "walk": {"type": "boolean"}, "local_food": {"type": "boolean"},
+        "play": {"type": "boolean"}, "sunset": {"type": "boolean"}, "pool": {"type": "boolean"}
+      }
+    },
+    "aesthetic": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Scores 0-3 per aesthetic-framework.md. null = not assessable from evidence.",
+      "properties": {
+        "architecture": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "interior": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "view": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "landscape": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "lighting_evening": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "distinctiveness": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "photogenic": {"type": ["integer", "null"], "minimum": 0, "maximum": 3},
+        "basis": {"type": "string"}
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "website": {"type": ["string", "null"]}, "instagram": {"type": ["string", "null"]}, "facebook": {"type": ["string", "null"]},
+        "tiktok": {"type": ["string", "null"]}, "maps": {"type": ["string", "null"]}, "booking": {"type": ["string", "null"]}
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "rights"],
+        "additionalProperties": false,
+        "properties": {
+          "url": {"type": "string"},
+          "page_url": {"type": "string"},
+          "source": {"type": "string"},
+          "rights": {"enum": ["cc0", "cc-by", "cc-by-sa", "public_domain", "official_gallery_permission_required", "all_rights_reserved", "unknown"]},
+          "attribution": {"type": ["string", "null"]},
+          "licence_url": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "type", "accessed"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "url": {"type": "string"},
+          "title": {"type": "string"},
+          "type": {"enum": ["official_site", "official_social", "government", "tourism_board", "publication", "directory", "review_platform", "wiki", "event_organiser", "map_data", "other"]},
+          "accessed": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Provenance per field name (existence, location, category, hours, price, music_entertainment, atmosphere, alcohol, dress_code, reservations, ...)",
+      "required": ["existence"],
+      "additionalProperties": {"$ref": "#/$defs/evidenceItem"}
+    },
+    "verification": {
+      "type": "object",
+      "required": ["last_verified", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "last_verified": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+        "confidence": {"enum": ["high", "medium", "low"]},
+        "operating_status": {"enum": ["operating", "seasonal", "possibly_closed", "unknown"]},
+        "needs_verification": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "notes": {"type": "string"}
+  }
+}

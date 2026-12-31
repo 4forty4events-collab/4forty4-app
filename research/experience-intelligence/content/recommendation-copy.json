@@ -1,0 +1,997 @@
+{
+ "generated": "2026-12-31",
+ "outing_titles": [
+  {
+   "template_id": "romantic-first-date",
+   "en": [
+    "An easy first meeting",
+    "Coffee, a view and time to talk",
+    "A first date in {city}"
+   ],
+   "fr": [
+    "Un premier rendez-vous en douceur",
+    "Un café, une vue, le temps de parler",
+    "Premier rendez-vous à {city}"
+   ],
+   "ar": [
+    "لقاء أول بلا تكلّف",
+    "قهوة وإطلالة ووقت للحديث",
+    "موعد أول في {city}"
+   ]
+  },
+  {
+   "template_id": "romantic-anniversary",
+   "en": [
+    "One dinner, chosen with care",
+    "Marking another year together",
+    "An anniversary evening in {city}"
+   ],
+   "fr": [
+    "Un dîner choisi avec soin",
+    "Une année de plus, ensemble",
+    "Soirée d'anniversaire de couple à {city}"
+   ],
+   "ar": [
+    "عشاء مختار بعناية",
+    "عام آخر معاً",
+    "أمسية ذكرى في {city}"
+   ]
+  },
+  {
+   "template_id": "romantic-evening",
+   "en": [
+    "Dinner, then somewhere calm",
+    "An evening for two",
+    "A slow evening in {city}"
+   ],
+   "fr": [
+    "Dîner, puis un lieu au calme",
+    "Une soirée à deux",
+    "Soirée tranquille à {city}"
+   ],
+   "ar": [
+    "عشاء ثم مكان هادئ",
+    "أمسية لشخصين",
+    "أمسية على مهل في {city}"
+   ]
+  },
+  {
+   "template_id": "romantic-luxury",
+   "en": [
+    "A polished evening for two",
+    "Fine dining and a hotel lounge",
+    "{city} at its most refined"
+   ],
+   "fr": [
+    "Une soirée raffinée à deux",
+    "Grande table et lounge d'hôtel",
+    "{city} dans ce qu'elle a de plus raffiné"
+   ],
+   "ar": [
+    "أمسية أنيقة لشخصين",
+    "مائدة راقية وصالة فندق",
+    "{city} في أرقى حللها"
+   ]
+  },
+  {
+   "template_id": "romantic-affordable",
+   "en": [
+    "A date that costs little",
+    "A free view and a good café",
+    "Low budget, good company"
+   ],
+   "fr": [
+    "Un rendez-vous qui coûte peu",
+    "Une vue gratuite et un bon café",
+    "Petit budget, belle compagnie"
+   ],
+   "ar": [
+    "موعد بتكلفة قليلة",
+    "إطلالة مجانية ومقهى جيد",
+    "ميزانية صغيرة ورفقة طيبة"
+   ]
+  },
+  {
+   "template_id": "romantic-spontaneous",
+   "en": [
+    "Something good, right now",
+    "No booking needed",
+    "Within twenty minutes of you"
+   ],
+   "fr": [
+    "Une bonne idée, tout de suite",
+    "Sans réservation",
+    "À moins de vingt minutes"
+   ],
+   "ar": [
+    "فكرة جيدة الآن",
+    "من دون حجز",
+    "على بعد عشرين دقيقة منك"
+   ]
+  },
+  {
+   "template_id": "romantic-sunset",
+   "en": [
+    "Be there before the sun goes down",
+    "Sunset, then dinner nearby",
+    "Golden hour in {city}"
+   ],
+   "fr": [
+    "Arriver avant le coucher du soleil",
+    "Le couchant, puis un dîner tout près",
+    "L'heure dorée à {city}"
+   ],
+   "ar": [
+    "الوصول قبل الغروب",
+    "الغروب ثم عشاء قريب",
+    "الساعة الذهبية في {city}"
+   ]
+  },
+  {
+   "template_id": "romantic-rainy-day",
+   "en": [
+    "A date that stays indoors",
+    "Warm places for a wet day",
+    "When it rains in {city}"
+   ],
+   "fr": [
+    "Un rendez-vous à l'abri",
+    "Des lieux chaleureux un jour de pluie",
+    "Quand il pleut à {city}"
+   ],
+   "ar": [
+    "موعد تحت سقف",
+    "أماكن دافئة ليوم ماطر",
+    "حين تمطر في {city}"
+   ]
+  },
+  {
+   "template_id": "celebration-birthday",
+   "en": [
+    "A birthday with a centrepiece",
+    "Birthday plans in {city}",
+    "Make the birthday the main event"
+   ],
+   "fr": [
+    "Un anniversaire avec un vrai temps fort",
+    "Fêter un anniversaire à {city}",
+    "L'anniversaire au centre de la soirée"
+   ],
+   "ar": [
+    "عيد ميلاد بلحظة مميزة",
+    "احتفال بعيد ميلاد في {city}",
+    "عيد الميلاد في قلب الأمسية"
+   ]
+  },
+  {
+   "template_id": "celebration-surprise",
+   "en": [
+    "A surprise, quietly arranged",
+    "Somewhere to gather before the reveal",
+    "A discreet table for a group"
+   ],
+   "fr": [
+    "Une surprise organisée en toute discrétion",
+    "Un lieu pour se réunir avant la surprise",
+    "Une table discrète pour un groupe"
+   ],
+   "ar": [
+    "مفاجأة مرتّبة بهدوء",
+    "مكان للتجمع قبل لحظة المفاجأة",
+    "طاولة هادئة لمجموعة"
+   ]
+  },
+  {
+   "template_id": "celebration-graduation",
+   "en": [
+    "Celebrating a graduation",
+    "A family meal and a landmark photo",
+    "Graduation day in {city}"
+   ],
+   "fr": [
+    "Fêter un diplôme",
+    "Un repas en famille et une photo devant un monument",
+    "Jour de remise de diplôme à {city}"
+   ],
+   "ar": [
+    "احتفال بالتخرّج",
+    "وجبة عائلية وصورة عند معلم",
+    "يوم التخرّج في {city}"
+   ]
+  },
+  {
+   "template_id": "celebration-group",
+   "en": [
+    "Room for the whole group",
+    "A celebration for eight or more",
+    "Food and an activity, together"
+   ],
+   "fr": [
+    "De la place pour tout le groupe",
+    "Une fête à huit ou plus",
+    "Un repas et une activité, ensemble"
+   ],
+   "ar": [
+    "مكان يتسع للمجموعة كلها",
+    "احتفال لثمانية أشخاص أو أكثر",
+    "طعام ونشاط معاً"
+   ]
+  },
+  {
+   "template_id": "celebration-special-occasion",
+   "en": [
+    "One standout dinner",
+    "For an engagement, a promotion or a reunion",
+    "A setting worth the photo"
+   ],
+   "fr": [
+    "Un dîner qui sort de l'ordinaire",
+    "Fiançailles, promotion ou retrouvailles",
+    "Un cadre qui mérite la photo"
+   ],
+   "ar": [
+    "عشاء استثنائي",
+    "لخطوبة أو ترقية أو لمّ شمل",
+    "إطار يستحق الصورة"
+   ]
+  },
+  {
+   "template_id": "friends-night-out",
+   "en": [
+    "A night out that builds",
+    "Dinner first, then somewhere lively",
+    "Friends' night in {city}"
+   ],
+   "fr": [
+    "Une soirée qui monte en puissance",
+    "Dîner d'abord, puis un lieu animé",
+    "Soirée entre amis à {city}"
+   ],
+   "ar": [
+    "سهرة تتصاعد شيئاً فشيئاً",
+    "العشاء أولاً ثم مكان نابض بالحركة",
+    "سهرة الأصدقاء في {city}"
+   ]
+  },
+  {
+   "template_id": "friends-clubbing",
+   "en": [
+    "Late dinner, then the dance floor",
+    "DJs and a late finish",
+    "Where {city} dances tonight"
+   ],
+   "fr": [
+    "Dîner tardif, puis la piste",
+    "DJ et fin de soirée tardive",
+    "Où l'on danse à {city} ce soir"
+   ],
+   "ar": [
+    "عشاء متأخر ثم حلبة الرقص",
+    "دي جي وسهرة حتى وقت متأخر",
+    "أين يُرقص في {city} الليلة"
+   ]
+  },
+  {
+   "template_id": "friends-relaxed-evening",
+   "en": [
+    "A long table and good conversation",
+    "An unhurried evening with friends",
+    "Terrace, tea and time"
+   ],
+   "fr": [
+    "Une grande table et de bonnes conversations",
+    "Une soirée sans hâte entre amis",
+    "Terrasse, thé et temps libre"
+   ],
+   "ar": [
+    "طاولة طويلة وحديث طيب",
+    "أمسية هادئة مع الأصدقاء",
+    "شرفة وشاي ووقت متّسع"
+   ]
+  },
+  {
+   "template_id": "friends-adventure-day",
+   "en": [
+    "Out early, back hungry",
+    "A day outdoors with friends",
+    "Trail first, lunch after"
+   ],
+   "fr": [
+    "Partir tôt, rentrer affamés",
+    "Une journée dehors entre amis",
+    "Le sentier d'abord, le déjeuner ensuite"
+   ],
+   "ar": [
+    "انطلاق مبكر وعودة بشهية",
+    "يوم في الهواء الطلق مع الأصدقاء",
+    "المسار أولاً ثم الغداء"
+   ]
+  },
+  {
+   "template_id": "friends-food-crawl",
+   "en": [
+    "Savoury, street, sweet",
+    "Three food stops, one neighbourhood",
+    "Eating your way through {city}"
+   ],
+   "fr": [
+    "Salé, street food, sucré",
+    "Trois haltes gourmandes, un seul quartier",
+    "Une tournée gourmande à {city}"
+   ],
+   "ar": [
+    "مالح وشعبي وحلو",
+    "ثلاث محطات تذوّق في حي واحد",
+    "جولة تذوّق في {city}"
+   ]
+  },
+  {
+   "template_id": "friends-weekend",
+   "en": [
+    "Two days with friends",
+    "An active day, a slow morning",
+    "A weekend in {city}"
+   ],
+   "fr": [
+    "Deux jours entre amis",
+    "Une journée active, une matinée tranquille",
+    "Un week-end à {city}"
+   ],
+   "ar": [
+    "يومان مع الأصدقاء",
+    "يوم حافل وصباح هادئ",
+    "عطلة نهاية أسبوع في {city}"
+   ]
+  },
+  {
+   "template_id": "family-young-children",
+   "en": [
+    "Short distances, open space",
+    "A day sized for small children",
+    "Back before evening"
+   ],
+   "fr": [
+    "Petites distances, grands espaces",
+    "Une journée à la mesure des petits",
+    "De retour avant le soir"
+   ],
+   "ar": [
+    "مسافات قصيرة ومساحات مفتوحة",
+    "يوم على مقاس الصغار",
+    "العودة قبل المساء"
+   ]
+  },
+  {
+   "template_id": "family-teenagers",
+   "en": [
+    "Something they would pick",
+    "Karting, bowling or the beach",
+    "An afternoon teenagers will agree to"
+   ],
+   "fr": [
+    "Une sortie qu'ils choisiraient eux-mêmes",
+    "Karting, bowling ou plage",
+    "Un après-midi qui plaira aux ados"
+   ],
+   "ar": [
+    "خرجة يختارونها بأنفسهم",
+    "كارتينغ أو بولينغ أو شاطئ",
+    "فترة بعد الظهر ترضي المراهقين"
+   ]
+  },
+  {
+   "template_id": "family-multigenerational",
+   "en": [
+    "At the grandparents' pace",
+    "Easy stops and a long shared meal",
+    "A day for every generation"
+   ],
+   "fr": [
+    "Au rythme des grands-parents",
+    "Des étapes faciles et un long repas partagé",
+    "Une journée pour toutes les générations"
+   ],
+   "ar": [
+    "على إيقاع الأجداد",
+    "محطات سهلة ووجبة مشتركة طويلة",
+    "يوم لكل الأجيال"
+   ]
+  },
+  {
+   "template_id": "family-educational",
+   "en": [
+    "A place with a story, then a park",
+    "Learning outside the classroom",
+    "History for the whole family"
+   ],
+   "fr": [
+    "Un lieu qui raconte, puis un parc",
+    "Apprendre hors de la classe",
+    "L'histoire pour toute la famille"
+   ],
+   "ar": [
+    "مكان له حكاية ثم حديقة",
+    "تعلّم خارج القسم",
+    "التاريخ للعائلة كلها"
+   ]
+  },
+  {
+   "template_id": "family-outdoor-day",
+   "en": [
+    "Forest, park or beach",
+    "A family day in the open air",
+    "Pack lunch and head out"
+   ],
+   "fr": [
+    "Forêt, parc ou plage",
+    "Une journée en famille au grand air",
+    "Pique-nique et grand air"
+   ],
+   "ar": [
+    "غابة أو حديقة أو شاطئ",
+    "يوم عائلي في الهواء الطلق",
+    "حضّروا الغداء وانطلقوا"
+   ]
+  },
+  {
+   "template_id": "solo-exploration",
+   "en": [
+    "A neighbourhood to wander",
+    "One landmark, one café, your pace",
+    "{city} on your own"
+   ],
+   "fr": [
+    "Un quartier où flâner",
+    "Un monument, un café, à votre rythme",
+    "{city} en solo"
+   ],
+   "ar": [
+    "حيّ للتجوّل",
+    "معلم ومقهى وعلى إيقاعك",
+    "{city} بمفردك"
+   ]
+  },
+  {
+   "template_id": "solo-photography",
+   "en": [
+    "Chasing the golden hour",
+    "A route for your camera",
+    "{city} in good light"
+   ],
+   "fr": [
+    "À la poursuite de l'heure dorée",
+    "Un itinéraire pour l'objectif",
+    "{city} sous une belle lumière"
+   ],
+   "ar": [
+    "في أثر الساعة الذهبية",
+    "مسار لعدستك",
+    "{city} في ضوء جميل"
+   ]
+  },
+  {
+   "template_id": "solo-culture",
+   "en": [
+    "Two cultural stops and a traditional café",
+    "A day of museums and monuments",
+    "Culture in {city}"
+   ],
+   "fr": [
+    "Deux haltes culturelles et un café traditionnel",
+    "Une journée de musées et de monuments",
+    "Culture à {city}"
+   ],
+   "ar": [
+    "محطتان ثقافيتان ومقهى تقليدي",
+    "يوم بين المتاحف والمعالم",
+    "ثقافة في {city}"
+   ]
+  },
+  {
+   "template_id": "solo-relaxation",
+   "en": [
+    "Hammam, garden, quiet café",
+    "A day to slow down",
+    "Time for yourself"
+   ],
+   "fr": [
+    "Hammam, jardin, café au calme",
+    "Une journée pour ralentir",
+    "Du temps pour soi"
+   ],
+   "ar": [
+    "حمام وحديقة ومقهى هادئ",
+    "يوم لالتقاط الأنفاس",
+    "وقت لنفسك"
+   ]
+  },
+  {
+   "template_id": "solo-adventure",
+   "en": [
+    "A trail of your own",
+    "Gorge, mountain or desert",
+    "Guided where it should be"
+   ],
+   "fr": [
+    "Un sentier rien qu'à vous",
+    "Gorge, montagne ou désert",
+    "Avec un guide là où il le faut"
+   ],
+   "ar": [
+    "مسار خاص بك",
+    "مضيق أو جبل أو صحراء",
+    "مع دليل حيث يلزم"
+   ]
+  },
+  {
+   "template_id": "tourism-first-time",
+   "en": [
+    "{city} for the first time",
+    "The defining sights, in a sensible loop",
+    "Start here"
+   ],
+   "fr": [
+    "{city} pour la première fois",
+    "L'essentiel, dans une boucle logique",
+    "Commencer par ici"
+   ],
+   "ar": [
+    "{city} للمرة الأولى",
+    "أبرز المعالم في جولة منطقية",
+    "ابدأ من هنا"
+   ]
+  },
+  {
+   "template_id": "tourism-one-day",
+   "en": [
+    "One day in {city}",
+    "Morning culture, afternoon views",
+    "The city from breakfast to dinner"
+   ],
+   "fr": [
+    "Une journée à {city}",
+    "Culture le matin, panoramas l'après-midi",
+    "La ville du petit-déjeuner au dîner"
+   ],
+   "ar": [
+    "يوم في {city}",
+    "ثقافة في الصباح وإطلالات بعد الظهر",
+    "المدينة من الفطور إلى العشاء"
+   ]
+  },
+  {
+   "template_id": "tourism-weekend",
+   "en": [
+    "A weekend in {city}",
+    "The city, then a day trip",
+    "Two days, two sides of {city}"
+   ],
+   "fr": [
+    "Un week-end à {city}",
+    "La ville, puis une excursion",
+    "Deux jours, deux visages de {city}"
+   ],
+   "ar": [
+    "عطلة نهاية أسبوع في {city}",
+    "المدينة ثم رحلة قريبة",
+    "يومان ووجهان لمدينة {city}"
+   ]
+  },
+  {
+   "template_id": "tourism-premium",
+   "en": [
+    "The highlights, with premium dining",
+    "{city} with a hotel lounge finish",
+    "Top sights, top tables"
+   ],
+   "fr": [
+    "L'essentiel, avec une grande table",
+    "{city}, avec un final au lounge d'hôtel",
+    "Grands sites, belles tables"
+   ],
+   "ar": [
+    "أبرز المعالم مع مائدة راقية",
+    "{city} مع ختام في صالة فندق",
+    "معالم كبرى وموائد راقية"
+   ]
+  },
+  {
+   "template_id": "tourism-budget",
+   "en": [
+    "{city} on a small budget",
+    "Free sights and a good-value meal",
+    "On foot and inexpensive"
+   ],
+   "fr": [
+    "{city} à petit budget",
+    "Sites gratuits et repas bon marché",
+    "À pied et sans se ruiner"
+   ],
+   "ar": [
+    "{city} بميزانية صغيرة",
+    "معالم مجانية ووجبة بسعر معقول",
+    "سيراً على الأقدام وبتكلفة قليلة"
+   ]
+  },
+  {
+   "template_id": "tourism-authentic-local",
+   "en": [
+    "Old town, market, home cooking",
+    "{city} the way locals know it",
+    "Crafts, food and old streets"
+   ],
+   "fr": [
+    "Vieille ville, marché, cuisine maison",
+    "{city} comme la connaissent ses habitants",
+    "Artisanat, saveurs et vieilles rues"
+   ],
+   "ar": [
+    "مدينة قديمة وسوق وطبخ منزلي",
+    "{city} كما يعرفها أهلها",
+    "حرف ومذاقات وأزقة عتيقة"
+   ]
+  },
+  {
+   "template_id": "lifestyle-luxury",
+   "en": [
+    "Service-led and polished",
+    "Spa, fine dining, premium lounge",
+    "A day of hotel comforts"
+   ],
+   "fr": [
+    "Un service aux petits soins",
+    "Spa, grande table, lounge haut de gamme",
+    "Une journée de confort hôtelier"
+   ],
+   "ar": [
+    "خدمة متقنة وأجواء راقية",
+    "منتجع وعشاء فاخر وصالة راقية",
+    "يوم من الراحة الفندقية"
+   ]
+  },
+  {
+   "template_id": "lifestyle-aesthetic",
+   "en": [
+    "Beautiful rooms and wide views",
+    "A short loop of handsome places",
+    "{city}'s best-looking places"
+   ],
+   "fr": [
+    "Beaux intérieurs et larges panoramas",
+    "Une courte boucle de beaux lieux",
+    "Les plus beaux lieux de {city}"
+   ],
+   "ar": [
+    "ديكورات جميلة وإطلالات واسعة",
+    "جولة قصيرة بين أماكن أنيقة",
+    "أجمل أماكن {city}"
+   ]
+  },
+  {
+   "template_id": "lifestyle-food-discovery",
+   "en": [
+    "Regional dishes and specialist addresses",
+    "Tasting {city}",
+    "From rechta to dates"
+   ],
+   "fr": [
+    "Plats régionaux et adresses spécialisées",
+    "Goûter {city}",
+    "De la rechta aux dattes"
+   ],
+   "ar": [
+    "أطباق جهوية وعناوين متخصّصة",
+    "تذوّق {city}",
+    "من الرشتة إلى التمر"
+   ]
+  },
+  {
+   "template_id": "lifestyle-shopping",
+   "en": [
+    "Souk, crafts and a café break",
+    "Shopping streets and old markets",
+    "Browsing {city}"
+   ],
+   "fr": [
+    "Souk, artisanat et pause café",
+    "Rues commerçantes et vieux marchés",
+    "Flâner et chiner à {city}"
+   ],
+   "ar": [
+    "سوق وحرف واستراحة قهوة",
+    "شوارع تجارية وأسواق عتيقة",
+    "تجوّل وتسوّق في {city}"
+   ]
+  },
+  {
+   "template_id": "lifestyle-outdoor",
+   "en": [
+    "Nature first",
+    "Park, coast, mountain or desert",
+    "A day outside {city}"
+   ],
+   "fr": [
+    "La nature d'abord",
+    "Parc, côte, montagne ou désert",
+    "Une journée hors de {city}"
+   ],
+   "ar": [
+    "الطبيعة أولاً",
+    "حظيرة أو ساحل أو جبل أو صحراء",
+    "يوم خارج {city}"
+   ]
+  },
+  {
+   "template_id": "lifestyle-entertainment",
+   "en": [
+    "Something to do, not just see",
+    "Karting, bowling or a show",
+    "An activity-led afternoon"
+   ],
+   "fr": [
+    "De quoi faire, pas seulement voir",
+    "Karting, bowling ou spectacle",
+    "Un après-midi tourné vers l'activité"
+   ],
+   "ar": [
+    "نشاط تمارسه لا مجرد مشاهدة",
+    "كارتينغ أو بولينغ أو عرض",
+    "فترة بعد الظهر حول الأنشطة"
+   ]
+  }
+ ],
+ "explanation_templates": [
+  {
+   "id": "sunset-romantic",
+   "when": "moments.sunset == true and template.group == 'romantic'",
+   "en": "{place_name} faces the sunset, so aim to arrive about {minutes} minutes before the light goes.",
+   "fr": "{place_name} est tourné vers le couchant : prévoyez d'arriver environ {minutes} minutes avant que la lumière ne baisse.",
+   "ar": "في {place_name} إطلالة على الغروب، لذا يُستحسن الوصول قبل نحو {minutes} دقيقة من مغيب الشمس."
+  },
+  {
+   "id": "sunset-timing",
+   "when": "template.time_of_day.start_window is relative to sunset (e.g. 'sunset-60min')",
+   "en": "The plan starts at {start_time}, {minutes} minutes before sunset, so you reach {place_name} in the best light.",
+   "fr": "Le programme commence à {start_time}, {minutes} minutes avant le coucher du soleil, pour arriver à {place_name} dans la plus belle lumière.",
+   "ar": "يبدأ البرنامج عند {start_time}، أي قبل الغروب بـ{minutes} دقيقة، للوصول إلى {place_name} في أجمل ضوء."
+  },
+  {
+   "id": "view",
+   "when": "moments.view == true and moments.sunset != true",
+   "en": "Picked for the view: ask for a seat by the window or on the terrace at {place_name}.",
+   "fr": "Choisi pour la vue : à {place_name}, demandez une place près de la fenêtre ou en terrasse.",
+   "ar": "اخترناه من أجل الإطلالة: يُفضَّل طلب مقعد قرب النافذة أو على الشرفة في {place_name}."
+  },
+  {
+   "id": "sea",
+   "when": "moments.sea == true",
+   "en": "{place_name} is right by the sea, so this part of the plan keeps you close to the water.",
+   "fr": "{place_name} donne directement sur la mer : cette étape vous garde près de l'eau.",
+   "ar": "يقع {place_name} على البحر مباشرة، فتبقى هذه المرحلة من البرنامج قريبة من الماء."
+  },
+  {
+   "id": "historic",
+   "when": "moments.historic == true or primary_category in ('heritage','religious_site','museum')",
+   "en": "{place_name} is the heritage stop, and its history is documented in our sources.",
+   "fr": "{place_name} apporte la dimension patrimoniale, avec une histoire documentée dans nos sources.",
+   "ar": "يمثّل {place_name} المحطة التراثية في البرنامج، وتاريخه موثّق في مصادرنا."
+  },
+  {
+   "id": "live-music",
+   "when": "moments.live_music == true",
+   "en": "There is live music at {place_name}: {music_detail}.",
+   "fr": "Musique live à {place_name} : {music_detail}.",
+   "ar": "في {place_name} موسيقى حية: {music_detail}."
+  },
+  {
+   "id": "dj",
+   "when": "moments.dj == true",
+   "en": "A DJ plays at {place_name} on some nights; check this week's programme before you go.",
+   "fr": "Un DJ officie à {place_name} certains soirs ; consultez le programme de la semaine avant d'y aller.",
+   "ar": "يحضر دي جي في {place_name} في بعض الليالي، فراجع برنامج الأسبوع قبل الذهاب."
+  },
+  {
+   "id": "late-close",
+   "when": "hours.late_close == true",
+   "en": "{place_name} stays open until {closing_time}, so there is no need to watch the clock.",
+   "fr": "{place_name} reste ouvert jusqu'à {closing_time} : inutile de surveiller l'heure.",
+   "ar": "يبقى {place_name} مفتوحاً حتى {closing_time}، فلا داعي للاستعجال."
+  },
+  {
+   "id": "budget",
+   "when": "price.level <= 1 or template.id in ('romantic-affordable','tourism-budget')",
+   "en": "This stop keeps the budget low: {place_name} is free or inexpensive.",
+   "fr": "Une étape qui ménage le budget : {place_name} est gratuit ou peu coûteux.",
+   "ar": "محطة تحافظ على الميزانية: زيارة {place_name} مجانية أو قليلة التكلفة."
+  },
+  {
+   "id": "premium",
+   "when": "price.level >= 3",
+   "en": "{place_name} sits at the upper end of prices, and booking ahead is wise.",
+   "fr": "{place_name} se situe dans le haut de gamme ; mieux vaut réserver.",
+   "ar": "يندرج {place_name} ضمن الفئة العليا من الأسعار، ويُستحسن الحجز مسبقاً."
+  },
+  {
+   "id": "family-friendly",
+   "when": "moments.kids == true or 'families' in suitable_for",
+   "en": "Sources list {place_name} as suitable for families with children.",
+   "fr": "Les sources présentent {place_name} comme adapté aux familles avec enfants.",
+   "ar": "تصف المصادر {place_name} بأنه مناسب للعائلات مع الأطفال."
+  },
+  {
+   "id": "walking-distance",
+   "when": "travel_to_next.mode == 'walk' and travel_to_next.minutes <= 15",
+   "en": "{next_place} is about {minutes} minutes away on foot, so no taxi is needed.",
+   "fr": "{next_place} est à environ {minutes} minutes à pied : pas besoin de taxi.",
+   "ar": "يبعد {next_place} نحو {minutes} دقيقة سيراً على الأقدام، فلا حاجة إلى سيارة أجرة."
+  },
+  {
+   "id": "short-ride",
+   "when": "travel_to_next.mode in ('taxi','car') and travel_to_next.minutes <= 20",
+   "en": "From here, a ride of roughly {minutes} minutes takes you to {next_place}.",
+   "fr": "De là, environ {minutes} minutes de trajet vous mènent à {next_place}.",
+   "ar": "من هنا، تنقلك رحلة تستغرق نحو {minutes} دقيقة إلى {next_place}."
+  },
+  {
+   "id": "same-building",
+   "when": "stop and next stop share the same hotel or complex (travel_to_next.minutes <= 3 and same parent venue)",
+   "en": "{place_name} and {next_place} are under the same roof, so the evening needs no transport.",
+   "fr": "{place_name} et {next_place} se trouvent sous le même toit : aucun déplacement à prévoir.",
+   "ar": "يقع {place_name} و{next_place} في المبنى نفسه، فلا حاجة إلى أي تنقّل خلال الأمسية."
+  },
+  {
+   "id": "cable-car",
+   "when": "travel_to_next.mode == 'cable_car'",
+   "en": "The cable car up to {next_place} takes about {minutes} minutes and is part of the outing.",
+   "fr": "Le téléphérique jusqu'à {next_place} prend environ {minutes} minutes et fait partie de la sortie.",
+   "ar": "تستغرق الرحلة بالمصعد الهوائي إلى {next_place} نحو {minutes} دقيقة، وهي جزء من الخرجة نفسها."
+  },
+  {
+   "id": "rain-fallback",
+   "when": "forecast.rain == true and indoor_outdoor == 'outdoor' and an indoor alternative exists",
+   "en": "If it rains, swap {place_name} for {alternative_name}, which is indoors.",
+   "fr": "En cas de pluie, remplacez {place_name} par {alternative_name}, à l'abri.",
+   "ar": "إذا أمطرت، يمكن استبدال {place_name} بـ{alternative_name} لأنه مكان مغطّى."
+  },
+  {
+   "id": "all-indoors",
+   "when": "all stops have indoor_outdoor == 'indoor'",
+   "en": "Every stop on this plan is indoors, so the weather will not change it.",
+   "fr": "Toutes les étapes se déroulent à l'intérieur : la météo ne change rien au programme.",
+   "ar": "كل محطات هذا البرنامج داخل أماكن مغطّاة، فلن يغيّر الطقس شيئاً."
+  },
+  {
+   "id": "hours-unconfirmed",
+   "when": "hours == null or hours.text is empty",
+   "en": "{place_name} publishes no opening hours; check before you set off.",
+   "fr": "{place_name} ne publie pas ses horaires : renseignez-vous avant de partir.",
+   "ar": "لا تتوفّر مواعيد عمل منشورة لـ{place_name}، فتحقّق منها قبل الانطلاق."
+  },
+  {
+   "id": "low-confidence",
+   "when": "verification.confidence == 'low'",
+   "en": "Our information on {place_name} is limited, so check before you go.",
+   "fr": "Nos informations sur {place_name} sont limitées : vérifiez avant d'y aller.",
+   "ar": "معلوماتنا عن {place_name} محدودة، فتحقّق قبل الذهاب."
+  },
+  {
+   "id": "old-source",
+   "when": "most recent source for the place is more than 12 months old",
+   "en": "Our latest source on {place_name} dates from {source_year}; details may have changed since.",
+   "fr": "Notre source la plus récente sur {place_name} date de {source_year} ; certains détails ont pu changer.",
+   "ar": "يعود أحدث مصدر لدينا عن {place_name} إلى سنة {source_year}، وربما تغيّرت بعض التفاصيل منذ ذلك الحين."
+  },
+  {
+   "id": "seasonal",
+   "when": "season does not include 'all_year'",
+   "en": "{place_name} is seasonal ({season}) and may be closed at other times of year.",
+   "fr": "{place_name} fonctionne en saison ({season}) et peut être fermé le reste de l'année.",
+   "ar": "يعمل {place_name} موسمياً ({season})، وقد يكون مغلقاً في بقية أوقات السنة."
+  },
+  {
+   "id": "reservation-advised",
+   "when": "reservations.recommended == true or template requires a booking",
+   "en": "Reservations are recommended at {place_name}.",
+   "fr": "{place_name} : réservation conseillée.",
+   "ar": "يُنصح بالحجز المسبق في {place_name}."
+  },
+  {
+   "id": "guided-entry",
+   "when": "entry_requirements mentions a guide",
+   "en": "Visits to {place_name} are only possible with a local guide, so arrange one before you arrive.",
+   "fr": "La visite de {place_name} se fait uniquement avec un guide local : organisez-la avant d'arriver.",
+   "ar": "لا تتم زيارة {place_name} إلا برفقة دليل محلي، فرتّب ذلك قبل الوصول."
+  },
+  {
+   "id": "prayer-times",
+   "when": "primary_category == 'religious_site'",
+   "en": "Plan your visit to {place_name} outside prayer times, and check Friday hours.",
+   "fr": "Prévoyez la visite de {place_name} en dehors des heures de prière et vérifiez les horaires du vendredi.",
+   "ar": "يُستحسن أن تكون زيارة {place_name} خارج أوقات الصلاة، مع التحقق من مواعيد يوم الجمعة."
+  },
+  {
+   "id": "ramadan-evening",
+   "when": "date falls in Ramadan and the plan starts after sunset",
+   "en": "During Ramadan this plan begins after iftar, around {time}, when evening outings start.",
+   "fr": "Pendant le Ramadan, le programme commence après la rupture du jeûne, vers {time}, quand les sorties du soir démarrent.",
+   "ar": "في رمضان يبدأ هذا البرنامج بعد الإفطار، نحو {time}، حين تنطلق خرجات السهرة."
+  },
+  {
+   "id": "ramadan-hours",
+   "when": "date falls in Ramadan and place has regular published hours",
+   "en": "Hours at {place_name} may change during Ramadan; confirm them on the day.",
+   "fr": "Les horaires de {place_name} peuvent changer pendant le Ramadan : confirmez-les le jour même.",
+   "ar": "قد تتغيّر مواعيد {place_name} خلال شهر رمضان، فتأكّد منها في اليوم نفسه."
+  },
+  {
+   "id": "alcohol-free-alternative",
+   "when": "user.alcohol == 'avoid' and alcohol == 'serves' and an alcohol-free alternative exists",
+   "en": "For an alcohol-free evening, {alternative_name} offers a similar setting.",
+   "fr": "Pour une soirée sans alcool, {alternative_name} offre un cadre comparable.",
+   "ar": "لأمسية خالية من الكحول، يوفّر {alternative_name} أجواء مشابهة."
+  },
+  {
+   "id": "alcohol-free",
+   "when": "alcohol == 'alcohol_free'",
+   "en": "{place_name} serves no alcohol.",
+   "fr": "{place_name} ne sert pas d'alcool.",
+   "ar": "لا يُقدَّم الكحول في {place_name}."
+  },
+  {
+   "id": "terrace",
+   "when": "moments.terrace == true",
+   "en": "There is a terrace at {place_name}; ask for a table outside when the weather allows.",
+   "fr": "{place_name} dispose d'une terrasse : demandez une table dehors si le temps le permet.",
+   "ar": "في {place_name} شرفة، فاطلب طاولة في الخارج إن سمح الطقس."
+  },
+  {
+   "id": "garden",
+   "when": "moments.garden == true or primary_category == 'garden'",
+   "en": "Greenery is part of the appeal at {place_name}, which has a garden setting.",
+   "fr": "À {place_name}, la verdure fait partie du plaisir : le cadre est celui d'un jardin.",
+   "ar": "الخضرة جزء من متعة {place_name}، فإطاره إطار حديقة."
+  },
+  {
+   "id": "local-food",
+   "when": "moments.local_food == true",
+   "en": "{place_name} brings the local flavours to the plan.",
+   "fr": "{place_name} apporte au programme les saveurs locales.",
+   "ar": "يضيف {place_name} إلى البرنامج نكهات المطبخ المحلي."
+  },
+  {
+   "id": "photogenic",
+   "when": "aesthetic.photogenic >= 2",
+   "en": "Bring a camera: {place_name} rates highly for photographs.",
+   "fr": "Prévoyez l'appareil photo : {place_name} est très bien noté pour la photo.",
+   "ar": "لا تنسَ الكاميرا: يحظى {place_name} بتقييم عالٍ من حيث التصوير."
+  },
+  {
+   "id": "group-friendly",
+   "when": "'groups' in suitable_for and party_size >= 6",
+   "en": "{place_name} suits groups; mention a party of {party_size} when you book.",
+   "fr": "{place_name} accueille volontiers les groupes : précisez que vous serez {party_size} en réservant.",
+   "ar": "يناسب {place_name} المجموعات، فاذكر أن عددكم {party_size} عند الحجز."
+  },
+  {
+   "id": "quiet-conversation",
+   "when": "atmosphere contains_any ('quiet','calm','intimate') and template.group in ('romantic','friends')",
+   "en": "{place_name} is calm enough to talk without raising your voice.",
+   "fr": "À {place_name}, le calme permet de parler sans hausser la voix.",
+   "ar": "الهدوء في {place_name} يسمح بالحديث من دون رفع الصوت."
+  },
+  {
+   "id": "midday-heat",
+   "when": "indoor_outdoor == 'outdoor' and season is summer and the slot covers 12:00–16:00",
+   "en": "There is little shade at {place_name}; avoid the middle of the day in summer and carry water.",
+   "fr": "Peu d'ombre à {place_name} : évitez la mi-journée en été et emportez de l'eau.",
+   "ar": "الظل قليل في {place_name}، فتجنّب منتصف النهار صيفاً واحمل الماء."
+  },
+  {
+   "id": "dress-code",
+   "when": "dress_code != null",
+   "en": "{place_name} has a dress code: {dress_code}.",
+   "fr": "{place_name} impose une tenue : {dress_code}.",
+   "ar": "يفرض {place_name} قواعد لباس: {dress_code}."
+  }
+ ]
+}

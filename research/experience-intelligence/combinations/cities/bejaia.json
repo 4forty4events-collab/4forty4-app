@@ -1,0 +1,414 @@
+{
+ "city": "bejaia",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-bejaia-gouraya-ridge-day",
+   "title": "Gouraya ridge: fort, monkeys and Cap Carbon",
+   "title_fr": "Crête de Gouraya : fort, singes et Cap Carbon",
+   "title_ar": "مرتفعات قوراية: الحصن والقردة ورأس كاربون",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "solo-adventure",
+    "tourism-one-day",
+    "lifestyle-outdoor",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists",
+    "teenagers"
+   ],
+   "why_it_works": "Starts with the steep climb while it is cool, follows the ridge past the macaques to the lighthouse belvedere, and ends with a swim at the cove below.",
+   "start_time": "08:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-fort-gouraya",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 60,
+      "km": 1.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-pic-des-singes",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 1.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 1.3,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-les-aiguades",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 0,
+    "basis": "sourced",
+    "note": "Sites are free to enter per sources; transport and food not included"
+   },
+   "transport": "On foot from the city to the fort, then car or taxi between park sites (winding roads, small car parks near Cap Carbon).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Fort access sunrise–sunset (Algérie360); other sites open-air"
+   },
+   "confidence": "high",
+   "needs_verification": [
+    "walking times between sites",
+    "parking at Aiguades",
+    "travel minutes are researcher estimates"
+   ],
+   "memorable_because": "Barbary macaques on the trail and a lighthouse 220 m above the sea",
+   "weather_note": "In summer start at dawn; carry water and good shoes (Algérie360).",
+   "alternatives_note": "Skip the fort climb for families and start at Pic des Singes."
+  },
+  {
+   "id": "combo-bejaia-old-town-heritage-walk",
+   "title": "Old Béjaïa: gates, casbah and museum to the square",
+   "title_fr": "Vieux Béjaïa : portes, casbah et musée jusqu'à la place",
+   "title_ar": "بجاية القديمة: الأبواب والقصبة والمتحف حتى الساحة",
+   "city": "bejaia",
+   "template_ids": [
+    "solo-culture",
+    "tourism-first-time",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "families",
+    "students"
+   ],
+   "why_it_works": "Climbs through the medieval gates to the Almohad casbah, adds the Spanish fort museum for context, then finishes on the square's balcony over the port as the light drops.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-bab-el-fouka",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-casbah",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-bordj-moussa-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-bab-el-bahr"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum fee not published"
+   },
+   "transport": "On foot through the old town; the streets are steep.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum hours not published; check before going"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum opening hours",
+    "walking times",
+    "casbah access",
+    "travel minutes are researcher estimates"
+   ],
+   "memorable_because": "From a 12th-century citadel to the 'balcony of Béjaïa' at sunset"
+  },
+  {
+   "id": "combo-bejaia-gueydon-sunset-seafront",
+   "title": "Sunset on Place Gueydon, then the seafront",
+   "title_fr": "Coucher de soleil place Gueydon puis le front de mer",
+   "title_ar": "غروب الشمس في ساحة قيدون ثم الكورنيش",
+   "city": "bejaia",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-affordable",
+    "friends-relaxed-evening",
+    "romantic-first-date"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "friends"
+   ],
+   "why_it_works": "The square gives the view over the lit port; the promenade below gives an easy seafood dinner without a booking.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 150,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-promenade-fibonacci",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-infinity-seafood"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Seafood described as low-priced; no figures"
+   },
+   "transport": "Walk from the square down to the seafront.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Promenade restaurants unnamed"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "named restaurants on the promenade",
+    "walking route and time",
+    "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-bejaia-east-coast-paragliding-beach",
+   "title": "East coast: Cap Aokas flight, Aokas seafront, Tichy evening",
+   "title_fr": "Côte est : parapente au cap d'Aokas, Aokas puis Tichy",
+   "title_ar": "الساحل الشرقي: الطيران الشراعي في رأس أوقاس ثم أوقاس وتيشي",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-weekend",
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "romantic-spontaneous"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "why_it_works": "Morning wind and light for the flight or the lookout walk, lunch on the Aokas promenade, an afternoon on the sand at Tichy, then the beachfront hotel's lounge.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 540,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-cap-aokas",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-aokas-seafront",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-tichy-beach",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-hotel-les-hammadites",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Paragliding price not found"
+   },
+   "transport": "Car or taxi along the RN9 coast road between Aokas and Tichy.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Flight operators and hotel bar hours unverified"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "paragliding operator and price",
+    "hotel bar access for non-residents",
+    "drive times",
+    "travel minutes are researcher estimates"
+   ],
+   "weather_note": "Paragliding depends on wind; the Cap d'Aokas walk is the fallback."
+  },
+  {
+   "id": "combo-bejaia-kefrida-kherrata-road-trip",
+   "title": "Kefrida falls and the Kherrata gorges",
+   "title_fr": "Cascades de Kefrida et gorges de Kherrata",
+   "title_ar": "شلالات كفريدة ومضايق خراطة",
+   "city": "bejaia",
+   "template_ids": [
+    "family-outdoor-day",
+    "lifestyle-outdoor",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography"
+   ],
+   "why_it_works": "A swim under the 44 m fall, then the cliff road through the canyon on the way inland.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-kefrida-falls",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-kherrata-gorges",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 0,
+    "basis": "sourced",
+    "note": "Sites are free to enter per sources; transport and food not included"
+   },
+   "transport": "Car needed; Kefrida is about 50 km from Béjaïa, Kherrata on the RN9 to Sétif.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Both open-air roadside sites"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "drive time Kefrida–Kherrata",
+    "safe stopping points in the gorge",
+    "travel minutes are researcher estimates"
+   ],
+   "weather_note": "Falls are strongest after the rainy season (Routard)."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "city": "timimoun",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-timimoun-weekend-day1-ksar-to-dunes",
+   "title": "Timimoun weekend, day 1: ksar, market and dune sunset",
+   "city": "timimoun",
+   "template_ids": [
+    "tourism-weekend",
+    "romantic-sunset",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "photography"
+   ],
+   "why_it_works": "Old town and market in the cool morning, a rest through midday, then the dunes for sunset and the evening back at Pouillon's hotel above the palm grove.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 551,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-timimoun-ksar-timimoun",
+     "role": "culture",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-timimoun-marche-traditionnel",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 7.4,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-timimoun-grand-erg-occidental-dunes",
+     "role": "sunset",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 13,
+      "km": 6.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-timimoun-hotel-gourara",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "4x4 and guide fees not sourced; Gourara from about USD 74 per room"
+   },
+   "transport": "On foot in town; agency 4x4 to the dunes.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Midday break assumed between the market and the dune trip"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "agency for dune trip",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Week-end à Timimoun, jour 1 : ksar, marché et dunes",
+   "title_ar": "عطلة تيميمون، اليوم الأول: القصر والسوق والكثبان"
+  },
+  {
+   "id": "combo-timimoun-weekend-day2-water-and-salt",
+   "title": "Timimoun weekend, day 2: foggaras, palm grove and sebkha",
+   "city": "timimoun",
+   "template_ids": [
+    "tourism-weekend",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "families",
+    "students",
+    "tourists"
+   ],
+   "why_it_works": "Follows the water: the underground channels, the gardens they irrigate, then the salt flat at dusk and a mardouma dinner at the guesthouse.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 312,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-timimoun-foggaras",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-timimoun-palmeraie-timimoun",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 11,
+      "km": 5.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-timimoun-sebkha-timimoun",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 11,
+      "km": 5.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-timimoun-maison-hotes-akham-ntimimoun",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3500,
+    "basis": "sourced",
+    "note": "Guesthouse meal price (Jan 2025); guide fee for foggaras not sourced"
+   },
+   "transport": "Guide's car; short distances.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "dinner for non-residents at the guesthouse",
+    "foggara guide",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Week-end à Timimoun, jour 2 : foggaras, palmeraie et sebkha",
+   "title_ar": "عطلة تيميمون، اليوم الثاني: الفقارات والنخيل والسبخة"
+  }
+ ]
+}

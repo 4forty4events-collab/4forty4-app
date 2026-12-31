@@ -1,0 +1,4500 @@
+{
+ "version": "1.0.0",
+ "generated": "2026-12-31",
+ "description": "Occasion templates for Purday's experience engine. Each template is a set of constraints the planner fills with place records. See engineering/integration-spec.md for evaluation semantics.",
+ "category_vocabulary_source": "schemas/place.schema.json#/properties/primary_category",
+ "templates": [
+  {
+   "id": "romantic-first-date",
+   "group": "romantic",
+   "title": {
+    "en": "First date",
+    "fr": "Premier rendez-vous",
+    "ar": "موعد أول"
+   },
+   "intent": "Low-pressure, conversation-friendly outing that is easy to extend or end early.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "cafe",
+      "tea_room",
+      "patisserie",
+      "viewpoint",
+      "garden",
+      "gallery",
+      "waterfront"
+     ],
+     "optional": false
+    },
+    {
+     "role": "main",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "cafe",
+      "lounge",
+      "rooftop"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "cafe",
+    "tea_room",
+    "viewpoint",
+    "gallery",
+    "garden",
+    "rooftop"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "cabaret",
+    "theme_park",
+    "hiking"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 60,
+    "max": 180
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": "Avoid luxury price levels; a first date should not feel like a test."
+   },
+   "time_of_day": {
+    "start_window": [
+     "15:00",
+     "20:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Swap outdoor opener for a café or gallery."
+   },
+   "alternatives": [
+    "romantic-spontaneous",
+    "romantic-affordable"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "atmosphere",
+     "op": "contains_any",
+     "value": [
+      "quiet",
+      "intimate",
+      "calm",
+      "romantic",
+      "elegant"
+     ],
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 3,
+     "weight": 3
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples",
+     "first_date"
+    ]
+   },
+   "design_notes": "Public, well-lit places; second stop optional so the date has a natural exit."
+  },
+  {
+   "id": "romantic-anniversary",
+   "group": "romantic",
+   "title": {
+    "en": "Anniversary",
+    "fr": "Anniversaire de couple",
+    "ar": "ذكرى سنوية"
+   },
+   "intent": "A deliberate, special evening built around one memorable dinner.",
+   "required_elements": [
+    {
+     "role": "sunset",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "rooftop"
+     ],
+     "optional": true,
+     "moments_any": [
+      "view",
+      "sunset",
+      "sea"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "fine_dining",
+      "restaurant"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "tea_room",
+      "live_music"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "fine_dining",
+    "rooftop",
+    "viewpoint",
+    "lounge"
+   ],
+   "excluded_categories": [
+    "theme_park",
+    "gaming",
+    "bowling",
+    "karting",
+    "nightclub",
+    "market"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 3,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "17:30",
+     "20:30"
+    ],
+    "anchor": "sunset-45min"
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Keep dinner; replace the outdoor sunset stop with a sea-view interior or hotel lounge."
+   },
+   "alternatives": [
+    "romantic-luxury",
+    "romantic-evening"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "atmosphere",
+     "op": "contains_any",
+     "value": [
+      "quiet",
+      "intimate",
+      "calm",
+      "romantic",
+      "elegant"
+     ],
+     "weight": 2
+    },
+    {
+     "field": "reservations",
+     "op": "not_null",
+     "weight": 1
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   }
+  },
+  {
+   "id": "romantic-evening",
+   "group": "romantic",
+   "title": {
+    "en": "Romantic evening",
+    "fr": "Soirée romantique",
+    "ar": "أمسية رومانسية"
+   },
+   "intent": "Dinner and a calm second stop with atmosphere.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "tea_room",
+      "waterfront",
+      "live_music"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "fine_dining",
+    "rooftop",
+    "lounge",
+    "waterfront"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "theme_park",
+    "karting",
+    "bowling",
+    "gaming"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 2,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "18:30",
+     "21:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor lounge instead of waterfront walk."
+   },
+   "alternatives": [
+    "romantic-anniversary",
+    "romantic-sunset"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "atmosphere",
+     "op": "contains_any",
+     "value": [
+      "quiet",
+      "intimate",
+      "calm",
+      "romantic",
+      "elegant"
+     ],
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 8,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   }
+  },
+  {
+   "id": "romantic-luxury",
+   "group": "romantic",
+   "title": {
+    "en": "Luxury date",
+    "fr": "Rendez-vous de luxe",
+    "ar": "موعد فاخر"
+   },
+   "intent": "Premium hotel or fine-dining experience with service and setting to match.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "rooftop",
+      "lounge",
+      "spa",
+      "viewpoint"
+     ],
+     "optional": true
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "fine_dining"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "live_music"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "fine_dining",
+    "hotel",
+    "rooftop",
+    "lounge",
+    "spa"
+   ],
+   "excluded_categories": [
+    "market",
+    "souk",
+    "gaming",
+    "karting",
+    "bowling",
+    "theme_park",
+    "cafe"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 3,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "18:00",
+     "21:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": "Mostly indoor by design."
+   },
+   "alternatives": [
+    "romantic-anniversary"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "price.level",
+     "op": ">=",
+     "value": 3,
+     "weight": 3,
+     "hard": true
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   }
+  },
+  {
+   "id": "romantic-affordable",
+   "group": "romantic",
+   "title": {
+    "en": "Affordable date",
+    "fr": "Rendez-vous petit budget",
+    "ar": "موعد بميزانية محدودة"
+   },
+   "intent": "Charm over spend: a free scenic stop and a good-value café or casual meal.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "district",
+      "garden",
+      "heritage"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "cafe",
+      "tea_room",
+      "patisserie",
+      "restaurant"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "viewpoint",
+    "garden",
+    "waterfront",
+    "cafe",
+    "tea_room",
+    "district"
+   ],
+   "excluded_categories": [
+    "fine_dining",
+    "nightclub",
+    "spa",
+    "beach_club"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 90,
+    "max": 210
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": "Total per person target under ~2,500 DZD unless sourced otherwise."
+   },
+   "time_of_day": {
+    "start_window": [
+     "15:00",
+     "19:30"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Covered market or museum plus café."
+   },
+   "alternatives": [
+    "romantic-first-date",
+    "romantic-spontaneous"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "price.level",
+     "op": "<=",
+     "value": 2,
+     "weight": 3,
+     "hard": true
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   }
+  },
+  {
+   "id": "romantic-spontaneous",
+   "group": "romantic",
+   "title": {
+    "en": "Spontaneous date",
+    "fr": "Rendez-vous improvisé",
+    "ar": "موعد عفوي"
+   },
+   "intent": "Something good within 20 minutes, right now, no booking needed.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "cafe",
+      "tea_room",
+      "viewpoint",
+      "waterfront",
+      "patisserie",
+      "rooftop",
+      "lounge"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "cafe",
+      "waterfront",
+      "patisserie",
+      "tea_room"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "cafe",
+    "viewpoint",
+    "waterfront",
+    "rooftop",
+    "patisserie"
+   ],
+   "excluded_categories": [
+    "fine_dining"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 45,
+    "max": 150
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "any",
+     "any"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor café only."
+   },
+   "alternatives": [
+    "romantic-first-date"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "open_now",
+     "weight": 4,
+     "hard": true
+    },
+    {
+     "rule": "max_travel_minutes_from_user",
+     "value": 20,
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "reservations",
+     "op": "is_null_or_walk_in",
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   }
+  },
+  {
+   "id": "romantic-sunset",
+   "group": "romantic",
+   "title": {
+    "en": "Sunset date",
+    "fr": "Rendez-vous au coucher du soleil",
+    "ar": "موعد عند الغروب"
+   },
+   "intent": "Arrive at a west- or sea-facing spot before sunset, then dine nearby.",
+   "required_elements": [
+    {
+     "role": "sunset",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "rooftop",
+      "heritage"
+     ],
+     "optional": false,
+     "moments_any": [
+      "sunset",
+      "view",
+      "sea"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "cafe",
+      "lounge"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "viewpoint",
+    "waterfront",
+    "rooftop",
+    "beach"
+   ],
+   "excluded_categories": [
+    "museum",
+    "cinema",
+    "escape_room",
+    "nightclub"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "sunset-60min",
+     "sunset-30min"
+    ],
+    "anchor": "sunset"
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Postpone or swap for a glass-fronted sea-view restaurant; overcast skies remove the point."
+   },
+   "alternatives": [
+    "romantic-evening"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.sunset",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 5,
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   },
+   "timing_rule": "Compute sunset from date and lat/lng (Algiers ~17:00 in December, ~20:15 in June)."
+  },
+  {
+   "id": "romantic-rainy-day",
+   "group": "romantic",
+   "title": {
+    "en": "Rainy-day date",
+    "fr": "Rendez-vous un jour de pluie",
+    "ar": "موعد في يوم ممطر"
+   },
+   "intent": "Fully indoor plan with warmth and atmosphere.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "museum",
+      "gallery",
+      "cinema",
+      "theatre",
+      "shopping_mall"
+     ],
+     "optional": true
+    },
+    {
+     "role": "main",
+     "categories_any": [
+      "tea_room",
+      "cafe",
+      "patisserie",
+      "restaurant",
+      "lounge"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "museum",
+    "gallery",
+    "tea_room",
+    "cafe",
+    "cinema",
+    "restaurant"
+   ],
+   "excluded_categories": [
+    "beach",
+    "viewpoint",
+    "hiking",
+    "waterfront",
+    "beach_club",
+    "garden",
+    "nature_park"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "12:00",
+     "19:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "none",
+    "rain_fallback": "Designed for rain."
+   },
+   "alternatives": [
+    "romantic-evening"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "indoor_outdoor",
+     "op": "in",
+     "value": [
+      "indoor"
+     ],
+     "weight": 4,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral",
+    "suitable_for": [
+     "couples"
+    ]
+   },
+   "trigger": "weather.precipitation_probability>=60 or wind>40km/h"
+  },
+  {
+   "id": "celebration-birthday",
+   "group": "celebration",
+   "title": {
+    "en": "Birthday",
+    "fr": "Anniversaire",
+    "ar": "عيد ميلاد"
+   },
+   "intent": "Activity or dinner with a clear celebratory centrepiece; nightlife optional by audience.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "adventure",
+      "hiking",
+      "nature_park",
+      "theme_park",
+      "gaming",
+      "bowling",
+      "karting",
+      "escape_room",
+      "cinema",
+      "workshop",
+      "beach_club",
+      "rooftop"
+     ],
+     "optional": true
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightlife",
+     "categories_any": [
+      "nightclub",
+      "bar",
+      "cabaret",
+      "lounge",
+      "live_music",
+      "rooftop",
+      "patisserie",
+      "tea_room"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "fine_dining",
+    "bowling",
+    "karting",
+    "escape_room",
+    "lounge",
+    "rooftop",
+    "nightclub"
+   ],
+   "excluded_categories": [
+    "religious_site",
+    "hiking"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 360
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 4,
+    "note": "Group budget is per person; flag set-menu or cake policy if sourced."
+   },
+   "time_of_day": {
+    "start_window": [
+     "16:00",
+     "20:30"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor activity in place of outdoor."
+   },
+   "alternatives": [
+    "celebration-group",
+    "celebration-surprise"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    },
+    {
+     "field": "reservations",
+     "op": "not_null",
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 10,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference",
+    "suitable_for": [
+     "birthdays",
+     "friends",
+     "groups",
+     "families"
+    ]
+   }
+  },
+  {
+   "id": "celebration-surprise",
+   "group": "celebration",
+   "title": {
+    "en": "Surprise celebration",
+    "fr": "Fête surprise",
+    "ar": "احتفال مفاجئ"
+   },
+   "intent": "A reservable venue that can host a group discreetly, plus a reveal moment.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "lounge",
+      "rooftop",
+      "beach_club",
+      "hotel"
+     ],
+     "optional": false
+    },
+    {
+     "role": "dessert",
+     "categories_any": [
+      "patisserie",
+      "tea_room",
+      "cafe"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "rooftop",
+    "lounge",
+    "hotel"
+   ],
+   "excluded_categories": [
+    "market",
+    "souk",
+    "hiking",
+    "museum"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 2,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "18:00",
+     "21:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor room."
+   },
+   "alternatives": [
+    "celebration-birthday",
+    "celebration-special-occasion"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "reservations",
+     "op": "not_null",
+     "weight": 4,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference"
+   }
+  },
+  {
+   "id": "celebration-graduation",
+   "group": "celebration",
+   "title": {
+    "en": "Graduation",
+    "fr": "Remise de diplôme",
+    "ar": "احتفال بالتخرج"
+   },
+   "intent": "Family-friendly celebratory meal plus a photo stop at a landmark.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "viewpoint",
+      "heritage",
+      "garden",
+      "waterfront",
+      "district"
+     ],
+     "optional": false,
+     "moments_any": [
+      "view",
+      "historic"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "viewpoint",
+    "heritage",
+    "restaurant",
+    "fine_dining",
+    "garden"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 2,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "12:00",
+     "19:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor hotel restaurant with a view."
+   },
+   "alternatives": [
+    "celebration-special-occasion",
+    "family-multigenerational"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.photogenic",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "families",
+      "young_children"
+     ],
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "avoid",
+    "suitable_for": [
+     "families",
+     "groups"
+    ]
+   }
+  },
+  {
+   "id": "celebration-group",
+   "group": "celebration",
+   "title": {
+    "en": "Group celebration",
+    "fr": "Célébration en groupe",
+    "ar": "احتفال جماعي"
+   },
+   "intent": "Venues that hold 8+ people with shared activity and food.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "adventure",
+      "hiking",
+      "nature_park",
+      "theme_park",
+      "gaming",
+      "bowling",
+      "karting",
+      "escape_room",
+      "cinema",
+      "workshop",
+      "beach_club",
+      "live_music"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "bowling",
+    "karting",
+    "escape_room",
+    "gaming",
+    "restaurant",
+    "beach_club",
+    "live_music"
+   ],
+   "excluded_categories": [
+    "fine_dining",
+    "tea_room",
+    "religious_site"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 360
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "14:00",
+     "20:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor activity."
+   },
+   "alternatives": [
+    "friends-night-out",
+    "celebration-birthday"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    },
+    {
+     "field": "reservations",
+     "op": "not_null",
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference",
+    "suitable_for": [
+     "groups",
+     "friends"
+    ]
+   }
+  },
+  {
+   "id": "celebration-special-occasion",
+   "group": "celebration",
+   "title": {
+    "en": "Special occasion",
+    "fr": "Occasion spéciale",
+    "ar": "مناسبة خاصة"
+   },
+   "intent": "Engagement, promotion, reunion: one standout dinner with a setting worth photographing.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "fine_dining",
+      "restaurant",
+      "hotel"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "tea_room",
+      "patisserie"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "fine_dining",
+    "rooftop",
+    "hotel",
+    "lounge"
+   ],
+   "excluded_categories": [
+    "market",
+    "gaming",
+    "karting"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 3,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "19:00",
+     "21:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "romantic-anniversary",
+    "celebration-surprise"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.distinctiveness",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference"
+   }
+  },
+  {
+   "id": "friends-night-out",
+   "group": "friends",
+   "title": {
+    "en": "Friends' night out",
+    "fr": "Soirée entre amis",
+    "ar": "سهرة مع الأصدقاء"
+   },
+   "intent": "Dinner then somewhere lively; the energy should rise through the evening.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightlife",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "bar",
+      "live_music",
+      "nightclub",
+      "beach_club",
+      "cafe"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "lounge",
+    "rooftop",
+    "live_music",
+    "bar",
+    "nightclub"
+   ],
+   "excluded_categories": [
+    "museum",
+    "religious_site",
+    "garden"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 360
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "19:30",
+     "21:30"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "friends-clubbing",
+    "friends-relaxed-evening"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    },
+    {
+     "field": "hours.late_close",
+     "op": "==",
+     "value": true,
+     "weight": 2,
+     "applies_to": "last_stop"
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 8,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference",
+    "suitable_for": [
+     "friends",
+     "groups"
+    ]
+   }
+  },
+  {
+   "id": "friends-clubbing",
+   "group": "friends",
+   "title": {
+    "en": "Clubbing",
+    "fr": "Sortie en boîte",
+    "ar": "سهرة في النادي الليلي"
+   },
+   "intent": "Late dinner then a club with DJs or live music; respects entry rules and closing times.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "lounge"
+     ],
+     "optional": true
+    },
+    {
+     "role": "nightlife",
+     "categories_any": [
+      "nightclub",
+      "beach_club",
+      "cabaret",
+      "bar"
+     ],
+     "optional": false,
+     "moments_any": [
+      "dj",
+      "dancing",
+      "live_music"
+     ]
+    }
+   ],
+   "preferred_categories": [
+    "nightclub",
+    "beach_club",
+    "lounge",
+    "bar"
+   ],
+   "excluded_categories": [
+    "museum",
+    "garden",
+    "religious_site",
+    "tea_room"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 420
+   },
+   "budget": {
+    "price_level_min": 2,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "21:00",
+     "23:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": "Beach clubs are summer-only; check season."
+   },
+   "alternatives": [
+    "friends-night-out"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "verification.operating_status",
+     "op": "in",
+     "value": [
+      "operating",
+      "seasonal"
+     ],
+     "weight": 4,
+     "hard": true
+    },
+    {
+     "field": "moments.dj",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "entry_requirements",
+     "op": "surface_to_user",
+     "weight": 0
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference",
+    "min_age": 18,
+    "suitable_for": [
+     "friends",
+     "groups"
+    ]
+   },
+   "safety_notes": "Show dress code and entry policy when known; flag low-confidence clubs as 'call ahead'. Suggest a licensed taxi home."
+  },
+  {
+   "id": "friends-relaxed-evening",
+   "group": "friends",
+   "title": {
+    "en": "Relaxed evening",
+    "fr": "Soirée tranquille",
+    "ar": "أمسية هادئة"
+   },
+   "intent": "Long table, good food, a terrace or tea room; conversation over noise.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "restaurant",
+      "cafe",
+      "tea_room",
+      "lounge",
+      "rooftop",
+      "waterfront"
+     ],
+     "optional": false
+    },
+    {
+     "role": "dessert",
+     "categories_any": [
+      "patisserie",
+      "tea_room",
+      "cafe",
+      "waterfront"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "cafe",
+    "tea_room",
+    "rooftop",
+    "waterfront",
+    "restaurant"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "cabaret"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "18:00",
+     "21:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor tea room."
+   },
+   "alternatives": [
+    "friends-night-out"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    },
+    {
+     "field": "moments.terrace",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "friends-adventure-day",
+   "group": "friends",
+   "title": {
+    "en": "Adventure day",
+    "fr": "Journée aventure",
+    "ar": "يوم مغامرة"
+   },
+   "intent": "A physical activity outdoors, then a well-earned casual meal.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "adventure",
+      "hiking",
+      "nature_park",
+      "karting",
+      "beach"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "adventure",
+    "hiking",
+    "nature_park",
+    "karting",
+    "beach"
+   ],
+   "excluded_categories": [
+    "fine_dining",
+    "nightclub",
+    "museum"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 600
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "08:00",
+     "11:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Karting, escape room or bowling instead."
+   },
+   "alternatives": [
+    "solo-adventure",
+    "lifestyle-outdoor"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "friends",
+      "groups"
+     ],
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "friends-food-crawl",
+   "group": "friends",
+   "title": {
+    "en": "Food crawl",
+    "fr": "Tournée gourmande",
+    "ar": "جولة تذوق"
+   },
+   "intent": "Three short food stops in one walkable area: savoury, street, sweet.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "market",
+      "souk"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe",
+      "market"
+     ],
+     "optional": false
+    },
+    {
+     "role": "dessert",
+     "categories_any": [
+      "patisserie",
+      "tea_room",
+      "cafe"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "market",
+    "patisserie",
+    "tea_room",
+    "cafe"
+   ],
+   "excluded_categories": [
+    "fine_dining",
+    "nightclub"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "12:00",
+     "19:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "lifestyle-food-discovery"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.local_food",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 1.5,
+     "weight": 4
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "friends-weekend",
+   "group": "friends",
+   "title": {
+    "en": "Friends' weekend",
+    "fr": "Week-end entre amis",
+    "ar": "عطلة نهاية أسبوع مع الأصدقاء"
+   },
+   "intent": "Two days: day 1 activity + evening out, day 2 slow brunch + scenic stop. Thursday-Friday or Friday-Saturday in Algeria.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "adventure",
+      "hiking",
+      "nature_park",
+      "theme_park",
+      "gaming",
+      "bowling",
+      "karting",
+      "escape_room",
+      "cinema",
+      "workshop",
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightlife",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "live_music",
+      "beach_club",
+      "tea_room",
+      "patisserie",
+      "cafe",
+      "nightclub",
+      "bar",
+      "cabaret"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "adventure",
+    "hiking",
+    "nature_park",
+    "theme_park",
+    "gaming",
+    "bowling",
+    "karting",
+    "escape_room",
+    "cinema",
+    "workshop",
+    "viewpoint",
+    "waterfront",
+    "garden",
+    "beach",
+    "restaurant",
+    "lounge"
+   ],
+   "excluded_categories": [],
+   "max_stops": 5,
+   "ideal_duration_minutes": {
+    "min": 600,
+    "max": 1440
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "10:00",
+     "12:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "tourism-weekend"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "groups",
+      "friends",
+      "birthdays"
+     ],
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "user_preference"
+   },
+   "multi_day": true,
+   "weekend_days": [
+    "fri",
+    "sat"
+   ]
+  },
+  {
+   "id": "family-young-children",
+   "group": "family",
+   "title": {
+    "en": "Families with young children",
+    "fr": "Famille avec jeunes enfants",
+    "ar": "عائلة مع أطفال صغار"
+   },
+   "intent": "Short distances, open space, toilets and food nearby; finish before evening.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "theme_park",
+      "garden",
+      "beach",
+      "nature_park",
+      "museum",
+      "waterfront"
+     ],
+     "optional": false,
+     "moments_any": [
+      "kids",
+      "play",
+      "garden",
+      "nature"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe",
+      "patisserie"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "theme_park",
+    "garden",
+    "beach",
+    "nature_park",
+    "cafe"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "lounge",
+    "fine_dining",
+    "hiking",
+    "adventure"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:30",
+     "15:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Shopping mall play areas or museum."
+   },
+   "alternatives": [
+    "family-outdoor-day",
+    "family-educational"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "families",
+      "young_children"
+     ],
+     "weight": 3
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 5,
+     "weight": 3
+    },
+    {
+     "rule": "end_before",
+     "value": "19:00",
+     "weight": 3,
+     "hard": true
+    }
+   ],
+   "audience": {
+    "alcohol": "exclude_venues_centred_on_alcohol",
+    "suitable_for": [
+     "families",
+     "young_children"
+    ]
+   }
+  },
+  {
+   "id": "family-teenagers",
+   "group": "family",
+   "title": {
+    "en": "Teenagers",
+    "fr": "Sortie avec des adolescents",
+    "ar": "خرجة مع المراهقين"
+   },
+   "intent": "Something they would choose: karting, bowling, escape rooms, gaming, beach, then food they like.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "karting",
+      "bowling",
+      "escape_room",
+      "gaming",
+      "theme_park",
+      "beach",
+      "adventure",
+      "cinema"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe",
+      "shopping_mall"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "karting",
+    "bowling",
+    "escape_room",
+    "gaming",
+    "cinema",
+    "beach"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "lounge",
+    "fine_dining"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 360
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "13:00",
+     "17:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Indoor activities."
+   },
+   "alternatives": [
+    "friends-adventure-day"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "teenagers",
+      "families",
+      "friends"
+     ],
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "exclude_venues_centred_on_alcohol"
+   }
+  },
+  {
+   "id": "family-multigenerational",
+   "group": "family",
+   "title": {
+    "en": "Multi-generational family",
+    "fr": "Famille sur plusieurs générations",
+    "ar": "عائلة متعددة الأجيال"
+   },
+   "intent": "Step-free or low-effort stops, seating, a long shared meal; grandparents set the pace.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "garden",
+      "waterfront",
+      "viewpoint",
+      "religious_site",
+      "heritage",
+      "district"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "hotel"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "garden",
+    "viewpoint",
+    "restaurant",
+    "waterfront",
+    "heritage"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "lounge",
+    "hiking",
+    "adventure",
+    "karting"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "11:00",
+     "16:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "family-young-children",
+    "celebration-graduation"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "families",
+      "young_children"
+     ],
+     "weight": 3
+    },
+    {
+     "field": "entry_requirements",
+     "op": "not_contains",
+     "value": [
+      "stairs",
+      "steep",
+      "climb"
+     ],
+     "weight": 3
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 6,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "exclude_venues_centred_on_alcohol"
+   }
+  },
+  {
+   "id": "family-educational",
+   "group": "family",
+   "title": {
+    "en": "Educational outing",
+    "fr": "Sortie éducative",
+    "ar": "خرجة تعليمية"
+   },
+   "intent": "Museum or heritage site with a story, then a park or café.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "museum",
+      "heritage",
+      "gallery",
+      "religious_site"
+     ],
+     "optional": false,
+     "moments_any": [
+      "historic",
+      "art"
+     ]
+    },
+    {
+     "role": "rest",
+     "categories_any": [
+      "garden",
+      "cafe",
+      "patisserie",
+      "waterfront"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "museum",
+    "heritage",
+    "gallery"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "lounge"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:30",
+     "14:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "solo-culture",
+    "tourism-authentic-local"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "families",
+      "young_children"
+     ],
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "exclude_venues_centred_on_alcohol"
+   }
+  },
+  {
+   "id": "family-outdoor-day",
+   "group": "family",
+   "title": {
+    "en": "Outdoor family day",
+    "fr": "Journée nature en famille",
+    "ar": "يوم في الطبيعة مع العائلة"
+   },
+   "intent": "Forest, park or beach day with a picnic or simple lunch.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "nature_park",
+      "beach",
+      "garden",
+      "hiking"
+     ],
+     "optional": false,
+     "moments_any": [
+      "nature",
+      "sea",
+      "garden"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "nature_park",
+    "beach",
+    "garden"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "cabaret",
+    "lounge",
+    "fine_dining"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 480
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "11:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Postpone; suggest family-educational."
+   },
+   "alternatives": [
+    "family-young-children",
+    "lifestyle-outdoor"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "families",
+      "young_children"
+     ],
+     "weight": 3
+    },
+    {
+     "field": "moments.nature",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "exclude_venues_centred_on_alcohol"
+   }
+  },
+  {
+   "id": "solo-exploration",
+   "group": "solo",
+   "title": {
+    "en": "Solo exploration",
+    "fr": "Exploration en solo",
+    "ar": "استكشاف فردي"
+   },
+   "intent": "A walkable district with a café to pause in and one landmark.",
+   "required_elements": [
+    {
+     "role": "walk",
+     "categories_any": [
+      "district",
+      "souk",
+      "market",
+      "waterfront",
+      "heritage"
+     ],
+     "optional": false
+    },
+    {
+     "role": "rest",
+     "categories_any": [
+      "cafe",
+      "tea_room"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "district",
+    "heritage",
+    "cafe",
+    "souk",
+    "waterfront"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bowling",
+    "karting"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "16:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": "Museum instead of street walk."
+   },
+   "alternatives": [
+    "solo-photography",
+    "solo-culture"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "solo",
+      "tourists"
+     ],
+     "weight": 2
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 2,
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   },
+   "safety_notes": "Prefer daylight, busy, well-documented areas."
+  },
+  {
+   "id": "solo-photography",
+   "group": "solo",
+   "title": {
+    "en": "Photography day",
+    "fr": "Journée photo",
+    "ar": "يوم تصوير"
+   },
+   "intent": "Golden-hour sequence of visually distinctive places.",
+   "required_elements": [
+    {
+     "role": "opener",
+     "categories_any": [
+      "district",
+      "heritage",
+      "souk",
+      "religious_site"
+     ],
+     "optional": false,
+     "moments_any": [
+      "historic",
+      "art"
+     ]
+    },
+    {
+     "role": "sunset",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "rooftop",
+      "heritage"
+     ],
+     "optional": false,
+     "moments_any": [
+      "view",
+      "sunset"
+     ]
+    }
+   ],
+   "preferred_categories": [
+    "viewpoint",
+    "heritage",
+    "district",
+    "waterfront",
+    "religious_site"
+   ],
+   "excluded_categories": [
+    "cinema",
+    "escape_room",
+    "bowling",
+    "shopping_mall"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 420
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "07:00",
+     "09:00"
+    ],
+    "anchor": "sunrise or sunset-120min"
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Overcast is fine for interiors; rain moves it indoors."
+   },
+   "alternatives": [
+    "solo-exploration"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.photogenic",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.distinctiveness",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   },
+   "policy_note": "Surface photography restrictions (religious sites, Beni Isguen, military zones) from entry_requirements."
+  },
+  {
+   "id": "solo-culture",
+   "group": "solo",
+   "title": {
+    "en": "Cultural exploration",
+    "fr": "Exploration culturelle",
+    "ar": "استكشاف ثقافي"
+   },
+   "intent": "Two cultural anchors and a traditional café or meal.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "museum",
+      "heritage",
+      "gallery",
+      "religious_site",
+      "theatre"
+     ],
+     "optional": false
+    },
+    {
+     "role": "culture",
+     "categories_any": [
+      "museum",
+      "heritage",
+      "gallery",
+      "district"
+     ],
+     "optional": true
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "tea_room",
+      "cafe"
+     ],
+     "optional": false,
+     "moments_any": [
+      "local_food"
+     ]
+    }
+   ],
+   "preferred_categories": [
+    "museum",
+    "heritage",
+    "gallery",
+    "theatre",
+    "religious_site"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "karting",
+    "beach_club"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 360
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:30",
+     "14:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "moments.local_food",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "solo-relaxation",
+   "group": "solo",
+   "title": {
+    "en": "Relaxation",
+    "fr": "Détente",
+    "ar": "استرخاء"
+   },
+   "intent": "Spa or hammam, garden, quiet café.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "spa",
+      "garden",
+      "beach",
+      "cafe",
+      "tea_room"
+     ],
+     "optional": false
+    },
+    {
+     "role": "rest",
+     "categories_any": [
+      "cafe",
+      "tea_room",
+      "garden",
+      "waterfront"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "spa",
+    "garden",
+    "tea_room",
+    "beach"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar",
+    "karting",
+    "gaming",
+    "market"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 90,
+    "max": 240
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "10:00",
+     "17:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "atmosphere",
+     "op": "contains_any",
+     "value": [
+      "quiet",
+      "intimate",
+      "calm",
+      "romantic",
+      "elegant"
+     ],
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "solo-adventure",
+   "group": "solo",
+   "title": {
+    "en": "Personal adventure",
+    "fr": "Aventure personnelle",
+    "ar": "مغامرة شخصية"
+   },
+   "intent": "Hike, gorge, desert or mountain outing with a guide where sources say one is needed.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "hiking",
+      "adventure",
+      "nature_park",
+      "viewpoint"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "hiking",
+    "adventure",
+    "nature_park"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "shopping_mall"
+   ],
+   "max_stops": 2,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 600
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "07:00",
+     "10:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Postpone."
+   },
+   "alternatives": [
+    "friends-adventure-day"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "entry_requirements",
+     "op": "surface_to_user",
+     "weight": 0
+    },
+    {
+     "field": "moments.nature",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   },
+   "safety_notes": "Show guide/permit requirements (Djanet, Tassili, Timimoun) prominently; never route solo users into areas sources describe as needing an agency."
+  },
+  {
+   "id": "tourism-first-time",
+   "group": "tourism",
+   "title": {
+    "en": "First-time visitor",
+    "fr": "Première visite",
+    "ar": "زيارة أولى"
+   },
+   "intent": "The city's two or three defining sights in a sensible loop plus a local meal.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "heritage",
+      "district",
+      "religious_site",
+      "museum",
+      "viewpoint"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant"
+     ],
+     "optional": false,
+     "moments_any": [
+      "local_food"
+     ]
+    },
+    {
+     "role": "sunset",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "viewpoint"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "heritage",
+    "district",
+    "viewpoint",
+    "religious_site",
+    "museum",
+    "restaurant"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "shopping_mall",
+    "gaming",
+    "bowling"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 480
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "10:30"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "tourism-one-day"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "suitable_for",
+     "op": "contains_any",
+     "value": [
+      "tourists"
+     ],
+     "weight": 3
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.distinctiveness",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "tourism-one-day",
+   "group": "tourism",
+   "title": {
+    "en": "One day in the city",
+    "fr": "Une journée en ville",
+    "ar": "يوم في المدينة"
+   },
+   "intent": "Morning culture, lunch, afternoon scenic, evening meal: the city in a day.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "heritage",
+      "museum",
+      "district",
+      "religious_site"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": false
+    },
+    {
+     "role": "sunset",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "viewpoint",
+      "rooftop"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining",
+      "lounge"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "heritage",
+    "museum",
+    "viewpoint",
+    "restaurant",
+    "waterfront"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "gaming"
+   ],
+   "max_stops": 5,
+   "ideal_duration_minutes": {
+    "min": 480,
+    "max": 720
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "10:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "tourism-first-time",
+    "tourism-weekend"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "rule": "total_travel_minutes_max",
+     "value": 120,
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "tourism-weekend",
+   "group": "tourism",
+   "title": {
+    "en": "Weekend visit",
+    "fr": "Visite d'un week-end",
+    "ar": "زيارة نهاية الأسبوع"
+   },
+   "intent": "Two days: day 1 city core, day 2 a nearby excursion (Tipasa, Djemila, Seraïdi, Lalla Setti...).",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "heritage",
+      "museum",
+      "district"
+     ],
+     "optional": false
+    },
+    {
+     "role": "activity",
+     "categories_any": [
+      "viewpoint",
+      "waterfront",
+      "garden",
+      "beach",
+      "nature_park",
+      "heritage"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "fine_dining"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "heritage",
+    "viewpoint",
+    "nature_park",
+    "restaurant",
+    "hotel"
+   ],
+   "excluded_categories": [],
+   "max_stops": 5,
+   "ideal_duration_minutes": {
+    "min": 900,
+    "max": 1440
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "10:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "tourism-one-day",
+    "friends-weekend"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   },
+   "multi_day": true,
+   "needs_hotel": true
+  },
+  {
+   "id": "tourism-premium",
+   "group": "tourism",
+   "title": {
+    "en": "Premium tourism",
+    "fr": "Tourisme haut de gamme",
+    "ar": "سياحة راقية"
+   },
+   "intent": "Top sights with a premium lunch or dinner and a hotel lounge finish.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "heritage",
+      "museum",
+      "viewpoint",
+      "religious_site"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "fine_dining",
+      "hotel",
+      "restaurant"
+     ],
+     "optional": false
+    },
+    {
+     "role": "nightcap",
+     "categories_any": [
+      "lounge",
+      "rooftop",
+      "spa"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "heritage",
+    "fine_dining",
+    "hotel",
+    "rooftop",
+    "spa"
+   ],
+   "excluded_categories": [
+    "market",
+    "gaming"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 300,
+    "max": 600
+   },
+   "budget": {
+    "price_level_min": 3,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:30",
+     "11:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "lifestyle-luxury"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.view",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "price.level",
+     "op": ">=",
+     "value": 3,
+     "weight": 2,
+     "applies_to": "meal"
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "tourism-budget",
+   "group": "tourism",
+   "title": {
+    "en": "Budget tourism",
+    "fr": "Tourisme petit budget",
+    "ar": "سياحة اقتصادية"
+   },
+   "intent": "Free or cheap sights, public transport or walking, a good-value local meal.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "heritage",
+      "district",
+      "religious_site",
+      "viewpoint",
+      "waterfront",
+      "garden"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe",
+      "market"
+     ],
+     "optional": false,
+     "moments_any": [
+      "local_food"
+     ]
+    }
+   ],
+   "preferred_categories": [
+    "district",
+    "heritage",
+    "viewpoint",
+    "waterfront",
+    "market"
+   ],
+   "excluded_categories": [
+    "fine_dining",
+    "spa",
+    "beach_club",
+    "hotel"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 480
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 1,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "11:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "tourism-authentic-local"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "price.level",
+     "op": "<=",
+     "value": 1,
+     "weight": 4,
+     "hard": true
+    },
+    {
+     "rule": "prefer_transit_or_walk",
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "tourism-authentic-local",
+   "group": "tourism",
+   "title": {
+    "en": "Authentic local experience",
+    "fr": "Expérience locale authentique",
+    "ar": "تجربة محلية أصيلة"
+   },
+   "intent": "Old town, market, craft workshop, traditional food and music where documented.",
+   "required_elements": [
+    {
+     "role": "culture",
+     "categories_any": [
+      "district",
+      "souk",
+      "market",
+      "heritage",
+      "workshop"
+     ],
+     "optional": false,
+     "moments_any": [
+      "historic",
+      "local_food"
+     ]
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "tea_room",
+      "cafe"
+     ],
+     "optional": false,
+     "moments_any": [
+      "local_food"
+     ]
+    },
+    {
+     "role": "culture",
+     "categories_any": [
+      "live_music",
+      "workshop",
+      "religious_site"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "district",
+    "souk",
+    "market",
+    "workshop",
+    "tea_room",
+    "heritage"
+   ],
+   "excluded_categories": [
+    "shopping_mall",
+    "fine_dining",
+    "nightclub",
+    "beach_club"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 420
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 2,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "09:00",
+     "11:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "solo-culture",
+    "tourism-budget"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.local_food",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "moments.historic",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.distinctiveness",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-luxury",
+   "group": "lifestyle",
+   "title": {
+    "en": "Luxury experience",
+    "fr": "Expérience de luxe",
+    "ar": "تجربة فاخرة"
+   },
+   "intent": "Spa, fine dining, premium lounge: service-led and polished.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "spa",
+      "hotel",
+      "beach_club",
+      "rooftop"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "fine_dining"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "spa",
+    "fine_dining",
+    "hotel",
+    "rooftop",
+    "beach_club"
+   ],
+   "excluded_categories": [
+    "market",
+    "souk",
+    "gaming",
+    "karting"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 180,
+    "max": 420
+   },
+   "budget": {
+    "price_level_min": 3,
+    "price_level_max": 4,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "11:00",
+     "19:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "romantic-luxury",
+    "tourism-premium"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.interior",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "price.level",
+     "op": ">=",
+     "value": 3,
+     "weight": 4,
+     "hard": true
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-aesthetic",
+   "group": "lifestyle",
+   "title": {
+    "en": "Aesthetic destinations",
+    "fr": "Lieux esthétiques",
+    "ar": "وجهات جمالية"
+   },
+   "intent": "The most beautiful interiors, views and buildings in a short loop.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "cafe",
+      "rooftop",
+      "heritage",
+      "garden",
+      "gallery",
+      "restaurant",
+      "viewpoint"
+     ],
+     "optional": false
+    },
+    {
+     "role": "main",
+     "categories_any": [
+      "cafe",
+      "rooftop",
+      "heritage",
+      "garden",
+      "gallery",
+      "restaurant",
+      "viewpoint",
+      "patisserie"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "cafe",
+    "rooftop",
+    "gallery",
+    "garden",
+    "heritage"
+   ],
+   "excluded_categories": [
+    "shopping_mall",
+    "market"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "10:00",
+     "17:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "medium",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "solo-photography"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "aesthetic_score_min",
+     "value": 10,
+     "weight": 5,
+     "hard": true
+    },
+    {
+     "field": "aesthetic.photogenic",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    },
+    {
+     "field": "aesthetic.distinctiveness",
+     "op": ">=",
+     "value": 2,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-food-discovery",
+   "group": "lifestyle",
+   "title": {
+    "en": "Food discovery",
+    "fr": "Découverte culinaire",
+    "ar": "اكتشاف المذاقات"
+   },
+   "intent": "Regional dishes and specialist places: rechta, chakhchoukha, karantika, mhadjeb, dates, pastries.",
+   "required_elements": [
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "market",
+      "souk"
+     ],
+     "optional": false,
+     "moments_any": [
+      "local_food"
+     ]
+    },
+    {
+     "role": "dessert",
+     "categories_any": [
+      "patisserie",
+      "tea_room",
+      "cafe"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "restaurant",
+    "market",
+    "patisserie",
+    "tea_room"
+   ],
+   "excluded_categories": [
+    "nightclub",
+    "bar"
+   ],
+   "max_stops": 4,
+   "ideal_duration_minutes": {
+    "min": 120,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "11:30",
+     "19:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "friends-food-crawl",
+    "tourism-authentic-local"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.local_food",
+     "op": "==",
+     "value": true,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-shopping",
+   "group": "lifestyle",
+   "title": {
+    "en": "Shopping and exploration",
+    "fr": "Shopping et flânerie",
+    "ar": "تسوق وتجوال"
+   },
+   "intent": "A mall or shopping street plus a souk or crafts, with a café break.",
+   "required_elements": [
+    {
+     "role": "main",
+     "categories_any": [
+      "shopping_mall",
+      "souk",
+      "market",
+      "district"
+     ],
+     "optional": false
+    },
+    {
+     "role": "rest",
+     "categories_any": [
+      "cafe",
+      "patisserie",
+      "tea_room"
+     ],
+     "optional": false
+    }
+   ],
+   "preferred_categories": [
+    "shopping_mall",
+    "souk",
+    "market",
+    "district",
+    "cafe"
+   ],
+   "excluded_categories": [
+    "hiking",
+    "nightclub"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "10:00",
+     "16:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "solo-exploration"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "max_leg_km",
+     "value": 4,
+     "weight": 2
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-outdoor",
+   "group": "lifestyle",
+   "title": {
+    "en": "Outdoor adventure",
+    "fr": "Aventure en plein air",
+    "ar": "مغامرة في الهواء الطلق"
+   },
+   "intent": "Nature first: national park, coast, mountain or desert.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "nature_park",
+      "hiking",
+      "adventure",
+      "beach",
+      "viewpoint"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "nature_park",
+    "hiking",
+    "adventure",
+    "beach",
+    "viewpoint"
+   ],
+   "excluded_categories": [
+    "shopping_mall",
+    "cinema",
+    "nightclub"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 240,
+    "max": 600
+   },
+   "budget": {
+    "price_level_min": 0,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "08:00",
+     "10:30"
+    ]
+   },
+   "weather": {
+    "sensitivity": "high",
+    "rain_fallback": "Postpone."
+   },
+   "alternatives": [
+    "friends-adventure-day",
+    "family-outdoor-day"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "field": "moments.nature",
+     "op": "==",
+     "value": true,
+     "weight": 3
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  },
+  {
+   "id": "lifestyle-entertainment",
+   "group": "lifestyle",
+   "title": {
+    "en": "Entertainment",
+    "fr": "Divertissement",
+    "ar": "ترفيه"
+   },
+   "intent": "Activity-led: karting, bowling, escape rooms, cinema, theatre, live shows.",
+   "required_elements": [
+    {
+     "role": "activity",
+     "categories_any": [
+      "karting",
+      "bowling",
+      "escape_room",
+      "gaming",
+      "cinema",
+      "theatre",
+      "theme_park",
+      "live_music"
+     ],
+     "optional": false
+    },
+    {
+     "role": "meal",
+     "categories_any": [
+      "restaurant",
+      "cafe"
+     ],
+     "optional": true
+    }
+   ],
+   "preferred_categories": [
+    "karting",
+    "bowling",
+    "escape_room",
+    "gaming",
+    "cinema",
+    "theatre",
+    "live_music"
+   ],
+   "excluded_categories": [
+    "religious_site",
+    "hiking"
+   ],
+   "max_stops": 3,
+   "ideal_duration_minutes": {
+    "min": 150,
+    "max": 300
+   },
+   "budget": {
+    "price_level_min": 1,
+    "price_level_max": 3,
+    "note": ""
+   },
+   "time_of_day": {
+    "start_window": [
+     "14:00",
+     "20:00"
+    ]
+   },
+   "weather": {
+    "sensitivity": "low",
+    "rain_fallback": ""
+   },
+   "alternatives": [
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "quality_criteria": [
+    {
+     "field": "verification.confidence",
+     "op": "in",
+     "value": [
+      "high",
+      "medium"
+     ],
+     "weight": 3,
+     "hard": true
+    },
+    {
+     "rule": "all_stops_open_during_slot",
+     "weight": 3,
+     "hard": true
+    }
+   ],
+   "audience": {
+    "alcohol": "neutral"
+   }
+  }
+ ]
+}

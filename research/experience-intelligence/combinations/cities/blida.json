@@ -1,0 +1,215 @@
+{
+ "city": "blida",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-blida-chiffa-macaques-lunch",
+   "title": "Chiffa gorge, macaques and lunch by the stream",
+   "city": "blida",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "why_it_works": "A short drive into the gorge, a walk along the old road between the rock walls, then the macaques and lunch on the inn's shaded terraces.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 200,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-blida-gorges-de-la-chiffa",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": 1.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-blida-ruisseau-des-singes",
+     "role": "main",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-blida-auberge-ruisseau-des-singes",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Inn prices not published"
+   },
+   "transport": "Car or taxi via the old RN1 from Blida (about 12 km).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Inn described as open all year; no hours"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "inn opening on the day",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Gorges de la Chiffa, magots et déjeuner au bord du ruisseau",
+   "title_ar": "مضيق الشفة والقردة وغداء قرب الجدول"
+  },
+  {
+   "id": "combo-blida-chrea-by-cable-car",
+   "title": "Up to Chréa by cable car for cedars and snow",
+   "city": "blida",
+   "template_ids": [
+    "family-outdoor-day",
+    "romantic-spontaneous",
+    "friends-adventure-day"
+   ],
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "why_it_works": "The gondola does the climbing, the village gives snow play in winter or cool air in summer, and the cedar paths finish the day under the trees.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 319,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-blida-telepherique-blida-chrea",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 35,
+      "km": 5.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-blida-station-chrea",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 54,
+      "km": 3.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-blida-parc-national-chrea",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cable car fare not published"
+   },
+   "transport": "Cable car from Beni Ali (about 35 min); fall back to the road if it is not running.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cable car hours and operation must be checked; closed on peak snow days"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cable car operating status",
+    "fares",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Monter à Chréa en téléphérique",
+   "title_ar": "الصعود إلى الشريعة بالتلفريك",
+   "weather_note": "Avoid days with snowfall forecast: roads may close."
+  },
+  {
+   "id": "combo-blida-blida-andalusian-centre",
+   "title": "Blida centre: the square and the founder's tomb",
+   "city": "blida",
+   "template_ids": [
+    "solo-culture",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "seniors"
+   ],
+   "why_it_works": "A short morning on the city's Ottoman and Andalusian layers before heading to the gorge.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 80,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-blida-place-1er-novembre-ettout",
+     "role": "opener",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-blida-mausolee-sidi-ahmed-el-kebir",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 0,
+    "basis": "inference",
+    "note": "Both sites free to see from outside"
+   },
+   "transport": "On foot in the centre.",
+   "hours_compatibility": {
+    "status": "unchecked"
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "walking distance between the two sites",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ],
+   "title_fr": "Centre de Blida : la place et le mausolée",
+   "title_ar": "وسط البليدة: الساحة والضريح"
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "city": "oran",
+ "generated": "2026-12-31",
+ "records": [
+  {
+   "id": "combo-oran-front-de-mer-sunset-royal-dinner",
+   "title": "Seafront sunset, dinner at Les Ambassadeurs, cocktail at Le Pacha",
+   "title_fr": "Coucher de soleil au Front de mer, dîner aux Ambassadeurs, cocktail au Pacha",
+   "title_ar": "غروب على الواجهة البحرية، عشاء في السفراء، كوكتيل في لو باشا",
+   "city": "oran",
+   "template_ids": [
+    "romantic-evening",
+    "romantic-sunset",
+    "romantic-anniversary",
+    "tourism-premium"
+   ],
+   "suitable_for": [
+    "couples",
+    "tourists"
+   ],
+   "memorable_because": "The palm-lined clifftop promenade at dusk, then the historic Royal Hotel's dining room and its 'Oran in a glass' cocktails.",
+   "why_it_works": "The Front de Mer is free and busiest around sunset; the Royal Hotel sits a short taxi or walk away on Boulevard de la Soummam, and both restaurant and bar are under one roof, so the evening ends without another transfer.",
+   "start_time": "sunset-45min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-front-de-mer",
+     "role": "sunset",
+     "dwell_minutes": 50,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 11,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-les-ambassadeurs-royal-hotel",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 1,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-le-pacha-bar-royal-hotel",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices found for Les Ambassadeurs or Le Pacha; premium hotel level."
+   },
+   "transport": "Short taxi (about 2 km) or a 25-minute walk from the Front de Mer to the Royal Hotel.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Hotel restaurant and bar hours not published; reserve Les Ambassadeurs."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Les Ambassadeurs dinner hours",
+    "Le Pacha closing time",
+    "prices"
+   ]
+  },
+  {
+   "id": "combo-oran-cliff-hotels-sunset-to-late",
+   "title": "Clifftop hotels: sunset drink, sea-view dinner, late terrace",
+   "title_fr": "Hôtels des falaises : apéritif au couchant, dîner face à la mer, terrasse tardive",
+   "title_ar": "فنادق الجرف: مشروب الغروب، عشاء مطل على البحر، تراس حتى وقت متأخر",
+   "city": "oran",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "lifestyle-luxury",
+    "celebration-special-occasion"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "memorable_because": "Three sea-facing hotel spaces on the Route des Falaises, ending on a terrace bar that stays open after midnight.",
+   "why_it_works": "Café Cosy's patio faces the sunset; Le Cliff in the same hotel serves dinner until 22:30; Latitude 35 at Le Méridien, a short taxi ride east, opens at 17:00 and runs late, so the order follows the hours.",
+   "start_time": "sunset-30min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-cafe-cosy-four-points",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 1,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-le-cliff-four-points",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 1.9,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-le-ciel-d-oran"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-latitude-35-meridien",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-le-pub-hotel-oran-bay"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Hotel venues publish no prices."
+   },
+   "transport": "Café Cosy and Le Cliff are in the same hotel; taxi of about 2 km to Le Méridien.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Le Cliff 06:30–22:30 and Latitude 35 from 17:00 are official; Café Cosy times not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Latitude 35 closing time (01:00 vs 04:00)",
+    "Café Cosy hours"
+   ]
+  },
+  {
+   "id": "combo-oran-old-town-to-zabana",
+   "title": "Old Oran morning: Pasha Mosque, seafood lunch, Place d'Armes, Zabana",
+   "title_fr": "Matinée vieil Oran : mosquée du Pacha, déjeuner de poisson, place d'Armes, musée Zabana",
+   "title_ar": "صباح وهران القديمة: مسجد الباشا، غداء سمك، ساحة أول نوفمبر، متحف زبانة",
+   "city": "oran",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families",
+    "students"
+   ],
+   "memorable_because": "A walk from the 1797 Pasha mosque in Sidi El Houari down to the colonial square and the national museum.",
+   "why_it_works": "Hassan Pasha Mosque is visited in the morning only; Le Corsaire is a few hundred metres away in the same district for lunch; the square and theatre come next, and the Zabana museum fills the afternoon indoors.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-hassan-pasha-mosque",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.28,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-bey-palace"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-pecherie-le-corsaire",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.4,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-place-du-1er-novembre",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 13,
+      "km": 0.99,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-theatre-abdelkader-alloula"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-ahmed-zabana-museum",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Mosque free; museum fee small (from about €0.50 per Generation Voyage); lunch price not published."
+   },
+   "transport": "On foot; the longest leg (square to museum) is about 1 km.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Mosque morning visits and no Friday visits per Generation Voyage; museum and restaurant hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "Le Corsaire lunch service"
+   ],
+   "weather_note": "Mostly outdoors until lunch; museum is the rainy-day anchor."
+  },
+  {
+   "id": "combo-oran-santa-cruz-and-seafront",
+   "title": "Santa Cruz fort and chapel, then the Front de Mer and garden",
+   "title_fr": "Fort et chapelle de Santa Cruz, puis le Front de mer et le jardin",
+   "title_ar": "حصن وكنيسة سانتا كروز ثم الواجهة البحرية والحديقة",
+   "city": "oran",
+   "template_ids": [
+    "family-multigenerational",
+    "family-outdoor-day",
+    "tourism-first-time",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists",
+    "photography"
+   ],
+   "memorable_because": "Oran seen from 400 m up, then at sea level from the clifftop promenade.",
+   "why_it_works": "The fort is best in the morning light and has a midday break; the chapel is a short walk away; a taxi down brings you to the Front de Mer and the seaside garden for an easy afternoon with children.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-santa-cruz-fort",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-santa-cruz-chapel",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 14,
+      "km": 3.42,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-front-de-mer",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 2.72,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-jardin-mediterraneen-akid-lotfi",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Fort fee is described as moderate (no DA figure); the rest is free; taxi fares not sourced."
+   },
+   "transport": "Taxi up the steep switchback road to Santa Cruz and back down; cable car only if confirmed running.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Fort opens mornings, breaks midday, closes before dark (no exact times)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "fort hours and fee",
+    "taxi fares"
+   ],
+   "weather_note": "Windy and shadeless on the hill; bring water in summer."
+  },
+  {
+   "id": "combo-oran-late-dinner-and-rai",
+   "title": "Late dinner downtown, then live raï at Le Cardinal",
+   "title_fr": "Dîner tardif en ville, puis raï en live au Cardinal",
+   "title_ar": "عشاء متأخر وسط المدينة ثم الراي الحي في لو كاردينال",
+   "city": "oran",
+   "template_ids": [
+    "friends-night-out",
+    "tourism-authentic-local",
+    "solo-exploration"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "memorable_because": "An old wood-panelled bar where a classic raï singer starts his set after midnight.",
+   "why_it_works": "Las Palmas serves dinner until midnight a few hundred metres from Le Cardinal, where New Lines saw the raï set start at 00:30; both are in the centre, so the walk is short.",
+   "start_time": "21:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-las-palmas",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.21,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-le-cintra"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-le-cardinal",
+     "role": "nightlife",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices published for either venue."
+   },
+   "transport": "Walk of about 0.2 km between the two; taxi home.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Las Palmas 18:00–24:00 listed; Le Cardinal listed to about 01:00 but a raï set started at 00:30 in the 2025 report—confirm."
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "Le Cardinal raï nights and closing time",
+    "alcohol and smoking at Le Cardinal ground floor"
+   ]
+  },
+  {
+   "id": "combo-oran-ain-el-turk-beach-to-club",
+   "title": "Aïn El Turk summer: beach, Cap Falcon sunset, Corniche club",
+   "title_fr": "Été à Aïn El Turk : plage, coucher de soleil au Cap Falcon, club de la Corniche",
+   "title_ar": "صيف عين الترك: شاطئ، غروب في رأس فالكون، ملهى على الكورنيش",
+   "city": "oran",
+   "template_ids": [
+    "friends-clubbing",
+    "friends-weekend",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "A full summer day on the western Corniche, from swimming to dancing.",
+   "why_it_works": "Paradis Plage is in the centre of Aïn El Turk; Cap Falcon is about 5 km on for the sunset; the Corniche clubs sit back near the beach strip, so taxis are short.",
+   "start_time": "15:00",
+   "best_days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-paradis-plage-ain-el-turk",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 17,
+      "km": 4.69,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-cap-falcon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 2.1,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-neptune-club",
+     "role": "nightlife",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-sun-club-house",
+      "dz-oran-djawhara-ain-el-turk",
+      "dz-oran-solazur-club"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Club entry and drink prices not found."
+   },
+   "transport": "Car or taxi from Oran (about 10–15 km); taxis between stops.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Club nights and hours not published; Aïn El Turk clubs change often."
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "which clubs open this season",
+    "entry policy",
+    "safe late taxis"
+   ],
+   "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted."
+  },
+  {
+   "id": "combo-oran-les-andalouses-day",
+   "title": "Les Andalouses beach day and Cap Falcon on the way back",
+   "title_fr": "Journée plage aux Andalouses et Cap Falcon au retour",
+   "title_ar": "يوم شاطئ في الأندلسيات ورأس فالكون في طريق العودة",
+   "city": "oran",
+   "template_ids": [
+    "family-outdoor-day",
+    "lifestyle-outdoor",
+    "friends-weekend",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "memorable_because": "A sheltered bay of fine sand 25 km from the city, then the lighthouse cape at sunset.",
+   "why_it_works": "Les Andalouses has facilities and a free public beach; Cap Falcon lies on the coast road back toward Aïn El Turk for the sunset.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-les-andalouses",
+     "role": "main",
+     "dwell_minutes": 360,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 35,
+      "km": 11.86,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-kaia-pool-club"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-cap-falcon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": 400,
+    "basis": "sourced_estimate",
+    "note": "Public beach free; private section about 200–400 DA (Algérie Nomades 2026); food and transport extra."
+   },
+   "transport": "Car or shared taxi along the western Corniche; leave early to beat summer traffic.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Beaches have no hours; lifeguard season assumed summer."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "parking fees",
+    "lifeguard dates"
+   ],
+   "weather_note": "Summer only; check sea conditions."
+  },
+  {
+   "id": "combo-oran-theatre-night",
+   "title": "Evening at the Alloula theatre with a nightcap at Le Pacha",
+   "title_fr": "Soirée au théâtre Alloula et dernier verre au Pacha",
+   "title_ar": "أمسية في مسرح علولة ومشروب أخير في لو باشا",
+   "city": "oran",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "solo-culture",
+    "romantic-first-date"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo"
+   ],
+   "memorable_because": "A show in one of Algeria's handsomest theatres, then a quiet hotel bar two streets away.",
+   "why_it_works": "The theatre faces Place du 1er Novembre; the Royal Hotel is a few minutes' walk away, so the bar follows the curtain without transport.",
+   "start_time": "19:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-place-du-1er-novembre",
+     "role": "walk",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.15,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-theatre-abdelkader-alloula",
+     "role": "main",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.22,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-le-pacha-bar-royal-hotel",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ticket and bar prices not found."
+   },
+   "transport": "On foot in the centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Check the theatre programme for show times."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "show schedule",
+    "ticket prices"
+   ]
+  }
+ ]
+}

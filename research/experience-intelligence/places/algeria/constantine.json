@@ -1,0 +1,4849 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2026-12-31",
+ "researcher_notes": "Coverage: bridges, gorge viewpoints, cable car (reopened April 2025), Ottoman/Roman heritage, Marriott/Novotel/ibis/Protea hotel venues, malouf festival venue and Zénith hall, old-town restaurants. Nightlife is almost entirely hotel-based (Touareg Lounge, Novotel Gourmet Bar, ibis bar); no independent bars or clubs were found with evidence. Gaps: no published hours for most independent restaurants; Petit Futé listings are undated (marked low); Zénith, Protea and Soumaâ lack coordinates; no bowling/karting/gaming venue found with evidence; Nabeul (catalogue row) not re-recorded for lack of a source.",
+ "records": [
+  {
+   "id": "dz-constantine-sidi-mcid-bridge",
+   "name": "Sidi M'Cid Bridge",
+   "name_alt": {
+    "fr": "Pont de Sidi M'Cid",
+    "ar": "جسر سيدي مسيد"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Casbah / Sidi M'Cid",
+   "address": null,
+   "location": {
+    "lat": 36.372444,
+    "lng": 6.614222,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "bridge"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "bc0cbffb-d7b0-509e-a858-643243e63d49",
+   "short_reason": "A 1912 suspension bridge strung 175 m above the Rhumel gorge; walking across it is the defining Constantine experience.",
+   "atmosphere": [
+    "dramatic",
+    "historic",
+    "panoramic",
+    "windy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "tourists",
+    "photography",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Toll-free for vehicles and pedestrians"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "view": 3,
+    "landscape": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia (175 m clearance, world's highest bridge until 1929) and Lonely Planet ('iconic monument whose image defines Constantine')"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Sidi_M%27Cid_Bridge",
+     "title": "Sidi M'Cid Bridge - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "any pedestrian restrictions during maintenance"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-sidi-rached-viaduct",
+   "name": "Sidi Rached Viaduct",
+   "name_alt": {
+    "fr": "Viaduc de Sidi Rached",
+    "ar": "جسر سيدي راشد"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Souika / Gare",
+   "address": null,
+   "location": {
+    "lat": 36.3626,
+    "lng": 6.6137,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "bridge"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "f505b8d7-a5f4-5e3c-aa20-c9ecd4d18914",
+   "short_reason": "A 27-arch stone and concrete viaduct from 1912, 450 m long, linking the old town to the station over the gorge.",
+   "atmosphere": [
+    "monumental",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free road viaduct"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "view": 2,
+    "distinctiveness": 2,
+    "photogenic": 3,
+    "basis": "Wikipedia: 27 arches, 107 m pylon, once the world's tallest concrete bridge"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Sidi_Rached_Viaduct",
+     "title": "Sidi Rached Viaduct - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pedestrian pavement condition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-mellah-slimane-footbridge",
+   "name": "Mellah Slimane Footbridge",
+   "name_alt": {
+    "fr": "Passerelle Mellah-Slimane",
+    "ar": "جسر ملاح سليمان"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Old town / Gare",
+   "address": null,
+   "location": {
+    "lat": 36.36611,
+    "lng": 6.615,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "viewpoint",
+    "bridge",
+    "walk"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "848a6461-c713-5849-ad3b-261a2cea2cdd",
+   "short_reason": "A 125 m pedestrian-only suspension footbridge (1925), 2.4 m wide and about 100 m above the river, with a lift up to the old town.",
+   "atmosphere": [
+    "vertiginous",
+    "quiet",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free, pedestrians only"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "view": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia dimensions; Lonely Planet calls it one of the most exciting bridges to walk across"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Mellah_Slimane_Bridge",
+     "title": "Mellah Slimane Bridge - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "lift (ascenseur) operating hours and whether it is running"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-bab-el-kantara-bridge",
+   "name": "Bab El Kantara Bridge",
+   "name_alt": {
+    "fr": "Pont de Bab El Kantara",
+    "ar": "جسر باب القنطرة"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Bab El Kantara",
+   "address": null,
+   "location": {
+    "lat": 36.3689722,
+    "lng": 6.6181667,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "bridge",
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The gorge's oldest crossing point, rebuilt in 1792, 1863 and 1952, 125 m above the river beside the railway station.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Bab_El_Kantra_Bridge",
+     "title": "Bab El Kantra Bridge - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": []
+   },
+   "notes": "Hostelworld calls it an 1860s iron arch; Wikipedia says the current bridge is a 1952 concrete arch."
+  },
+  {
+   "id": "dz-constantine-salah-bey-viaduct",
+   "name": "Salah Bey Viaduct",
+   "name_alt": {
+    "fr": "Viaduc Salah Bey",
+    "ar": "جسر صالح باي"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Rhumel valley",
+   "address": null,
+   "location": {
+    "lat": 36.35722,
+    "lng": 6.61417,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "bridge",
+    "architecture"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Constantine's newest bridge (2014): a 1,119 m cable-stayed viaduct with 130 m pylons, striking from the city's viewpoints.",
+   "atmosphere": [
+    "modern",
+    "monumental"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "distinctiveness": 2,
+    "photogenic": 2,
+    "basis": "Wikipedia: 245 m main span, 270 m clearance"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Salah_Bey_Viaduct",
+     "title": "Salah Bey Viaduct - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether pedestrians may cross (it is a road viaduct)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-monument-aux-morts",
+   "name": "Monument aux Morts viewpoint",
+   "name_alt": {
+    "fr": "Monument aux Morts",
+    "ar": "نصب الأموات"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Sidi M'Cid hill",
+   "address": null,
+   "location": {
+    "lat": 36.3752,
+    "lng": 6.6136,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage",
+    "monument"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "285517ec-2179-5413-a419-9bf3a8777b78",
+   "short_reason": "A 21 m triumphal arch (1930) on the hill above Sidi M'Cid, modelled on Trajan's Arch at Timgad, with the best view over the gorge.",
+   "atmosphere": [
+    "panoramic",
+    "open-air",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "friends",
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free open-air site"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "historic": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "view": 3,
+    "landscape": 3,
+    "photogenic": 3,
+    "basis": "Hostelworld ('best view over the gorge', late-afternoon light) and Generation Voyage (recommended viewpoint, 695 m)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://pieds-noirs.stir.ac.uk/commemorating-the-first-world-war/",
+     "title": "Commemorating the First World War in Colonial Algeria - University of Stirling",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://en.wikipedia.org/wiki/Sidi_M%27Cid_Bridge",
+     "title": "Sidi M'Cid Bridge - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row; Hostelworld places it on the hill above Sidi M'Cid"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact pin",
+     "safety/lighting after dark"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-cable-car",
+   "name": "Constantine Cable Car",
+   "name_alt": {
+    "fr": "Téléphérique de Constantine",
+    "ar": "المصعد الهوائي لقسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Tatache – CHU – Cité Emir Abdelkader",
+   "address": null,
+   "location": {
+    "lat": 36.36972,
+    "lng": 6.61472,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "transport",
+    "activity"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Reopened in April 2025 after seven years: 10-person cabins cross the Rhumel gorge from rue Tatache to the northern heights in about 15 minutes.",
+   "atmosphere": [
+    "aerial",
+    "everyday"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists",
+    "photography",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "play": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "distinctiveness": 2,
+    "basis": "Crosses the gorge (Hostelworld, Wikipedia)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Constantine_Cable_Car",
+     "title": "Constantine Cable Car - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerie-eco.com/2025/04/19/constantine-le-telepherique-remis-en-service-apres-sept-ans-darret/",
+     "title": "Constantine : le téléphérique remis en service après sept ans d'arrêt - Algérie Eco",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "s2",
+      "s3"
+     ],
+     "note": "reopened 17 April 2025"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single line coordinate, not a station"
+    },
+    "hours": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "price": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "ticket price",
+     "station pins"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-rhumel-gorges",
+   "name": "Rhumel Gorges",
+   "name_alt": {
+    "fr": "Gorges du Rhumel",
+    "ar": "خوانق وادي الرمال"
+   },
+   "record_type": "natural_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Around the Rocher",
+   "address": null,
+   "location": {
+    "lat": 36.368,
+    "lng": 6.615,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "viewpoint",
+    "gorge"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "The canyon that cuts Constantine's rock in two; the gorge-floor Chemin des Touristes has been closed since 1958, so it is seen from the bridges and the Pont des Chutes.",
+   "atmosphere": [
+    "dramatic",
+    "wild"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Gorge-bottom Chemin des Touristes closed since 1958 (no reopening date announced); Generation Voyage names the Pont des Chutes area as the only legally accessible low point.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "view": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Publications describe 175 m-deep gorge spanned by the bridges"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Sidi_M%27Cid_Bridge",
+     "title": "Sidi M'Cid Bridge - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "centroid between Sidi Rached and Sidi M'Cid bridges"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "any reopening of the Chemin des Touristes",
+     "access to Pont des Chutes area"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-palais-ahmed-bey",
+   "name": "Palais Ahmed Bey",
+   "name_alt": {
+    "fr": "Palais du Bey Ahmed",
+    "ar": "قصر أحمد باي"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "City centre / Place Si El Haouès",
+   "address": null,
+   "location": {
+    "lat": 36.367654,
+    "lng": 6.611195,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "museum",
+    "garden",
+    "architecture"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "2eede87e-7432-59e4-acb9-d140eff4d66e",
+   "short_reason": "Ottoman palace built 1825–1835 for the last bey: three courtyards, orange and palm gardens, cedar doors and 2,000 m² of painted walls.",
+   "atmosphere": [
+    "calm",
+    "ornate",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists",
+    "solo",
+    "photography",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Hostelworld: a few hundred dinars; Generation Voyage: about 200 DA"
+   },
+   "hours": {
+    "text": "Hostelworld: often closed on Fridays; allow about an hour",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "interior": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia (266 marble columns, 540 cedar doors, 2,000 m² murals); Lonely Planet 'one of the finest Ottoman-era buildings in Algeria'"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Palace_of_Ahmed_Bey",
+     "title": "Palace of Ahmed Bey - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s3",
+      "s4"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact opening hours",
+     "current ticket price",
+     "exact pin"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-cirta-museum",
+   "name": "Cirta National Museum",
+   "name_alt": {
+    "fr": "Musée national Cirta",
+    "ar": "المتحف الوطني سيرتا"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Koudiat",
+   "address": null,
+   "location": {
+    "lat": 36.3631,
+    "lng": 6.6073,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "museum",
+   "secondary_categories": [
+    "archaeology",
+    "art"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "a31a4078-6fc9-5a9a-a010-e7c162e2cf69",
+   "short_reason": "Opened 1930–31, it holds finds from Constantine and Tiddis, including the bronze winged Victory found in the Casbah in 1855, plus Orientalist paintings.",
+   "atmosphere": [
+    "quiet",
+    "scholarly"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "seniors",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Hostelworld: a few hundred dinars"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions/national-museum-cirta/a/poi-sig/1561287/355073",
+     "title": "Lonely Planet - National Museum Cirta",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "pin from Purday existing catalogue row; Marriott lists museum as nearby"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "ticket price",
+     "exact pin"
+    ]
+   },
+   "notes": "Opening year given as 1930 (Hostelworld) and 1931 (Generation Voyage)."
+  },
+  {
+   "id": "dz-constantine-emir-abdelkader-mosque",
+   "name": "Emir Abdelkader Mosque",
+   "name_alt": {
+    "fr": "Mosquée Émir Abdelkader",
+    "ar": "مسجد الأمير عبد القادر"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Emir Abdelkader",
+   "address": null,
+   "location": {
+    "lat": 36.34667,
+    "lng": 6.60306,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "architecture",
+    "landmark"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": "5f331b03-944a-5866-a791-71acc0d3e308",
+   "short_reason": "Opened in 1994, with twin 107 m minarets, a 64 m dome and marble and granite halls for over 15,000 worshippers.",
+   "atmosphere": [
+    "monumental",
+    "serene"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography",
+    "seniors",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Visit outside prayer times; dress modestly (Hostelworld, Generation Voyage)",
+   "dress_code": "Modest dress",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "interior": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Wikipedia (twin 107 m minarets, marble and granite) and Lonely Planet ('most prominent monument')"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Emir_Abdelkader_Mosque",
+     "title": "Emir Abdelkader Mosque - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "s3",
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor hours for non-Muslims"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-great-mosque",
+   "name": "Great Mosque (Djamaa El Kebir)",
+   "name_alt": {
+    "fr": "Grande Mosquée (Djamaa El Kebir)",
+    "ar": "الجامع الكبير بقسنطينة"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Rue Larbi Ben M'hidi",
+   "address": "Rue Larbi Ben M'hidi, Constantine",
+   "location": {
+    "lat": 36.36583,
+    "lng": 6.61278,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Constantine's oldest mosque, begun under the Hammadids in the 12th century on the site of a Roman temple, on the old town's main street.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Free (Hostelworld)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Modest dress",
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Constantine",
+     "title": "Great Mosque of Constantine - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-Muslims"
+    ]
+   },
+   "notes": "Dating differs: Wikipedia 1135–1163 (12th c.), Lonely Planet 13th century."
+  },
+  {
+   "id": "dz-constantine-souika",
+   "name": "Souika (old medina)",
+   "name_alt": {
+    "fr": "La Souika",
+    "ar": "السويقة"
+   },
+   "record_type": "district",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Souika",
+   "address": null,
+   "location": {
+    "lat": 36.3635,
+    "lng": 6.613,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "souk",
+    "heritage",
+    "walk"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The Ottoman-era quarter between the gorge, the Sidi Rached bridge and rue Larbi Ben M'hidi: pedestrian lanes, Rahbet El Djemal, copper and brass workshops.",
+   "atmosphere": [
+    "authentic",
+    "labyrinthine",
+    "lived-in"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/la-vieille-ville-de-constantine-une-carte-postale-des-plus-saisissantes/",
+     "title": "La vieille ville de Constantine - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "centroid of the area bounded as described"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Hostelworld advises mornings and a local guide"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "state of houses under restoration",
+     "safe walking routes"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-grand-hotel-cirta",
+   "name": "Grand Hôtel Cirta",
+   "name_alt": {
+    "fr": "Hôtel Cirta",
+    "ar": "فندق سيرتا"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Place des Martyrs",
+   "address": "1 Avenue Rahmani Achour, Constantine",
+   "location": {
+    "lat": 36.36083,
+    "lng": 6.61333,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "heritage",
+    "architecture"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "A 1912 neo-Moorish landmark hotel with a domed, tiled lobby, reopened as a 54-suite palace hotel after renovation that ran from 2014 to 2025.",
+   "atmosphere": [
+    "grand",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "interior": 3,
+    "distinctiveness": 3,
+    "basis": "Wikipedia lobby description (dome, light-blue tiles, brass lanterns); Maghreb Emergent (neo-Moorish 1912)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Cirta",
+     "title": "Grand Hotel Cirta - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://maghrebemergent.news/fr/constantine-lhotel-cirta-remis-en-service-apres-11-ans-de-travaux/",
+     "title": "Constantine : l'hôtel Cirta remis en service après 11 ans de travaux - Maghreb Emergent",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "reported back in service (article dated around 1 January 2026)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurants, café and bar after reopening",
+     "whether non-guests can visit the lobby"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-tiddis",
+   "name": "Tiddis Roman ruins",
+   "name_alt": {
+    "fr": "Site antique de Tiddis",
+    "ar": "موقع تيديس الأثري"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "About 30 km north-west of Constantine",
+   "address": null,
+   "location": {
+    "lat": 36.463333,
+    "lng": 6.483889,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology",
+    "day_trip",
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "A Roman castellum terraced up a barren red mountainside, with gate, baths, cisterns, a Mithras sanctuary and the circular mausoleum of Lollius Urbicus.",
+   "atmosphere": [
+    "remote",
+    "dramatic",
+    "silent"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Half day by car or negotiated taxi (Hostelworld, Generation Voyage)",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "distinctiveness": 3,
+    "photogenic": 3,
+    "basis": "Lonely Planet: 'one of Algeria's most dramatically sited ruins'"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Tiddis",
+     "title": "Tiddis - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.lonelyplanet.com/algeria/constantine/attractions",
+     "title": "Lonely Planet - Constantine attractions",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+     "title": "Generation Voyage - Visiter Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entry fee",
+     "guardian presence"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-soumaa-el-khroub",
+   "name": "Soumaâ of El Khroub (Numidian mausoleum)",
+   "name_alt": {
+    "fr": "Soumaâ du Khroub",
+    "ar": "ضريح الصومعة بالخروب"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "El Khroub, about 15 km south-east",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "archaeology",
+    "day_trip"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "The base of a 2nd-century-BC Numidian royal tower tomb, popularly called Massinissa's tomb, on a hill near El Khroub.",
+   "atmosphere": [
+    "remote",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://livius.org/articles/place/cirta/soumaa-del-khroub",
+     "title": "Soumaa d'el-Khroub - Livius",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "access and opening"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-djebel-el-ouahch",
+   "name": "Djebel El Ouahch forest",
+   "name_alt": {
+    "fr": "Forêt de Djebel El Ouahch",
+    "ar": "غابة جبل الوحش"
+   },
+   "record_type": "natural_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "About 10 km from the centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "lakes"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Forested hills at 880–1,120 m above Constantine with four small lakes, a family picnic and walking area reached by taxi.",
+   "atmosphere": [
+    "green",
+    "cool",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.echoroukonline.com/reception-en-juillet-du-projet-de-rehabilitation-du-parc-dattractions-de-djebel-ouahch/amp",
+     "title": "Réhabilitation du parc d'attractions de Djebel Ouahch - Echorouk",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://algerie-eco.com/2025/04/19/constantine-le-telepherique-remis-en-service-apres-sept-ans-darret/",
+     "title": "Constantine : le téléphérique remis en service après sept ans d'arrêt - Algérie Eco",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    },
+    "amusement_park": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "2012 article on rehabilitation of an amusement park there; current state unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "state of the amusement park and kiosks",
+     "access road"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-theatre-regional",
+   "name": "Mohamed Tahar Fergani Regional Theatre",
+   "name_alt": {
+    "fr": "Théâtre régional Mohamed-Tahar-Fergani",
+    "ar": "المسرح الجهوي محمد الطاهر الفرقاني"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "City centre",
+   "address": null,
+   "location": {
+    "lat": 36.3652816,
+    "lng": 6.6104764,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "live_music",
+    "malouf"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "bf5547ad-a064-50cd-a677-d62bddc707cb",
+   "short_reason": "The city theatre that hosts the International Malouf Festival, Constantine's showcase for its Andalusian classical music.",
+   "atmosphere": [
+    "cultural",
+    "formal"
+   ],
+   "music_entertainment": "Malouf concerts during the International Malouf Festival (13th edition September 2025); theatre programme otherwise",
+   "suitable_for": [
+    "couples",
+    "families",
+    "seniors",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/71131",
+     "title": "Ouverture du 13e Festival international du Malouf - Radio Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme and ticketing",
+     "which festival nights are held here vs other halls"
+    ]
+   },
+   "notes": "Purday catalogue also has a duplicate row 0b42a891-c800-4ec3-b113-8649009117b7 (Théâtre Régional de Constantine)."
+  },
+  {
+   "id": "dz-constantine-zenith",
+   "name": "Zénith Ahmed Bey concert hall",
+   "name_alt": {
+    "fr": "Salle Zénith Ahmed Bey",
+    "ar": "قاعة زينيت أحمد باي"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Cité Zouaghi, Aïn El Bey heights",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "live_music",
+   "secondary_categories": [
+    "theatre",
+    "concert_hall"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "A 3,000-seat glass-fronted concert hall built for Constantine 2015 Arab Capital of Culture; it has hosted Dimajazz nights with Salif Keita.",
+   "atmosphere": [
+    "modern",
+    "large-scale"
+   ],
+   "music_entertainment": "Concerts and festivals (e.g. Dimajazz); programme varies",
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "architecture": 2,
+    "basis": "Algérie360: fully glazed façade, sloping aluminium roof"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/la-salle-zenith-de-constantine-une-prouesse-architecturale-pour-un-rayonnement-culturel-permanent/",
+     "title": "La salle Zénith de Constantine - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/deuxieme-soiree-du-dimajazz-salif-keita-enflamme-le-zenith-de-constantine/",
+     "title": "Dimajazz : Salif Keita au Zénith de Constantine - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "current programme",
+     "box office"
+    ]
+   },
+   "notes": "Possible match to catalogue row 'Salle Ahmed Bey' (4531a1fa-7ae8-46a4-baba-a62ce5781ae7), not linked because the names differ; confirm locally."
+  },
+  {
+   "id": "dz-constantine-marriott-hotel",
+   "name": "Constantine Marriott Hotel",
+   "name_alt": {
+    "fr": "Constantine Marriott Hotel",
+    "ar": "فندق ماريوت قسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Cité des Arcades Romaines",
+   "address": "Rue Oued-Rhumel, Cité des Arcades Romaines, Constantine",
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "spa",
+    "pool",
+    "dining"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "The city's largest international hotel, with seven dining outlets, indoor and outdoor pools and the Saray Spa with hammam.",
+   "atmosphere": [
+    "polished",
+    "international"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "families",
+    "tourists",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {
+    "pool": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Touareg Lounge Bar serves spirits and cocktails"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "room rates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-touareg-lounge-bar",
+   "name": "Touareg Lounge Bar",
+   "name_alt": {
+    "fr": "Touareg Lounge Bar",
+    "ar": "صالة الطوارق"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": "Constantine Marriott Hotel, Rue Oued-Rhumel",
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "bar",
+    "cocktails",
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": "0f4ff16c-07b2-5e62-ae42-4b887163d4b8",
+   "short_reason": "The Marriott's late-evening lounge, serving premium cocktails and spirits from around the world in an elegant setting until midnight.",
+   "atmosphere": [
+    "elegant",
+    "intimate",
+    "late-evening"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business",
+    "first_date"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 15:30–00:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "serves",
+   "moments": {
+    "late_food": false
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "drink prices",
+     "whether music is played"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-malouf-lobby-bar",
+   "name": "Malouf Lobby Bar",
+   "name_alt": {
+    "fr": "Malouf Lobby Bar",
+    "ar": "بهو المالوف"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": null,
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "lounge",
+    "hotel_bar"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": "c4d1fa36-d12f-5b82-a1db-3ef351e17576",
+   "short_reason": "All-day lobby lounge at the Marriott for coffee, cold drinks and snacks to share, open from breakfast until midnight.",
+   "atmosphere": [
+    "relaxed",
+    "business"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 07:00–00:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Casual (official)",
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "Despite the name, the official page mentions no live malouf music."
+  },
+  {
+   "id": "dz-constantine-qasar-restaurant",
+   "name": "Qasar Restaurant",
+   "name_alt": {
+    "fr": "Restaurant Qasar",
+    "ar": "مطعم قصر"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": null,
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "buffet",
+    "breakfast",
+    "terrace"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "2ae3860f-c180-543b-a5b9-52a3db76b364",
+   "short_reason": "Arab-Mediterranean buffet and à la carte restaurant whose breakfast and outdoor seating look out over Constantine.",
+   "atmosphere": [
+    "bright",
+    "family"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business",
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Breakfast Mon–Thu & Sun 06:30–10:30, Fri–Sat 06:30–11:00; lunch 12:30–15:00; dinner 19:00–23:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Elegant/casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true,
+    "terrace": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "view": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "buffet prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-jannah-restaurant",
+   "name": "Jannah Restaurant",
+   "name_alt": {
+    "fr": "Restaurant Jannah",
+    "ar": "مطعم جنّة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": null,
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "sharing_plates"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "21347cdf-e4e6-5ba7-ac6d-83a6909b08cd",
+   "short_reason": "Evening-only Mediterranean restaurant built around 'Lemlema', a shared-plate menu meant for family or friends around one table.",
+   "atmosphere": [
+    "convivial",
+    "refined"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "birthdays",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Tue–Sat 19:00–23:30; closed Sun and Mon",
+    "opening_days": [
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Elegant/casual (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "menu prices",
+     "reservations policy"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-al-waha-barbecue",
+   "name": "Al Waha Barbecue (poolside)",
+   "name_alt": {
+    "fr": "Al Waha Barbecue",
+    "ar": "الواحة باربيكيو"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": null,
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "poolside",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Daytime poolside grill by the Marriott's outdoor pool: salads and pizzas on weekdays, a grill menu at weekends, fresh juices.",
+   "atmosphere": [
+    "sunny",
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–18:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": "Shirt and trousers required (official)",
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/czlmc-constantine-marriott-hotel/dining/",
+     "title": "Restauration - Constantine Marriott Hotel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "dress_code": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "seasonal opening",
+     "pool access for non-guests"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-saray-spa",
+   "name": "Saray Spa",
+   "name_alt": {
+    "fr": "Saray Spa",
+    "ar": "سراي سبا"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine Marriott",
+   "address": null,
+   "location": {
+    "lat": 36.347247,
+    "lng": 6.616803,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hammam"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "The Marriott's spa with massages, scrubs, facials and a hammam, with separate men's and women's lounges.",
+   "atmosphere": [
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/czlmc-constantine-marriott-hotel/overview/",
+     "title": "Constantine Marriott Hotel - overview",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "treatment prices",
+     "access for non-guests"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-novotel-gourmet-bar",
+   "name": "Le Gourmet Bar (Novotel Constantine)",
+   "name_alt": {
+    "fr": "Le Gourmet Bar – Novotel Constantine",
+    "ar": "ذا غورميه بار - نوفوتيل قسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Square Hadj Ali, centre",
+   "address": "1 Square Hadj Ali, 25000 Constantine",
+   "location": {
+    "lat": 36.365219,
+    "lng": 6.606903,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar",
+    "lounge"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Modern, relaxed hotel bar in central Constantine serving drinks and snacks all day; one of the few places in town for beer or wine.",
+   "atmosphere": [
+    "relaxed",
+    "modern"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "business",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Hostelworld: local beer around 1,000 DZD in Constantine hotel bars"
+   },
+   "hours": {
+    "text": "Open daily (hours not published)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/6492/index.fr.shtml",
+     "title": "Novotel Constantine (Accor official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "daily; times not given"
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Hostelworld lists Novotel among hotel bars serving beer and wine; Hostelworld mentions a lounge"
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "closing time",
+     "drink prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-novotel-massinissa",
+   "name": "Massinissa Restaurant (Novotel Constantine)",
+   "name_alt": {
+    "fr": "Restaurant Massinissa",
+    "ar": "مطعم ماسينيسا"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Square Hadj Ali, centre",
+   "address": "1 Square Hadj Ali, 25000 Constantine",
+   "location": {
+    "lat": 36.365219,
+    "lng": 6.606903,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant",
+    "terrace"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Modern hotel restaurant with a terrace: French à la carte at lunch, a dinner buffet and reworked traditional dishes.",
+   "atmosphere": [
+    "modern",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/6492/index.fr.shtml",
+     "title": "Novotel Constantine (Accor official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://all.accor.com/hotel/6492/index.en.shtml",
+     "title": "Novotel Constantine (Accor official, EN)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-ibis-bar",
+   "name": "ibis Constantine bar",
+   "name_alt": {
+    "fr": "Bar de l'ibis Constantine",
+    "ar": "بار فندق إيبيس قسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Square Hadj Ali, centre",
+   "address": "2 Square Hadj Ali, 25000 Constantine",
+   "location": {
+    "lat": 36.365219,
+    "lng": 6.606903,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Informal hotel bar next to the Novotel, a simple meeting place in the centre; Hostelworld lists the ibis among Constantine's hotel bars.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "business"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/6491/index.en.shtml",
+     "title": "ibis Constantine (Accor official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "next-door address to Novotel (1 vs 2 Square Hadj Ali); Novotel pin used"
+    },
+    "alcohol": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "prices",
+     "exact pin"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-protea-restaurant",
+   "name": "Protea Hotel Constantine restaurant",
+   "name_alt": {
+    "fr": "Restaurant du Protea Hotel Constantine",
+    "ar": "مطعم فندق بروتيا قسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Avenue Aouati Mostefa",
+   "address": "59 Avenue Aouati Mostefa, 25000 Constantine",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant",
+    "view"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "All-day dining restaurant in the Protea by Marriott hotel, described with panoramic city views.",
+   "atmosphere": [
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cvent.com/venues/fr-CA/constantine/hotel/protea-hotel-constantine/venue-3fbdd795-c672-4f8b-a75e-846459c96fe3",
+     "title": "Protea Hotel Constantine - Cvent venue listing",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "view": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant name",
+     "hours",
+     "coordinates",
+     "whether a bar operates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-igherssan",
+   "name": "Restaurant Igherssan",
+   "name_alt": {
+    "fr": "Restaurant Igherssan",
+    "ar": "مطعم إغرسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Near Mellah Slimane bridge",
+   "address": "58 rue Larbi Ben M'Hidi, Constantine",
+   "location": {
+    "lat": 36.366694,
+    "lng": 6.6145823,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional",
+    "view"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "dd1bb8f7-83c6-5e34-afda-f628e4d56496",
+   "short_reason": "Algerian restaurant perched above the Rhumel gorges near the Mellah Slimane bridge, serving traditional Constantine dishes.",
+   "atmosphere": [
+    "traditional",
+    "scenic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €€ (moderate)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/restaurant_igherssan/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "pin from Purday existing catalogue row; consistent with address near Mellah bridge"
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Hostelworld: overlooks the cliffs, 'can be touristy'"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "current prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-djawziyat",
+   "name": "Djawziyat Constantine",
+   "name_alt": {
+    "fr": "Djawziyat Constantine",
+    "ar": "جوزيات قسنطينة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "By the Mellah Slimane footbridge",
+   "address": null,
+   "location": {
+    "lat": 36.36611,
+    "lng": 6.615,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "sweets",
+    "gifts"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Sweet shop by the Mellah Slimane footbridge making its own djouzia, Constantine's honey-and-walnut nougat, sold in gift boxes.",
+   "atmosphere": [
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/constantine/",
+     "title": "Hostelworld - Constantine travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "placed at the footbridge pin"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-le-numidia",
+   "name": "Le Numidia (Hôtel Cirta)",
+   "name_alt": {
+    "fr": "Le Numidia",
+    "ar": "مطعم نوميديا"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Place des Martyrs",
+   "address": "1 avenue Rahmani-Achour (Hôtel Cirta)",
+   "location": {
+    "lat": 36.36083,
+    "lng": 6.61333,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Intimate restaurant inside the historic Hôtel Cirta, listed by Petit Futé as a specialities restaurant.",
+   "atmosphere": [
+    "intimate",
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Grand_Hotel_Cirta",
+     "title": "Grand Hotel Cirta - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://maghrebemergent.news/fr/constantine-lhotel-cirta-remis-en-service-apres-11-ans-de-travaux/",
+     "title": "Constantine : l'hôtel Cirta remis en service après 11 ans de travaux - Maghreb Emergent",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether the restaurant reopened with the hotel after renovation",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-restaurant-tiddis",
+   "name": "Restaurant Tiddis",
+   "name_alt": {
+    "fr": "Restaurant Tiddis",
+    "ar": "مطعم تيديس"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": "Avenue Ali-Zaamouche, Constantine",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "live_music",
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian restaurant where, on some evenings, groups and singers perform on a small stage (Petit Futé).",
+   "atmosphere": [
+    "festive",
+    "traditional"
+   ],
+   "music_entertainment": "Some evenings: groups and singers on a small stage (unverified frequency)",
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "music_entertainment": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "music nights",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-dar-es-soltane",
+   "name": "Dar Es-Soltane",
+   "name_alt": {
+    "fr": "Dar Es-Soltane",
+    "ar": "دار السلطان"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": "23 rue Hamlaoui, Constantine",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional",
+    "budget"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Inexpensive, well-placed Algerian restaurant serving classic dishes (Petit Futé).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "coordinates",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-kaadat-zmen",
+   "name": "Kaadat Zmen",
+   "name_alt": {
+    "fr": "Kaadat Zmen",
+    "ar": "قعدة زمان"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": null,
+   "address": "9 rue des Frères Neghigroud, Constantine",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional restaurant that a Petit Futé reviewer calls a standout in Constantine.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "coordinates",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-cafe-nedjma",
+   "name": "Café Nedjma",
+   "name_alt": {
+    "fr": "Café Nedjma",
+    "ar": "مقهى نجمة"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Rue Nationale (rue Larbi Ben M'hidi)",
+   "address": "Rue Nationale, Constantine",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "historic_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Cafeteria on the old rue Nationale, once a well-known Constantine meeting spot (Petit Futé).",
+   "atmosphere": [
+    "old-school"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41783-constantine/c1165-restaurants/c1248-specialites",
+     "title": "Petit Futé - restaurants à Constantine",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "still operating",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-ritaj-mall",
+   "name": "Ritaj Mall",
+   "name_alt": {
+    "fr": "Centre commercial Ritaj",
+    "ar": "مركز رتاج التجاري"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "El Khroub / Nouvelle Ville",
+   "address": "UV02 lot 5-6, Le Khroub 25001",
+   "location": {
+    "lat": 36.2510949,
+    "lng": 6.5725213,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [
+    "leisure"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Five-level, 30,000 m² mall (built 2016) south of the city with international fashion brands and recreational areas.",
+   "atmosphere": [
+    "modern",
+    "busy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://getoccupi.com/malls/ritaj-commercial-loisirs",
+     "title": "Ritaj Mall - Occupi mall profile",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "which leisure facilities (cinema, games) operate"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}
