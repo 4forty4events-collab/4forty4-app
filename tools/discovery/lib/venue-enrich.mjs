@@ -17,7 +17,7 @@ import { DATA } from './db.mjs';
 import { tokensOf, pricedItems, lineItems, validMenu, menuLinks, jsonLdMenu } from './menus.mjs';
 import { codeFrom as restolinkCode, fetchMenu as restolinkMenu, itemsOf as restolinkItems } from './restolink.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (venue enrichment; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const DIR = path.join(DATA, 'enrich');
 const ROOT = path.resolve(DATA, '..', '..', '..');

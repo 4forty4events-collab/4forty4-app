@@ -61,7 +61,7 @@ export function communeFromAddress(address, communeNames) {
 // outside whose address names somewhere else (Boudouaou, Kolea, Boufarik...) is in the
 // neighbouring province: outside_region.
 export const NAMES_PROVINCE = /\b(alger|algiers)\b|الجزائر العاصمة|ولاية الجزائر/;
-export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOnly = 0, communeNames = null }) {
+export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOnly = 0, communeNames = null, provinceName = null }) {
   if (p.lat == null || p.lng == null) return { flag: 'missing', note: 'no coordinates' };
   const near = centres.map((c) => metres(p, c)).sort((a, b) => a - b)[0];
   if (near != null && (near < 2 || (near < 15 && PLUS_ONLY.test(p.address ?? '')))) return { flag: 'search_centre', note: `${near.toFixed(1)} m from a search centre; address "${(p.address ?? '').slice(0, 40)}"` };
@@ -70,7 +70,7 @@ export function validateCoords(p, { geometry, centres, sharedCount, sharedPlusOn
     const d = distanceToBoundary(p, geometry);
     if (d > 5000) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary` };
     if (d > 500) {
-      const named = communeNames ? communeFromAddress(p.address, communeNames) ?? (NAMES_PROVINCE.test(fold(p.address ?? '')) ? 'province' : null) : 'unchecked';
+      const named = communeNames ? communeFromAddress(p.address, communeNames) ?? ((provinceName ? fold(p.address ?? '').includes(fold(provinceName)) : NAMES_PROVINCE.test(fold(p.address ?? ''))) ? 'province' : null) : 'unchecked';
       if (!named) return { flag: 'outside_region', note: `${Math.round(d)} m outside the boundary; address names no commune of the province ("${(p.address ?? '').slice(0, 40)}")` };
       return { flag: 'boundary_edge', note: `${Math.round(d)} m outside the boundary outline (coast or edge), address names ${named}; check` };
     }

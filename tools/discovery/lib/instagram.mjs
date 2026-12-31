@@ -240,7 +240,7 @@ export async function crawlCatalogueSites(db, { log = console.log, minutes = 9 }
     if (Date.now() > until) { log('ig-sites: time limit, resumes next run'); break; }
     if (/instagram\.com/i.test(v.website)) { const h = handleOf(v.website); put.run(v.id, v.website, 'is_instagram', JSON.stringify(h ? [h] : [])); continue; }
     let html = null;
-    try { const r = await fetch(v.website, { headers: { 'User-Agent': 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)' }, redirect: 'follow', signal: AbortSignal.timeout(15000) }); if (r.ok) html = (await r.text()).slice(0, 600000); } catch { /* down */ }
+    try { const r = await fetch(v.website, { headers: { 'User-Agent': 'open-travel-research/1.0' }, redirect: 'follow', signal: AbortSignal.timeout(15000) }); if (r.ok) html = (await r.text()).slice(0, 600000); } catch { /* down */ }
     const hs = html ? [...new Set([...html.matchAll(/https?:\/\/(?:www\.)?instagram\.com\/[A-Za-z0-9._]{2,30}\/?/gi)].map((m) => handleOf(m[0])).filter(Boolean))] : [];
     put.run(v.id, v.website, html ? 'ok' : 'unreachable', JSON.stringify(hs)); st.checked++; if (hs.length) st.withInstagram++;
     await new Promise((s) => setTimeout(s, 500));

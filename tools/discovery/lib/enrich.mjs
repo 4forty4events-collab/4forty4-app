@@ -8,7 +8,7 @@ import { groupOf } from './categories.mjs';
 import { render, looksEmpty } from './render.mjs';
 import { memoryGate, freeMb, stats as memStats } from './resources.mjs';
 
-const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const MAX_BYTES = 2_000_000;
 const robotsCache = new Map();
 

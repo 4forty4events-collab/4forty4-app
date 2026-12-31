@@ -1,0 +1,506 @@
+[
+ {
+  "id": "ec5e8b93-c2b6-5974-ab4b-46f91e409557",
+  "set": {
+   "name": "Taghrifth",
+   "category": "restaurant",
+   "description": "A Kabyle crêpe house: the taghrifth itself, plain, sweet or savoury, with kalb el louz and mint tea.",
+   "address": "Axe 1er Novembre, Tizi Ouzou",
+   "city": "Tizi Ouzou",
+   "latitude": 36.7051482,
+   "longitude": 4.0554549,
+   "contact_phone": "0556538836",
+   "website": "https://taghrifth.com/",
+   "hours": {
+    "Monday": "10 AM–10 PM",
+    "Tuesday": "10 AM–10 PM",
+    "Wednesday": "10 AM–10 PM",
+    "Thursday": "10 AM–10 PM",
+    "Friday": "Closed",
+    "Saturday": "10 AM–10 PM",
+    "Sunday": "10 AM–10 PM"
+   },
+   "moments": {
+    "local_food": true,
+    "dessert": true,
+    "why": [
+     {
+      "field": "local_food",
+      "from": "https://taghrifth.com/en/guide/algerian-food-tizi-ouzou-guide",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "dessert",
+      "from": "https://taghrifth.com/en/guide/algerian-food-tizi-ouzou-guide",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "9f68aa74-c19b-5714-a9e4-f08864699207",
+  "set": {
+   "name": "Dream Games",
+   "category": "entertainment",
+   "description": "An ice rink open all year, more than twenty rides, bowling, billiards and laser game under one roof.",
+   "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor and level -1)",
+   "city": "Sétif",
+   "latitude": 36.1908376,
+   "longitude": 5.4092021,
+   "contact_phone": null,
+   "website": "https://parkmallsetif-dz.com/dream-games/",
+   "hours": null,
+   "moments": {
+    "play": true,
+    "kids": true,
+    "why": [
+     {
+      "field": "play",
+      "from": "https://parkmallsetif-dz.com/dream-games/",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "kids",
+      "from": "https://parkmallsetif-dz.com/dream-games/",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "a8bea01c-abd1-5443-aec7-580feeae723f",
+  "set": {
+   "name": "Maharaja",
+   "category": "restaurant",
+   "description": "Indian cooking inside the Park Mall, open through the afternoon and evening.",
+   "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+   "city": "Sétif",
+   "latitude": 36.1908376,
+   "longitude": 5.4092021,
+   "contact_phone": "+213550437594",
+   "website": "https://parkmallsetif-dz.com/restaurants/maharaja/",
+   "hours": {
+    "Monday": "10 AM–10 PM",
+    "Tuesday": "10 AM–10 PM",
+    "Wednesday": "10 AM–10 PM",
+    "Thursday": "10 AM–10 PM",
+    "Friday": "10 AM–10 PM",
+    "Saturday": "10 AM–10 PM",
+    "Sunday": "10 AM–10 PM"
+   },
+   "moments": null,
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "64fee9d3-5a9e-5b38-a4a9-fc74a06611b5",
+  "set": {
+   "name": "Lemet Zmene",
+   "category": "restaurant",
+   "description": "Algerian cooking in the Park Mall, 100 metres from the National Museum.",
+   "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+   "city": "Sétif",
+   "latitude": 36.1908376,
+   "longitude": 5.4092021,
+   "contact_phone": "0660899908",
+   "website": "https://parkmallsetif-dz.com/restaurants/lemat-zmane/",
+   "hours": {
+    "Monday": "11 AM–10 PM",
+    "Tuesday": "11 AM–10 PM",
+    "Wednesday": "11 AM–10 PM",
+    "Thursday": "11 AM–10 PM",
+    "Friday": "11 AM–10 PM",
+    "Saturday": "11 AM–10 PM",
+    "Sunday": "11 AM–10 PM"
+   },
+   "moments": {
+    "local_food": true,
+    "why": [
+     {
+      "field": "local_food",
+      "from": "https://parkmallsetif-dz.com/restaurants/lemat-zmane/",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "1123ed53-6556-527e-a1c1-cc1d6b4a85af",
+  "set": {
+   "name": "Keyf-i Mangal",
+   "category": "restaurant",
+   "description": "Turkish cooking in the Park Mall, in the same building as the ice rink and the bowling.",
+   "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+   "city": "Sétif",
+   "latitude": 36.1908376,
+   "longitude": 5.4092021,
+   "contact_phone": "0658921250",
+   "website": "https://parkmallsetif-dz.com/restaurants/keyfi-mangal/",
+   "hours": {
+    "Monday": "11 AM–10 PM",
+    "Tuesday": "11 AM–10 PM",
+    "Wednesday": "11 AM–10 PM",
+    "Thursday": "11 AM–10 PM",
+    "Friday": "11 AM–10 PM",
+    "Saturday": "11 AM–10 PM",
+    "Sunday": "11 AM–10 PM"
+   },
+   "moments": null,
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "6baa47d0-6ef4-5321-a3b6-40b3bbafa54d",
+  "set": {
+   "name": "Art Gelato",
+   "category": "cafe",
+   "description": "Artisan ice cream in the Park Mall, in the same building as the ice rink.",
+   "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+   "city": "Sétif",
+   "latitude": 36.1908376,
+   "longitude": 5.4092021,
+   "contact_phone": null,
+   "website": "https://parkmallsetif-dz.com/restaurants/art-gelato/",
+   "hours": {
+    "Monday": "10 AM–10 PM",
+    "Tuesday": "10 AM–10 PM",
+    "Wednesday": "10 AM–10 PM",
+    "Thursday": "10 AM–10 PM",
+    "Friday": "10 AM–10 PM",
+    "Saturday": "10 AM–10 PM",
+    "Sunday": "10 AM–10 PM"
+   },
+   "moments": {
+    "dessert": true,
+    "why": [
+     {
+      "field": "dessert",
+      "from": "https://parkmallsetif-dz.com/restaurants/art-gelato/",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "c5191c86-2340-59be-a204-cc884f67496b",
+  "set": {
+   "name": "Parc Lyna",
+   "category": "entertainment",
+   "description": "A theme park on the edge of Boumerdès that stays open until midnight.",
+   "address": null,
+   "city": "Boumerdès",
+   "latitude": 36.7298627,
+   "longitude": 3.5409533,
+   "contact_phone": "+213555898235",
+   "website": null,
+   "hours": {
+    "Monday": "11 AM–12 AM",
+    "Tuesday": "11 AM–12 AM",
+    "Wednesday": "11 AM–12 AM",
+    "Thursday": "11 AM–12 AM",
+    "Friday": "11 AM–12 AM",
+    "Saturday": "11 AM–12 AM",
+    "Sunday": "11 AM–12 AM"
+   },
+   "moments": {
+    "play": true,
+    "kids": true,
+    "why": [
+     {
+      "field": "play",
+      "from": "https://www.openstreetmap.org/way/1579355514",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "kids",
+      "from": "https://www.openstreetmap.org/way/1579355514",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "20227823-1142-5052-abbe-5f7203630431",
+  "set": {
+   "name": "Glacier Boukli",
+   "category": "cafe",
+   "description": "An ice-cream maker in the centre of Tlemcen, open until two in the morning.",
+   "address": null,
+   "city": "Tlemcen",
+   "latitude": 34.876834,
+   "longitude": -1.3083264,
+   "contact_phone": null,
+   "website": null,
+   "hours": {
+    "Monday": "10 AM–2 AM",
+    "Tuesday": "10 AM–2 AM",
+    "Wednesday": "10 AM–2 AM",
+    "Thursday": "10 AM–2 AM",
+    "Friday": "10 AM–2 AM",
+    "Saturday": "10 AM–2 AM",
+    "Sunday": "10 AM–2 AM"
+   },
+   "moments": {
+    "dessert": true,
+    "why": [
+     {
+      "field": "dessert",
+      "from": "https://www.openstreetmap.org/node/4305338733",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "11c03a32-8dc5-59b8-a634-91e89b86ea60",
+  "set": {
+   "name": "Museum of Art and History of Tlemcen",
+   "category": "culture",
+   "description": "A museum of the art and history of the city, close to the Great Mosque.",
+   "address": null,
+   "city": "Tlemcen",
+   "latitude": 34.8829303,
+   "longitude": -1.3099577,
+   "contact_phone": null,
+   "website": null,
+   "hours": null,
+   "moments": {
+    "historic": true,
+    "why": [
+     {
+      "field": "historic",
+      "from": "https://www.openstreetmap.org/node/4154470512",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "f9a04dd6-7c91-5d61-aac9-4ff0ff7a0c34",
+  "set": {
+   "name": "Museum of Islamic Archaeology, Tlemcen",
+   "category": "culture",
+   "description": "The city's museum of Islamic archaeology.",
+   "address": null,
+   "city": "Tlemcen",
+   "latitude": 34.8803061,
+   "longitude": -1.3146495,
+   "contact_phone": null,
+   "website": "https://mait.dz/",
+   "hours": null,
+   "moments": {
+    "historic": true,
+    "why": [
+     {
+      "field": "historic",
+      "from": "https://mait.dz/",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "6226dd7b-8cca-5097-a5d9-109efe235b08",
+  "set": {
+   "name": "Tagella n zik-enni",
+   "category": "restaurant",
+   "description": "Lunch around tagella n zik-enni, the Kabyle bread the house is named after.",
+   "address": null,
+   "city": "Béjaïa",
+   "latitude": 36.7481623,
+   "longitude": 5.0689233,
+   "contact_phone": "+213552908188",
+   "website": null,
+   "hours": {
+    "Monday": "11 AM–4 PM",
+    "Tuesday": "11 AM–4 PM",
+    "Wednesday": "11 AM–4 PM",
+    "Thursday": "11 AM–4 PM",
+    "Friday": "Closed",
+    "Saturday": "11 AM–4 PM",
+    "Sunday": "11 AM–4 PM"
+   },
+   "moments": {
+    "local_food": true,
+    "why": [
+     {
+      "field": "local_food",
+      "from": "https://www.openstreetmap.org/node/13838232601",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "bb49226d-7b16-5dec-ad53-7be1eb561a3a",
+  "set": {
+   "name": "Soummam ice cream, Béjaïa",
+   "category": "cafe",
+   "description": "An ice-cream shop open every day until ten in the evening.",
+   "address": null,
+   "city": "Béjaïa",
+   "latitude": 36.7210725,
+   "longitude": 5.0693214,
+   "contact_phone": null,
+   "website": null,
+   "hours": {
+    "Monday": "9 AM–10 PM",
+    "Tuesday": "9 AM–10 PM",
+    "Wednesday": "9 AM–10 PM",
+    "Thursday": "9 AM–10 PM",
+    "Friday": "9 AM–10 PM",
+    "Saturday": "9 AM–10 PM",
+    "Sunday": "9 AM–10 PM"
+   },
+   "moments": {
+    "dessert": true,
+    "why": [
+     {
+      "field": "dessert",
+      "from": "https://www.openstreetmap.org/node/5005833323",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "0e5314da-3b61-52be-a482-15ec6b029a85",
+  "set": {
+   "name": "Cinémathèque de Béjaïa",
+   "category": "culture",
+   "description": "The national film library in Béjaïa, on Place du 1er Novembre.",
+   "address": null,
+   "city": "Béjaïa",
+   "latitude": 36.7526523,
+   "longitude": 5.0855935,
+   "contact_phone": null,
+   "website": "https://www.cinematheque.dz/",
+   "hours": {
+    "Monday": "12:30 PM–6 PM",
+    "Tuesday": "12:30 PM–6 PM",
+    "Wednesday": "12:30 PM–6 PM",
+    "Thursday": "12:30 PM–6 PM",
+    "Friday": "Closed",
+    "Saturday": "12:30 PM–6 PM",
+    "Sunday": "12:30 PM–6 PM"
+   },
+   "moments": {
+    "show": true,
+    "why": [
+     {
+      "field": "show",
+      "from": "https://www.openstreetmap.org/node/4068384758",
+      "on": "2026-12-31"
+     }
+    ]
+   },
+   "rating": null,
+   "review_count": null,
+   "cover_image_url": null
+  }
+ },
+ {
+  "id": "f7029874-3e1d-50f5-ab50-498f4686cf85",
+  "whole": true,
+  "set": {
+   "hours": {
+    "Monday": "9 AM–10 PM",
+    "Tuesday": "9 AM–10 PM",
+    "Wednesday": "9 AM–10 PM",
+    "Thursday": "9 AM–10 PM",
+    "Friday": "9 AM–10 PM",
+    "Saturday": "9 AM–10 PM",
+    "Sunday": "9 AM–10 PM"
+   }
+  }
+ },
+ {
+  "id": "15752e8a-067d-57f8-a2a5-9a77fea21106",
+  "whole": true,
+  "set": {
+   "hours": {
+    "Monday": "8 AM–11 PM",
+    "Tuesday": "8 AM–11 PM",
+    "Wednesday": "8 AM–11 PM",
+    "Thursday": "8 AM–11 PM",
+    "Friday": "8 AM–11 PM",
+    "Saturday": "8 AM–11 PM",
+    "Sunday": "8 AM–11 PM"
+   }
+  }
+ },
+ {
+  "id": "df30b2f9-36f4-5bd7-a3e2-5e9b2b252a96",
+  "whole": true,
+  "set": {
+   "hours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "9 AM–5 PM",
+    "Sunday": "9 AM–5 PM"
+   }
+  }
+ },
+ {
+  "id": "bf39cf50-f20f-5494-ab54-e1cf1d59b692",
+  "whole": true,
+  "set": {
+   "hours": {
+    "Monday": "8 AM–4 PM",
+    "Tuesday": "8 AM–4 PM",
+    "Wednesday": "8 AM–4 PM",
+    "Thursday": "8 AM–4 PM",
+    "Friday": "8 AM–4 PM",
+    "Saturday": "8 AM–4 PM",
+    "Sunday": "8 AM–4 PM"
+   }
+  }
+ }
+]

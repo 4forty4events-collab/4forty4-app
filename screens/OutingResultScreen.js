@@ -31,7 +31,7 @@ const costText = (c, cur, t) => (c.amount == null ? t('pl.c_unknown') : c.kind =
 // Stops after dark sit on the night ground.
 function StopRow({ s, date, currency, onPress }) {
   const { t, language } = useLocale(); const item = s.item; const night = isDark(atMin(date, s.arrive)); const fg = night ? colors.onPhoto : colors.textHi; const lo = night ? colors.onPhotoLo : colors.textLo;
-  const open = s.open.state === 'open' ? (s.open.closes ? t('pl.openTill', { time: s.open.closes }) : t('pl.openThen')) : t(s.open.state === 'closed' ? 'pl.closed' : 'pl.noHours');
+  const open = s.open.state === 'open' ? (s.open.closes ? t('pl.openTill', { time: s.open.closes }) : t('pl.openThen')) : t(s.open.state === 'closed' ? 'pl.closed' : s.open.air ? 'dp.air' : 'pl.noHours');
   const why = s.why ? s.why.filter((w) => w.how !== 'kind').slice(0, 2).map((w) => t(`oc.w_${w.k}`)) : s.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)); const role = !s.role ? null : s.role === 'meal' ? (s.arrive < 16 * 60 ? 'lunch' : 'dinner') : s.role; const sep = language === 'ar' ? '، ' : ', ';
   return (
     <>

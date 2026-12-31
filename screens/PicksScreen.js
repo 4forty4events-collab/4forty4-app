@@ -23,7 +23,7 @@ export default function PicksScreen({ navigation, route }) {
   const pool = useExperiencePool(market); const here = useHere(market, pool.data); const minute = Math.floor(now.getTime() / 600e3);
   const rows = useMemo(() => (pool.data ? pickList(key, pool.data, { now, centre: here.centre }) : null), [pool.data, key, here, minute]); // eslint-disable-line react-hooks/exhaustive-deps
   const pad = { paddingHorizontal: isDesktop ? gutter + Math.max(0, (contentW - CONTENT_MAX) / 2) : space.base };
-  const hours = (r) => { if (r.open) return r.open.closesInMins == null ? t('now.openAllDay') : t(r.nowOpen ? 'now.openUntil' : 'xp.until', { time: clockAt(r.open.at, r.open.closesInMins) }); const o = openAt(r.item, now, 1); return o.state === 'unknown' ? t('dp.hours') : o.state === 'closed' ? t('xp.closedNow') : o.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, o.closesInMins) }); };
+  const hours = (r) => { if (r.open) return r.open.closesInMins == null ? t('now.openAllDay') : t(r.nowOpen ? 'now.openUntil' : 'xp.until', { time: clockAt(r.open.at, r.open.closesInMins) }); const o = openAt(r.item, now, 1); return o.state === 'unknown' ? t(o.air ? 'dp.air' : 'dp.hours') : o.state === 'closed' ? t('xp.closedNow') : o.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, o.closesInMins) }); };
   return (
     <SafeAreaView style={styles.container} edges={['top', 'left', 'right']}>
       <View style={styles.bar}><Pressable onPress={() => leave(navigation)} accessibilityRole="button" accessibilityLabel={t('srch.back')} style={styles.back}><Icon name="back" size={24} color={colors.textHi} /></Pressable></View>

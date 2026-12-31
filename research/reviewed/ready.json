@@ -1,0 +1,1256 @@
+[
+ {
+  "kind": "hours",
+  "id": "cc-h-babelhara",
+  "city": "Sétif",
+  "venue": "f7029874-3e1d-50f5-ab50-498f4686cf85",
+  "name": "Bab El Hara",
+  "hours": {
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM",
+   "Friday": "9 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM"
+  },
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/restaurants/bab-el-hara/",
+    "says": "level -1 of the mall, every day 9:00 to 22:00"
+   }
+  ],
+  "confidence": "medium",
+  "note": "Our row gives Rue Meriem Bouattoura as the address and stands 60 m from the mall: the reviewer should agree it is the same restaurant. Winter hours; the mall stays open until 11 PM in summer.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-hours.jsonl"
+ },
+ {
+  "kind": "hours",
+  "id": "cc-h-setifis",
+  "city": "Sétif",
+  "venue": "15752e8a-067d-57f8-a2a5-9a77fea21106",
+  "name": "Sétifis amusement park",
+  "hours": {
+   "Monday": "8 AM–11 PM",
+   "Tuesday": "8 AM–11 PM",
+   "Wednesday": "8 AM–11 PM",
+   "Thursday": "8 AM–11 PM",
+   "Friday": "8 AM–11 PM",
+   "Saturday": "8 AM–11 PM",
+   "Sunday": "8 AM–11 PM"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/277170491",
+    "says": "every day 08:00 to 23:00; record last changed June 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record. Rides probably keep shorter hours in winter.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-hours.jsonl"
+ },
+ {
+  "kind": "hours",
+  "id": "cc-h-tipasa",
+  "city": "Tipaza",
+  "venue": "df30b2f9-36f4-5bd7-a3e2-5e9b2b252a96",
+  "name": "Museum of Tipasa",
+  "hours": {
+   "Monday": "9 AM–5 PM",
+   "Tuesday": "9 AM–5 PM",
+   "Wednesday": "9 AM–5 PM",
+   "Thursday": "9 AM–5 PM",
+   "Friday": "9 AM–5 PM",
+   "Saturday": "9 AM–5 PM",
+   "Sunday": "9 AM–5 PM"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/295797151",
+    "says": "09:00 to 17:00, no closing day given; record last changed November 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record that names no closing day.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-hours.jsonl"
+ },
+ {
+  "kind": "hours",
+  "id": "cc-h-mansourah",
+  "city": "Tlemcen",
+  "venue": "bf39cf50-f20f-5494-ab54-e1cf1d59b692",
+  "name": "Ruins of Mansourah",
+  "hours": {
+   "Monday": "8 AM–4 PM",
+   "Tuesday": "8 AM–4 PM",
+   "Wednesday": "8 AM–4 PM",
+   "Thursday": "8 AM–4 PM",
+   "Friday": "8 AM–4 PM",
+   "Saturday": "8 AM–4 PM",
+   "Sunday": "8 AM–4 PM"
+  },
+  "sources": [
+   {
+    "url": "https://www.routard.com/fr/guide/afrique/algerie/atlas-tellien/tlemcen/ruines-de-la-mansourah",
+    "says": "generally open 8:00 to 16:00, last entry 15:30, closed on public holidays"
+   }
+  ],
+  "confidence": "medium",
+  "note": "The guide says \"generally\". Last entry 15:30; closed on public holidays.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-hours.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-taghrifth",
+  "city": "Tizi Ouzou",
+  "name": "Taghrifth",
+  "category": "restaurant",
+  "lat": 36.7051482,
+  "lng": 4.0554549,
+  "position": "https://taghrifth.com/",
+  "address": "Axe 1er Novembre, Tizi Ouzou",
+  "phone": "0556538836",
+  "website": "https://taghrifth.com/",
+  "hours": {
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM",
+   "Friday": "Closed",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM"
+  },
+  "why": "A Kabyle crêpe house: the taghrifth itself, plain, sweet or savoury, with kalb el louz and mint tea.",
+  "traits": {
+   "local_food": "taghrifth, the Kabyle crêpe, is the speciality",
+   "dessert": "sweet crêpes and kalb el louz"
+  },
+  "sources": [
+   {
+    "url": "https://taghrifth.com/en/guide/algerian-food-tizi-ouzou-guide",
+    "says": "Saturday to Thursday 10:00 to 22:00, closed on Friday; Kabyle crêpes, kalb el louz, mint tea"
+   },
+   {
+    "url": "https://taghrifth.com/",
+    "says": "address, telephone and position of the restaurant"
+   }
+  ],
+  "confidence": "high",
+  "note": "Prices are on its own menu page.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-dreamgames",
+  "city": "Sétif",
+  "name": "Dream Games",
+  "category": "entertainment",
+  "lat": 36.1908376,
+  "lng": 5.4092021,
+  "position": "https://www.openstreetmap.org/way/314916285",
+  "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor and level -1)",
+  "website": "https://parkmallsetif-dz.com/dream-games/",
+  "why": "An ice rink open all year, more than twenty rides, bowling, billiards and laser game under one roof.",
+  "traits": {
+   "play": "ice rink, bowling, billiards, laser game, arcade",
+   "kids": "rides and play area for small children"
+  },
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/dream-games/",
+    "says": "indoor park on two levels: more than 20 rides, the largest ice rink in Algeria by its own account, open all year, bowling, billiards, laser game"
+   }
+  ],
+  "confidence": "high",
+  "note": "Its own hours and prices are posted at its desk, not online; the mall is open 9 to 22, which is not necessarily the rink. Hours left out.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-maharaja",
+  "city": "Sétif",
+  "name": "Maharaja",
+  "category": "restaurant",
+  "lat": 36.1908376,
+  "lng": 5.4092021,
+  "position": "https://www.openstreetmap.org/way/314916285",
+  "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+  "website": "https://parkmallsetif-dz.com/restaurants/maharaja/",
+  "hours": {
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM",
+   "Friday": "10 AM–10 PM",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM"
+  },
+  "why": "Indian cooking inside the Park Mall, open through the afternoon and evening.",
+  "traits": {},
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/restaurants/maharaja/",
+    "says": "Indian restaurant, every day 10:00 to 22:00"
+   }
+  ],
+  "confidence": "high",
+  "note": "Winter hours; the mall stays open until 11 PM in summer. The point is the mall's.",
+  "phone": "+213550437594",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-lemet",
+  "city": "Sétif",
+  "name": "Lemet Zmene",
+  "category": "restaurant",
+  "lat": 36.1908376,
+  "lng": 5.4092021,
+  "position": "https://www.openstreetmap.org/way/314916285",
+  "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+  "website": "https://parkmallsetif-dz.com/restaurants/lemat-zmane/",
+  "hours": {
+   "Monday": "11 AM–10 PM",
+   "Tuesday": "11 AM–10 PM",
+   "Wednesday": "11 AM–10 PM",
+   "Thursday": "11 AM–10 PM",
+   "Friday": "11 AM–10 PM",
+   "Saturday": "11 AM–10 PM",
+   "Sunday": "11 AM–10 PM"
+  },
+  "why": "Algerian cooking in the Park Mall, 100 metres from the National Museum.",
+  "traits": {
+   "local_food": "Algerian cooking"
+  },
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/restaurants/lemat-zmane/",
+    "says": "Algerian cooking, every day 11:00 to 22:00"
+   }
+  ],
+  "confidence": "high",
+  "note": "Winter hours; the mall stays open until 11 PM in summer. The point is the mall's.",
+  "phone": "0660899908",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-keyfi",
+  "city": "Sétif",
+  "name": "Keyf-i Mangal",
+  "category": "restaurant",
+  "lat": 36.1908376,
+  "lng": 5.4092021,
+  "position": "https://www.openstreetmap.org/way/314916285",
+  "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+  "website": "https://parkmallsetif-dz.com/restaurants/keyfi-mangal/",
+  "hours": {
+   "Monday": "11 AM–10 PM",
+   "Tuesday": "11 AM–10 PM",
+   "Wednesday": "11 AM–10 PM",
+   "Thursday": "11 AM–10 PM",
+   "Friday": "11 AM–10 PM",
+   "Saturday": "11 AM–10 PM",
+   "Sunday": "11 AM–10 PM"
+  },
+  "why": "Turkish cooking in the Park Mall, in the same building as the ice rink and the bowling.",
+  "traits": {},
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/restaurants/keyfi-mangal/",
+    "says": "Turkish cooking, every day 11:00 to 22:00"
+   }
+  ],
+  "confidence": "high",
+  "note": "Winter hours; the mall stays open until 11 PM in summer. The point is the mall's.",
+  "phone": "0658921250",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-artgelato",
+  "city": "Sétif",
+  "name": "Art Gelato",
+  "category": "cafe",
+  "lat": 36.1908376,
+  "lng": 5.4092021,
+  "position": "https://www.openstreetmap.org/way/314916285",
+  "address": "Park Mall, avenue de l'ALN, Sétif (2nd floor, food court)",
+  "website": "https://parkmallsetif-dz.com/restaurants/art-gelato/",
+  "hours": {
+   "Monday": "10 AM–10 PM",
+   "Tuesday": "10 AM–10 PM",
+   "Wednesday": "10 AM–10 PM",
+   "Thursday": "10 AM–10 PM",
+   "Friday": "10 AM–10 PM",
+   "Saturday": "10 AM–10 PM",
+   "Sunday": "10 AM–10 PM"
+  },
+  "why": "Artisan ice cream in the Park Mall, in the same building as the ice rink.",
+  "traits": {
+   "dessert": "artisan ice cream"
+  },
+  "sources": [
+   {
+    "url": "https://parkmallsetif-dz.com/restaurants/art-gelato/",
+    "says": "artisan ice cream for families, every day 10:00 to 22:00"
+   }
+  ],
+  "confidence": "high",
+  "note": "Winter hours; the mall stays open until 11 PM in summer. The point is the mall's.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-lyna",
+  "city": "Boumerdès",
+  "name": "Parc Lyna",
+  "category": "entertainment",
+  "lat": 36.7298627,
+  "lng": 3.5409533,
+  "position": "https://www.openstreetmap.org/way/1579355514",
+  "phone": "+213555898235",
+  "hours": {
+   "Monday": "11 AM–12 AM",
+   "Tuesday": "11 AM–12 AM",
+   "Wednesday": "11 AM–12 AM",
+   "Thursday": "11 AM–12 AM",
+   "Friday": "11 AM–12 AM",
+   "Saturday": "11 AM–12 AM",
+   "Sunday": "11 AM–12 AM"
+  },
+  "why": "A theme park on the edge of Boumerdès that stays open until midnight.",
+  "traits": {
+   "play": "theme park",
+   "kids": "theme park"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/1579355514",
+    "says": "theme park, every day 11:00 to 24:00; record last changed November 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record; winter hours may be shorter.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-boukli",
+  "city": "Tlemcen",
+  "name": "Glacier Boukli",
+  "category": "cafe",
+  "lat": 34.876834,
+  "lng": -1.3083264,
+  "position": "https://www.openstreetmap.org/node/4305338733",
+  "hours": {
+   "Monday": "10 AM–2 AM",
+   "Tuesday": "10 AM–2 AM",
+   "Wednesday": "10 AM–2 AM",
+   "Thursday": "10 AM–2 AM",
+   "Friday": "10 AM–2 AM",
+   "Saturday": "10 AM–2 AM",
+   "Sunday": "10 AM–2 AM"
+  },
+  "why": "An ice-cream maker in the centre of Tlemcen, open until two in the morning.",
+  "traits": {
+   "dessert": "ice cream"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/4305338733",
+    "says": "ice-cream shop, 10:00 to 02:00; record last changed 25 December 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record, changed this month.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-artmus",
+  "city": "Tlemcen",
+  "name": "Museum of Art and History of Tlemcen",
+  "category": "culture",
+  "lat": 34.8829303,
+  "lng": -1.3099577,
+  "position": "https://www.openstreetmap.org/node/4154470512",
+  "why": "A museum of the art and history of the city, close to the Great Mosque.",
+  "traits": {
+   "historic": "art and history of the city"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/4154470512",
+    "says": "museum of art and history of the city, record last changed July 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "No hours found.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-mait",
+  "city": "Tlemcen",
+  "name": "Museum of Islamic Archaeology, Tlemcen",
+  "category": "culture",
+  "lat": 34.8803061,
+  "lng": -1.3146495,
+  "position": "https://www.openstreetmap.org/way/419356871",
+  "website": "https://mait.dz/",
+  "why": "The city's museum of Islamic archaeology.",
+  "traits": {
+   "historic": "Islamic archaeology"
+  },
+  "sources": [
+   {
+    "url": "https://mait.dz/",
+    "says": "visits every day except Friday from 9:00 to 20:00 in one line, Sunday to Thursday in the next"
+   }
+  ],
+  "confidence": "high",
+  "note": "Hours left out: the site contradicts itself about Saturday. Phone call needed.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-tagella",
+  "city": "Béjaïa",
+  "name": "Tagella n zik-enni",
+  "category": "restaurant",
+  "lat": 36.7481623,
+  "lng": 5.0689233,
+  "position": "https://www.openstreetmap.org/node/13838232601",
+  "phone": "+213552908188",
+  "hours": {
+   "Monday": "11 AM–4 PM",
+   "Tuesday": "11 AM–4 PM",
+   "Wednesday": "11 AM–4 PM",
+   "Thursday": "11 AM–4 PM",
+   "Friday": "Closed",
+   "Saturday": "11 AM–4 PM",
+   "Sunday": "11 AM–4 PM"
+  },
+  "why": "Lunch around tagella n zik-enni, the Kabyle bread the house is named after.",
+  "traits": {
+   "local_food": "the old-style bread it is named after"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/13838232601",
+    "says": "restaurant, Saturday to Thursday 11:00 to 16:00, speciality tagella n zik-enni; record last changed May 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-soummam",
+  "city": "Béjaïa",
+  "name": "Soummam ice cream, Béjaïa",
+  "category": "cafe",
+  "lat": 36.7210725,
+  "lng": 5.0693214,
+  "position": "https://www.openstreetmap.org/node/5005833323",
+  "hours": {
+   "Monday": "9 AM–10 PM",
+   "Tuesday": "9 AM–10 PM",
+   "Wednesday": "9 AM–10 PM",
+   "Thursday": "9 AM–10 PM",
+   "Friday": "9 AM–10 PM",
+   "Saturday": "9 AM–10 PM",
+   "Sunday": "9 AM–10 PM"
+  },
+  "why": "An ice-cream shop open every day until ten in the evening.",
+  "traits": {
+   "dessert": "ice cream"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/5005833323",
+    "says": "ice-cream shop, every day 09:00 to 22:00; record last changed December 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source, a map record.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "cc-v-cinbej",
+  "city": "Béjaïa",
+  "name": "Cinémathèque de Béjaïa",
+  "category": "culture",
+  "lat": 36.7526523,
+  "lng": 5.0855935,
+  "position": "https://www.openstreetmap.org/node/4068384758",
+  "website": "https://www.cinematheque.dz/",
+  "hours": {
+   "Monday": "12:30 PM–6 PM",
+   "Tuesday": "12:30 PM–6 PM",
+   "Wednesday": "12:30 PM–6 PM",
+   "Thursday": "12:30 PM–6 PM",
+   "Friday": "Closed",
+   "Saturday": "12:30 PM–6 PM",
+   "Sunday": "12:30 PM–6 PM"
+  },
+  "why": "The national film library in Béjaïa, on Place du 1er Novembre.",
+  "traits": {
+   "show": "film screenings"
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/4068384758",
+    "says": "cinema, Saturday to Thursday 12:30 to 18:00; record last changed May 2026"
+   }
+  ],
+  "confidence": "medium",
+  "note": "One source for the hours, a map record; the programme is not published there.",
+  "by": "claude-code",
+  "on": "2026-12-31",
+  "file": "cities-venues.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-bachtarzi",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "0ca15fbe-d4d1-4ce2-a2fd-bd7d1ec4aa46",
+  "name": "البشطارزي",
+  "traits": {
+   "live_music": true,
+   "historic": true,
+   "show": true
+  },
+  "sources": [
+   {
+    "url": "https://www.horizons.dz/2026/03/horizons-dz-culture-dar-bachtarzi-la-memoire-musicale-de-la-casbah-ravivee/",
+    "says": "March 2026: restored house near Ketchaoua mosque with Andalusian music evenings, craft shows and copper tables; El Anka once rehearsed there."
+   }
+  ],
+  "note": "This is Dar Bachtarzi, Basse Casbah; suggest the name \"Dar Bachtarzi\" on the card. Nightly concerts were for Ramadan 2026; other evenings by programme. Crafts chamber upstairs. Our row was matched by name and place (beside Ketchaoua).",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-stah-bahdja",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "c2e49f62-0787-4c9b-bdca-4a25d6f08ef3",
+  "name": "Stah El Bahdja",
+  "traits": {
+   "view": true,
+   "rooftop": true,
+   "sea": true,
+   "terrace": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
+    "says": "March 2026: through a carpenter’s workshop and up three floors to a Casbah roof, mint tea and views over the bay."
+   }
+  ],
+  "note": "Rue Sidi Driss Hamidouche.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-dar-mahiout",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "091b1522-745b-40cb-a202-014df44243e8",
+  "name": "Dar Mahiout",
+  "traits": {
+   "view": true,
+   "rooftop": true,
+   "make": true,
+   "dessert": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/a-first-time-guide-to-algiers",
+    "says": "June 2025: a rooftop teahouse over a cabinetmaker’s workshop, the writer’s favourite central place for sunset, with mint tea and sweets."
+   }
+  ],
+  "note": "You walk through the working workshop. \"make\" means a craftsman at work, not a class.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-bab-azzoun",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "e117e9f0-3a42-43d0-a61c-40a3bdbbaf59",
+  "name": "Dar Bab Azzoun",
+  "traits": {
+   "local_food": true,
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
+    "says": "March 2026: recommended for lunch near the Casbah, a bowl of rechta under a vaulted ceiling."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-caracoya",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "091c51a3-1f98-42f7-a4ba-48d5b4550fec",
+  "name": "Caracoya",
+  "traits": {
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
+    "says": "March 2026: dinner pick; stained-glass lanterns and a fountain in the courtyard, French classics on the menu."
+   }
+  ],
+  "note": "A remarkable room, French food: a date dinner.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-milk-bar",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "e8349129-8efc-464c-971a-362c417e0d6b",
+  "name": "Milk Bar",
+  "traits": {
+   "historic": true,
+   "terrace": true,
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
+    "says": "March 2026: recently renovated café of the independence struggle, art deco lettering, shaded terrace on Emir Abdelkader Square, milkshakes."
+   }
+  ],
+  "note": "Rue Larbi Ben M’hidi. We hold a second \"Milk Bar\" elsewhere: this is the one at 36.7760, 3.0586.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-le-audin",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "9810bcc6-4aab-476d-bf5a-f2569453908f",
+  "name": "Le Audin",
+  "traits": {
+   "terrace": true
+  },
+  "sources": [
+   {
+    "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
+    "says": "March 2026: tearoom on Rue Didouche Mourad with seats under the trees in front and a leafy interior."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-fine-arts-view",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "57e4adf1-0ad8-4e38-9f33-cdb89841aff7",
+  "name": "National Museum of Fine Arts of Algiers",
+  "traits": {
+   "view": true,
+   "garden": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/best-things-to-do-in-algiers",
+    "says": "January 2026: overlooks the botanical gardens, with the best view of the Jardin d’Essai as well as over 8,000 works."
+   }
+  ],
+  "note": "\"garden\" = it looks onto one.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-dwiret",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "646e8c29-c81d-4d24-8c3a-4b5cc8c59552",
+  "name": "Dwiret El azz",
+  "traits": {
+   "local_food": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
+    "says": "September 2025: named among the places to try traditional Algerian dishes, typical for large groups."
+   }
+  ],
+  "note": "Good for a big table: birthdays and families.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-el-kahina",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "21b144e2-f52c-4fa7-8ba7-da21714e025e",
+  "name": "Restaurant El Kahina",
+  "traits": {
+   "sea": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
+    "says": "September 2025: one of the seafood restaurants named on the seafront strip of La Madrague."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-caviar-dor",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "5a8c6758-2491-4636-8173-997739ee8e91",
+  "name": "Caviar d'Or Restaurant",
+  "traits": {
+   "sea": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
+    "says": "September 2025: named among the seafood restaurants on La Madrague’s seafront strip."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-perle-blue",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "fa5f1e18-1585-4b42-9945-755de11077f6",
+  "name": "La Paella - La Perle Blue",
+  "traits": {
+   "sea": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
+    "says": "September 2025: named among the seafood restaurants on La Madrague’s seafront strip."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-porte-dzira",
+  "city": "Algiers",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "medium",
+  "venue": "26c08d57-78ac-49c3-b912-bdffc4421153",
+  "name": "Porte de Dzira باب دزيرة",
+  "traits": {
+   "view": true,
+   "sea": true,
+   "walk": true
+  },
+  "sources": [
+   {
+    "url": "https://www.algerie360.com/alger-le-front-de-mer-se-transforme-en-veritable-pole-de-loisirs-estival/",
+    "says": "August 2025: new public terrace, opened in June, with a wide view of the lit bay; hundreds of families come each evening."
+   }
+  ],
+  "note": "The article calls it \"Terrasse Bounetta\" or \"Bab Dzira\", near the wilaya; our point is about a kilometre north of that. Confirm it is the same terrace before use.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-cable-seraidi",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "medium",
+  "venue": "3fdcdc92-60cb-5aa5-ae0e-1a8aed86ae93",
+  "name": "Annaba to Seraïdi cable car",
+  "traits": {
+   "view": true
+  },
+  "sources": [
+   {
+    "url": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
+    "says": "August 2025: running again after more than six years stopped; it carries people up to the Edough heights over the city."
+   }
+  ],
+  "note": "The useful fact is that it runs again. \"view\" follows from what the page says of the heights over Annaba; hours not found.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-ain-achir",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "62f10e78-b8dc-5701-a6f0-b2dd90de0773",
+  "name": "Aïn Achir beach",
+  "traits": {
+   "walk": true,
+   "nature": true,
+   "kids": true,
+   "play": true
+  },
+  "sources": [
+   {
+    "url": "https://www.horizons.dz/2026/08/plage-d-ain-achir-annaba-la-perle-de-la-corniche-bonoise/",
+    "says": "August 2026: sheltered calm water good for children, kayaks and pedalos to rent, boat trips, waterside restaurants, a promenade for sunset walks."
+   }
+  ],
+  "note": "Rentals and boats are summer facts; the promenade and the setting last all year.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-igherssan",
+  "city": "Constantine",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "dd1bb8f7-83c6-5e34-afda-f628e4d56496",
+  "name": "Restaurant Igherssan",
+  "traits": {
+   "view": true,
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
+    "says": "September 2025: called a must in Constantine for its view of the bridges and the gorge below."
+   }
+  ],
+  "note": "The strongest single dinner or lunch stop we hold in Constantine.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-monument-morts",
+  "city": "Constantine",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "285517ec-2179-5413-a419-9bf3a8777b78",
+  "name": "Monument to the Dead",
+  "traits": {
+   "view": true,
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+    "says": "2026: called the best viewpoint in the city, over the gorge and Sidi M’Cid bridge; locals gather in late afternoon light."
+   }
+  ],
+  "note": "Our planner treats monuments as solemn; in Constantine this is the sunset spot. Untidy traffic around it.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-ahmed-bey-garden",
+  "city": "Constantine",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "2eede87e-7432-59e4-acb9-d140eff4d66e",
+  "name": "Palace of Ahmed Bey",
+  "traits": {
+   "garden": true,
+   "art": true
+  },
+  "sources": [
+   {
+    "url": "https://generationvoyage.fr/visiter-constantine-faire-voir/",
+    "says": "2026: courtyards of palms and orange trees and nearly 2,000 m² of painted walls; morning light is best, some rooms closed."
+   }
+  ],
+  "note": "Page says it usually closes at 16:30 and advises the morning.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-jardin-mediterraneen",
+  "city": "Oran",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "venue": "66db8580-84fe-5f23-a635-57aafc9934c2",
+  "name": "Akid Lotfi Mediterranean Garden",
+  "traits": {
+   "view": true,
+   "kids": true,
+   "walk": true
+  },
+  "sources": [
+   {
+    "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+    "says": "2026: city park with children and couples, lawns, a fitness trail and an open view of the Mediterranean close by."
+   }
+  ],
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "trait",
+  "id": "pt-theatre-oran",
+  "city": "Oran",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "medium",
+  "venue": "e0f6aff3-c300-5472-a2c2-25f9d3da5e7d",
+  "name": "Regional Theatre of Oran Abdelkader Alloula",
+  "traits": {
+   "notable": true,
+   "art": true
+  },
+  "sources": [
+   {
+    "url": "https://generationvoyage.fr/activites/oran-v310155/",
+    "says": "Early twentieth-century theatre with an eclectic front and a red velvet and gilt interior; plays and festivals."
+   }
+  ],
+  "note": "Undated page.",
+  "file": "duet-traits.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-zenith-constantine",
+  "city": "Constantine",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Zénith de Constantine (Ahmed Bey hall)",
+  "category": "culture",
+  "lat": 36.29501,
+  "lng": 6.62354,
+  "position": "https://www.openstreetmap.org/way/368506870",
+  "osm": "way/368506870",
+  "why": "The city’s big stage for malouf and touring shows, with two cinema rooms in the same building.",
+  "traits": {
+   "show": true,
+   "live_music": true
+  },
+  "sources": [
+   {
+    "url": "https://www.elmoudjahid.dz/fr/regions/constantine-ouverture-de-la-salle-de-cinema-cirta-un-nouvel-ecrin-pour-le-septieme-art-260587",
+    "says": "October 2026: a 300-seat cinema, Cirta, opened inside the hall beside the 190-seat Tiddis; weekend screenings planned."
+   },
+   {
+    "url": "https://www.horizons.dz/2026/02/horizons-dz-culture-onci-de-nombreux-chanteurs-a-laffiche/",
+    "says": "February 2026: evening programme at the Ahmed Bey hall mostly malouf stars, plus a one-woman show; tickets sold online."
+   }
+  ],
+  "note": "South of the centre near the airport: a taxi each way, not a walk from the old town. Programme comes from ONCI; go only when something is on.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-malek-haddad",
+  "city": "Constantine",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Maison de la culture Malek Haddad",
+  "category": "culture",
+  "lat": 36.35156,
+  "lng": 6.6094,
+  "position": "https://www.openstreetmap.org/way/249637791",
+  "osm": "way/249637791",
+  "address": "Rue Ernesto Che Guevara, Constantine",
+  "why": "Constantine’s working arts house: exhibitions, workshops and screenings, and the second home of the DimaJazz festival.",
+  "traits": {
+   "art": true
+  },
+  "sources": [
+   {
+    "url": "https://www.aps.dz/fr/culture/arts/mxjd7w0l-constantine-le-creative-camp-un-espace-de-formation-et-de-creation-au-c%C5%93ur-du-festival-dima-jazz",
+    "says": "December 2026: hosted the training and creation camp of the 18th Dima Jazz festival, 9 to 12 December."
+   },
+   {
+    "url": "https://maghrebemergent.news/fr/dimajazz-pas-toujours-mais-encore-la/",
+    "says": "December 2026: an exhibition on jazz history, workshops, debates and film screenings were held here."
+   }
+  ],
+  "note": "Depends on the programme.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-theatre-verdure-oran",
+  "city": "Oran",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Théâtre de verdure Hasni Chakroun",
+  "category": "nightlife",
+  "lat": 35.70637,
+  "lng": -0.64537,
+  "position": "https://www.openstreetmap.org/way/297172600",
+  "osm": "way/297172600",
+  "why": "Raï outdoors in the city that made it: the open-air stage of the national raï festival, a short walk from the seafront.",
+  "traits": {
+   "live_music": true,
+   "show": true
+  },
+  "sources": [
+   {
+    "url": "https://www.elmoudjahid.dz/fr/culture/14e-festival-national-du-rai-a-oran-du-18-au-21-aout-pur-et-metisse-come-back-et-revelations-238764",
+    "says": "The 14th national raï festival played four nights at this open-air theatre, 18 to 21 August 2025."
+   },
+   {
+    "url": "https://generationvoyage.fr/activites/oran-v310155/",
+    "says": "Regular live concerts of chaâbi, raï and current Algerian artists, above all on summer evenings; popular nights sell out."
+   }
+  ],
+  "note": "Summer evenings; nothing found on a winter programme.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-palais-culture-oran",
+  "city": "Oran",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Palais de la Culture Zeddour Brahim Belkacem",
+  "category": "culture",
+  "lat": 35.70032,
+  "lng": -0.6478,
+  "position": "https://www.openstreetmap.org/way/385138458",
+  "osm": "way/385138458",
+  "address": "Boulevard Commandant Abderrahmane Mira, Oran",
+  "why": "An Art Deco palace with a 280 m² mosaic on its front, back in use for exhibitions, readings and concerts.",
+  "traits": {
+   "art": true,
+   "historic": true
+  },
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Palais_de_la_Culture_(Oran)",
+    "says": "Art Deco building of the 1920s with a 280 m² mosaic; exhibition gallery and 500-seat hall; reopened in June 2022."
+   },
+   {
+    "url": "https://www.elmoudjahid.dz/fr/culture/poesie-litterature-philosophie-et-theatre-aux-rencontres-culturelles-d-oran-un-condense-artistique-au-programme-260753",
+    "says": "October event: three days of poetry, literature, philosophy and children’s theatre held in the house."
+   }
+  ],
+  "note": "Two minutes from the former Sacred Heart Cathedral: see both together.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-habibas",
+  "city": "Oran",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "medium",
+  "name": "Îles Habibas",
+  "category": "outdoor",
+  "lat": 35.72397,
+  "lng": -1.13069,
+  "position": "https://www.openstreetmap.org/way/612044367",
+  "osm": "way/612044367",
+  "why": "A volcanic archipelago and marine reserve off Oran: cliffs, an 1878 lighthouse, rare birds and clear water, with almost nobody there.",
+  "traits": {
+   "nature": true,
+   "sea": true,
+   "notable": true,
+   "walk": true
+  },
+  "sources": [
+   {
+    "url": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-iles-habibas-une-beaute-a-letat-brut/",
+    "says": "July 2025: marine reserve since 2003; entry needs authorisation; guided boat trips leave from Bousfer or Madagh; walking and wildlife."
+   },
+   {
+    "url": "https://generationvoyage.fr/visiter-oran-faire-voir/",
+    "says": "Thirty kilometres north-west of Oran; a maritime nature reserve reached by boat, a wild and unusual day out."
+   }
+  ],
+  "note": "Never put in an automatic plan: permission and a boat must be arranged first, and only in calm weather. No operator verified. A whole day.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-medjoubi",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Théâtre régional Azzedine Medjoubi",
+  "category": "culture",
+  "lat": 36.8997,
+  "lng": 7.75958,
+  "position": "https://www.openstreetmap.org/way/341076691",
+  "osm": "way/341076691",
+  "address": "Cours de la Révolution, Annaba",
+  "why": "The theatre on the Cours: plays, comedy nights and the main screen of the Mediterranean film festival each spring.",
+  "traits": {
+   "show": true
+  },
+  "sources": [
+   {
+    "url": "https://www.horizons.dz/2026/04/participation-de-20-pays-au-6e-festival-du-film-mediterraneen-dannaba/",
+    "says": "April 2026: films in competition at the Annaba Mediterranean festival were shown in this theatre and the Cinémathèque."
+   }
+  ],
+  "note": "Steps from the cafés of the Cours de la Révolution, which we hold: a natural pair for an evening with a show.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-cinematheque-annaba",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Cinémathèque d’Annaba",
+  "category": "entertainment",
+  "lat": 36.90648,
+  "lng": 7.76035,
+  "position": "https://www.openstreetmap.org/node/4449419892",
+  "osm": "node/4449419892",
+  "address": "Boulevard du 1er Novembre 1954, Annaba",
+  "why": "A repertory cinema in the centre, and one of the two screens of the city’s Mediterranean film festival.",
+  "traits": {
+   "show": true
+  },
+  "sources": [
+   {
+    "url": "https://www.horizons.dz/2026/04/participation-de-20-pays-au-6e-festival-du-film-mediterraneen-dannaba/",
+    "says": "April 2026: official competition screenings held at the Annaba Cinémathèque as well as the regional theatre."
+   }
+  ],
+  "note": "Weekly programme and hours not found.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-djenane-el-bey",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "high",
+  "name": "Plage Djenane El Bey (Oued Bagrat)",
+  "category": "outdoor",
+  "lat": 36.95033,
+  "lng": 7.70516,
+  "position": "https://www.openstreetmap.org/way/108063342",
+  "osm": "way/108063342",
+  "why": "Golden sand at the foot of the Edough forest: you drive down through the trees to reach it, and paragliders land here.",
+  "traits": {
+   "sea": true,
+   "nature": true
+  },
+  "sources": [
+   {
+    "url": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
+    "says": "August 2025: the beach most sought after by Seraïdi’s summer visitors; tandem paragliding is practised here; hard to reach without a car."
+   },
+   {
+    "url": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-seraidi-quand-la-foret-cotoie-la-mer/",
+    "says": "July 2025: golden sand and clear water below Seraïdi, little developed, in wild wooded surroundings."
+   }
+  ],
+  "note": "Summer, and a car. Busy at weekends.",
+  "file": "duet-venues.jsonl"
+ },
+ {
+  "kind": "venue",
+  "id": "pv-el-mountazah",
+  "city": "Annaba",
+  "by": "parallel-researcher",
+  "on": "2026-12-31",
+  "confidence": "medium",
+  "name": "Hôtel El Mountazah, Seraïdi",
+  "category": "cafe",
+  "lat": 36.91663,
+  "lng": 7.67237,
+  "position": "https://www.openstreetmap.org/way/426675188",
+  "osm": "way/426675188",
+  "address": "Seraïdi, Annaba",
+  "phone": "+213 38 47 35 59",
+  "why": "A white Moorish-style hotel high on the Edough, where people come up by cable car for a cold drink in the mountain air.",
+  "traits": {
+   "notable": true
+  },
+  "sources": [
+   {
+    "url": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
+    "says": "August 2025: visitors ride up to stop for a refreshing drink at this hotel of Moorish architecture, or to stay."
+   }
+  ],
+  "note": "Stated for summer 2025; a renovation has been announced for years and its state in winter 2026 was not verified. Ring first.",
+  "file": "duet-venues.jsonl"
+ }
+]

@@ -12,7 +12,7 @@ export function render(url, { timeoutMs = 40000, budgetMs = 9000 } = {}) {
   const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'purday-render-'));
   return new Promise((resolve) => {
     const args = ['--headless=new', '--disable-gpu', '--no-first-run', '--mute-audio', `--user-data-dir=${prof}`,
-      '--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 PurdayDiscovery/0.1',
+      '--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 open-travel-research/1.0',
       `--virtual-time-budget=${budgetMs}`, '--dump-dom', url];
     const child = spawn(EDGE, args, { windowsHide: true });
     let out = ''; child.stdout.on('data', (d) => { if (out.length < 4_000_000) out += d; });

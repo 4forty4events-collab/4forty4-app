@@ -13,7 +13,7 @@ import { metres } from './geo.mjs';
 import { tokens, nameSimilarity, stripDiacritics } from './normalize.mjs';
 import { distinct, setPlaceWords } from './dataset.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (destination catalogue enrichment; contact via purday.app)';
+const UA = 'open-travel-research/1.0';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function api(url, tries = 3) {
   for (let i = 0; i < tries; i++) {

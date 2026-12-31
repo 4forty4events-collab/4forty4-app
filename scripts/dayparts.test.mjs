@@ -27,4 +27,11 @@ assert.deepEqual(ids(T.placesFor(city, 'tonight', { now: at(1, 30) })).filter((x
 let a = T.dayAhead(city, { now: at(16) }); assert.deepEqual(a.map((x) => [x.part, x.now]), [['afternoon', true], ['evening', false]]); assert.equal(new Set(a.flatMap((x) => ids(x.picks))).size, a.flatMap((x) => x.picks).length);
 assert.deepEqual(T.dayAhead(city, { now: at(23) }).map((x) => x.part), ['tonight']);
 assert.equal(T.openAt(p('x', 'cafe', '9 AM–6 PM'), at(17, 40), 45).state, 'closed'); assert.equal(T.openAt(p('x', 'cafe', 'ask us'), at(12)).state, 'unknown');
+// A beach publishes no hours because it has none: by day it is open air, after dark it is unknown again,
+// and a place with a gate (garden, zoo, caves, a museum on a square) is never waved through.
+const air = (name, category, h, more) => !!T.openAt(p(name, category, null, more), at(h)).air;
+for (const n of ['Chenoua beach', 'Mount Chenoua', 'Plage des Pins', 'El Ourit waterfalls', 'Gouraya National Park', 'Kherrata gorges', 'Lalla Setti plateau', 'Pic des Singes', 'Place des Martyrs', 'Grand Bassin', 'Forêt de bainem', 'شاطئ كتاني رملي 1']) assert.equal(air(n, 'outdoor', 12), true, n);
+for (const n of ['El Hartoun Garden', 'Zoo de la plage', 'Beni Add caves', 'Grottes de la plage', 'Beach Club', 'Copemade Garden', 'Edough', "Sables D'or Beach - By Central Park EVENT", 'Musée de la Place', 'Displaced', 'Beach Volleyball Court']) assert.equal(air(n, 'outdoor', 12), false, n);
+assert.equal(air('Chenoua beach', 'outdoor', 21), false, 'not after dark'); assert.equal(!!T.openAt(p('Chenoua beach', 'outdoor', null), at(17, 30)).air, false, 'nor when the light goes during the visit'); assert.equal(air('Beach', 'restaurant', 12), false); assert.equal(air('Victoria Falls National Park', 'outdoor', 12, { market: 'ZW' }), false);
+assert.equal(T.openAt(p('Plage', 'outdoor', '9 AM–6 PM'), at(12)).state, 'open', 'published hours always come first');
 console.log('dayparts: all passed');

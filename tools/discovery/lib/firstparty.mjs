@@ -25,7 +25,7 @@ import { isDestination, namesAgree, setPlaceWords, distinct } from './dataset.mj
 import { catalogueCategory } from './publish.mjs';
 import { addressesIn } from './website-tier.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const LOCATED = new Set(['ok', 'shared_point']);
 

@@ -53,7 +53,7 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
             <View style={{ flex: 1, minWidth: 0, gap: 2 }}>
               <AppText variant="label" color={colors.accent2}>{`${hhmm(s.arrive)} · ${plan.stops[i].want ? t(`wish.w_${plan.stops[i].want}`) : t(`oc.r_${s.role === 'meal' ? (s.arrive < 16 * 60 ? 'lunch' : 'dinner') : s.role}`)}`}</AppText>
               <AppText variant="heading" numberOfLines={2}>{s.item.title}</AppText>
-              <AppText variant="meta" color={colors.textLo}>{[s.travel ? t(s.travel.how === 'walk' ? 'now.walk' : 'wish.ride', { n: s.travel.mins }) : null, t(s.open.state === 'open' ? 'wish.openThen' : 'dp.hours')].filter(Boolean).join(' · ')}</AppText>
+              <AppText variant="meta" color={colors.textLo}>{[s.travel ? t(s.travel.how === 'walk' ? 'now.walk' : 'wish.ride', { n: s.travel.mins }) : null, t(s.open.state === 'open' ? 'wish.openThen' : s.open.air ? 'dp.air' : 'dp.hours')].filter(Boolean).join(' · ')}</AppText>
             </View>
           </Pressable>
         ))}
@@ -70,7 +70,7 @@ function Place({ x, width, onPress, now }) {
   const why = x.why.filter((w) => w.from !== 'category').map((w) => t(`wish.f_${w.from}`, { x: t(`wish.w_${w.want}`) }));
   if (x.stop) why.push(t(`travel.near_${x.stop.kind}`, { x: stationName(x.stop, language), n: walkMins(x.stop.distM) }));
   const far = x.distM == null ? null : x.distM <= 2500 ? t('now.walk', { n: walkMins(x.distM) }) : t('dp.km', { n: (x.distM / 1000).toLocaleString(language, { maximumFractionDigits: 1 }) });
-  const open = x.open.skip ? null : x.open.state === 'open' ? (now ? (x.open.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, x.open.closesInMins) })) : t('wish.openThen')) : x.open.state === 'closed' ? t('wish.closedNow') : t('dp.hours');
+  const open = x.open.skip ? null : x.open.state === 'open' ? (now ? (x.open.closesInMins == null ? t('now.openAllDay') : t('now.openUntil', { time: clockAt(now, x.open.closesInMins) })) : t('wish.openThen')) : x.open.state === 'closed' ? t('wish.closedNow') : t(x.open.air ? 'dp.air' : 'dp.hours');
   return (
     <Pressable onPress={onPress} accessibilityRole="link" style={({ pressed }) => [width ? { width } : styles.row, pressed && { opacity: 0.85 }]}>
       <CoverImage uri={p.imageUrl} label={t(`now.c_${p.category}`)} style={width ? styles.img : styles.thumb} fallbackColor={CATEGORY_COLORS[p.category] ?? CATEGORY_COLORS.other} />

@@ -7,7 +7,7 @@ import { tx } from './db.mjs';
 import { tokens, stripDiacritics } from './normalize.mjs';
 import { distinct, setPlaceWords } from './dataset.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const LIC = { cc0: 'CC0 1.0', pdm: 'Public domain', by: 'CC BY', 'by-sa': 'CC BY-SA' };
 const MARK = /\b(alger|algiers|algeri[ae]|algerie|dz)\b|الجزائر/i;

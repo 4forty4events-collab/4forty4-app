@@ -14,7 +14,7 @@ import { distinct, setPlaceWords, namesAgree } from './dataset.mjs';
 import { GeoIndex } from './quality.mjs';
 import { catalogueCategory } from './publish.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const SOCIAL = /facebook\.com|instagram\.com|tiktok\.com|linktr\.ee|wa\.me/i;
 const PAGE = /(restaurant|restauration|dining|gastronom|bar|lounge|spa|wellness|bien-etre|loisir|leisure|boutiques|enseignes|stores|shops|magasins|food|cafe|club|piscine|pool|services|nos-|our-)/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

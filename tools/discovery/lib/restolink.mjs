@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DATA } from './db.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (venue enrichment; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 
 export function codeFrom(url) {
   const m = String(url ?? '').match(/app\.restolink\.net\/(?:i|m)\/([A-Za-z0-9_-]+)/) ?? String(url ?? '').match(/m\.restolink\.net\/([A-Za-z0-9_-]+)/);

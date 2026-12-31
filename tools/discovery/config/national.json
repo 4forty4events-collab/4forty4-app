@@ -1,0 +1,18 @@
+{
+  "about": "What Purday asks Google Maps for outside Algiers. Outing terms only (no pharmacies, banks or petrol stations). near: 2.5 km circles where open data shows people going out. wide: 12 km circles for nature and sights. p = order: every p1 term runs in every city before any p2.",
+  "first": ["Oran", "Constantine", "Sétif", "Annaba", "Bejaia", "Tlemcen", "Tizi Ouzou", "Tipaza", "Boumerdès", "Ghardaia", "Blida", "Jijel", "Mostaganem", "Biskra", "Batna", "Skikda"],
+  "near": [
+    { "t": "restaurant", "c": "restaurant", "l": "fr", "p": 1 }, { "t": "café", "c": "cafe", "l": "fr", "p": 1 }, { "t": "salon de thé", "c": "cafe", "l": "fr", "p": 1 }, { "t": "hôtel", "c": "stay", "l": "fr", "p": 1 },
+    { "t": "attraction touristique", "c": "attraction", "l": "fr", "p": 1 }, { "t": "musée", "c": "attraction", "l": "fr", "p": 1 }, { "t": "parc d'attractions", "c": "entertainment", "l": "fr", "p": 1 }, { "t": "lounge", "c": "nightlife", "l": "fr", "p": 1 },
+    { "t": "restaurant gastronomique", "c": "restaurant", "l": "fr", "p": 2 }, { "t": "restaurant de poisson", "c": "restaurant", "l": "fr", "p": 2 }, { "t": "restaurant traditionnel", "c": "restaurant", "l": "fr", "p": 2 }, { "t": "restaurant panoramique vue", "c": "restaurant", "l": "fr", "p": 2 },
+    { "t": "rooftop", "c": "nightlife", "l": "en", "p": 2 }, { "t": "discothèque night club", "c": "nightlife", "l": "fr", "p": 2 }, { "t": "musique live", "c": "nightlife", "l": "fr", "p": 2 }, { "t": "cinéma", "c": "attraction", "l": "fr", "p": 2 }, { "t": "théâtre", "c": "attraction", "l": "fr", "p": 2 },
+    { "t": "bowling", "c": "entertainment", "l": "fr", "p": 2 }, { "t": "escape game", "c": "entertainment", "l": "fr", "p": 2 }, { "t": "karting", "c": "entertainment", "l": "fr", "p": 2 }, { "t": "salle de jeux", "c": "entertainment", "l": "fr", "p": 2 }, { "t": "jardin public", "c": "outdoor", "l": "fr", "p": 2 },
+    { "t": "glacier", "c": "restaurant", "l": "fr", "p": 2 }, { "t": "spa", "c": "sports_wellness", "l": "fr", "p": 2 }, { "t": "hammam", "c": "sports_wellness", "l": "fr", "p": 2 }, { "t": "centre commercial", "c": "shopping", "l": "fr", "p": 2 }, { "t": "atelier poterie artisanat", "c": "shopping", "l": "fr", "p": 2 },
+    { "t": "galerie d'art", "c": "attraction", "l": "fr", "p": 2 }, { "t": "centre culturel", "c": "attraction", "l": "fr", "p": 2 }, { "t": "مطعم", "c": "restaurant", "l": "ar", "p": 3 }, { "t": "مقهى", "c": "cafe", "l": "ar", "p": 3 }, { "t": "parc aquatique piscine", "c": "entertainment", "l": "fr", "p": 3 }
+  ],
+  "wide": [
+    { "t": "plage", "c": "outdoor", "l": "fr", "p": 1, "sea": true }, { "t": "point de vue panoramique", "c": "attraction", "l": "fr", "p": 1 }, { "t": "monument historique", "c": "attraction", "l": "fr", "p": 1 }, { "t": "complexe touristique", "c": "stay", "l": "fr", "p": 1 },
+    { "t": "cascade", "c": "outdoor", "l": "fr", "p": 2 }, { "t": "randonnée", "c": "outdoor", "l": "fr", "p": 2 }, { "t": "forêt", "c": "outdoor", "l": "fr", "p": 2 }, { "t": "grotte", "c": "outdoor", "l": "fr", "p": 2 }, { "t": "source thermale hammam", "c": "sports_wellness", "l": "fr", "p": 2 },
+    { "t": "maison d'hôtes", "c": "stay", "l": "fr", "p": 2 }, { "t": "centre équestre", "c": "sports_wellness", "l": "fr", "p": 2 }, { "t": "port de plaisance", "c": "outdoor", "l": "fr", "p": 2, "sea": true }, { "t": "club de plongée", "c": "sports_wellness", "l": "fr", "p": 3, "sea": true }
+  ]
+}

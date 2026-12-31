@@ -17,7 +17,7 @@ let sharp = null;
 export function loadSharp() { if (!sharp) sharp = require('sharp'); return sharp; }
 
 export const IMG_DIR = path.join(DATA, 'images');
-const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const MAX_IMG_BYTES = 5_000_000;
 const PER_PLACE_DOWNLOADS = 12;
 // Inner pages worth reading for what a place offers.

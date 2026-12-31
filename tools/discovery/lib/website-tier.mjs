@@ -15,7 +15,7 @@ import { tokens, phoneKey } from './normalize.mjs';
 import { isDestination, namesAgree, setPlaceWords } from './dataset.mjs';
 import { catalogueCategory } from './publish.mjs';
 
-const UA = 'PurdayCatalogueBot/1.0 (destination catalogue; https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const STREET = /(\b\d{1,4}\s*,?\s*)?\b(rue|cit[ée]|boulevard|bd|avenue|av\.?|lotissement|lot\.?|route|chemin|ch\.|place|quartier|r[ée]sidence|immeuble|villa|coop[ée]rative|zone)\b[^<>\n|]{4,90}/gi;
 

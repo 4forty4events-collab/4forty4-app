@@ -18,14 +18,15 @@ function region(db, id) {
 }
 
 // Link supplementary rows to Google discoveries: same name nearby, or same phone.
-function linkTo(db, source, rows, log) {
+function linkTo(db, source, rows, log, regionId) {
   addPlaceWords(db.prepare('select name from communes').all().map((c) => c.name));
   const places = db.prepare("select place_id, name, lat, lng, phone_key from places where coord_flag in ('ok','shared_point','boundary_edge')").all();
   const idx = new GeoIndex(places); const byPhone = new Map(places.filter((p) => p.phone_key).map((p) => [p.phone_key, p]));
   const ins = db.prepare('insert or replace into links(place_id, source, ref, score, distance_m) values (?,?,?,?,?)');
   let linked = 0; const unlinked = [];
   tx(db, () => {
-    db.prepare('delete from links where source = ?').run(source);
+    // only this region's links: gathering Oran must not wipe what was linked in Algiers
+    db.prepare('delete from links where source = ? and place_id in (select place_id from places where region_id = ?)').run(source, regionId);
     for (const r of rows) {
       if (!r.name) continue;
       let best = null;
@@ -54,7 +55,7 @@ export async function overture(db, regionId = 'algiers', log = console.log) {
   });
   const licences = {}; for (const x of rows) for (const s of x.sources ?? []) licences[`${s.dataset}:${s.license}`] = (licences[`${s.dataset}:${s.license}`] ?? 0) + 1;
   log(`overture: ${rows.length} places inside ${regionId}; source licences ${JSON.stringify(licences)}`);
-  const res = linkTo(db, 'overture', rows.map((x) => ({ ...x, ref: x.id, phoneKeys: (x.phones ?? []).map(phoneKey).filter(Boolean) })), log);
+  const res = linkTo(db, 'overture', rows.map((x) => ({ ...x, ref: x.id, phoneKeys: (x.phones ?? []).map(phoneKey).filter(Boolean) })), log, regionId);
   // websites / socials Overture knows for places the Google listing had none
   const add = db.prepare(`insert into sources(place_id, source, source_ref, retrieved_at, rights, confidence, fields) values (?,?,?,datetime('now'),?,?,?)
     on conflict(place_id, source, source_ref) do update set retrieved_at = excluded.retrieved_at, fields = excluded.fields`);
@@ -87,7 +88,7 @@ const OSM_FILTER = (b) => `
 export async function osm(db, regionId = 'algiers', log = console.log) {
   const geom = region(db, regionId); const b = bboxOf(geom);
   const dir = path.join(DATA, 'supplementary'); fs.mkdirSync(dir, { recursive: true });
-  const tiles = []; const n = 3;
+  const tiles = []; const n = regionId === 'algiers' ? 3 : Number(process.env.OSM_TILES ?? 2); // a province is far emptier than the capital
   for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
     const s = b.minLat + (b.maxLat - b.minLat) * i / n, w = b.minLng + (b.maxLng - b.minLng) * j / n;
     tiles.push([s, w, s + (b.maxLat - b.minLat) / n, w + (b.maxLng - b.minLng) / n]);
@@ -100,7 +101,7 @@ export async function osm(db, regionId = 'algiers', log = console.log) {
       const ep = OVERPASS[attempt % OVERPASS.length];
       try {
         const q = `[out:json][timeout:90];(${OSM_FILTER(t.map((x) => x.toFixed(5)).join(','))});out center tags;`;
-        const r = await fetch(ep, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'PurdayDiscovery/0.1 (+https://purday.app)' }, body: `data=${encodeURIComponent(q)}`, signal: AbortSignal.timeout(120e3) });
+        const r = await fetch(ep, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'open-travel-research/1.0' }, body: `data=${encodeURIComponent(q)}`, signal: AbortSignal.timeout(120e3) });
         const txt = await r.text();
         if (r.ok && txt.startsWith('{')) { body = JSON.parse(txt); if (!body.remark || !/error|timeout|runtime/i.test(body.remark)) fs.writeFileSync(file, txt); else body = null; }
       } catch { /* next endpoint */ }
@@ -122,5 +123,5 @@ export async function osm(db, regionId = 'algiers', log = console.log) {
     for (const x of rows) ins.run(x.ref, x.name, JSON.stringify(x.names), x.category, x.lat, x.lng, JSON.stringify(x.tags), regionId);
   });
   log(`osm: ${rows.length} named places inside ${regionId}${failedTiles ? `, ${failedTiles} tile(s) still to fetch` : ''}`);
-  return { ...linkTo(db, 'osm', rows, log), failedTiles };
+  return { ...linkTo(db, 'osm', rows, log, regionId), failedTiles };
 }

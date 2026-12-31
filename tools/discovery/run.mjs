@@ -225,7 +225,7 @@ function activate(regionId) {
 
 // ---------------------------------------------------------------- validate / catalog / match
 function validate() {
-  const geoms = new Map(db.prepare('select id, geometry from regions').all().map((r) => [r.id, JSON.parse(r.geometry)]));
+  const regionRows = db.prepare('select id, name, geometry from regions').all(); const geoms = new Map(regionRows.map((r) => [r.id, JSON.parse(r.geometry)])); const names = new Map(regionRows.map((r) => [r.id, r.id === 'algiers' ? null : r.name]));
   const centres = new Map();
   for (const h of db.prepare('select h.place_id, c.lat, c.lng from place_hits h join jobs j on j.id = h.job_id join cells c on c.id = j.cell_id').all()) {
     (centres.get(h.place_id) ?? centres.set(h.place_id, []).get(h.place_id)).push({ lat: h.lat, lng: h.lng });
@@ -240,7 +240,7 @@ function validate() {
   tx(db, () => {
     for (const p of db.prepare('select place_id, lat, lng, address, region_id from places').all()) {
       const regionCommunes = communes.filter((c) => c.region_id === p.region_id);
-      const v = validateCoords(p, { communeNames: regionCommunes.map((c) => c.name), geometry: geoms.get(p.region_id), centres: centres.get(p.place_id) ?? [], sharedCount: p.lat == null ? 0 : shared.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0, sharedPlusOnly: p.lat == null ? 0 : sharedPc.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0 });
+      const v = validateCoords(p, { provinceName: names.get(p.region_id) ?? null, communeNames: regionCommunes.map((c) => c.name), geometry: geoms.get(p.region_id), centres: centres.get(p.place_id) ?? [], sharedCount: p.lat == null ? 0 : shared.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0, sharedPlusOnly: p.lat == null ? 0 : sharedPc.get(`${p.lat.toFixed(6)},${p.lng.toFixed(6)}`) ?? 0 });
       const located = LOCATED.has(v.flag);
       // located: commune from the point. Placeholder / search-centre: only what the address says.
       const commune = located ? communeOf(p, regionCommunes) : communeFromAddress(p.address, regionCommunes.map((c) => c.name));
@@ -317,6 +317,8 @@ const handlers = {
     db.prepare("update runs set finished_at = datetime('now'), stats = ? where id = ?").run(JSON.stringify(st), runId);
     return st;
   },
+  // The whole country (lib/national.mjs): seed -> plan -> discover -> validate -> catalog -> match -> confirm -> coverage
+  national: () => recorded(async () => { const N = await import('./lib/national.mjs'); const only = opt('only', null); const f = { seed: () => N.seed(db, { log }), assign: () => N.assign(db, { log }), plan: () => N.plan(db, { only: typeof only === 'string' ? only.split(',') : null, maxP: Number(opt('max-priority', 3)), log }), confirm: () => N.confirm(db, { log }), coverage: () => N.coverage(db, { log }), refresh: () => N.refresh(db, { days: opt('days', 60), limit: opt('limit', 500), log }) }[pos[0]]; if (!f) throw new Error('national seed | plan | assign | confirm | coverage | refresh'); return f(); }),
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
   // Catalogue intelligence (local only). Each long command is recorded in runs.
   visual: () => recorded(async () => (await import('./lib/visual.mjs')).visualCrawl(db, { limit: Number(opt('limit', 100)), parallel: Number(opt('parallel', 2)), stopFile: STOP, log })),

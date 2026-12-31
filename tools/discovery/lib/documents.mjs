@@ -13,7 +13,7 @@ import { memoryGate, stats as memStats } from './resources.mjs';
 import { groupOf } from './categories.mjs';
 const RELEVANT = new Set(['food', 'stay', 'agency', 'culture', 'outdoor', 'entertainment', 'sport_wellness', 'nightlife', 'shopping']);
 
-const UA = 'PurdayDiscovery/0.1 (+https://purday.app)';
+const UA = 'open-travel-research/1.0';
 const MAX = 15_000_000;
 const PY = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'pdftext.py');
 
