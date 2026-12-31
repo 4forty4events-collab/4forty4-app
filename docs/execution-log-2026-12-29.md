@@ -65,3 +65,10 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - My first attempt to run the checks side by side locked the command's temporary login for a few minutes; the database itself was idle and the site unaffected.
 - Backlog 107 was wrong and is closed: guests are refused by `are_friends`.
 - `sql/call-check.sql` now gives a verdict per call and asks for a report from both phones; `connected_at` alone is set by either one.
+
+## 31 December, smaller downloads
+
+- purday.app moved from `55cd5350` to `4506f637`: the build of preview `10a6ae40`. All 211 files are the same app as before once unpacked (only `privacy.html` differs as served, because Cloudflare hides its email address on the domain).
+- Secret scan clean on the unpacked build. 28 of 28 scripts whole on purday.app; nine pages in three languages 30 of 30; Edge, Chrome (first, returning, offline) and Firefox open.
+- Asked for gzip only, Cloudflare unpacks and sends the files whole but uncompressed. One such visit to /search stalled on this PC's line; four repeats were complete.
+- Rollback: Cloudflare, Pages, `purday`, Deployments, `55cd5350`, Rollback.
