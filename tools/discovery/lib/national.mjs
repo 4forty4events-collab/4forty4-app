@@ -161,7 +161,7 @@ export async function cycle(db, steps, { sites = 60, log = console.log } = {}) {
   try {
     await step('refresh', () => refresh(db, { log })); await step('discover', steps.discover); await step('assign', () => assign(db, { log })); await step('validate', steps.validate); await step('catalog', steps.catalog); await step('match', steps.match);
     const next = db.prepare("select r.id from regions r where r.id <> 'algiers' and not exists (select 1 from osm_places o where o.region_id = r.id) order by (select count(*) from places p where p.region_id = r.id) desc limit 1").get(); if (next) await step(`osm ${next.id}`, () => steps.osm(next.id));
-    await step('confirm', () => confirm(db, { log })); await step('websites', () => steps.enrich(siteRows(db, sites))); await step('coverage', () => coverage(db, { log })); const r = await step('propose', () => propose(db, { cities: cityList(), log })); log(`cycle: done${failed.length ? `, failed steps: ${failed.join(', ')}` : ''}`); return { ready: r?.ready ?? 0, failed };
+    await step('confirm', () => confirm(db, { log })); await step('websites', () => steps.enrich(siteRows(db, sites))); await step('coverage', () => coverage(db, { log })); if (steps.scoreboard) await step('scoreboard', steps.scoreboard); const r = await step('propose', () => propose(db, { cities: cityList(), log })); log(`cycle: done${failed.length ? `, failed steps: ${failed.join(', ')}` : ''}`); return { ready: r?.ready ?? 0, failed };
   } finally { fs.rmSync(lock, { force: true }); }
 }
 // The websites worth reading next: confirmed places first, then leads, the most promising of each; never one already read.
