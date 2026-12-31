@@ -27,6 +27,25 @@ Then tell Claude the start time. `sql/call-check.sql` (reads only) gives a verdi
 **BOTH CONNECTED**: each phone separately reported hearing the other, and time was counted for both. "ONE SIDE ONLY", "ANSWERED, NO
 SOUND EITHER WAY" and "NOT ANSWERED" are failures to look into, with the step at which each phone stopped.
 
+## What would spoil the test
+
+- **Tap the page once on phone B before A calls.** A browser stays silent on a page nobody has touched; the card still shows.
+- **iPhone: ringer switch on, volume up.** The ring is a web sound, and the silent switch may mute it.
+- **If the screen says to tap for sound, tap it**, and write it down: that is Safari's rule, not a failure.
+- **Step 5: no more than 20 seconds locked.** After 45 seconds without a sign of life the server counts that phone as gone.
+- **Stay in the first call for at least two minutes.** Each phone checks in every 15 seconds; a shorter call has little to show.
+- **Calls that nobody answers: three in 10 minutes, then the server refuses the next.** Steps 9 and 10 use exactly three. If a
+  call had to be repeated, wait 10 minutes before step 10.
+- **Step 6 on both kinds of connection:** the call starts on Wi-Fi at one end and mobile data at the other, then both are on mobile data.
+- Checks A to D in a private tab; from E on in an ordinary tab, or the sign-in is lost with the tab.
+
+## How it is watched
+
+Claude runs `node tools/local-supabase/watch-session.mjs 60` from before the first step: one look every 5 seconds, with a pause of up to
+half a minute between groups of looks. It reads only counts, times and states: no names, no message text. It shows messages both ways, each
+phone joining, cameras, and a phone that stops checking in and comes back. A drop of under about 15 seconds may not show: then only
+the two people can say it recovered. Everything is kept in `purday-evidence` on the owner's computer, not here: this repository is public.
+
 ## While you have the phones: 8 minutes each, before the call
 
 Best with one iPhone and one ordinary Android. On mobile data unless it says otherwise. Mark each: works / does not (what you saw).

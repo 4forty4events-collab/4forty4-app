@@ -10,9 +10,11 @@ Nothing is called finished because code exists. The words mean:
 checked there · **Owner** waits for something only the owner can do · **Approval** a production
 change that needs a yes.
 
-Production today: Cloudflare deployment `77ff78c8` = `1f11d41` (28 Dec 2026), rollback `11ca12b7`.
-GitHub `master` = `1f11d41`, the same commit, since 28 Dec.
-Waiting for approval: `feature/experience-intelligence`; order and evidence in `docs/release-experience-intelligence.md`.
+Production today: Cloudflare deployment `4506f637` (31 Dec 2026), rollback `55cd5350`. Branch `feature/experience-intelligence`;
+`master` is behind it (`1f11d41`, 28 Dec).
+
+**Milestone from 31 December: Purday works reliably for real people on real devices.** No new features until it is reached.
+Order: `## Next` below. Proof: `docs/real-device-evidence.md`.
 
 Standing limits: scheduled collection, automatic publishing and agency watching stay off; no paid
 collection or service; no Google photo service; Import from Google not used until 56 is fixed; no
@@ -20,6 +22,20 @@ Tipaza or Boumerdès import; call settings untouched; Google-origin covers are s
 removed together; no production database, data, function or web change without a new yes.
 
 # Part 1: still to do
+
+## Next: reliability, in this order
+
+| Order | What | Why now | Needs |
+|---|---|---|---|
+| 1 | Two-phone session (58, 82, 108) | nothing about phones or calls is proved | two people, two phones, about 30 minutes |
+| 2 | Repair what the session finds, only that | the point of the session | approval to publish |
+| 3 | Events run down (87): 48 showing on 31 Dec, 19 on 7 January, 9 on 4 February | a visitor next week finds a thin list | a yes to read organisers' pages again and publish what is checked |
+| 4 | Faults on people's phones are invisible: no crash screen in the app, no error report | a blank page would reach us only if somebody writes | crash screen: approval to publish. Error reports are new data collection: a separate decision |
+| 5 | A regular, tested backup: today a copy is made by hand before each change | a loss between two changes would not be recoverable from ours | the project is on Supabase's free plan, which is not known to keep restorable daily copies (to confirm); a schedule on the owner's computer costs nothing |
+| 6 | Calls and messages do not reach a closed app (69) | the largest gap in calls once they connect | results of 1; approval |
+| 7 | One group used for a day by three people (83) | never used in production | three people |
+
+Not before the milestone: 61, 62, 66, 68, 88, 89, new shelves or screens. 41, 50 and 55 go on only as single checked corrections.
 
 ## A. The owner's instructions of 28 December
 
