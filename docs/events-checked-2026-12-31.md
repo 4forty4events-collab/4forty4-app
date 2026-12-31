@@ -1,6 +1,10 @@
-# Events found on 31 December 2026, for the owner to review
+# Events found on 31 December 2026
 
-**Nothing here is published, imported or scheduled.** 521 organisers' public pages were asked for (robots.txt respected); 138 did not answer,
+**Published on 31 December with the owner's approval: all 23 of A and B, none held back.** Each page was read again just before. Seven come
+from the organiser's own page (ONCI 3, Quick Tour 2, Safari Voyages, Best Sorties); sixteen from a listing (DZ Event 10, HayyaDZ 5, Kabylie Guide 1).
+The HayyaDZ trips sit under A below, but HayyaDZ is a listing, and they are published as such.
+
+521 organisers' public pages were asked for (robots.txt respected); 138 did not answer,
 110 of which did not answer in December either; those were tried a second time. Every line below was then read on its own page by hand.
 Empty means the page does not say: nothing was filled in.
 

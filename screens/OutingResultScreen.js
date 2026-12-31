@@ -30,13 +30,14 @@ const costText = (c, cur, t) => (c.amount == null ? t('pl.c_unknown') : c.kind =
 function StopRow({ s, date, currency, onPress }) {
   const { t, language } = useLocale(); const item = s.item; const night = isDark(atMin(date, s.arrive)); const fg = night ? colors.onPhoto : colors.textHi; const lo = night ? colors.onPhotoLo : colors.textLo;
   const open = s.open.state === 'open' ? (s.open.closes ? t('pl.openTill', { time: s.open.closes }) : t('pl.openThen')) : t(s.open.state === 'closed' ? 'pl.closed' : 'pl.noHours');
-  const why = s.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)); const sep = language === 'ar' ? '، ' : ', ';
+  const why = s.why ? s.why.filter((w) => w.how !== 'kind').slice(0, 2).map((w) => t(`oc.w_${w.k}`)) : s.reasons.slice(0, 2).map((r) => t(`dp.w_${r}`)); const role = !s.role ? null : s.role === 'meal' ? (s.arrive < 16 * 60 ? 'lunch' : 'dinner') : s.role; const sep = language === 'ar' ? '، ' : ', ';
   return (
     <>
       {s.travel ? <AppText variant="meta" color={colors.textLo} style={styles.trip}>{t(`pl.${s.travel.how}`, { n: s.travel.mins })}</AppText> : null}
       <Pressable style={[styles.stop, night && styles.stopNight]} onPress={onPress} accessibilityRole="button">
         <View style={styles.time}><AppText variant="heading" color={night ? colors.mark : colors.accent}>{hhmm(s.arrive)}</AppText></View>
         <View style={styles.stopBody}>
+          {role ? <AppText variant="meta" color={night ? colors.mark : colors.accent}>{t(`oc.r_${role}`)}</AppText> : null}
           <AppText variant="heading" color={fg}>{item.title}</AppText>
           <AppText variant="meta" color={lo}>{[catText(item.category, t), ...why, t('pl.stay', { d: durationText(s.leave - s.arrive, t) })].join(' · ')}</AppText>
           <AppText variant="meta" color={s.open.state === 'closed' ? colors.danger : lo}>{open}</AppText>
@@ -65,7 +66,7 @@ export default function OutingResultScreen({ route, navigation }) {
     const sp = specFromParams(p, { near: getOutingNear() });
     const title = language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
     last.current = { spec: { ...sp, title }, lang: language }; return last.current.spec;
-  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, language]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, p.city, language]); // eslint-disable-line react-hooks/exhaustive-deps
   const initialStops = useRef(decodeStops(p.stops));
   const userId = session?.user?.id ?? null;
 
@@ -87,7 +88,7 @@ export default function OutingResultScreen({ route, navigation }) {
         if (!r.picked.length) { setError(t('arch.linkGone')); setResult(null); return; }
       } else {
         r = await composeOuting(spec, normalizeVenue, normalizeEvent, { exclude: seen.current, round: round.current });
-        round.current += 1; made.current = outingParams({ ...spec, ...r.req }, r.picked); if (r.picked.length) navigation.setParams(made.current);
+        round.current += 1; made.current = outingParams({ ...spec, ...r.req, at: r.stops.map((x) => x.arrive) }, r.picked); if (r.picked.length) navigation.setParams(made.current);
       }
       r.picked.forEach((x) => seen.current.add(`${x.kind}-${x.id}`));
       setResult(r);
@@ -130,7 +131,7 @@ export default function OutingResultScreen({ route, navigation }) {
     const lines = stops.map((x) => `${hhmm(x.arrive)} ${x.item.title}`).join('\n');
     const money = cost.perPerson ? t('pl.total', { p: formatMoney(cost.perPerson, cur) }) : t('pl.none');
     // The link reopens these stops; it never includes a position.
-    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, ...req, near: null }, picks)).toString()}`;
+    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, ...req, near: null, at: stops.map((x) => x.arrive) }, picks)).toString()}`;
     shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${dayText}\n${lines}\n${money}`, url });
   };
 
@@ -167,6 +168,7 @@ export default function OutingResultScreen({ route, navigation }) {
           <ScrollView contentContainerStyle={styles.body}>
             <View style={styles.summary}>
               <AppText variant="title">{`${dayText}, ${hhmm(stops[0].arrive)}–${hhmm(stops.at(-1).leave)}`}</AppText>
+              {result.occasion ? <AppText variant="body">{t(`oc.l_${result.occasion}`)}{stops.some((s) => s.role === 'golden') ? ` ${t('oc.sun', { t: result.sunset })}` : ''}</AppText> : null}
               {req.past ? <AppText variant="bodySemi">{t('pl.past')}</AppText> : null}
               <AppText variant="bodySemi">{cost.perPerson || cost.free ? t('pl.total', { p: formatMoney(cost.perPerson, cur) }) : t('pl.none')}</AppText>
               {cost.people > 1 && cost.perPerson ? <AppText variant="body">{t('pl.group', { p: formatMoney(cost.group, cur), n: cost.people })}</AppText> : null}

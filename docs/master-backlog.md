@@ -23,6 +23,8 @@ removed together; no production database, data, function or web change without a
 
 # Part 1: still to do
 
+**Since 31 December, growth comes first: see `docs/growth-progress.md`.** Reliability continues beside it.
+
 ## Next: reliability, in this order
 
 | Order | What | Why now | Needs |

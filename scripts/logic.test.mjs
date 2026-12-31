@@ -109,6 +109,13 @@ t('parseDayRange handles en dash, Closed, 24 hours', () => {
   assert.equal(r.open, 11 * 60); assert.equal(r.close, 0); assert.equal(r.overnight, true);
 });
 
+t('a day in two halves is read whole, or not at all', () => {
+  const d = parseDayRange('11 am–12:30 pm\n3–5:30 pm'); assert.deepEqual(d.ranges.map((r) => [r.open, r.close]), [[660, 750], [900, 1050]]);
+  const week = Object.fromEntries(['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'].map((x) => [x, '11 am–12:30 pm\n3–5:30 pm']));
+  assert.equal(hoursStatus(week, new Date(2027, 0, 4, 11, 30)).open, true); assert.deepEqual(hoursStatus(week, new Date(2027, 0, 4, 13, 0)), { open: false, closesInMins: null, opensInMins: 120 }); assert.equal(hoursStatus(week, new Date(2027, 0, 4, 17, 0)).closesInMins, 30); assert.equal(hoursStatus(week, new Date(2027, 0, 4, 18, 0)).open, false);
+  assert.equal(parseDayRange('11 am–12:30 pm, by appointment'), null); assert.equal(parseDayRange('3–6 PM, 1–2 PM'), null);
+  assert.equal(parseDayRange('6 a.m.–10 p.m.').open, 360); assert.equal(parseDayRange('7.00 pm–2.30 am').close, 150); assert.equal(parseDayRange('11–2 PM'), null, 'eleven in the evening to two? not guessed');
+});
 t('parseDayRange returns null on junk rather than guessing', () => {
   assert.equal(parseDayRange('sometimes'), null);
   assert.equal(parseDayRange(''), null);

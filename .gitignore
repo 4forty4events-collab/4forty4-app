@@ -65,3 +65,7 @@ tools/discovery/release/
 tools/discovery/config/catalogue-reviewed.json
 __pycache__/
 tools/local-supabase/.push-keys.json
+
+# gathered open data (rebuilt by tools/atlas/gather.mjs)
+tools/atlas/data/
+tools/occasions/out/run*.json

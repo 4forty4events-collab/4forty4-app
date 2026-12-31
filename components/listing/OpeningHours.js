@@ -22,7 +22,7 @@ function dayText(text, t) {
   if (!r) return text;
   if (r.closed) return t('place.closed');
   if (r.allDay) return t('place.open24');
-  return `${hhmm(r.open)}–${hhmm(r.close)}`;
+  return (r.ranges ?? [r]).map((x) => `${hhmm(x.open)}–${hhmm(x.close)}`).join(', ');
 }
 
 // Re-evaluated every minute, so "closes in" stays true while the page is open.
