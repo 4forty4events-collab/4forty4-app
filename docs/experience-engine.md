@@ -78,7 +78,7 @@ Not kept or sent: the memory is place ids and days on the device, off when perso
 
 ## Purday beside ChatGPT, 31 December 2026
 
-`node tools/experience/vs-chatgpt.mjs [--evening] [--old] [--show]`: the same 62 sentences, ChatGPT's stops against Purday's. ChatGPT was asked for kinds of place, not names, so this compares the **shape** of a day. It does not say whether ChatGPT's venues are better, and covering its steps is not the same as being right. Measured with the 36 evening places included, which are not published yet.
+`node tools/experience/vs-chatgpt.mjs [--evening] [--old] [--show]`: the same 62 sentences, ChatGPT's stops against Purday's. ChatGPT was asked for kinds of place, not names, so this compares the **shape** of a day. It does not say whether ChatGPT's venues are better, and covering its steps is not the same as being right. Measured with the 36 evening places included. The changes below are on the preview only.
 
 | | before | after |
 |---|---|---|
@@ -92,3 +92,13 @@ What the comparison changed: typed requests now reach the occasion engine (`lib/
 Where ChatGPT still does better, and why: dessert after dinner (18 of 21 missing: only 4 of 123 dessert places have known hours), workshops (9 of 9 missing: no class is confirmed in the catalogue), live music (5 of 5: these requests get the events list, not a plan), weekends away with a night (no plan is made).
 
 Open data tried on 31 December: WildChat-1M (Allen AI, ODC-BY), 8,900 conversations read, 219 matched and about 50 were real timed day plans, nearly all 2023 holiday trips abroad by older models. Too thin and too old to change anything here; not used (`tools/experience/wildchat.mjs`).
+
+## Release, 31 December 2026
+
+- **Website:** Cloudflare Pages deployment `3bbf7f5c`, commit `b22c3c7`, purday.app. Roll back to `49b5a099`.
+- **Data:** `tools/experience/release/2026-12-31/evening-publish.sql`: 36 places added, 16 rows corrected. Undo with `evening-rollback.sql` in the same folder.
+- **Before and after:** the other 4,061 places (`10c7e170...`), 17,287 source records (`3bc8a71e...`) and 95 events (`997c266e...`) are identical; profiles, saved places, outings and messages have the same counts. All 36 have a source; none has a price, a rating or a photo. No duplicates found.
+- **Checked live:** home in English, French and Arabic, all eight top-pick lists, five plans (date, night out, birthday, Oran night, Algiers day), events, a new place's page. Places without known hours are listed apart ("Call before you go").
+- **The wrongly placed Mostaganem port** is gone from lists and plans. Its own page still opens for someone who has the address.
+- **First seconds after publishing:** three home pages opened at once stayed on "Loading Purday..." (one reported a broken script). Every later load worked (19 of 19 in the follow-up checks, and the later checks too). Cause not proven; the likely one is packed scripts being served before their "packed" header applies. To look at before the next release.
+- **Time to a plan, first visit, live site:** 13.2 s unthrottled, 8.1 s at 9 Mb/s, 8.7 s at 1.6 Mb/s: one run each, and the spread is this computer and line, not the setting. About 1.2 MB is read, 409 KB of it places. Not solved.
