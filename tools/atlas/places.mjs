@@ -58,7 +58,7 @@ export const PLACES = {
     ['Q3528392', 'Tikjda', 'outdoor', 'El Asnam', 'Mountain resort at 1,478 m on the southern side of the Djurdjura, an old ski station.', 'nature notable'],
     ['Q116159835', 'Tala Guilef', 'outdoor', 'Boghni', 'Mountain site in the Djurdjura park, with a ski station at 1,500 m.', 'nature'],
     ['Q23782235', 'Tirourda Pass', 'outdoor', 'Iferhounène', 'Mountain pass at 1,750 m between Tizi Ouzou and Bouira.', 'nature'],
-    ['Q2387341', 'Thaletat', 'outdoor', 'Djurdjura', 'Djurdjura summit of 1,638 m, named after the little finger for its shape.', 'nature'],
+    ['Q2387341', 'Thaletat', 'outdoor', 'Saharidj', 'Djurdjura summit of 1,638 m, named after the little finger for its shape.', 'nature'],
     ['Q21656807', 'Redjaouna', 'outdoor', 'Tizi Ouzou', 'Mountain of over 600 m that looks down on the town of Tizi Ouzou.', 'view nature'],
     ['Q3322130', 'Mount Tamgout', 'outdoor', 'Akerrou', 'Summit of 1,278 m in a massif between the valley and the coast.', 'nature'],
     ['Q113827285', 'Iomnium, ruins of Tigzirt', 'tourism', 'Tigzirt', 'Remains of a Roman town by the sea at Tigzirt, with a temple and fortifications.', 'historic sea notable'],

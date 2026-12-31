@@ -18,6 +18,7 @@ const P = '/listings/google/0152762f-d053-471e-aa76-29bd82b2fc4c.jpg';
 const T = (w) => `${IMG}/cdn-cgi/image/width=${w},quality=75,format=auto${P}`;
 
 t('card -> 400 px through img.purday.app', () => assert.equal(V.imageVariant(R2 + P, 'card'), T(400)));
+t('a photo kept with the website is resized too, and falls back to itself', () => { const u = 'https://purday.app/photos/places/x.jpg'; assert.deepEqual(V.imageSources(u, 'card'), [`https://img.purday.app/cdn-cgi/image/width=400,quality=75,format=auto/${u}`, u]); });
 t('hero -> 800 px', () => assert.equal(V.imageVariant(R2 + P, 'hero'), T(800)));
 t('full -> 1600 px', () => assert.equal(V.imageVariant(R2 + P, 'full'), T(1600)));
 t('default is card', () => assert.equal(V.imageVariant(R2 + P), T(400)));
