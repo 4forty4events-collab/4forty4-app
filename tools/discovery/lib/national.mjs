@@ -7,7 +7,7 @@
 //   discover  the existing loop (resumable, splits full circles, stops at data/STOP)
 //   confirm   every listing against the open records: same name, same kind, same place
 //   coverage  what each province holds, by kind, and what is still missing; `refresh` queues old searches again
-import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
+import { takeLock, freeLock } from './lock.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
 import { DATA, ROOT, tx } from './db.mjs'; import { bboxOf, hexCircles, inGeometry, metres, centroidOf } from './geo.mjs'; import { GeoIndex, LOCATED } from './quality.mjs';
 import { phoneKey, tokens, addPlaceWords, nameSimilarity } from './normalize.mjs'; import { typeFromCategory, typeFromName, kindOfType } from './taxonomy.mjs'; import { namesAgree, kindsAgree, isDestination, distinct, setPlaceWords } from './dataset.mjs'; import { catalogueCategory, batchSql } from './publish.mjs';
 
@@ -154,18 +154,17 @@ export function propose(db, { perKind = 25, cities = null, log = console.log } =
 // placed, checked and matched, one more province gets its OpenStreetMap places, the most promising websites are read
 // (robots.txt respected), and the review lists are written afresh. Nothing is published. One round at a time.
 export async function cycle(db, steps, { sites = 60, log = console.log } = {}) {
-  fs.mkdirSync(DIR, { recursive: true }); const lock = path.join(DIR, 'cycle.lock'); const other = fs.existsSync(lock) ? Number(fs.readFileSync(lock, 'utf8')) : 0; let alive = false; if (other && other !== process.pid) try { process.kill(other, 0); alive = true; } catch { /* that run ended without tidying up */ }
-  if (alive) { log(`cycle: another round is running (${other}); nothing done`); return null; } fs.writeFileSync(lock, String(process.pid)); const failed = [];
+  fs.mkdirSync(DIR, { recursive: true }); const lock = path.join(DIR, 'cycle.lock'); if (!takeLock(lock)) { log('cycle: another round is running; nothing done'); return null; } const failed = [];
   // One step failing (a site down, a busy server) must not cost the round the others.
   const step = async (name, f) => { try { return await f(); } catch (e) { failed.push(name); log(`cycle: ${name} failed (${e.message}); going on`); return null; } };
   try {
-    await step('refresh', () => refresh(db, { log })); await step('discover', steps.discover); await step('assign', () => assign(db, { log })); await step('validate', steps.validate); await step('catalog', steps.catalog); await step('match', steps.match);
+    await step('refresh', () => refresh(db, { log })); if (steps.discover) await step('discover', steps.discover); await step('assign', () => assign(db, { log })); await step('validate', steps.validate); await step('catalog', steps.catalog); await step('match', steps.match);
     const next = db.prepare("select r.id from regions r where r.id <> 'algiers' and not exists (select 1 from osm_places o where o.region_id = r.id) order by (select count(*) from places p where p.region_id = r.id) desc limit 1").get(); if (next) await step(`osm ${next.id}`, () => steps.osm(next.id));
-    await step('confirm', () => confirm(db, { log })); await step('websites', () => steps.enrich(siteRows(db, sites))); await step('coverage', () => coverage(db, { log })); if (steps.scoreboard) await step('scoreboard', steps.scoreboard); const r = await step('propose', () => propose(db, { cities: cityList(), log })); log(`cycle: done${failed.length ? `, failed steps: ${failed.join(', ')}` : ''}`); return { ready: r?.ready ?? 0, failed };
-  } finally { fs.rmSync(lock, { force: true }); }
+    await step('confirm', () => confirm(db, { log })); await step('websites', () => steps.enrich(siteRows(db, sites))); await step('coverage', () => coverage(db, { log })); if (steps.scoreboard) await step('scoreboard', steps.scoreboard); if (steps.balance) await step('balance', steps.balance); const r = await step('propose', () => propose(db, { cities: cityList(), log })); log(`cycle: done${failed.length ? `, failed steps: ${failed.join(', ')}` : ''}`); return { ready: r?.ready ?? 0, failed };
+  } finally { freeLock(lock); }
 }
 // The websites worth reading next: confirmed places first, then leads, the most promising of each; never one already read.
 export const siteRows = (db, limit = 60) => db.prepare("select p.place_id, p.name, p.category, p.website, p.website_kind from national n join places p on p.place_id = n.place_id where n.level in ('A', 'lead') and n.website = 1 and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website) order by n.level = 'A' desc, n.worth desc limit ?").all(Number(limit));
 
 // Searches older than `days` go back in the queue, the most changeable kinds first; failed ones too. Nothing is searched twice by accident.
-export function refresh(db, { days = 60, limit = 500, log = console.log } = {}) { const n = db.prepare("update jobs set status = 'pending', attempts = 0, error = null where id in (select j.id from jobs j join cells c on c.id = j.cell_id where c.region_id <> 'algiers' and (j.status = 'failed' or (j.status = 'done' and c.level = 0 and j.finished_at < datetime('now', ?))) order by j.status desc, j.finished_at limit ?)").run(`-${Number(days)} days`, Number(limit)).changes; log(`refresh: ${n} searches queued again`); return n; }
+export function refresh(db, { days = 60, limit = 500, log = console.log } = {}) { const n = db.prepare("update jobs set status = 'pending', attempts = 0, error = null where id in (select j.id from jobs j join cells c on c.id = j.cell_id where c.region_id <> 'algiers' and ((j.status = 'failed' and j.finished_at < datetime('now', '-12 hours')) or (j.status = 'done' and c.level = 0 and j.finished_at < datetime('now', ?))) order by j.status desc, j.finished_at limit ?)").run(`-${Number(days)} days`, Number(limit)).changes; log(`refresh: ${n} searches queued again`); return n; }
