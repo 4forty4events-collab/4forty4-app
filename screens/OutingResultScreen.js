@@ -64,7 +64,7 @@ export default function OutingResultScreen({ route, navigation }) {
   const spec = useMemo(() => {
     if (last.current && made.current && p.d === made.current.d && p.t === made.current.t && p.h === made.current.h && p.vibe === made.current.vibe && p.budget === made.current.budget && last.current.lang === language) return last.current.spec;
     const sp = specFromParams(p, { near: getOutingNear() });
-    const title = language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
+    const title = sp.occasion && sp.occasion !== 'visitors' ? t(`pl.o_${sp.occasion}`) : language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
     last.current = { spec: { ...sp, title }, lang: language }; return last.current.spec;
   }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, p.city, language]); // eslint-disable-line react-hooks/exhaustive-deps
   const initialStops = useRef(decodeStops(p.stops));
