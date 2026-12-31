@@ -24,8 +24,8 @@ Update it in the same commit as any change to access rules, functions, triggers 
 | Move another person's Radar position, send them notices | `20261229120000` | `e2e/radar-rights.mjs` 16 | Live 30 Dec |
 | A private Passport; who restricted whom; who edits an outing | `20261230090000` | `e2e/private-rights.mjs` 35, `sql/live-private-rights.sql` 55 | Live 30 Dec |
 | Who is on an outing and in what role | `20261230100000`, `20261230110000` | the same | Live 30 Dec |
-| Whether two others have written to each other, or accepted a request, or blocked each other; whether someone has earned chat | `20261230120000` | `e2e/contact-post-rights.mjs`, `sql/live-contact-posts.sql` | **Tested, waits for approval** |
-| Which private outing a post came from, hence who was there together | `20261230130000` | the same | **Tested, waits for approval** |
+| Whether two others have written to each other, or accepted a request, or blocked each other; whether someone has earned chat | `20261230120000` | `e2e/contact-post-rights.mjs`, `sql/live-contact-posts.sql` | Live 31 Dec |
+| Which private outing a post came from, hence who was there together | `20261230130000` | the same | Live 31 Dec |
 
 **Correction, 30 Dec.** It was first written that the outing id on a post shows only the author's own tie. That was wrong:
 two authors' posts with the same id, or a search for the posts of one outing, showed people who were there together.
@@ -50,7 +50,20 @@ if the functions are not as expected. The undo of `130000` puts every id back on
 
 - A public outing's id stays on its posts: that is what shows the day. It does not prove its author was there, since anyone
   may post about a public outing.
-- `are_friends(a, b)` answers anyone, signed out included. It says whether two people follow each other, which signed-in
-  people can already read; for guests it is more than they need (backlog 107).
+- `are_friends(a, b)`: first written here as open to guests. **Wrong:** on the live database a guest is refused (asked with the public
+  key, 31 Dec: 401). Signed-in people get an answer, and can read follows anyway; a block removes both follows. Nothing to fix (107).
 - `get_creator_stats` gives counts without looking at the profile's privacy.
 - Writing to someone from one of their posts needs no earned chat, on purpose; the rule does not check that the post is theirs.
+
+## Checking the live database
+
+Each script writes inside one transaction that always cancels itself, and ends with its own count. Run them **one at a time**: every
+run of the Supabase command resets the same temporary login, so two at once lock each other out for some minutes.
+
+| Script | Checks | Covers |
+|---|---|---|
+| `sql/live-contact-posts.sql` | 28 | the last two fixes |
+| `sql/live-private-rights.sql` | 55 | outings, roles, Passport, restrictions |
+| `sql/live-regression.sql` | 61 | messages, groups, invitations, joining, notifications, Radar, who may call; writing in someone else's name in groups, outing chats, story likes and posts |
+
+Before and after any change: `sql/state.sql` (definitions and rights) and a fingerprint of every table's rows (kept with each backup).

@@ -55,3 +55,13 @@ Starting point: branch `feature/experience-intelligence`, `343b996`, two commits
 - Rehearsal caught two faults in the script before it went anywhere: production keeps two functions with Windows line endings, and a function changed in two steps was refused half way. Both fixed, rehearsed again.
 - Undo compared line by line: functions, rights, rules, triggers, tables and rows identical to before.
 - Production has 2 posts, neither with an outing: applying it changes no existing row.
+
+## 31 December, last two privacy gaps closed in production
+
+- Migrations `20261230120000` and `20261230130000` live and recorded, in that order, from the files in `dist-local/approval` (sha256 compared first).
+- Live checks: 28 of 28, 55 of 55, and the new `sql/live-regression.sql` 61 of 61 (locally 57 of 61 without the first fix).
+- Compared with the snapshot taken just before: 97 tables identical in content, call settings and schedules identical; 7 functions new or changed, 11 triggers, one table with its rule, insert right removed on `message_requests` and `post_tags`. Nothing else. All equal to the final test copy.
+- Backup: `purday-backups/2026-12-31-before-post-privacy`. No web deploy.
+- My first attempt to run the checks side by side locked the command's temporary login for a few minutes; the database itself was idle and the site unaffected.
+- Backlog 107 was wrong and is closed: guests are refused by `are_friends`.
+- `sql/call-check.sql` now gives a verdict per call and asks for a report from both phones; `connected_at` alone is set by either one.

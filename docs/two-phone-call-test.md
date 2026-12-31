@@ -1,10 +1,13 @@
 # A real call between two people: 10 minutes, two phones
 
-Calls are on in production, but no call between two real phones has ever been proved. Five attempts on 26 December ended without
-a recorded connection. This test settles it. Use purday.app in the phone's own browser (Chrome on Android, Safari on iPhone).
+Calls are on in production, but no call between two real phones has ever been proved. Five outing calls were
+tried early on 26 December, the last at 05:53; the server only began recording connections at 06:10 that day, so they prove nothing
+either way. This test settles it. Use purday.app in the phone's own browser (Chrome on Android, Safari on iPhone).
 
 **Before:** two people, two phones, two Google accounts (A and B). One phone on Wi-Fi, the other on mobile data: that is the
-hard case. Both open purday.app and sign in. A and B must have written to each other once.
+hard case. Both open purday.app and sign in. A and B must have written to each other
+once **in both directions** (the phone button stays closed until then). Start at least 5 minutes before or after a full hour, with nobody else
+calling: the phones' reports are kept by the hour. Allow the microphone when asked.
 
 | # | Do | Should happen | A | B |
 |---|---|---|---|---|
@@ -20,5 +23,6 @@ hard case. Both open purday.app and sign in. A and B must have written to each o
 | 10 | B closes Purday completely; A calls | write down whether anything arrives (alerts on the web are not built: expected nothing) | | |
 
 Write down each phone's model and the time you started. For anything that fails: what you saw, and a screenshot.
-Then tell Claude the start time: the server's own record of the call (`sql/call-check.sql`, reads only) shows whether both sides
-were really connected, and for how long.
+Then tell Claude the start time. `sql/call-check.sql` (reads only) gives a verdict for each call. Calls count as proved only at
+**BOTH CONNECTED**: each phone separately reported hearing the other, and time was counted for both. "ONE SIDE ONLY", "ANSWERED, NO
+SOUND EITHER WAY" and "NOT ANSWERED" are failures to look into, with the step at which each phone stopped.
