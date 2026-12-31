@@ -4,7 +4,7 @@ What changed in how Purday chooses places, and how it was measured. Branch `feat
 
 ## How it was tested
 
-- **ChatGPT: 62 scenarios compared.** An earlier version of this page said 0; that was wrong. On 28 December 2026, 20:05-21:42, chatgpt.com really answered in the browser: 61 example requests, then 4 answers holding 62 scenarios (each with ChatGPT's own order of stops) and 24 rules for combining stops (`tools/scenarios/research/`). Nothing was sent to ChatGPT after that. On 31 December the site was opened once to see that the session is signed in; no prompt was sent, because OpenAI's terms (in force since 1 January 2026) forbid to "Automatically or programmatically extract data or Output" (https://openai.com/policies/row-terms-of-use/).
+- **ChatGPT: 62 scenarios compared.** An earlier version of this page said 0; that was wrong. On 28 December 2026, 20:05-21:42, chatgpt.com really answered in the browser: 61 example requests, then 4 answers holding 62 scenarios (each with ChatGPT's own order of stops) and 24 rules for combining stops (`tools/scenarios/research/`). All of it was typed into **Temporary Chats**, which ChatGPT does not keep in the account's history, so the owner cannot find it there; the evidence is the session record and its screenshots, kept on the owner's computer only. A first attempt in a normal chat was typed but never sent, and no existing conversation was opened. A further question at 21:41 failed while being typed and was never sent. Nothing was sent to ChatGPT after that. On 31 December the site was opened once to see that the session is signed in; no prompt was sent, because OpenAI's terms (in force since 1 January 2026) forbid to "Automatically or programmatically extract data or Output" (https://openai.com/policies/row-terms-of-use/).
 - **Alternative benchmark, run in full:** 1,786 different outing requests (19 reasons, 19 places, 6 times of day, varied budgets, and "on foot" or "indoors" on some) and 100 "best places for…" questions (8 kinds, 10 cities). Each was asked of the planner as it was before, and of the new one.
 - **The judge is a set of fixed rules** (`tools/experience/judge.mjs`), separate from the engine's own scoring and the same for before and after: a plan was given, enough in it, nothing odd, open or at least half with known hours, a meal at mealtime, suits the reason, within budget, varied, no fast food on a romantic evening, on foot when asked, indoors when asked, no viewpoint in the dark, nothing unsuitable for children.
 - It is written by the same hands as the engine and judges facts, not charm. **No real person has judged these plans.**
@@ -82,10 +82,10 @@ Not kept or sent: the memory is place ids and days on the device, off when perso
 
 | | before | after |
 |---|---|---|
-| A plan instead of only a list | 32 of 62 | 46 of 62 |
-| Stops in a day (ChatGPT: 3.3) | 1.2 | 2.0 |
-| ChatGPT's kinds of stop that are in ours | 25% | 40% |
-| Its main stop is in ours | 37% | 52% |
+| A plan instead of only a list | 32 of 62 | 48 of 62 |
+| Stops in a day (ChatGPT: 3.3) | 1.2 | 2.1 |
+| ChatGPT's kinds of stop that are in ours | 25% | 43% |
+| Its main stop is in ours | 37% | 55% |
 
 What the comparison changed: typed requests now reach the occasion engine (`lib/search/ask.js`); dinner is in the plan when it is asked for; no bar when somebody says no alcohol or women only; teenagers get something to do; a hike is in nature; something sweet can follow dinner, on foot.
 
@@ -102,3 +102,18 @@ Open data tried on 31 December: WildChat-1M (Allen AI, ODC-BY), 8,900 conversati
 - **The wrongly placed Mostaganem port** is gone from lists and plans. Its own page still opens for someone who has the address.
 - **First seconds after publishing:** three home pages opened at once stayed on "Loading Purday..." (one reported a broken script). Every later load worked (19 of 19 in the follow-up checks, and the later checks too). Cause not proven; the likely one is packed scripts being served before their "packed" header applies. To look at before the next release.
 - **Time to a plan, first visit, live site:** 13.2 s unthrottled, 8.1 s at 9 Mb/s, 8.7 s at 1.6 Mb/s: one run each, and the spread is this computer and line, not the setting. About 1.2 MB is read, 409 KB of it places. Not solved.
+
+## "Stuck on Loading": what was found and what was done
+
+- **Seen once,** within seconds of publishing on 31 December: three home pages opened together stayed on "Loading Purday..."; one said "Invalid or unexpected token".
+- **What a publish really does** (`propagation.mjs`, watching a preview deploy): for some seconds Cloudflare answers from the old and the new version in turn. A page of one version can ask for a script of the other and get a web page, or something broken. The exact production answer was not captured, so the cause is **very likely, not proven**.
+- **Reproduced on purpose** (`scripts/web/loading-faults.mjs`): of seven kinds of bad delivery, the old page stayed stuck for good on five, among them "packed script without its label", which gives exactly the error seen. Browsers were told to keep such an answer for a year, so a reload did not help.
+- **Now:** a script that fails is noticed at once, every stored copy is dropped, it is fetched again past all caches and the page reopened, up to five times with longer waits; then it says so, in three languages, with a "Try again" button. A slow line is told so and never interrupted. The offline store no longer keeps a script it cannot read. A later screen whose script is missing (a tab older than the site) reopens the page where it was instead of going blank.
+- **Shown reliable:** all seven faults start by themselves (3 to 10 s; 32 s when a line stays silent for 30 s); 22 visits during a publish, none stuck.
+
+| Preview, phone size | first visit | second visit |
+|---|---|---|
+| Normal line, EN / FR / AR | 4.3 / 3.0 / 3.1 s | 1.9 / 1.4 / 1.6 s |
+| 400 kbit/s, EN / FR / AR | 16.6 / 17.0 / 20.4 s | 0.9 / 1.0 / 1.0 s |
+
+One run each, on this computer; not a real phone.
