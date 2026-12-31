@@ -36,7 +36,8 @@ import { ConnectivityBar } from './components/offline/ConnectivityBar'
 // Screens load as their own chunks on the web. Admin-only tools: visitors never
 // download code for screens only curators can open.
 const lazyScreen = (load) => {
-  const Lazy = React.lazy(load)
+  // A screen whose script cannot be had reopens the page (public/index.html) instead of leaving it blank.
+  const Lazy = React.lazy(() => load().catch((e) => { if (Platform.OS === 'web' && window.purdayScreen?.()) return new Promise(() => {}); throw e }))
   return function LazyScreen(props) {
     return (
       <React.Suspense fallback={<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bgBase }}><ActivityIndicator accessibilityLabel="Loading" color={colors.accent} /></View>}>

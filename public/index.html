@@ -106,17 +106,23 @@
       // scripts are fetched again past all caches, and the page is reloaded; up to five times, waiting longer each time. Then
       // it says so and offers a button. A slow line is never interrupted. Tested by scripts/web/loading-faults.mjs.
       (function () {
-        var KEY = 'purday.start', WAIT = [500, 2000, 5000, 9000, 15000], busy = false;
+        var KEY = 'purday.start', WAIT = [500, 2000, 5000, 9000, 15000], busy = false, failed = [];
         var count = function (n) { try { if (n === undefined) return Number(sessionStorage.getItem(KEY)) || 0; if (n) sessionStorage.setItem(KEY, n); else sessionStorage.removeItem(KEY); } catch (e) { return WAIT.length; } };
         var started = function () { return !document.getElementById('boot'); };
         var ours = function (u) { return String(u || '').indexOf(location.origin + '/_expo/static/') === 0; };
         var forget = function (list) { return !window.caches ? Promise.resolve() : caches.keys().then(function (k) { return Promise.all(k.map(function (n) { return caches.open(n).then(function (c) { return Promise.all(list.map(function (u) { return c.delete(u); })); }); })); }).catch(function () {}); };
         var again = window.purdayAgain = function () {
-          var list = [].map.call(document.querySelectorAll('script[src*="/_expo/static/"]'), function (e) { return e.src; }); var go = function () { location.reload(); };
+          var list = [].map.call(document.querySelectorAll('script[src*="/_expo/static/"]'), function (e) { return e.src; }).concat(failed); var go = function () { location.reload(); };
           forget(list).then(function () { return Promise.all(list.map(function (u) { return fetch(u, { cache: 'reload' }).then(function (r) { return r.arrayBuffer(); }).catch(function () {}); })); }).then(go, go);
         };
         var repair = function () { if (busy || started()) return; busy = true; var n = count(); if (n >= WAIT.length) { count(0); window.purdayBoot('failed'); return; } count(n + 1); setTimeout(again, WAIT[n]); };
-        addEventListener('error', function (e) { var t = e.target; if (t && t.tagName === 'SCRIPT' ? ours(t.src) : ours(e.filename) && e.error instanceof SyntaxError) repair(); }, true);
+        addEventListener('error', function (e) { var t = e.target, u = t && t.tagName === 'SCRIPT' ? t.src : e.error instanceof SyntaxError ? e.filename : ''; if (ours(u)) { failed.push(u); repair(); } }, true);
+        // A screen's own script that will not come (App.js): this tab is older than the site, or the line dropped. The page
+        // is reopened where it was, three times at most; without a connection, when it is back. False: give up.
+        window.purdayScreen = function () {
+          var K = 'purday.screen', n = 0; try { var v = JSON.parse(sessionStorage.getItem(K) || '[]').filter(function (x) { return Date.now() - x < 120000; }); n = v.length; if (n < 3) sessionStorage.setItem(K, JSON.stringify(v.concat(Date.now()))); } catch (e) { return false; }
+          if (n >= 3) return false; if (navigator.onLine === false) addEventListener('online', again, { once: true }); else setTimeout(again, n * 4000); return true;
+        };
         var t0 = Date.now(), watch = setInterval(function () { if (started()) { clearInterval(watch); count(0); } else if (!busy && Date.now() - t0 > 20000) { window.purdayBoot('slow'); clearInterval(watch); watch = setInterval(function () { if (started()) { clearInterval(watch); count(0); } }, 1000); } }, 1000);
       })();
     </script>

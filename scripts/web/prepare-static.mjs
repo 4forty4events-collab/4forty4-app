@@ -15,7 +15,8 @@ const from = path.join(dist, 'assets', 'node_modules');
 const to = path.join(dist, 'assets', 'nm');
 if (!fs.existsSync(from)) { console.log('prepare-static: nothing to move'); process.exit(0); }
 if (fs.existsSync(to)) { console.error('prepare-static: dist/assets/nm already exists'); process.exit(1); }
-fs.renameSync(from, to);
+// Windows may hold a freshly written folder for a moment (virus scan): try again rather than fail the build.
+for (let i = 0; ; i++) { try { fs.renameSync(from, to); break; } catch (e) { if (i >= 9 || !['EPERM', 'EBUSY', 'EACCES'].includes(e.code)) throw e; Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 1000); } }
 
 let files = 0, refs = 0;
 const walk = (d) => {
