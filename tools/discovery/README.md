@@ -180,7 +180,9 @@ republished without the owner's permission. Only Commons/Wikidata files whose li
 
 ## Keeping it running: the supervisor
 
-`node supervise.mjs` (or double-click `start-collection.cmd`) keeps the national collection going by itself: one collector,
+Windows Task Scheduler starts it at sign-in ("Purday collection", this user only, mains power, never wakes the computer) and
+looks every 10 minutes whether it still runs. `collection.cmd` (double-click for a menu, or `.\\collection.cmd status | pause |
+resume | disable | enable | install | remove`) controls it; a pause survives a restart. By hand: `node supervise.mjs` (or double-click `collection.cmd`) keeps the national collection going by itself: one collector,
 restarted if it dies (after 1 minute, then less often), stopped below 300 MB free and started again at 600 MB; results placed,
 checked, merged and counted every 45 minutes beside it when 1,300 MB are free, otherwise in its place for a few minutes.
 Create `data/STOP` to stop everything. Where it is: `data/national/status.md`; what is covered, by province and kind:

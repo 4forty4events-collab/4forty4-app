@@ -7,7 +7,7 @@ db.exec("insert into regions(id, name, geometry) values ('oran','Oran','{}'),('a
 ok(nextCircle(db).length === 1, 'a finished search is not asked again, a later tier waits, Algiers is not touched');
 const asked = []; const saved = []; let fail = true;
 const search = async ({ terms }) => { asked.push(terms.map((t) => t.term).join('+')); const by = new Map(terms.map((t) => [String(t.id), t.term === 'pub' ? [] : [{ place_id: `${t.term}-${asked.length}` }]])); if (terms.length === 2 && fail) { fail = false; return { by, code: 0, timedOut: false, errors: ['{"level":"error"}'], blocked: false, ms: 10 }; } return { by, code: 0, timedOut: false, errors: [], blocked: false, ms: 10 }; };
-const args = { minutes: 1, search, store: (j, L) => { saved.push([j.id, L.length]); return L.length; }, split: () => {}, log() {}, gate: async () => {}, gapMs: 0, lock, stopFile };
+const args = { minutes: 1, search, store: (j, L) => { saved.push([j.id, L.length]); return L.length; }, split: () => {}, log() {}, record() {}, gate: async () => {}, gapMs: 0, lock, stopFile };
 const s = await collect(db, args); const st = db.prepare('select id, status, attempts, results from jobs order by id').all();
 ok(st.slice(0, 5).every((j) => j.status === 'done'), 'everything waiting outside Algiers is done, the interrupted one included'); ok(st[5].status === 'pending');
 ok(asked[0] === 'cabaret' && asked[1] === 'cabaret+pub' && asked[2] === 'pub', 'many terms in one run; the silent one is asked again after an error'); ok(st[2].attempts === 1 && s.retry === 1 && s.searches === 4);

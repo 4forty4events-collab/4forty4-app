@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Keeps the national acquisition going by itself. Start it once:   node supervise.mjs      (or start-collection.cmd)
+// Keeps the national acquisition going by itself. Start it once:   node supervise.mjs      (or collection.cmd)
 // Stop it and everything it started: create the file data/STOP.    See where it is: data/national/status.md
 //
 // It keeps ONE collector running, restarts it if it dies, stops it when memory is really short and starts it again when
@@ -26,8 +26,8 @@ export const backoff = (fails) => Math.min(30, 2 ** Math.max(0, fails - 1)) * 60
 
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i < 0 ? d : Number(process.argv[i + 1]); }; const every = arg('every', 45) * 60e3; const LOCK = path.join(DATA, 'supervisor.lock'); const STOP = path.join(DATA, 'STOP'); const PAUSE = path.join(DATA, 'STOP.collector');
-  fs.mkdirSync(path.join(DATA, 'logs'), { recursive: true }); const logf = path.join(DATA, 'logs', 'supervisor.log'); const log = (t) => { const l = `${new Date().toISOString()} ${t}`; console.log(l); fs.appendFileSync(logf, l + '\n'); };
-  if (!takeLock(LOCK)) { log('supervisor: already running; nothing started'); return; } fs.rmSync(PAUSE, { force: true });
+  fs.mkdirSync(path.join(DATA, 'logs'), { recursive: true }); if (fs.existsSync(STOP)) { console.log('paused (data/STOP is there); nothing started. Resume with: collection.cmd resume'); return; } const logf = path.join(DATA, 'logs', 'supervisor.log'); const log = (t) => { const l = `${new Date().toISOString()} ${t}`; console.log(l); fs.appendFileSync(logf, l + '\n'); };
+  if (!takeLock(LOCK)) { console.log('supervisor: already running; nothing started'); return; } fs.rmSync(PAUSE, { force: true });
   const { DatabaseSync } = await import('node:sqlite'); const db = new DatabaseSync(path.join(DATA, 'discovery.sqlite'), { readOnly: true }); db.exec('pragma busy_timeout = 30000');
   const Q = db.prepare("select sum(j.status in ('pending','running')) pending, sum(j.status = 'done') done, sum(j.status = 'failed') failed from jobs j where j.cell_id in (select id from cells where region_id <> 'algiers')"); const count = () => { const r = Q.get(); return { pending: r.pending ?? 0, done: r.done ?? 0, failed: r.failed ?? 0 }; };
   const R = db.prepare('select count(*) n from enrichment'); const sites = () => R.get().n; // websites read so far: while a round still reads new ones, the next follows at once
