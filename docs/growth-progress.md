@@ -1,6 +1,6 @@
 # Growth: living record
 
-Started 31 December 2026 (strategic reset). Newest state only; history is in git. Nothing on this page is live unless it says so.
+Started 31 December 2026 (strategic reset). Newest state only; history is in git. **Sections 1 to 3 are live on purday.app since 31 December 2026.**
 
 ## 1. New cities
 
@@ -18,7 +18,7 @@ Started 31 December 2026 (strategic reset). Newest state only; history is in git
 | Ghardaïa | 4 (2 with photo) | no | only four places: not offered as a city yet |
 | **Total** | **104 (70 with photo)** | | |
 
-Built, not published. Before this, the catalogue had 2 places in these ten areas outside the Algiers and Tipaza reach.
+Published. Ghardaïa's four places are listed but it is not offered as a city. Before this, the catalogue had 2 places in these ten areas outside the Algiers and Tipaza reach.
 
 **How a city is added** (repeatable): a line in `tools/atlas/cities.mjs`, then `gather.mjs` (Wikidata, Wikivoyage, OpenStreetMap), `shortlist.mjs`, a hand pick, `details.mjs` (article text, photo licence), the places written in `places.mjs`, and `build.mjs`. The last step refuses duplicates, places too far out, facts without a source and photos without a free licence and author. No Google data is used.
 
@@ -67,8 +67,20 @@ City shelf on Discover, a page per city, "Plan a day here", a city choice and "F
 
 Events of 31 December are live (23 of 23). Waiting: the two-phone call test (owner sets the time), then the three-person test; crash screens and closed-app alerts are built and tested, not live; backups, Maps key and storage keys are the owner's.
 
-## 5. To publish this
+## 5. Release of 31 December 2026
 
-1. Migration `20261231150000_place_traits.sql` (a longer list of allowed facts; no row changes).
-2. `tools/atlas/release/2026-12-31/publish.sql`, with the photo addresses replaced by copies in our own storage first (a test caught that visitors' browsers would otherwise call Wikimedia); `rollback.sql` beside it.
-3. The website.
+| | |
+|---|---|
+| Website | `49b5a099` (commit f84db62, branch `release/growth`). Rollback: `4506f637` |
+| Migration | `20261231150000_place_traits`, applied and recorded. One function; no row changed; facts without a source still refused |
+| Data | 104 places, 486 source records, 70 photos with licence and author, facts for 13 Algiers landmarks. Rollback: `tools/atlas/release/2026-12-31/rollback.sql` hides the places (deletes nothing) and puts the 13 back |
+| Everything else | every other field of the 3,973 earlier places, all 16,801 earlier source records, and 18 tables checked (events, outings, messages, profiles, saves, calls, settings...) have the same fingerprint before and after |
+| Checked before | locations looked up again on OpenStreetMap: 104 of 104 in the right wilaya; no duplicate in the live catalogue; 70 licences read again at Wikimedia: none changed |
+| Tests before | 39 of 39 unit suites; browser: cities 21, journeys 31; publish and rollback rehearsed locally |
+| Tests after, on purday.app | city pages and city plans 18, Discover in three languages, events, search, credits, Back and main pages 17, Algiers occasion plans 6 |
+
+**Found and corrected on the way:** photo and OpenStreetMap credits were stored under names the app does not read; Boumerdès took in Algiers suburbs and lost Dellys; "enough to fill a day" said more than we know; with nobody chosen, a day in another city had one stop (first website deploy `c7c180d8`, corrected by `49b5a099`).
+
+**Photos** are kept with the website (`public/photos`, credits in `CREDITS.txt`), not in the R2 bucket: the token here cannot write to it. Every later deploy must keep that folder. Rolling the website back to `4506f637` removes them; the places then show their category colour.
+
+**Known issues:** a plan took 8 to 27 seconds on a slow line, because the whole catalogue is loaded first; one of 18 city checks failed once for that reason and passed four times when repeated. Sétif gives one stop. In Algiers, a plan with nobody chosen still uses the old planner. Crash screens and closed-app alerts are not in this release (`feature/reliability`).
