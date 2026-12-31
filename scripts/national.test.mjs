@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { batchSql } from '../tools/discovery/lib/publish.mjs';
 import { openDb } from '../tools/discovery/lib/db.mjs';
-import { circles, confirm, kindOf, slug, refresh, cityList } from '../tools/discovery/lib/national.mjs';
+import { circles, confirm, kindOf, slug, refresh, cityList, sameplace, siteRows } from '../tools/discovery/lib/national.mjs';
 let k = 0; const ok = (c, m) => { assert.ok(c, m); k += 1; };
 
 ok(slug('Bordj Bou Arreridj\u200e') === 'bordj-bou-arreridj' && slug('Sétif') === 'setif');
@@ -30,6 +30,12 @@ confirm(db, { log() {} }); const lv = Object.fromEntries(db.prepare('select plac
 assert.deepEqual(lv, { g1: 'A', g2: 'twice', g3: 'lead', g4: 'not_outing', g5: 'unlocated', g6: 'lead', g7: 'ours' }); k += 1;
 ok(db.prepare("select open_source s, open_ref r from national where place_id = 'g1'").get().r === 'o1');
 
+// matches seen wrong in the first real run, and right ones that must survive
+const same = (a, kind, b, cat, d) => sameplace({ name: a }, kind, { name: b, category: cat }, d);
+ok(!same('Pizza King', 'food', 'King pool', 'sports_and_recreation', 70)); ok(!same('Grillades Hamza Chwa top brachma', 'food', 'CaRmEn Brachma', 'print_media', 180)); ok(!same('Place Zahra', 'culture', 'Zahra', 'ice_cream', 38)); ok(!same('Gateaux Orion', 'food', 'Orion écho', 'social_or_community_service', 23));
+ok(!same('مقهى تيطراوي', 'food', 'مقهى الدينار', 'cafe', 27)); ok(!same('Mr.Food', 'food', 'Mr Burgers', 'burger_restaurant', 34));
+ok(same('Hôtel Azdif', 'stay', 'Hotel Azdif', 'hotel', 8)); ok(same('Palais du Bey', 'culture', 'Palais du Bey', 'attraction', 32)); ok(same('Restaurant Les Platanes', 'food', 'Les platanes', 'restaurant', 5));
+
 // refresh: old searches come back once, recent ones do not, Algiers is left alone
 db.prepare("insert into regions(id, name, geometry) values ('algiers', 'Algiers', '{}')").run(); db.exec("insert into keywords(id, category, term, lang, priority) values (1, 'cafe', 'café', 'fr', 1)");
 const job = (cell, region, status, age) => { db.prepare('insert into cells(id, region_id, lat, lng, radius_m, level) values (?,?,1,1,2500,0)').run(cell, region); db.prepare("insert into jobs(cell_id, keyword_id, priority, status, finished_at) values (?, 1, 1, ?, datetime('now', ?))").run(cell, status, `-${age} days`); };
@@ -38,4 +44,7 @@ ok(refresh(db, { days: 60, log() {} }) === 2 && refresh(db, { days: 60, log() {}
 // every row carries its own city: nothing outside the capital is written as "Algiers"
 ok(cityList().length === 10 && cityList().some((c) => c.name === 'Sétif')); const row = { gid: 'g1', name: "L'Olivier", raw_category: 'restaurant', lat: 36.19, lng: 5.41, attributions: [] };
 const sql = batchSql([{ ...row, city: 'Sétif' }], 'b'); ok(sql.includes("'Sétif')") && !sql.includes("'Algiers'") && sql.includes("L''Olivier")); ok(batchSql([row], 'b').includes("'Algiers')"), 'the Algiers batches stay as they were');
+// websites worth reading: a confirmed place before a lead, never one already read
+for (const id of ['g1', 'g3']) { db.prepare("update places set website = ?, website_kind = 'website' where place_id = ?").run(`https://${id}.example`, id); db.prepare('update national set website = 1 where place_id = ?').run(id); }
+ok(siteRows(db).map((r) => r.place_id).join() === 'g1,g3');
 console.log(`national: ${k} checks passed`);

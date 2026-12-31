@@ -20,6 +20,26 @@ node run.mjs auto --minutes 240           # all of the above in order
 powershell -File schedule.ps1             # nightly task (not registered by default)
 ```
 
+## The whole country (`lib/national.mjs`, `config/national.json`)
+
+Google Maps finds; Overture and OpenStreetMap say where to look, confirm what was found and add what Google did not return.
+
+```
+python national_seed.py 2026-12-16.0 data/national/overture-dz.jsonl   # every open-data place in Algeria (once per Overture release)
+node run.mjs national seed        # sorts them into the 48 provinces
+node run.mjs national plan        # circles where people go out (2.5 km) and over sights and coast (12 km); outing terms only
+node run.mjs national cycle --minutes 120   # one round of everything below; run it again to continue
+```
+
+A round: old (60 days) and failed searches come back, new ones run breadth first (the busiest circle of every province before any
+second one), each find is put in the province it stands in, checked, compared with the live catalogue, confirmed, the most promising
+websites are read, and `data/national/coverage.json` and `data/national/review/` are rewritten. A lock keeps two rounds apart; a
+stopped round loses nothing. **No round publishes anything**, and no schedule is registered.
+
+Levels: `A` Google and an open record agree on name, kind and place · `lead` Google alone, kept but never published by itself ·
+`near` a person decides (possible duplicate of ours, or two hotels on one spot) · `ours`, `twice`, `not_outing`, `closed`, `unlocated`.
+Google's ratings order the work only; they are never shown or published.
+
 Catalogue intelligence and the destination dataset (run one at a time; each pauses below
 1,100 MB free memory and resumes above 1,600 MB):
 

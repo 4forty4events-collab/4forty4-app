@@ -9,7 +9,7 @@
 //   coverage  what each province holds, by kind, and what is still missing; `refresh` queues old searches again
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
 import { DATA, ROOT, tx } from './db.mjs'; import { bboxOf, hexCircles, inGeometry, metres, centroidOf } from './geo.mjs'; import { GeoIndex, LOCATED } from './quality.mjs';
-import { phoneKey, tokens, addPlaceWords } from './normalize.mjs'; import { typeFromCategory, typeFromName, kindOfType } from './taxonomy.mjs'; import { namesAgree, kindsAgree, isDestination, distinct, setPlaceWords } from './dataset.mjs'; import { catalogueCategory, batchSql } from './publish.mjs';
+import { phoneKey, tokens, addPlaceWords, nameSimilarity } from './normalize.mjs'; import { typeFromCategory, typeFromName, kindOfType } from './taxonomy.mjs'; import { namesAgree, kindsAgree, isDestination, distinct, setPlaceWords } from './dataset.mjs'; import { catalogueCategory, batchSql } from './publish.mjs';
 
 export const RELEASE = process.env.OVERTURE_RELEASE ?? '2026-12-16.0'; const DIR = path.join(DATA, 'national'); const SEED = path.join(DIR, 'overture-dz.jsonl');
 export const slug = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f\u200e\u200f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -67,12 +67,24 @@ export function plan(db, { only = null, maxP = 3, log = console.log } = {}) {
 }
 
 // A search near a border returns the neighbour's places too: each belongs to the province it stands in, not
-// the one that was being searched. Algiers keeps its own closed set. Run before validate.
+// the one that was being searched. What the
+// Algiers sweep caught beyond its border and set aside goes to the neighbour too. Run before validate.
 export function assign(db, { log = console.log } = {}) {
   const P = provinces(); const up = db.prepare('update places set region_id = ? where place_id = ?'); let moved = 0;
-  tx(db, () => { for (const p of db.prepare("select place_id, lat, lng, region_id from places where region_id <> 'algiers' and lat is not null").all()) { const own = P.find((r) => r.id === p.region_id); if (own && inGeometry(p, own.geometry)) continue; const to = P.find((r) => r.id !== 'algiers' && inBox(p, r.box) && inGeometry(p, r.geometry)); if (to) { up.run(to.id, p.place_id); moved += 1; } } });
+  tx(db, () => { for (const p of db.prepare("select place_id, lat, lng, region_id from places where lat is not null and (region_id <> 'algiers' or coord_flag = 'outside_region')").all()) { const own = P.find((r) => r.id === p.region_id); if (own && inGeometry(p, own.geometry)) continue; const to = P.find((r) => r.id !== 'algiers' && inBox(p, r.box) && inGeometry(p, r.geometry)); if (to) { up.run(to.id, p.place_id); moved += 1; } } });
   log(`assign: ${moved} places moved to the province they stand in`); return { moved };
 }
+
+// Do Google's listing and an open record describe one place? Both must be of a known, matching kind; past 60 m the names
+// must be nearly the same, since a shared word ("King", "Brachma", the town) is then a neighbour, not a match.
+const ALIKE = [['culture', 'outdoor'], ['food', 'nightlife'], ['entertainment', 'outdoor'], ['entertainment', 'sport_wellness'], ['culture', 'entertainment']];
+export function sameplace(p, kind, o, d) {
+  const k = kindOf(o.category, o.name)?.kind; if (!kind || !k || (k !== kind && !ALIKE.some(([a, b]) => (a === k && b === kind) || (b === k && a === kind)))) return false;
+  if (namesAgree(p.name, o.name) !== true || !kindsAgree(kind, o.category, o.name)) return false;
+  const a = distinct(p.name), b = distinct(o.name); const small = a.size <= b.size ? a : b, big = small === a ? b : a; const whole = small.size > 0 && [...small].every((t) => big.has(t));
+  return d <= 60 ? whole || (small.size > 0 && nameSimilarity(p.name, o.name) >= 0.9) : whole && nameSimilarity(p.name, o.name) >= 0.85;
+}
+const QUICK = /universitaire|tacos|burger|pizz|snack|sandwich|chawarma|shawarma|chaouarma|fast.?food|بيتزا|شاورما|برغر/i; // a quick bite, whatever Google files it under
 
 // How sure we are, and of what. A: Google and an open record agree on name, kind and place. A2: the same, with the business's own site.
 // lead: Google alone (kept, never published by itself). near: something close with a like name; a person decides.
@@ -82,17 +94,20 @@ export function confirm(db, { log = console.log } = {}) {
   const P = db.prepare("select place_id, region_id, name, category, lat, lng, phone_key, website, website_kind, hours, rating, review_count, coord_flag, status from places where region_id <> 'algiers'").all(); const ver = new Map(db.prepare("select place_id, verdict, venue_id from matches").all().map((m) => [m.place_id, m])); const dup = new Set(db.prepare('select b from internal_dupes').all().map((x) => x.b));
   const O = db.prepare("select id ref, name, category, lat, lng, phones, websites, region_id from overture_places where region_id <> 'algiers'").all().map((o) => ({ ...o, source: 'overture', keys: JSON.parse(o.phones ?? '[]').map(phoneKey).filter(Boolean) })); const S = db.prepare("select osm_id ref, name, category, lat, lng, tags, region_id from osm_places where region_id <> 'algiers'").all().map((o) => ({ ...o, source: 'osm', keys: [phoneKey(JSON.parse(o.tags ?? '{}').phone)].filter(Boolean) }));
   const iO = new GeoIndex(O); const iS = new GeoIndex(S); const phone = new Map(); for (const o of [...O, ...S]) for (const k of o.keys) (phone.get(k) ?? phone.set(k, []).get(k)).push(o);
-  const n = {}; const bump = (k) => { n[k] = (n[k] ?? 0) + 1; }; const taken = new Map();
+  const hotels = []; const n = {}; const bump = (k) => { n[k] = (n[k] ?? 0) + 1; }; const taken = new Map();
   tx(db, () => { db.exec('delete from national'); const ins = db.prepare("insert into national values (?,?,?,?,?,?,?,?,?,?,?,?,datetime('now'))"); const il = db.prepare('insert or replace into links(place_id, source, ref, score, distance_m) values (?,?,?,?,?)');
     for (const p of P.sort((a, b) => (b.review_count ?? 0) - (a.review_count ?? 0))) { const t = kindOf(p.category, p.name); const v = ver.get(p.place_id); let level; let best = null; let both = 0;
-      const find = (idx) => idx.near(p, 200).map(([o, d]) => ({ o, d, a: namesAgree(p.name, o.name) })).filter((x) => x.a === true && kindsAgree(t?.kind, x.o.category, x.o.name) && (x.d < 120 || distinct(p.name).size)).sort((a, b) => a.d - b.d)[0] ?? null;
+      const find = (idx) => idx.near(p, 200).map(([o, d]) => ({ o, d })).filter((x) => sameplace(p, t?.kind, x.o, x.d)).sort((a, b) => a.d - b.d)[0] ?? null;
       if (!LOCATED.has(p.coord_flag)) level = 'unlocated'; else if (v?.verdict === 'duplicate') level = 'ours'; else if (dup.has(p.place_id)) level = 'twice'; else if (!t || !isDestination(t.kind, t.type, p.name)) level = 'not_outing'; else if (/clos|ferm/i.test(p.status ?? '') && /perman|définitiv/i.test(p.status ?? '')) level = 'closed'; else {
-        const a = find(iO); const b = find(iS); both = a && b ? 1 : 0; best = b ?? a; if (!best && p.phone_key) { const o = (phone.get(p.phone_key) ?? []).find((x) => metres(p, x) < 400 && kindsAgree(t.kind, x.category, x.name) && namesAgree(p.name, x.name)); if (o) best = { o, d: metres(p, o) }; }
+        const a = find(iO); const b = find(iS); both = a && b ? 1 : 0; best = b ?? a; if (!best && p.phone_key) { const o = (phone.get(p.phone_key) ?? []).find((x) => metres(p, x) < 400 && sameplace(p, t.kind, x, 0)); if (o) best = { o, d: metres(p, o) }; }
         const key = best && `${best.o.source}:${best.o.ref}`; if (key && taken.has(key)) { level = 'twice'; best = null; } else if (best) { taken.set(key, p.place_id); level = v?.verdict === 'possible' ? 'near' : 'A'; il.run(p.place_id, best.o.source, best.o.ref, 1, best.d); } else level = v?.verdict === 'possible' ? 'near' : 'lead'; }
-      const site = p.website_kind === 'website' || p.website_kind === 'site' ? 1 : 0; const votes = Number(p.review_count) || 0; const ordinary = t && ORDINARY.has(t.type) ? 1 : 0;
+      const site = p.website_kind === 'website' || p.website_kind === 'site' ? 1 : 0; const votes = Number(p.review_count) || 0; const ordinary = t && (ORDINARY.has(t.type) || (t.kind === 'food' && QUICK.test(p.name))) ? 1 : 0;
       // What to look into first. Used here only: Google's ratings are never shown or published.
       const worth = (t ? { culture: 1.2, nightlife: 1.3, outdoor: 1.1, entertainment: 1.1, stay: 0.8, food: 0.9, sport_wellness: 0.6 }[t.kind] ?? 0.5 : 0) * (1 + Math.log10(1 + votes)) * (p.rating ? 0.4 + Math.max(0, p.rating - 3) * 0.6 : 0.4) * (ordinary ? 0.45 : 1) * (site ? 1.15 : 1);
-      ins.run(p.place_id, p.region_id, t?.kind ?? null, t?.type ?? null, ordinary, level, best?.o.source ?? null, best?.o.ref ?? null, best?.d ?? null, both, site, Math.round(worth * 100) / 100); bump(level); } });
+      if (level === 'A' && t.kind === 'stay') hotels.push(p);
+      ins.run(p.place_id, p.region_id, t?.kind ?? null, t?.type ?? null, ordinary, level, best?.o.source ?? null, best?.o.ref ?? null, best?.d ?? null, both, site, Math.round(worth * 100) / 100); bump(level); }
+    // Two hotels on one spot: usually one name replaced the other, and old records keep both. A person says which is there now.
+    const hi = new GeoIndex(hotels); const ask = db.prepare("update national set level = 'near' where place_id = ?"); for (const p of hotels) if (hi.near(p, 40).some(([q]) => q !== p)) { ask.run(p.place_id); n.A -= 1; bump('near'); } });
   log(`confirm: ${JSON.stringify(n)}`); return n;
 }
 
@@ -131,6 +146,23 @@ export function propose(db, { perKind = 25, cities = null, log = console.log } =
   const stamp = `discovery-national-${new Date().toISOString().slice(0, 10)}`; if (all.length) fs.writeFileSync(path.join(out, 'publish.sql'), `-- ${all.length} places. NOT applied: needs the owner's approval. Insert-only; undo with the batch id ${stamp}.\n${batchSql(all, stamp)}\n`);
   log(`propose: ${all.length} ready for review in ${Object.keys(by).length} provinces; left out ${JSON.stringify(skip)}`); return { ready: all.length, by: Object.fromEntries(Object.entries(by).map(([k, L]) => [k, L.length])), skip };
 }
+
+// One bounded round of everything, safe to stop and to run again: old searches come back, new ones run, what was found is
+// placed, checked and matched, one more province gets its OpenStreetMap places, the most promising websites are read
+// (robots.txt respected), and the review lists are written afresh. Nothing is published. One round at a time.
+export async function cycle(db, steps, { sites = 60, log = console.log } = {}) {
+  fs.mkdirSync(DIR, { recursive: true }); const lock = path.join(DIR, 'cycle.lock'); const other = fs.existsSync(lock) ? Number(fs.readFileSync(lock, 'utf8')) : 0; let alive = false; if (other && other !== process.pid) try { process.kill(other, 0); alive = true; } catch { /* that run ended without tidying up */ }
+  if (alive) { log(`cycle: another round is running (${other}); nothing done`); return null; } fs.writeFileSync(lock, String(process.pid)); const failed = [];
+  // One step failing (a site down, a busy server) must not cost the round the others.
+  const step = async (name, f) => { try { return await f(); } catch (e) { failed.push(name); log(`cycle: ${name} failed (${e.message}); going on`); return null; } };
+  try {
+    await step('refresh', () => refresh(db, { log })); await step('discover', steps.discover); await step('assign', () => assign(db, { log })); await step('validate', steps.validate); await step('catalog', steps.catalog); await step('match', steps.match);
+    const next = db.prepare("select r.id from regions r where r.id <> 'algiers' and not exists (select 1 from osm_places o where o.region_id = r.id) order by (select count(*) from places p where p.region_id = r.id) desc limit 1").get(); if (next) await step(`osm ${next.id}`, () => steps.osm(next.id));
+    await step('confirm', () => confirm(db, { log })); await step('websites', () => steps.enrich(siteRows(db, sites))); await step('coverage', () => coverage(db, { log })); const r = await step('propose', () => propose(db, { cities: cityList(), log })); log(`cycle: done${failed.length ? `, failed steps: ${failed.join(', ')}` : ''}`); return { ready: r?.ready ?? 0, failed };
+  } finally { fs.rmSync(lock, { force: true }); }
+}
+// The websites worth reading next: confirmed places first, then leads, the most promising of each; never one already read.
+export const siteRows = (db, limit = 60) => db.prepare("select p.place_id, p.name, p.category, p.website, p.website_kind from national n join places p on p.place_id = n.place_id where n.level in ('A', 'lead') and n.website = 1 and not exists (select 1 from enrichment e where e.place_id = p.place_id and e.url = p.website) order by n.level = 'A' desc, n.worth desc limit ?").all(Number(limit));
 
 // Searches older than `days` go back in the queue, the most changeable kinds first; failed ones too. Nothing is searched twice by accident.
 export function refresh(db, { days = 60, limit = 500, log = console.log } = {}) { const n = db.prepare("update jobs set status = 'pending', attempts = 0, error = null where id in (select j.id from jobs j join cells c on c.id = j.cell_id where c.region_id <> 'algiers' and (j.status = 'failed' or (j.status = 'done' and c.level = 0 and j.finished_at < datetime('now', ?))) order by j.status desc, j.finished_at limit ?)").run(`-${Number(days)} days`, Number(limit)).changes; log(`refresh: ${n} searches queued again`); return n; }
