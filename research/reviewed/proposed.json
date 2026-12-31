@@ -202,112 +202,6 @@
   }
  },
  {
-  "id": "c5191c86-2340-59be-a204-cc884f67496b",
-  "set": {
-   "name": "Parc Lyna",
-   "category": "entertainment",
-   "description": "A theme park on the edge of Boumerdès that stays open until midnight.",
-   "address": null,
-   "city": "Boumerdès",
-   "latitude": 36.7298627,
-   "longitude": 3.5409533,
-   "contact_phone": "+213555898235",
-   "website": null,
-   "hours": {
-    "Monday": "11 AM–12 AM",
-    "Tuesday": "11 AM–12 AM",
-    "Wednesday": "11 AM–12 AM",
-    "Thursday": "11 AM–12 AM",
-    "Friday": "11 AM–12 AM",
-    "Saturday": "11 AM–12 AM",
-    "Sunday": "11 AM–12 AM"
-   },
-   "moments": {
-    "play": true,
-    "kids": true,
-    "why": [
-     {
-      "field": "play",
-      "from": "https://www.openstreetmap.org/way/1579355514",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "kids",
-      "from": "https://www.openstreetmap.org/way/1579355514",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "20227823-1142-5052-abbe-5f7203630431",
-  "set": {
-   "name": "Glacier Boukli",
-   "category": "cafe",
-   "description": "An ice-cream maker in the centre of Tlemcen, open until two in the morning.",
-   "address": null,
-   "city": "Tlemcen",
-   "latitude": 34.876834,
-   "longitude": -1.3083264,
-   "contact_phone": null,
-   "website": null,
-   "hours": {
-    "Monday": "10 AM–2 AM",
-    "Tuesday": "10 AM–2 AM",
-    "Wednesday": "10 AM–2 AM",
-    "Thursday": "10 AM–2 AM",
-    "Friday": "10 AM–2 AM",
-    "Saturday": "10 AM–2 AM",
-    "Sunday": "10 AM–2 AM"
-   },
-   "moments": {
-    "dessert": true,
-    "why": [
-     {
-      "field": "dessert",
-      "from": "https://www.openstreetmap.org/node/4305338733",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "11c03a32-8dc5-59b8-a634-91e89b86ea60",
-  "set": {
-   "name": "Museum of Art and History of Tlemcen",
-   "category": "culture",
-   "description": "A museum of the art and history of the city, close to the Great Mosque.",
-   "address": null,
-   "city": "Tlemcen",
-   "latitude": 34.8829303,
-   "longitude": -1.3099577,
-   "contact_phone": null,
-   "website": null,
-   "hours": null,
-   "moments": {
-    "historic": true,
-    "why": [
-     {
-      "field": "historic",
-      "from": "https://www.openstreetmap.org/node/4154470512",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
   "id": "f9a04dd6-7c91-5d61-aac9-4ff0ff7a0c34",
   "set": {
    "name": "Museum of Islamic Archaeology, Tlemcen",
@@ -326,114 +220,6 @@
      {
       "field": "historic",
       "from": "https://mait.dz/",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "6226dd7b-8cca-5097-a5d9-109efe235b08",
-  "set": {
-   "name": "Tagella n zik-enni",
-   "category": "restaurant",
-   "description": "Lunch around tagella n zik-enni, the Kabyle bread the house is named after.",
-   "address": null,
-   "city": "Béjaïa",
-   "latitude": 36.7481623,
-   "longitude": 5.0689233,
-   "contact_phone": "+213552908188",
-   "website": null,
-   "hours": {
-    "Monday": "11 AM–4 PM",
-    "Tuesday": "11 AM–4 PM",
-    "Wednesday": "11 AM–4 PM",
-    "Thursday": "11 AM–4 PM",
-    "Friday": "Closed",
-    "Saturday": "11 AM–4 PM",
-    "Sunday": "11 AM–4 PM"
-   },
-   "moments": {
-    "local_food": true,
-    "why": [
-     {
-      "field": "local_food",
-      "from": "https://www.openstreetmap.org/node/13838232601",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "bb49226d-7b16-5dec-ad53-7be1eb561a3a",
-  "set": {
-   "name": "Soummam ice cream, Béjaïa",
-   "category": "cafe",
-   "description": "An ice-cream shop open every day until ten in the evening.",
-   "address": null,
-   "city": "Béjaïa",
-   "latitude": 36.7210725,
-   "longitude": 5.0693214,
-   "contact_phone": null,
-   "website": null,
-   "hours": {
-    "Monday": "9 AM–10 PM",
-    "Tuesday": "9 AM–10 PM",
-    "Wednesday": "9 AM–10 PM",
-    "Thursday": "9 AM–10 PM",
-    "Friday": "9 AM–10 PM",
-    "Saturday": "9 AM–10 PM",
-    "Sunday": "9 AM–10 PM"
-   },
-   "moments": {
-    "dessert": true,
-    "why": [
-     {
-      "field": "dessert",
-      "from": "https://www.openstreetmap.org/node/5005833323",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "0e5314da-3b61-52be-a482-15ec6b029a85",
-  "set": {
-   "name": "Cinémathèque de Béjaïa",
-   "category": "culture",
-   "description": "The national film library in Béjaïa, on Place du 1er Novembre.",
-   "address": null,
-   "city": "Béjaïa",
-   "latitude": 36.7526523,
-   "longitude": 5.0855935,
-   "contact_phone": null,
-   "website": "https://www.cinematheque.dz/",
-   "hours": {
-    "Monday": "12:30 PM–6 PM",
-    "Tuesday": "12:30 PM–6 PM",
-    "Wednesday": "12:30 PM–6 PM",
-    "Thursday": "12:30 PM–6 PM",
-    "Friday": "Closed",
-    "Saturday": "12:30 PM–6 PM",
-    "Sunday": "12:30 PM–6 PM"
-   },
-   "moments": {
-    "show": true,
-    "why": [
-     {
-      "field": "show",
-      "from": "https://www.openstreetmap.org/node/4068384758",
       "on": "2026-12-31"
      }
     ]
@@ -482,7 +268,7 @@
   "set": {
    "name": "Maison de la culture Malek Haddad",
    "category": "culture",
-   "description": "Constantine’s working arts house: exhibitions, workshops and screenings, and the second home of the DimaJazz festival.",
+   "description": "Constantine’s arts house: it held the jazz history exhibition of the DimaJazz festival in December 2026.",
    "address": "Rue Ernesto Che Guevara, Constantine",
    "city": "Constantine",
    "latitude": 36.35156,
@@ -510,7 +296,7 @@
   "set": {
    "name": "Théâtre de verdure Hasni Chakroun",
    "category": "nightlife",
-   "description": "Raï outdoors in the city that made it: the open-air stage of the national raï festival, a short walk from the seafront.",
+   "description": "Raï outdoors in the city that made it: the open-air stage of the 2025 national raï festival.",
    "address": null,
    "city": "Oran",
    "latitude": 35.70637,
@@ -574,57 +360,11 @@
   }
  },
  {
-  "id": "720074b2-ab5b-526d-a2c6-b775fc19470e",
-  "set": {
-   "name": "Îles Habibas",
-   "category": "outdoor",
-   "description": "A volcanic archipelago and marine reserve off Oran, with cliffs, caves, an 1878 lighthouse and rare birds.",
-   "address": null,
-   "city": "Oran",
-   "latitude": 35.72397,
-   "longitude": -1.13069,
-   "contact_phone": null,
-   "website": null,
-   "hours": null,
-   "moments": {
-    "nature": true,
-    "sea": true,
-    "notable": true,
-    "walk": true,
-    "why": [
-     {
-      "field": "nature",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-iles-habibas-une-beaute-a-letat-brut/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "sea",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-iles-habibas-une-beaute-a-letat-brut/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "notable",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-iles-habibas-une-beaute-a-letat-brut/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "walk",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-iles-habibas-une-beaute-a-letat-brut/",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
   "id": "3df94d88-3eec-5c5c-a875-527845649d79",
   "set": {
    "name": "Théâtre régional Azzedine Medjoubi",
    "category": "culture",
-   "description": "The theatre on the Cours de la Révolution, and a main screen of the Mediterranean film festival each spring.",
+   "description": "The regional theatre on the Cours de la Révolution, announced as a venue of the Mediterranean film festival in April 2026.",
    "address": "Cours de la Révolution, Annaba",
    "city": "Annaba",
    "latitude": 36.8997,
@@ -652,7 +392,7 @@
   "set": {
    "name": "Cinémathèque d’Annaba",
    "category": "entertainment",
-   "description": "A repertory cinema in the centre, and one of the two screens of the city’s Mediterranean film festival.",
+   "description": "A cinema in the centre, announced as a venue of the Mediterranean film festival in April 2026.",
    "address": "Boulevard du 1er Novembre 1954, Annaba",
    "city": "Annaba",
    "latitude": 36.90648,
@@ -699,40 +439,6 @@
      },
      {
       "field": "nature",
-      "from": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "06b98b71-9755-5e97-abdb-b73295404d36",
-  "set": {
-   "name": "Hôtel El Mountazah, Seraïdi",
-   "category": "cafe",
-   "description": "A white Moorish-style hotel high on the Edough, where people come up by cable car for a cold drink in the mountain air.",
-   "address": "Seraïdi, Annaba",
-   "city": "Annaba",
-   "latitude": 36.91663,
-   "longitude": 7.67237,
-   "contact_phone": "+213 38 47 35 59",
-   "website": null,
-   "hours": null,
-   "moments": {
-    "notable": true,
-    "view": true,
-    "why": [
-     {
-      "field": "notable",
-      "from": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "view",
       "from": "https://www.elmoudjahid.dz/fr/reportages/seraidi-la-station-balneaire-la-plus-prisee-des-estivants-239416",
       "on": "2026-12-31"
      }
@@ -800,68 +506,6 @@
   }
  },
  {
-  "id": "ba805e0d-106e-58ad-a2ff-0cfb38b8c1a1",
-  "set": {
-   "name": "Mausolée Sidi Brahim, El Atteuf",
-   "category": "tourism",
-   "description": "A small white mausoleum by the oldest town of the M’Zab, whose shapes are said to have inspired Le Corbusier.",
-   "address": null,
-   "city": "Ghardaïa",
-   "latitude": 32.47365,
-   "longitude": 3.74485,
-   "contact_phone": null,
-   "website": null,
-   "hours": null,
-   "moments": {
-    "historic": true,
-    "notable": true,
-    "why": [
-     {
-      "field": "historic",
-      "from": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "notable",
-      "from": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/beni-isugen",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
-  "id": "306113c4-5e9e-59f1-a274-b5ccb96b7d8d",
-  "set": {
-   "name": "Centre Culturel et de Documentation Saharienne (CCDS)",
-   "category": "culture",
-   "description": "A quiet library of the Sahara in the middle of Ghardaïa, with old photographs, exhibitions and talks: a cool indoor hour.",
-   "address": null,
-   "city": "Ghardaïa",
-   "latitude": 32.48873,
-   "longitude": 3.66981,
-   "contact_phone": null,
-   "website": "https://www.ccdsghardaia.org/",
-   "hours": null,
-   "moments": {
-    "historic": true,
-    "why": [
-     {
-      "field": "historic",
-      "from": "https://www.ccdsghardaia.org/",
-      "on": "2026-12-31"
-     }
-    ]
-   },
-   "rating": null,
-   "review_count": null,
-   "cover_image_url": null
-  }
- },
- {
   "id": "887691d5-6041-5cfb-a568-485394bcdb21",
   "set": {
    "name": "Salle Maghreb",
@@ -896,94 +540,6 @@
   }
  },
  {
-  "id": "f7029874-3e1d-50f5-ab50-498f4686cf85",
-  "whole": true,
-  "set": {
-   "hours": {
-    "Monday": "9 AM–10 PM",
-    "Tuesday": "9 AM–10 PM",
-    "Wednesday": "9 AM–10 PM",
-    "Thursday": "9 AM–10 PM",
-    "Friday": "9 AM–10 PM",
-    "Saturday": "9 AM–10 PM",
-    "Sunday": "9 AM–10 PM"
-   }
-  }
- },
- {
-  "id": "15752e8a-067d-57f8-a2a5-9a77fea21106",
-  "whole": true,
-  "set": {
-   "hours": {
-    "Monday": "8 AM–11 PM",
-    "Tuesday": "8 AM–11 PM",
-    "Wednesday": "8 AM–11 PM",
-    "Thursday": "8 AM–11 PM",
-    "Friday": "8 AM–11 PM",
-    "Saturday": "8 AM–11 PM",
-    "Sunday": "8 AM–11 PM"
-   }
-  }
- },
- {
-  "id": "df30b2f9-36f4-5bd7-a3e2-5e9b2b252a96",
-  "whole": true,
-  "set": {
-   "hours": {
-    "Monday": "9 AM–5 PM",
-    "Tuesday": "9 AM–5 PM",
-    "Wednesday": "9 AM–5 PM",
-    "Thursday": "9 AM–5 PM",
-    "Friday": "9 AM–5 PM",
-    "Saturday": "9 AM–5 PM",
-    "Sunday": "9 AM–5 PM"
-   }
-  }
- },
- {
-  "id": "bf39cf50-f20f-5494-ab54-e1cf1d59b692",
-  "whole": true,
-  "set": {
-   "hours": {
-    "Monday": "8 AM–4 PM",
-    "Tuesday": "8 AM–4 PM",
-    "Wednesday": "8 AM–4 PM",
-    "Thursday": "8 AM–4 PM",
-    "Friday": "8 AM–4 PM",
-    "Saturday": "8 AM–4 PM",
-    "Sunday": "8 AM–4 PM"
-   }
-  }
- },
- {
-  "id": "0ca15fbe-d4d1-4ce2-a2fd-bd7d1ec4aa46",
-  "whole": true,
-  "set": {
-   "moments": {
-    "live_music": true,
-    "historic": true,
-    "show": true,
-    "why": [
-     {
-      "field": "live_music",
-      "from": "https://www.horizons.dz/2026/03/horizons-dz-culture-dar-bachtarzi-la-memoire-musicale-de-la-casbah-ravivee/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "historic",
-      "from": "https://www.horizons.dz/2026/03/horizons-dz-culture-dar-bachtarzi-la-memoire-musicale-de-la-casbah-ravivee/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "show",
-      "from": "https://www.horizons.dz/2026/03/horizons-dz-culture-dar-bachtarzi-la-memoire-musicale-de-la-casbah-ravivee/",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
   "id": "c2e49f62-0787-4c9b-bdca-4a25d6f08ef3",
   "whole": true,
   "set": {
@@ -1011,40 +567,6 @@
      {
       "field": "terrace",
       "from": "https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
-  "id": "091b1522-745b-40cb-a202-014df44243e8",
-  "whole": true,
-  "set": {
-   "moments": {
-    "view": true,
-    "rooftop": true,
-    "make": true,
-    "dessert": true,
-    "why": [
-     {
-      "field": "view",
-      "from": "https://www.lonelyplanet.com/articles/a-first-time-guide-to-algiers",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "rooftop",
-      "from": "https://www.lonelyplanet.com/articles/a-first-time-guide-to-algiers",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "make",
-      "from": "https://www.lonelyplanet.com/articles/a-first-time-guide-to-algiers",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "dessert",
-      "from": "https://www.lonelyplanet.com/articles/a-first-time-guide-to-algiers",
       "on": "2026-12-31"
      }
     ]
@@ -1134,132 +656,6 @@
   }
  },
  {
-  "id": "57e4adf1-0ad8-4e38-9f33-cdb89841aff7",
-  "whole": true,
-  "set": {
-   "moments": {
-    "art": true,
-    "why": [
-     {
-      "on": "2026-12-31",
-      "from": "https://fr.wikipedia.org/wiki/Musée_national_des_Beaux-Arts_d'Alger",
-      "field": "art"
-     },
-     {
-      "on": "2026-12-31",
-      "from": "https://fr.wikipedia.org/wiki/Musée_national_des_Beaux-Arts_d'Alger",
-      "field": "notable"
-     },
-     {
-      "field": "view",
-      "from": "https://www.lonelyplanet.com/articles/best-things-to-do-in-algiers",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "garden",
-      "from": "https://www.lonelyplanet.com/articles/best-things-to-do-in-algiers",
-      "on": "2026-12-31"
-     }
-    ],
-    "notable": true,
-    "view": true,
-    "garden": true
-   }
-  }
- },
- {
-  "id": "646e8c29-c81d-4d24-8c3a-4b5cc8c59552",
-  "whole": true,
-  "set": {
-   "moments": {
-    "local_food": true,
-    "why": [
-     {
-      "field": "local_food",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
-  "id": "21b144e2-f52c-4fa7-8ba7-da21714e025e",
-  "whole": true,
-  "set": {
-   "moments": {
-    "sea": true,
-    "why": [
-     {
-      "field": "sea",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
-  "id": "5a8c6758-2491-4636-8173-997739ee8e91",
-  "whole": true,
-  "set": {
-   "moments": {
-    "sea": true,
-    "why": [
-     {
-      "field": "sea",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
-  "id": "fa5f1e18-1585-4b42-9945-755de11077f6",
-  "whole": true,
-  "set": {
-   "moments": {
-    "sea": true,
-    "why": [
-     {
-      "field": "sea",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
-  "id": "26c08d57-78ac-49c3-b912-bdffc4421153",
-  "whole": true,
-  "set": {
-   "moments": {
-    "view": true,
-    "sea": true,
-    "walk": true,
-    "why": [
-     {
-      "field": "view",
-      "from": "https://www.algerie360.com/alger-le-front-de-mer-se-transforme-en-veritable-pole-de-loisirs-estival/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "sea",
-      "from": "https://www.algerie360.com/alger-le-front-de-mer-se-transforme-en-veritable-pole-de-loisirs-estival/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "walk",
-      "from": "https://www.algerie360.com/alger-le-front-de-mer-se-transforme-en-veritable-pole-de-loisirs-estival/",
-      "on": "2026-12-31"
-     }
-    ]
-   }
-  }
- },
- {
   "id": "62f10e78-b8dc-5701-a6f0-b2dd90de0773",
   "whole": true,
   "set": {
@@ -1296,40 +692,6 @@
     "nature": true,
     "kids": true,
     "play": true
-   }
-  }
- },
- {
-  "id": "dd1bb8f7-83c6-5e34-afda-f628e4d56496",
-  "whole": true,
-  "set": {
-   "moments": {
-    "why": [
-     {
-      "on": "2026-12-31",
-      "from": "https://www.openstreetmap.org/node/10278415600",
-      "field": "local_food"
-     },
-     {
-      "on": "2026-12-31",
-      "from": "https://www.openstreetmap.org/node/10278415600",
-      "field": "terrace"
-     },
-     {
-      "field": "view",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "notable",
-      "from": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria",
-      "on": "2026-12-31"
-     }
-    ],
-    "terrace": true,
-    "local_food": true,
-    "view": true,
-    "notable": true
    }
   }
  },
@@ -1392,74 +754,6 @@
     "historic": true,
     "garden": true,
     "art": true
-   }
-  }
- },
- {
-  "id": "66db8580-84fe-5f23-a635-57aafc9934c2",
-  "whole": true,
-  "set": {
-   "moments": {
-    "sea": true,
-    "why": [
-     {
-      "on": "2026-12-31",
-      "from": "https://www.openstreetmap.org/way/372312720",
-      "field": "garden"
-     },
-     {
-      "on": "2026-12-31",
-      "from": "https://www.openstreetmap.org/way/372312720",
-      "field": "sea"
-     },
-     {
-      "field": "view",
-      "from": "https://generationvoyage.fr/visiter-oran-faire-voir/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "kids",
-      "from": "https://generationvoyage.fr/visiter-oran-faire-voir/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "walk",
-      "from": "https://generationvoyage.fr/visiter-oran-faire-voir/",
-      "on": "2026-12-31"
-     }
-    ],
-    "garden": true,
-    "view": true,
-    "kids": true,
-    "walk": true
-   }
-  }
- },
- {
-  "id": "e0f6aff3-c300-5472-a2c2-25f9d3da5e7d",
-  "whole": true,
-  "set": {
-   "moments": {
-    "why": [
-     {
-      "on": "2026-12-31",
-      "from": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_r%C3%A9gional_d%27Oran",
-      "field": "historic"
-     },
-     {
-      "field": "show",
-      "from": "https://generationvoyage.fr/activites/oran-v310155/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "notable",
-      "from": "https://generationvoyage.fr/activites/oran-v310155/",
-      "on": "2026-12-31"
-     }
-    ],
-    "historic": true,
-    "show": true,
-    "notable": true
    }
   }
  },
@@ -1548,7 +842,6 @@
    "moments": {
     "art": true,
     "historic": true,
-    "live_music": true,
     "why": [
      {
       "field": "art",
@@ -1559,41 +852,8 @@
       "field": "historic",
       "from": "https://www.horizons.dz/2026/04/palais-du-dey-hussein-celebration-vivante-de-lheritage-algerois/",
       "on": "2026-12-31"
-     },
-     {
-      "field": "live_music",
-      "from": "https://www.horizons.dz/2026/04/palais-du-dey-hussein-celebration-vivante-de-lheritage-algerois/",
-      "on": "2026-12-31"
      }
     ]
-   }
-  }
- },
- {
-  "id": "610343c8-f12b-5458-a4ba-6f6933b0be8d",
-  "whole": true,
-  "set": {
-   "moments": {
-    "why": [
-     {
-      "on": "2026-12-31",
-      "from": "https://fr.wikipedia.org/wiki/Edough",
-      "field": "nature"
-     },
-     {
-      "field": "view",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-seraidi-quand-la-foret-cotoie-la-mer/",
-      "on": "2026-12-31"
-     },
-     {
-      "field": "walk",
-      "from": "https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-seraidi-quand-la-foret-cotoie-la-mer/",
-      "on": "2026-12-31"
-     }
-    ],
-    "nature": true,
-    "view": true,
-    "walk": true
    }
   }
  },

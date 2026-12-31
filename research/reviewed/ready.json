@@ -1754,7 +1754,7 @@
   "city": "Oran",
   "by": "parallel-researcher",
   "on": "2026-12-31",
-  "confidence": "high",
+  "confidence": "medium",
   "venue": "66db8580-84fe-5f23-a635-57aafc9934c2",
   "name": "Akid Lotfi Mediterranean Garden",
   "traits": {
@@ -1768,6 +1768,7 @@
     "says": "2026: city park with children and couples, lawns, a fitness trail and an open view of the Mediterranean close by."
    }
   ],
+  "note": "Second reading 31 Dec 2026: the article describes the \"Jardin Citadin Méditerranéen\" and never names ours; same place not proven.",
   "file": "duet-traits.jsonl"
  },
  {
@@ -1871,20 +1872,15 @@
   "name": "Palace of the Dey",
   "traits": {
    "art": true,
-   "historic": true,
-   "live_music": true
+   "historic": true
   },
   "sources": [
    {
     "url": "https://www.horizons.dz/2026/04/palais-du-dey-hussein-celebration-vivante-de-lheritage-algerois/",
     "says": "April 2026: exhibitions, crafts and a book fair in the palace for heritage month, 18 April to 18 May."
-   },
-   {
-    "url": "https://www.horizons.dz/language/en/2026/02/algiers-lights-up-with-a-colorful-ramadan-cultural-program/",
-    "says": "February 2026: nine musical evenings announced at the palace for Ramadan."
    }
   ],
-  "note": "Music is for programmed evenings (Ramadan), not every day.",
+  "note": "Music only on announced evenings (Ramadan 2026), so it is not claimed as a quality. The palace of Dey Hussein.",
   "file": "duet-traits.jsonl"
  },
  {
@@ -1893,7 +1889,7 @@
   "city": "Annaba",
   "by": "parallel-researcher",
   "on": "2026-12-31",
-  "confidence": "high",
+  "confidence": "medium",
   "venue": "610343c8-f12b-5458-a4ba-6f6933b0be8d",
   "name": "Edough mountains",
   "traits": {
@@ -1906,6 +1902,7 @@
     "says": "July 2025: many trails lead to viewpoints over sea and mountain; associations run guided walks."
    }
   ],
+  "note": "Second reading 31 Dec 2026: the page describes trails around Seraïdi and never names the Edough.",
   "file": "duet-traits.jsonl"
  },
  {
@@ -2001,7 +1998,7 @@
   "position": "https://www.openstreetmap.org/way/249637791",
   "osm": "way/249637791",
   "address": "Rue Ernesto Che Guevara, Constantine",
-  "why": "Constantine’s working arts house: exhibitions, workshops and screenings, and the second home of the DimaJazz festival.",
+  "why": "Constantine’s arts house: it held the jazz history exhibition of the DimaJazz festival in December 2026.",
   "traits": {
    "art": true
   },
@@ -2031,7 +2028,7 @@
   "lng": -0.64537,
   "position": "https://www.openstreetmap.org/way/297172600",
   "osm": "way/297172600",
-  "why": "Raï outdoors in the city that made it: the open-air stage of the national raï festival, a short walk from the seafront.",
+  "why": "Raï outdoors in the city that made it: the open-air stage of the 2025 national raï festival.",
   "traits": {
    "live_music": true,
    "show": true
@@ -2128,7 +2125,7 @@
   "position": "https://www.openstreetmap.org/way/341076691",
   "osm": "way/341076691",
   "address": "Cours de la Révolution, Annaba",
-  "why": "The theatre on the Cours de la Révolution, and a main screen of the Mediterranean film festival each spring.",
+  "why": "The regional theatre on the Cours de la Révolution, announced as a venue of the Mediterranean film festival in April 2026.",
   "traits": {
    "show": true
   },
@@ -2155,7 +2152,7 @@
   "position": "https://www.openstreetmap.org/node/4449419892",
   "osm": "node/4449419892",
   "address": "Boulevard du 1er Novembre 1954, Annaba",
-  "why": "A repertory cinema in the centre, and one of the two screens of the city’s Mediterranean film festival.",
+  "why": "A cinema in the centre, announced as a venue of the Mediterranean film festival in April 2026.",
   "traits": {
    "show": true
   },
