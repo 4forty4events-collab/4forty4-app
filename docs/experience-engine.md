@@ -106,7 +106,9 @@ Open data tried on 31 December: WildChat-1M (Allen AI, ODC-BY), 8,900 conversati
 ## "Stuck on Loading": what was found and what was done
 
 - **Seen once,** within seconds of publishing on 31 December: three home pages opened together stayed on "Loading Purday..."; one said "Invalid or unexpected token".
-- **What a publish really does** (`propagation.mjs`, watching a preview deploy): for some seconds Cloudflare answers from the old and the new version in turn. A page of one version can ask for a script of the other and get a web page, or something broken. The exact production answer was not captured, so the cause is **very likely, not proven**.
+- **What a publish really does** (`propagation.mjs`, watching a preview deploy): for some seconds Cloudflare answers from the old and the new version in turn. A page of one version can ask for a script of the other and get a web page, or something broken. This alone was not the cause; see the next line.
+- **Cause, proven on purday.app at the next publish (17:10):** three of 22 visits stuck with the same error. After a publish Cloudflare still hands out the old page for a while and still has its scripts, but the new release's rules name only its own files. So the old scripts arrived packed and without the label saying so (checked byte by byte: after the browser unpacks what it was told about, it holds the packed file). Opening the old page then stuck in 3 languages of 3. This came with the compression release of 31 December.
+- **Fix:** each release now carries the scripts and rules of the one before (`pack-scripts.mjs`, `keep-release.mjs`; run the second after every production deploy). Afterwards the old page opens in all three languages, with its later screens, and 23 visits during the publish had none stuck.
 - **Reproduced on purpose** (`scripts/web/loading-faults.mjs`): of seven kinds of bad delivery, the old page stayed stuck for good on five, among them "packed script without its label", which gives exactly the error seen. Browsers were told to keep such an answer for a year, so a reload did not help.
 - **Now:** a script that fails is noticed at once, every stored copy is dropped, it is fetched again past all caches and the page reopened, up to five times with longer waits; then it says so, in three languages, with a "Try again" button. A slow line is told so and never interrupted. The offline store no longer keeps a script it cannot read. A later screen whose script is missing (a tab older than the site) reopens the page where it was instead of going blank.
 - **Shown reliable:** all seven faults start by themselves (3 to 10 s; 32 s when a line stays silent for 30 s); 22 visits during a publish, none stuck.
@@ -117,3 +119,10 @@ Open data tried on 31 December: WildChat-1M (Allen AI, ODC-BY), 8,900 conversati
 | 400 kbit/s, EN / FR / AR | 16.6 / 17.0 / 20.4 s | 0.9 / 1.0 / 1.0 s |
 
 One run each, on this computer; not a real phone.
+
+## Release of typed requests, 31 December 2026, 17:17
+
+- **Website:** Cloudflare Pages `5f3f3239`, commit `e602591`. Roll back to `3bbf7f5c`. (`af38dba0`, 17:10, had the same screens without the fix for old pages: do not roll back to it.) No data changed.
+- **New:** a city named in a request is where the plan is (before, "date night in Oran" was planned in Algiers); two or three days, or a weekend with a night away, are planned day by day with no place twice; dessert is a cafe on foot, not a bar; live music and workshops also show dated events in that city; a reopened plan keeps its note about meals.
+- **Tests:** unit 41 files; browser: search 19, home and plans 42, cities 21, journeys 31, accessibility 179 (before the last small edits), none failed at the end. Two checks failed once on the way: one was a real fault (the meal note, fixed), one asked for a certain garden where the app varies its choice (the check was corrected).
+- **Still missing:** a class to book (none is confirmed), live music is confirmed for few places, and only a handful of dessert places have hours. Bejaia for three days gives lists, not a plan.

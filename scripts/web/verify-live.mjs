@@ -14,19 +14,20 @@ const wanted = new Set([...html.matchAll(/\/_expo\/static\/js\/web\/[^"']+\.js/g
 const local = fs.existsSync(dir) ? fs.readdirSync(dir).map((f) => `/_expo/static/js/web/${f}`) : [];
 const notThisBuild = [...wanted].filter((u) => local.length && !local.includes(u));
 let bad = 0;
-for (const u of new Set([...wanted, ...local])) {
+const six = async (list, fn) => { const q = [...list]; await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) await fn(q.shift()); })); }; // six at a time
+await six(new Set([...wanted, ...local]), async (u) => {
   const r = await get(origin + u, { method: 'HEAD' });
   const t = r.headers.get('content-type') ?? '';
   if (!r.ok || !/javascript/.test(t)) { bad++; console.log(`BAD ${u}: ${r.status} ${t} (cache ${r.headers.get('cf-cache-status')})`); }
-}
+});
 // Compressed scripts (pack-scripts.mjs) must arrive whole, for a browser that takes Brotli and for one that does not.
 const rules = fs.existsSync('dist/_headers') ? fs.readFileSync('dist/_headers', 'utf8') : '';
 const packed = [...rules.matchAll(/^(\/_expo\/\S+\.js)\r?\n  Content-Encoding: br/gm)].map((m) => m[1]);
-for (const u of packed) for (const accept of ['br', 'identity']) {
+await six(packed.flatMap((u) => [[u, 'br'], [u, 'identity']]), async ([u, accept]) => {
   const r = await get(origin + u, { headers: { 'accept-encoding': accept } }).catch(() => null);
   const same = r && Buffer.from(await r.arrayBuffer().catch(() => new ArrayBuffer(0))).equals(zlib.brotliDecompressSync(fs.readFileSync(path.join('dist', u))));
   if (!same) { bad++; console.log(`BAD ${u}: does not arrive whole (asked for ${accept})`); }
-}
+});
 if (packed.length) console.log(`compressed scripts checked: ${packed.length}`);
 // The edge must not keep bundle paths (public/_headers: Cloudflare-CDN-Cache-Control: no-store).
 // Ask twice for a bundle name that does not exist: the second answer must not come from the edge cache.
