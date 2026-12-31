@@ -16,6 +16,9 @@ if [ "${1:-build}" = build ]; then
   # activity can't reach the production analytics project. Local builds keep their own cache
   # (values from other builds can't get in), so only what changed is rebuilt.
   export TEMP="$(cygpath -w "$HERE/.metro-cache" 2>/dev/null || echo "$HERE/.metro-cache")"; export TMP="$TEMP" TMPDIR="$TEMP"; mkdir -p "$HERE/.metro-cache"
+  # Throwaway signing keys for closed-app alerts, made here once and never used anywhere else.
+  [ -f "$HERE/.push-keys.json" ] || node -e 'const k=require("crypto").generateKeyPairSync("ec",{namedCurve:"P-256"}).privateKey.export({format:"jwk"});const b=(s)=>Buffer.from(s,"base64url");require("fs").writeFileSync(process.argv[1],JSON.stringify({pub:Buffer.concat([Buffer.from([4]),b(k.x),b(k.y)]).toString("base64url"),d:k.d}))' "$(cygpath -w "$HERE/.push-keys.json")"
+  export EXPO_PUBLIC_WEB_PUSH_KEY="$(node -p 'JSON.parse(require("fs").readFileSync(process.argv[1])).pub' "$(cygpath -w "$HERE/.push-keys.json")")"
   POSTHOG_API_KEY= POSTHOG_HOST= CLOUDFLARE_API_TOKEN= CLOUDFLARE_ACCOUNT_ID= \
   EXPO_PUBLIC_SUPABASE_URL="$LOCAL_API_URL" EXPO_PUBLIC_SUPABASE_ANON_KEY="$LOCAL_ANON_KEY" \
     npx expo export --platform web --output-dir "tools/local-supabase/.dist"

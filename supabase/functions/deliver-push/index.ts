@@ -1,4 +1,6 @@
 import { createClient } from "jsr:@supabase/supabase-js@2";
+import { sendWeb } from "./webpush.js";
+import { say } from "./words.js";
 
 // deliver-push -- the last mile of the notification pipeline. Sweeps notification
 // rows that have not been pushed to devices yet (pushed_at is null), sends them via
@@ -16,6 +18,8 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 //    notifications unstamped so the next run retries them (the sweep only looks back 2
 //    days, so an outage can't turn into an old backlog).
 //  - tickets that say DeviceNotRegistered delete that token.
+//  - browsers that asked for alerts (web_push_subscriptions) get theirs straight from here, sealed (webpush.js). Without
+//    WEB_PUSH_PUBLIC and WEB_PUSH_PRIVATE, or before that table exists, this part does nothing at all.
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -42,7 +46,7 @@ Deno.serve(async (req) => {
 
     const { data: notes, error: nErr } = await admin
       .from("notifications")
-      .select("id, user_id, title, body, route, venue_id, event_id, payload")
+      .select("id, user_id, type, title, body, route, venue_id, event_id, payload, read_at")
       .is("pushed_at", null)
       .gte("created_at", new Date(Date.now() - 2 * 24 * 3600 * 1000).toISOString())
       .order("created_at", { ascending: true })
@@ -68,9 +72,22 @@ Deno.serve(async (req) => {
     const messages: Msg[] = [];
     const owner: string[] = [];
     const noDevice: string[] = [];
+    // Browsers. Something already read inside Purday is not announced again.
+    const keys = { pub: Deno.env.get("WEB_PUSH_PUBLIC") ?? "", d: Deno.env.get("WEB_PUSH_PRIVATE") ?? "", contact: "mailto:hello@purday.app" };
+    const jobs: Array<{ note: string; sub: { endpoint: string }; message: unknown }> = [];
+    const onWeb = new Set<string>();
+    if (keys.pub && keys.d) {
+      const { data: subs } = await admin.from("web_push_subscriptions").select("user_id, endpoint, p256dh, auth, lang").in("user_id", userIds);
+      for (const n of notes) for (const s of subs ?? []) {
+        if (s.user_id !== n.user_id || n.read_at) continue;
+        const payload = (n.payload ?? {}) as Record<string, unknown>;
+        jobs.push({ note: n.id, sub: s, message: { ...say(n, s.lang), lang: s.lang, tag: n.id, data: { notificationId: n.id, route: n.route ?? null, venueId: n.venue_id ?? null, eventId: n.event_id ?? null, ...payload } } });
+        onWeb.add(n.id);
+      }
+    }
     for (const n of notes) {
       const tokens = tokensByUser.get(n.user_id) ?? [];
-      if (tokens.length === 0) { noDevice.push(n.id); continue; }
+      if (tokens.length === 0) { if (!onWeb.has(n.id)) noDevice.push(n.id); continue; }
       const payload = (n.payload ?? {}) as Record<string, unknown>;
       const data = { notificationId: n.id, route: n.route ?? null, venueId: n.venue_id ?? null, eventId: n.event_id ?? null, ...payload };
       for (const to of tokens) {
@@ -113,6 +130,18 @@ Deno.serve(async (req) => {
       });
     }
 
+    const web = { sent: 0, gone: 0, later: 0, refused: 0 }; const arrived = new Set<string>(); const waiting = new Set<string>(); const gone = new Set<string>();
+    const queue = [...jobs];
+    await Promise.all(Array.from({ length: 10 }, async () => {
+      for (let j = queue.shift(); j; j = queue.shift()) {
+        const r = gone.has(j.sub.endpoint) ? "gone" : await sendWeb(j.sub, j.message, keys).catch(() => "refused"); web[r as keyof typeof web]++;
+        if (r === "sent") arrived.add(j.note); if (r === "later") waiting.add(j.note); if (r === "gone") gone.add(j.sub.endpoint);
+      }
+    }));
+    // Tried again only if it reached none of that person's devices: a second copy is worse than one quiet phone.
+    waiting.forEach((id) => { if (!arrived.has(id) && !(tokensByUser.get(notes.find((n) => n.id === id)!.user_id) ?? []).length) failedNotes.add(id); });
+    if (gone.size) await admin.from("web_push_subscriptions").delete().in("endpoint", [...gone]);
+
     if (deadTokens.size) await admin.from("push_tokens").delete().in("token", [...deadTokens]);
 
     const done = notes.map((n) => n.id).filter((id) => !failedNotes.has(id));
@@ -127,6 +156,7 @@ Deno.serve(async (req) => {
       accepted,
       retry_later: failedNotes.size,
       pruned_tokens: deadTokens.size,
+      web,
       errors: [...new Set(errors)].slice(0, 5),
     });
   } catch (e) {

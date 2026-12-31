@@ -7,6 +7,7 @@ import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useSession } from '../providers/SessionProvider';
 import { useLocale } from '../providers/LocaleProvider';
 import { useNotifications, useMarkAllRead, useMarkRead, useActorProfiles } from '../lib/notifications/hooks';
+import { DeviceAlerts } from '../components/notifications/DeviceAlerts';
 import { Avatar } from '../components/social/PostCard';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Spinner } from '../components/ui/Spinner';
@@ -125,6 +126,7 @@ export default function NotificationsScreen({ navigation }) {
         {TABS.map(([key, label]) => <Chip key={key} label={t(label)} selected={tab === key} onPress={() => setTab(key)} />)}
       </View>
 
+      <DeviceAlerts quiet />
       {isLoading ? (
         <View style={styles.center}><Spinner size="large" color={colors.accent} /></View>
       ) : (

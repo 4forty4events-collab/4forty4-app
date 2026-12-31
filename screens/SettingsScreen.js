@@ -18,6 +18,8 @@ import { MARKETS } from '../lib/markets';
 import { AppText, colors, space, radius, tint } from '../lib/theme';
 import { Button } from '../components/ui/Button';
 import { unregisterPushToken } from '../lib/notifications/push';
+import { turnOffAlerts } from '../lib/notifications/webPush';
+import { DeviceAlerts } from '../components/notifications/DeviceAlerts';
 import { webBase } from '../lib/share';
 import { Spinner } from '../components/ui/Spinner';
 import { Icon } from '../components/ui/Icon';
@@ -68,7 +70,7 @@ export default function SettingsScreen({ navigation }) {
   };
 
   // Detach this device's push token first, while the session can still authorise it.
-  const signOut = async () => { await unregisterPushToken(); await supabase.auth.signOut(); navigation.navigate('Main'); };
+  const signOut = async () => { await unregisterPushToken(); await turnOffAlerts().catch(() => {}); await supabase.auth.signOut(); navigation.navigate('Main'); };
 
   const doDelete = async () => {
     setDeleting(true); setError(null);
@@ -246,6 +248,7 @@ export default function SettingsScreen({ navigation }) {
           {/* Notifications */}
           <AppText variant="heading" accessibilityRole="header" style={styles.sectionLabel}>{t('settings.notifications')}</AppText>
           <View style={styles.card}>
+            <DeviceAlerts after={<View style={styles.divider} />} />
             <SettingRow label={t('settings.eventReminders')} description={t('settings.eventRemindersDesc')} value={s.notifyEventReminders} onValueChange={set('notifyEventReminders')} />
             <View style={styles.divider} />
             <SettingRow label={t('settings.nearbyAlerts')} description={t('settings.nearbyAlertsDesc')} value={s.notifyNearby} onValueChange={set('notifyNearby')} />

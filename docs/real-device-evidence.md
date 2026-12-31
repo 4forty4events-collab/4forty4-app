@@ -18,6 +18,9 @@ No names or numbers here (the repository is public); the raw evidence is on the 
 | Video both ways | the same | not tested | not tested |
 | Call from Wi-Fi to mobile data | not possible here | not tested | not tested |
 | Call comes back after a short loss | loss imitated in Chrome | not tested | not tested |
+| Alert with Purday closed | 20 of 20, Chrome on Windows with Google's real delivery; not live | not tested | not tested |
+| A broken screen says so, with a way on | 41 of 41, broken on purpose; not live | not tested | not tested |
+| One group, three people | 43 of 43, test copy | not tested | not tested |
 | **Server says BOTH CONNECTED** | n/a: only a live call counts | **not yet** | **not yet** |
 
 Rules: a cell changes to "works" or "fails" only with a date, the phone's model, the browser, and either the server's record or what the

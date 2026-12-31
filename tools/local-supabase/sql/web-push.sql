@@ -1,0 +1,20 @@
+-- Browsers that asked for alerts: who may add, move and read them. LOCAL database only; undone at the end.
+begin;
+create temp table r(n text, ok boolean); grant all on r to public; create temp table u as select id, row_number() over (order by created_at) k from auth.users limit 2; grant select on u to public;
+create function pg_temp.k(n text, ok boolean) returns void language sql as $$ insert into r values (n, coalesce(ok, false)) $$;
+create function pg_temp.am(i int) returns void language sql as $$ select set_config('request.jwt.claims', json_build_object('sub', (select id from u where k = i), 'role', 'authenticated')::text, true) $$;
+create function pg_temp.no(n text, q text) returns void language plpgsql as $$ begin execute q; perform pg_temp.k(n, false); exception when others then perform pg_temp.k(n, true); end $$;
+create function pg_temp.reg(e text) returns text language sql as $$ select format('select public.register_web_push(%L, %L, %L, %L)', e, repeat('A', 87), repeat('b', 22), 'fr') $$;
+set local role anon; select pg_temp.no('a guest cannot register', pg_temp.reg('https://fcm.googleapis.com/fcm/send/one')); reset role;
+set local role authenticated; select pg_temp.am(1);
+do $$ begin execute pg_temp.reg('https://fcm.googleapis.com/fcm/send/one'); end $$;
+select pg_temp.no('nobody can read the table', 'select 1 from public.web_push_subscriptions'); select pg_temp.no('an address that is not a browser carrier is refused', pg_temp.reg('https://evil.example/fcm.googleapis.com/x')); select pg_temp.no('a look-alike is refused', pg_temp.reg('https://fcm.googleapis.com.evil.example/x'));
+select pg_temp.am(2); select public.unregister_web_push('https://fcm.googleapis.com/fcm/send/one'); reset role;
+select pg_temp.k('nobody can switch off somebody else''s', exists (select 1 from public.web_push_subscriptions where endpoint like '%/one' and user_id = (select id from u where k = 1)));
+set local role authenticated; do $$ begin execute pg_temp.reg('https://fcm.googleapis.com/fcm/send/one'); end $$; reset role;
+select pg_temp.k('the same browser follows whoever is signed in', (select count(*) = 1 and bool_and(user_id = (select id from u where k = 2)) from public.web_push_subscriptions where endpoint like '%/one'));
+set local role authenticated; do $$ begin for i in 1..12 loop execute pg_temp.reg('https://web.push.apple.com/' || i || 'xxxxxxxx'); end loop; end $$; reset role;
+select pg_temp.k('eight browsers each at most', (select count(*) = 8 from public.web_push_subscriptions where user_id = (select id from u where k = 2)));
+set local role authenticated; select public.unregister_web_push('https://web.push.apple.com/12xxxxxxxx'); reset role;
+select pg_temp.k('off means forgotten', not exists (select 1 from public.web_push_subscriptions where endpoint like '%/12xxx%'));
+select (case when ok then 'PASS ' else 'FAIL ' end) || n from r; select count(*) filter (where ok) || '/' || count(*) from r; rollback;

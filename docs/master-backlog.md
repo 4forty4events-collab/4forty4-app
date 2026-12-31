@@ -29,11 +29,11 @@ removed together; no production database, data, function or web change without a
 |---|---|---|---|
 | 1 | Two-phone session (58, 82, 108) | nothing about phones or calls is proved | two people, two phones, about 30 minutes |
 | 2 | Repair what the session finds, only that | the point of the session | approval to publish |
-| 3 | Events run down (87): 48 showing on 31 Dec, 19 on 7 January, 9 on 4 February | a visitor next week finds a thin list | a yes to read organisers' pages again and publish what is checked |
-| 4 | Faults on people's phones are invisible: no crash screen in the app, no error report | a blank page would reach us only if somebody writes | crash screen: approval to publish. Error reports are new data collection: a separate decision |
-| 5 | A regular, tested backup: today a copy is made by hand before each change | a loss between two changes would not be recoverable from ours | the project is on Supabase's free plan, which is not known to keep restorable daily copies (to confirm); a schedule on the owner's computer costs nothing |
-| 6 | Calls and messages do not reach a closed app (69) | the largest gap in calls once they connect | results of 1; approval |
-| 7 | One group used for a day by three people (83) | never used in production | three people |
+| 3 | Events run down (87): 48 showing on 31 Dec, 19 on 7 January, 9 on 4 February | a visitor next week finds a thin list | list ready: 23 checked by hand in `events-checked-2026-12-31.md`, 12 of them over by 3 January; the owner's yes to publish |
+| 4 | Faults on people's phones are invisible | a blank page would reach us only if somebody writes | built and tested, `fault-screens.md`; approval to publish the website, and one small migration for the counts |
+| 5 | A regular, tested backup | a loss between two changes would not be recoverable from ours | fresh copy made and restored on 31 Dec; Supabase's free plan keeps none; photos have no second copy; the owner chooses the plan |
+| 6 | Calls and messages do not reach a closed app (69) | the largest gap in calls once they connect | alerts for messages, outings and missed calls built and tested, `closed-app-alerts.md`; approval. Ringing on a closed phone: after 1 |
+| 7 | One group used for a day by three people (83) | never used in production | sheet ready: `three-person-group-test.md`; three people |
 
 Not before the milestone: 61, 62, 66, 68, 88, 89, new shelves or screens. 41, 50 and 55 go on only as single checked corrections.
 

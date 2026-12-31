@@ -10,7 +10,7 @@ async function visit(l, spoil) {
   await p.route('**/rpc/report_fault', (r) => { if (r.request().method() === 'POST') sent.push(r.request().postDataJSON().p); r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } }); });
   const gate = { on: true }; await spoil(p, gate); return { c, p, sent, gate, says: (t, ms = 30000) => p.waitForFunction((x) => document.body.innerText.includes(x), t, { timeout: ms }).then(() => true, () => false) };
 }
-const swap = (p, gate, file, edit) => p.route(file, async (r) => { if (!gate.on) return r.continue(); const a = await r.fetch(); r.fulfill({ response: a, body: edit(await a.text()) }); });
+const swap = (p, gate, file, edit) => p.route(file, async (r) => { if (!gate.on) return r.continue(); const a = await r.fetch(); const h = a.headers(); delete h['content-encoding']; delete h['content-length']; r.fulfill({ status: a.status(), headers: h, body: edit(await a.text()) }); });
 const SECRET = 'Message to Karim: meet at Tipaza';
 const breakScreen = (t) => t.replace(/get:function\(\)\{return (\w+)\}/, 'get:function(){return function(){if(!window.__mended)throw new Error("' + SECRET + '");return null}}');
 const dir = async (p) => p.evaluate(() => document.documentElement.dir || 'ltr');

@@ -21,9 +21,29 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== IMG_CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== IMG_CACHE && k !== 'purday-alert').map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
+});
+
+// Alerts while Purday is closed (lib/notifications/webPush.web.js). The delivery function already chose the words.
+self.addEventListener('push', (event) => {
+  let m; try { m = event.data.json(); } catch (e) { return; }
+  event.waitUntil(self.clients.matchAll({ type: 'window' }).then((open) => {
+    // Looking at Purday already: the screen says it. Safari wants something shown every time.
+    const safari = /AppleWebKit/.test(self.navigator.userAgent) && !/Chrome|Chromium/.test(self.navigator.userAgent);
+    if (!safari && open.some((c) => c.focused)) return undefined;
+    return self.registration.showNotification(m.title || 'Purday', { body: m.body || '', tag: m.tag, lang: m.lang, dir: m.lang === 'ar' ? 'rtl' : 'ltr', icon: '/icons/icon-192.png', data: m.data });
+  }));
+});
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close(); const data = event.notification.data || {};
+  event.waitUntil(self.clients.matchAll({ type: 'window' }).then(async (open) => {
+    // An open Purday is asked to go there, never reloaded: a call may be going on in it.
+    if (open[0]) { open[0].postMessage({ purday: 'alert', data }); return open[0].focus(); }
+    const c = await caches.open('purday-alert'); await c.put('/__alert', new Response(JSON.stringify({ at: Date.now(), data })));
+    return self.clients.openWindow('/');
+  }));
 });
 
 self.addEventListener('fetch', (event) => {
