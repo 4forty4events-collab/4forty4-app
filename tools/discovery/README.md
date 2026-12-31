@@ -45,6 +45,16 @@ resolve_category(), agencies not published as venues. Each venue gets venue_attr
 (source, record id, licence per field). First batch 2026-12-23: 1,662 inserted, 6 skipped as
 near duplicates, 0 failed; existing 1,374 venues unchanged (fingerprint checked before and after).
 
+## Other cities (added on the research branch, not yet run)
+
+`config/regions.json` now also lists Oran, Constantine, Annaba, Béjaïa, Tizi Ouzou, Boumerdès, Sétif,
+Tlemcen and Ghardaïa; `init` matches the province name ignoring accents. Open data first, with no
+Google step: `init <city>`, `overture <city>`, `osm <city>`, then
+`research <city> ../../research/experience-intelligence/places/algeria/<city>.json` to link the
+experience-intelligence research records (unmatched ones are written to
+`data/reports/research-unmatched-<city>.json` as gap leads). Time estimates and the Google step are in
+`research/experience-intelligence/engineering/harvest/RUN-PLAN.md`.
+
 ## How discovery works
 
 * **Grid:** overlapping circles of 2.5 km over the province polygon. Each (circle, search term)

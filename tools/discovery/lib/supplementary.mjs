@@ -124,3 +124,23 @@ export async function osm(db, regionId = 'algiers', log = console.log) {
   log(`osm: ${rows.length} named places inside ${regionId}${failedTiles ? `, ${failedTiles} tile(s) still to fetch` : ''}`);
   return { ...linkTo(db, 'osm', rows, log), failedTiles };
 }
+
+// Purday experience-intelligence research (research/experience-intelligence/places/algeria/<city>.json).
+// Each record already carries its own sources and confidence. Located records are linked to Google
+// discoveries like Overture/OSM rows; unlocated ones and those the grid never found are written to
+// data/reports/research-unmatched-<region>.json as leads for gap searches. Nothing is published.
+export async function research(db, regionId, file, log = console.log) {
+  if (!regionId || !file) throw new Error('usage: node run.mjs research <region> <path to research city json>');
+  const geom = region(db, regionId);
+  const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const recs = doc.records ?? [];
+  const located = recs.filter((r) => r.location?.lat != null && r.location?.lng != null && ['exact', 'approximate'].includes(r.location.precision) && inGeometry({ lat: r.location.lat, lng: r.location.lng }, geom));
+  const rows = located.map((r) => ({ name: r.name, lat: r.location.lat, lng: r.location.lng, ref: r.id, phoneKeys: [] }));
+  const res = linkTo(db, 'purday_research', rows, log);
+  const linkedRefs = new Set(db.prepare("select ref from links where source = 'purday_research'").all().map((x) => x.ref));
+  const unmatched = recs.filter((r) => !linkedRefs.has(r.id)).map((r) => ({ id: r.id, name: r.name, neighbourhood: r.neighbourhood ?? null, category: r.primary_category, confidence: r.verification?.confidence, located: located.includes(r), sources: (r.sources ?? []).map((s) => s.url) }));
+  const out = path.join(DATA, 'reports', `research-unmatched-${regionId}.json`); fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, JSON.stringify({ region: regionId, file, records: recs.length, located: located.length, linked: res.linked, unmatched }, null, 1));
+  log(`research: ${recs.length} records, ${located.length} located in ${regionId}, ${res.linked} linked; ${unmatched.length} unmatched leads in ${out}`);
+  return { records: recs.length, located: located.length, ...res, unmatched: unmatched.length };
+}

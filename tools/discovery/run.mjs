@@ -9,6 +9,7 @@
 //   node run.mjs match                               duplicates against the catalogue + internal
 //   node run.mjs osm <region>                        OpenStreetMap places (supplementary)
 //   node run.mjs overture <region>                   Overture Maps places (supplementary)
+//   node run.mjs research <region> <city.json>       Purday research records (supplementary; links, never publishes)
 //   node run.mjs enrich [--limit 200] [--agencies]   official websites: contacts, menus, PDFs, offers
 //   node run.mjs report <region>                     coverage report (data/reports)
 //   node run.mjs status                              queue and totals
@@ -56,7 +57,8 @@ async function boundaries() {
 async function init(regionId) {
   const cfg = REGIONS[regionId]; if (!cfg) throw new Error(`unknown region ${regionId}; known: ${Object.keys(REGIONS)}`);
   const { adm1, adm3 } = await boundaries();
-  const f = adm1.features.find((x) => x.properties.shapeName === cfg.adm1);
+  const fold = (t) => String(t ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
+  const f = adm1.features.find((x) => x.properties.shapeName === cfg.adm1) ?? adm1.features.find((x) => fold(x.properties.shapeName) === fold(cfg.adm1));
   if (!f) throw new Error(`no ADM1 named ${cfg.adm1}`);
   const radius = Number(opt('radius', cfg.radius ?? 2500));
   const geometry = f.geometry;
@@ -311,6 +313,7 @@ const handlers = {
   discover, validate, catalog, match, status, resplit, activate: () => activate(argv[1]),
   osm: async () => (await import('./lib/supplementary.mjs')).osm(db, pos[0], log),
   overture: async () => (await import('./lib/supplementary.mjs')).overture(db, pos[0], log),
+  research: async () => (await import('./lib/supplementary.mjs')).research(db, pos[0], pos[1], log),
   enrich: async () => {
     const runId = db.prepare('insert into runs(command) values (?)').run(`enrich ${argv.slice(1).join(' ')}`).lastInsertRowid;
     const st = await (await import('./lib/enrich.mjs')).enrich(db, { limit: Number(opt('limit', 200)), agencies: !!opt('agencies', false), overture: !!opt('overture', false), parallel: Number(opt('parallel', 1)), stopFile: path.join(ROOT, 'data', 'STOP'), log });
