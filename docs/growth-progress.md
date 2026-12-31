@@ -70,5 +70,5 @@ Events of 31 December are live (23 of 23). Waiting: the two-phone call test (own
 ## 5. To publish this
 
 1. Migration `20261231150000_place_traits.sql` (a longer list of allowed facts; no row changes).
-2. `tools/atlas/release/2026-12-31/publish.sql`, with photos copied to our storage first; `rollback.sql` beside it.
+2. `tools/atlas/release/2026-12-31/publish.sql`, with the photo addresses replaced by copies in our own storage first (a test caught that visitors' browsers would otherwise call Wikimedia); `rollback.sql` beside it.
 3. The website.
