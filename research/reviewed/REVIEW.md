@@ -1,6 +1,6 @@
 # Proposed additions, for review
 
-Nothing below is live. 17 new places, 0 places that gain opening hours, 14 that gain a sourced quality.
+Nothing below is live. 17 new places, 0 places that gain opening hours, 18 that gain a sourced quality.
 
 ## Algeria
 
@@ -19,6 +19,7 @@ Qualities for places we have
 | Caracoya | notable: true | [nationalgeographic.com](https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital): March 2026: dinner pick; stained-glass lanterns and a fountain in the courtyard, French classics on the menu. | reported by a named publication |
 | Milk Bar | historic: true; terrace: true; notable: true | [nationalgeographic.com](https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital): March 2026: recently renovated café of the independence struggle, art deco lettering, shaded terrace on Emir Abdelkader Square, milkshakes. | reported by a named publication |
 | Le Audin | terrace: true | [nationalgeographic.com](https://www.nationalgeographic.com/travel/article/how-to-spend-the-perfect-weekend-in-algiers-algerias-capital): March 2026: tearoom on Rue Didouche Mourad with seats under the trees in front and a leafy interior. | reported by a named publication |
+| National Museum of Fine Arts of Algiers | view: true; terrace: true | [algerie360.com](https://www.algerie360.com/halte-au-musee-des-beaux-arts-dalger/): 2012, updated 2017: the museum’s terrace has a panoramic view over the bay, the city and the sea<br>[lonelyplanet.com](https://www.lonelyplanet.com/articles/best-things-to-do-in-algiers): January 2026: overlooks the botanical gardens, with the best view of the Jardin d’Essai as well as over 8,000 works. | reported by a named publication |
 | Opéra d'Alger Boualem Bessaïh | show: true; live_music: true; notable: true | [operaalger.dz](https://operaalger.dz/en/programs/): The opera’s own programme: dated evenings around 19:00 to 20:00 through December 2026 and 1 January 2027, tickets online. | reported by a named publication |
 | Musée de la civilisation islamique | art: true; historic: true | [news.radioalgerie.dz](https://news.radioalgerie.dz/en/node/81377): March 2026: exhibitions of ceramics, miniatures, calligraphy and photography, telling fifteen centuries of history. | reported by a named publication |
 | Dar Mustapha Pacha | art: true; historic: true; notable: true | [horizons.dz](https://www.horizons.dz/2026/03/horizons-dz-culture-exposition-a-dar-mustapha-pacha-lelegance-du-dzair-dantan/): March 2026: Casbah palace housing the museum of illumination, miniature and calligraphy, with a marble fountain in its patio. | reported by a named publication |
@@ -51,6 +52,7 @@ Qualities for places we have
 | Place | What | Evidence | How sure |
 |---|---|---|---|
 | Aïn Achir beach | walk: true; nature: true; kids: true; play: true | [horizons.dz](https://www.horizons.dz/2026/08/plage-d-ain-achir-annaba-la-perle-de-la-corniche-bonoise/): August 2026: sheltered calm water good for children, kayaks and pedalos to rent, boat trips, waterside restaurants, a promenade for sunset walks. | reported by a named publication |
+| Edough mountains | view: true; walk: true | [avygeo.com](https://www.avygeo.com/fr/guide/afrique/algerie/6-annaba): updated February 2026: the Edough massif, cork oak forest, walking trails from Seraïdi with views down over the coast<br>[horizons.dz](https://www.horizons.dz/2025/07/horizons-dz-horizons-ete-seraidi-quand-la-foret-cotoie-la-mer/): July 2025: many trails lead to viewpoints over sea and mountain; associations run guided walks. | reported by a named publication |
 
 Ideas (nothing to publish: they feed the planner and the lists)
 
@@ -70,6 +72,7 @@ Qualities for places we have
 
 | Place | What | Evidence | How sure |
 |---|---|---|---|
+| Restaurant Igherssan | view: true | [thestreetfoodguy.com](https://www.thestreetfoodguy.com/?p=19442): a traveller’s report: the restaurant sits above the Rhumel gorge, beside a pedestrian suspension bridge<br>[lonelyplanet.com](https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-algeria): September 2025: called a must in Constantine for its view of the bridges and the gorge below. | reported by a named publication |
 | Monument to the Dead | view: true; notable: true | [generationvoyage.fr](https://generationvoyage.fr/visiter-constantine-faire-voir/): 2026: called the best viewpoint in the city, over the gorge and Sidi M’Cid bridge; locals gather in late afternoon light. | reported by a named publication |
 | Palace of Ahmed Bey | garden: true; art: true | [generationvoyage.fr](https://generationvoyage.fr/visiter-constantine-faire-voir/): 2026: courtyards of palms and orange trees and nearly 2,000 m² of painted walls; morning light is best, some rooms closed. | reported by a named publication |
 
@@ -109,6 +112,12 @@ New places
 | Théâtre de verdure Hasni Chakroun (nightlife) | Raï outdoors in the city that made it: the open-air stage of the 2025 national raï festival. | not published | [elmoudjahid.dz](https://www.elmoudjahid.dz/fr/culture/14e-festival-national-du-rai-a-oran-du-18-au-21-aout-pur-et-metisse-come-back-et-revelations-238764): The 14th national raï festival played four nights at this open-air theatre, 18 to 21 August 2025.<br>[generationvoyage.fr](https://generationvoyage.fr/activites/oran-v310155/): Regular live concerts of chaâbi, raï and current Algerian artists, above all on summer evenings; popular nights sell out. | reported by a named publication | Summer evenings; nothing found on a winter programme. |
 | Palais de la Culture Zeddour Brahim Belkacem (culture) | An Art Deco palace with a 280 m² mosaic, reopened after long works, with exhibitions and literary meetings. | not published | [fr.wikipedia.org](https://fr.wikipedia.org/wiki/Palais_de_la_Culture_(Oran)): Art Deco building of the 1920s with a 280 m² mosaic; exhibition gallery and 500-seat hall; reopened in June 2022.<br>[elmoudjahid.dz](https://www.elmoudjahid.dz/fr/culture/poesie-litterature-philosophie-et-theatre-aux-rencontres-culturelles-d-oran-un-condense-artistique-au-programme-260753): October event: three days of poetry, literature, philosophy and talks on children’s theatre, held in the house. | reported by a named publication | OSM names it "Palais de la Culture et des arts d’Oran". Close to the former Sacred Heart Cathedral: see both together. |
 | Salle Maghreb (nightlife) | A central Oran hall with Andalusian, malouf and chaâbi evenings, indoors when the open-air theatre is too cold. | not published | [horizons.dz](https://www.horizons.dz/2026/02/horizons-dz-culture-onci-de-nombreux-chanteurs-a-laffiche/): February 2026: varied evenings announced here with Leila Borsali, Abbas Righi and Chaou; tickets sold online. | reported by a named publication | Programme by ONCI; only when something is on. |
+
+Qualities for places we have
+
+| Place | What | Evidence | How sure |
+|---|---|---|---|
+| Akid Lotfi Mediterranean Garden | view: true; kids: true; walk: true | [algerie360.com](https://www.algerie360.com/oran-le-jardin-mediterraneen-lincontournable-attraction-locale): 2018, updated 2019: the garden by the Akid Lotfi roundabout overlooks the bay of Oran; children’s attractions, pleasant for walking<br>[generationvoyage.fr](https://generationvoyage.fr/visiter-oran-faire-voir/): 2026: city park with children and couples, lawns, a fitness trail and an open view of the Mediterranean close by. | reported by a named publication |
 
 Ideas (nothing to publish: they feed the planner and the lists)
 

@@ -656,6 +656,40 @@
   }
  },
  {
+  "id": "57e4adf1-0ad8-4e38-9f33-cdb89841aff7",
+  "whole": true,
+  "set": {
+   "moments": {
+    "art": true,
+    "why": [
+     {
+      "on": "2026-12-31",
+      "from": "https://fr.wikipedia.org/wiki/Musée_national_des_Beaux-Arts_d'Alger",
+      "field": "art"
+     },
+     {
+      "on": "2026-12-31",
+      "from": "https://fr.wikipedia.org/wiki/Musée_national_des_Beaux-Arts_d'Alger",
+      "field": "notable"
+     },
+     {
+      "field": "view",
+      "from": "https://www.algerie360.com/halte-au-musee-des-beaux-arts-dalger/",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "terrace",
+      "from": "https://www.algerie360.com/halte-au-musee-des-beaux-arts-dalger/",
+      "on": "2026-12-31"
+     }
+    ],
+    "notable": true,
+    "view": true,
+    "terrace": true
+   }
+  }
+ },
+ {
   "id": "62f10e78-b8dc-5701-a6f0-b2dd90de0773",
   "whole": true,
   "set": {
@@ -692,6 +726,34 @@
     "nature": true,
     "kids": true,
     "play": true
+   }
+  }
+ },
+ {
+  "id": "dd1bb8f7-83c6-5e34-afda-f628e4d56496",
+  "whole": true,
+  "set": {
+   "moments": {
+    "why": [
+     {
+      "on": "2026-12-31",
+      "from": "https://www.openstreetmap.org/node/10278415600",
+      "field": "local_food"
+     },
+     {
+      "on": "2026-12-31",
+      "from": "https://www.openstreetmap.org/node/10278415600",
+      "field": "terrace"
+     },
+     {
+      "field": "view",
+      "from": "https://www.thestreetfoodguy.com/?p=19442",
+      "on": "2026-12-31"
+     }
+    ],
+    "terrace": true,
+    "local_food": true,
+    "view": true
    }
   }
  },
@@ -754,6 +816,46 @@
     "historic": true,
     "garden": true,
     "art": true
+   }
+  }
+ },
+ {
+  "id": "66db8580-84fe-5f23-a635-57aafc9934c2",
+  "whole": true,
+  "set": {
+   "moments": {
+    "sea": true,
+    "why": [
+     {
+      "on": "2026-12-31",
+      "from": "https://www.openstreetmap.org/way/372312720",
+      "field": "garden"
+     },
+     {
+      "on": "2026-12-31",
+      "from": "https://www.openstreetmap.org/way/372312720",
+      "field": "sea"
+     },
+     {
+      "field": "view",
+      "from": "https://www.algerie360.com/oran-le-jardin-mediterraneen-lincontournable-attraction-locale",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "kids",
+      "from": "https://www.algerie360.com/oran-le-jardin-mediterraneen-lincontournable-attraction-locale",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "walk",
+      "from": "https://www.algerie360.com/oran-le-jardin-mediterraneen-lincontournable-attraction-locale",
+      "on": "2026-12-31"
+     }
+    ],
+    "garden": true,
+    "view": true,
+    "kids": true,
+    "walk": true
    }
   }
  },
@@ -854,6 +956,34 @@
       "on": "2026-12-31"
      }
     ]
+   }
+  }
+ },
+ {
+  "id": "610343c8-f12b-5458-a4ba-6f6933b0be8d",
+  "whole": true,
+  "set": {
+   "moments": {
+    "why": [
+     {
+      "on": "2026-12-31",
+      "from": "https://fr.wikipedia.org/wiki/Edough",
+      "field": "nature"
+     },
+     {
+      "field": "view",
+      "from": "https://www.avygeo.com/fr/guide/afrique/algerie/6-annaba",
+      "on": "2026-12-31"
+     },
+     {
+      "field": "walk",
+      "from": "https://www.avygeo.com/fr/guide/afrique/algerie/6-annaba",
+      "on": "2026-12-31"
+     }
+    ],
+    "nature": true,
+    "view": true,
+    "walk": true
    }
   }
  },
