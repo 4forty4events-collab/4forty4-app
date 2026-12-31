@@ -25,6 +25,8 @@ const patterns = {
   'GitHub token': /gh[pousr]_[A-Za-z0-9]{30,}/,
 };
 const findings = [];
+// Compressed scripts (pack-scripts.mjs) cannot be read: scanning them would find nothing and say CLEAN.
+if (fs.existsSync(path.join(dist, '_headers')) && fs.readFileSync(path.join(dist, '_headers'), 'utf8').includes('pack-scripts.mjs')) findings.push('already packed: build again, then scan');
 const roles = {};
 for (const f of files) {
   const rel = path.relative(dist, f);

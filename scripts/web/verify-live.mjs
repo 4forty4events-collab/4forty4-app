@@ -5,6 +5,7 @@
 // fails, purge that file in the zone, or rebuild so the bundle name changes, and deploy again.
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 const origin = process.argv[2] ?? 'https://purday.app';
 const get = async (u, o) => { for (let i = 0; ; i++) { try { return await fetch(u, { ...o, signal: AbortSignal.timeout(30000) }); } catch (e) { if (i >= 3) throw e; await new Promise((s) => setTimeout(s, 3000 * (i + 1))); } } };
 const dir = path.resolve('dist/_expo/static/js/web');
@@ -18,6 +19,15 @@ for (const u of new Set([...wanted, ...local])) {
   const t = r.headers.get('content-type') ?? '';
   if (!r.ok || !/javascript/.test(t)) { bad++; console.log(`BAD ${u}: ${r.status} ${t} (cache ${r.headers.get('cf-cache-status')})`); }
 }
+// Compressed scripts (pack-scripts.mjs) must arrive whole, for a browser that takes Brotli and for one that does not.
+const rules = fs.existsSync('dist/_headers') ? fs.readFileSync('dist/_headers', 'utf8') : '';
+const packed = [...rules.matchAll(/^(\/_expo\/\S+\.js)\r?\n  Content-Encoding: br/gm)].map((m) => m[1]);
+for (const u of packed) for (const accept of ['br', 'identity']) {
+  const r = await get(origin + u, { headers: { 'accept-encoding': accept } }).catch(() => null);
+  const same = r && Buffer.from(await r.arrayBuffer().catch(() => new ArrayBuffer(0))).equals(zlib.brotliDecompressSync(fs.readFileSync(path.join('dist', u))));
+  if (!same) { bad++; console.log(`BAD ${u}: does not arrive whole (asked for ${accept})`); }
+}
+if (packed.length) console.log(`compressed scripts checked: ${packed.length}`);
 // The edge must not keep bundle paths (public/_headers: Cloudflare-CDN-Cache-Control: no-store).
 // Ask twice for a bundle name that does not exist: the second answer must not come from the edge cache.
 const probe = `${origin}/_expo/static/js/web/verify-missing-${Date.now()}.js`;

@@ -52,7 +52,7 @@
     "web": "cross-env NODE_OPTIONS=--max-old-space-size=4096 expo start --web",
     "test": "node scripts/test.mjs",
     "build:web": "expo export -p web --output-dir dist && node scripts/web/prepare-static.mjs dist && node scripts/web/link-languages.mjs dist",
-    "scan:web": "node scripts/web/secret-scan.mjs dist",
+    "scan:web": "node scripts/web/secret-scan.mjs dist && node scripts/web/pack-scripts.mjs dist",
     "verify:web": "node scripts/web/verify-live.mjs"
   },
   "private": true,
