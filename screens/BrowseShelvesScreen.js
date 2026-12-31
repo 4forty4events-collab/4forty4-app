@@ -8,9 +8,6 @@ import { useLocation } from '../providers/LocationProvider';
 import { discoveryService } from '../lib/discovery/services/discoveryService';
 import { DiscoveryList } from '../components/discovery/DiscoveryList';
 import { LazyShelf } from '../components/discovery/LazyShelf';
-import { Shelf } from '../components/discovery/Shelf';
-import { FeaturedHero } from '../components/discovery/FeaturedHero';
-import { TasteShelf } from '../components/taste/TasteShelf';
 import { CityShelf } from '../components/discovery/CityShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
 import { ComingUp } from '../components/events/ComingUp';
@@ -19,11 +16,9 @@ import { InlineDrop } from '../components/discovery/InlineDrop';
 import { OpenOutings } from '../components/coordination/OpenOutings';
 import { BlueprintShelf } from '../components/coordination/BlueprintShelf';
 import { RadarTeaserCard } from '../components/radar/RadarTeaserCard';
-import { RightNowPanel } from '../components/moment/RightNowPanel';
 import { MerchPromoCard } from '../components/merch/MerchPromoCard';
 import { TravelersRow } from '../components/social/TravelersRow';
 import { BrandLogo } from '../components/common/BrandLogo';
-import { getSeason } from '../lib/discovery/seasons';
 import { useUnreadCount } from '../lib/notifications/hooks';
 import { useActiveTravelers, useSuggestedExplorers } from '../lib/social/hooks';
 import { useAllUnread } from '../lib/social/groupHooks';
@@ -34,9 +29,18 @@ import { UnreadBadge } from '../components/ui/UnreadBadge';
 import { Icon } from '../components/ui/Icon';
 import { Sheet } from '../components/ui/Sheet';
 import { useDiscovery } from '../lib/discovery/hooks/useDiscovery';
-import { useMarketClock } from '../lib/moment/hooks';
 import { WelcomeIntro } from '../components/discovery/WelcomeIntro';
 import { useLocale } from '../providers/LocaleProvider';
+import { NextIdea } from '../components/experience/NextIdea';
+import { Tonight } from '../components/experience/Tonight';
+import { TopPicks } from '../components/experience/TopPicks';
+import { ReasonShelf } from '../components/experience/ReasonShelf';
+import { tasteCats } from '../components/taste/TasteNote';
+import { clockAt } from '../lib/moment/moment';
+import { useHome } from '../lib/experience/hooks';
+import { eventsTonight } from '../lib/experience/events';
+import { noteOpened } from '../lib/experience/memory';
+import { dayKey } from '../lib/experience/compose';
 
 const ADMIN_LINKS = [
   ['Add listing', 'ParseListingTest'],
@@ -68,6 +72,7 @@ const COUNTRY_L10N = {
 // Discover's top chips are LIVE FILTERS for the feed below (they no longer navigate to
 // a separate page). `null` key = All (shows the full curated experience); every other
 // key swaps the main list to a single filtered query and hides the curated shelves.
+const NONE = [];
 const FILTERS = [
   { key: 'all', label: 'discover.chipAll' },
   { key: 'today', label: 'discover.chipToday' },
@@ -78,6 +83,8 @@ const FILTERS = [
   { key: 'nightlife', label: 'discover.chipNightlife' },
   { key: 'trending', label: 'discover.chipTrending' },
 ];
+// Each shelf: its title, its note, and the full list behind "See all".
+const SHELF = { outdoor: ['home.outdoor', null, 'outdoor'], culture: ['home.culture', null, 'culture'], fun: ['home.fun', null, 'fun'], tables: ['xp.tables', 'xp.tablesB', 'kind-restaurant'], gems: ['discover.hiddenGems', 'xp.gemsB', 'gems'] };
 // What each kind of day out means in the catalogue, best known first.
 const KINDS = { outdoor: ['outdoor'], culture: ['culture', 'tourism'], fun: ['entertainment', 'sports'], restaurant: ['restaurant', 'cafe'], nightlife: ['nightlife'] };
 
@@ -101,7 +108,7 @@ function firstNameOf(session) {
 export default function BrowseShelvesScreen({ navigation }) {
   const { market, setMarket, needsOnboarding } = useMarket();
   const { session, profile } = useSession();
-  const { coords } = useLocation();
+  const { coords, request } = useLocation();
   const { data: unread = 0 } = useUnreadCount(session?.user?.id ?? null);
   const dmUnread = useAllUnread(session?.user?.id ?? null);
   const userId = session?.user?.id ?? null;
@@ -147,29 +154,20 @@ export default function BrowseShelvesScreen({ navigation }) {
   const { data: travelers = [] } = useActiveTravelers(market, userId, !userId || (suggestedFetched && suggested.length === 0));
   const explorers = suggested.length ? suggested : travelers;
   const explorersAreReasoned = suggested.length > 0;
-  const onPressItem = useCallback(
-    (item) => navigation.navigate('ListingDetail', { item }),
-    [navigation],
-  );
-
   const all = (list) => () => navigation.navigate('Places', { list });
-  // From noon to nine the time-aware panel has its own "Around you"; this shelf takes the other hours.
-  const hour = useMarketClock(market).getHours(); const nearShelf = coords && !(hour >= 12 && hour < 21);
 
   const mainQuery = useMemo(() => discoveryService.feed({ market, categories: null }), [market]);
-  const nearbyQuery = useMemo(() => discoveryService.nearby({ market, near: coords }), [market, coords]);
   const trendingQuery = useMemo(() => discoveryService.trending({ market }), [market]);
-  const outdoorQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.outdoor }), [market]);
-  const cultureQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.culture }), [market]);
-  const funQuery = useMemo(() => discoveryService.placesFor({ market, categories: KINDS.fun }), [market]);
-  const featuredQuery = useMemo(() => discoveryService.featured({ market }), [market]);
-  const gemsQuery = useMemo(() => discoveryService.hiddenGems({ market }), [market]);
   const todayQuery = useMemo(() => discoveryService.today({ market }), [market]);
-  const season = useMemo(() => getSeason(market), [market]);
-  const seasonalQuery = useMemo(
-    () => discoveryService.seasonal({ market, categories: season.categories }),
-    [market, season],
-  );
+  // Every section of the page is decided together (lib/experience), so none repeats another.
+  // "Another idea" sets the ones just shown aside and decides again.
+  const [passed, setPassed] = useState(NONE); const { items: todayItems } = useDiscovery(todayQuery, { staleTime: 120_000 });
+  const todayEvents = useMemo(() => (todayItems ?? []).filter((e) => e.kind === 'event'), [todayItems]);
+  const { home, now, here, taste, personal, isError: homeDown } = useHome(market, { events: passed.length ? NONE : todayEvents, skip: passed, enabled: filter === 'all' });
+  const tonightEvents = useMemo(() => eventsTonight(todayEvents, now).filter((e) => !home?.ideas.some((r) => r.item.id === e.id)), [todayEvents, now, home]);
+  const another = () => setPassed((p) => { const ids = (home?.ideas ?? []).map((r) => r.item.id); return p.length > 60 ? ids : [...p, ...ids]; });
+  const onPressItem = useCallback((item) => { if (personal && item?.kind !== 'event') noteOpened(item?.id, dayKey(now)); navigation.navigate('ListingDetail', { item }); }, [navigation, personal, now]);
+  const row = { now, located: here.located, personal, onPressItem };
 
   // Which query the main list renders, driven by the active top-chip filter. `all`
   // shows the general feed under the full curated header; the rest are single filtered
@@ -234,7 +232,7 @@ export default function BrowseShelvesScreen({ navigation }) {
   const greetEl = (
     <View style={styles.greet}>
       <AppText variant="body" color={colors.textLo}>{t(part.greeting)}{firstName ? `, ${firstName}` : ''}</AppText>
-      <AppText variant="display" accessibilityRole="header" style={isDesktop && styles.headlineDesk}>{t('home.headline', { when: t(`home.${part.key}`), city: place.city })}</AppText>
+      <AppText variant="display" accessibilityRole="header" style={isDesktop && styles.headlineDesk}>{t('home.headline', { when: t(`home.${part.key}`), city: here.city ? t(`city.${here.city}`) : place.city })}</AppText>
     </View>
   );
   const searchEl = (
@@ -293,8 +291,8 @@ export default function BrowseShelvesScreen({ navigation }) {
 
     </>
   );
-  const featuredEl = isAll && !catalogUnreachable
-    ? <FeaturedHero query={todayQuery} fallbackQuery={featuredQuery} onPressItem={onPressItem} wide={isDesktop} />
+  const featuredEl = isAll && !catalogUnreachable && !(homeDown && !home)
+    ? <NextIdea rows={home?.ideas} now={now} sunset={home?.sunset} personal={personal} onPressItem={onPressItem} onAnother={another} wide={isDesktop} />
     : null;
 
   // First visit (guest, nothing chosen yet): a welcome with three real entry points
@@ -336,36 +334,29 @@ export default function BrowseShelvesScreen({ navigation }) {
         <>
       {/* Curated shelves. Only Daily Pulse mounts eagerly; the rest lazy-mount near the fold. */}
       <View style={styles.shelves}>
-        <RightNowPanel market={market} onPressItem={onPressItem} onPlan={() => navigation.navigate('Now')} onAround={() => navigation.navigate('Nearby')} />
+        {home ? <Tonight night={home.night} events={tonightEvents} now={now} located={here.located} personal={personal} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Picks', { list: 'tonight' })} /> : null}
+        {home?.day.length >= 3 ? <ReasonShelf {...row} rows={home.day} title={t(`dp.h_${home.part}`)} subtitle={t('dp.sub', { time: clockAt(now) })} onSeeAll={() => navigation.navigate('Now')} /> : null}
+        <TopPicks cards={home?.picks} onOpen={(list) => navigation.navigate('Picks', { list })} />
         <ComingUp market={market} onPressEvent={onPressItem} onSeeAll={() => navigation.navigate('DailyPulse')} />
         <LazyShelf estHeight={260}><View style={{ paddingHorizontal: gutter }}><InlineDrop market={market} /></View></LazyShelf>
 
         {/* For you: guests and members, from what they really save, plan and open (lib/taste). */}
-        <LazyShelf><TasteShelf market={market} coords={coords} onPressItem={onPressItem} /></LazyShelf>
-        {nearShelf && (
-          <LazyShelf>
-            <Shelf title={t('discover.aroundYou')} subtitle={t('discover.shortWalk')} query={nearbyQuery} onPressItem={onPressItem} onSeeAll={() => navigation.navigate('Nearby')} />
-          </LazyShelf>
-        )}
-
-        {/* Rating weighed by how many people gave it, so that is what the title says. */}
-        <LazyShelf estHeight={320}><Shelf onSeeAll={all('loved')} title={t('home.loved')} subtitle={t('home.lovedB')} query={trendingQuery} variant="poster" onPressItem={onPressItem} /></LazyShelf>
-
-        <LazyShelf><Shelf onSeeAll={all('outdoor')} title={t('home.outdoor')} query={outdoorQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf onSeeAll={all('culture')} title={t('home.culture')} query={cultureQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf onSeeAll={all('fun')} title={t('home.fun')} query={funQuery} onPressItem={onPressItem} /></LazyShelf>
+        {home?.foryou.length >= 3 ? <LazyShelf><ReasonShelf {...row} rows={home.foryou} title={t('taste.shelfTitle')} subtitle={t(`taste.shelfSub_${taste.why}`, { cats: tasteCats(taste, t, language) })} /></LazyShelf> : null}
+        {/* Close by is its own list, and only with the person's location. */}
+        {home?.around.length >= 3 ? <LazyShelf><ReasonShelf {...row} rows={home.around} title={t('discover.aroundYou')} subtitle={t('discover.shortWalk')} onSeeAll={() => navigation.navigate('Nearby')} /></LazyShelf>
+          : home && !coords ? <Pressable onPress={() => request?.()} accessibilityRole="button" style={[styles.locate, { marginHorizontal: gutter }]}><Icon name="pin" size={18} color={colors.accent2} /><AppText variant="label" color={colors.accent2}>{t('dp.locate')}</AppText></Pressable> : null}
+        {(home?.shelves ?? NONE).map((s) => (
+          <LazyShelf key={s.key}><ReasonShelf {...row} rows={s.rows} title={t(SHELF[s.key][0])} subtitle={SHELF[s.key][1] ? t(SHELF[s.key][1]) : undefined} onSeeAll={all(SHELF[s.key][2])} /></LazyShelf>
+        ))}
         <LazyShelf estHeight={300}><CityShelf market={market} onPick={(c) => navigation.navigate('Places', { list: `city-${c}` })} /></LazyShelf>
         <LazyShelf estHeight={300}><TripMakers market={market} onOpen={(o) => navigation.navigate('Organiser', { organiserId: o.id })} onSeeAll={() => navigation.navigate('Organisers', { group: 'trips' })} /></LazyShelf>
 
         <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>
 
-        <LazyShelf><Shelf onSeeAll={all('gems')} title={t('discover.hiddenGems')} subtitle={t('discover.underrated')} query={gemsQuery} onPressItem={onPressItem} /></LazyShelf>
-        <LazyShelf><Shelf onSeeAll={all('season')} title={t(`discover.${season.key}`)} subtitle={t(`discover.${season.key}Sub`)} query={seasonalQuery} onPressItem={onPressItem} /></LazyShelf>
-
         <LazyShelf estHeight={320}>
           <View style={styles.block}>
             <AppText variant="title" accessibilityRole="header" style={[styles.blockTitle, { paddingHorizontal: gutter }]}>{t('home.byKind')}</AppText>
-            <VibeCollections market={market} onPick={(category) => navigation.navigate('Places', { list: `kind-${category}` })} />
+            <VibeCollections market={market} used={home?.used} onPick={(category) => navigation.navigate('Places', { list: `kind-${category}` })} />
           </View>
         </LazyShelf>
 
@@ -465,6 +456,6 @@ const styles = StyleSheet.create({
   adminChip: { paddingVertical: 8, paddingHorizontal: space.md, borderRadius: radius.sm, borderWidth: 1, borderColor: colors.line },
 
   shelves: { marginTop: space.xxl },
-  block: { marginBottom: space.xxl },
+  block: { marginBottom: space.xxl }, locate: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 44, marginBottom: space.xl },
   blockTitle: { marginBottom: space.sm },
 });

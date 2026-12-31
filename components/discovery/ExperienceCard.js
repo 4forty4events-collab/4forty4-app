@@ -82,6 +82,7 @@ export function ExperienceCard({ item, onPress, width, imageHeight, onAddToTrip,
       <View style={styles.words}>
         {status ? <EventStatus status={status} style={styles.status} /> : null}
         <AppText variant="heading" numberOfLines={2}>{item.title}</AppText>
+        {item.why ? <AppText variant="label" color={colors.accent} numberOfLines={1}>{item.why}</AppText> : null}
         <AppText variant="meta" color={colors.textLo} numberOfLines={1}>{[kind, where].filter(Boolean).join(' · ')}</AppText>
         {item.rating != null || distance || price ? (
           <View style={styles.facts}>

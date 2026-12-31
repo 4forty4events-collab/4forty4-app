@@ -3,7 +3,7 @@ import { View, Pressable, StyleSheet } from 'react-native';
 import { AppText, colors, space, radius, useLayout, columnsFor } from '../../lib/theme';
 import { CATEGORY_COLORS } from '../../lib/categories';
 import { useCategoryFacets } from '../../lib/discovery/hooks/useCategoryFacets';
-import { useDayPlaces } from '../../lib/moment/hooks';
+import { useExperiencePool } from '../../lib/experience/hooks';
 import { qualityScore } from '../../lib/architect/select';
 import { useLocale } from '../../providers/LocaleProvider';
 import { CoverImage } from '../ui/CoverImage';
@@ -11,12 +11,12 @@ import { CoverImage } from '../ui/CoverImage';
 // The catalogue's index: every kind of place we have, how many, and one of them in a photo. The
 // photo is a real place of that kind in this city and its name is written under it, never a stock
 // picture; a kind with no photo keeps its colour. Nothing extra is loaded to choose it.
-export function VibeCollections({ market, onPick }) {
+export function VibeCollections({ market, onPick, used }) {
   const { t } = useLocale();
   const { gutter, contentW, isDesktop } = useLayout();
   const { data: facets = [] } = useCategoryFacets(market);
-  const { data: known } = useDayPlaces(market);
-  const faces = useMemo(() => { const m = {}; for (const p of known ?? []) { if (!p.imageUrl) continue; const s = qualityScore(p); if (!m[p.category] || m[p.category].s < s) m[p.category] = { s, p }; } return m; }, [known]);
+  const { data: known } = useExperiencePool(market);
+  const faces = useMemo(() => { const m = {}; for (const p of known ?? []) { if (!p.imageUrl || used?.has(p.id)) continue; const s = qualityScore(p); if (!m[p.category] || m[p.category].s < s) m[p.category] = { s, p }; } return m; }, [known, used]);
   if (!facets.length) return null;
   const inner = contentW - gutter * 2;
   const cols = columnsFor(inner, isDesktop ? 220 : 150, space.md, 6);
