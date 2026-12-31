@@ -27,9 +27,10 @@ assert.ok(![...names(run({ who: 'date' }))].includes('Bowling City')); const bd 
 const fam = run({ who: 'family' }); assert.ok(names(fam).has('Parc des enfants')); assert.ok(names(run({ who: 'family', occasion: 'birthday' })).has('Parc des enfants')); assert.ok(names(run({ occasion: 'visitors' })).has('Palais du Bey')); const fd = run({ occasion: 'first_date', who: 'date', start: '14:00', hours: 5 }); assert.ok(fd.every((p) => p.stops.length <= 3 && p.stops[0].item.category === 'cafe'), 'a first date starts with a coffee');
 // The same request can be reshuffled; the same seed gives the same plan.
 assert.ok(new Set(run({ who: 'date' }).map((p) => p.stops.map((s) => s.item.id).join())).size > 3); assert.deepEqual(planDay(city, { ...base, who: 'date' }, { rng: seeded('a') }).stops.map((s) => s.item.id), planDay(city, { ...base, who: 'date' }, { rng: seeded('a') }).stops.map((s) => s.item.id));
-// No one and nothing named: the everyday planner answers, unchanged.
-assert.equal(planDay(city, base, { rng: seeded('a') }).occasion, undefined); assert.equal(profileFor({}), null);
-assert.equal(profileFor({ centre: { key: 'oran' } }).key, 'visitors'); assert.equal(profileFor({ centre: { key: 'algiers' } }), null); assert.equal(profileFor({ centre: { key: 'oran' }, who: 'date' }).key, 'date');
+// No one and nothing named: an everyday outing, from the same engine.
+assert.equal(planDay(city, base, { rng: seeded('a') }).occasion, 'everyday'); assert.equal(profileFor({}).key, 'everyday');
+assert.equal(profileFor({ vibe: 'nightlife' }).key, 'night'); assert.notEqual(profileFor({ vibe: 'nightlife', who: 'family' }).key, 'night');
+assert.equal(profileFor({ centre: { key: 'oran' } }).key, 'visitors'); assert.equal(profileFor({ centre: { key: 'algiers' } }).key, 'everyday'); assert.equal(profileFor({ centre: { key: 'oran' }, who: 'date' }).key, 'date');
 // A place closed at that hour is never proposed; one that never says is said.
 const shut = city.map((c) => (c.title === 'Belvédère du Port' ? { ...c, hours: Object.fromEntries(Object.keys(all).map((d) => [d, 'Closed'])) } : c)); assert.ok(!planDay(shut, { ...base, who: 'date' }, { rng: seeded('s') }).stops.some((s) => s.item.title === 'Belvédère du Port'));
 const p1 = run({ who: 'date' })[0]; assert.ok(p1.limits.some((l) => l.k === 'mood') || p1.stops.filter((s) => s.role === 'meal').every((s) => s.why.length));
@@ -48,3 +49,12 @@ const lq = listQuery(listOf('city-oran', 'DZ'), { market: 'DZ' }); assert.equal(
 // A place known only by its category cannot carry a day.
 assert.ok(!run({ occasion: 'visitors' }).some((p) => p.stops.some((s) => s.why?.[0]?.how === 'kind')));
 console.log('occasion: all passed');
+// A concert that evening is worth the evening, with dinner before it when there is time.
+const gig = { kind: 'event', id: 'gig', title: 'Concert', category: 'music_event', market: 'DZ', startTime: '2027-01-02T19:00:00Z', endTime: '2027-01-02T21:00:00Z', latitude: city[0].latitude, longitude: city[0].longitude, price: 500 }; const nights = Array.from({ length: 30 }, (_, i) => planDay([...city, gig], { ...base, date: '2027-01-02', start: '18:30', hours: 5, who: 'friends' }, { rng: seeded(`g${i}`) })); assert.ok(nights.filter((p) => p.stops.some((s) => s.item.id === 'gig' && s.arrive === 1200)).length >= 10, 'concerts are met'); nights.forEach((p) => p.stops.reduce((t, s) => { assert.ok(s.arrive >= t); return s.leave; }, 0));
+console.log('occasion: concerts passed');
+// Reopened from its own link, a plan is the same plan: hours, lengths and warnings.
+for (const who of [null, 'date', 'friends', 'family']) for (let i = 0; i < 12; i += 1) { const ask = { ...base, start: i % 2 ? '18:30' : '10:00', hours: i % 2 ? 5 : 8, who, vibe: 'surprise', currency: 'DZD' }; const p = planDay(city, ask, { rng: seeded(`r${i}`) }); if (!p.stops.length) continue; const sp = specFromParams(outingParams({ ...ask, at: p.stops.map((s) => s.arrive), stay: p.stops.map((s) => s.leave - s.arrive) }, p.stops.map((s) => s.item))); const q = layOut(p.stops.map((s) => s.item), { ...sp, near: null }); assert.deepEqual(q.stops.map((s) => [s.arrive, s.leave]), p.stops.map((s) => [s.arrive, s.leave])); assert.deepEqual(q.limits.filter((l) => l.k === 'mood'), p.limits.filter((l) => l.k === 'mood')); }
+console.log('occasion: reopened plans passed');
+// Every reason a stop can carry, and every kind of outing, has its words in each language.
+{ const fs = await import('node:fs'); const keys = new Set(Object.values(PROFILES).flatMap((p) => Object.keys(p.want))); for (const l of ['en', 'fr', 'ar']) { const t = fs.readFileSync(`lib/i18n/strings.${l}.js`, 'utf8'); const oc = t.slice(t.indexOf('\n  oc: {'), t.indexOf('\n  },', t.indexOf('\n  oc: {'))); for (const k of keys) assert.ok(oc.includes(`w_${k}:`), `${l}: w_${k}`); for (const k of [...Object.keys(PROFILES), 'chill', 'outdoors']) assert.ok(oc.includes(`l_${k}:`), `${l}: l_${k}`); } }
+console.log('occasion: words passed');

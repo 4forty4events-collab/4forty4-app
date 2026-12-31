@@ -14,6 +14,8 @@ import { specFromParams, decodeStops, encodeStops, outingParams } from '../lib/a
 import { getOutingNear } from '../lib/architect/outingNear';
 import { outingTitle } from '../lib/architect/intents';
 import { createGroupTrip, addTripItems, setTripBudget } from '../lib/coordination/coordinationRepository';
+import { useTaste } from '../lib/taste/useTaste';
+import { notePlanned, plannedLately } from '../lib/experience/memory';
 import { AppText, colors, space, radius } from '../lib/theme';
 import { Icon } from '../components/ui/Icon';
 import { Button } from '../components/ui/Button';
@@ -66,7 +68,7 @@ export default function OutingResultScreen({ route, navigation }) {
     const sp = specFromParams(p, { near: getOutingNear() });
     const title = sp.occasion && sp.occasion !== 'visitors' ? t(`pl.o_${sp.occasion}`) : language === 'en' ? outingTitle(sp.who, sp.vibe) : t('arch.titleTpl', { vibe: t(`arch.tv_${sp.vibe}`), who: t(`arch.tw_${sp.who ?? 'none'}`) }).trim();
     last.current = { spec: { ...sp, title }, lang: language }; return last.current.spec;
-  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, p.city, language]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [p.vibe, p.budget, p.when, p.who, p.cur, p.m, p.near, p.d, p.t, p.h, p.n, p.occ, p.city, p.walk, p.in, language]); // eslint-disable-line react-hooks/exhaustive-deps
   const initialStops = useRef(decodeStops(p.stops));
   const userId = session?.user?.id ?? null;
 
@@ -75,7 +77,7 @@ export default function OutingResultScreen({ route, navigation }) {
   const [error, setError] = useState(null);
   const [saving, setSaving] = useState(false);
 
-  const seen = useRef(new Set()); const round = useRef(0);
+  const { enabled: personal } = useTaste(); const lately = useRef(null); const seen = useRef(new Set()); const round = useRef(0);
   const compose = useCallback(async () => {
     setLoading(true);
     setError(null);
@@ -87,8 +89,9 @@ export default function OutingResultScreen({ route, navigation }) {
         initialStops.current = [];
         if (!r.picked.length) { setError(t('arch.linkGone')); setResult(null); return; }
       } else {
-        r = await composeOuting(spec, normalizeVenue, normalizeEvent, { exclude: seen.current, round: round.current });
-        round.current += 1; made.current = outingParams({ ...spec, ...r.req, at: r.stops.map((x) => x.arrive) }, r.picked); if (r.picked.length) navigation.setParams(made.current);
+        const today = ymd(new Date()); lately.current ??= personal ? await plannedLately(today) : new Set(); // read once, so trying again is judged the same way
+        r = await composeOuting(spec, normalizeVenue, normalizeEvent, { exclude: seen.current, stale: lately.current, round: round.current }); if (personal) notePlanned(r.picked.map((x) => x.id), today);
+        round.current += 1; made.current = outingParams({ ...spec, ...r.req, at: r.stops.map((x) => x.arrive), stay: r.stops.map((x) => x.leave - x.arrive) }, r.picked); if (r.picked.length) navigation.setParams(made.current);
       }
       r.picked.forEach((x) => seen.current.add(`${x.kind}-${x.id}`));
       setResult(r);
@@ -131,7 +134,7 @@ export default function OutingResultScreen({ route, navigation }) {
     const lines = stops.map((x) => `${hhmm(x.arrive)} ${x.item.title}`).join('\n');
     const money = cost.perPerson ? t('pl.total', { p: formatMoney(cost.perPerson, cur) }) : t('pl.none');
     // The link reopens these stops; it never includes a position.
-    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, ...req, near: null, at: stops.map((x) => x.arrive) }, picks)).toString()}`;
+    const url = `https://purday.app/outing?${new URLSearchParams(outingParams({ ...spec, ...req, near: null, at: stops.map((x) => x.arrive), stay: stops.map((x) => x.leave - x.arrive) }, picks)).toString()}`;
     shareContent({ title: spec.title, text: `${t('arch.plannedOn', { t: spec.title })}\n${dayText}\n${lines}\n${money}`, url });
   };
 
@@ -159,7 +162,7 @@ export default function OutingResultScreen({ route, navigation }) {
         <View style={styles.center}>
           <AppText variant="title" style={styles.centerText}>{t('pl.nothing')}</AppText>
           <AppText variant="body" color={colors.textLo} style={styles.centerText}>
-            {t('pl.nothingB')}
+            {result?.limits?.find((l) => /None$/.test(l.k)) ? limitText(result.limits.find((l) => /None$/.test(l.k))) : t('pl.nothingB')}
           </AppText>
           <Button label={t('arch.adjust')} variant="secondary" full={false} onPress={() => leave(navigation, 'Architect')} />
         </View>

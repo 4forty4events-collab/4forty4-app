@@ -54,7 +54,7 @@ export default function ArchitectScreen({ navigation, route }) {
   // Budget is a free-form estimate; the presets are quick-fills for the same field.
   const [budgetText, setBudgetText] = useState(String(presets[1].value));
   const budgetValue = parseInt(budgetText, 10) || 0;
-  const [nearMe, setNearMe] = useState(!!coords);
+  const [nearMe, setNearMe] = useState(!!coords); const [walk, setWalk] = useState(false); const [indoor, setIndoor] = useState(false);
 
   const toggleNear = () => {
     if (!nearMe && !coords) { request?.(); }
@@ -65,7 +65,7 @@ export default function ArchitectScreen({ navigation, route }) {
     // The address carries only the choices; a position never goes into a URL.
     setOutingNear(nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null);
     navigation.navigate('OutingResult', outingParams({
-      market, budget: budgetValue, currency, who, vibe, date, start, hours, people: who === 'solo' ? 1 : people, occasion,
+      market, budget: budgetValue, currency, who, vibe, date, start, hours, people: who === 'solo' ? 1 : people, occasion, walk, indoor,
       near: nearMe && coords ? true : null, city: market === 'DZ' && !(nearMe && coords) && city !== 'algiers' ? city : null,
     }));
   };
@@ -149,6 +149,12 @@ export default function ArchitectScreen({ navigation, route }) {
           {presets.map((b) => (
             <Chip key={b.value} label={b.label} selected={budgetValue === b.value} onPress={() => setBudgetText(String(b.value))} />
           ))}
+        </View>
+
+        <AppText variant="heading" style={styles.label}>{t('pl.limitsQ')}</AppText>
+        <View style={[styles.wrap, { marginBottom: space.base }]}>
+          <Chip label={t('pl.onFoot')} selected={walk} onPress={() => setWalk(!walk)} />
+          <Chip label={t('pl.indoor')} selected={indoor} onPress={() => setIndoor(!indoor)} />
         </View>
 
         <TouchableOpacity style={[styles.nearRow, nearMe && styles.nearRowOn]} onPress={toggleNear} activeOpacity={0.8} accessibilityRole="switch" aria-checked={nearMe} accessibilityLabel={t('arch.nearMe')}>

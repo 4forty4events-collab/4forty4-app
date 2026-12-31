@@ -1,0 +1,77 @@
+# The experience engine (31 December 2026)
+
+What changed in how Purday chooses places, and how it was measured. Branch `feature/experience`; preview only.
+
+## How it was tested
+
+- **ChatGPT scenarios tested: 0.** OpenAI's terms do not allow automated extraction, and the owner stopped the browser work on 28 December. Nothing here is a comparison with ChatGPT's answers. (61 requests were collected on 28 December: requests only, no answers.)
+- **Alternative benchmark, run in full:** 1,786 different outing requests (19 reasons, 19 places, 6 times of day, varied budgets, and "on foot" or "indoors" on some) and 100 "best places for…" questions (8 kinds, 10 cities). Each was asked of the planner as it was before, and of the new one.
+- **The judge is a set of fixed rules** (`tools/experience/judge.mjs`), separate from the engine's own scoring and the same for before and after: a plan was given, enough in it, nothing odd, open or at least half with known hours, a meal at mealtime, suits the reason, within budget, varied, no fast food on a romantic evening, on foot when asked, indoors when asked, no viewpoint in the dark, nothing unsuitable for children.
+- It is written by the same hands as the engine and judges facts, not charm. **No real person has judged these plans.**
+
+Run again: `node tools/experience/bench.mjs after`, `… after-evening --evening`, `node tools/experience/bench-lists.mjs`, `node tools/experience/week-of-plans.mjs`, `node tools/experience/home-after.mjs` then `node tools/experience/repeat.mjs before after`.
+
+## Results
+
+Share of requests where every rule was met:
+
+| | Before | New engine, today's data | New engine + the evening places waiting for approval |
+|---|---|---|---|
+| All 1,786 requests | 30% | 46% | 58% |
+| Algiers and its areas | 50% | 81% | 85% |
+| Oran | 12% | 14% | 65% |
+| Constantine | 3% | 3% | 67% |
+| Annaba | 0% | 0% | 36% |
+| Béjaïa | 14% | 14% | 22% |
+| Tipaza | 19% | 19% | 19% |
+| Tlemcen | 4% | 4% | 18% |
+| Boumerdès | 19% | 16% | 16% |
+| Sétif | 0% | 0% | 7% |
+| Tizi Ouzou | 1% | 1% | 3% |
+| A night out with friends | 5% | 45% | 63% |
+| Romantic day for two | 33% | 44% | 60% |
+| On foot | 12% | 40% | 51% |
+| Rain | 17% | 44% | 58% |
+
+"Best places for…" questions answered well: **13 of 100 before, 43 now, 53 with the evening places**. ("Before" is the closest list the live site has for the question, in its order.) Below three real candidates no list is shown: 54 of the 100 today, mostly in the smaller cities.
+
+Repetition on Discover (one device, 7 days, 4 visits a day, live catalogue):
+
+| | Before | Now |
+|---|---|---|
+| Cards shown twice on one screen | 10.3 | 0.1 |
+| Same places as the day before | 97% | 22% |
+| Different places in a week | 65 | 205 |
+| Places present on every visit | 32 | 3 |
+| Mean rating (weighed by votes) | 4.41 | 4.38 |
+| Lowest rating shown | 3.95 | 4.05 |
+
+Repetition in plans (12 people, ten different outings each): the same place came back in 29% of stops, now 13%; mean rating 4.54, now 4.49.
+
+## What was weak, and what was changed
+
+| Weakness found | Change |
+|---|---|
+| Discover's sections did not know what the others showed | The page is decided as one: a place appears once, with its reason |
+| Nearest and most voted places won every day | Ratings are pulled to the average when votes are few, and more votes never add points; places turn day by day among equally good ones; what this device has just shown steps back |
+| "What's open tonight" and "somewhere to discover" were mixed | Two sections: **Your next idea** and **Tonight** (published hours only; night places without hours are listed apart as "call first") |
+| A night out was planned without night places; a romantic evening without dinner | Night and everyday outings have their own shape; dinner is part of an evening; a concert that evening is worth the evening, with dinner before it when there is time |
+| Viewpoints after dark, gardens in the rain, plans needing a car | No unlit viewpoint after dark; new choices "On foot only" and "Stay indoors" |
+| No reason given for a list | Eight top-pick lists, each place with the evidence for it; a list with fewer than three real candidates is not shown |
+| The same places in every plan | The planner remembers, on the device only, what it proposed lately |
+| A plan reopened from its link could differ slightly | The link now carries the length of each visit too |
+
+Not kept or sent: the memory is place ids and days on the device, off when personalised suggestions are off.
+
+## Evening places waiting for approval
+
+36 places and 16 corrections, written by hand from the venues' own sites (hotel restaurants, bars and lounges in Algiers, Oran, Annaba, Constantine) and from OpenStreetMap (restaurants with recorded hours). Every hour and trait has its source. Nothing from Google. `tools/experience/evening-places.mjs` is the list; `evening-build.mjs` checks it and writes the publish and rollback files; `evening-rehearse.mjs` proved both on the local copy (identical fingerprint after rollback). None has a photo yet.
+
+## Limits
+
+- Tizi Ouzou, Sétif, Boumerdès, Tlemcen, Tipaza and Béjaïa remain thin: few places publish hours at all. The engine cannot fix that.
+- After 21:00, outside Algiers and Oran, there is often nothing that can be confirmed.
+- Most restaurants say nothing about their setting, so "romantic" rests on few places, and the plan says so.
+- OpenStreetMap hours are what a volunteer recorded, some years ago. They are shown as such, not as confirmed.
+- Ten places still make up about 46% of all stops in Algiers plans across the benchmark (45% before): there are few sights with good evidence. Memory spreads them for one person, not across everybody.
+- Boumerdès scores slightly lower than before (19% to 16%).

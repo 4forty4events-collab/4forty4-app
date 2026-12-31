@@ -19,7 +19,9 @@ assert.ok(run({}).every((p) => p.cost.unknown === p.stops.filter((s) => s.cost.a
 assert.equal(D.priceOf({ pricePerPerson: 0, priceEstimated: true }).kind, 'unknown'); assert.equal(D.priceOf({ pricePerPerson: 0 }).kind, 'free');
 // same request, same plan; the next try differs
 const a = D.planDay(city, base, { rng: D.seeded('x'), menus }); assert.deepEqual(a.stops.map((s) => s.item.id), D.planDay(city, base, { rng: D.seeded('x'), menus }).stops.map((s) => s.item.id));
-const again = D.layOut(a.stops.map((s) => s.item), base, { menus }); assert.deepEqual(again.stops.map((s) => s.arrive), a.stops.map((s) => s.arrive), 'a reopened link keeps its times'); assert.equal(again.cost.perPerson, a.cost.perPerson);
+const again = D.layOut(a.stops.map((s) => s.item), { ...base, at: a.stops.map((s) => s.arrive) }, { menus }); assert.deepEqual(again.stops.map((s) => s.arrive), a.stops.map((s) => s.arrive), 'a reopened link keeps its times'); assert.equal(again.cost.perPerson, a.cost.perPerson);
+// an older link has no times of its own: the everyday layout gives them, the same each time
+const plainA = D.planDay(city, { ...base, plain: true }, { rng: D.seeded('x'), menus }); assert.deepEqual(D.layOut(plainA.stops.map((s) => s.item), base, { menus }).stops.map((s) => s.arrive), plainA.stops.map((s) => s.arrive));
 // an event is met at its own hour
 const ev = { kind: 'event', id: 'e1', title: 'Concert', category: 'music_event', market: 'DZ', startTime: '2027-01-02T19:00:00Z', endTime: '2027-01-02T21:00:00Z', latitude: 36.772, longitude: 3.052, price: 500 };
 const withEv = Array.from({ length: 60 }, (_, i) => D.planDay([...city, ev], { ...base, start: '18:30', hours: 5 }, { rng: D.seeded(`e${i}`), menus })).filter((p) => p.stops.some((s) => s.item.id === 'e1')); assert.ok(withEv.length); assert.ok(withEv.every((p) => p.stops.find((s) => s.item.id === 'e1').arrive === 1200));
