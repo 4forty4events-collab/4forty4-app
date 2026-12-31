@@ -50,15 +50,16 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
           <Pressable key={s.item.id} onPress={() => onPressItem(s.item)} accessibilityRole="link" style={({ pressed }) => [styles.stop, isDesktop && styles.stopDesk, pressed && { opacity: 0.8 }]}>
             <CoverImage uri={s.item.imageUrl} style={isDesktop ? styles.stopImgDesk : styles.stopImg} fallbackColor={CATEGORY_COLORS[s.item.category] ?? CATEGORY_COLORS.other} />
             <View style={{ flex: 1, minWidth: 0, gap: 2 }}>
-              <AppText variant="label" color={colors.accent2}>{`${hhmm(s.arrive)} · ${t(`wish.w_${plan.stops[i].want}`)}`}</AppText>
+              <AppText variant="label" color={colors.accent2}>{`${hhmm(s.arrive)} · ${plan.stops[i].want ? t(`wish.w_${plan.stops[i].want}`) : t(`oc.r_${s.role === 'meal' ? (s.arrive < 16 * 60 ? 'lunch' : 'dinner') : s.role}`)}`}</AppText>
               <AppText variant="heading" numberOfLines={2}>{s.item.title}</AppText>
               <AppText variant="meta" color={colors.textLo}>{[s.travel ? t(s.travel.how === 'walk' ? 'now.walk' : 'wish.ride', { n: s.travel.mins }) : null, t(s.open.state === 'open' ? 'wish.openThen' : 'dp.hours')].filter(Boolean).join(' · ')}</AppText>
             </View>
           </Pressable>
         ))}
       </View>
+      {plan.spec && plan.relaxed?.includes('area') ? <AppText variant="meta" color={colors.textLo}>{t('wish.planWider')}</AppText> : null}
       {total?.unknown || u.budget != null ? <AppText variant="meta" color={colors.textLo}>{t('wish.planPrice')}</AppText> : null}
-      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ vibe: 'surprise', market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), at: plan.stops.map((s) => s.arrive), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: u.who, occasion: u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
+      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ vibe: plan.spec?.vibe ?? 'surprise', walk: plan.spec?.walk, indoor: plan.spec?.indoor, stay: plan.spec ? L.stops.map((s) => s.leave - s.arrive) : undefined, market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), at: plan.stops.map((s) => s.arrive), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: plan.spec ? plan.spec.who : u.who, occasion: plan.spec ? plan.spec.occasion : u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
     </View>
   );
 }
