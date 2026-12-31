@@ -10,9 +10,12 @@
 //   - The one exception: photos the person chose to keep offline (Available offline
 //     writes them to IMG_CACHE). Only those are answered from the cache; every other
 //     image goes straight to the network as before.
-const VERSION = 'purday-v3'; // v3: drops any page that v2 stored under a bundle's name
+const VERSION = 'purday-v4'; // v4: drops any script v3 stored that cannot be read (see readable)
 const IMG_CACHE = 'purday-offline-img-v1';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
+
+// A script that arrives still packed, or cut short, is not text: it is used once at most, never kept.
+const readable = (url, res) => (url.pathname.endsWith('.js') ? res.arrayBuffer().then((b) => { new TextDecoder('utf-8', { fatal: true }).decode(b); return b.byteLength > 0; }) : Promise.resolve(true));
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -59,7 +62,7 @@ self.addEventListener('fetch', (event) => {
       caches.match(req).then((hit) => hit || fetch(req).then((res) => {
         // A missing file comes back as the app's page (status 200): never keep that as a bundle.
         const isPage = /text\/html/.test(res.headers.get('content-type') || '');
-        if (res.ok && !isPage) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
+        if (res.ok && !isPage) { const copy = res.clone(); readable(url, res.clone()).then((fine) => fine && caches.open(VERSION).then((c) => c.put(req, copy))).catch(() => {}); }
         return res;
       })),
     );

@@ -12,6 +12,7 @@ import { defaultCurrency } from '../../lib/plans';
 import { outingParams } from '../../lib/architect/outingLink';
 import { AREAS, areaName } from '../../lib/search/areaList';
 import { intlLocale } from '../../lib/i18n/intl';
+import { happens } from '../../lib/search/useWish';
 import { stationName } from '../../lib/travel/stations';
 import { useLocale } from '../../providers/LocaleProvider';
 import { EventRow } from '../events/EventRow';
@@ -26,7 +27,7 @@ const dayOf = (date, language) => new Intl.DateTimeFormat(intlLocale(language), 
 export function wishChips(u, { t, language, market, area }) {
   const out = u.wants.map((w) => [`want:${w}`, t(`wish.w_${w}`)]); const add = (k, label) => out.push([k, label]);
   if (u.dated) add('dated', t(`wish.d_${u.dated.kind}`)); u.avoid.forEach((w) => add(`avoid:${w}`, t('wish.no', { x: t(`wish.w_${w}`) })));
-  if (u.area) add('area', [areaName(area, language), u.altArea ? areaName(AREAS[market]?.find((a) => a.key === u.altArea), language) : null].filter(Boolean).join(' / ')); else if (u.place) add('place', u.place); if (u.notArea) add('notArea', t('wish.notIn', { x: areaName(area, language) })); if (u.near) add('near', t('wish.near'));
+  if (u.city) add('city', t(`city.${u.city}`)); if (u.area) add('area', [areaName(area, language), u.altArea ? areaName(AREAS[market]?.find((a) => a.key === u.altArea), language) : null].filter(Boolean).join(' / ')); else if (u.place) add('place', u.place); if (u.notArea) add('notArea', t('wish.notIn', { x: areaName(area, language) })); if (u.near) add('near', t('wish.near'));
   if (u.date) add('date', u.weekend ? t('wish.weekend') : dayOf(u.date, language)); if (u.start) add('start', u.partHour && PART_WORDS.includes(u.part) ? t(`pl.p_${u.part}`) : t('wish.at', { time: u.start })); // an hour nobody said is not shown as theirs
   if (u.open) add('open', t('places.open'));
   if (u.who) add('who', t(`arch.w_${u.who}`)); if (u.people > 1) add('people', t('pl.nN', { n: u.people })); if (u.occasion) add('occasion', t(`pl.o_${u.occasion}`));
@@ -59,7 +60,7 @@ function Plan({ plan, u, market, onOpen, onPressItem }) {
       </View>
       {plan.spec && plan.relaxed?.includes('area') ? <AppText variant="meta" color={colors.textLo}>{t('wish.planWider')}</AppText> : null}
       {total?.unknown || u.budget != null ? <AppText variant="meta" color={colors.textLo}>{t('wish.planPrice')}</AppText> : null}
-      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ vibe: plan.spec?.vibe ?? 'surprise', walk: plan.spec?.walk, indoor: plan.spec?.indoor, stay: plan.spec ? L.stops.map((s) => s.leave - s.arrive) : undefined, market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), at: plan.stops.map((s) => s.arrive), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: plan.spec ? plan.spec.who : u.who, occasion: plan.spec ? plan.spec.occasion : u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
+      <Button full={false} label={t('wish.openPlan')} onPress={() => onOpen(outingParams({ city: plan.city, vibe: plan.spec?.vibe ?? 'surprise', walk: plan.spec?.walk, indoor: plan.spec?.indoor, stay: plan.spec ? L.stops.map((s) => s.leave - s.arrive) : undefined, market, currency: defaultCurrency(market), budget: u.budget ?? 2500, date: plan.date, start: hhmm(plan.start), at: plan.stops.map((s) => s.arrive), hours: L.stops.at(-1).leave - L.stops[0].arrive > 300 ? 8 : 5, people: u.people ?? (u.who === 'date' ? 2 : 1), who: plan.spec ? plan.spec.who : u.who, occasion: plan.spec ? plan.spec.occasion : u.occasion === 'visitors' ? null : u.occasion }, plan.stops.map((s) => s.item)))} style={{ alignSelf: 'flex-start' }} />
     </View>
   );
 }
@@ -96,16 +97,16 @@ export function WishResults({ u, chips, state, market, now, coords, onDrop, onTo
             <AppText variant="label" color={colors.textHi}>{label}</AppText><Icon name="close" size={12} color={colors.textLo} />
           </Pressable>
         ))}
-        {[['open', t('places.open')], ['near', t('wish.near')], ['free', t('wish.free')]].filter(([k]) => !u[k] && !(k === 'open' && (u.start || u.date)) && !(k === 'near' && (u.area || u.place))).map(([k, label]) => (
+        {[['open', t('places.open')], ['near', t('wish.near')], ['free', t('wish.free')]].filter(([k]) => !u[k] && !(k === 'open' && (u.start || u.date)) && !(k === 'near' && (u.area || u.place || u.city))).map(([k, label]) => (
           <Pressable key={k} onPress={() => { if (k === 'near' && !coords) onLocate(); onToggle(k); }} accessibilityRole="button" style={[styles.chip, styles.more]}><AppText variant="label" color={colors.accent2}>{`+ ${label}`}</AppText></Pressable>
         ))}
       </View>
       {found?.needsPlace ? <Pressable onPress={onLocate} accessibilityRole="button" style={styles.link}><AppText variant="label" color={colors.accent2}>{`${t('srch.nearNeedsLoc')} ${t('srch.useLocation')}`}</AppText></Pressable> : null}
       {notes.length ? <View style={{ gap: 4 }}>{notes.map((n) => <AppText key={n} variant="body" color={colors.textHi}>{n}</AppText>)}</View> : null}
-      {plan?.laid ? <Plan plan={plan} u={u} market={market} onPressItem={onPressItem} onOpen={(p) => navigation.navigate('OutingResult', p)} /> : plan && !plan.idea ? <AppText variant="body">{plan.missing?.length ? t('wish.noStep', { x: plan.missing.map((k) => t(`wish.w_${k}`)).join(t('wish.sep')) }) : t('wish.noPlan')}</AppText> : null}
-      {u.dated && dated ? (
+      {plan?.laid ? (plan.days ?? [plan]).map((p) => <Plan key={p.date} plan={p} u={u} market={market} onPressItem={onPressItem} onOpen={(x) => navigation.navigate('OutingResult', x)} />) : plan && !plan.idea ? <AppText variant="body">{plan.missing?.length ? t('wish.noStep', { x: plan.missing.map((k) => t(`wish.w_${k}`)).join(t('wish.sep')) }) : t('wish.noPlan')}</AppText> : null}
+      {dated && (u.dated || dated.length) ? (
         <View>
-          <AppText variant="title" accessibilityRole="header">{t(`wish.d_${u.dated.kind}`)}</AppText>
+          <AppText variant="title" accessibilityRole="header">{t(`wish.d_${happens(u).kind}`)}</AppText>
           {dated.slice(0, 12).map((e) => <EventRow key={e.id} event={e} onPress={() => navigation.navigate('ListingDetail', { id: e.id, kind: 'event' })} />)}
           {dated.length ? null : <AppText variant="body" color={colors.textLo}>{t(u.date ? 'wish.noneDatedDay' : 'wish.noneDated')}</AppText>}
           <Pressable onPress={() => navigation.navigate('DailyPulse')} accessibilityRole="link" style={styles.link}><AppText variant="label" color={colors.accent2}>{t('wish.allEvents')}</AppText></Pressable>
