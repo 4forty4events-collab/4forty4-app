@@ -32,6 +32,9 @@ import { useRadarAlerts } from './lib/radar/useRadarAlerts'
 import BrowseShelvesScreen from './screens/BrowseShelvesScreen'
 import ListingDetailScreen from './screens/ListingDetailScreen'
 import { ConnectivityBar } from './components/offline/ConnectivityBar'
+import { ScreenGuard } from './components/faults/ScreenGuard'
+import { AppGuard } from './components/faults/AppGuard'
+import { listenForFaults, onScreen } from './lib/faults/report'
 
 // Screens load as their own chunks on the web. Admin-only tools: visitors never
 // download code for screens only curators can open.
@@ -148,6 +151,7 @@ function MainTabs() {
         // keyboard-focusable; without it they're detached from the page.
         animation: reduced || Platform.OS === 'web' ? 'none' : 'fade',
       }}
+      screenLayout={({ route, navigation, children }) => <ScreenGuard name={route.name} onHome={route.name === 'BrowseTab' ? null : () => navigation.navigate('BrowseTab')}>{children}</ScreenGuard>}
     >
       <Tab.Screen name="BrowseTab" component={BrowseShelvesScreen} options={{ title: 'Discover' }} />
       <Tab.Screen name="FeedTab" component={BrowseScreen} options={{ title: 'Feed' }} />
@@ -377,7 +381,7 @@ function RootNavigator() {
   const { isDesktop, railW } = useLayout()
   const [current, setCurrent] = useState('BrowseTab')
   // Every page shown is remembered as the place to return to after signing in.
-  const arrived = (st) => { setCurrent(leafRoute(st)); if (st) notePath(linking.getPathFromState(st, linking.config)) }
+  const arrived = (st) => { setCurrent(leafRoute(st)); onScreen(leafRoute(st)); if (st) notePath(linking.getPathFromState(st, linking.config)) }
   const reduced = useReducedMotion()
   const navigationRef = useNavigationContainerRef()
   // Register the device push token on sign-in and route notification taps.
@@ -437,7 +441,7 @@ function RootNavigator() {
         // card bounded so each screen's own ScrollView scrolls. Headers are hidden, so nothing
         // else changes.
         screenOptions={{ headerShown: false, ...(Platform.OS === 'web' ? { headerMode: 'float' } : null), ...motionOptions }}
-        screenLayout={({ route, children }) => <DesktopFrame routeName={route.name}>{children}</DesktopFrame>}
+        screenLayout={({ route, navigation, children }) => <DesktopFrame routeName={route.name}><ScreenGuard name={route.name} onHome={route.name === 'Main' ? null : () => navigation.reset({ index: 0, routes: [{ name: 'Main' }] })}>{children}</ScreenGuard></DesktopFrame>}
       >
         <Stack.Screen name="Main" component={MainTabs} />
         <Stack.Screen name="Feed" component={BrowseScreen} />
@@ -537,6 +541,7 @@ const useNativeFonts = () => useFonts(fontAssets())[0]
 const useAppFonts = Platform.OS === 'web' ? useWebFontsReady : useNativeFonts
 
 startKeyboard()
+listenForFaults()
 
 export default function App() {
   const fontsLoaded = useAppFonts()
@@ -568,6 +573,7 @@ export default function App() {
 
   if (!fontsLoaded) return null
   return (
+    <AppGuard>
     <GestureRoot style={{ flex: 1, backgroundColor: colors.bgBase }}>
     <SafeAreaProvider>
       <QueryClientProvider client={queryClient}>
@@ -587,5 +593,6 @@ export default function App() {
       </QueryClientProvider>
     </SafeAreaProvider>
     </GestureRoot>
+    </AppGuard>
   )
 }

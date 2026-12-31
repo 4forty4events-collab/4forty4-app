@@ -67,7 +67,8 @@
       #boot.boot-done { opacity: 0; pointer-events: none; }
       #boot img { width: 72px; height: 72px; border-radius: 16px; }
       #boot .boot-name { font: 700 26px/1 Alexandria_700Bold, system-ui, sans-serif; letter-spacing: .2px; }
-      #boot .boot-line { color: var(--ink2); }
+      #boot .boot-line { color: var(--ink2); max-width: 320px; text-align: center; }
+      #boot button { min-height: 48px; padding: 0 22px; border: 0; border-radius: 24px; background: var(--bar); color: var(--page); font: inherit; font-weight: 600; }
       #boot .boot-track { width: 160px; height: 3px; border-radius: 3px; background: var(--track); overflow: hidden; }
       #boot .boot-bar { width: 40%; height: 100%; border-radius: 3px; background: var(--bar); animation: boot-slide 1.3s ease-in-out infinite; }
       @keyframes boot-slide { from { transform: translateX(-110%); } to { transform: translateX(260%); } }
@@ -86,6 +87,23 @@
       // The boot screen speaks the language chosen in Purday (runs before first paint).
       try { var L = localStorage.getItem('app.language'), B = document.getElementById('boot'), T = { fr: 'Chargement de Purday…', ar: 'جارٍ تحميل Purday…' };
         if (T[L]) { B.querySelector('.boot-line').textContent = T[L]; B.setAttribute('lang', L); document.documentElement.lang = L; if (L === 'ar') B.setAttribute('dir', 'rtl'); } } catch (e) {}
+    </script>
+    <script>
+      // If the app itself cannot start (a script that did not arrive, or a browser too old for it), the loading bar would
+      // turn for ever. Say so, with a way to try again. A slow start that is still going is left alone.
+      (function () {
+        var failed = false, W = { en: ['Purday could not start. Check your connection and try again.', 'Try again'], fr: ['Purday n’a pas pu démarrer. Vérifiez votre connexion et réessayez.', 'Réessayer'], ar: ['تعذّر تشغيل Purday. تحقق من اتصالك وحاول مرة أخرى.', 'حاول مرة أخرى'] };
+        function show() {
+          var B = document.getElementById('boot'); if (!failed || !B || B.querySelector('button') || B.className) return;
+          var w = W[document.documentElement.lang] || W.en, b = document.createElement('button');
+          B.setAttribute('role', 'alert'); B.querySelector('.boot-line').textContent = w[0]; B.querySelector('.boot-track').style.display = 'none';
+          b.type = 'button'; b.textContent = w[1]; b.onclick = function () { location.reload(); }; B.appendChild(b);
+        }
+        addEventListener('error', function (e) {
+          var s = e.target && e.target.tagName === 'SCRIPT' ? e.target.src : e.filename || '';
+          if (s.indexOf('/_expo/static/') < 0) return; failed = true; setTimeout(show, 4000);
+        }, true);
+      })();
     </script>
     <div id="root"></div>
     <script>

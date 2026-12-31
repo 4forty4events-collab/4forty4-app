@@ -1,0 +1,27 @@
+-- Fault reports: what gets in, what is refused, who can read. LOCAL database only; undone at the end.
+begin;
+create temp table r(n text, ok boolean); grant all on r to public;
+create function pg_temp.k(n text, ok boolean) returns void language sql as $$ insert into r values (n, coalesce(ok, false)) $$;
+delete from public.app_faults;
+set local role anon;
+select public.report_fault('{"kind":"screen","name":"TypeError","detail":"Cannot read properties of undefined (reading ''title'')","place":"index:12:3456 < AboutScreen:1:22","screen":"About","release":"456095b8","browser":"android chrome 140"}') from generate_series(1,3);
+select public.report_fault('{"kind":"quiet","name":"Error","detail":"amina@example.org is not valid","browser":"iphone safari 18"}');
+select public.report_fault('{"kind":"quiet","name":"Error","detail":"Rendez-vous avec Karim","browser":"iphone safari 18"}');
+select public.report_fault('{"kind":"screen","name":"Error","detail":"other","screen":"p/venue/123"}');
+select public.report_fault('{"kind":"screen","name":"Error","detail":"other","place":"https://purday.app/join/x?t=1"}');
+select public.report_fault('{"kind":"hello","name":"Error","detail":"other"}'); select public.report_fault('{}'); select public.report_fault(null);
+do $$ begin perform 1 from public.app_faults; perform pg_temp.k('a guest cannot read reports', false); exception when insufficient_privilege then perform pg_temp.k('a guest cannot read reports', true); end $$;
+do $$ begin insert into public.app_faults(kind,name,detail) values('app','Error','x'); perform pg_temp.k('a guest cannot write past the door', false); exception when insufficient_privilege then perform pg_temp.k('a guest cannot write past the door', true); end $$;
+reset role; set local role authenticated; select set_config('request.jwt.claims', json_build_object('sub', gen_random_uuid(), 'role', 'authenticated')::text, true);
+select pg_temp.k('an ordinary member sees none', (select count(*) = 0 from public.app_faults));
+reset role;
+select pg_temp.k('three of the same are one row counted three times', (select times = 3 from public.app_faults where screen = 'About'));
+select pg_temp.k('nothing a person wrote is kept', not exists (select 1 from public.app_faults where detail ~* 'amina|karim' or place ~ 'purday' or screen ~ 'venue'));
+select pg_temp.k('unknown shapes are dropped', (select count(*) = 2 from public.app_faults));
+insert into public.app_faults(day, kind, name, detail) values (current_date - 90, 'app', 'Error', 'other');
+select public.report_fault(jsonb_build_object('kind','quiet','name','Error','detail','other','screen','S' || translate(g::text,'0123456789','abcdefghij'))) from generate_series(1,400) g;
+select pg_temp.k('old rows go', not exists (select 1 from public.app_faults where day < current_date - 60));
+select pg_temp.k('a flood stops at 300 rows a day', (select count(*) = 300 from public.app_faults));
+select pg_temp.k('no column can name a person or a moment', not exists (select 1 from information_schema.columns where table_name='app_faults' and (column_name ~ 'user|ip|email|_at' or data_type ~ 'timestamp')));
+select (case when ok then 'PASS ' else 'FAIL ' end) || n from r; select count(*) filter (where ok) || '/' || count(*) from r;
+rollback;

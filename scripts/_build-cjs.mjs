@@ -10,6 +10,7 @@ const babel = require('@babel/core');
 const OUT = process.argv[2];
 const FILES = [
   'lib/geo.js',
+  'lib/faults/describe.js',
   'lib/format.js',
   'lib/events/status.js',
   'lib/events/identity.js',
