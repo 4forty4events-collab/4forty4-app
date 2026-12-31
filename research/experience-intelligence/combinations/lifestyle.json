@@ -2,7 +2,7 @@
  "theme": "lifestyle",
  "generated": "2026-12-31",
  "source": "combinations/cities/*.json",
- "count": 21,
+ "count": 43,
  "records": [
   {
    "id": "combo-algiers-luxury-evening-club-des-pins",
@@ -77,6 +77,255 @@
    "needs_verification": [
     "access for non-guests",
     "prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-romantic-villa-abdeltif-hamma-ciel-kouba",
+   "title": "Villa Abd-el-Tif, the Hamma garden, then dinner with a view in Kouba",
+   "title_fr": "Villa Abd-el-Tif, jardin du Hamma puis dîner avec vue à Kouba",
+   "title_ar": "فيلا عبد اللطيف وحديقة الحامة ثم عشاء بإطلالة في القبة",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-first-date",
+    "romantic-anniversary",
+    "lifestyle-aesthetic"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date"
+   ],
+   "memorable_because": "An 18th-century villa and its exhibitions, a slow walk under the Hamma’s ficus and palm alleys, and dinner looking out over the city.",
+   "why_it_works": "The villa and the garden are next to each other above Belouizdad, so the afternoon flows on foot; a short taxi up to Kouba ends the day at a restaurant chosen for its views.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 285,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-villa-abd-el-tif",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-musee-national-beaux-arts"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 11,
+      "km": 2.31,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-ciel-dalger-az-kouba",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-el-mordjane-sofitel"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Garden entry reported at 150 DA (reviews, existing record context); Le Ciel d’Alger prices not published (Tripadvisor band $$$$)."
+   },
+   "transport": "Metro or taxi to Jardin d’Essai; walk up to the villa first, then down into the garden; taxi to Kouba. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Le Ciel d’Alger open daily 12:00–23:00 (directory). Villa and garden hours not confirmed; garden typically closes before dark."
+   },
+   "weather_note": "Swap the garden walk for the Musée des Beaux-Arts on a wet day.",
+   "alternatives_note": "El Mordjane (Sofitel) is a nearby indoor dinner alternative.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Villa Abd-el-Tif opening hours",
+    "garden closing time",
+    "Le Ciel d’Alger prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-hydra-specialty-coffee-crawl",
+   "title": "Hydra specialty coffee crawl: El Hyl, Qahwa, Tomo",
+   "title_fr": "Tournée des cafés de spécialité à Hydra : El Hyl, Qahwa, Tomo",
+   "title_ar": "جولة القهوة المختصة في حيدرة: الهيل، قهوة، تومو",
+   "city": "algiers",
+   "template_ids": [
+    "lifestyle-aesthetic",
+    "friends-food-crawl",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo",
+    "first_date"
+   ],
+   "memorable_because": "Locally roasted coffee and board games, a creative matcha bar, then pavlovas and cinnamon rolls a hundred metres away.",
+   "why_it_works": "Three of the city’s most talked-about new cafés are a few minutes’ walk apart in Hydra, each with a different strength: roast, signature drinks and homemade pastry.",
+   "start_time": "10:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 171,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-el-hyl-coffee-hydra",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.14,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-narcoffee-roasters-hydra"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-qahwa-hydra",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.11,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tomo-hydra",
+     "role": "dessert",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-california-cafe-hydra"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Specialty drinks in Algiers cost roughly 200–350 DZD per a directory overview (not venue-specific)."
+   },
+   "transport": "On foot within Hydra. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "None of the three publishes hours in the sources found."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Narcoffee Roasters (with a children’s corner) or California Café (garden) as swaps.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of all three",
+    "exact distance between El Hyl and Qahwa"
+   ]
+  },
+  {
+   "id": "combo-algiers-centre-mama-milkbar-tantonville",
+   "title": "Central Algiers: modern art, Milk Bar, coffee by the theatre",
+   "title_fr": "Centre d'Alger : art moderne, Milk Bar, café près du théâtre",
+   "title_ar": "وسط العاصمة: الفن الحديث، ميلك بار وقهوة قرب المسرح",
+   "city": "algiers",
+   "template_ids": [
+    "solo-culture",
+    "tourism-one-day",
+    "lifestyle-aesthetic"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "couples"
+   ],
+   "memorable_because": "Contemporary Algerian art, an ice cream at a café that is part of the history of the Battle of Algiers, and a terrace beside the National Theatre.",
+   "why_it_works": "A compact walk through the colonial-era centre: the museum and Milk Bar are a few steps apart, and Tantonville’s terrace is a short stroll towards Square Port-Saïd.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 184,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-mama-musee-art-moderne",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.1,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-musee-antiquites-arts-islamiques"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-milk-bar-alger-centre",
+     "role": "rest",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.45,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-cafe-eddy-didouche"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tantonvilles-cafe",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-le-audin-cafe"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No entry or menu prices found."
+   },
+   "transport": "On foot in Alger Centre. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "MAMA, Milk Bar and Tantonville’s hours not found."
+   },
+   "weather_note": "Mostly indoor; Tantonville’s terrace is covered by greenery but open-air.",
+   "alternatives_note": "Café Eddy on Didouche Mourad or Le Audin replace the last stop.",
+   "confidence": "medium",
+   "needs_verification": [
+    "MAMA opening hours and current exhibition",
+    "café hours"
    ]
   },
   {
@@ -302,6 +551,167 @@
    "needs_verification": [
     "lighthouse grounds access",
     "beach lifeguard season"
+   ]
+  },
+  {
+   "id": "combo-annaba-w2-grande-plage-seraidi-dinner",
+   "title": "Djenen El Bey beach, Seraïdi heights, dinner in town",
+   "title_fr": "Plage Djenen El Bey, hauteurs de Seraïdi, dîner en ville",
+   "title_ar": "شاطئ جنان الباي ومرتفعات سرايدي ثم عشاء",
+   "city": "annaba",
+   "template_ids": [
+    "romantic-anniversary",
+    "romantic-sunset",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples"
+   ],
+   "memorable_because": "Turquoise water under the Edough in the afternoon and the gulf seen from 1,000 m at dusk, in one outing.",
+   "why_it_works": "A mountain-backed beach with water-sports rentals, then the cooler Edough heights for the evening light, then dinner overlooking the gulf.",
+   "start_time": "14:00",
+   "best_days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 383,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-djenen-el-bey-beach",
+     "role": "opener",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 14,
+      "km": 4.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-seraidi-village",
+     "role": "sunset",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 24,
+      "km": 8.66,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-al-pesto",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-annaba-feast"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; kayak/SUP rental and dinner prices unpublished"
+   },
+   "transport": "Own car or a hired taxi for the mountain road; the beach road is steep and access is disputed (boat vs car).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Al Pesto Tue–Sat 19:00–23:30 (official). Beach and village have no hours."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "car access to Djenen El Bey",
+    "driving time Seraïdi–centre"
+   ],
+   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up."
+  },
+  {
+   "id": "combo-annaba-w2-aquaparc-friends-day",
+   "title": "Aquaparc Sidi Amar, then Feast and Hugo Lounge",
+   "title_fr": "Aquaparc de Sidi Amar, puis Feast et Hugo Lounge",
+   "title_ar": "الحديقة المائية سيدي عمار ثم فيست وهوغو لاونج",
+   "city": "annaba",
+   "template_ids": [
+    "friends-weekend",
+    "friends-adventure-day",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "groups"
+   ],
+   "memorable_because": "Slides in Sidi Amar by day, the Sheraton lounge by night.",
+   "why_it_works": "A summer afternoon in the water park south of the city, then dinner and drinks back in the centre.",
+   "start_time": "12:00",
+   "best_days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 408,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-aquaparc-sidi-amar",
+     "role": "activity",
+     "dwell_minutes": 210,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Water-park tickets and Sheraton prices unpublished"
+   },
+   "transport": "Taxi from Sidi Amar to the centre (distance not computed: no pin for the park).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Aquaparc hours unpublished. Al Pesto Tue–Sat 19:00–23:30; Feast daily 06:30–23:30; Pool Bar daily 10:00–23:30; Hugo Lounge Mon–Wed/Sat–Sun 18:00–00:00, Thu–Fri 18:00–02:00 (Sheraton official, in existing records)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Aquaparc opening hours and season",
+    "Aquaparc ticket price",
+    "taxi time Sidi Amar–centre"
    ]
   },
   {
@@ -554,6 +964,168 @@
    "weather_note": "Falls are strongest after the rainy season (Routard)."
   },
   {
+   "id": "combo-bejaia-tichy-beach-seafood-aokas-evening",
+   "title": "Tichy beach, sea-view fish dinner, Aokas seafront evening",
+   "title_fr": "Plage de Tichy, dîner de poisson face à la mer, soirée sur le front de mer d'Aokas",
+   "title_ar": "شاطئ تيشي، عشاء سمك مطل على البحر وسهرة على كورنيش أوقاس",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-weekend",
+    "tourism-weekend",
+    "romantic-affordable",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "Fish on a terrace above the waves after a beach afternoon",
+   "why_it_works": "An afternoon on Tichy's long sandy beach rolls into dinner on a terrace above the waves on the N9, then a short drive east to the Aokas promenade for an evening walk.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-tichy-beach",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 1.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-hotel-les-hammadites"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-etoile-de-mer-tichy",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 7.9,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-sirene-bleu-tichy"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-aokas-seafront",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Etoile de Mer is listed budget; nearby Sirène Bleu reviewers report about 2,000 DA per head for fish."
+   },
+   "transport": "Car along the N9 coast road; heavy summer traffic.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Etoile de Mer open daily 11:15–22:00 (Winrouh)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "summer traffic times",
+    "Aokas promenade evening activity"
+   ]
+  },
+  {
+   "id": "combo-bejaia-west-coast-kayak-boulimat-tighremt",
+   "title": "West coast by sea: Tala Ilef kayak, Boulimat and Tighremt",
+   "title_fr": "La côte ouest par la mer : kayak à Tala Ilef, Boulimat et Tighremt",
+   "title_ar": "الساحل الغربي: كاياك في تالا إيلف، بوليمات وتيغرمت",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "solo-adventure",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "memorable_because": "Sea caves and islets seen from a kayak",
+   "why_it_works": "Morning paddle (or a boat trip to Île de Nizla and the sea caves) from Tala Ilef, a sandy swim at Boulimat with SUP hire, and a quieter late afternoon on Tighremt's near-wild pebble beach further west.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 490,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-tala-ilef-boat-trips",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-boulimat-beach",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 25,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-plage-tighremt",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-plage-sahel"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 20000,
+    "basis": "sourced_estimate",
+    "note": "Kayak about 2,000 DA; boat trip from 20,000 DA (likely per boat); jet-ski from 15,000 DA (Le Mag Voyage). Food not included."
+   },
+   "transport": "Car along the RN24 west coast road.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Water activities are seasonal; operators not named in sources."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "names of kayak/boat operators",
+    "whether boat price is per boat or per person",
+    "Tighremt access road"
+   ],
+   "weather_note": "Cancel water activities in onshore wind or swell."
+  },
+  {
    "id": "combo-blida-chiffa-macaques-lunch",
    "title": "Chiffa gorge, macaques and lunch by the stream",
    "city": "blida",
@@ -702,6 +1274,189 @@
    ]
   },
   {
+   "id": "combo-boumerdes-w2-brunch-figuier-beach-forest",
+   "title": "Brunch, Le Figuier beach and a pine-forest walk",
+   "title_fr": "Brunch, plage du Figuier et balade en forêt",
+   "title_ar": "برانش وشاطئ الفيغيي ونزهة في الغابة",
+   "template_ids": [
+    "lifestyle-outdoor",
+    "friends-weekend",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "why_it_works": "A late-morning brunch in town, then the child-friendly Figuier beach and the 50-hectare pine and cork-oak forest behind it for shade.",
+   "start_time": "10:00",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Brunch marker $$; beach and forest free"
+   },
+   "transport": "Car or taxi to Le Figuier, about 3 km east of the centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Brunch hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "forest access points"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-brunche-and-lunch",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-la-rambla"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-le-figuier-beach",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-figuier-forest",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-boumerdes-w2-dellys-casbah-to-cap-djinet",
+   "title": "Dellys casbah and walls, Les Salines and Cap Djinet sunset",
+   "title_fr": "Casbah et remparts de Dellys, Les Salines et coucher de soleil au Cap Djinet",
+   "title_ar": "قصبة دلس وأسوارها وشاطئ الملاحات وغروب رأس جنات",
+   "template_ids": [
+    "tourism-one-day",
+    "solo-photography",
+    "lifestyle-outdoor",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "solo",
+    "photography"
+   ],
+   "why_it_works": "Old Dellys in the cool morning, the undeveloped Les Salines shore for the afternoon, and the equipped pebble cove at Cap Djinet for sunset on the drive back west.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 480,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Sites free; no sourced restaurant in Dellys, bring lunch or eat in town"
+   },
+   "transport": "Car needed; Dellys to Cap Djinet is roughly 25 km.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Open-air sites; no hours apply"
+   },
+   "weather_note": "Les Salines has no facilities; bring water and shade.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "a lunch stop in Dellys"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-casbah-of-dellys",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-dellys-city-wall",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-dellys-chateau-fort"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-les-salines",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 30,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-plage-sahel-bouberak"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-boumerdes-plage-bateau-casse",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-boumerdes-cap-djinet"
+     ]
+    }
+   ]
+  },
+  {
    "id": "combo-constantine-old-town-flavours",
    "title": "Great Mosque, Souika lanes, djouzia and a gorge-view lunch",
    "title_fr": "Grande Mosquée, ruelles de la Souika, djouzia et déjeuner face aux gorges",
@@ -797,6 +1552,173 @@
    ]
   },
   {
+   "id": "combo-constantine-w2-sunset-karaoke-nightcap",
+   "title": "Gorge sunset, karaoke dinner at TakeOff, Marriott nightcap",
+   "title_fr": "Coucher de soleil sur les gorges, dîner karaoké au TakeOff, dernier verre au Marriott",
+   "title_ar": "غروب فوق الخوانق، عشاء وكاريوكي في تيك أوف، ثم مشروب أخير في الماريوت",
+   "city": "constantine",
+   "template_ids": [
+    "friends-night-out",
+    "romantic-evening",
+    "lifestyle-entertainment",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups"
+   ],
+   "memorable_because": "Golden light over the Rhumel gorge, then a lounge dinner that reviewers know for karaoke and live music, and a late drink in the city's best-documented hotel lounge.",
+   "why_it_works": "TakeOff Lounge closes at 22:30, so dinner starts after sunset and the Touareg Lounge, open until midnight about 1.2 km away, takes over for the last hour.",
+   "start_time": "sunset-45min",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 234,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-monument-aux-morts",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "alternatives": [
+      "dz-constantine-sidi-mcid-bridge"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-takeoff-lounge",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-magic-house"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 1.17,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-touareg-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published menu prices for TakeOff (Tripbase $$) or Touareg (price level 3)."
+   },
+   "transport": "Taxi for both legs; TakeOff sits just south of the centre on Rue Diabaoui Hadda.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "TakeOff Mon–Thu, Sat–Sun 11:00–22:30 (Evendo, Google-derived); Touareg daily 15:30–00:00 (official). Karaoke/live-music nights not scheduled publicly."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "which nights TakeOff runs karaoke or live music",
+    "TakeOff Friday opening"
+   ],
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+  },
+  {
+   "id": "combo-constantine-w2-family-waterpark-mall",
+   "title": "Amira Land water park, lunch at Delices, Ritaj Mall",
+   "title_fr": "Parc aquatique Amira Land, déjeuner aux Délices, Ritaj Mall",
+   "title_ar": "حديقة أميرة لاند المائية، غداء في ديليس، ريتاج مول",
+   "city": "constantine",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and a lazy river in the morning, a sit-down lunch and an air-conditioned mall for the hottest hours.",
+   "why_it_works": "All three stops sit within about 3 km of each other around Ali Mendjeli; the water park opens at 10:00.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 356,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-amira-land",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 8,
+      "km": 2.99,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-restaurant-delices",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "alternatives": [
+      "dz-constantine-tinbox",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 3,
+      "km": 0.86,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-ritaj-mall",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Water park ticket and lunch prices not published."
+   },
+   "transport": "Car or taxi; short hops around Ali Mendjeli.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Amira Land daily 10:00–19:00 (Evendo); Delices and Ritaj Mall hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Amira Land season dates and ticket prices",
+    "Delices lunch hours"
+   ]
+  },
+  {
    "id": "combo-ghardaia-dunes-day-out",
    "title": "Metlili ksar and Sebseb dunes at sunset",
    "city": "ghardaia",
@@ -858,6 +1780,160 @@
    ],
    "title_fr": "Ksar de Metlili et dunes de Sebseb",
    "title_ar": "قصر متليلي وكثبان سبسب"
+  },
+  {
+   "id": "combo-ghardaia-el-atteuf-guerrara-desert",
+   "title": "El Atteuf in the morning, Guerrara desert by 4x4 at sunset",
+   "title_fr": "El Atteuf le matin, désert de Guerrara en 4x4 au coucher du soleil",
+   "title_ar": "العطف صباحاً ثم صحراء القرارة بسيارة رباعية عند الغروب",
+   "city": "ghardaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "tourism-weekend",
+    "solo-adventure",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups",
+    "tourists"
+   ],
+   "memorable_because": "The valley's oldest ksar in the morning and dinner under the desert sky the same evening.",
+   "why_it_works": "El Atteuf is at the eastern, downstream end of the valley, on the way out toward Guerrara; tour operators run a half-day 4x4 safari there that ends with a traditional dinner under the sky.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 600,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-el-atteuf",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 152,
+      "km": 77.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-el-guerrara",
+     "role": "activity",
+     "dwell_minutes": 300,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Safari is sold by agencies (e.g. Discover Ghardaia, UTILIS TRAVEL); no per-activity price published"
+   },
+   "transport": "Private car or agency 4x4; El Atteuf to Guerrara is about 77 km straight-line.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Safari timing set by the agency; El Atteuf has no published hours."
+   },
+   "weather_note": "Not in summer; desert nights are cold in winter.",
+   "alternatives_note": "For a shorter outing, use the existing Metlili and Sebseb dunes day instead.",
+   "confidence": "medium",
+   "needs_verification": [
+    "agency safari price and start time",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-berriane-morning-trip",
+   "title": "Half-day to Berriane's carpets and palm grove, lunch back in town",
+   "title_fr": "Demi-journée à Berriane, tapis et palmeraie, déjeuner à Ghardaïa",
+   "title_ar": "نصف يوم في بريان بين الزرابي والواحة ثم الغداء في غرداية",
+   "city": "ghardaia",
+   "template_ids": [
+    "solo-exploration",
+    "tourism-weekend",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "memorable_because": "A quieter Mozabite town known for its carpets, away from the main valley.",
+   "why_it_works": "Berriane is about 45 minutes by shared taxi; a morning visit avoids the midday heat and lands back in Ghardaïa when restaurants open.",
+   "start_time": "08:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 315,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-berriane",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 45,
+      "km": 38.7,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bashachi",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-ghardaia-sultan-sefir"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Day costs about US$8–14 with shared taxi (Take Your Backpack); lunch in DZD 1–1,000 band"
+   },
+   "transport": "Shared taxi about 45 minutes each way (Take Your Backpack); km is straight-line from the approximate Berriane point.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bashachi from 11:00 Sat–Thu; Berriane sites have no published hours."
+   },
+   "weather_note": "Bring water: few cafés open outside the centre.",
+   "confidence": "medium",
+   "needs_verification": [
+    "named sites and carpet workshops in Berriane",
+    "whether a guide is needed"
+   ]
   },
   {
    "id": "combo-jijel-east-coast-beach-day",
@@ -1066,6 +2142,261 @@
    "weather_note": "Summer only; check sea conditions."
   },
   {
+   "id": "combo-oran-ain-el-turk-beach-fish-club",
+   "title": "Beau Séjour beach, seaside dinner at El Bahri, Neptune Club",
+   "title_fr": "Plage Beau Séjour, dîner face à la mer à El Bahri, Neptune Club",
+   "title_ar": "شاطئ بو سيجور، عشاء على البحر في البحري، نبتون كلوب",
+   "template_ids": [
+    "friends-weekend",
+    "friends-clubbing",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends"
+   ],
+   "memorable_because": "A summer afternoon on the Aïn El Turk corniche, a panoramic seaside dinner at Bousfer and one of the corniche's large clubs.",
+   "why_it_works": "Beach, restaurant and club are all on the western corniche within a few km, so after the drive from Oran each hop is short.",
+   "start_time": "15:00",
+   "best_days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; no published prices for dinner or club entry."
+   },
+   "transport": "Car or taxi from Oran (about 15 km west); arrange the return before going to the club.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Club and restaurant hours not published; summer season only."
+   },
+   "weather_note": "Summer only; out of season the clubs may be closed.",
+   "confidence": "medium",
+   "needs_verification": [
+    "El Bahri evening opening",
+    "Neptune Club opening nights and entry",
+    "Beau Séjour beach exact access"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-beau-sejour-beach",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 14,
+      "km": 4.56,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-paradis-plage-ain-el-turk",
+      "dz-oran-saint-germain-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-el-bahri-bousfer",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 3.71,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-rendez-vous-des-pecheurs-ain-el-turk"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-neptune-club",
+     "role": "nightlife",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-sun-club-house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-madagh-bousfer-day-trip",
+   "title": "Day trip west: Madagh coves, lunch at El Bahri, Aïn El Turk corniche",
+   "title_fr": "Escapade à l'ouest : criques de Madagh, déjeuner à El Bahri, corniche d'Aïn El Turk",
+   "title_ar": "رحلة نحو الغرب: خلجان مداغ، غداء في البحري، كورنيش عين الترك",
+   "template_ids": [
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "romantic-spontaneous",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "photography"
+   ],
+   "memorable_because": "Clear-water coves in the morning and a panoramic lunch by the sea on the way back.",
+   "why_it_works": "Madagh is the furthest point; El Bahri at Bousfer and the Aïn El Turk corniche fall on the drive back to Oran, so there is no backtracking.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beaches free; El Bahri €€ (Petit Futé) with no figures; fuel or taxi hire extra."
+   },
+   "transport": "Car needed; Madagh is roughly 40–50 km west of Oran by road. Coordinates are approximate, so distances are indicative.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "El Bahri hours not published."
+   },
+   "weather_note": "Swim only in calm sea; the coves are exposed to westerly wind.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Madagh road access and parking",
+    "El Bahri opening in season"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-madagh-beach",
+     "role": "main",
+     "dwell_minutes": 240,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 73,
+      "km": 23.46,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-cap-blanc-beach",
+      "dz-oran-les-andalouses"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-el-bahri-bousfer",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-ain-el-turk-corniche",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-cap-falcon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-teen-cinema-dinner-juice",
+   "title": "Teen evening: AZ Grand Ciné, dinner nearby, then Fruitella juices",
+   "title_fr": "Soirée ados : AZ Grand Ciné, dîner, puis jus chez Fruitella",
+   "title_ar": "سهرة مراهقين: سينما AZ غراند، عشاء، ثم عصائر فروتيلا",
+   "template_ids": [
+    "family-teenagers",
+    "lifestyle-entertainment",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "teenagers",
+    "friends",
+    "families"
+   ],
+   "memorable_because": "A new multiplex film, a casual dinner and fresh fruit juices in the eastern districts.",
+   "why_it_works": "The multiplex sits in the 2023 AZ Mall in Es Senia; The Mexican offers a casual, budget dinner, and Fruitella in Bir El Djir is known for fresh juices.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cinema ticket prices not found; The Mexican $ and Fruitella $$ on Restaurant Guru."
+   },
+   "transport": "Taxi or car between Es Senia, the centre and Bir El Djir.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cinema schedules and juice-bar hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "AZ Grand Ciné schedule and prices",
+    "The Mexican exact location",
+    "Fruitella hours"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-az-grand-cine",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-cine-gold"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-the-mexican",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-pralin-illusion"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-fruitella",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-vanille-fraise"
+     ]
+    }
+   ]
+  },
+  {
    "id": "combo-setif-family-park-and-mall",
    "title": "Amusement park, ice rink and bowling",
    "title_fr": "Parc d'attractions, patinoire et bowling",
@@ -1146,6 +2477,107 @@
    ]
   },
   {
+   "id": "combo-setif-w2-brunch-mall-bowling",
+   "title": "Brunch at Nineteen, Park Mall shopping, coffee and bowling",
+   "title_fr": "Brunch au Nineteen, shopping au Park Mall, café et bowling",
+   "title_ar": "برانش في نايْنتين ثم تسوق وقهوة وبولينغ في بارك مول",
+   "city": "setif",
+   "template_ids": [
+    "friends-weekend",
+    "lifestyle-shopping",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "memorable_because": "Avocado toast and fresh juice, then 41,000 m² of shops and a bowling game to finish.",
+   "why_it_works": "Nineteen is a short taxi from Park Mall; the mall holds shopping, coffee and bowling under one roof.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 278,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-nineteen-brunch-coffee",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 9,
+      "km": 1.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-park-mall",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-mazaj-coffee",
+     "role": "rest",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-cafe-mondial",
+      "dz-setif-solyt-cafe"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-setif-park-mall-bowling",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-dream-games-laser-game"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 2000,
+    "basis": "sourced_estimate",
+    "note": "Nineteen DA1,000–2,000 (Restaurant Guru); shopping, coffee and bowling extra"
+   },
+   "transport": "Taxi to Park Mall, then on foot inside.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Nineteen Sat–Thu 08:30–19:30, closed Fri (Restaurant Guru); mall 09:00–22:00; bowling 10:00–23:00 (Kupi)."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Café Mondial sits on the same level as the bowling.",
+   "confidence": "medium",
+   "needs_verification": [
+    "bowling price"
+   ]
+  },
+  {
    "id": "combo-tipaza-chenoua-beach-resort",
    "title": "Chenoua beach and Matarès",
    "title_fr": "Plage de Chenoua et Matarès",
@@ -1207,6 +2639,103 @@
    "needs_verification": [
     "Matarès restaurant opening to the public",
     "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tipaza-w2-tizirine-cove-and-cherchell-port",
+   "title": "Tizirine cove swim, seafood lunch and Cherchell at sunset",
+   "title_fr": "Baignade à Tizirine, déjeuner de poisson et Cherchell au couchant",
+   "title_ar": "سباحة في تيزيرين وغداء بحري وغروب في شرشال",
+   "template_ids": [
+    "lifestyle-outdoor",
+    "family-outdoor-day",
+    "tourism-weekend",
+    "romantic-sunset"
+   ],
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "why_it_works": "A sheltered family cove for the morning, the town's busiest fish restaurant at lunch, the Roman theatre in the cooler afternoon and the old port lighthouse for sunset.",
+   "memorable_because": "Tizirine is the calm, no-jet-ski beach Cherchell families return to every summer (Horizons)",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; lunch $$ marker only"
+   },
+   "transport": "Tizirine is 1.3 km from Cherchell's main square (Horizons), walkable or a short drive.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant and theatre hours not published"
+   },
+   "weather_note": "Summer only for swimming; midday sun is strong, bring shade.",
+   "alternatives_note": "Ouled El Belaa or El Hamdania beaches if Tizirine is full.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)"
+   ],
+   "city": "tipaza",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-plage-tizirine-cherchell",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tipaza-plage-ouled-el-belaa",
+      "dz-tipaza-plage-el-hamdania"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-le-chalutier-cherchell",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-cherchell-roman-theatre",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.76,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tipaza-cherchell-museum"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-cherchell-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
    ]
   },
   {
@@ -1492,6 +3021,180 @@
    ]
   },
   {
+   "id": "combo-tizi-ouzou-w2-yakouren-forest-azazga-dinner",
+   "title": "Yakouren forest afternoon and dinner in Azazga",
+   "title_fr": "Après-midi en forêt de Yakouren et dîner à Azazga",
+   "title_ar": "عصر في غابة ياكورن وعشاء في عزازقة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "romantic-spontaneous",
+    "lifestyle-outdoor",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "memorable_because": "Cork-oak and cedar forest walks followed by a highly rated table in the nearest town.",
+   "why_it_works": "Yakouren and Lekhmis forests sit just east of Azazga, and Chez Moh Lounes opens for dinner at 19:00, so the forest fills the afternoon without a long drive back.",
+   "start_time": "14:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-yakouren-forest",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lekhmis-forest",
+     "role": "rest",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-chez-moh-lounes-azazga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-mouaici-azazga",
+      "dz-tizi-ouzou-boston-street-azazga"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Forests free; restaurant prices not published."
+   },
+   "transport": "Car or taxi from Tizi Ouzou (about 1 hour to Azazga per Evendo distance estimates).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Chez Moh Lounes 19:00–22:00 dinner service per Evendo; forests have no published hours."
+   },
+   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00).",
+   "alternatives_note": "Restaurant traditionnel Mouaici (to midnight) if you run late.",
+   "confidence": "medium",
+   "needs_verification": [
+    "forest coordinates",
+    "drive times"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-family-octopus-day",
+   "title": "Family day: Octopus water park, lunch, evening rides",
+   "title_fr": "Journée famille : parc aquatique Octopus, déjeuner, manèges",
+   "title_ar": "يوم عائلي: حديقة أوكتوبوس المائية ثم الغداء ثم الملاهي",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and pools at Tamda, then rides in town as it cools down.",
+   "why_it_works": "Octopus opens at 10:00; leaving mid-afternoon fits a late lunch at L'Algeria (to 21:00) and Parc Loisirs Enfants, which opens at 15:00.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 570,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-aqua-parc-octopus-tamda",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 30,
+      "km": 12.34,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-restaurant-l-algeria",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-mac-ben",
+      "dz-tizi-ouzou-restaurant-pranzo"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2500,
+    "per_person_max_dzd": 4500,
+    "basis": "sourced_estimate",
+    "note": "Octopus 2,000 DA adult / 1,000 DA child at its 2022 opening; lunch and rides inferred."
+   },
+   "transport": "Car or taxi to Tamda (about 20 km east), back to the city centre.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Octopus 10:00–19:00, L'Algeria 10:30–21:00 (closed Friday), Parc Loisirs Enfants 15:00–01:30, all per Evendo; avoid Fridays."
+   },
+   "weather_note": "Water park is summer-only; outside summer use Thamaghra Park's covered pool (if still operating).",
+   "confidence": "medium",
+   "needs_verification": [
+    "Octopus 2026 prices and season",
+    "L'Algeria Friday closure"
+   ]
+  },
+  {
    "id": "combo-tlemcen-ourit-beni-add",
    "title": "El Ourit waterfalls and the Beni Add caves",
    "title_fr": "Cascades d'El Ourit et grottes de Beni Add",
@@ -1563,6 +3266,174 @@
     "current fee"
    ],
    "weather_note": "Falls are fullest after rain; the cave works in any weather."
+  },
+  {
+   "id": "combo-tlemcen-cable-car-forest-sunset-dinner",
+   "title": "Cable car, pine-forest walk, sunset and dinner on Lalla Setti",
+   "title_fr": "Téléphérique, balade en forêt, coucher de soleil et dîner à Lalla Setti",
+   "title_ar": "المصعد الهوائي، نزهة في الغابة، غروب الشمس وعشاء في لالة ستي",
+   "city": "tlemcen",
+   "template_ids": [
+    "romantic-first-date",
+    "romantic-sunset",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "tourists"
+   ],
+   "memorable_because": "A five-minute gondola ride from the Grand Bassin, an afternoon under the pines of the Petit Perdreau forest, then the city lit up below at dusk.",
+   "why_it_works": "The cable car leaves from the Grand Bassin in the centre and lands on the plateau where the forest, the viewpoint and the hotel restaurants are close together; take a taxi back down if dinner ends after the cable car stops.",
+   "start_time": "15:30",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "opener",
+     "dwell_minutes": 15,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.49,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-foret-petit-perdreau",
+     "role": "walk",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-lalla-setti-leisure-park"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tlemcen-alcazar-renaissance",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-arabesque-renaissance",
+      "dz-tlemcen-al-bustan-renaissance"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Cable car 50 DA one way (2024 visitor report); dinner prices not found."
+   },
+   "transport": "Cable car up; taxi down after dinner.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car reported running 07:30–19:30 and closed Sundays (2011 report), so ride up in the afternoon and plan a taxi down; restaurant hours unpublished."
+   },
+   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run.",
+   "alternatives_note": "Families can swap the forest for the Lalla Setti leisure park; Al Bustan or Arabesque replace Alcazar.",
+   "confidence": "medium",
+   "needs_verification": [
+    "current cable car hours and Sunday closure",
+    "restaurant hours"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-moscarda-to-marsa-promenade",
+   "title": "Moscarda cove, then the Marsa Ben M'hidi seafront at dusk",
+   "title_fr": "Crique de Moscarda, puis le front de mer de Marsa Ben M'hidi au crépuscule",
+   "title_ar": "خليج موسكاردة ثم كورنيش مرسى بن مهيدي عند الغروب",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "friends-weekend",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "memorable_because": "Fine sand and clear water in a pine-backed cove split by a rock, then the evening promenade of the region's busiest summer resort.",
+   "why_it_works": "Moscarda sits right next to the main Marsa Ben M'hidi beach, so the day moves from a quieter cove to the lively seafront without driving.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-moscarda-beach",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-marsa-ben-mhidi-beach",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Beach access is free by wilaya rule (2018); pedal-boat and food prices not found."
+   },
+   "transport": "Car or shared taxi to Marsa Ben M'hidi (about 2 hours from Tlemcen by road, not computed); walk between the beaches.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Beaches have no hours; lifeguard season dates not found."
+   },
+   "weather_note": "Summer only; swim at authorised beaches when lifeguards are on duty.",
+   "alternatives_note": "No waterfront restaurant with medium confidence was found; Hotel La Bourgeoise (low confidence) is the only named venue in the resort. Stay well away from the closed Moroccan border.",
+   "confidence": "medium",
+   "needs_verification": [
+    "walking route between Moscarda and the main beach",
+    "seafront restaurants"
+   ]
   }
  ]
 }

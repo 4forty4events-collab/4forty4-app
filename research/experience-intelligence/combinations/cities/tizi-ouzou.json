@@ -345,6 +345,600 @@
     "Belloua access path",
     "travel minutes are researcher estimates"
    ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-cable-car-sunset-dinner",
+   "title": "Cable-car sunset, dinner on Abane Ramdane, late coffee",
+   "title_fr": "Téléphérique au coucher du soleil, dîner et café tardif",
+   "title_ar": "التلفريك عند الغروب ثم عشاء وقهوة ليلية",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "romantic-affordable"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "memorable_because": "The gondola climbs from the Nouvelle Ville to M'douha above the city just as the light goes, then dinner runs until midnight.",
+   "why_it_works": "The cable car gives the view, Le Bagdad serves dinner until 24:00, and The Fabric is listed as open 24 hours, so the evening never runs out of open doors.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-telepherique-tizi-ouzou",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.82,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-le-bagdad",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.75,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-chachnaq",
+      "dz-tizi-ouzou-l-ambassade"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-the-fabric",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-night-food-truck"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 4000,
+    "basis": "inference",
+    "note": "No published menu prices or cable-car fare found; wide inferred range."
+   },
+   "transport": "Cable car from Bouhinoun or Nouvelle Ville station to M'douha and back, then a short taxi.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Le Bagdad 18:00–24:00 and The Fabric 24 h per Evendo; cable-car operating hours not published, check the last car before planning."
+   },
+   "weather_note": "In rain or low cloud the view is lost; go straight to dinner.",
+   "alternatives_note": "Chachnaq or L'Ambassade for an earlier, traditional dinner (both close by 22:00).",
+   "confidence": "medium",
+   "needs_verification": [
+    "cable car hours and fare",
+    "Le Bagdad Friday opening"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-yakouren-forest-azazga-dinner",
+   "title": "Yakouren forest afternoon and dinner in Azazga",
+   "title_fr": "Après-midi en forêt de Yakouren et dîner à Azazga",
+   "title_ar": "عصر في غابة ياكورن وعشاء في عزازقة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "romantic-spontaneous",
+    "lifestyle-outdoor",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "memorable_because": "Cork-oak and cedar forest walks followed by a highly rated table in the nearest town.",
+   "why_it_works": "Yakouren and Lekhmis forests sit just east of Azazga, and Chez Moh Lounes opens for dinner at 19:00, so the forest fills the afternoon without a long drive back.",
+   "start_time": "14:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-yakouren-forest",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lekhmis-forest",
+     "role": "rest",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-chez-moh-lounes-azazga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-mouaici-azazga",
+      "dz-tizi-ouzou-boston-street-azazga"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Forests free; restaurant prices not published."
+   },
+   "transport": "Car or taxi from Tizi Ouzou (about 1 hour to Azazga per Evendo distance estimates).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Chez Moh Lounes 19:00–22:00 dinner service per Evendo; forests have no published hours."
+   },
+   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00).",
+   "alternatives_note": "Restaurant traditionnel Mouaici (to midnight) if you run late.",
+   "confidence": "medium",
+   "needs_verification": [
+    "forest coordinates",
+    "drive times"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
+   "title": "Birthday: pool and arcade, Maison Sadoudi dinner, evening rides",
+   "title_fr": "Anniversaire : billard et jeux, dîner chez Maison Sadoudi, manèges",
+   "title_ar": "عيد ميلاد: بلياردو وألعاب ثم عشاء وحلويات ثم ملاهٍ",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Games first, then a dinner that can end with the house's own pastries, then rides under the lights.",
+   "why_it_works": "Flash Games is an indoor pool hall and arcade, Maison Sadoudi pairs Algerian dishes with pastries until 23:00, and Parc Loisirs Enfants stays open until 01:30.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-flash-games",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-maison-sadoudi",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-va-bene",
+      "dz-tizi-ouzou-restaurant-l-algeria"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa",
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "No published prices for games, menu or rides."
+   },
+   "transport": "Short taxis within the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Maison Sadoudi 10:30–23:00 and Parc Loisirs Enfants 15:00–01:30 per Evendo; Flash Games hours not published."
+   },
+   "alternatives_note": "City Park near Boukhalfa (to 22:30, not Sunday) as the final stop.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Flash Games hours",
+    "exact addresses of Flash Games and Maison Sadoudi"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-friends-burgers-billiards",
+   "title": "Friends' night: burgers, billiards, 24-hour coffee",
+   "title_fr": "Soirée entre amis : burgers, billard et café ouvert la nuit",
+   "title_ar": "سهرة أصدقاء: برغر وبلياردو وقهوة على مدار الساعة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "friends-night-out",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "memorable_because": "An alcohol-free night out in a city with no verified clubs or lounges: food, games, then a café that does not close.",
+   "why_it_works": "All three stops are in the central grid; the 24-hour Fabric takes over when the games end.",
+   "start_time": "19:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-house-of-burgers",
+     "role": "meal",
+     "dwell_minutes": 70,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 8,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-clarkston",
+      "dz-tizi-ouzou-boston-street-azazga"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-flash-games",
+     "role": "activity",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 8,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-the-fabric",
+     "role": "nightcap",
+     "dwell_minutes": 75,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-le-bagdad"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1200,
+    "per_person_max_dzd": 2800,
+    "basis": "inference",
+    "note": "Inferred; no venue publishes prices."
+   },
+   "transport": "Taxi or walk within the city centre.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "The Fabric listed 24 h; House of Burgers and Flash Games hours not published."
+   },
+   "alternatives_note": "Clarkston (to 22:00) for dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "House of Burgers and Flash Games hours"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-culture-chachnaq-gondola",
+   "title": "Maison de la Culture, Kabyle lunch, gondola view",
+   "title_fr": "Maison de la Culture, déjeuner traditionnel et téléphérique",
+   "title_ar": "دار الثقافة وغداء تقليدي ثم إطلالة من التلفريك",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-authentic-local",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "memorable_because": "The city's cultural hub, a traditional lunch on Rue Frères Ouamrane, then the city from above.",
+   "why_it_works": "All in the city centre and Nouvelle Ville; the 1er Novembre cable-car station is listed on the same street as Chachnaq.",
+   "start_time": "10:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-maison-culture-mammeri",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-theatre-kateb-yacine"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-chachnaq",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 11,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-restaurant-l-algeria",
+      "dz-tizi-ouzou-l-ambassade"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-telepherique-tizi-ouzou",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 800,
+    "per_person_max_dzd": 2500,
+    "basis": "inference",
+    "note": "Maison de la Culture often free (existing record); lunch and fare unpublished."
+   },
+   "transport": "Taxi to the Maison de la Culture, then walk: the 1er Novembre cable-car station (Immeuble Tassaft, Rue Frères Ouamrane) is on Chachnaq's street; the 0.8 km figure is to the M'douha station pin used for the cable-car record.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Chachnaq 11:00–22:00 (Friday uncertain); Maison de la Culture and cable-car hours unpublished."
+   },
+   "alternatives_note": "Swap the first stop for an evening play at the Théâtre Kateb Yacine and reverse the order.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Maison de la Culture exhibition hours",
+    "cable car fare"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-tigzirt-beach-port-dinner",
+   "title": "Tigzirt: Tasalast beach, the port at sunset, dinner",
+   "title_fr": "Tigzirt : plage de Tasalast, le port au couchant, dîner",
+   "title_ar": "تيقزيرت: شاطئ تاسلاست والميناء عند الغروب ثم العشاء",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "tourism-one-day",
+    "friends-weekend",
+    "romantic-sunset"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "memorable_because": "A summer beach day that ends by the harbour and islet as the sun drops, then grilled food on the coast road.",
+   "why_it_works": "Beach, harbour and restaurant are all in Tigzirt, so after the 40 km drive from Tizi Ouzou nothing needs a car until home.",
+   "start_time": "11:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-tasalast-beach",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-mellal-beach",
+      "dz-tizi-ouzou-feraoun-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-tigzirt-port-beach",
+     "role": "sunset",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-tigzirt-islet"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-chez-nous-tigzirt",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-l-ilot-tigzirt"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Beach rentals 300 DA parasol, 100 DA parking (2016 report); dinner inferred."
+   },
+   "transport": "Car or shared taxi from Tizi Ouzou (about 40 km per Routard), then local taxi or walking.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Chez Nous 11:00–22:00 daily per Evendo; beach and port open access."
+   },
+   "weather_note": "Summer only for swimming; out of season do the port walk and lunch.",
+   "alternatives_note": "Azeffoun version: Petit Paradis beach and the Azeffoun seafront promenade.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Tasalast exact location",
+    "restaurant hours in high season"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-family-octopus-day",
+   "title": "Family day: Octopus water park, lunch, evening rides",
+   "title_fr": "Journée famille : parc aquatique Octopus, déjeuner, manèges",
+   "title_ar": "يوم عائلي: حديقة أوكتوبوس المائية ثم الغداء ثم الملاهي",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and pools at Tamda, then rides in town as it cools down.",
+   "why_it_works": "Octopus opens at 10:00; leaving mid-afternoon fits a late lunch at L'Algeria (to 21:00) and Parc Loisirs Enfants, which opens at 15:00.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 570,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-aqua-parc-octopus-tamda",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 30,
+      "km": 12.34,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-restaurant-l-algeria",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-mac-ben",
+      "dz-tizi-ouzou-restaurant-pranzo"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2500,
+    "per_person_max_dzd": 4500,
+    "basis": "sourced_estimate",
+    "note": "Octopus 2,000 DA adult / 1,000 DA child at its 2022 opening; lunch and rides inferred."
+   },
+   "transport": "Car or taxi to Tamda (about 20 km east), back to the city centre.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Octopus 10:00–19:00, L'Algeria 10:30–21:00 (closed Friday), Parc Loisirs Enfants 15:00–01:30, all per Evendo; avoid Fridays."
+   },
+   "weather_note": "Water park is summer-only; outside summer use Thamaghra Park's covered pool (if still operating).",
+   "confidence": "medium",
+   "needs_verification": [
+    "Octopus 2026 prices and season",
+    "L'Algeria Friday closure"
+   ]
   }
  ]
 }

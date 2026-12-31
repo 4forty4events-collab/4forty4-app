@@ -314,6 +314,700 @@
     "park opening hours",
     "cable car hours"
    ]
+  },
+  {
+   "id": "combo-tlemcen-lalla-setti-sunset-alcazar-hawzi",
+   "title": "Lalla Setti sunset, Alcazar dinner, nightcap at Hawzi",
+   "title_fr": "Coucher de soleil à Lalla Setti, dîner à l'Alcazar, dernier verre au Hawzi",
+   "title_ar": "غروب الشمس في لالة ستي، عشاء في الكزار، ثم سهرة في الحوزي",
+   "city": "tlemcen",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-evening",
+    "romantic-luxury"
+   ],
+   "suitable_for": [
+    "couples",
+    "business",
+    "tourists"
+   ],
+   "memorable_because": "The city's best viewpoint at dusk, then creative Arabic cooking and the Mauresque lobby café-bar of the hotel on the same plateau.",
+   "why_it_works": "All three stops sit on the Lalla Setti plateau, so there is no drive into town after dark; the plateau is free and best at sunset, and the hotel's lobby venue turns into a discreet bar at night.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 240,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-alcazar-renaissance",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-arabesque-renaissance"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-hawzi-renaissance",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-renaissance-pool-bar"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No menu prices found for Alcazar or Hawzi; the plateau is free."
+   },
+   "transport": "Taxi or car up to Lalla Setti; stops 2 and 3 are in the same hotel.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Marriott lists no hours for Alcazar or Hawzi; book dinner and confirm service times."
+   },
+   "weather_note": "The plateau is exposed and cool at night; in winter swap the sunset stop for the hotel terrace or skip it.",
+   "alternatives_note": "Arabesque (tapas and Mediterranean) replaces Alcazar; in summer the pool bar replaces Hawzi.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Alcazar and Hawzi hours",
+    "prices",
+    "Hawzi alcohol licence and non-guest access"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-cable-car-forest-sunset-dinner",
+   "title": "Cable car, pine-forest walk, sunset and dinner on Lalla Setti",
+   "title_fr": "Téléphérique, balade en forêt, coucher de soleil et dîner à Lalla Setti",
+   "title_ar": "المصعد الهوائي، نزهة في الغابة، غروب الشمس وعشاء في لالة ستي",
+   "city": "tlemcen",
+   "template_ids": [
+    "romantic-first-date",
+    "romantic-sunset",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "tourists"
+   ],
+   "memorable_because": "A five-minute gondola ride from the Grand Bassin, an afternoon under the pines of the Petit Perdreau forest, then the city lit up below at dusk.",
+   "why_it_works": "The cable car leaves from the Grand Bassin in the centre and lands on the plateau where the forest, the viewpoint and the hotel restaurants are close together; take a taxi back down if dinner ends after the cable car stops.",
+   "start_time": "15:30",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-cable-car",
+     "role": "opener",
+     "dwell_minutes": 15,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 5,
+      "km": 1.49,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-foret-petit-perdreau",
+     "role": "walk",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-lalla-setti-leisure-park"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-lalla-setti-plateau",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tlemcen-alcazar-renaissance",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-arabesque-renaissance",
+      "dz-tlemcen-al-bustan-renaissance"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 50,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Cable car 50 DA one way (2024 visitor report); dinner prices not found."
+   },
+   "transport": "Cable car up; taxi down after dinner.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Cable car reported running 07:30–19:30 and closed Sundays (2011 report), so ride up in the afternoon and plan a taxi down; restaurant hours unpublished."
+   },
+   "weather_note": "Outdoor stops; skip on rainy or windy days, when the cable car may not run.",
+   "alternatives_note": "Families can swap the forest for the Lalla Setti leisure park; Al Bustan or Arabesque replace Alcazar.",
+   "confidence": "medium",
+   "needs_verification": [
+    "current cable car hours and Sunday closure",
+    "restaurant hours"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-aqua-center-sebs-garden-gelato",
+   "title": "Pool afternoon, garden dinner at Seb's, gelato to finish",
+   "title_fr": "Après-midi piscine, dîner au Seb's Garden, glace pour finir",
+   "title_ar": "ظهيرة في المسبح، عشاء في سيبز غاردن، ثم المثلجات",
+   "city": "tlemcen",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "An active afternoon at a family pool, a celebratory dinner in Seb's garden setting, then artisanal gelato.",
+   "why_it_works": "Swimming first uses the daylight hours; Seb's Garden is the city's best-reviewed upscale garden restaurant and is listed as suiting birthdays; gelato is a light, alcohol-free ending for mixed ages.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-aqua-center",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-sebs-garden",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-le-loft",
+      "dz-tlemcen-l-equinoxe"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-quindi-gelato",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-universo-del-gelato",
+      "dz-tlemcen-ambiance-la-patisserie"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Aqua Center described as budget-friendly and Seb's Garden as high-end; no DZD prices found."
+   },
+   "transport": "Taxi between stops; addresses of Aqua Center and Quindi Gelato need confirming.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for any stop."
+   },
+   "weather_note": "Aqua Center indoor/outdoor status unknown; treat as a summer plan.",
+   "alternatives_note": "Order a cake from Pâtisserie l'Élysée Les Dahlias (custom celebration cakes) for the dinner.",
+   "confidence": "low",
+   "needs_verification": [
+    "Aqua Center address, hours and season",
+    "Seb's Garden booking",
+    "Quindi Gelato address"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-grill-then-renaissance-club",
+   "title": "Grill dinner, then the Renaissance nightclub",
+   "title_fr": "Dîner grillades, puis la boîte du Renaissance",
+   "title_ar": "عشاء مشويات ثم ملهى فندق رونيسانس",
+   "city": "tlemcen",
+   "template_ids": [
+    "friends-night-out",
+    "friends-clubbing"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "Lamb chops and merguez at a budget grill, then Tlemcen's one documented nightclub, Ibiza-inspired with two bars.",
+   "why_it_works": "A cheap, filling meal keeps the night affordable before the only club found in the city, which sits in a building beside the Renaissance hotel on Lalla Setti.",
+   "start_time": "20:00",
+   "best_days": [
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-bsahtek-le-bon-chwa",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-le-loft",
+      "dz-tlemcen-ploofy",
+      "dz-tlemcen-solarios"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-renaissance-nightclub",
+     "role": "nightlife",
+     "dwell_minutes": 180,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Grill is in Tripbase's $ band; club entry and drink prices not found."
+   },
+   "transport": "Taxi to Lalla Setti and back; plan the return in advance.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Club nights and opening hours not published; check before going."
+   },
+   "alternatives_note": "For an alcohol-free night, end at Plöofy for desserts or on the Lalla Setti esplanade.",
+   "confidence": "low",
+   "needs_verification": [
+    "club opening nights, entry policy and prices",
+    "Bsahtek address and closing time"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-agadir-to-mansourah-heritage-walk",
+   "title": "Agadir minaret, Zayyanid mosques, lunch, Mansourah sunset",
+   "title_fr": "Minaret d'Agadir, mosquées zianides, déjeuner, coucher de soleil à Mansourah",
+   "title_ar": "مئذنة أكادير، مساجد زيانية، غداء، وغروب في المنصورة",
+   "city": "tlemcen",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-authentic-local",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "memorable_because": "Five centuries of Tlemcen in one day: the Idrisid-founded Agadir minaret, the Marinid onyx columns of Sidi El Haloui, a Zayyanid mosque, a local lunch and the 14th-century Mansourah minaret at dusk.",
+   "why_it_works": "Agadir and Sidi El Haloui are a short walk apart on the east side; Sidi Brahim and Le Géant are in the centre; Mansourah lies west and is best at sunset.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "spring",
+    "autumn",
+    "winter"
+   ],
+   "duration_minutes": 450,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-agadir-minaret",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.74,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-sidi-el-haloui-mosque",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 0.79,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-sidi-brahim-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-sidi-senouci-mosque"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tlemcen-le-geant",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-ouss-kebda",
+      "dz-tlemcen-restaurant-marrakech"
+     ]
+    },
+    {
+     "order": 5,
+     "place_id": "dz-tlemcen-mansourah",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-bab-al-khamis"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Monuments are free; Le Géant described as reasonably priced, no DZD figure."
+   },
+   "transport": "On foot for stops 1–4 in the centre; taxi to Mansourah.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Le Géant opens 09:00–23:30 except Friday (17:00–23:30), so Friday is excluded; mosques are visited outside prayer times."
+   },
+   "weather_note": "Mostly outdoors; summer midday heat is hard, so the plan is set for the cooler seasons.",
+   "alternatives_note": "Bab al-Khamis, 500 m before the Mansourah fortress, can be added on the way.",
+   "confidence": "medium",
+   "needs_verification": [
+    "non-Muslim access to Sidi El Haloui and Sidi Brahim",
+    "Le Géant exact location"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-moscarda-to-marsa-promenade",
+   "title": "Moscarda cove, then the Marsa Ben M'hidi seafront at dusk",
+   "title_fr": "Crique de Moscarda, puis le front de mer de Marsa Ben M'hidi au crépuscule",
+   "title_ar": "خليج موسكاردة ثم كورنيش مرسى بن مهيدي عند الغروب",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "friends-weekend",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "memorable_because": "Fine sand and clear water in a pine-backed cove split by a rock, then the evening promenade of the region's busiest summer resort.",
+   "why_it_works": "Moscarda sits right next to the main Marsa Ben M'hidi beach, so the day moves from a quieter cove to the lively seafront without driving.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-moscarda-beach",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-marsa-ben-mhidi-beach",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Beach access is free by wilaya rule (2018); pedal-boat and food prices not found."
+   },
+   "transport": "Car or shared taxi to Marsa Ben M'hidi (about 2 hours from Tlemcen by road, not computed); walk between the beaches.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Beaches have no hours; lifeguard season dates not found."
+   },
+   "weather_note": "Summer only; swim at authorised beaches when lifeguards are on duty.",
+   "alternatives_note": "No waterfront restaurant with medium confidence was found; Hotel La Bourgeoise (low confidence) is the only named venue in the resort. Stay well away from the closed Moroccan border.",
+   "confidence": "medium",
+   "needs_verification": [
+    "walking route between Moscarda and the main beach",
+    "seafront restaurants"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-honaine-beaches-family-day",
+   "title": "Honaine family day: Tafsout beach, old port, Agla",
+   "title_fr": "Journée en famille à Honaïne : plage de Tafsout, vieux port, Agla",
+   "title_ar": "يوم عائلي في هنين: شاطئ تافسوت، الميناء القديم، أقلة",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-multigenerational",
+    "family-young-children"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "A morning swim, the ramparts and casbah of the former Zayyanid port, and an afternoon on a pebble beach with watersports rental.",
+   "why_it_works": "Tafsout is under a kilometre from Honaine and Agla about three kilometres away, so the family moves between beach and heritage in short hops, with facilities at both beaches.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-plage-tafsout",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": 1.1,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-honaine",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 3.4,
+      "basis": "sourced"
+     },
+     "alternatives": [
+      "dz-tlemcen-plage-mkhalled"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-plage-agla",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Beach access free; watersports rental prices not found."
+   },
+   "transport": "Car (about 60 km from Tlemcen per Hostelworld).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No opening hours apply; lifeguard dates not found."
+   },
+   "weather_note": "Summer only; Agla is pebbly, so bring water shoes.",
+   "alternatives_note": "M'khalled was not authorised for bathing in 2018; use it only to look, not to swim.",
+   "confidence": "medium",
+   "needs_verification": [
+    "beach coordinates",
+    "food options in Honaine"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-nedroma-mosque-medina-sea",
+   "title": "Nedroma's Almoravid mosque and medina, then Sidna Youchaa beach",
+   "title_fr": "Mosquée almoravide et médina de Nedroma, puis plage de Sidna Youchaa",
+   "title_ar": "جامع ندرومة المرابطي ومدينتها العتيقة ثم شاطئ سيدنا يوشع",
+   "city": "tlemcen",
+   "template_ids": [
+    "tourism-weekend",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "memorable_because": "The 1145 Great Mosque with the earliest surviving Almoravid minbar, the lanes of a UNESCO-tentative old town, then the sea.",
+   "why_it_works": "The mosque is inside Nedroma's old town, a few hundred metres from its centre; the coast lies a short drive north, so the cultural morning ends with a summer afternoon on the beach.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-great-mosque-of-nedroma",
+     "role": "culture",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.43,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-nedroma",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-plage-sidna-youchaa",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-plage-oued-abdellah",
+      "dz-tlemcen-ghazaouet-beach"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Mosque and old town free; no sourced food prices."
+   },
+   "transport": "Car from Tlemcen (Nedroma about 77 km per Hostelworld), then to the coast.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Visit the mosque outside prayer times; Friday excluded for that reason."
+   },
+   "weather_note": "Outside summer, drop the beach and continue to Honaine's ruins instead.",
+   "alternatives_note": "Oued Abdellah beach near Ghazaouet is an alternative with facilities.",
+   "confidence": "medium",
+   "needs_verification": [
+    "drive time Nedroma to Sidna Youchaa",
+    "non-Muslim access to the mosque"
+   ]
   }
  ]
 }

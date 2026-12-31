@@ -225,6 +225,448 @@
     "drive times",
     "travel minutes are researcher estimates"
    ]
+  },
+  {
+   "id": "combo-boumerdes-w2-seafront-sunset-rambla-gelato",
+   "title": "Boumerdès seafront sunset, La Rambla dinner and gelato",
+   "title_fr": "Coucher de soleil sur le front de mer, dîner à La Rambla et glace",
+   "title_ar": "غروب على الواجهة البحرية وعشاء في لا رامبلا ومثلجات",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "romantic-affordable"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "why_it_works": "Promenade walk as the light drops, dinner at the town's most-voted top-rated restaurant-cafeteria, and gelato to close.",
+   "start_time": "sunset-45min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 200,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Directory markers $$ only"
+   },
+   "transport": "On foot or a short taxi ride in Boumerdès centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for the restaurant or gelato shop"
+   },
+   "alternatives_note": "Bifana or Mc grill as dinner alternatives.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "sunset",
+     "dwell_minutes": 50,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-la-rambla",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-restaurant-bifana",
+      "dz-boumerdes-mc-grill"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-buono-gelato",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-boumerdes-w2-brunch-figuier-beach-forest",
+   "title": "Brunch, Le Figuier beach and a pine-forest walk",
+   "title_fr": "Brunch, plage du Figuier et balade en forêt",
+   "title_ar": "برانش وشاطئ الفيغيي ونزهة في الغابة",
+   "template_ids": [
+    "lifestyle-outdoor",
+    "friends-weekend",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "why_it_works": "A late-morning brunch in town, then the child-friendly Figuier beach and the 50-hectare pine and cork-oak forest behind it for shade.",
+   "start_time": "10:00",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Brunch marker $$; beach and forest free"
+   },
+   "transport": "Car or taxi to Le Figuier, about 3 km east of the centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Brunch hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "forest access points"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-brunche-and-lunch",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-la-rambla"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-le-figuier-beach",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-figuier-forest",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-boumerdes-w2-family-corso-beach-day",
+   "title": "Corso forest, family lunch and Boumerdès beach",
+   "title_fr": "Forêt de Corso, déjeuner en famille et plage",
+   "title_ar": "غابة قورصو وغداء عائلي وشاطئ بومرداس",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "why_it_works": "Morning shade and play in the Corso recreational forest, lunch at a well-rated family restaurant, the central beach in the afternoon and the promenade at dusk.",
+   "start_time": "10:00",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 450,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Forest and beach free; lunch $$ marker"
+   },
+   "transport": "Car between Corso and Boumerdès (about 6 km).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-corso-forest",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-le-coin-familial",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-pimpim"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-central-beach",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-boumerdes-w2-group-grill-seafront-cafe",
+   "title": "Bosnian grill dinner, seafront stroll and café for a group",
+   "title_fr": "Grillades bosniaques, front de mer et café entre amis",
+   "title_ar": "مشاوي بوسنية ونزهة بحرية ومقهى مع الأصدقاء",
+   "template_ids": [
+    "celebration-group",
+    "friends-night-out",
+    "celebration-birthday"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "why_it_works": "A top-rated grill for the group, a walk along the promenade, then a café-restaurant for drinks and dessert; no nightclub or lounge in Boumerdès was found in sources, so the night stays alcohol-free and early.",
+   "start_time": "19:30",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Markers $$ only"
+   },
+   "transport": "On foot or taxi in Boumerdès centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Late opening not confirmed for any stop"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "late opening"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-bosnian-kabab",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-mc-grill",
+      "dz-boumerdes-pimpim"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-aquarium-cafe-restaurant",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-boumerdes-buono-gelato"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-boumerdes-w2-dellys-casbah-to-cap-djinet",
+   "title": "Dellys casbah and walls, Les Salines and Cap Djinet sunset",
+   "title_fr": "Casbah et remparts de Dellys, Les Salines et coucher de soleil au Cap Djinet",
+   "title_ar": "قصبة دلس وأسوارها وشاطئ الملاحات وغروب رأس جنات",
+   "template_ids": [
+    "tourism-one-day",
+    "solo-photography",
+    "lifestyle-outdoor",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "solo",
+    "photography"
+   ],
+   "why_it_works": "Old Dellys in the cool morning, the undeveloped Les Salines shore for the afternoon, and the equipped pebble cove at Cap Djinet for sunset on the drive back west.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 480,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Sites free; no sourced restaurant in Dellys, bring lunch or eat in town"
+   },
+   "transport": "Car needed; Dellys to Cap Djinet is roughly 25 km.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Open-air sites; no hours apply"
+   },
+   "weather_note": "Les Salines has no facilities; bring water and shade.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "a lunch stop in Dellys"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-casbah-of-dellys",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-dellys-city-wall",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-dellys-chateau-fort"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-les-salines",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 30,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-plage-sahel-bouberak"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-boumerdes-plage-bateau-casse",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-boumerdes-cap-djinet"
+     ]
+    }
+   ]
   }
  ]
 }

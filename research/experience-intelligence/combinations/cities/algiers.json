@@ -680,6 +680,757 @@
    "needs_verification": [
     "Le Audin hours"
    ]
+  },
+  {
+   "id": "combo-algiers-sunset-memorial-boustane-arcades",
+   "title": "Sunset at Maqam Echahid, dinner on the hill, then Bois des Arcades",
+   "title_fr": "Coucher de soleil au Maqam Echahid, dîner panoramique puis Bois des Arcades",
+   "title_ar": "غروب الشمس عند مقام الشهيد، عشاء بإطلالة ثم سهرة في غابة الأقواس",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-night-out",
+    "romantic-evening"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "memorable_because": "Watching the bay turn gold from the memorial esplanade, then eating on a terrace that looks over the whole city.",
+   "why_it_works": "All three stops sit on the Riadh El Feth hill within a short walk: the memorial gives the sunset, Al Boustane serves dinner with the same view, and the Bois des Arcades lounges carry the night on without another taxi.",
+   "start_time": "sunset-45min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 326,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-maqam-echahid",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.57,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-garden-al-boustane-riadh-el-feth",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.3,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-les-orientalistes",
+      "dz-algiers-le-bon-gibier"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-les-arcades-sixteen-16",
+     "role": "nightlife",
+     "dwell_minutes": 150,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-pianopiano",
+      "dz-algiers-cosmopolitain",
+      "dz-algiers-le-tantra"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for Al Boustane or Les Arcades Sixteen 16."
+   },
+   "transport": "Taxi to Riadh El Feth, then on foot between the memorial, the restaurant and the Bois des Arcades. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Al Boustane dinner service 19:00–00:00 daily (directory), so a sunset start works most of the year; in summer sunset is after 20:00, so dine after the memorial. Les Arcades Sixteen 16 hours not found."
+   },
+   "weather_note": "Terrace and esplanade are outdoors; in rain go straight to dinner indoors.",
+   "alternatives_note": "PianoPiano or Cosmopolitain (same Bois des Arcades cluster) replace the club; Les Orientalistes or Le Bon Gibier replace dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Les Arcades Sixteen 16 opening nights",
+    "Al Boustane prices",
+    "memorial esplanade access after dark"
+   ]
+  },
+  {
+   "id": "combo-algiers-romantic-villa-abdeltif-hamma-ciel-kouba",
+   "title": "Villa Abd-el-Tif, the Hamma garden, then dinner with a view in Kouba",
+   "title_fr": "Villa Abd-el-Tif, jardin du Hamma puis dîner avec vue à Kouba",
+   "title_ar": "فيلا عبد اللطيف وحديقة الحامة ثم عشاء بإطلالة في القبة",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-first-date",
+    "romantic-anniversary",
+    "lifestyle-aesthetic"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date"
+   ],
+   "memorable_because": "An 18th-century villa and its exhibitions, a slow walk under the Hamma’s ficus and palm alleys, and dinner looking out over the city.",
+   "why_it_works": "The villa and the garden are next to each other above Belouizdad, so the afternoon flows on foot; a short taxi up to Kouba ends the day at a restaurant chosen for its views.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 285,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-villa-abd-el-tif",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-musee-national-beaux-arts"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-jardin-dessai-du-hamma",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 11,
+      "km": 2.31,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-ciel-dalger-az-kouba",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-el-mordjane-sofitel"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Garden entry reported at 150 DA (reviews, existing record context); Le Ciel d’Alger prices not published (Tripadvisor band $$$$)."
+   },
+   "transport": "Metro or taxi to Jardin d’Essai; walk up to the villa first, then down into the garden; taxi to Kouba. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Le Ciel d’Alger open daily 12:00–23:00 (directory). Villa and garden hours not confirmed; garden typically closes before dark."
+   },
+   "weather_note": "Swap the garden walk for the Musée des Beaux-Arts on a wet day.",
+   "alternatives_note": "El Mordjane (Sofitel) is a nearby indoor dinner alternative.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Villa Abd-el-Tif opening hours",
+    "garden closing time",
+    "Le Ciel d’Alger prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-birthday-teri-park-taj-mahal-tmv",
+   "title": "Birthday in Chéraga: Teri Park, Indian dinner, then a film",
+   "title_fr": "Anniversaire à Chéraga : Teri Park, dîner indien puis cinéma",
+   "title_ar": "عيد ميلاد في الشراقة: تيري بارك، عشاء هندي ثم السينما",
+   "city": "algiers",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families",
+    "birthdays"
+   ],
+   "memorable_because": "Rides and the 4D theatre at one of the capital’s biggest indoor parks, then a decorated Indian dining room and a late screening.",
+   "why_it_works": "All three stops are in Chéraga within a few kilometres, indoors and weather-proof; the park burns energy, the restaurant suits a group table, and the multiplex closes the night.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 403,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-teri-park-cheraga",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.63,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-fantasia-land",
+      "dz-algiers-megakart-cheraga"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-taj-mahal-cheraga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 0.52,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-casbah-istanbul-ben-aknoun"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tmv-cinemas-garden-city",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Teri Park uses a prepaid play card; no ride, menu or ticket prices found."
+   },
+   "transport": "Car or taxi between stops (all in Chéraga). Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours found for Teri Park, Taj Mahal Chéraga or TMV screen times."
+   },
+   "weather_note": "Fully indoor.",
+   "alternatives_note": "Fantasia Land or MégaKart Chéraga can replace Teri Park for older groups.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Teri Park hours and card prices",
+    "TMV screening times",
+    "restaurant booking for groups"
+   ]
+  },
+  {
+   "id": "combo-algiers-friends-arabesque-lamiral",
+   "title": "Syrian dinner in the centre, then L’Amiral at the Hilton",
+   "title_fr": "Dîner syrien au centre puis L’Amiral au Hilton",
+   "title_ar": "عشاء سوري في الوسط ثم سهرة في لاميرال بفندق هيلتون",
+   "city": "algiers",
+   "template_ids": [
+    "friends-clubbing",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "A busy Syrian table followed by one of the few licensed hotel clubs on the eastern seafront, with DJs and themed nights.",
+   "why_it_works": "A filling, sociable dinner first, then a 15-minute taxi east along the coast to the Hilton’s club for dancing.",
+   "start_time": "20:30",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 290,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-arabesque-syrian",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 20,
+      "km": 5.91,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-woody-grill-pasteur"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-lamiral-night-club-hilton",
+     "role": "nightlife",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-el-djazair-pacha-club"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No prices or cover found for either venue."
+   },
+   "transport": "Taxi from Sidi M’Hamed to the Hilton, Pins Maritimes; taxi home. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "L’Amiral opening nights not published; directory says it is busiest at weekends and holidays."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Pacha Club at Hôtel El Djazaïr (Thu–Fri) is the central alternative.",
+   "confidence": "medium",
+   "needs_verification": [
+    "L’Amiral opening nights, entry fee and dress code",
+    "Arabesque hours"
+   ]
+  },
+  {
+   "id": "combo-algiers-casbah-museum-sapori-bounetta",
+   "title": "Casbah palace museum, lunch at Sapori, view from Bounetta",
+   "title_fr": "Musée des arts populaires de la Casbah, déjeuner chez Sapori, vue depuis Bounetta",
+   "title_ar": "متحف الفنون الشعبية بالقصبة، غداء في سابوري، ثم إطلالة من بونيطة",
+   "city": "algiers",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-authentic-local",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "solo"
+   ],
+   "memorable_because": "Crafts and costumes inside a 16th-century palace, a Casbah lunch, then the city and port laid out below the Bab Dzira terrace.",
+   "why_it_works": "Three stops on foot on the lower Casbah slope: culture in the morning, lunch during Sapori’s midday service, and a viewpoint to close.",
+   "start_time": "10:00",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 191,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-musee-arts-traditions-populaires",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.28,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-dar-mustapha-pacha"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-sapori-casbah",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.56,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-dar-yemma-casbah"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-terrasse-bounetta",
+     "role": "sunset",
+     "dwell_minutes": 30,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-palais-des-rais-bastion-23"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 100,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum entry reported at 100–200 DA (reviews); Sapori prices not published."
+   },
+   "transport": "On foot within the lower Casbah; wear good shoes for the steps. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sapori lunch Mon–Sat 11:00–14:30 (directory), so no Sunday; museum hours not confirmed (often closed on one weekday)."
+   },
+   "weather_note": "Steps are slippery in rain; Dar Mustapha Pacha is an indoor swap for the terrace.",
+   "alternatives_note": "Dar Yemma (Casbah) for lunch; Palais des Raïs instead of the terrace.",
+   "confidence": "medium",
+   "needs_verification": [
+    "museum opening days",
+    "Sapori prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-west-coast-madrague-cercle-frenchy",
+   "title": "La Madrague port at golden hour, seafood, then ice cream",
+   "title_fr": "Port de La Madrague à l'heure dorée, fruits de mer puis glace",
+   "title_ar": "ميناء لامادراغ عند الغروب، مأكولات بحرية ثم مثلجات",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "memorable_because": "Fishing boats and the small beach at La Madrague as the sun drops over the western coast, then the day’s catch on a terrace.",
+   "why_it_works": "Everything is on the Aïn Benian waterfront: a walk around the port, dinner at a seafood restaurant that cooks the daily catch, and a dessert café on the port road.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 214,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-port-la-madrague-el-djamila",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.28,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-cercle-nautique-ain-benian",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.35,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-noor-el-hani-la-madrague",
+      "dz-algiers-mercure-olivetto"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-frenchy-ain-benian",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cercle Nautique described as above-average prices; no figures."
+   },
+   "transport": "Car or taxi to Aïn Benian (about 15 km west of the centre); then on foot. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for the three stops."
+   },
+   "weather_note": "Outdoor port walk; on wind or rain go straight to dinner.",
+   "alternatives_note": "Noor El Hani La Madrague (on the port) or Olivetto at the Mercure replace dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Cercle Nautique hours",
+    "Frenchy closing time",
+    "parking at the port"
+   ]
+  },
+  {
+   "id": "combo-algiers-family-djamaa-wheel-sablettes",
+   "title": "Family afternoon: Djamaa El Djazaïr, the big wheel and the Sablettes",
+   "title_fr": "Après-midi en famille : Djamaa El Djazaïr, la grande roue et les Sablettes",
+   "title_ar": "مساء عائلي: جامع الجزائر، العجلة الكبيرة والصابلات",
+   "city": "algiers",
+   "template_ids": [
+    "family-young-children",
+    "family-multigenerational",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "memorable_because": "The world’s tallest minaret, then a ride on the giant wheel over the bay and crêpes on the seafront.",
+   "why_it_works": "The mosque and the Sablettes promenade face the same stretch of bay; the wheel and the crêpe café sit on the promenade, so children walk, ride and eat without long transfers.",
+   "start_time": "15:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 251,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-djamaa-el-djazair",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 2.73,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-grande-roue-dalger",
+     "role": "activity",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.66,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-sablettes-promenade",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.74,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-algiers-gofrino-sablettes",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No wheel ticket or café prices found."
+   },
+   "transport": "Taxi between the mosque and the Sablettes (short coastal hop); then on foot. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sablettes promenade open 24 hours (directory); wheel and mosque visiting hours not found."
+   },
+   "weather_note": "Mostly outdoor; windy days make the wheel less pleasant.",
+   "alternatives_note": "Jardin d’Essai suits a cooler or greener version of the day.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Grande Roue opening hours and ticket price",
+    "Djamaa El Djazaïr visiting hours for non-worshippers"
+   ]
+  },
+  {
+   "id": "combo-algiers-hydra-specialty-coffee-crawl",
+   "title": "Hydra specialty coffee crawl: El Hyl, Qahwa, Tomo",
+   "title_fr": "Tournée des cafés de spécialité à Hydra : El Hyl, Qahwa, Tomo",
+   "title_ar": "جولة القهوة المختصة في حيدرة: الهيل، قهوة، تومو",
+   "city": "algiers",
+   "template_ids": [
+    "lifestyle-aesthetic",
+    "friends-food-crawl",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "solo",
+    "first_date"
+   ],
+   "memorable_because": "Locally roasted coffee and board games, a creative matcha bar, then pavlovas and cinnamon rolls a hundred metres away.",
+   "why_it_works": "Three of the city’s most talked-about new cafés are a few minutes’ walk apart in Hydra, each with a different strength: roast, signature drinks and homemade pastry.",
+   "start_time": "10:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 171,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-el-hyl-coffee-hydra",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.14,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-narcoffee-roasters-hydra"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-qahwa-hydra",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.11,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tomo-hydra",
+     "role": "dessert",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-california-cafe-hydra"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Specialty drinks in Algiers cost roughly 200–350 DZD per a directory overview (not venue-specific)."
+   },
+   "transport": "On foot within Hydra. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "None of the three publishes hours in the sources found."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Narcoffee Roasters (with a children’s corner) or California Café (garden) as swaps.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of all three",
+    "exact distance between El Hyl and Qahwa"
+   ]
+  },
+  {
+   "id": "combo-algiers-centre-mama-milkbar-tantonville",
+   "title": "Central Algiers: modern art, Milk Bar, coffee by the theatre",
+   "title_fr": "Centre d'Alger : art moderne, Milk Bar, café près du théâtre",
+   "title_ar": "وسط العاصمة: الفن الحديث، ميلك بار وقهوة قرب المسرح",
+   "city": "algiers",
+   "template_ids": [
+    "solo-culture",
+    "tourism-one-day",
+    "lifestyle-aesthetic"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "couples"
+   ],
+   "memorable_because": "Contemporary Algerian art, an ice cream at a café that is part of the history of the Battle of Algiers, and a terrace beside the National Theatre.",
+   "why_it_works": "A compact walk through the colonial-era centre: the museum and Milk Bar are a few steps apart, and Tantonville’s terrace is a short stroll towards Square Port-Saïd.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 184,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-mama-musee-art-moderne",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.1,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-musee-antiquites-arts-islamiques"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-milk-bar-alger-centre",
+     "role": "rest",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.45,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-cafe-eddy-didouche"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tantonvilles-cafe",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-algiers-le-audin-cafe"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No entry or menu prices found."
+   },
+   "transport": "On foot in Alger Centre. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "MAMA, Milk Bar and Tantonville’s hours not found."
+   },
+   "weather_note": "Mostly indoor; Tantonville’s terrace is covered by greenery but open-air.",
+   "alternatives_note": "Café Eddy on Didouche Mourad or Le Audin replace the last stop.",
+   "confidence": "medium",
+   "needs_verification": [
+    "MAMA opening hours and current exhibition",
+    "café hours"
+   ]
   }
  ]
 }

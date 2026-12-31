@@ -1,0 +1,562 @@
+{
+ "city": "setif",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-setif-w2-museum-lunch-fountain",
+   "title": "Mosaics, a home-style Algerian lunch and the Aïn El Fouara walk",
+   "title_fr": "Mosaïques, déjeuner algérien et promenade à Aïn El Fouara",
+   "title_ar": "فسيفساء وغداء جزائري ونزهة عند عين الفوارة",
+   "city": "setif",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples",
+    "families"
+   ],
+   "memorable_because": "Roman mosaics in the morning, Algerian dishes at lunch, then the city's marble fountain and a gelato.",
+   "why_it_works": "Museum, Park Mall and the fountain sit within about 800 m of each other in the centre, so the whole loop is on foot; Beninou opens at 13:00, just as the walk ends.",
+   "start_time": "10:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 232,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-national-archaeology-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.13,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-lemet-zmene",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.41,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-tajinia",
+      "dz-setif-bab-el-hara"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.76,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-place-de-l-independance"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-setif-beninou-gelato",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-art-gelato"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Museum entry free per Wanderlog reviews (unverified); lunch prices unpublished"
+   },
+   "transport": "On foot in the centre.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Park Mall 09:00–22:00 (official); Beninou from 13:00 (Restaurant Guru); museum hours unpublished."
+   },
+   "weather_note": "Mostly outdoors between stops; winters are cold on the Hauts Plateaux.",
+   "alternatives_note": "Tajinia (Park Mall) or Bab El Hara can replace Lemet Zmene.",
+   "confidence": "medium",
+   "needs_verification": [
+    "museum hours",
+    "Lemet Zmene menu"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-family-park-mall-day",
+   "title": "Amusement park morning, food-court lunch, ice skating and gelato",
+   "title_fr": "Parc d'attractions, déjeuner, patinoire et glace",
+   "title_ar": "حديقة الألعاب وغداء والتزلج على الجليد ومثلجات",
+   "city": "setif",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Pedal boats and rides outdoors, then Algeria's largest ice rink indoors when the kids need a change.",
+   "why_it_works": "Sétifis park and Park Mall are next door to each other; the indoor half of the day covers bad weather.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 278,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-tajinia",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-keyf-i-mangal",
+      "dz-setif-lemet-zmene",
+      "dz-setif-pizza-hut-park-mall"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-park-mall-ice-rink",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-park-mall-bowling",
+      "dz-setif-dream-games"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-setif-art-gelato",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-tutti-frutti",
+      "dz-setif-pause-churros"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride, rink and food prices unpublished"
+   },
+   "transport": "On foot between the park and the mall.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Park 08:00–23:00 (Kupi); mall 09:00–22:00 winter (official); ice rink open all year (official)."
+   },
+   "weather_note": "Ice rink and food court are indoor fallbacks in rain or heat.",
+   "alternatives_note": "Bowling or Dream Games rides can replace the ice rink.",
+   "confidence": "medium",
+   "needs_verification": [
+    "ride and rink prices"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-birthday-laser-dinner-gelato",
+   "title": "Laser game, grill dinner at Marina, late gelato",
+   "title_fr": "Laser game, dîner grillades au Marina, glace tardive",
+   "title_ar": "ليزر غيم ثم عشاء مشويات ومثلجات في وقت متأخر",
+   "city": "setif",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays",
+    "groups"
+   ],
+   "memorable_because": "A team game in the Park Mall arena, then a long table at Marina and gelato after 22:00.",
+   "why_it_works": "Marina is about 550 m from Park Mall and serves until 23:30; Beninou stays open until 01:00, so the evening never has to rush.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 214,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-dream-games-laser-game",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.54,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-park-mall-bowling"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-restaurant-marina",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 12,
+      "km": 0.9,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-syrian-citadel",
+      "dz-setif-casa-tranquilo"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-beninou-gelato",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-crepolio"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 6000,
+    "basis": "sourced_estimate",
+    "note": "Marina DA1,000–6,000 per person (Restaurant Guru); laser game price unpublished"
+   },
+   "transport": "On foot: about 550 m to Marina, then 900 m to Beninou.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Marina 10:00–23:30 and Beninou until 01:00 (Restaurant Guru); laser-game hours at Dream Games reception."
+   },
+   "weather_note": "All indoor except short walks.",
+   "alternatives_note": "Bowling replaces laser game for mixed ages; Syrian Citadel suits larger groups.",
+   "confidence": "medium",
+   "needs_verification": [
+    "laser game hours and price",
+    "Marina group booking"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-romantic-fountain-brezza-lapinede",
+   "title": "Fountain at dusk, 17th-floor view at Brezza, dinner at Lapinède",
+   "title_fr": "Fontaine au crépuscule, vue du 17e étage, dîner au Lapinède",
+   "title_ar": "النافورة عند الغسق ثم إطلالة الطابق 17 وعشاء في لابينيد",
+   "city": "setif",
+   "template_ids": [
+    "romantic-evening",
+    "romantic-sunset",
+    "romantic-first-date"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date"
+   ],
+   "memorable_because": "The city lights coming on from the 17th floor, then a quiet, chic dining room.",
+   "why_it_works": "Brezza is on the Four Points' 17th floor in the Park Mall tower, about 400 m from the fountain; Lapinède opens at 18:00 and is a 10-minute walk west.",
+   "start_time": "sunset-75min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 194,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-ain-el-fouara",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.41,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-jardin-epigraphique"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-brezza",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.71,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-four-points-lounge"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-restaurant-lapinede",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-casa-tranquilo"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Lapinède DA2,000–3,000 per person (Restaurant Guru); Brezza prices unpublished"
+   },
+   "transport": "On foot (about 1.1 km in total); taxi if cold.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Lapinède 18:00–22:00 (Restaurant Guru); Brezza hours unpublished. In summer sunset is near 20:00, leaving about 2 h for dinner."
+   },
+   "weather_note": "Indoor after the first stop.",
+   "alternatives_note": "The Four Points lobby lounge can replace Brezza for a drink-free coffee.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Brezza hours and whether non-diners can order dessert"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-friends-steaks-lounge-late",
+   "title": "Steaks at Casa Tranquilo, hotel lounge, then late desserts",
+   "title_fr": "Steaks à Casa Tranquilo, lounge d'hôtel, desserts tardifs",
+   "title_ar": "ستيك في كازا ترانكيلو ثم صالة فندق وحلويات متأخرة",
+   "city": "setif",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "Steaks and chakhchoukha, a hotel lounge on the 3rd floor of the tower, and gelato after midnight.",
+   "why_it_works": "Sétif has no confirmed independent bars or clubs; the Four Points lounge and late dessert cafés are where an evening carries on.",
+   "start_time": "19:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 214,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-casa-tranquilo",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 14,
+      "km": 1.07,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-le-brasier",
+      "dz-setif-syrian-citadel"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-four-points-lounge",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.4,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-novotel-gourmet-bar"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-beninou-gelato",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-crepolio"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Casa Tranquilo and lounge prices unpublished"
+   },
+   "transport": "About 1 km (15-minute walk or short taxi) to the Park Mall tower, then a 5-minute walk to Beninou.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Casa Tranquilo 11:00–23:00, Beninou until 01:00 (Restaurant Guru); lounge hours unpublished."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Le Brasier or the Syrian Citadel (open to midnight) can replace Casa Tranquilo.",
+   "confidence": "medium",
+   "needs_verification": [
+    "lounge hours",
+    "alcohol policy"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-brunch-mall-bowling",
+   "title": "Brunch at Nineteen, Park Mall shopping, coffee and bowling",
+   "title_fr": "Brunch au Nineteen, shopping au Park Mall, café et bowling",
+   "title_ar": "برانش في نايْنتين ثم تسوق وقهوة وبولينغ في بارك مول",
+   "city": "setif",
+   "template_ids": [
+    "friends-weekend",
+    "lifestyle-shopping",
+    "solo-relaxation"
+   ],
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "memorable_because": "Avocado toast and fresh juice, then 41,000 m² of shops and a bowling game to finish.",
+   "why_it_works": "Nineteen is a short taxi from Park Mall; the mall holds shopping, coffee and bowling under one roof.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 278,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-nineteen-brunch-coffee",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 9,
+      "km": 1.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-park-mall",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-mazaj-coffee",
+     "role": "rest",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-cafe-mondial",
+      "dz-setif-solyt-cafe"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-setif-park-mall-bowling",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-dream-games-laser-game"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 2000,
+    "basis": "sourced_estimate",
+    "note": "Nineteen DA1,000–2,000 (Restaurant Guru); shopping, coffee and bowling extra"
+   },
+   "transport": "Taxi to Park Mall, then on foot inside.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Nineteen Sat–Thu 08:30–19:30, closed Fri (Restaurant Guru); mall 09:00–22:00; bowling 10:00–23:00 (Kupi)."
+   },
+   "weather_note": "Indoor.",
+   "alternatives_note": "Café Mondial sits on the same level as the bowling.",
+   "confidence": "medium",
+   "needs_verification": [
+    "bowling price"
+   ]
+  }
+ ]
+}

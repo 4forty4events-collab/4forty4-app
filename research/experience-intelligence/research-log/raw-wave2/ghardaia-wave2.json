@@ -1,0 +1,7185 @@
+{
+ "city": "ghardaia",
+ "city_name": "Ghardaïa",
+ "wilaya": "Ghardaïa",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "dz-ghardaia-sultan-sefir",
+   "name": "Sultan & Sefir",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Avenue de l'ALN, Ghardaïa town",
+   "address": "FMMH+GVW, Ave de l'A.L.N, Ghardaïa",
+   "location": {
+    "lat": 32.4838518,
+    "lng": 3.6797182,
+    "precision": "exact",
+    "source_id": "rg_sultan"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "fast_casual"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "The best-rated eatery on Restaurant Guru's Ghardaïa list: pizza, tacos and burgers on Avenue de l'ALN, with outdoor seating and table booking.",
+   "atmosphere": [
+    "casual",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": 1,
+    "max_dzd": 1000,
+    "note": "Restaurant Guru band DZD 1–1,000 per person; some reviewers paid DZD 2,000–3,000. Cash only."
+   },
+   "hours": {
+    "text": "Sat–Thu 10:00–22:00; Fri listed 06:00–22:00 (Restaurant Guru)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "late_close": false
+   },
+   "reservations": "Booking accepted (Restaurant Guru)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_sultan",
+     "url": "https://restaurantguru.com/Safir-and-Sultan-Ghardaia",
+     "title": "Sultan & Sefir, Ghardaia - Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan",
+      "rg_list"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan"
+     ],
+     "note": "Listed DZD 1–1,000 per person; some reviews cite DZD 2,000–3,000"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_sultan"
+     ],
+     "note": "Reviews summarised as calm, cosy, patient staff"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "Friday hours",
+     "prices",
+     "terrace details"
+    ]
+   },
+   "notes": "Ratings: Restaurant Guru 4.4 (144), Google 3.6 (129), Facebook 4.1 (15). During Ramadan, restaurants stay closed until the evening call (Take Your Backpack)."
+  },
+  {
+   "id": "dz-ghardaia-bashachi",
+   "name": "Bashachi",
+   "name_alt": {
+    "ar": "باشاتشي"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa town",
+   "address": null,
+   "location": {
+    "lat": 32.4903686,
+    "lng": 3.6811551,
+    "precision": "exact",
+    "source_id": "rg_bashachi"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "delivery"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Ranked first of 74 Ghardaïa restaurants on Restaurant Guru (Google 4.8): chicken and rice, couscous, grills and pastries, with breakfast and delivery.",
+   "atmosphere": [
+    "casual",
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 1,
+    "max_dzd": 1000,
+    "note": "Restaurant Guru band DZD 1–1,000 per person"
+   },
+   "hours": {
+    "text": "Sat–Thu 11:00–23:00; Fri 17:00–23:00 (Restaurant Guru)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_bashachi",
+     "url": "https://restaurantguru.com/Bashachi-bashatshy-Ghardaia",
+     "title": "Bashachi, Ghardaia - Restaurant Guru",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bashachi",
+      "rg_list"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bashachi"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bashachi"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bashachi"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bashachi"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "street address",
+     "prices",
+     "seating/terrace"
+    ]
+   },
+   "notes": "Restaurant Guru 4.1 (61 votes); Google 4.8 (61). Reviewers point to it as a stop after walking the M'zab valley. During Ramadan, restaurants stay closed until the evening call (Take Your Backpack)."
+  },
+  {
+   "id": "dz-ghardaia-al-nawras-tent-sweets",
+   "name": "Al Nawras Tent for Sweets and Traditional Food",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Ghardaïa 47000",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_nawras"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "sweets",
+    "traditional_food",
+    "takeaway"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "A management-claimed sweets and traditional-food shop; a 2024 visitor praised its baklawa and almond halva and found it clean and well stocked.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sat–Thu 09:00–21:30; Fri 16:30–21:30 (Tripadvisor)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_list",
+     "url": "https://www.tripadvisor.com/Restaurants-g317053-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Restaurants in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_nawras",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g317053-d24823852-Reviews-Al_Nawras_Tent_for_Sweets_and_Traditional_Food-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Al Nawras Tent for Sweets and Traditional Food",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_nawras",
+      "ta_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_nawras"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_nawras"
+     ],
+     "note": "Listed as fast food; review is about pastries"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_nawras"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "prices"
+    ]
+   },
+   "notes": "Phone listed +213 29 28 16 50. Tripadvisor shows it about 2 mi from Taskift and Habib Farm and 15 minutes from M'Zab Ghardaïa."
+  },
+  {
+   "id": "dz-ghardaia-al-rukn-al-shami",
+   "name": "Al Rukn Al Shami",
+   "name_alt": {
+    "ar": "مطعم الركن الشامي"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian",
+    "late_night_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Syrian-style restaurant (the name means 'the Levantine corner') on Restaurant Guru's Ghardaïa list, shown open until 3 am, one of few late options.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 3AM' on the day viewed (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/mtam-alrkn-alshamy-Ghardaia",
+     "title": "مطعم الركن الشامي, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.3 (30 votes). "
+  },
+  {
+   "id": "dz-ghardaia-pizza-time-47",
+   "name": "Pizza Time 47",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria listed on Restaurant Guru's Ghardaïa ranking (budget price band).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.3 (15 votes). "
+  },
+  {
+   "id": "dz-ghardaia-mq-daddy",
+   "name": "Mq DADDY",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and pizzeria on Restaurant Guru's Ghardaïa list, budget price band.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.1 (28 votes). "
+  },
+  {
+   "id": "dz-ghardaia-manona",
+   "name": "Manona",
+   "name_alt": {
+    "ar": "مانونا"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food",
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-food restaurant and pizzeria with one of the larger vote counts (80) on Restaurant Guru's Ghardaïa list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.1 (80 votes). "
+  },
+  {
+   "id": "dz-ghardaia-lescale-street-food",
+   "name": "L'escale Street food",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "street_food",
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Evening street-food spot (pizza, halal) with 140 votes on Restaurant Guru; listed as opening at 18:30.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'closed until 6:30PM' on the day viewed (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.8 (140 votes). Mixed ratings; include for evening street food only after checking."
+  },
+  {
+   "id": "dz-ghardaia-al-baik",
+   "name": "AL BAIK",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food",
+    "late_night_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and pizzeria listed on Restaurant Guru as open 24 hours, a rare round-the-clock option in Ghardaïa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open 24 hours' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.8 (14 votes). Not known to be linked to the Saudi chain of the same name."
+  },
+  {
+   "id": "dz-ghardaia-delice",
+   "name": "Délice",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and pizzeria ranked sixth of 74 Ghardaïa restaurants on Restaurant Guru, open until 23:30.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11:30PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/Delice-Ghardaia",
+     "title": "Délice, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.6 (64 votes). "
+  },
+  {
+   "id": "dz-ghardaia-alae-house",
+   "name": "Alae House",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria and restaurant on Restaurant Guru's Ghardaïa list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 9PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.2 (27 votes). "
+  },
+  {
+   "id": "dz-ghardaia-malouk-al-shawarma",
+   "name": "Malouk Al-Shawarma",
+   "name_alt": {
+    "ar": "ملوك الشاورما"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "shawarma",
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Shawarma and pizza restaurant ranked among Ghardaïa's pizza places on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/mlwk-alshawrma-Ghardaia",
+     "title": "ملوك الشاورما, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-pizzeria-el-andalus",
+   "name": "Pizzeria El-Andalus",
+   "name_alt": {
+    "ar": "بيتزيريا الاندلس"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria listed among Ghardaïa's pizza places on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/Pizzeria-El-Andalus-bytzyrya-alandls-Ghardaia",
+     "title": "Pizzeria El-Andalus, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-panorama-food",
+   "name": "Panorama Food",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizza restaurant listed among Ghardaïa's pizza places on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/PANORAMA-FOOD-Ghardaia",
+     "title": "PANORAMA FOOD, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-snack-time-47",
+   "name": "Snack Time47",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "snack"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Snack restaurant with a menu and reviews page on Restaurant Guru for Ghardaïa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/SNACK-TIME47-Ghardaia",
+     "title": "SNACK TIME47, Ghardaia - Restaurant menu, prices and reviews (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-food-fathi",
+   "name": "Food Fathi",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa restaurant with a published menu page on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_page",
+     "url": "https://restaurantguru.com/Food-fathi-Ghardaia/menu",
+     "title": "Menu at Food fathi restaurant, Ghardaia (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "rg_page"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-cafe-el-karama",
+   "name": "Café El Karama",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "coffee_house"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "One of the few cafés/coffee houses named in Ghardaïa listings, open until 22:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 10PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.0 (10 votes). "
+  },
+  {
+   "id": "dz-ghardaia-taj-el-hadj-moussa-bakery",
+   "name": "Taj El Hadj Moussa bakery and sweets",
+   "name_alt": {
+    "ar": "مخبزة وحلويات تاج الحاج موسى"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "bakery",
+    "sweets"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Bakery and sweet shop (its name reads 'Taj' bakery and sweets of El Hadj Moussa) on Restaurant Guru's Ghardaïa list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 3.4 (15 votes). Category inferred from the shop name; Restaurant Guru shows no type."
+  },
+  {
+   "id": "dz-ghardaia-boulangerie-hamiter",
+   "name": "Boulangerie Hamiter",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "bakery"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Bakery listed on Restaurant Guru for Ghardaïa, open until 21:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 9PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line shown on the list on the day viewed, not a full schedule"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Restaurant Guru rating 2.4 (23 votes). "
+  },
+  {
+   "id": "dz-ghardaia-lamandine",
+   "name": "L'Amandine",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "rg_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "possibly_patisserie"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa food business with its own Facebook page (Lamandine47) and 79 Restaurant Guru votes; type not stated, the name suggests pastries.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 10PM' (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Lamandine47/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_list",
+     "url": "https://restaurantguru.com/restaurant-Ghardaia-t1?list_filters=1",
+     "title": "Top places to eat in Ghardaia - Restaurant Guru (list page, 141 results)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fb_amandine",
+     "url": "https://www.facebook.com/Lamandine47/",
+     "title": "L'A Mandine (Facebook page, search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rg_amandine",
+     "url": "https://restaurantguru.com/Lamandine-Ghardaia",
+     "title": "L'amandine, Ghardaia - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list",
+      "fb_amandine"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_list"
+     ],
+     "note": "Status line 'open until 10PM' on the day viewed"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "venue type",
+     "address",
+     "hours",
+     "ratings (RG 1.6/79)"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-time-juice",
+   "name": "Time Juice",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_list"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "juice_bar"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Juice bar listed on Tripadvisor's Ghardaïa restaurant page (Arabic/Algerian), no reviews yet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_list",
+     "url": "https://www.tripadvisor.com/Restaurants-g317053-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Restaurants in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-explore-ghardaia-traditional-food",
+   "name": "Explore Ghardaia Traditional Food",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_list"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional-food listing on Tripadvisor's Ghardaïa page (Arabic cuisine), about 0.5 mi from Al Nawras; no reviews yet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_list",
+     "url": "https://www.tripadvisor.com/Restaurants-g317053-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Restaurants in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_list"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_list"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation",
+     "whether this is a restaurant or a hosted meal"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-hotel-restaurant-atlantide",
+   "name": "Hôtel-Restaurant Atlantide",
+   "name_alt": {
+    "fr": "Hôtel-Restaurant Atlantide"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa town",
+   "address": "Rue Talbi Ahmed, Ghardaïa",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "pf_rest"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant",
+    "french"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget hotel-restaurant on Rue Talbi Ahmed near the palais de Ghardaïa, listed by Petit Futé for French-style cooking.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé price band € (budget)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_rest",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1165-restaurants/",
+     "title": "Petit Futé: Restaurants Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation",
+     "listing date"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-restaurant-l-etoile",
+   "name": "L'Étoile",
+   "name_alt": {
+    "fr": "L'Étoile"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa town",
+   "address": "Rue du 1er Novembre, Ghardaïa",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "pf_rest"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Small Algerian restaurant on Rue du 1er Novembre that Petit Futé calls typical and always busy, with simple, good food.",
+   "atmosphere": [
+    "busy",
+    "local"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé price band € (budget)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_rest",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1165-restaurants/",
+     "title": "Petit Futé: Restaurants Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_rest"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation",
+     "listing date"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-restaurant-palmier",
+   "name": "Restaurant Palmier",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "lp_palmier"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Lonely Planet in its Ghardaïa eating section; recent evidence of operation not found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "lp_palmier",
+     "url": "https://www-lonelyplanet-com-57e2.imagizer.com/algeria/ghardaia/restaurants/restaurant-palmier/a/poi-eat/1024345/1000782",
+     "title": "Lonely Planet POI: Restaurant Palmier, Ghardaïa (mirror; search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "lp_palmier"
+     ],
+     "note": "Lonely Planet POI; listing likely from the 2007 Algeria guide"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "current operation",
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-bennat-el-kebda-bounoura",
+   "name": "Bennat el Kebda",
+   "name_alt": {
+    "ar": "بنة الكبدة"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.4825,
+    "lng": 3.70361,
+    "precision": "approximate",
+    "source_id": "rg_bennat"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Bounoura eatery whose name refers to liver (kebda), a grilled-liver staple, listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_bennat",
+     "url": "https://es.restaurantguru.com/bnh-alkbdh-Bounoura",
+     "title": "بنة الكبدة, Bounoura - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_bennat"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-restaurant-maynama-metlili",
+   "name": "Restaurant Maynama",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Metlili",
+   "address": null,
+   "location": {
+    "lat": 32.27278,
+    "lng": 3.6275,
+    "precision": "approximate",
+    "source_id": "rg_maynama"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "One of the only named restaurants in Metlili, useful on a day trip to the Metlili ksar and southern dunes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rg_maynama",
+     "url": "https://es.restaurantguru.com/Restaurant-maynama-Metlili",
+     "title": "Restaurant maynama, Metlili - Restaurant Guru (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rg_maynama"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact address",
+     "coordinates",
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-my-glace",
+   "name": "MY GLACE Ghardaia",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "fb_myglace"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "glacier",
+    "ice_cream"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ice-cream parlour with its own Ghardaïa Facebook page (created 2025), one of very few dessert spots named in the city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/MY-GLACE-Ghardaia-61575988327755/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "fb_myglace",
+     "url": "https://www.facebook.com/p/MY-GLACE-Ghardaia-61575988327755/",
+     "title": "MY GLACE Ghardaia (Facebook page, search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "fb_myglace"
+     ],
+     "note": "Only the Facebook page title seen"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices",
+     "seating"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-mozabite-lunch-ammi-ali",
+   "name": "Traditional Mozabite lunch with Ammi Ali",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "oryx_ali"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "home_dining",
+    "experience"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "A home-hosted Mozabite lunch sold by Oryx Voyage; their M'zab itineraries place a family-home lunch between the Ghardaïa and Beni Isguen ksour.",
+   "atmosphere": [
+    "family_home",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Booked through the operator (Oryx Voyage)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "oryx_ali",
+     "url": "https://oryxvoyage.com/traditional-mozabite-lunch-ammi-ali-ghardaia/",
+     "title": "Traditional Mozabite Lunch with Ammi Ali in Ghardaïa (Oryx Voyage, search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "oryx4",
+     "url": "https://oryxvoyage.com/trip/ghardaia-mzab-valley-4-days",
+     "title": "Oryx Voyage: Ghardaia & M'zab Valley - 4 Days",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "oryx_ali",
+      "oryx4"
+     ],
+     "note": "Tour operator page; Oryx itineraries include lunch in a Mozabite family home"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether bookable outside a tour",
+     "price",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-maison-hotes-taskift",
+   "name": "Maison d'hôtes Taskift",
+   "name_alt": {
+    "fr": "Maison d'hôtes Taskift"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Palmeraie de Beni Isguen",
+   "address": "BP 299, Beni Isguen, Ghardaïa 47001",
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "ta_taskift"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "garden",
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seven-room guesthouse in the Beni Isguen palm grove rated 4.8 from 82 reviews; palm garden, pool, wood-fire tea and dinners served in a traditional tent.",
+   "atmosphere": [
+    "peaceful",
+    "palm_grove",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Book ahead; airport transfer offered",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "pool": true,
+    "local_food": true,
+    "breakfast": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "distinctiveness": 2,
+    "basis": "Reviewer descriptions (palm garden, tent dinners); photos not reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_taskift",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d2153714-Reviews-Maison_D_hotes_Taskift-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Maison D'hôtes Taskift",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_taskift",
+      "ta_bb"
+     ],
+     "note": "Reviews dated up to Oct 2026"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_taskift"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_taskift"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_taskift"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "whether non-guests can book dinner",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Host named Rostom by reviewers. Reviews mention couscous with dates and camel meat, and arranged trips to the dunes."
+  },
+  {
+   "id": "dz-ghardaia-habib-farm",
+   "name": "Habib Farm (Résidence Ferme Habib)",
+   "name_alt": {
+    "fr": "Résidence Ferme Habib"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "About 42 km from Ghardaïa centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "farm_stay",
+    "horse_riding",
+    "camel_rides"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Working farm stay about 42 km from Ghardaïa, closer to the dunes: chalets, a restaurant styled as a Ghardaïa house, horse and camel outings; 4.8 on Tripadvisor.",
+   "atmosphere": [
+    "quiet",
+    "rural",
+    "desert_edge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "groups",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Book ahead; activity packages and airport transfers offered",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "local_food": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_habib",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d26250901-Reviews-Habib_Farm-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Habib Farm",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ex_habib",
+     "url": "https://www.expedia.com/Residence-Ferme-Habib.h102804323.Hotel-Information",
+     "title": "Residence Ferme Habib - Expedia (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_habib",
+      "ex_habib"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_habib"
+     ],
+     "note": "About 42 km from central Ghardaïa"
+    },
+    "activities": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_habib"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "activity prices"
+    ]
+   },
+   "notes": "Reviews 2023–2026 praise quiet and staff; one notes it is far from town."
+  },
+  {
+   "id": "dz-ghardaia-residence-deux-tours",
+   "name": "Résidence des Deux Tours",
+   "name_alt": {
+    "fr": "Résidence des Deux Tours"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Beni Isguen / Bounoura",
+   "address": "BP 60 Beni Isguen, Ghardaïa 47000",
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "ex_deux"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "pool",
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Beni Isguen residence with an outdoor pool, restaurant and gym, about six minutes' drive from the M'zab valley sights; 3.7 from 54 Tripadvisor reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Breakfast 06:00–10:00; check-out before noon (Expedia)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ex_deux",
+     "url": "https://www.expedia.com/Ghardaia-Hotels-Residence-Les-Deux-Tours.h13232014.Hotel-Information",
+     "title": "Expedia: Residence les Deux Tours",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ex_deux",
+      "ta_bb"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "ex_deux"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "ex_deux"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "pool season",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-caravanserail-ghardaia",
+   "name": "Caravansérail Ghardaïa",
+   "name_alt": {
+    "fr": "Caravansérail Ghardaïa"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ntissa, At Izjan, Beni Isguen",
+   "address": "Ntissa, At izjan, Beni Isguen, Ghardaïa 47005",
+   "location": {
+    "lat": 32.465175,
+    "lng": 3.667956,
+    "precision": "approximate",
+    "source_id": "rjt_carav"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Small Mozabite-style guesthouse in the palm grove outside Beni Isguen, a quieter base than central Ghardaïa; 3.6 from 14 Tripadvisor reviews.",
+   "atmosphere": [
+    "quiet",
+    "palm_grove",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rjt_carav",
+     "url": "https://www.realjourneytravels.com/places/caravanserail-ghardaia/",
+     "title": "Real Journey Travels: Caravansérail Ghardaïa",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_carav",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g1211993-d7238615-Reviews-Caravanserail_Ghardaia-Beni_Isguen_Ghardaia_Province.html",
+     "title": "CARAVANSERAIL GHARDAIA - 2026 Reviews (Beni Isguen) - Tripadvisor (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "rjt_carav",
+      "ta_carav"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "rjt_carav"
+     ],
+     "note": "Coordinates from the page's directions link"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "meals",
+     "current operation"
+    ]
+   },
+   "notes": "A 2025 M'Zab Ghardaïa reviewer mentions an 'Auberge Caravanserai' run by Mzab Tours; link not confirmed."
+  },
+  {
+   "id": "dz-ghardaia-mzab-ghardaia-ranch",
+   "name": "M'Zab Ghardaïa (palm-grove lodge)",
+   "name_alt": {
+    "fr": "M'Zab Ghardaïa"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Palmeraie de Beni Isguen",
+   "address": "9 Avenue du 1er Novembre, Palmeraie de Beni-Isguen, Ghardaïa 47000",
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "ta_mzabranch"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "pool",
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Twelve-room lodge in the Beni Isguen palm grove with a pool and garden, traditional-style rooms and home-cooked dinners; organises desert trips.",
+   "atmosphere": [
+    "rustic",
+    "palm_grove"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "garden": true,
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_mzabranch",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d1381057-Reviews-M_Zab_Ghardaia-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: M'Zab Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "trip_mzab",
+     "url": "https://se.trip.com/hotels/ghardaia-hotel-detail-28844770/m-zab-ghardaia",
+     "title": "M'Zab Ghardaia - Trip.com (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_mzabranch",
+      "trip_mzab"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_mzabranch"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_mzabranch"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "pool season (unheated)",
+     "coordinates"
+    ]
+   },
+   "notes": "Reviews 2022–2025 mixed (rated 4.0/22): praise for meals and views, criticism of dated rooms. A car is advised."
+  },
+  {
+   "id": "dz-ghardaia-le-garden-ghardaia",
+   "name": "Le Garden Ghardaïa",
+   "name_alt": {
+    "fr": "Le Garden Ghardaïa"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ej_garden"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "pool",
+    "garden"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guest house with a year-round outdoor pool, garden and terrace, family rooms and a 9.5 guest score; cash only.",
+   "atmosphere": [
+    "garden",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "garden": true,
+    "terrace": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ej_garden",
+     "url": "https://hotels.easyjet.com/hotel/dz/le-garden-ghardaia.en-gb.html?aid=356980",
+     "title": "Le Garden Ghardaia - easyJet hotels (Booking.com listing)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "sky_garden",
+     "url": "https://www.skyscanner.co.za/hotels/algeria/ghardaia-hotels/le-garden-ghardaia/ht-222107830",
+     "title": "Le Garden Ghardaia - Skyscanner (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ej_garden",
+      "sky_garden",
+      "ta_bb"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "ej_garden"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices"
+    ]
+   },
+   "notes": "About 19 km from Noumérat airport (listing)."
+  },
+  {
+   "id": "dz-ghardaia-dar-el-diaf",
+   "name": "Dar El Diaf (Dardiaf)",
+   "name_alt": {
+    "fr": "Dar El Diaf"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Place Andalousse, town centre",
+   "address": "Place Andalousse, 47000 Ghardaïa",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "cz_dardiaf"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "pool",
+    "garden"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "City-centre residence on Place Andalousse with a palm garden and pool, also arranging home-stays and packages with meals and guiding.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Dar-El-Diaf-Ghardaia-100064007171844/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "cz_dardiaf",
+     "url": "https://www.cityzeum.com/dardiaf",
+     "title": "Cityzeum: Dardiaf",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_dardiaf",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d1547798-Reviews-Dardiaf-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Dardiaf (from B&B list)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fb_dardiaf",
+     "url": "https://www.facebook.com/p/Dar-El-Diaf-Ghardaia-100064007171844/",
+     "title": "Dar El Diaf Ghardaia (Facebook page, search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "cz_dardiaf",
+      "ta_dardiaf",
+      "fb_dardiaf"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "cz_dardiaf"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "cz_dardiaf"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "coordinates",
+     "current packages"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-residence-aghlen-paradise",
+   "name": "Résidence Aghlen Paradise",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa residence listed twice on Tripadvisor (B&B rated 5.0/1 and specialty lodging 2.5/6, breakfast included).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d23884854-Reviews-Residence_Aghlen_Paradise-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Residence Aghlen Paradise (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_aghlen2",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d4232335-Reviews-Aghlen_Paradise-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Aghlen Paradise (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb",
+      "ta_aghlen2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": "Two Tripadvisor listings may describe the same property."
+  },
+  {
+   "id": "dz-ghardaia-hotel-mzab",
+   "name": "Hôtel M'zab",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in Ghardaïa listed on Tripadvisor (3.0, 4 reviews) and on Hotels.com/Expedia as Mzab Hotel.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d25088191-Reviews-Hotel_M_zab-Ghardaia_Ghardaia_Province.html",
+     "title": "HÔTEL M'ZAB - Hotel Reviews (Ghardaia) - Tripadvisor (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hc_mzab",
+     "url": "https://www.hotels.com/ho3977157376",
+     "title": "Mzab Hotel - Hotels.com (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb",
+      "hc_mzab"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": "Distinct from the M'Zab Ghardaïa palm-grove lodge; Hotels.com 'Mzab Hotel' and Tripadvisor 'Mzab Hotel' (d34099442) are assumed to be this hotel."
+  },
+  {
+   "id": "dz-ghardaia-palm-inn",
+   "name": "Palm-inn",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Specialty lodging in Ghardaïa rated 4.0 from 7 Tripadvisor reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d1743419-Reviews-Palm_inn-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Palm-inn (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-gite-than-mirth",
+   "name": "Gîte Than-Mirth",
+   "name_alt": {
+    "fr": "Gîte Than-Mirth"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse",
+    "traditional_house"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Traditional-house gîte in Ghardaïa with its own Facebook page ('Traditional House Ghardaia Than-Mirth').",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d26846309-Reviews-Gite_Than_Mirth-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Gîte Than-Mirth (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fb_thanmirth",
+     "url": "https://facebook.com/profile.php?id=100073536037395",
+     "title": "Traditional House Ghardaia Than-Mirth (Facebook page, search result)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb",
+      "fb_thanmirth"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-dar-ma-ward",
+   "name": "Dar Ma Ward",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse ('dar') in Ghardaïa listed on Tripadvisor, no reviews yet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d26366221-Reviews-Dar_Ma_Ward-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Dar Ma Ward (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-agherm-residence",
+   "name": "AGHERM Résidence",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa residence on Tripadvisor with breakfast included; 'agherm' is the Amazigh word for a fortified village.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d34284626-Reviews-AGHERM_Residence-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: AGHERM Résidence (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-residence-al-riyadh-land",
+   "name": "Résidence Al Riyadh Land",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Melika",
+   "address": null,
+   "location": {
+    "lat": 32.4831,
+    "lng": 3.6867,
+    "precision": "approximate",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Residence listed by Booking.com under Melika and by Tripadvisor under Ghardaïa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d26533938-Reviews-Residence_Al_Riyadh_Land_Ghardaia-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Résidence Al Riyadh Land Ghardaia (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "bk_riyadh",
+     "url": "https://booking.com/hotel/dz/residence-al-riyadh-land-ghardaia.html",
+     "title": "Booking.com: Hotels in Melika (Residence Al Riyadh Land, search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb",
+      "bk_riyadh"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-hotel-noumerat",
+   "name": "Hotel Noumerat",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "hotel"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in Ghardaïa rated 5.0 from 3 Tripadvisor reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d27799237-Reviews-Hotel_Noumerat-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Hotel Noumerat (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-camping-smahi-sebseb",
+   "name": "Camping Smahi",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Sebseb",
+   "address": null,
+   "location": {
+    "lat": 32.16,
+    "lng": 3.58,
+    "precision": "approximate",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "campground",
+    "desert"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Campground at Sebseb, about 45 km south of Ghardaïa near the Sebseb dunes, with breakfast included (Tripadvisor).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g25023706-d25020034-Reviews-Camping_Smahi-Sebseb_Ghardaia_Province.html",
+     "title": "Tripadvisor: Camping Smahi, Sebseb (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": "Coordinates are the Sebseb dunes point from the existing file, not the campsite."
+  },
+  {
+   "id": "dz-ghardaia-soleil-tours-zelfana",
+   "name": "Soleil Tours Zelfana",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Zelfana",
+   "address": null,
+   "location": {
+    "lat": 32.4,
+    "lng": 4.23,
+    "precision": "approximate",
+    "source_id": "ta_bb"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Inn at the Zelfana thermal spa town, 54 km from Ghardaïa; breakfast included; low ratings (2.0 from 6).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "evening",
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_p",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g25349656-d21350390-Reviews-Soleil_Tours_Zelfana-Zelfana_Ghardaia_Province.html",
+     "title": "Tripadvisor: Soleil Tours Zelfana (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_p",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "prices",
+     "amenities",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-association-orientation-touristique",
+   "name": "Association d'orientation touristique de Ghardaïa",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_aot"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "visitor_centre",
+    "guides"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Visitor centre rated 4.4 from 22 Tripadvisor reviews where travellers arrange local guides; guides are required inside the walled ksour.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_aot",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d7837371-Reviews-Association_d_orientation_Touristique_de_Ghardaia-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Association d'orientation Touristique de Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_attr",
+     "url": "https://www.tripadvisor.com/Attractions-g317053-Activities-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Things to do in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rjt_assoc",
+     "url": "https://www.realjourneytravels.com/places/ghardaia-tourisme-association-d/",
+     "title": "Real Journey Travels: Ghardaia Tourisme – Association (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa guide (2025 traveller notes)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_aot",
+      "ta_attr"
+     ]
+    },
+    "entry_requirements": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ],
+     "note": "Guides required in walled centres; 2025 fees 250–500 DZD"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": "Hostelworld: tourist offices by the main gates book guides; posted 2025 fees 250–500 DZD per person."
+  },
+  {
+   "id": "dz-ghardaia-discover-ghardaia",
+   "name": "Discover Ghardaia Travel Agency",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_discover"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Local agency rated 4.8 from 54 Tripadvisor reviews, running multi-day M'zab and desert tours.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_discover",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d25130367-Reviews-Discover_Ghardaia-Ghardaia_Ghardaia_Province.html",
+     "title": "Discover Ghardaia Travel Agency - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_attr",
+     "url": "https://www.tripadvisor.com/Attractions-g317053-Activities-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Things to do in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "rjt_discover",
+     "url": "https://www.realjourneytravels.com/places/discover-ghardaia/",
+     "title": "About Discover Ghardaia - Real Journey Travels (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_discover",
+      "ta_attr",
+      "rjt_discover"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-utilis-travel",
+   "name": "UTILIS TRAVEL",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bouhraoua",
+   "address": "Bouhraoua, Ghardaïa",
+   "location": {
+    "lat": 32.49343,
+    "lng": 3.69051,
+    "precision": "approximate",
+    "source_id": "pf_guides"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Bouhraoua-based tour operator rated 5.0 on Tripadvisor (24 reviews) and Petit Futé (19), organising trips across Algeria including the M'zab.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "From 08:00 (Petit Futé; closing time not shown)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_utilis",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d23976638-Reviews-UTILIS_TRAVEL-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: UTILIS TRAVEL",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "pf_guides",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1122-voyage-transports/c743-guide-touristique-excursions",
+     "title": "Petit Futé: Guides touristiques et excursions, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "ta_utilis",
+      "pf_guides"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides"
+     ],
+     "note": "Opening 08:00; closing time cut off on the page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": "Coordinates: Bouhraoua heights point from the existing Hotel Belvédère record, approximate."
+  },
+  {
+   "id": "dz-ghardaia-izelwan-travel",
+   "name": "Izelwan Travel",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Beni Isguen",
+   "address": "1 avenue du 5 Juillet, Beni-Isguen, Ghardaïa",
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "pf_guides"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa travel agency at 1 avenue du 5 Juillet, Beni Isguen, rated 5/5 from 31 reviews on Petit Futé, listed as wheelchair accessible.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_guides",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1122-voyage-transports/c743-guide-touristique-excursions",
+     "title": "Petit Futé: Guides touristiques et excursions, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-vano-voyages",
+   "name": "Vano Voyages",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_vano"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Multi-day tour operator listed in Ghardaïa on Tripadvisor (4.7 from 7 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_vano",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d18968354-Reviews-Vano_voyages-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: vano voyages",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_attr",
+     "url": "https://www.tripadvisor.com/Attractions-g317053-Activities-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Things to do in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_vano",
+      "ta_attr"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-dunes-adventure",
+   "name": "Dunes Adventure",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_dunes"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "4x4",
+    "atv",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "4WD, ATV and off-road operator listed in Ghardaïa on Tripadvisor, also listed as lodging with breakfast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_dunes",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d33971821-Reviews-Dunes_Adventure-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Dunes Adventure",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_attr",
+     "url": "https://www.tripadvisor.com/Attractions-g317053-Activities-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Things to do in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_bb",
+     "url": "https://www.tripadvisor.com/Hotels-g317053-c2-Ghardaia_Ghardaia_Province-Hotels.html",
+     "title": "Tripadvisor: Ghardaia B&Bs and inns",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_dunes",
+      "ta_attr",
+      "ta_bb"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-ghardaia-tourisme-ex-big-sun",
+   "name": "Ghardaïa Tourisme (ex-Big Sun)",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Cité Ouled Ider, Beni Isguen",
+   "address": "Cité Ouled Ider, Béni Isguen, Ghardaïa",
+   "location": {
+    "lat": 32.475222,
+    "lng": 3.696194,
+    "precision": "approximate",
+    "source_id": "pf_guides"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Regional tour operator in Cité Ouled Ider, Beni Isguen, run by Mohamed Boucetta (Petit Futé).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_guides",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1122-voyage-transports/c743-guide-touristique-excursions",
+     "title": "Petit Futé: Guides touristiques et excursions, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-mzab-tours",
+   "name": "M'Zab Tours",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Boulevard 5 Juillet, Ghardaïa",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "pf_guides"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa agency on Boulevard du 5 Juillet organising all kinds of stays (Petit Futé); a 2025 reviewer says it runs an auberge.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_guides",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1122-voyage-transports/c743-guide-touristique-excursions",
+     "title": "Petit Futé: Guides touristiques et excursions, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_mzabranch2",
+     "url": "https://www.tripadvisor.com/Hotel_Review-g317053-d1381057-Reviews-M_Zab_Ghardaia-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: M'Zab Ghardaia (review mentioning Mzab Tours)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides",
+      "ta_mzabranch2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-enteg-voyages",
+   "name": "Agence Enteg Voyages",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Avenue du 5-Juillet, Ghardaïa",
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "pf_guides"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "tour_operator",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Ghardaïa agency on Avenue du 5-Juillet specialising in local tours (Petit Futé, 4/5 from 2 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_guides",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1122-voyage-transports/c743-guide-touristique-excursions",
+     "title": "Petit Futé: Guides touristiques et excursions, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_guides"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-dar-el-fennec",
+   "name": "Dar El Fennec",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "ta_fennec"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "cultural_tours"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Cultural-tour provider listed in Ghardaïa on Tripadvisor (new listing, no reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ta_fennec",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g317053-d34813410-Reviews-Dar_El_Fennec-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Dar El Fennec",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ta_attr",
+     "url": "https://www.tripadvisor.com/Attractions-g317053-Activities-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor: Things to do in Ghardaia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ta_fennec",
+      "ta_attr"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-tadjnint-association",
+   "name": "Tadjnint association (M'zab tourism and crafts)",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "pf_visits"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "tourist_office",
+    "crafts"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Association promoting tourism and craft in the M'zab, listed by Petit Futé as a place to learn about the valley and arrange visits to the ksour.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "groups",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Contact the agency in advance",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "pf_visits",
+     "url": "https://www.petitfute.com/v41829-ghardaia/c1173-visites-points-d-interet/",
+     "title": "Petit Futé: Visites et points d'intérêt, Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "pf_visits"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "contact",
+     "exact address"
+    ]
+   },
+   "notes": "Tadjnint is the Amazigh name of El Atteuf; the listing gives only 'Ghardaïa' as address."
+  },
+  {
+   "id": "dz-ghardaia-amusement-center-bouhraoua",
+   "name": "Amusement centre, Bouhraoua",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bouhraoua",
+   "address": null,
+   "location": {
+    "lat": 32.49343,
+    "lng": 3.69051,
+    "precision": "approximate",
+    "source_id": "rjt_amuse"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "family_entertainment"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family amusement centre listed in the Bouhraoua district, one of very few rides-and-games venues found for Ghardaïa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rjt_amuse",
+     "url": "https://www.realjourneytravels.com/places/amusement-center-bouhrawa-ghardaia/",
+     "title": "Amusement ride supplier 5.0 Ghardaia - Real Journey Travels (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rjt_amuse"
+     ],
+     "note": "Directory listing titled 'Amusement center Bouhrawa, Ghardaia', category amusement ride supplier"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "rides",
+     "hours",
+     "prices",
+     "whether a venue or a ride supplier"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-berriane",
+   "name": "Berriane (ksar and palm grove)",
+   "name_alt": {
+    "fr": "Berriane",
+    "ar": "بريان"
+   },
+   "record_type": "district",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Berriane, 43 km north",
+   "address": null,
+   "location": {
+    "lat": 32.83,
+    "lng": 3.77,
+    "precision": "approximate"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "ksar",
+    "palm_grove",
+    "crafts"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Mozabite oasis town 43 km north of Ghardaïa, known for hand-woven carpets and its palm grove; a half-day trip by shared taxi (about 45 minutes).",
+   "atmosphere": [
+    "quiet",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Day cost about US$8–14 including shared taxi (Take Your Backpack)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Dress modestly and ask before photographing people, as elsewhere in the M'zab; few cafés open outside the centre, bring water (Take Your Backpack).",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_berriane",
+     "url": "https://en.wikipedia.com/wiki/Berriane",
+     "title": "Berriane - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "alg_berriane",
+     "url": "https://www.algeria.com/blog/saharan-oasis-of-berriane",
+     "title": "Saharan Oasis of Berriane - algeria.com (updated 2019)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa guide (2025 traveller notes)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 22 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_berriane",
+      "alg_berriane"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "alg_berriane"
+     ],
+     "note": "About 43 km north of Ghardaïa"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "hw",
+      "alg_berriane"
+     ],
+     "note": "Known for carpets and its palm grove"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named sites to visit",
+     "whether guides are required",
+     "carpet workshop names"
+    ]
+   },
+   "notes": "Coordinates from the district grid file (approximate)."
+  },
+  {
+   "id": "dz-ghardaia-el-guerrara",
+   "name": "El Guerrara (oasis and desert)",
+   "name_alt": {
+    "fr": "El Guerrara",
+    "ar": "القرارة"
+   },
+   "record_type": "district",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Guerrara",
+   "address": null,
+   "location": {
+    "lat": 32.79,
+    "lng": 4.49,
+    "precision": "approximate"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "oasis",
+    "desert_excursions"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Mozabite oasis east of Ghardaïa whose surrounding desert tour operators use for half-day 4x4 safaris ending with dinner under the sky.",
+   "atmosphere": [
+    "remote",
+    "desert"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": "Desert safaris through an agency",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sunset": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_guerrara",
+     "url": "https://en.wikipedia.com/wiki/El_Guerrara",
+     "title": "El Guerrara - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "oryx4",
+     "url": "https://oryxvoyage.com/trip/ghardaia-mzab-valley-4-days",
+     "title": "Oryx Voyage: Ghardaia & M'zab Valley - 4 Days",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 22 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "wp_guerrara",
+      "tyb"
+     ]
+    },
+    "activities": {
+     "status": "secondary",
+     "source_ids": [
+      "oryx4"
+     ],
+     "note": "Half-day 4x4 desert safari and dinner under the desert sky"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "named dune area",
+     "safari prices",
+     "driving time"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-dhayet-bendhahoua",
+   "name": "Daya Ben Dahoua",
+   "name_alt": {
+    "fr": "Dhayet Ben Dahoua",
+    "ar": "ضاية بن ضحوة"
+   },
+   "record_type": "district",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Daya Ben Dahoua",
+   "address": null,
+   "location": {
+    "lat": 32.545,
+    "lng": 3.6,
+    "precision": "approximate"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "oasis",
+    "palm_grove"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Palm-grove commune just north-west of Ghardaïa on the Berriane road; a quieter oasis stop rather than a destination in itself.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wp_daya",
+     "url": "https://en.wikipedia.com/wiki/Dhayet_Bendhahoua",
+     "title": "Dhayet Bendhahoua - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_daya"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor sites",
+     "whether palm gardens are open to visitors"
+    ]
+   },
+   "notes": "Coordinates from the district grid file (approximate)."
+  },
+  {
+   "id": "dz-ghardaia-bounoura-grand-mosque",
+   "name": "Bounoura Grand Mosque",
+   "name_alt": {
+    "fr": "Grande mosquée de Bounoura"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura ksar",
+   "address": null,
+   "location": {
+    "lat": 32.4825,
+    "lng": 3.70361,
+    "precision": "approximate",
+    "source_id": "hw"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage",
+    "viewpoint"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Old mosque on the rocky hill of Bounoura where the M'zab and Oued Azouil wadis meet, the landmark of the valley's quietest ksar.",
+   "atmosphere": [
+    "historic",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Mosques in the M'zab are generally closed to non-Muslims; view from outside. Dress modestly and do not photograph residents.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "hw",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/ghardaia/",
+     "title": "Hostelworld blog: Ghardaïa guide (2025 traveller notes)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "hw"
+     ],
+     "note": "Rocky hill where the M'zab and Oued Azouil wadis meet"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "interior access",
+     "whether a guide is needed in Bounoura"
+    ]
+   },
+   "notes": "Entry rule is general M'zab practice reported by guides; not confirmed for this mosque."
+  },
+  {
+   "id": "dz-ghardaia-belvedere-viewpoint",
+   "name": "Belvédère viewpoint over Ghardaïa",
+   "name_alt": {
+    "fr": "Belvédère de Ghardaïa"
+   },
+   "record_type": "natural_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "photo_spot"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Viewpoint that Routard recommends for a panoramic view over Ghardaïa's stepped ksar and the palm oasis.",
+   "atmosphere": [
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "sunset",
+    "afternoon"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "basis": "Routard describes a panoramic view; photos not reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "rout_gh",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/ghardaia-et-ses-environs/ghardaia",
+     "title": "Routard: Ghardaïa",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "rout_gh"
+     ]
+    },
+    "view": {
+     "status": "secondary",
+     "source_ids": [
+      "rout_gh"
+     ],
+     "note": "Panoramic view of the city and oasis"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access road",
+     "whether it is the Belvédère heights in Bouhraoua"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-ghardaia-mozabite-carpet-cooperative",
+   "name": "Mozabite carpet cooperative",
+   "name_alt": {
+    "fr": "Coopérative de tapis mozabite"
+   },
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.483,
+    "lng": 3.667,
+    "precision": "city_centre",
+    "source_id": "tyb"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "crafts",
+    "carpets"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Weavers' cooperative where visitors can watch Ghardaïa carpets being made for free and buy pieces at about US$40–80; best visited in the morning.",
+   "atmosphere": [
+    "artisanal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Watching free; carpets about US$40–80 (Take Your Backpack, Oct 2026)"
+   },
+   "hours": {
+    "text": "Mornings (Take Your Backpack)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "tyb",
+     "url": "https://www.takeyourbackpack.com/backpacking-in-algeria/visit-ghardaia/",
+     "title": "Take Your Backpack: Visit Ghardaïa (updated 22 Oct 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wipo_carpet",
+     "url": "https://www.wipo.int/fr/web/office-algeria/w/news/2026/preserving-the-art-of-the-gharda%C3%AFa-carpet-an-ancestral-craft-at-the-heart-of-algeria-s-cultural-heritage",
+     "title": "WIPO 2026: Préserver l'art du tapis de Ghardaïa (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ],
+     "note": "Cooperative named generically, no address"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "tyb"
+     ],
+     "note": "Mornings"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "wipo_carpet"
+     ],
+     "note": "Ghardaïa carpet as living craft"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cooperative name",
+     "address",
+     "hours"
+    ]
+   },
+   "notes": "Routard also notes carpet and pottery sellers under the arcades of the market square."
+  }
+ ]
+}

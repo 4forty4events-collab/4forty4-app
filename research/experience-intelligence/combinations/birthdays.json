@@ -2,7 +2,7 @@
  "theme": "birthdays",
  "generated": "2026-12-31",
  "source": "combinations/cities/*.json",
- "count": 8,
+ "count": 19,
  "records": [
   {
    "id": "combo-algiers-friends-night-bois-des-arcades",
@@ -159,6 +159,91 @@
    "needs_verification": [
     "cake/birthday arrangements",
     "prices"
+   ]
+  },
+  {
+   "id": "combo-algiers-birthday-teri-park-taj-mahal-tmv",
+   "title": "Birthday in Chéraga: Teri Park, Indian dinner, then a film",
+   "title_fr": "Anniversaire à Chéraga : Teri Park, dîner indien puis cinéma",
+   "title_ar": "عيد ميلاد في الشراقة: تيري بارك، عشاء هندي ثم السينما",
+   "city": "algiers",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families",
+    "birthdays"
+   ],
+   "memorable_because": "Rides and the 4D theatre at one of the capital’s biggest indoor parks, then a decorated Indian dining room and a late screening.",
+   "why_it_works": "All three stops are in Chéraga within a few kilometres, indoors and weather-proof; the park burns energy, the restaurant suits a group table, and the multiplex closes the night.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 403,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-teri-park-cheraga",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.63,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-fantasia-land",
+      "dz-algiers-megakart-cheraga"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-taj-mahal-cheraga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 0.52,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-casbah-istanbul-ben-aknoun"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tmv-cinemas-garden-city",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Teri Park uses a prepaid play card; no ride, menu or ticket prices found."
+   },
+   "transport": "Car or taxi between stops (all in Chéraga). Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours found for Teri Park, Taj Mahal Chéraga or TMV screen times."
+   },
+   "weather_note": "Fully indoor.",
+   "alternatives_note": "Fantasia Land or MégaKart Chéraga can replace Teri Park for older groups.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Teri Park hours and card prices",
+    "TMV screening times",
+    "restaurant booking for groups"
    ]
   },
   {
@@ -323,6 +408,257 @@
    ]
   },
   {
+   "id": "combo-annaba-w2-farouk-land-birthday",
+   "title": "Farouk Land rides, Feast dinner, Hugo Lounge",
+   "title_fr": "Manèges à Farouk Land, dîner au Feast, Hugo Lounge",
+   "title_ar": "ألعاب فاروق لاند وعشاء فيست ثم هوغو لاونج",
+   "city": "annaba",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays",
+    "groups"
+   ],
+   "memorable_because": "Roller coasters at the west edge of town, then a late lounge in the city's tallest hotel.",
+   "why_it_works": "Two roller coasters and a flume ride burn energy before a buffet dinner and a DJ lounge that stays open to 02:00 on Thursdays and Fridays.",
+   "start_time": "16:00",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 381,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-farouk-land",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 18,
+      "km": 5.35,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-annaba-aquaparc-sidi-amar"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "role": "nightlife",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride tickets and Sheraton prices unpublished"
+   },
+   "transport": "Taxi from Route de Sidi Achour to Boulevard Victor Hugo; then on foot inside the hotel.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Farouk Land open 7 days (2016–18 article), times unknown. Al Pesto Tue–Sat 19:00–23:30; Feast daily 06:30–23:30; Pool Bar daily 10:00–23:30; Hugo Lounge Mon–Wed/Sat–Sun 18:00–00:00, Thu–Fri 18:00–02:00 (Sheraton official, in existing records). Thu–Fri chosen for the 02:00 close."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Farouk Land evening closing time",
+    "Hugo Lounge age/entry policy"
+   ]
+  },
+  {
+   "id": "combo-bejaia-birthday-fun-park-burgers-desserts",
+   "title": "Birthday: fun park rides, burgers and a dessert-house cake",
+   "title_fr": "Anniversaire : manèges, burgers et gâteau chez un pâtissier",
+   "title_ar": "عيد ميلاد: ألعاب الملاهي، برغر وحلويات",
+   "city": "bejaia",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "family-young-children",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "Rides, a burger feast and a proper pâtisserie dessert in one evening",
+   "why_it_works": "Rides and games at the town amusement park burn energy, House Of Burgers is a relaxed family room open to 23:00, and Maison Dolce supplies entremets and cakes until late.",
+   "start_time": "16:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 265,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-parc-de-loisirs",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": 3.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-house-of-burgers",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-homeburger"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-maison-dolce",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-maison-lopera"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "Both food stops listed as budget; ride prices unknown."
+   },
+   "transport": "Short taxi hops inside the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "House Of Burgers Sat–Thu 11:00–23:00, Fri from 17:00; Maison Dolce to 01:00 (Winrouh). Park hours unverified."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "amusement park hours and ride prices",
+    "House Of Burgers group booking"
+   ],
+   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late."
+  },
+  {
+   "id": "combo-boumerdes-w2-group-grill-seafront-cafe",
+   "title": "Bosnian grill dinner, seafront stroll and café for a group",
+   "title_fr": "Grillades bosniaques, front de mer et café entre amis",
+   "title_ar": "مشاوي بوسنية ونزهة بحرية ومقهى مع الأصدقاء",
+   "template_ids": [
+    "celebration-group",
+    "friends-night-out",
+    "celebration-birthday"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups",
+    "birthdays"
+   ],
+   "why_it_works": "A top-rated grill for the group, a walk along the promenade, then a café-restaurant for drinks and dessert; no nightclub or lounge in Boumerdès was found in sources, so the night stays alcohol-free and early.",
+   "start_time": "19:30",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 210,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Markers $$ only"
+   },
+   "transport": "On foot or taxi in Boumerdès centre.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Late opening not confirmed for any stop"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "late opening"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-bosnian-kabab",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-mc-grill",
+      "dz-boumerdes-pimpim"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-aquarium-cafe-restaurant",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-boumerdes-buono-gelato"
+     ]
+    }
+   ]
+  },
+  {
    "id": "combo-constantine-sunset-dinner-lounge",
    "title": "Gorge sunset, shared-plate dinner, cocktail lounge",
    "title_fr": "Coucher de soleil sur les gorges, dîner à partager, lounge",
@@ -406,6 +742,187 @@
    "confidence": "high",
    "needs_verification": [
     "reservation at Jannah"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-sunset-karaoke-nightcap",
+   "title": "Gorge sunset, karaoke dinner at TakeOff, Marriott nightcap",
+   "title_fr": "Coucher de soleil sur les gorges, dîner karaoké au TakeOff, dernier verre au Marriott",
+   "title_ar": "غروب فوق الخوانق، عشاء وكاريوكي في تيك أوف، ثم مشروب أخير في الماريوت",
+   "city": "constantine",
+   "template_ids": [
+    "friends-night-out",
+    "romantic-evening",
+    "lifestyle-entertainment",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups"
+   ],
+   "memorable_because": "Golden light over the Rhumel gorge, then a lounge dinner that reviewers know for karaoke and live music, and a late drink in the city's best-documented hotel lounge.",
+   "why_it_works": "TakeOff Lounge closes at 22:30, so dinner starts after sunset and the Touareg Lounge, open until midnight about 1.2 km away, takes over for the last hour.",
+   "start_time": "sunset-45min",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 234,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-monument-aux-morts",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "alternatives": [
+      "dz-constantine-sidi-mcid-bridge"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-takeoff-lounge",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-magic-house"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 1.17,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-touareg-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published menu prices for TakeOff (Tripbase $$) or Touareg (price level 3)."
+   },
+   "transport": "Taxi for both legs; TakeOff sits just south of the centre on Rue Diabaoui Hadda.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "TakeOff Mon–Thu, Sat–Sun 11:00–22:30 (Evendo, Google-derived); Touareg daily 15:30–00:00 (official). Karaoke/live-music nights not scheduled publicly."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "which nights TakeOff runs karaoke or live music",
+    "TakeOff Friday opening"
+   ],
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+  },
+  {
+   "id": "combo-constantine-w2-birthday-snober-tinbox",
+   "title": "Birthday rides at Snober Land, dinner at TINBOX, sweets at La Calèche",
+   "title_fr": "Anniversaire à Snober Land, dîner au TINBOX, douceurs à La Calèche",
+   "title_ar": "عيد ميلاد في سنوبر لاند، عشاء في تين بوكس، حلويات في لا كاليش",
+   "city": "constantine",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Rides in the afternoon, a burger dinner that runs late, and cake and ice cream to finish.",
+   "why_it_works": "Snober Land opens 11:00–22:00 and TINBOX 12:00–24:00 (not Fridays), both on the El Khroub / Ali Mendjeli side, so the group never goes back into the centre.",
+   "start_time": "16:00",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 294,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-snober-land",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-amira-land"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 24,
+      "km": 9.34,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-tinbox",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "alternatives": [
+      "dz-constantine-restaurant-delices",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-la-caleche",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride and menu prices not published; TINBOX is Tripadvisor $."
+   },
+   "transport": "Car or taxi: Snober Land (El Khroub) to TINBOX (Ali Mendjeli) is about 9 km; La Calèche's exact address is unconfirmed but Evendo places it about 12 km from the centre.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Snober Land 11:00–22:00, TINBOX Mon–Thu/Sat–Sun 12:00–24:00, La Calèche 08:00–23:30 (all Evendo, Google-derived)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "La Calèche address",
+    "Snober Land winter hours",
+    "ride prices"
    ]
   },
   {
@@ -574,6 +1091,90 @@
    "alternatives_note": "Swap the club for the Corniche terraces if nightlife is not wanted."
   },
   {
+   "id": "combo-oran-kids-birthday-kiddy-pralin-vanille",
+   "title": "Kids' birthday: Kiddy Garden, Pralin Illusion, Vanille Fraise",
+   "title_fr": "Anniversaire enfant : Kiddy Garden, dîner chez Pralin Illusion, glaces Vanille Fraise",
+   "title_ar": "عيد ميلاد طفل: كيدي غاردن، عشاء في برالين إيليوجن، ثم مثلجات فانيل فريز",
+   "template_ids": [
+    "celebration-birthday",
+    "family-young-children",
+    "celebration-surprise"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "An afternoon of indoor play, a white-tablecloth family dinner and homemade ice cream to finish.",
+   "why_it_works": "Kiddy Garden opens at 14:30 for children aged 1–12; Pralin Illusion in Gambetta is a family favourite for pizzas and Algerian dishes and serves until late; Vanille Fraise closes the day with dessert.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for Kiddy Garden; Pralin Illusion €€ (Petit Futé); Vanille Fraise €€€ (Winrouh)."
+   },
+   "transport": "Taxi or car; distances are short but crossing the centre at rush hour is slow.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Kiddy Garden daily 14:30–21:30 (Evendo); Pralin Illusion open until about 23:45 per Restaurant Guru; Vanille Fraise hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Kiddy Garden entry price and party packages",
+    "Vanille Fraise closing time",
+    "reservation at Pralin Illusion"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-kiddy-garden",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.65,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-djanat-el-ahlam-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-pralin-illusion",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-bekhchi-restaurant"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-vanille-fraise",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-deylice-glaces"
+     ]
+    }
+   ]
+  },
+  {
    "id": "combo-setif-family-park-and-mall",
    "title": "Amusement park, ice rink and bowling",
    "title_fr": "Parc d'attractions, patinoire et bowling",
@@ -651,6 +1252,361 @@
    "needs_verification": [
     "prices",
     "rink session times"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-birthday-laser-dinner-gelato",
+   "title": "Laser game, grill dinner at Marina, late gelato",
+   "title_fr": "Laser game, dîner grillades au Marina, glace tardive",
+   "title_ar": "ليزر غيم ثم عشاء مشويات ومثلجات في وقت متأخر",
+   "city": "setif",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays",
+    "groups"
+   ],
+   "memorable_because": "A team game in the Park Mall arena, then a long table at Marina and gelato after 22:00.",
+   "why_it_works": "Marina is about 550 m from Park Mall and serves until 23:30; Beninou stays open until 01:00, so the evening never has to rush.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 214,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-dream-games-laser-game",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.54,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-park-mall-bowling"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-restaurant-marina",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 12,
+      "km": 0.9,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-syrian-citadel",
+      "dz-setif-casa-tranquilo"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-beninou-gelato",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-crepolio"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 6000,
+    "basis": "sourced_estimate",
+    "note": "Marina DA1,000–6,000 per person (Restaurant Guru); laser game price unpublished"
+   },
+   "transport": "On foot: about 550 m to Marina, then 900 m to Beninou.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Marina 10:00–23:30 and Beninou until 01:00 (Restaurant Guru); laser-game hours at Dream Games reception."
+   },
+   "weather_note": "All indoor except short walks.",
+   "alternatives_note": "Bowling replaces laser game for mixed ages; Syrian Citadel suits larger groups.",
+   "confidence": "medium",
+   "needs_verification": [
+    "laser game hours and price",
+    "Marina group booking"
+   ]
+  },
+  {
+   "id": "combo-tipaza-w2-family-tipazia-parc-beach",
+   "title": "Tipazia Parc rides, lunch and Chenoua beach",
+   "title_fr": "Manèges au Tipazia Parc, déjeuner et plage du Chenoua",
+   "title_ar": "ألعاب تيبازيا بارك وغداء وشاطئ شنوة",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "celebration-birthday",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "birthdays"
+   ],
+   "why_it_works": "Rides first while children have energy (a family coaster and a thrill coaster for older kids), a quick lunch in town, then the sandy Chenoua beach and an ice cream on the way home.",
+   "start_time": "10:30",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 390,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Park ride prices not found"
+   },
+   "transport": "Car or taxi; the park is on the eastern edge of Tipaza, Chenoua beach on the western side.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Tipazia Parc days and hours not published; RCDB phone +213 24 37 11 54"
+   },
+   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade.",
+   "alternatives_note": "Pizzeria la parisienne instead of Aloha vibes.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "park opening days and ride prices"
+   ],
+   "city": "tipaza",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-tipazia-parc",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-aloha-vibes",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tipaza-pizzeria-la-parisienne"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-chenoua-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-so-frisco-glace",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
+   "title": "Birthday: pool and arcade, Maison Sadoudi dinner, evening rides",
+   "title_fr": "Anniversaire : billard et jeux, dîner chez Maison Sadoudi, manèges",
+   "title_ar": "عيد ميلاد: بلياردو وألعاب ثم عشاء وحلويات ثم ملاهٍ",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Games first, then a dinner that can end with the house's own pastries, then rides under the lights.",
+   "why_it_works": "Flash Games is an indoor pool hall and arcade, Maison Sadoudi pairs Algerian dishes with pastries until 23:00, and Parc Loisirs Enfants stays open until 01:30.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-flash-games",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-maison-sadoudi",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-va-bene",
+      "dz-tizi-ouzou-restaurant-l-algeria"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa",
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "No published prices for games, menu or rides."
+   },
+   "transport": "Short taxis within the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Maison Sadoudi 10:30–23:00 and Parc Loisirs Enfants 15:00–01:30 per Evendo; Flash Games hours not published."
+   },
+   "alternatives_note": "City Park near Boukhalfa (to 22:30, not Sunday) as the final stop.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Flash Games hours",
+    "exact addresses of Flash Games and Maison Sadoudi"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-aqua-center-sebs-garden-gelato",
+   "title": "Pool afternoon, garden dinner at Seb's, gelato to finish",
+   "title_fr": "Après-midi piscine, dîner au Seb's Garden, glace pour finir",
+   "title_ar": "ظهيرة في المسبح، عشاء في سيبز غاردن، ثم المثلجات",
+   "city": "tlemcen",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "An active afternoon at a family pool, a celebratory dinner in Seb's garden setting, then artisanal gelato.",
+   "why_it_works": "Swimming first uses the daylight hours; Seb's Garden is the city's best-reviewed upscale garden restaurant and is listed as suiting birthdays; gelato is a light, alcohol-free ending for mixed ages.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-aqua-center",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-sebs-garden",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-le-loft",
+      "dz-tlemcen-l-equinoxe"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-quindi-gelato",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-universo-del-gelato",
+      "dz-tlemcen-ambiance-la-patisserie"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Aqua Center described as budget-friendly and Seb's Garden as high-end; no DZD prices found."
+   },
+   "transport": "Taxi between stops; addresses of Aqua Center and Quindi Gelato need confirming.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for any stop."
+   },
+   "weather_note": "Aqua Center indoor/outdoor status unknown; treat as a summer plan.",
+   "alternatives_note": "Order a cake from Pâtisserie l'Élysée Les Dahlias (custom celebration cakes) for the dinner.",
+   "confidence": "low",
+   "needs_verification": [
+    "Aqua Center address, hours and season",
+    "Seb's Garden booking",
+    "Quindi Gelato address"
    ]
   }
  ]

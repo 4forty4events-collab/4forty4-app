@@ -1,0 +1,8073 @@
+{
+ "city": "tlemcen",
+ "city_name": "Tlemcen",
+ "wilaya": "Tlemcen",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "researcher_notes": "Wave 2 sweep. Search results returned titles/URLs only, so venue details come from ~35 WebFetch reads (Tripbase, Trip.com, Evendo, Marriott, Accor, Petit Futé, Wikipedia, Algérie360, Routard, Beachsearcher, Showcaves). Many Tripbase venues have no address or coordinates. Nightlife beyond the Renaissance hotel, karting, bowling, escape rooms, cinemas, rooftops and named craft workshops were not found. Beach coordinates mostly unknown.",
+ "records": [
+  {
+   "id": "dz-tlemcen-solarios",
+   "name": "Solarios Restaurant",
+   "name_alt": {
+    "fr": "Restaurant Solarios",
+    "ar": "مطعم سولاريوس"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant scoring 8.8/10 on review aggregation, noted for traditional dishes such as harira and shrimp bourek.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ploofy",
+   "name": "Plöofy",
+   "name_alt": {
+    "fr": "Plöofy",
+    "ar": "بلوفي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "dessert_cafe",
+    "pizza",
+    "burgers"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Cosy café-restaurant (8.9/10 from 114 reviews) known for pizzas, burgers and desserts such as cheesecake, Liège waffles and Oreo frappés.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Alcohol-free status inferred as a dessert café; verify."
+  },
+  {
+   "id": "dz-tlemcen-safsaf-host-table",
+   "name": "Safsaf Host Table",
+   "name_alt": {
+    "fr": "Table d'hôte Safsaf",
+    "ar": "مائدة صفصاف"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "home_dining",
+    "farm_to_table"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Host-run, home-style table where the host serves organic produce from his own garden; 8.1/10 from 34 reviews, top price band.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 4,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$$$$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "garden": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "booking method"
+    ]
+   },
+   "notes": "Safsaf is an area near Tlemcen; exact location not stated. Likely needs booking."
+  },
+  {
+   "id": "dz-tlemcen-bsahtek-le-bon-chwa",
+   "name": "Bsahtek le Bon Chwa",
+   "name_alt": {
+    "fr": "Bsahtek le Bon Chwa",
+    "ar": "بصحتك الشواء الطيب"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill",
+    "bbq"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Simple grill house (8.6/10 from 78 reviews) for lamb chops, kefta and merguez at budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-coffee-shop-la-luna",
+   "name": "Coffee Shop La Luna",
+   "name_alt": {
+    "fr": "Coffee Shop La Luna",
+    "ar": "مقهى لا لونا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "specialty_coffee"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Chic coffee shop with professional service and flavoured specialty drinks; few reviews (7.1/10 from 10).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ladys-world",
+   "name": "Lady's World",
+   "name_alt": {
+    "fr": "Salon de thé Lady's World",
+    "ar": "صالون شاي ليديز وورلد"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [
+    "women_only",
+    "crepes"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Women-only salon de thé with a tasteful interior, a good tea selection, cakes and crêpes; cash only.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Women only (per review summary)",
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Only 5 reviews behind the listing."
+  },
+  {
+   "id": "dz-tlemcen-universo-del-gelato",
+   "name": "Universo del Gelato",
+   "name_alt": {
+    "fr": "Universo del Gelato",
+    "ar": "يونيفرسو ديل جيلاتو"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "ice_cream"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Italian-style artisanal ice-cream parlour with flavours such as mojito and strawberry; some find it pricey.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-zaimi-gateau-traditionnel",
+   "name": "Zaimi Gâteau Traditionnel",
+   "name_alt": {
+    "fr": "Zaimi Gâteau Traditionnel",
+    "ar": "زعيمي للحلويات التقليدية"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "traditional_sweets",
+    "bakery"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Old-school bakery for Tlemcen's traditional sweets such as ka3k and ghribiya at affordable prices; cash only.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-patisserie-la-parisienne",
+   "name": "Pâtisserie La Parisienne",
+   "name_alt": {
+    "fr": "Pâtisserie La Parisienne",
+    "ar": "حلويات لا باريزيان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "cakes"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie liked for light, well-balanced chocolate cakes; the selection thins by late afternoon.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/",
+     "title": "Tripbase: Tlemcen food (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-so-pizz",
+   "name": "So Pizz",
+   "name_alt": {
+    "fr": "So Pizz",
+    "ar": "سو بيتز"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria (8.7/10 on Tripbase) known for crispy pizza and family-friendly facilities.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-chikn-park",
+   "name": "Chik'n Park",
+   "name_alt": {
+    "fr": "Chik'n Park",
+    "ar": "تشيكن بارك"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-food spot (8.3/10 on Tripbase) for sandwiches and pizzas made with homemade bread.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ambiance-la-patisserie",
+   "name": "Ambiance la Pâtisserie",
+   "name_alt": {
+    "fr": "Ambiance la Pâtisserie",
+    "ar": "أمبيانس للحلويات"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "cafe",
+    "cakes"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie-café (8.3/10 on Tripbase) known for trompe-l'oeil pastries that look like fruit and objects.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "May belong to the same Ambiance brand as the existing record dz-tlemcen-ambiance-resto-cafe-hartoum; check before ingest."
+  },
+  {
+   "id": "dz-tlemcen-patisserie-elysee-les-dahlias",
+   "name": "Pâtisserie l'Élysée Les Dahlias",
+   "name_alt": {
+    "fr": "Pâtisserie l'Élysée Les Dahlias",
+    "ar": "حلويات الإليزيه ليه داليا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Les Dahlias",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "celebration_cakes"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie (8.2/10 on Tripbase) that makes custom celebration cakes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "birthdays",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "order lead time"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-mediano",
+   "name": "Pizzeria Mediano",
+   "name_alt": {
+    "fr": "Pizzeria Mediano",
+    "ar": "بيتزيريا ميديانو"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria (8.2/10 on Tripbase) serving Italian-style pizza and Caesar salad.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-buns",
+   "name": "BUN'S",
+   "name_alt": {
+    "fr": "BUN'S",
+    "ar": "بانز"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger restaurant (8.1/10 on Tripbase) praised for flavourful burgers, with long waits at busy times.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-casa-nostra",
+   "name": "Pizzeria & Food Casa Nostra",
+   "name_alt": {
+    "fr": "Pizzeria & Food Casa Nostra",
+    "ar": "بيتزيريا كازا نوسترا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria (8.0/10 on Tripbase) for quick sandwiches and pizza.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-pizza-club",
+   "name": "Pizza Club",
+   "name_alt": {
+    "fr": "Pizza Club",
+    "ar": "بيتزا كلوب"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria (8.0/10 on Tripbase) with well-filled pizzas and smoked sandwiches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-whoopy-burger",
+   "name": "Whoopy Burger",
+   "name_alt": {
+    "fr": "Whoopy Burger",
+    "ar": "ووبي برغر"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger spot (8.0/10 on Tripbase) for generous burgers on brioche buns at budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ouss-kebda",
+   "name": "Ouss Kebda",
+   "name_alt": {
+    "fr": "Ouss Kebda",
+    "ar": "أوس كبدة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "street_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional eatery (7.8/10 on Tripbase) specialising in liver dishes and deldig.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-choockies",
+   "name": "Choockies",
+   "name_alt": {
+    "fr": "Choockies",
+    "ar": "تشوكيز"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "brunch",
+    "bakery_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Western-style café (7.8/10 on Tripbase) for cookies and brunch at budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-croissanterie-dolce-vita",
+   "name": "Croissanterie Benzerdjeb (Dolce Vita)",
+   "name_alt": {
+    "fr": "Croissanterie Benzerdjeb (Dolce Vita)",
+    "ar": "كرواسونري بن زرجب دولتشي فيتا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "viennoiserie",
+    "macarons"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Bakery (7.3/10 on Tripbase) known for macarons and viennoiseries.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "alcohol_free",
+   "moments": {
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-pi-pizza-and-burgers",
+   "name": "Pi Pizza and Burgers",
+   "name_alt": {
+    "fr": "Pi Pizza and Burgers",
+    "ar": "باي بيتزا وبرغر"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizza and burger place (7.5/10 on Tripbase) liked for its dough; seating is cramped.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-thaisty-crousty",
+   "name": "Thaisty Crousty",
+   "name_alt": {
+    "fr": "Thaisty Crousty",
+    "ar": "تايستي كروستي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "asian_inspired",
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-casual spot (7.4/10 on Tripbase) for crispy chicken rice bowls at budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "$ on Tripbase"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-quality-tacos",
+   "name": "Quality Tacos Tlemcen",
+   "name_alt": {
+    "fr": "Quality Tacos Tlemcen",
+    "ar": "كواليتي تاكوس تلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "French-style tacos outlet listed in Tlemcen on an activities directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.livetheworld.com/activities/algeria/quality-tacos-tlemcen",
+     "title": "Live the World: Quality Tacos - Tlemcen (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "existence"
+    ]
+   },
+   "notes": "Single search-result listing; cuisine inferred from the brand name."
+  },
+  {
+   "id": "dz-tlemcen-al-bustan-renaissance",
+   "name": "Al Bustan (Renaissance Tlemcen)",
+   "name_alt": {
+    "fr": "Restaurant Al Bustan",
+    "ar": "مطعم البستان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Lalla Setti",
+   "address": "Boulevard de Lalla Setti, Hôtel Renaissance Tlemcen, 13000 Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant inside the Renaissance Tlemcen Hotel on the Lalla Setti plateau, listed by Trip.com and a Tlemcen food guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/restaurant/algeria/tlemcen/detail/Restaurant%20Al%20Bustan-34643923",
+     "title": "Trip.com: Restaurant Al Bustan (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.lemagvoyage.fr/algerie/les-meilleurs-marches-street-food-quartiers-foodie-a-algerie-tlemcen/",
+     "title": "Le Mag Voyage: marchés, street food et quartiers foodie à Tlemcen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": "Not listed on Marriott's current dining page (which names Arabesque, Alcazar, Hawzi); may be renamed or closed."
+  },
+  {
+   "id": "dz-tlemcen-alcazar-renaissance",
+   "name": "Alcazar (Renaissance Tlemcen)",
+   "name_alt": {
+    "fr": "Alcazar",
+    "ar": "مطعم الكزار"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Lalla Setti",
+   "address": "Renaissance Tlemcen Hotel, Boulevard de Lalla Setti",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant",
+    "arabic_cuisine"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Creative Arabic cuisine restaurant at the Renaissance Tlemcen Hotel; its name plays on the word for the cherries Tlemcen is known for.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "tourists",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "hotel restaurant; level inferred, no menu prices found"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining",
+     "title": "Marriott: Renaissance Tlemcen Hotel dining",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "prices",
+     "reservations",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-renaissance-pool-bar",
+   "name": "Renaissance Tlemcen poolside bar",
+   "name_alt": {
+    "fr": "Bar de la piscine, Renaissance Tlemcen",
+    "ar": "بار المسبح، فندق رونيسانس تلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Lalla Setti",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [
+    "pool",
+    "hotel_bar"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Poolside bar at the Renaissance Tlemcen Hotel serving drinks plus lunch and dinner.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining",
+     "title": "Marriott: Renaissance Tlemcen Hotel dining",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "alcohol": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "name",
+     "season dates",
+     "non-guest access",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Marriott calls the Hawzi lobby venue a 'discreet bar by night'; alcohol at the pool bar not stated."
+  },
+  {
+   "id": "dz-tlemcen-renaissance-tlemcen-hotel",
+   "name": "Renaissance Tlemcen Hotel",
+   "name_alt": {
+    "fr": "Hôtel Renaissance Tlemcen",
+    "ar": "فندق رونيسانس تلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Lalla Setti",
+   "address": "Mausolée de Lalla Setti, Boulevard de Lalla Setti, 13000 Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "pool",
+    "nightlife",
+    "restaurants"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Marriott hotel on the Lalla Setti plateau with Arabesque, Alcazar, the Hawzi lobby café-bar, a pool bar and an Ibiza-inspired nightclub.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 4,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "international chain; level inferred"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-us/hotels/algbr-renaissance-tlemcen-hotel/dining",
+     "title": "Marriott: Renaissance Tlemcen Hotel dining",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/tlemcen/",
+     "title": "Hostelworld: Tlemcen travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "room prices",
+     "non-guest pool access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-sud-et-cie-ibis",
+   "name": "Sud et Cie (ibis Tlemcen)",
+   "name_alt": {
+    "fr": "Sud et Cie",
+    "ar": "مطعم سود إي سي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Kiffane",
+   "address": "Boulevard El Kiffane, 13000 Tlemcen",
+   "location": {
+    "lat": 34.889272,
+    "lng": -1.335386,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "hotel_restaurant",
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean restaurant of the ibis Tlemcen on Boulevard El Kiffane, beside a terrace bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/6583/index.en.shtml",
+     "title": "Accor: ibis Tlemcen (official hotel page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ibis-tlemcen",
+   "name": "ibis Tlemcen",
+   "name_alt": {
+    "fr": "ibis Tlemcen",
+    "ar": "فندق إيبيس تلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Kiffane",
+   "address": "Boulevard El Kiffane, 13000 Tlemcen",
+   "location": {
+    "lat": 34.889272,
+    "lng": -1.335386,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "terrace_bar"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "120-room three-star Accor hotel on Boulevard El Kiffane with the Sud et Cie Mediterranean restaurant and a terrace bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "booking sites from about £29–37 a night (Hostelworld); Trip.com from US$35"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "links": {
+    "website": "https://all.accor.com/hotel/6583/index.en.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/hotel/6583/index.en.shtml",
+     "title": "Accor: ibis Tlemcen (official hotel page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/tlemcen/",
+     "title": "Hostelworld: Tlemcen travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current room prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hotel-le-grand-bassin",
+   "name": "Hotel Le Grand Bassin",
+   "name_alt": {
+    "fr": "Hôtel Le Grand Bassin",
+    "ar": "فندق الحوض الكبير"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Grand Bassin",
+   "address": "15 Allée des Noyers, Tlemcen",
+   "location": {
+    "lat": 34.8815,
+    "lng": -1.3174,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Small hotel next to the Grand Bassin cable-car station, rated 9.3/10 on Trip.com; a 2024 traveller paid 8,000 DA a night.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 8000,
+    "max_dzd": 8000,
+    "note": "8,000 DA per night paid in January 2024 (Hostelworld)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/tlemcen/",
+     "title": "Hostelworld: Tlemcen travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://uk.hotels.com/ho1479772928/hotel-le-grand-bassin-tlemcen-algeria",
+     "title": "Hotels.com: Hotel Le Grand Bassin (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current prices",
+     "restaurant on site"
+    ]
+   },
+   "notes": "Coordinates set to the cable-car station it adjoins (approximate)."
+  },
+  {
+   "id": "dz-tlemcen-hotel-el-menzah-kazi",
+   "name": "Hôtel El Menzah Kazi",
+   "name_alt": {
+    "fr": "Hôtel El Menzah Kazi",
+    "ar": "فندق المنزه قاضي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Centre",
+   "address": "26 Boulevard Pasteur, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Budget hotel on Boulevard Pasteur rated 9.3/10 from 20 reviews on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "from US$26 on Trip.com"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hotel-les-zianides",
+   "name": "Hotel Les Zianides",
+   "name_alt": {
+    "fr": "Hôtel Les Zianides",
+    "ar": "فندق الزيانيين"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": "Boulevard Ali Khedim, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Long-standing hotel on Boulevard Ali Khedim; poorly rated (4/10 on Trip.com) but central.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "from US$52 on Trip.com"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.hotels.com/es/ho425596320/hotel-les-zianides-tlemcen-argelia",
+     "title": "Hotels.com: Hotel Les Zianides (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.expedia.co.uk/Tlemcen-Hotels-Hotel-Les-Zianides.h13268635.Hotel-Information",
+     "title": "Expedia: Hotel Les Zianides (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "pool",
+     "restaurant",
+     "current condition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hotel-elmafrouche",
+   "name": "Hôtel Elmafrouche",
+   "name_alt": {
+    "fr": "Hôtel Elmafrouche",
+    "ar": "فندق المفروش"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in Tlemcen listed on Expedia and Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Tlemcen-Hotels-Hotel-ELMAFROUCHE.h107313128.Hotel-Information",
+     "title": "Expedia: Hôtel ELMAFROUCHE (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://nz.trip.com/hotels/tlemcen-hotel-detail-122278957/htel-elmafrouche",
+     "title": "Trip.com: Hôtel Elmafrouche (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "facilities",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hotel-restaurant-stambouli",
+   "name": "Hotel Restaurant Stambouli",
+   "name_alt": {
+    "fr": "Hôtel Restaurant Stambouli",
+    "ar": "فندق مطعم سطمبولي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel with restaurant listed in Tlemcen on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sa.trip.com/hotels/tlemcen-hotel-detail-23125904/hotel-restaurant-stambouli",
+     "title": "Trip.com: hotel restaurant stambouli (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "facilities",
+     "prices",
+     "existence"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-dar-essourour",
+   "name": "Dar Essourour",
+   "name_alt": {
+    "fr": "Dar Essourour",
+    "ar": "دار السرور"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "guesthouse"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Guesthouse in Tlemcen listed on Booking.com and a B&B directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.booking.com/hotel/dz/dar-essourour-tlemcen1.html?aid=346640",
+     "title": "Booking.com: Dar Essourour Tlemcen (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.bedandbreakfast.eu/en/a/X9o7l8ISm8HN/dar-essourour",
+     "title": "bedandbreakfast.eu: Dar Essourour (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "style",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hotel-la-bourgeoise-marsa",
+   "name": "Hotel La Bourgeoise (Marsa Ben M'hidi)",
+   "name_alt": {
+    "fr": "Hôtel La Bourgeoise",
+    "ar": "فندق لابورجوازي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Marsa Ben M'hidi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed in the beach resort of Marsa Ben M'hidi, near the Moroccan border.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.travelocity.ca/Marsa-Ben-MHidi-Hotels-Hotel-LA-BOURGEOISE.h115862302.Hotel-Reviews",
+     "title": "Travelocity: Hotel LA BOURGEOISE, Marsa Ben M'Hidi (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "season",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-le-geant",
+   "name": "Le Géant Tlemcen",
+   "name_alt": {
+    "fr": "Le Géant",
+    "ar": "مطعم لو جيان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Centre (El Blasse)",
+   "address": "Place d'Alger, El Blasse, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "terrace"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian restaurant on Place d'Alger (El Blasse) mixing traditional and modern dishes such as tagines and couscous, with indoor seats and a terrace.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu and Sat–Sun 09:00–23:30; Fri 17:00–23:30 (Google profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "local_food": true,
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/restaurant/le-geant-tlemcen",
+     "title": "Evendo: Le Géant Tlemcen",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-le-secret-des-gouts",
+   "name": "Le Secret des Goûts",
+   "name_alt": {
+    "fr": "Le Secret des Goûts",
+    "ar": "سر الأذواق"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian restaurant listed by Evendo near Le Géant in central Tlemcen.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/restaurant/le-geant-tlemcen",
+     "title": "Evendo: Le Géant Tlemcen",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-paradise",
+   "name": "Paradise",
+   "name_alt": {
+    "fr": "Paradise",
+    "ar": "بارادايس"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Bab El Kasbah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean restaurant listed by Evendo in the Bab El Kasbah area of central Tlemcen.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/restaurant/le-geant-tlemcen",
+     "title": "Evendo: Le Géant Tlemcen",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tlemcen/bab-el-kasbah/bar/paradise",
+     "title": "evendo.com Paradise listing (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": "Evendo files it under both restaurants and bars; alcohol not stated."
+  },
+  {
+   "id": "dz-tlemcen-le-musee-restaurant",
+   "name": "Le Musée",
+   "name_alt": {
+    "fr": "Le Musée",
+    "ar": "مطعم لو موزي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "El Mechouar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Evendo in the El Mechouar area of the old town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/el-mechouar/restaurant/le-musee",
+     "title": "le musee (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "cuisine"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-savory",
+   "name": "Savory",
+   "name_alt": {
+    "fr": "Savory",
+    "ar": "سافوري"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "El Mechouar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Evendo in the El Mechouar area of the old town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tlemcen/el-mechouar/restaurant/savory/best-bars",
+     "title": "Savory · Best Bars · Curated · Updated 2026 (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "cuisine"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-restaurant-l-imperiale",
+   "name": "Restaurant L'Impériale",
+   "name_alt": {
+    "fr": "Restaurant L'Impériale",
+    "ar": "مطعم الإمبريال"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Kiffane",
+   "address": "749 Cité des Amandiers, Kiffane, 13000 Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Cité des Amandiers, Kiffane, listed among Tlemcen's must-try food on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/travel-guide/destination/tlemcen-20451",
+     "title": "Trip.com: Tlemcen travel guide (hotels and must-try food)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "hours",
+     "prices",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-restaurant-setti",
+   "name": "Restaurant Setti",
+   "name_alt": {
+    "fr": "Restaurant Setti",
+    "ar": "مطعم ستي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed in Tlemcen on Trip.com; the name points to the Lalla Setti area.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/Tlemcen-20451-restaurant/Restaurant%20Setti-34643624",
+     "title": "Trip.com: Restaurant Setti, Tlemcen (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "cuisine"
+    ]
+   },
+   "notes": "Single search-result listing; location on Lalla Setti not confirmed."
+  },
+  {
+   "id": "dz-tlemcen-aqua-center",
+   "name": "Aqua Center",
+   "name_alt": {
+    "fr": "Aqua Center",
+    "ar": "أكوا سنتر"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool",
+    "family"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Family swimming-pool complex (7.6/10 on Tripbase) described as budget-friendly.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "described as budget-friendly"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.skyscanner.co.za/hotels/algeria/tlemcen-hotels/near-aqua-center/pl-221643178",
+     "title": "Skyscanner: Hotels near Aqua Center in Tlemcen (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "indoor or outdoor",
+     "season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-zen-prestige-spa",
+   "name": "Zen Prestige Spa",
+   "name_alt": {
+    "fr": "Zen Prestige Spa",
+    "ar": "زن بريستيج سبا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Spa (7.4/10 on Tripbase) offering therapeutic treatments in a clean setting.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices",
+     "treatments",
+     "women/men hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-librairie-alili",
+   "name": "Librairie Alili",
+   "name_alt": {
+    "fr": "Librairie Alili",
+    "ar": "مكتبة عليلي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "bookshop"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Well-stocked multilingual bookshop rated 9.0/10 on Tripbase.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/",
+     "title": "Tripbase: Verified places in Tlemcen (review-based scores)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-covered-market",
+   "name": "Tlemcen covered market",
+   "name_alt": {
+    "fr": "Marché couvert de Tlemcen",
+    "ar": "السوق المغطى بتلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Centre",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "food_market"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "The city's covered food market, a supply point for fruit and vegetables, fresh bread, spices and many kinds of olives.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "free to browse"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/les-meilleurs-marches-street-food-quartiers-foodie-a-algerie-tlemcen/",
+     "title": "Le Mag Voyage: marchés, street food et quartiers foodie à Tlemcen",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://voyeglobal.com/tlemcen-food-guide/",
+     "title": "Voye Global: Tlemcen food guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.hostelworld.com/blog/africa/algeria/tlemcen/",
+     "title": "Hostelworld: Tlemcen travel guide",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours"
+    ]
+   },
+   "notes": "Possibly overlaps the existing record dz-tlemcen-old-centre-souks; this record is the food market specifically."
+  },
+  {
+   "id": "dz-tlemcen-carex",
+   "name": "CAREX, Centre des arts et des expositions",
+   "name_alt": {
+    "fr": "Centre des arts et des expositions de Tlemcen (CAREX)",
+    "ar": "مركز الفنون والمعارض بتلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "North exit of the city",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [
+    "exhibition_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "10,000 m² arts and exhibition centre at the city's north exit, built for Tlemcen 2011; hosts trade fairs, art exhibitions and salons.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-le-carex-a-draine-plus-de-100-000-visiteurs-en-une-annee/",
+     "title": "Algérie360: le Carex a drainé plus de 100.000 visiteurs en une année (2015)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current programme",
+     "address",
+     "coordinates",
+     "hours"
+    ]
+   },
+   "notes": "Newest evidence 2015/2017."
+  },
+  {
+   "id": "dz-tlemcen-institut-francais-tlemcen",
+   "name": "Institut français de Tlemcen",
+   "name_alt": {
+    "fr": "Institut français d'Algérie à Tlemcen",
+    "ar": "المعهد الفرنسي بتلمسان"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [
+    "cultural_centre",
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "French cultural institute with a media library and cultural programme, listed by Petit Futé among Tlemcen's cultural centres.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://petitfute.com/v41763-tlemcen/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel",
+     "title": "Petit Futé: Tlemcen, galeries et centres culturels (with nearby sights)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "hours",
+     "events"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-maison-culture-alloula",
+   "name": "Maison de la culture Abdelkader Alloula",
+   "name_alt": {
+    "fr": "Maison de la culture Abdelkader-Alloula",
+    "ar": "دار الثقافة عبد القادر علولة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "live_music",
+    "cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Municipal culture house that, with the Palais de la Culture, hosts Tlemcen's Ramadan programme of Andalusian music, theatre and film.",
+   "atmosphere": [],
+   "music_entertainment": "Andalusian music evenings, theatre, film screenings (Ramadan programme)",
+   "suitable_for": [
+    "families",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-la-nuit-tous-les-chemins-menent-vers-lalla-setti/",
+     "title": "Algérie360: Tlemcen la nuit, tous les chemins mènent vers Lalla Setti (2017)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "coordinates",
+     "current programme"
+    ]
+   },
+   "notes": "Newest evidence 2017."
+  },
+  {
+   "id": "dz-tlemcen-sidi-el-haloui-mosque",
+   "name": "Sidi El Haloui Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi El Haloui",
+    "ar": "مسجد سيدي الحلوي"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Chouhada / east of the old town",
+   "address": null,
+   "location": {
+    "lat": 34.88806,
+    "lng": -1.307944,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage",
+    "mausoleum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Marinid mosque of 1353 beside the saint's tomb, with onyx columns, a muqarnas-capped mihrab and a 25 m minaret with sebka decoration.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active mosque: visit outside prayer times and dress modestly",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Sidi_El_Haloui_Mosque",
+     "title": "Wikipedia: Sidi El Haloui Mosque",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://archnet.org/sites/5389",
+     "title": "Archnet: Mosquée Sid El Haloui (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://petitfute.com/v41763-tlemcen/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel",
+     "title": "Petit Futé: Tlemcen, galeries et centres culturels (with nearby sights)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-Muslims"
+    ]
+   },
+   "notes": "",
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 2,
+    "basis": "Wikipedia architectural description (onyx columns, muqarnas, sebka minaret)"
+   }
+  },
+  {
+   "id": "dz-tlemcen-agadir-minaret",
+   "name": "Minaret of the Great Mosque of Agadir",
+   "name_alt": {
+    "fr": "Minaret d'Agadir",
+    "ar": "مئذنة جامع أكادير"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Agadir",
+   "address": null,
+   "location": {
+    "lat": 34.88917,
+    "lng": -1.3,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "ruins",
+    "minaret"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "26.6 m brick minaret completed in 1282–83, the only surviving part of Agadir's mosque founded under the Idrisids around 790.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Agadir",
+     "title": "Wikipedia: Great Mosque of Agadir",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://archnet.org/sites/19409",
+     "title": "Archnet: Minaret of Agadir (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access to the site"
+    ]
+   },
+   "notes": "Wikipedia describes the site as abandoned and partly ruined; viewing is from outside."
+  },
+  {
+   "id": "dz-tlemcen-bab-al-khamis",
+   "name": "Bab al-Khamis",
+   "name_alt": {
+    "fr": "Bab El Khemis",
+    "ar": "باب الخميس"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Mansourah",
+   "address": null,
+   "location": {
+    "lat": 34.874128,
+    "lng": -1.324792,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "city_gate"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Zayyanid city gate of 1310 ('Thursday Gate', after a weekly market), about 500 m in front of the Mansourah fortress.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Bab_al-Khamis_(Tlemcen)",
+     "title": "Wikipedia: Bab al-Khamis (Tlemcen)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.plizio.com/en/algeria/dz-13/bab-el-khemis/",
+     "title": "Plizio: Bab El Khemis (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "condition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-sidi-brahim-mosque",
+   "name": "Sidi Brahim al-Masmudi Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi Brahim",
+    "ar": "مسجد سيدي إبراهيم المصمودي"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 34.881611,
+    "lng": -1.311583,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage",
+    "mausoleum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Zayyanid mosque completed in 1363–64 as part of Abu Hammu II's Ya'qubiya complex; renovated in 2011.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active mosque: visit outside prayer times",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Sidi_Brahim_al-Masmudi_Mosque",
+     "title": "Wikipedia: Sidi Brahim al-Masmudi Mosque",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://archnet.org/sites/19410",
+     "title": "Archnet: Mosque of Sidi Brahim (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-Muslims"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hammam-al-sabaghine",
+   "name": "Hammam al-Sabaghine",
+   "name_alt": {
+    "fr": "Hammam Es-Sebbaghine",
+    "ar": "حمام الصباغين"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "hammam"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic public bath, possibly Almoravid, also known as Hammam Sidi Belhassan al-Ghoumari.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Hammam_al-Sabaghine",
+     "title": "Wikipedia: Hammam al-Sabaghine",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether still in use as a bath",
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-awlad-al-imam-mosque",
+   "name": "Awlad al-Imam Mosque",
+   "name_alt": {
+    "fr": "Mosquée Ouled El Imam",
+    "ar": "مسجد أولاد الإمام"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic mosque of Tlemcen documented on Wikipedia; its date and features still need sourcing before it is promoted.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Awlad_al-Imam_Mosque",
+     "title": "Wikipedia: Awlad al-Imam Mosque (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "date",
+     "visiting"
+    ]
+   },
+   "notes": "Article found by search; not fetched. Date and features not yet sourced."
+  },
+  {
+   "id": "dz-tlemcen-sidi-senouci-mosque",
+   "name": "Sidi Senouci Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi Senouci",
+    "ar": "مسجد سيدي السنوسي"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 34.880113,
+    "lng": -1.299922,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Small historic mosque whose prayer hall has an unusual layout, listed among Tlemcen's sights by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://petitfute.com/v41763-tlemcen/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel",
+     "title": "Petit Futé: Tlemcen, galeries et centres culturels (with nearby sights)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting"
+    ]
+   },
+   "notes": "Coordinates decoded from the plus code VPJ2+22W given by Petit Futé."
+  },
+  {
+   "id": "dz-tlemcen-dar-el-hadith",
+   "name": "Dar el-Hadith",
+   "name_alt": {
+    "fr": "Dar El Hadith",
+    "ar": "دار الحديث"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Centre",
+   "address": "Avenue de l'Indépendance, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "architecture"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Recently built religious institution on Avenue de l'Indépendance, listed by Petit Futé among Tlemcen's points of interest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://petitfute.com/v41763-tlemcen/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel",
+     "title": "Petit Futé: Tlemcen, galeries et centres culturels (with nearby sights)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "visiting",
+     "history"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-medersa-franco-musulmane",
+   "name": "Médersa (former lycée franco-musulman)",
+   "name_alt": {
+    "fr": "Médersa, ex-lycée franco-musulman",
+    "ar": "المدرسة (الثانوية الفرنسية الإسلامية سابقا)"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Centre",
+   "address": "Rue des Frères Abdeldjebbar, Tlemcen",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "architecture"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Colonial-era médersa founded in 1850 on Rue des Frères Abdeldjebbar, listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://petitfute.com/v41763-tlemcen/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel",
+     "title": "Petit Futé: Tlemcen, galeries et centres culturels (with nearby sights)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "public access",
+     "current use"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-great-mosque-of-nedroma",
+   "name": "Great Mosque of Nedroma",
+   "name_alt": {
+    "fr": "Grande Mosquée de Nedroma",
+    "ar": "الجامع الكبير بندرومة"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.00827,
+    "lng": -1.74659,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Almoravid mosque founded in 1145 that keeps the earliest surviving Almoravid minbar; its marble-and-brick minaret dates from 1348.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active mosque: visit outside prayer times",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Nedroma",
+     "title": "Wikipedia: Great Mosque of Nedroma",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://whc.unesco.org/en/tentativelists/6835/",
+     "title": "UNESCO World Heritage tentative list: Nedroma et les Trara (search result)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours for non-Muslims"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-terbiaa-nedroma",
+   "name": "Terbiâa square, Nedroma",
+   "name_alt": {
+    "fr": "La Terbiâa de Nedroma",
+    "ar": "التربيعة بندرومة"
+   },
+   "record_type": "heritage_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "square"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic square of Nedroma's old town, the subject of a press feature on its past.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-la-terbiaa-de-nedroma-une-place-a-lillustre-passe/",
+     "title": "Tlemcen : La Terbiâa de Nedroma, une place à l'illustre passé (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://whc.unesco.org/en/tentativelists/6835/",
+     "title": "UNESCO World Heritage tentative list: Nedroma et les Trara (search result)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "what is there now"
+    ]
+   },
+   "notes": "Known only from an article title; article not fetched."
+  },
+  {
+   "id": "dz-tlemcen-foret-petit-perdreau",
+   "name": "Forêt du Petit Perdreau (Lalla Setti)",
+   "name_alt": {
+    "fr": "Forêt du Petit Perdreau",
+    "ar": "غابة الحجل الصغير"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Lalla Setti",
+   "address": null,
+   "location": {
+    "lat": 34.8681247,
+    "lng": -1.3187667,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest",
+    "picnic"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Recreational pine forest on the Lalla Setti plateau near the cafés and lake, where families spend summer days and Ramadan evenings.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-une-destination-touristique-incontournable/",
+     "title": "Algérie360: Tlemcen, une destination touristique incontournable (2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-la-nuit-tous-les-chemins-menent-vers-lalla-setti/",
+     "title": "Algérie360: Tlemcen la nuit, tous les chemins mènent vers Lalla Setti (2017)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact extent"
+    ]
+   },
+   "notes": "Coordinates set to the Lalla Setti plateau centroid from the existing record (approximate)."
+  },
+  {
+   "id": "dz-tlemcen-ghar-boumaaza",
+   "name": "Ghar Boumâaza",
+   "name_alt": {
+    "fr": "Ghar Boumâaza",
+    "ar": "غار بومعزة"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Sebdou (about 20 km south of Tlemcen per Algérie360)",
+   "address": null,
+   "location": {
+    "lat": 34.699986,
+    "lng": -1.311361,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "cave",
+    "ramsar"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Algeria's longest surveyed cave (18.4 km), a Tafna river resurgence near Sebdou with a 50 m-wide portal; free, self-guided, not a show cave.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": 0,
+    "max_dzd": 0,
+    "note": "free (showcaves.com, 2023)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Bring a torch; going inside the active water cave is dangerous; view the portal only",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.showcaves.com/english/other/caves/Boumaaza.html",
+     "title": "Showcaves.com: Ghar Boumâaza",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-une-destination-touristique-incontournable/",
+     "title": "Algérie360: Tlemcen, une destination touristique incontournable (2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "road access"
+    ]
+   },
+   "notes": "Locals visit in the wet season when the river flows out of the portal."
+  },
+  {
+   "id": "dz-tlemcen-dayet-el-ferd",
+   "name": "Dayet El Ferd wetland",
+   "name_alt": {
+    "fr": "Dayet El Ferd",
+    "ar": "ضاية الفرد"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Steppe south of the wilaya",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "birdwatching",
+    "ramsar"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Ramsar-listed steppe wetland near Belhadji Boucif that hosts flamingos, pintails and black-winged stilts.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-une-destination-touristique-incontournable/",
+     "title": "Algérie360: Tlemcen, une destination touristique incontournable (2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "access",
+     "current water level"
+    ]
+   },
+   "notes": "2013 article reported threats from illegal pumping and drought."
+  },
+  {
+   "id": "dz-tlemcen-hammam-boughrara",
+   "name": "Hammam Boughrara thermal station",
+   "name_alt": {
+    "fr": "Station thermale de Hammam Boughrara",
+    "ar": "حمام بوغرارة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Hammam Boughrara (near Maghnia)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Thermal spa with clinic, cure rooms, restaurant, 30 rooms and 14 bungalows (180 beds); described as open and refurbished in 2013.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-tourisme-les-stations-thermales-font-leur-mue/",
+     "title": "Algérie360: Tlemcen, les stations thermales font leur mue (2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Hammam_Boughrara",
+     "title": "Wikipedia: Hammam Boughrara (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.dzair-tube.dz/en/tourism-in-algeria-hammam-boughrara-a-natural-asset-in-algerias-thermal-tourism-map",
+     "title": "Dzair Tube: Hammam Boughrara, a natural asset in Algeria's thermal tourism map (search result, 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "prices",
+     "current facilities"
+    ]
+   },
+   "notes": "Facility figures from a 2013 article; 2026 press calls it a thermal tourism asset."
+  },
+  {
+   "id": "dz-tlemcen-hammam-sidi-abdelli",
+   "name": "Hammam Sidi Abdelli",
+   "name_alt": {
+    "fr": "Station thermale de Sidi Abdelli",
+    "ar": "حمام سيدي العبدلي"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Bensekrane",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Thermal baths in the daïra of Bensekrane with a collective pool and individual tubs; in advanced disrepair and slated for renovation in 2013.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "seniors",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-tourisme-les-stations-thermales-font-leur-mue/",
+     "title": "Algérie360: Tlemcen, les stations thermales font leur mue (2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "current status",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-moscarda-beach",
+   "name": "Moscarda 1 & 2",
+   "name_alt": {
+    "fr": "Moscarda 1 & 2",
+    "ar": "شاطئ موسكاردة"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Marsa Ben M'hidi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Fine-sand cove beside Marsa Ben M'hidi beach, split by a central rock into Moscarda 1 and 2, backed by pines and mountains; pedal boats in summer.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/cote-algerienne/moscarda",
+     "title": "Routard: Moscarda",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/tlemcen/marsa-ben-m-hidi/moscarda-1-&-2",
+     "title": "Sandee: Moscarda 1 & 2 (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "lifeguard dates"
+    ]
+   },
+   "notes": "Authorised for bathing in 2018. Stay away from the closed Moroccan border area.",
+   "aesthetic": {
+    "landscape": 2,
+    "view": 2,
+    "basis": "Routard description (pines, cliffs, clear water)"
+   }
+  },
+  {
+   "id": "dz-tlemcen-plage-agla",
+   "name": "Plage Agla",
+   "name_alt": {
+    "fr": "Plage Agla",
+    "ar": "شاطئ أقلة"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Honaine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Pebble beach near Honaine with a large car park and watersports rental; authorised for bathing.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "lifeguard dates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-tafsout",
+   "name": "Plage Tafsout",
+   "name_alt": {
+    "fr": "Plage Tafsout",
+    "ar": "شاطئ تافسوت"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Honaine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand-and-pebble beach under a kilometre from Honaine with facilities and easy access; busy in season.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/tlemcen/honaine/plage-tafsout",
+     "title": "Sandee: Plage Tafsout, Honaine (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "lifeguard dates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-sidna-youchaa",
+   "name": "Plage Sidna Youchaa",
+   "name_alt": {
+    "fr": "Plage Sidna Youchaa",
+    "ar": "شاطئ سيدنا يوشع"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Dar Yaghmouracene (Sidna Youcha)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand-and-stone beach in Dar Yaghmouracene with facilities; very busy in summer.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/tlemcen/dar-yaghmouracene/plage-sidna-youchaa",
+     "title": "Sandee: Plage Sidna Youchaa, Dar Yaghmouracene (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "lifeguard dates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-oued-abdellah",
+   "name": "Plage Oued Abdellah",
+   "name_alt": {
+    "fr": "Plage Oued Abdellah",
+    "ar": "شاطئ واد عبد الله"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand-and-stone beach in the Ghazaouet area with facilities, a short walk from parking; authorised for bathing.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/tlemcen/ghazaouet/plage-oued-abdellah",
+     "title": "Sandee: Plage Oued Abdellah, Ghazaouet (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "lifeguard dates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-ghazaouet-beach",
+   "name": "Ghazaouet beach",
+   "name_alt": {
+    "fr": "Ghazaouet beach",
+    "ar": "شاطئ الغزوات"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.095,
+    "lng": -1.86,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Town beach of the port of Ghazaouet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tlemcen/ghazaouet/ghazaouet-beach",
+     "title": "Sandee: Ghazaouet beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": "Coordinates are the Ghazaouet district centroid from the harvest grid, not surveyed."
+  },
+  {
+   "id": "dz-tlemcen-plage-ain-adjroud",
+   "name": "Plage Aïn Adjroud",
+   "name_alt": {
+    "fr": "Plage Aïn Adjroud",
+    "ar": "شاطئ عين عجرود"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand-and-stone beach reached by a mountain trail of over a kilometre; authorised for bathing in 2018.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.echoroukonline.com/%d8%b4%d9%88%d8%a7%d8%b7%d8%a6-%d8%a8%d9%8a%d8%af%d8%b1-%d9%88%d8%b9%d9%8a%d9%86-%d8%b9%d8%ac%d8%b1%d9%88%d8%af-%d8%a8%d8%aa%d9%84%d9%85%d8%b3%d8%a7%d9%86-%d9%82%d8%a8%d9%84%d8%a9-%d8%ac%d8%af%d9%8a/amp",
+     "title": "Echorouk: شواطئ بيدر وعين عجرود بتلمسان (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "commune",
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-bider",
+   "name": "Plage Bider",
+   "name_alt": {
+    "fr": "Plage Bider",
+    "ar": "شاطئ بيدر"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach authorised for bathing in 2018, named with Aïn Adjroud in an Echorouk headline about popular Tlemcen beaches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.echoroukonline.com/%d8%b4%d9%88%d8%a7%d8%b7%d8%a6-%d8%a8%d9%8a%d8%af%d8%b1-%d9%88%d8%b9%d9%8a%d9%86-%d8%b9%d8%ac%d8%b1%d9%88%d8%af-%d8%a8%d8%aa%d9%84%d9%85%d8%b3%d8%a7%d9%86-%d9%82%d8%a8%d9%84%d8%a9-%d8%ac%d8%af%d9%8a/amp",
+     "title": "Echorouk: شواطئ بيدر وعين عجرود بتلمسان (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "commune",
+     "facilities"
+    ]
+   },
+   "notes": "A second beach called Bider 2 was not authorised for bathing in 2018."
+  },
+  {
+   "id": "dz-tlemcen-plage-bhira",
+   "name": "Plage B'hira",
+   "name_alt": {
+    "fr": "Plage B'hira",
+    "ar": "شاطئ البحيرة"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Souk Tlata",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Sand-and-pebble beach with a rocky seabed in Souk Tlata, good for snorkelling (water shoes advised).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://sandee.com/algeria/tlemcen/souk-tlata/the-bhira-beach",
+     "title": "Sandee: The B'hira beach, Souk Tlata (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-bou-khnais",
+   "name": "Bou Khnais beach",
+   "name_alt": {
+    "fr": "Bou Khnais beach",
+    "ar": "شاطئ بوخنايس"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Souahlia",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in the commune of Souahlia, listed by a beach directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tlemcen/souahlia/bou-khnais-beach",
+     "title": "Sandee: Bou Khnais beach, Souahlia (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "facilities",
+     "bathing status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-ouled-benayad",
+   "name": "Plage Ouled Benayad",
+   "name_alt": {
+    "fr": "Plage Ouled Benayad",
+    "ar": "شاطئ أولاد بن عياد"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach on the Tlemcen coast authorised for bathing in 2018.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "coordinates",
+     "commune",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-plage-mkhalled",
+   "name": "Plage M'khalled",
+   "name_alt": {
+    "fr": "Plage M'khalled",
+    "ar": "شاطئ مخالد"
+   },
+   "record_type": "natural_site",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Honaine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Rocky beach near Honaine with facilities; it was not authorised for bathing in 2018, so check before swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "access free (wilaya measures against charging for beach access, 2018)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/tilimsen/-/874078/honaine",
+     "title": "Beachsearcher: plages les plus proches de Honaine",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/tlemcen-les-premiers-vacanciers-debarquent",
+     "title": "Algérie360: Tlemcen, les premiers vacanciers débarquent (2018)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "bathing status",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

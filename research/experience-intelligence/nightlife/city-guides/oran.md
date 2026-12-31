@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-25 venues (1 high, 13 medium, 11 low confidence).
+27 venues (1 high, 13 medium, 13 low confidence).
 
 ## Venues
 
@@ -24,6 +24,7 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 | Sun Club House (Aïn El Turk) | nightclub | Aïn El Turk, route de Cap Falcon | Dance and electronic nights (directory) | Until about 04:00 (2026 guide) | medium | unknown |
 | Café Del Mar (Oran) | lounge |  |  | unknown | low | operating |
 | Djawhara (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
+| Havana Club (Hôtel Liberté) | nightclub | USTO / Zone des sièges | Music and dancing (Evendo summary) | Daily 12:00–24:00 (Evendo) | low | unknown |
 | Hotel Oran Bay nightclub (listed as Arena Club; earlier reported as Atmosphère) | nightclub | Route des Falaises | DJ nights; directory mentions live performances | unknown | low | unknown |
 | Kaïa Pool Club | beach_club | Route des Andalouses |  | unknown | low | seasonal |
 | King Discothèque (Hôtel Phénix) | nightclub |  |  | unknown | low | possibly_closed |
@@ -31,6 +32,7 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 | Le Titanic | bar |  |  | 18:00–24:00, closed Friday (undated listing) | low | unknown |
 | Les Pins d'Or (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
 | Penelope Lounge | lounge |  |  | unknown | low | operating |
+| Q Lounge Coffee | lounge |  |  | unknown | low | unknown |
 | Salle Maghreb (ex-Régent) | live_music |  |  | unknown | low | unknown |
 | Solazur Club (Aïn El Turk) | nightclub | Aïn El Turk |  | unknown | low | unknown |
 
@@ -44,11 +46,11 @@ Generated 2026-12-31 from places/algeria/oran.json and nightlife/recurring-event
 
 ## What still needs checking
 
-- prices (8 venues)
+- prices (10 venues)
 - hours (8 venues)
 - coordinates (8 venues)
 - alcohol (7 venues)
 - music (5 venues)
 - season (4 venues)
+- opening hours (3 venues)
 - entry (3 venues)
-- dress code (3 venues)

@@ -3,7 +3,7 @@
  "city_name": "Tizi Ouzou",
  "wilaya": "Tizi Ouzou",
  "generated": "2026-12-31",
- "researcher_notes": "Mountain and village coverage (Djurdjura, Tikjda, Lalla Khedidja, Ath Yenni, Aït El Kaïd) plus the Tigzirt/Azeffoun coast. Tikjda and Lalla Khedidja are in Bouira wilaya but grouped here. City venues (cafés, restaurants) not documented online; existing rows Hermès Lounge Café and Redjaouna could not be sourced. Nightlife: hotel bars only (Mizrana in Tigzirt, El Arz at Tala Guilef), low confidence; live Kabyle music evidenced only at the Maison de la Culture. Most pins unknown.",
+ "researcher_notes": "Mountain and village coverage (Djurdjura, Tikjda, Lalla Khedidja, Ath Yenni, Aït El Kaïd) plus the Tigzirt/Azeffoun coast. Tikjda and Lalla Khedidja are in Bouira wilaya but grouped here. City venues (cafés, restaurants) not documented online; existing rows Hermès Lounge Café and Redjaouna could not be sourced. Nightlife: hotel bars only (Mizrana in Tigzirt, El Arz at Tala Guilef), low confidence; live Kabyle music evidenced only at the Maison de la Culture. Most pins unknown.\nWave 2: Wave 2 sweep. Most city venues come from Evendo listings (Google-derived ratings and hours) plus Trip.com titles; press (Algérie360, AllAfrica 2025, Observ'Algérie, Algérie Eco, Horizons) for parks, beaches, cable car, theatre, villages. Plus codes decoded to approximate pins; venues without one carry city or town centroids. No verifiable nightclub, rooftop, piano bar or lounge found in the city; Evendo 'nightclub' entries with no reviews and implausible labels were not recorded. Cafés, pâtisseries and glaciers are almost absent online. Bowling, karting, escape rooms, laser games not found.",
  "records": [
   {
    "id": "dz-tizi-ouzou-djurdjura-national-park",
@@ -3343,6 +3343,7541 @@
     ]
    },
    "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-maison-sadoudi",
+   "name": "Maison Sadoudi",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Lotissement El Bordj",
+   "address": "Lotissement El Bordj, Rue Abdenouri Said, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "patisserie"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and pastry house rated 4.6 from 215 Google reviews, serving Algerian dishes and almond-paste pastries until 23:00.",
+   "atmosphere": [
+    "welcoming"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:30–23:00 (Google Business Profile via Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/maison-sadoudi",
+     "title": "Maison Sadoudi, Tizi Ouzou Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "Rating 4.6/5 from 215 Google reviews as shown on Evendo (2026). Cuisine description is directory text. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-mystic-restaurant",
+   "name": "Mystic Restaurant",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "One of the most-reviewed restaurants in central Tizi Ouzou (about 211–240 Google reviews), open until 23:00.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "11:00–23:00; one Evendo listing shows Friday closed, another daily",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/best-restaurants",
+     "title": "The 10 Best restaurants in Kabylia (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food/best-bars",
+     "title": "Best Bars Near THE BRUNCH FOOD (Tizi Ouzou) (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "Friday opening",
+     "exact location",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "Evendo lists it under both restaurants and bars; no evidence of alcohol or bar service. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-l-atelier-en-ville",
+   "name": "L'Atelier en Ville",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Hasnaoua",
+   "address": "Route vers Azib Ahmed et Hasnaoua, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on the Hasnaoua road open from 07:00 to 23:00, mixing local and international dishes; rated 4.3 from 152 reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "business",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 07:00–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou",
+     "title": "Free Tizi Ouzou Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-chachnaq",
+   "name": "Chachnaq",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": "P343+499, Rue Frères Ouamrane, Tizi Ouzou",
+   "location": {
+    "lat": 36.70529,
+    "lng": 4.05348,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Central traditional Algerian restaurant on Rue Frères Ouamrane, rated 4.3 from about 104–119 Google reviews.",
+   "atmosphere": [
+    "traditional",
+    "welcoming"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "11:00–22:00; one Evendo page shows Friday closed, another daily",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/kabylia/bar/chachnaq",
+     "title": "Chachnaq: A Culinary Gem in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P343+499 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "Friday opening",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-va-bene",
+   "name": "Va Bene",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": "Rue Kerrad Rachid, immeuble Benyahi, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "City-centre restaurant on Rue Kerrad Rachid rated 4.3 from 104 Google reviews, serving Algerian and international dishes.",
+   "atmosphere": [
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-l-algeria",
+   "name": "Restaurant L'Algeria",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": "Bd Krim Belkacem, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional Algerian restaurant on Boulevard Krim Belkacem, rated 4.3 from about 96–99 reviews.",
+   "atmosphere": [
+    "traditional",
+    "friendly"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "10:30–21:00; Friday closed per two Evendo listings",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/kabylia/best-restaurants",
+     "title": "The 10 Best restaurants in Kabylia (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-house-of-burgers",
+   "name": "House of Burgers Tizi-Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "Rue Capitaine Si Abdellah, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Casual burger restaurant on Rue Capitaine Si Abdellah, rated 4.1 from 94 Google reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Casual burger restaurant; no prices published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-the-fabric",
+   "name": "THE FABRIC Restaurant & Coffee",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P24V+WFH, Tizi Ouzou",
+   "location": {
+    "lat": 36.70731,
+    "lng": 4.04373,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and coffee house listed as open 24 hours, a rare late-night option in central Tizi Ouzou; rated 4.3 from about 82 reviews.",
+   "atmosphere": [
+    "cozy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Open 24 hours (Evendo; one listing omits Friday)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-fabric-restaurant-coffee",
+     "title": "The Fabric: A Culinary Gem in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P24V+WFH listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "Friday opening",
+     "confirm 24-hour opening",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-l-ambassade",
+   "name": "L'Ambassade",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": "Centre-Ville, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "City-centre Algerian restaurant with lunch and dinner services, rated 4.4 from 69 Google reviews.",
+   "atmosphere": [
+    "warm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–14:30 and 18:30–22:00 (one Evendo page omits Saturday)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/foods/Tizi%20Ufella-2020351-restaurant/L'Ambassade-46567653",
+     "title": "L'Ambassade (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-mac-ben",
+   "name": "Mac Ben",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "Rue Kerrad Rachid, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on Rue Kerrad Rachid open daily 10:00–22:00, rated 3.7 from 92 Google reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–22:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-restaurants",
+     "title": "Best Restaurants in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-le-bagdad",
+   "name": "Restaurant Le Bagdad",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P27X+65W, Av. Abane Ramdane, Tizi Ouzou",
+   "location": {
+    "lat": 36.71311,
+    "lng": 4.04795,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on Avenue Abane Ramdane serving dinner until midnight, rated 4.3 from 44 reviews.",
+   "atmosphere": [
+    "hospitable"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:30–15:30 and 18:00–24:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/restaurant/algeria/tizi-ufella/detail/le-bagdad-46567651",
+     "title": "le bagdad (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P27X+65W listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-clarkston",
+   "name": "Clarkston",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P28X+CG2, Mohand Saïd Ouzeffoun Blvd, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.71601,
+    "lng": 4.04877,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on Boulevard Mohand Saïd Ouzeffoun offering local and fast-food options, open daily 11:00–22:00; rated 4.3 from 42 reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–22:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P28X+CG2 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-pikanya",
+   "name": "Restaurant Pikanya",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "Rue des Frères Chaffa, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international",
+    "portuguese"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Portuguese-style restaurant (codfish, piri piri chicken) on Rue des Frères Chaffa, rated 4.0 from 50 reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-yal-burger",
+   "name": "YAL Burger & Beverage",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "3 Rue Kerrad Rachid, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Small burger and drinks spot at 3 Rue Kerrad Rachid open until 23:00; rated 4.5 from only 15 reviews.",
+   "atmosphere": [
+    "cozy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–23:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "Evendo lists it under bars; \"beverage\" refers to soft drinks as far as evidence shows. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-le-216",
+   "name": "Le 216",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "Rue Mohamed Khemisti, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-food spot on Rue Mohamed Khemisti rated 4.8 from 12 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-bars",
+     "title": "Best Bars in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/bar/le-216",
+     "title": "Savor the Flavors at Le 216: A Fast Food Haven in Tizi Ouzou (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-pranzo",
+   "name": "Restaurant Pranz'o",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "51 Rue Said Ouzefoun, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Family-friendly restaurant at 51 Rue Said Ouzefoun open daily 07:00–22:00, so it also serves breakfast; rated 3.9 from 29 reviews.",
+   "atmosphere": [
+    "warm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 07:00–22:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-the-brunch-food",
+   "name": "THE BRUNCH FOOD",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "3e Sous-sol, Lot 14, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "brunch"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Brunch restaurant in central Tizi Ouzou, open 11:00–22:00 except Friday; one of very few dedicated brunch listings in the city.",
+   "atmosphere": [
+    "cozy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 11:00–22:00; closed Friday",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food",
+     "title": "THE BRUNCH FOOD, Tizi Ouzou Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "basement location detail",
+     "exact location",
+     "prices",
+     "rating"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-lotus",
+   "name": "Restaurant Lotus",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P27R+95R, Av. Larbi Ben M'hidi, Tizi Ouzou",
+   "location": {
+    "lat": 36.71349,
+    "lng": 4.04039,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on Avenue Larbi Ben M'hidi near the theatre, serving local and Mediterranean dishes; 4.8 from 10 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat–Sun 10:00–22:00; closed Friday",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/restaurant-lotus",
+     "title": "Restaurant Lotus, Tizi Ouzou Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P27R+95R listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-assiette-aux-saveurs",
+   "name": "Restaurant Assiette aux Saveurs",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed in Tizi Ouzou by Evendo; details not yet confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/restaurant-assiette-aux-saveurs",
+     "title": "Restaurant Assiette aux Saveurs, Tizi Ouzou Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/maison-sadoudi",
+     "title": "Maison Sadoudi page, related venues (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "rating",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-mama-s",
+   "name": "Restaurant Mama's",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed in Tizi Ouzou by Evendo; details not yet confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/restaurant-mama-s",
+     "title": "Restaurant Mama's, Tizi Ouzou Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/maison-sadoudi",
+     "title": "Maison Sadoudi page, related venues (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "rating",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-marbella",
+   "name": "Restaurant Marbella",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Family-friendly Algerian restaurant listed in Tizi Ouzou by Evendo.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/restaurant-marbella",
+     "title": "Restaurant Marbella, Tizi Ouzou Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/maison-sadoudi",
+     "title": "Maison Sadoudi page, related venues (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "rating",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-le-114-restaurant",
+   "name": "Le 114 Restaurant",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian restaurant listed in Tizi Ouzou by Evendo.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/le-114-restaurant",
+     "title": "Le 114 Restaurant, Tizi Ouzou Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/maison-sadoudi",
+     "title": "Maison Sadoudi page, related venues (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "rating",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-la-residence",
+   "name": "Restaurant La Résidence",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Trip.com in Tizi Ouzou; details not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/Tizi%20Ufella-2020351-restaurant/Restaurant%20La%20R%C3%A9sidence-46567655",
+     "title": "Restaurant La Résidence (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "existence on site",
+     "opening hours",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "Trip.com labels the area \"Tizi Ufella\", the same label it gives L'Ambassade, Le Bagdad and Hôtel Ittourar, which Evendo places in Tizi Ouzou. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-cafe-soleil",
+   "name": "Café Soleil",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café listed by Trip.com in Tizi Ouzou; one of very few named cafés found online.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Tizi%20Ufella-2020351-restaurant/CafeSoleil-46567649",
+     "title": "CafeSoleil (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "existence on site",
+     "opening hours",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-night-food-truck",
+   "name": "Night Food Truck",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P348+JMC, Av. Terbouche Mourad, Tizi Ouzou 15001",
+   "location": {
+    "lat": 36.70656,
+    "lng": 4.06664,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food",
+    "street_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Late-night food truck on Avenue Terbouche Mourad serving fast food from 18:00 to 05:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 18:00–05:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-nightclubs",
+     "title": "Best Nightclubs in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P348+JMC listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices",
+     "rating basis (4 reviews)"
+    ]
+   },
+   "notes": "Evendo files it under nightclubs; it is a food truck. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-rich-tacos-cafe-chicha",
+   "name": "Rich&tacos pose café chicha",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P28R+68M, Tizi Ouzou",
+   "location": {
+    "lat": 36.71559,
+    "lng": 4.0408,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "shisha",
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Evening tacos-and-shisha café open 19:00–24:00, one of the only shisha listings found in Tizi Ouzou.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "19:00–24:00 daily (Monday also listed 00:00–12:00)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-nightclubs",
+     "title": "Best Nightclubs in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/bar/rich-tacos-pose-cafe-chicha",
+     "title": "Rich&tacos pose café chicha, Tizi Ouzou Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P28R+68M listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm shisha service",
+     "prices",
+     "rating"
+    ]
+   },
+   "notes": "Evendo labels it a nightclub; name indicates a café with shisha. No reviews shown. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-hotel-ittourar",
+   "name": "Hôtel Ittourar",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Nouvelle Ville",
+   "address": "Lotissement Ameyoud 09 Bd Nouvelle Ville, 15000 Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Nouvelle Ville hotel opened in 2012 with its own restaurant and meeting room, near the Bouhinoune bus station; rated 3.7 from 298 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://tw.trip.com/travel-guide/foods/Tizi%20Ufella-2020351-restaurant/H%C3%B4tel%20restaurant%20Ittourar-46567648",
+     "title": "Hôtel restaurant Ittourar (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-hotel-abzim",
+   "name": "Hôtel Abzim",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in Tizi Ouzou listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v41775-tizi-ouzou/c1166-hebergement/c158-hotel/2252770-hotel-abzim.html",
+     "title": "HÔTEL ABZIM - Hôtel - Tizi Ouzou - Algérie (Petit Futé) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "exact location",
+     "opening hours",
+     "prices",
+     "restaurant on site"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-thamaghra-park",
+   "name": "Thamaghra Park (pools and leisure park)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Nouvelle Ville",
+   "address": "P23V+R6H, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.70456,
+    "lng": 4.04311,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "pool",
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Nouvelle Ville leisure park with outdoor pools and slides, a covered semi-Olympic pool, children's rides, restaurant and ice-cream terrace.",
+   "atmosphere": [
+    "family",
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": 400,
+    "max_dzd": 600,
+    "note": "Pool day entry 600 DA adults, 400 DA children (2014 article; likely changed)"
+   },
+   "hours": {
+    "text": "Pool 10:00–18:00 (2014 article)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/piscine-du-parc-thamaghra-le-refuge-des-tizi-ouzeens/",
+     "title": "Piscine du parc Thamaghra, le refuge des Tizi-Ouzéens (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://rcdb.com/11315.htm",
+     "title": "Thamaghra Parc (RCDB) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Decoded from plus code P23V+R6H listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "current hours",
+     "current prices"
+    ]
+   },
+   "notes": "Facility description from a 2014 Algérie360 report (updated 2017); Evendo shows it active with 240 reviews (rating 3.3). [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-parc-loisirs-enfants",
+   "name": "Parc Loisirs Enfants",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P27Q+FQJ, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.71371,
+    "lng": 4.03939,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Children's amusement park in the city open from mid-afternoon until 01:30, so it works for summer evenings with kids.",
+   "atmosphere": [
+    "family",
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 15:00–01:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou",
+     "title": "Free Tizi Ouzou Travel Guide (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P27Q+FQJ listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-city-park-boukhalfa",
+   "name": "City Park (Boukhalfa)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Boukhalfa",
+   "address": "P2GC+G4W, Gare de Boukhalfa, Sortie Est, Tizi Ouzou",
+   "location": {
+    "lat": 36.72636,
+    "lng": 4.02033,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family amusement park near Boukhalfa railway station, opened in 2023, open Monday–Saturday 14:00–22:30; rated 4.6.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Sat 14:00–22:30",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P2GC+G4W listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-sofia-park",
+   "name": "Sofia Park Tizi",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family recreation space with attractions for children; rated 4.6 from 10 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-dina-parc",
+   "name": "Dina Parc",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "M3X2+34J, Bd Ali Zamoum, Tizi Ouzou",
+   "location": {
+    "lat": 36.69771,
+    "lng": 4.05027,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family amusement park on Boulevard Ali Zamoum with rides for children and adults.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code M3X2+34J listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-flash-games",
+   "name": "Flash Games",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "Rue des Frères Slimani, Tizi Ouzou 15000",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "billiards",
+    "arcade"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Pool hall and video arcade on Rue des Frères Slimani, rated 4.6 from 36 reviews; one of the city's few indoor games venues.",
+   "atmosphere": [
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-nightclubs",
+     "title": "Best Nightclubs in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-aqua-parc-octopus-tamda",
+   "name": "Aqua Parc Octopus (Tamda)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tamda (Ouaguenoun / Fréha road)",
+   "address": "P58H+642, Fréha",
+   "location": {
+    "lat": 36.71551,
+    "lng": 4.17777,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park",
+    "pool"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Private water park at Tamda, about 20 km east of the city, with slides and adult and children's pools; opened June 2022 for up to 5,000 visitors a day.",
+   "atmosphere": [
+    "family",
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 1000,
+    "max_dzd": 2000,
+    "note": "2,000 DA adult, 1,000 DA child at opening (2022)"
+   },
+   "hours": {
+    "text": "Daily 10:00–19:00 in season (Evendo)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://observalgerie.com/2022/07/02/societe/kabylie-parc-aquatique-prive-burkini-maillot/",
+     "title": "En Kabylie, un parc aquatique privé... (Observ'Algérie, 2 July 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Decoded from plus code P58H+642 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current prices",
+     "season dates"
+    ]
+   },
+   "notes": "Swimwear rules reported in 2022 press (swimsuits only). Evendo rating 2.8 from 85 reviews. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-foret-harouza",
+   "name": "Forêt récréative de Harouza",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": "P3G7+FMC, Tizi Ouzou",
+   "location": {
+    "lat": 36.72619,
+    "lng": 4.06414,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "picnic"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Recreational forest on the edge of Tizi Ouzou with rest areas and children's play areas, open 08:00–20:00.",
+   "atmosphere": [
+    "green",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 08:00–20:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "kids": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/tizi-ouzou-1698993",
+     "title": "Tizi Ouzou travel guide (Trip.com)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P3G7+FMC listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-achrouf-u-siwan-makouda",
+   "name": "Achrouf u Siwan (Makouda mountain)",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Makouda",
+   "address": "Q3WF+V34, Makouda",
+   "location": {
+    "lat": 36.79714,
+    "lng": 4.0727,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking",
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Forested hills above Makouda, north of Tizi Ouzou, listed for walks and photography.",
+   "atmosphere": [
+    "green",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-attractions",
+     "title": "Best Attractions in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code Q3WF+V34 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "Evendo has two entries (Montagne de Makouda / Ach'rouf Oussiwan) at neighbouring plus codes; merged here. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-telepherique-tizi-ouzou",
+   "name": "Tizi Ouzou urban cable car (téléphérique)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Bouhinoun – Nouvelle Ville – M'douha",
+   "address": "M'douha station: P364+QR7, Rue Kesri Amar, Tizi Ouzou",
+   "location": {
+    "lat": 36.71191,
+    "lng": 4.05705,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "cable_car",
+    "transport"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Urban gondola rising from Bouhinoun through the Nouvelle Ville and Stade du 1er Novembre to M'douha, with views over the city; extended to Sidi Belloua hospital in June 2026.",
+   "atmosphere": [
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerie-eco.com/2026/06/14/mise-en-service-du-2eme-troncon-du-telepherique-de-tizi-ouzou/",
+     "title": "Mise en service du 2ème tronçon du téléphérique de Tizi-Ouzou (Algérie Eco, 14 June 2026)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.poma.net/en/work/tizi-ouzou-urban-gondola-lift/",
+     "title": "Télécabine urbaine Tizi Ouzou (POMA) (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/best-landmarks",
+     "title": "Best Landmarks in Tizi Ouzou (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "Decoded from plus code P364+QR7 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "operating hours",
+     "prices",
+     "ticket price"
+    ]
+   },
+   "notes": "Section 1 (2.5 km, Bouhinoun–Nouvelle Ville–Stade 1er Novembre–M'douha) opened January 2020; section 2 to Sidi Belloua hospital opened 14 June 2026; section 3 to Redjaouna under construction. Location pin is M'douha station. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-theatre-kateb-yacine",
+   "name": "Théâtre Régional Kateb Yacine",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Centre-ville",
+   "address": "Avenue Larbi Ben M'hidi, Tizi Ouzou",
+   "location": {
+    "lat": 36.7118,
+    "lng": 4.0459,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The region's main playhouse, built in 1972 with 866 seats, staging Amazigh-language and Algerian productions and Ramadan theatre nights.",
+   "atmosphere": [
+    "cultural"
+   ],
+   "music_entertainment": "Theatre productions; Ramadan theatre nights (2024)",
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://andreas-praefcke.de/carthalia/world/dz_tiziouzou_theatre.htm",
+     "title": "Tizi Ouzou: Théâtre Régional Kateb Yacine (Carthalia)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.horizons.dz/2024/03/theatre-regional-kateb-yacine-de-tizi-ouzou-lancement-des-nuits-theatrales-ramadhanesques/",
+     "title": "Théâtre régional Kateb Yacine de Tizi-Ouzou : Lancement des nuits théâtrales ramadhanesques (Horizons, March 2024) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "programme",
+     "ticket prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-boston-street-azazga",
+   "name": "Boston Street Azazga",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": "Boulevard Mohand Amokrane Haddag, Azazga",
+   "location": {
+    "lat": 36.7447,
+    "lng": 4.3711,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers",
+    "american"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "American-style comfort-food restaurant on Azazga's main boulevard, rated 4.6 from 95 Google reviews.",
+   "atmosphere": [
+    "lively",
+    "friendly"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food/best-bars",
+     "title": "Best Bars Near THE BRUNCH FOOD (Tizi Ouzou) (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/bar/boston-street-azazga",
+     "title": "Boston Street Azazga, Kabylia Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-chez-moh-lounes-azazga",
+   "name": "Restaurant Chez Moh Lounes",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": "P9W6+6W6, Azazga",
+   "location": {
+    "lat": 36.74554,
+    "lng": 4.36227,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Highly rated Azazga restaurant (4.8 from 52 reviews) with lunch and dinner services, a stop on the way to Yakouren forest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–16:00 and 19:00–22:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food/best-bars",
+     "title": "Best Bars Near THE BRUNCH FOOD (Tizi Ouzou) (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/restaurant/restaurant-chez-moh-lounes",
+     "title": "Culinary Delights at Restaurant Chez Moh Lounes (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P9W6+6W6 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-mouaici-azazga",
+   "name": "Restaurant traditionnel Mouaici",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": "P9VC+R27, Azazga",
+   "location": {
+    "lat": 36.74454,
+    "lng": 4.37005,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional",
+    "kabyle"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional Kabyle restaurant in Azazga known for couscous, open 08:00 to midnight and rated 4.7 from 47 reviews.",
+   "atmosphere": [
+    "traditional",
+    "warm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 08:00–24:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food/best-bars",
+     "title": "Best Bars Near THE BRUNCH FOOD (Tizi Ouzou) (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/bar/restaurant-traditionnel-mouaici",
+     "title": "Restaurant traditionnel Mouaici, Kabylia Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code P9VC+R27 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-le-legendaire-azazga",
+   "name": "Le Légendaire",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": 36.7447,
+    "lng": 4.3711,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Bar-restaurant in Azazga listed with local and international food; mixed reviews (2.9 from 74).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/restaurant/the-brunch-food/best-bars",
+     "title": "Best Bars Near THE BRUNCH FOOD (Tizi Ouzou) (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/bar/le-legendaire",
+     "title": "Le Légendaire Travel Guide (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol service",
+     "exact location",
+     "opening hours",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "Listed as bar and restaurant by Evendo; alcohol not confirmed. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-la-grotte-azazga",
+   "name": "Restaurant La Grotte",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": 36.7447,
+    "lng": 4.3711,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Azazga listed by Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Azazga-1714195-restaurant/Restaurant%20la%20grotte%20Azazga-136949074",
+     "title": "Restaurant la grotte Azazga (Trip.com) (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "existence on site",
+     "opening hours",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-chez-nous-tigzirt",
+   "name": "Bar Restaurant Chez Nous",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": "V4R9+RWM, N24, Tigzirt",
+   "location": {
+    "lat": 36.89209,
+    "lng": 4.1198,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tigzirt restaurant on the N24 coast road, open daily 11:00–22:00 with tagines and grills; 3.7 from 34 reviews.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year",
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–22:00",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tidikelt/bar/bar-restaurant-chez-nous",
+     "title": "Bar Restaurant Chez Nous: A Cozy Culinary Retreat in Tigzirt (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code V4R9+RWM listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol service",
+     "live music claim",
+     "prices"
+    ]
+   },
+   "notes": "Evendo files it under an unrelated region (Tidikelt) but gives Tigzirt and an N24 plus code. Its text mentions evening live music; unverified. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-l-ilot-tigzirt",
+   "name": "Bar Restaurant L'îlot",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.889,
+    "lng": 4.121,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "bar"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tigzirt brasserie with seafood and outdoor seating, open Monday–Saturday 11:00–22:00; 4.7 from 7 reviews.",
+   "atmosphere": [
+    "cozy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mon–Sat 11:00–22:00; closed Sunday",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/touat-region/bar/bar-restaurant-l-ilot",
+     "title": "Discover the Charm of Bar Restaurant L'îlot in Tigzirt (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "alcohol service",
+     "exact location",
+     "prices",
+     "street address"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-tasalast-beach",
+   "name": "Tasalast beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.889,
+    "lng": 4.121,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Tigzirt-area beach named in 2025 press among the coast's most popular with summer holidaymakers.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tizi-ouzou/tigzirt/tasalast-beach",
+     "title": "Tasalast Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/beach/12201102/plage-tasalast",
+     "title": "Plage de Tasalast (Beachsearcher) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature et les sites touristiques séduisent les vacanciers (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-mellal-beach",
+   "name": "Mellal beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.889,
+    "lng": 4.121,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach listed in the Tigzirt area.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tizi-ouzou/tigzirt/mellal-beach",
+     "title": "Mellal Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-feraoun-beach",
+   "name": "Feraoun beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Iflissen",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 4.2,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Iflissen commune east of Tigzirt, within the Feraoun zone that 2025 press lists among the coast's authorised bathing areas.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tizi-ouzou/iflissen/feraoun-beach",
+     "title": "Feraoun Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-azra-tigzirt",
+   "name": "Azra coastal village",
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.889,
+    "lng": 4.121,
+    "precision": "approximate"
+   },
+   "primary_category": "district",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Coastal village near Tigzirt listed as a scenic stop.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/landmark/azra",
+     "title": "Azra: Coastal Beauty in Tigzirt (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://evendo.com/locations/algeria/kabylia/attraction/tigzirt-port",
+     "title": "Tigzirt Port: A Mediterranean Jewel (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-azeffoun-centre-beach",
+   "name": "Azeffoun town beach (Plage du centre)",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Azeffoun's town-centre beach, one of the commune's two authorised beaches, next to the redeveloped seafront.",
+   "atmosphere": [
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/beach/12201106/plage-azeffoun",
+     "title": "Plage Azeffoun (Beachsearcher) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/tizi-ouzou/azeffoun/azeffoun-beach",
+     "title": "Azeffoun Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "Distinct from Le Caroubier beach (existing record dz-tizi-ouzou-azeffoun-beach); Beachsearcher lists both separately. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-azeffoun-seafront",
+   "name": "Azeffoun seafront promenade",
+   "record_type": "district",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Seafront in Azeffoun that 2025 press describes as recently cleaned up, developed and beautified, for an evening walk by the sea.",
+   "atmosphere": [
+    "seaside",
+    "open"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "spring",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-ptit-port-beach-azeffoun",
+   "name": "P'tit Port beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Small beach listed in Azeffoun commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tizi-ouzou/azeffoun/ptit-port-beach",
+     "title": "Ptit Port Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-blerouna-beach",
+   "name": "Blerouna beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach listed in Azeffoun commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/tizi-ouzou/azeffoun/plage-de-blerouna",
+     "title": "Plage de Blerouna (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://sandee.com/algeria/tizi-ouzou/azeffoun/blerouna-beach",
+     "title": "Blerouna Beach (Sandee) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-sidi-khelifa-beach",
+   "name": "Sidi Khelifa beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Azeffoun-area beach named in a 2016 press report on the Tizi Ouzou coast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/a-tigzirt-et-azeffoun-les-prix-sont-inabordables-littoral-de-tizi-ouzou-une-destination-prisee-mais-trop-couteuse/",
+     "title": "A Tigzirt et Azeffoun, les prix sont inabordables (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current status",
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-petit-paradis-beach",
+   "name": "Petit Paradis beach",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Aït Chafâa",
+   "address": "VHMC+6W2, Aït Chafâa",
+   "location": {
+    "lat": 36.88301,
+    "lng": 4.57227,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Popular public beach at Aït Chafâa east of Azeffoun, with green hills behind it and sunset views; named in press as a holidaymaker favourite.",
+   "atmosphere": [
+    "seaside",
+    "green"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Informal parasol 300 DA, tent 700–800 DA, parking 100 DA on this coast (2016 report)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/tizi-ouzou/attraction/petit-paradis",
+     "title": "Petit Paradis: A Coastal Gem in Aït Chafâa (Evendo)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/a-tigzirt-et-azeffoun-les-prix-sont-inabordables-littoral-de-tizi-ouzou-une-destination-prisee-mais-trop-couteuse/",
+     "title": "A Tigzirt et Azeffoun, les prix sont inabordables (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Decoded from plus code VHMC+6W2 listed by the source"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "current rental prices",
+     "facilities",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-le-petit-samy-azeffoun",
+   "name": "Le Petit Samy, Chez Abderrahmane",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Simple Azeffoun eatery recommended by Petit Futé members for freshly grilled fish such as sea bream and prawns, at budget prices.",
+   "atmosphere": [
+    "simple"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Petit Futé price band € (budget)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/v58644-azeffoun/c1165-restaurants/c1248-specialites/c116-restaurant-fruits-de-mer-poissons/440092-le-petit-samy-chez-abderrahmane.html",
+     "title": "Le Petit Samy, Chez Abderrahmane (Petit Futé)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "current operation",
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-hotel-le-marin-azeffoun",
+   "name": "Hôtel Le Marin",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": 36.894,
+    "lng": 4.419,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Four-star hotel in Azeffoun cited in 2016 press with high-season half-board rates.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 7800,
+    "max_dzd": 17800,
+    "note": "High-season half board 2016: 7,800 DA single, 11,800 DA couple, 17,800 DA 4-person suite"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/a-tigzirt-et-azeffoun-les-prix-sont-inabordables-littoral-de-tizi-ouzou-une-destination-prisee-mais-trop-couteuse/",
+     "title": "A Tigzirt et Azeffoun, les prix sont inabordables (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.livetheworld.com/activities/algeria/hotel-le-marin",
+     "title": "Hôtel Le Marin (Live the World) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Town or area centroid, not a surveyed pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "current operation",
+     "current prices",
+     "exact location",
+     "opening hours"
+    ]
+   },
+   "notes": "Newest dated evidence is 2016; operating status needs checking. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-taguemount-boudrar",
+   "name": "Taguemount Boudrar",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking",
+    "picnic"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Picnic and hiking site in Azeffoun commune with views over the Mediterranean.",
+   "atmosphere": [
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-azrou-n-thor",
+   "name": "Azrou n'Thor summit",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Iferhounène / Col de Tirourda",
+   "address": null,
+   "location": {
+    "lat": 36.487,
+    "lng": 4.388,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "viewpoint",
+    "religious_site"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "1,800 m Djurdjura peak reached by a steep 5.2 km 4x4 track from Col de Tirourda, site of a summer pilgrimage covered by national and international press.",
+   "atmosphere": [
+    "panoramic",
+    "spiritual",
+    "wild"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true,
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dangerousroads.org/africa/algeria/9375-azrou-n-thor.html",
+     "title": "Azrou n'Thor (Dangerous Roads)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/azrou-n-thor-ou-lascension-kabyle-le-pelerinage-du-montagnard/",
+     "title": "Azrou n'Thor ou l'ascension kabyle, le pèlerinage du montagnard (Algérie360) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.thenationalnews.com/world/a-pilgrimage-to-algerias-sacred-mountain-in-pictures-1.84675",
+     "title": "A pilgrimage to Algeria's sacred mountain, in pictures (The National) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Approximate from source map"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "pilgrimage date",
+     "prices",
+     "track condition"
+    ]
+   },
+   "notes": "Access track requires a 4x4 (Dangerous Roads). Pilgrimage held in summer per press titles. [wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-ath-hicham-carpet-village",
+   "name": "Ath Hicham carpet-weaving village",
+   "record_type": "heritage_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Aït Hichem (Aïn El Hammam)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "crafts",
+    "village"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mountain village near Aïn El Hammam known for hand-woven Kabyle carpets, with an annual August carpet festival.",
+   "atmosphere": [
+    "traditional",
+    "mountain"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/ait-hichem-le-tapis-en-fete/",
+     "title": "Aït Hichem, le tapis en fête (Algérie360) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/11e-fete-du-tapis-dath-hicham-tizi-ouzou-du-9-au-13-aout/",
+     "title": "11e fête du tapis d'Ath Hicham (Tizi-Ouzou) du 9 au 13 août (Algérie360) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "visiting workshops outside the festival"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-maatkas-pottery-village",
+   "name": "Maâtkas pottery villages",
+   "record_type": "heritage_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Maâtkas",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "crafts"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Commune south-west of Tizi Ouzou cited in 2025 press for its traditional Kabyle pottery.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "workshops open to visitors"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-tamda-ouguelmim-lake",
+   "name": "Tamda Ouguelmim lake",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Ath Bouaddou (Ouadhias)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "lake"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Seasonal mountain lake in Ath Bouaddou (Ouadhias area) popular with hikers.",
+   "atmosphere": [
+    "wild",
+    "calm"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.allafrica.com/stories/202508180250.html",
+     "title": "Algérie: Tizi-Ouzou - La splendeur de la nature... (AllAfrica, Aug 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "prices",
+     "seasonal water level",
+     "trail access"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-tizi-ouzou-la-main-du-juif",
+   "name": "La Main du Juif rock (Djurdjura)",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Djurdjura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "hiking"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Rock formation in the Djurdjura listed as a Kabylie landmark.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "No photos or descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://evendo.com/locations/algeria/kabylia/landmark/la-main-du-juif",
+     "title": "La Main du Juif: A Kabylie Landmark (Evendo) (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access",
+     "exact location",
+     "opening hours",
+     "prices"
+    ]
+   },
+   "notes": "[wave 2]"
+  }
+ ],
+ "waves": [
+  {
+   "wave": 1,
+   "generated": "2026-12-31"
+  },
+  {
+   "wave": 2,
+   "generated": "2026-12-31",
+   "added": 64
   }
  ]
 }

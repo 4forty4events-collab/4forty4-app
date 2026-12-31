@@ -1,0 +1,686 @@
+{
+ "city": "annaba",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-annaba-w2-belvedere-cape-sunset-dinner",
+   "title": "Belvédère swim, Cap de Garde sunset, Al Pesto and Hugo Lounge",
+   "title_fr": "Baignade au Belvédère, coucher de soleil au Cap de Garde, dîner Al Pesto",
+   "title_ar": "سباحة في البلفدير وغروب في رأس الحمراء ثم عشاء",
+   "city": "annaba",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-evening",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "memorable_because": "You go from a sandy cove to the cape that closes the gulf, then look back over the whole bay from a 19th-floor dining room.",
+   "why_it_works": "A late swim on the northern corniche, the lighthouse headland at sunset, then the city lights from the Sheraton's 19th floor.",
+   "start_time": "sunset-150min",
+   "best_days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 397,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-plage-du-belvedere",
+     "role": "opener",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 9,
+      "km": 2.58,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-annaba-ain-achir-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-cap-de-garde-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 25,
+      "km": 7.44,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-al-pesto",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-annaba-feast"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach and cape free; Sheraton menu prices unpublished"
+   },
+   "transport": "Taxi along the corniche between stops; Al Pesto and Hugo Lounge are in the same hotel.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Al Pesto Tue–Sat 19:00–23:30; Feast daily 06:30–23:30; Pool Bar daily 10:00–23:30; Hugo Lounge Mon–Wed/Sat–Sun 18:00–00:00, Thu–Fri 18:00–02:00 (Sheraton official, in existing records). Al Pesto closed Sun–Mon, hence best days. Beach and cape have no hours."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Belvédère lifeguard season",
+    "taxi availability at Cap de Garde after sunset"
+   ],
+   "weather_note": "Summer only for the swim; in other seasons start at the cape.",
+   "alternatives_note": "Aïn Achir beach is a drop-in replacement for the first stop."
+  },
+  {
+   "id": "combo-annaba-w2-grande-plage-seraidi-dinner",
+   "title": "Djenen El Bey beach, Seraïdi heights, dinner in town",
+   "title_fr": "Plage Djenen El Bey, hauteurs de Seraïdi, dîner en ville",
+   "title_ar": "شاطئ جنان الباي ومرتفعات سرايدي ثم عشاء",
+   "city": "annaba",
+   "template_ids": [
+    "romantic-anniversary",
+    "romantic-sunset",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "couples"
+   ],
+   "memorable_because": "Turquoise water under the Edough in the afternoon and the gulf seen from 1,000 m at dusk, in one outing.",
+   "why_it_works": "A mountain-backed beach with water-sports rentals, then the cooler Edough heights for the evening light, then dinner overlooking the gulf.",
+   "start_time": "14:00",
+   "best_days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 383,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-djenen-el-bey-beach",
+     "role": "opener",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 14,
+      "km": 4.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-seraidi-village",
+     "role": "sunset",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 24,
+      "km": 8.66,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-al-pesto",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-annaba-feast"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; kayak/SUP rental and dinner prices unpublished"
+   },
+   "transport": "Own car or a hired taxi for the mountain road; the beach road is steep and access is disputed (boat vs car).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Al Pesto Tue–Sat 19:00–23:30 (official). Beach and village have no hours."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "car access to Djenen El Bey",
+    "driving time Seraïdi–centre"
+   ],
+   "weather_note": "Fog and wind are common on the Seraïdi heights; check before driving up."
+  },
+  {
+   "id": "combo-annaba-w2-farouk-land-birthday",
+   "title": "Farouk Land rides, Feast dinner, Hugo Lounge",
+   "title_fr": "Manèges à Farouk Land, dîner au Feast, Hugo Lounge",
+   "title_ar": "ألعاب فاروق لاند وعشاء فيست ثم هوغو لاونج",
+   "city": "annaba",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays",
+    "groups"
+   ],
+   "memorable_because": "Roller coasters at the west edge of town, then a late lounge in the city's tallest hotel.",
+   "why_it_works": "Two roller coasters and a flume ride burn energy before a buffet dinner and a DJ lounge that stays open to 02:00 on Thursdays and Fridays.",
+   "start_time": "16:00",
+   "best_days": [
+    "thu",
+    "fri"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 381,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-farouk-land",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 18,
+      "km": 5.35,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-annaba-aquaparc-sidi-amar"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "role": "nightlife",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride tickets and Sheraton prices unpublished"
+   },
+   "transport": "Taxi from Route de Sidi Achour to Boulevard Victor Hugo; then on foot inside the hotel.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Farouk Land open 7 days (2016–18 article), times unknown. Al Pesto Tue–Sat 19:00–23:30; Feast daily 06:30–23:30; Pool Bar daily 10:00–23:30; Hugo Lounge Mon–Wed/Sat–Sun 18:00–00:00, Thu–Fri 18:00–02:00 (Sheraton official, in existing records). Thu–Fri chosen for the 02:00 close."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Farouk Land evening closing time",
+    "Hugo Lounge age/entry policy"
+   ]
+  },
+  {
+   "id": "combo-annaba-w2-aquaparc-friends-day",
+   "title": "Aquaparc Sidi Amar, then Feast and Hugo Lounge",
+   "title_fr": "Aquaparc de Sidi Amar, puis Feast et Hugo Lounge",
+   "title_ar": "الحديقة المائية سيدي عمار ثم فيست وهوغو لاونج",
+   "city": "annaba",
+   "template_ids": [
+    "friends-weekend",
+    "friends-adventure-day",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "groups"
+   ],
+   "memorable_because": "Slides in Sidi Amar by day, the Sheraton lounge by night.",
+   "why_it_works": "A summer afternoon in the water park south of the city, then dinner and drinks back in the centre.",
+   "start_time": "12:00",
+   "best_days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 408,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-aquaparc-sidi-amar",
+     "role": "activity",
+     "dwell_minutes": 210,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-hugo-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Water-park tickets and Sheraton prices unpublished"
+   },
+   "transport": "Taxi from Sidi Amar to the centre (distance not computed: no pin for the park).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Aquaparc hours unpublished. Al Pesto Tue–Sat 19:00–23:30; Feast daily 06:30–23:30; Pool Bar daily 10:00–23:30; Hugo Lounge Mon–Wed/Sat–Sun 18:00–00:00, Thu–Fri 18:00–02:00 (Sheraton official, in existing records)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Aquaparc opening hours and season",
+    "Aquaparc ticket price",
+    "taxi time Sidi Amar–centre"
+   ]
+  },
+  {
+   "id": "combo-annaba-w2-old-town-market-cable-car",
+   "title": "Old town, covered market, cable car up the Edough",
+   "title_fr": "Vieille ville, marché couvert, téléphérique vers l'Edough",
+   "title_ar": "المدينة القديمة والسوق المغطى ثم التلفريك",
+   "city": "annaba",
+   "template_ids": [
+    "tourism-authentic-local",
+    "tourism-first-time",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "memorable_because": "You see the city's oldest mosque, its busiest food hall and then the whole gulf from the cable car within one morning.",
+   "why_it_works": "The 11th-century mosque and the old streets around Place d'Armes, then the covered food market for local produce and snacks, then the cable car for the view.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 285,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-sidi-bou-merouane-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-old-town",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-marche-couvert",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-seraidi-cable-car",
+     "role": "main",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Market purchases and cable-car fare unpublished"
+   },
+   "transport": "On foot in the old town and centre; taxi to the cable-car station.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Market and cable-car hours unpublished; morning chosen for market activity."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "mosque visiting rules for non-worshippers",
+    "cable-car timetable and fare",
+    "market closing day"
+   ],
+   "alternatives_note": "If the cable car is closed, end on the Cours de la Révolution (dz-annaba-cours-de-la-revolution)."
+  },
+  {
+   "id": "combo-annaba-w2-saint-cloud-corniche-poolbar",
+   "title": "Saint-Cloud beach, corniche walk, Sheraton pool bar and Feast",
+   "title_fr": "Plage Saint-Cloud, corniche, pool bar et Feast",
+   "title_ar": "شاطئ سان كلو والكورنيش ثم بار المسبح وفيست",
+   "city": "annaba",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "family-teenagers",
+    "tourism-one-day"
+   ],
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "The whole evening stays within walking distance of the sea.",
+   "why_it_works": "A city beach, the evening promenade where families walk after the heat, then a drink and dinner in the hotel.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 393,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-saint-cloud-beach",
+     "role": "opener",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-annaba-rizzi-amor-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-corniche",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-sheraton-pool-bar",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; Sheraton prices unpublished"
+   },
+   "transport": "On foot along the seafront boulevard (distances not computed: no pins for the beach and corniche).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Pool Bar daily 10:00–23:30; Feast daily 06:30–23:30 (official)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "pool-bar access for non-residents",
+    "distance Saint-Cloud–Sheraton"
+   ]
+  },
+  {
+   "id": "combo-annaba-w2-family-beach-cable-car-down",
+   "title": "Family day: Grande Plage, Seraïdi, cable car down to the Cours",
+   "title_fr": "Journée famille : Grande Plage, Seraïdi, téléphérique jusqu'au Cours",
+   "title_ar": "يوم عائلي: الشاطئ الكبير وسرايدي ثم التلفريك",
+   "city": "annaba",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-multigenerational",
+    "family-young-children"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "The descent by cable car from the Edough to the city centre ends the day with the whole bay below.",
+   "why_it_works": "A beach with lifeguards, showers and a café for the morning, the cooler mountain village at midday, and the cable car as the children's ride home.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 379,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-djenen-el-bey-beach",
+     "role": "opener",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 14,
+      "km": 4.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-seraidi-village",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 23,
+      "km": 5.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-seraidi-cable-car",
+     "role": "main",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 3.55,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-cours-de-la-revolution",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; cable-car fare unpublished"
+   },
+   "transport": "Car to the beach and up to Seraïdi (one driver collects the car later, or use a taxi); cable car down; on foot on the Cours.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cable-car hours unpublished; beach has lifeguards in season per Beachsearcher."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cable-car operating days and fare",
+    "car access to the beach"
+   ],
+   "weather_note": "On windy days the cable car may not run; drive down instead."
+  },
+  {
+   "id": "combo-annaba-w2-war-cemetery-fetzara",
+   "title": "Bône War Cemetery and Lac Fetzara birdwatching",
+   "title_fr": "Cimetière militaire de Bône et lac Fetzara",
+   "title_ar": "مقبرة الحرب ببونة وبحيرة فتزارة",
+   "city": "annaba",
+   "template_ids": [
+    "solo-culture",
+    "solo-photography",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "solo",
+    "photography",
+    "seniors"
+   ],
+   "memorable_because": "868 Second World War graves and a lake full of wintering waterbirds, both within reach of the city.",
+   "why_it_works": "A quiet Commonwealth war cemetery on the Constantine road, then a Ramsar wetland that is an Important Bird Area, early in the day when birds are active.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-bone-war-cemetery",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-lac-fetzara",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Both sites free as far as known; fuel/taxi extra"
+   },
+   "transport": "Own car or a hired driver; no public-transport information found.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cemetery visiting hours and lake access points not published in sources read."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cemetery opening hours",
+    "lake viewing points",
+    "driving time"
+   ],
+   "weather_note": "Wetland is fullest in winter and spring (inference)."
+  }
+ ]
+}

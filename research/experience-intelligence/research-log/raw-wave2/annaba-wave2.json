@@ -1,0 +1,6144 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "dz-annaba-bigben-town",
+   "name": "Bigben Town",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Rizzi Amor (Chapuis), corniche",
+   "address": "Bd Rizzi Amor (plus code WQG6+9F2)",
+   "location": {
+    "lat": 36.925887,
+    "lng": 7.761141,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Western-style restaurant listed by Trip.com on Boulevard Rizzi Amor at the Chapuis end of the corniche.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/Bigben%20Town-19853437",
+     "title": "Bigben Town 19853437 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code WQG6+9F2 shown on the listing"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "'Western-style' label read by position on page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-la-potiniere",
+   "name": "La Potinière",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": "Plus code VQX6+334",
+   "location": {
+    "lat": 36.897637,
+    "lng": 7.760203,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed on Trip.com's Annaba guide; cuisine and prices not published.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/La%20Potiniere-19853432",
+     "title": "La Potiniere 19853432 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code VQX6+334 shown on the listing"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-l-olivier-seraidi",
+   "name": "L'Olivier (Seraïdi)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi, Cité Belle Vue",
+   "address": "1 Cité Belle Vue, Seraïdi, Annaba 23000",
+   "location": {
+    "lat": 36.913,
+    "lng": 7.673,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Seraïdi, about 100 m from the cable-car station according to its Trip.com listing; a meal stop after the ride up.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "Seraïdi district centroid from harvest grid; not the venue pin"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-la-renaissance",
+   "name": "Restaurant La Renaissance",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche, Route du Cap de Garde",
+   "address": "Rte du Cap de Garde (plus code WQH5+PQQ)",
+   "location": {
+    "lat": 36.929338,
+    "lng": 7.759484,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Western-style restaurant on the Cap de Garde road along the corniche, listed by Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/restaurant/algeria/annaba/detail/restaurant-la-renaissance-19853423/",
+     "title": "Restaurant La Renaissance - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code WQH5+PQQ shown on the listing"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-pizzeria-mediterraneenne",
+   "name": "Pizzeria Méditerranéenne",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sidi Achour / Plaine Ouest",
+   "address": "Rte de Sidi Achour",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria on the Route de Sidi Achour, west of the centre, listed by Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "level inferred from pizzeria category"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/Pizzeria%20Mediterraneenne-19853436",
+     "title": "Pizzeria Mediterraneenne 19853436 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "inference",
+     "source_ids": []
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-restaurant-amadeus",
+   "name": "Restaurant Amadeus",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Rizzi Amor (Chapuis), corniche",
+   "address": "Plus code WQH5+HVF",
+   "location": {
+    "lat": 36.928938,
+    "lng": 7.759672,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Trip.com in the Chapuis/Rizzi Amor stretch of the corniche.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/restaurant/algeria/annaba/detail/restaurant-amadeus-19853430/",
+     "title": "Restaurant Amadeus - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code WQH5+HVF shown on the listing"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-pacha-corniche",
+   "name": "Pacha Corniche",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Rizzi Amor (Chapuis), corniche",
+   "address": "Bd Rizzi Amor (plus code WQH5+MQG)",
+   "location": {
+    "lat": 36.929187,
+    "lng": 7.759453,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafront restaurant on Boulevard Rizzi Amor, rated 3.0/5 from four reviews on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/Pacha%20Corniche-19853438",
+     "title": "Pacha Corniche 19853438 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "decoded from plus code WQH5+MQG shown on the listing"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-l-hipponois",
+   "name": "L'Hipponois",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant-bistro listed by Trip.com with an average spend of about AUD 8 per person.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Trip.com: average AUD 8 per person (date unknown)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/L'hipponois-52809724",
+     "title": "L'hipponois 52809724 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/sidi-amar-1911920",
+     "title": "Sidi Amar travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-brown-burger",
+   "name": "Brown Burger",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger restaurant listed in Trip.com's Annaba food guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/Brown%20Burger-37649555",
+     "title": "Brown Burger 37649555 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-british-food",
+   "name": "British Food Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed under this name in Trip.com's Annaba food guide; menu not published.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/Annaba-20452-restaurant/British%20Food%20Annaba-19853426",
+     "title": "British Food Annaba 19853426 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "existence",
+     "cuisine",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-restaurant-safsaf",
+   "name": "Restaurant SafSaf",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sidi Amar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Trip.com for the Sidi Amar area; possibly linked to the Safsaf Hotel listed on Expedia.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/destination/sidi-amar-1911920",
+     "title": "Sidi Amar travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/Annaba-Hotels-Safsaf-Hotel.h125115590.Hotel-Information",
+     "title": "Safsaf Hotel - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Link between Restaurant SafSaf and Safsaf Hotel is unconfirmed."
+  },
+  {
+   "id": "dz-annaba-flash-back-pizza",
+   "name": "Flash Back Pizza au feu de bois",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": "Bd de la Libération, Annaba 23000",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Wood-fired pizza restaurant on Boulevard de la Libération, rated 4.2 from 202 reviews on a Google-derived listing.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "level inferred from pizzeria category"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.realjourneytravels.com/places/flash-back-pizza-au-feu-de-bois/",
+     "title": "FLASH BACK PIZZA au feu de bois - Real Journey Travels",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.realjourneytravels.com/destination/annaba-algeria/",
+     "title": "Places to explore in Annaba - Real Journey Travels",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "inference",
+     "source_ids": []
+    },
+    "rating": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "4.2 (202 reviews)"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-el-walima",
+   "name": "El Walima",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant with a Restaurant Guru page for Annaba; details not readable (page fetch failed).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/El-Walima-Annaba",
+     "title": "El Walima Annaba (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-goodness-plus",
+   "name": "Goodness +",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Eatery with a Restaurant Guru page for Annaba, surfaced in searches for pizzerias and cafés.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Goodness-Annaba",
+     "title": "Goodness + (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "category",
+     "address",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-restaurant-le-saint",
+   "name": "Restaurant Le Saint",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Lonely Planet-listed restaurant about 2 km from Hippo Regius with daily specials such as fish couscous and grilled prawns, an upstairs room and plaza seating.",
+   "atmosphere": [
+    "casual"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/pois/1561059",
+     "title": "Restaurant Le Saint - Lonely Planet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current operation",
+     "address",
+     "city confirmation"
+    ]
+   },
+   "notes": "Lonely Planet page does not name the city; Annaba inferred from the distances to Hippo Regius it lists. Listing may be old."
+  },
+  {
+   "id": "dz-annaba-casanova-cafe",
+   "name": "Casanova (café)",
+   "name_alt": {
+    "ar": "مقهى كازانوفا"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sidi Amar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café (مقهى) listed among Trip.com's popular places in Sidi Amar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Sidi%20Amar-1911920-restaurant/CASANOVA%20%D9%85%D9%82%D9%87%D9%89-137951738",
+     "title": "CASANOVA مقهى 137951738 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/sidi-amar-1911920",
+     "title": "Sidi Amar travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-ammar-coffeeshop",
+   "name": "Ammar Coffeeshop",
+   "name_alt": {
+    "ar": "قهوة عمار"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Hadjar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee shop in El Hadjar listed on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/El%20Hadjar-1911843-restaurant/Ammar%20COFFEESHOP%20%D9%82%D9%87%D9%88%D8%A9%20%D8%B9%D9%85%D8%A7%D8%B1-137836597",
+     "title": "Ammar COFFEESHOP قهوة عمار 137836597 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cafe-amar-oued-el-aneb",
+   "name": "Café Amar (Oued El Aneb)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Oued El Aneb",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Oued El Aneb, a commune of Annaba wilaya west of the city, listed on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Oued%20El%20Aneb-1911871-restaurant/Caf%C3%A9%20Amar-138375863",
+     "title": "Café Amar 138375863 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-d-and-k-lounge",
+   "name": "The D&K Lounge",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lounge with a Trip.com restaurant listing in Annaba; found in a search for shisha lounges, but its offer is unconfirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/restaurant/algeria/annaba/detail/The%20D%26K%20Lounge-149463035",
+     "title": "The D&K Lounge 149463035 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "shisha",
+     "alcohol",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-majestic",
+   "name": "Majestic Annaba (Hôtel Le Majestic)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Boulevard du 1er-Novembre (seafront)",
+   "address": "11 Bd 1er Novembre 1954, Annaba",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel on the seafront boulevard du 1er-Novembre-1954, rated 7.2/10 on Trip.com and listed as an events venue on Cvent.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Trip.com from about GBP 29/night (date unknown)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/hotels/annaba-hotel-detail-22084530/majestic-annaba/",
+     "title": "Majestic Annaba - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://hotels.com/ho418195/majestic-annaba-annaba-algeria",
+     "title": "Majestic Annaba (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www-eur.cvent.com/venues/fr-FR/annaba/hotel/hotel-le-majestic/venue-5bd38f16-de29-4ff8-8c67-79163e6003b2",
+     "title": "Cvent Supplier Network - Hôtel Le Majestic (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant",
+     "room rates in DZD"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-d-orient",
+   "name": "Hôtel d'Orient",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville / Cours de la Révolution",
+   "address": "13 Cours de la Révolution, Annaba",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel at 13 Cours de la Révolution, on the city's main promenade, rated 7.7/10 on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "business"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Trip.com from about GBP 40/night (date unknown)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/hotels/annaba-hotel-detail-11637554/d-orient",
+     "title": "Hôtel d'Orient - Trip.com (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.travelocity.com/Annaba-Hotels-Hotel-Dorient.h36353809.Hotel-Information",
+     "title": "Hôtel D'orient - Travelocity (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-rym-el-djamil",
+   "name": "Rym El Djamil Hotel",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Aïn Achir / Belvédère",
+   "address": "Plus code WQXC+6WG",
+   "location": {
+    "lat": 36.948062,
+    "lng": 7.772328,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel on the northern corniche towards Aïn Achir, rated 7.4/10 on Trip.com; surfaced in searches for hotels with panoramic restaurants and pools.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Trip.com from about GBP 27/night (date unknown)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.ca/fr/Annaba-Hotels-Rym-El-Djamil-Hotel.h4886447.Description-Hotel",
+     "title": "Rym el Djamil Hotel - Expedia (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.hoteles.com/en/ho401448/rym-el-djamil-hotel-annaba-algeria",
+     "title": "Rym el Djamil Hotel - Hoteles.com (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "decoded from plus code WQXC+6WG shown on the listing"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "pool",
+     "restaurant",
+     "view"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-mimosa-palace",
+   "name": "Mimosa Palace Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Tourist complex with hotel and restaurant listings on Expedia, Trip.com and Cvent; guest scores are low (4.7/10 from three reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "groups"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com.sg/Annaba-Hotels-Mimosa-Palace-Annaba.h5387666.Hotel-Information",
+     "title": "Mimosa Palace Annaba - Expedia (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/foods/Annaba-20452-restaurant/COMPLEXE%20TOURISTIQUE%20MIMOSA%20PALACE-19853435",
+     "title": "COMPLEXE TOURISTIQUE MIMOSA PALACE 19853435 (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www-eur.cvent.com/venues/annaba/hotel/mimosa-palace/venue-2e570bfa-40ca-4edb-813e-a16b8bb3bc0e",
+     "title": "Mimosa Palace - Cvent (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-dar-lyes",
+   "name": "Hotel Dar Lyes",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed on Expedia's Annaba hotel index; facilities not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Annaba-Hotels-Hotel-Dar-Lyes.h32658662.Hotel-Information",
+     "title": "Hotel Dar Lyes - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/All-Annaba-Hotels.d254.Travel-Guide-City-All-Hotels",
+     "title": "All Annaba hotels - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant",
+     "pool",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-royal-elisa",
+   "name": "Hotel Royal Elisa",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed on Expedia's Annaba hotel index; facilities not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Annaba-Hotels-Hotel-Royal-Elisa.h71953150.Hotel-Information",
+     "title": "Hotel Royal Elisa - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/All-Annaba-Hotels.d254.Travel-Guide-City-All-Hotels",
+     "title": "All Annaba hotels - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant",
+     "pool",
+     "current operation"
+    ]
+   },
+   "notes": "Expedia lists several Royal Elisa entries (Royal Elisa Annaba, Hotel Royal Elisa Annaba); treated as one property pending verification."
+  },
+  {
+   "id": "dz-annaba-hotel-janet",
+   "name": "Hotel Janet",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed on Expedia's Annaba hotel index; facilities not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Annaba-Hotels-Hotel-Janet.h132858372.Hotel-Information",
+     "title": "hotel janet - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/All-Annaba-Hotels.d254.Travel-Guide-City-All-Hotels",
+     "title": "All Annaba hotels - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant",
+     "pool",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-sidi-brahim-hotel",
+   "name": "Sidi Brahim Hotel",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed on Expedia's Annaba hotel index; facilities not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Annaba-Hotels-Sidi-Brahim-Hotel.h127984977.Hotel-Information",
+     "title": "Sidi Brahim Hotel - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/All-Annaba-Hotels.d254.Travel-Guide-City-All-Hotels",
+     "title": "All Annaba hotels - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant",
+     "pool",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-safsaf-hotel",
+   "name": "Safsaf Hotel",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed on Expedia's Annaba hotel index; facilities not confirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Annaba-Hotels-Safsaf-Hotel.h125115590.Hotel-Information",
+     "title": "Safsaf Hotel - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/All-Annaba-Hotels.d254.Travel-Guide-City-All-Hotels",
+     "title": "All Annaba hotels - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant",
+     "pool",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-telepherique",
+   "name": "Hôtel Téléphérique Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel named after the Annaba–Seraïdi cable car, listed on Hotels.com and Trip.com; a base for the ride up the Edough.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.hotels.com/ho935954368/hotel-telepherique-annaba-annaba-algeria",
+     "title": "Hôtel Téléphérique Annaba (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "distance to cable car station",
+     "current operation"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hotel-hoggar",
+   "name": "Hotel Hoggar",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville, near the railway station",
+   "address": "La Placette Alexis Lambert, Annaba",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Budget hotel a few hundred metres north of the railway station, listed by Wikivoyage with basic breakfast and Wi-Fi.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": 3600,
+    "max_dzd": 5000,
+    "note": "Wikivoyage: single DA3600, double DA5000 (undated)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/Annaba",
+     "title": "Annaba - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "undated"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Wikivoyage listing undated; treat prices as historical."
+  },
+  {
+   "id": "dz-annaba-hotel-al-hawa-seraidi",
+   "name": "Hotel Al-Hawa (Seraïdi)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seraïdi hotel that Sygic's guide calls the 'hotel of the wind' because it sits above the clouds.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://guides.travel.sygic.com/production/en/Annaba",
+     "title": "Annaba - Sygic Travel guide",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "opening hours",
+     "prices",
+     "current operation"
+    ]
+   },
+   "notes": "Single undated guide mention; may refer to the same property as Hotel El Mountazah (existing record) — verify before ingest."
+  },
+  {
+   "id": "dz-annaba-golden-beach-aqua-park",
+   "name": "Golden Beach Aqua Park (Ben M'Hidi)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "El Tarf",
+   "neighbourhood": "Ben M'Hidi (El Tarf wilaya), east of Annaba",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "hotel",
+    "day_trip"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Accommodation with an aqua park listed under Ben M'Hidi (El Tarf wilaya) on Expedia's Annaba hotel index; a summer day-trip option east of Annaba.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Ben-MHidi-Hotels-Golden-Beach-Aqua-Park.h118327061.Hotel-Information",
+     "title": "Golden Beach Aqua Park - Expedia",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.hoteles.com/ho3787465952/golden-beach-aqua-park",
+     "title": "Golden Beach Aqua Park (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "water park opening season",
+     "day-visitor access",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-farouk-land",
+   "name": "Farouk Land Park",
+   "name_alt": {
+    "fr": "Parc Farouk Land"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Plaine Ouest, Route de Sidi Achour (west exit of the city)",
+   "address": "Route de Sidi Achour, Annaba",
+   "location": {
+    "lat": 36.873656,
+    "lng": 7.714445,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "11-hectare amusement park on the Route de Sidi Achour with 27 rides including two roller coasters, a Ferris wheel, a flume ride and a 38 m tower.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Open 7 days a week (Algérie360, 2016–2018); times not published",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "distinctiveness": 1,
+    "basis": "Algérie360 description of rides and 38 m tower"
+   },
+   "links": {
+    "website": "https://faroukland.com",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://rcdb.com/14325.htm",
+     "title": "Farouk Land Annaba Parc - RCDB",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/annaba-a-desormais-son-parc-land-la-magie-de-disney-avec-farouk-land/",
+     "title": "Annaba a désormais son parc: Farouk Land - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://ca.trip.com/things-to-do/annaba-1699052/",
+     "title": "Things to do in Annaba - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://www.realjourneytravels.com/places/farouk-land-park/",
+     "title": "Amusement park 3.9 Annaba, Algeria Community Guide (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "rides": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "'7 j/7' in 2016-2018 article; times not given"
+    },
+    "website": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "linked from RCDB, not opened"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "ticket prices",
+     "seasonal closures"
+    ]
+   },
+   "notes": "RCDB lists phone +213 30 83 17 90. May overlap the existing 'Amusement park (Les Allemands)' record from Wikivoyage; check before merge."
+  },
+  {
+   "id": "dz-annaba-aquaparc-sidi-amar",
+   "name": "Aquaparc Sidi Amar",
+   "name_alt": {
+    "fr": "Aquaparc de Sidi Amar"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Sidi Amar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Water park in Sidi Amar opened by summer 2023, which then offered free entry to pregnant women and people with chronic illnesses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/annaba-un-parc-aquatique-offre-lacces-gratuit-aux-malades-chroniques-et-aux-femmes-enceintes/",
+     "title": "Annaba : un parc aquatique offre l'accès gratuit aux malades chroniques et aux femmes enceintes - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/sidi-amar-1911920",
+     "title": "Sidi Amar travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.skyscanner.fr/hotels-a/algerie/annaba-hotels/pres-de-aqua-parc/pl-217934316",
+     "title": "Hôtels pas chers à proximité de AQUA PARC, Annaba (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "ticket prices",
+     "opening hours",
+     "season dates",
+     "exact name"
+    ]
+   },
+   "notes": "Trip.com's Sidi Amar page lists 'aquaNACIRA'; assumed to be the same park (unconfirmed)."
+  },
+  {
+   "id": "dz-annaba-viva-land",
+   "name": "Viva Land",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Leisure attraction listed among popular attractions on Trip.com's El Bouni page; nothing else published.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "existence",
+     "category",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-stade-19-mai-1956",
+   "name": "Stade du 19-Mai-1956",
+   "name_alt": {
+    "fr": "Stade du 19-Mai-1956",
+    "ar": "ملعب 19 ماي 1956"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's main football stadium, listed among the city's top attractions on Trip.com; matchdays are the reason to go.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ca.trip.com/things-to-do/annaba-1699052/",
+     "title": "Things to do in Annaba - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-complexe-sportif-seraidi",
+   "name": "Complexe sportif de Seraïdi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "pool"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Sports complex in Seraïdi that Algérie360 reported as being revived ('renaît de ses cendres').",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/complexe-sportif-de-seraidi-annaba-la-perle-de-ledough-renait-de-ses-cendres/",
+     "title": "complexe sportif de seraidi annaba la perle de ledough renait de ses cendres (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access",
+     "facilities",
+     "date of the article"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-djenen-el-bey-beach",
+   "name": "Plage Djenen El Bey (La Grande Plage / Oued Boukrat)",
+   "name_alt": {
+    "fr": "Plage Djenen El Bey (La Grande Plage)",
+    "ar": "شاطئ جنان الباي"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi coast (Oued Boukrat), about 7 km from Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9492799,
+    "lng": 7.7046741,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Mountain-backed beach of about 1 km of fine sand in Seraïdi commune, with showers, a café, lifeguards and kayak, SUP and jet-ski rentals.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true,
+    "play": true
+   },
+   "aesthetic": {
+    "landscape": 2,
+    "basis": "Beaches Searcher description: mountain-backed, turquoise water; ranked 2nd–3rd of 11 in the province"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beaches-searcher.com/en/beach/12201159/plage-djenen-el-bey-wad-bwqrat-la-grande-plage",
+     "title": "Plage Djenen El Bey wad bwqrat (La grande Plage) - Beaches Searcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://ca.trip.com/things-to-do/annaba-1699052/",
+     "title": "Things to do in Annaba - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://sandee.com/algeria/annaba/seraidi/plage-djenen-el-bey",
+     "title": "Sandee - Plage Djenen El Bey (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s5",
+     "url": "https://en.wikipedia.org/wiki/Annaba",
+     "title": "Annaba - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s6",
+     "url": "https://www.algerie360.com/oued-boukrat-un-havre-de-paix-enlace-par-le-majestueux-edough-annaba/",
+     "title": "Oued Boukrat, un havre de paix enlacé par le majestueux Edough - Algérie360 (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": "Beaches Searcher says access is mainly by boat but a review says it is reachable by car; conflicting."
+  },
+  {
+   "id": "dz-annaba-plage-toche",
+   "name": "Plage Toche",
+   "name_alt": {
+    "ar": "شاطئ طوش"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche (about 5 km from the centre)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Fine-sand corniche beach rated good for swimming and SUP, with water-sports rentals, on Beachsearcher's Annaba list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.com/el/beach/12201163/plage-toche",
+     "title": "Plage Toche (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-militaire",
+   "name": "La Plage Militaire",
+   "name_alt": {
+    "ar": "الشاطئ العسكري"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche towards Cap de Garde",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Easy-access beach with facilities and nearby parking on the corniche, listed by Beachsearcher.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201161/alshaty-alskryla-plage-militaire",
+     "title": "alshaty alskry La Plage Militaire (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-du-belvedere",
+   "name": "Plage du Belvédère",
+   "name_alt": {
+    "ar": "شاطئ المنظر الجميل"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Aïn Achir / Belvédère",
+   "address": null,
+   "location": {
+    "lat": 36.9465105,
+    "lng": 7.7707162,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "51c60a8b-3798-5367-a23c-7a81dfb43aa3",
+   "short_reason": "Beige-sand beach at Belvédère, between Saint-Cloud and Aïn Achir, rated good for swimming and easy to reach.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201162/shaty-almnzr-aljmylplage-du-belvedere",
+     "title": "shaty almnzr aljmyl Plage du Belvedere (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [],
+     "note": "pin from Purday existing catalogue row"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-sidi-salem",
+   "name": "Plage Sidi Salem",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni (Sidi Salem)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "El Bouni's beach on the gulf south of the port, with facilities and nearby parking.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beaches-searcher.com/en/beach/12201166/plage-sidi-salem",
+     "title": "Plage Sidi Salem (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/annaba/el-bouni/sidi-salem-beach",
+     "title": "Sandee - Sidi Salem beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-sable-dore-chetaibi",
+   "name": "Plage de Sable Doré (Golden Sands), Chetaibi",
+   "name_alt": {
+    "fr": "Plage de Sable Doré"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Chetaibi (Zgaa)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Top-scored beach (9/10) on Beachsearcher's Annaba-province list, near Zgaa in Chetaibi commune; a day trip west of the city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201157/golden-sands-beach",
+     "title": "Golden Sands beach - Beachsearcher (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://sandee.com/algeria/annaba/chetaibi/golden-sands-beach",
+     "title": "Sandee - Golden Sands beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-akkacha",
+   "name": "Plage Akkacha",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Chetaibi (Zgaa)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach near Zgaa in Chetaibi commune rated 8.8 and 'perfect for swimming' on Beachsearcher.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201156/plage-akkacha",
+     "title": "Plage akkacha (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-oued-el-gueb",
+   "name": "Oued El Gueb beach",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi coast (Bouzizi)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Natural beach of sand and stones near Bouzizi with no facilities or parking, scored 9.4 on Beachsearcher.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/annaba",
+     "title": "Province d'Annaba: 11 plages dans la zone - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-ain-barbar-beach",
+   "name": "Aïn Barbar beach",
+   "name_alt": {
+    "ar": "شاطئ عين بربر"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi coast (Aïn Barbar)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Seraïdi commune on the Edough coast, also listed as a surf spot on Wannasurf.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/annaba/seraidi/ain-barbar-beach",
+     "title": "Sandee - Ain Barbar beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.wannasurf.com/spot/Africa/Algeria/AinBarbar",
+     "title": "Ain Barbar - Wannasurf (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-tabounat-beach",
+   "name": "Tabounat beach",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach on the Seraïdi coast listed by Sandee.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/annaba/seraidi/tabounat-beach",
+     "title": "Sandee - Tabounat beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-oued-el-guessab",
+   "name": "Oued El Guessab beach",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi coast",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach at the mouth of Oued El Guessab on the Seraïdi coast, listed by Sandee.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/annaba/seraidi/oued-el-guessab",
+     "title": "Sandee - Oued El Guessab (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-west-bay-beach-chetaibi",
+   "name": "West Bay beach (Chetaibi)",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Chetaibi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Chetaibi beach listed by Sandee; 'West Bay' is also named among the area's beaches by Wikipedia.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/annaba/chetaibi/the-west-bay-beach",
+     "title": "Sandee - The West Bay beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Annaba",
+     "title": "Annaba - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-oued-el-ghanam-beach",
+   "name": "Oued El Ghanam beach",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Chetaibi (Oued El Ghenem)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach at Oued El Ghenem on the Chetaibi coast, listed by Sandee.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/annaba/oued-el-ghenem/plage-oued-elghanam",
+     "title": "Sandee - Plage Oued Elghanam (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://sandee.com/algeria/annaba/chetaibi/oued-elghanam-beach",
+     "title": "Sandee - Oued Elghanam beach (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-plage-lever-de-l-aurore",
+   "name": "Plage du Lever de l'Aurore",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Named beach in OpenStreetMap data (via Mapcarta) on the Annaba coast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/17327328",
+     "title": "Plage du Lever de l'Aurore - Mapcarta (search result)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": "Location along the coast not confirmed from the search result."
+  },
+  {
+   "id": "dz-annaba-capfun-seraidi",
+   "name": "Capfun Seraïdi (beach)",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach spot in Seraïdi listed among Trip.com's top 10 Annaba attractions.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; rentals extra"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://ca.trip.com/things-to-do/annaba-1699052/",
+     "title": "Things to do in Annaba - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "lifeguard season",
+     "access road",
+     "parking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-balcon-panoramique",
+   "name": "Balcon panoramique d'Annaba",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Edough slopes above the city, towards Seraïdi",
+   "address": "Plus code WPFG+224",
+   "location": {
+    "lat": 36.922517,
+    "lng": 7.72508,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Hillside overlook on the winding road up the Edough with wide views over the city, the gulf and the wooded massif, rated 4.7 on a Google-derived listing.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "photography",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sunset": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "view": 2,
+    "basis": "listing description of panoramic coast and city views; no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.realjourneytravels.com/places/balcon-panoramique-annaba/",
+     "title": "Balcon panoramique Annaba - Real Journey Travels",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "parking",
+     "safety after dark"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-lac-fetzara",
+   "name": "Lac Fetzara",
+   "name_alt": {
+    "fr": "Lac Fetzara",
+    "ar": "بحيرة فتزارة"
+   },
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "South-west of Annaba (Berrahal / El Eulma area)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "day_trip",
+    "birdwatching"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Ramsar-listed wetland and Important Bird Area south-west of Annaba; a birdwatching day trip, best in the wet season.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "photography",
+    "families"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "winter",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://rsis.ramsar.org/ris/1299",
+     "title": "Lac Fetzara - Ramsar Sites Information Service",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://datazone.birdlife.org/site/factsheet/lac-fetzara-iba-algeria",
+     "title": "Lac Fetzara IBA - BirdLife DataZone",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://wikipedia.com/wiki/Lake_of_Fetzara",
+     "title": "Lake of Fetzara - Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visitor access points",
+     "best viewing season"
+    ]
+   },
+   "notes": "Season inferred from wetland character; not sourced."
+  },
+  {
+   "id": "dz-annaba-pepiniere-allelick",
+   "name": "Pépinière d'Allelick",
+   "record_type": "natural_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Allelick / El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Plant nursery listed as a popular attraction on Trip.com's El Bouni page; also a named place in OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/destination/el-bouni-1911795",
+     "title": "El Bouni travel guide - Trip.com",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://mapcarta.com/17327794",
+     "title": "La Pépinière - Mapcarta (search result)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access",
+     "whether it is a visitable garden"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-bone-war-cemetery",
+   "name": "Bône War Cemetery",
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "About 5 km south on the road to Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Commonwealth war cemetery about 5 km from the city on the Constantine road, holding 868 Second World War burials, designed by J. Hubert Worthington.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "seniors",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cwgc.org/find-a-cemetery/cemetery/47304/BONE%20WAR%20CEMETERY,%20ANNABA",
+     "title": "Bone War Cemetery, Annaba - CWGC",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Annaba",
+     "title": "Annaba - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://vwma.org.au/explore/cemeteries/113",
+     "title": "Bone War Cemetery, Annaba, Algeria - VWMA (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "visiting hours",
+     "access conditions"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hafsid-citadel",
+   "name": "Hafsid citadel (Casbah of Annaba)",
+   "name_alt": {
+    "fr": "Casbah (citadelle hafside)",
+    "ar": "قصبة عنابة"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Hill above the old town / port",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "15th-century Hafsid citadel on a 110 m hill east of the old city, taken by Charles V's forces in 1535.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Annaba",
+     "title": "Annaba - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/annaba-20452/",
+     "title": "Annaba travel guide - Trip.com (restaurants, hotels, attractions)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.realjourneytravels.com/places/casbah-d/",
+     "title": "Casbah d - Real Journey Travels (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access",
+     "opening hours",
+     "condition"
+    ]
+   },
+   "notes": "Trip.com traveller post calls it a 16th-century fortress; Wikipedia gives 15th century."
+  },
+  {
+   "id": "dz-annaba-theatre-regional",
+   "name": "Théâtre régional d'Annaba Azzedine Medjoubi",
+   "name_alt": {
+    "fr": "Théâtre régional Azzedine-Medjoubi",
+    "ar": "المسرح الجهوي عز الدين مجوبي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's regional theatre, which hosts the national festival of women's theatre productions (2025 edition) and children's theatre days.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://canonbase.eu/wiki/Item:Q25625",
+     "title": "National Theatre of Annaba [Annaba] (Q25625) (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://fr.allafrica.com/stories/202502110081.html",
+     "title": "Algérie: Annaba - Huit pièces en lice au Festival culturel national des productions théâtrales féminines (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/2e-edition-des-journees-des-theatres-regionaux-de-annaba-macbeth-en-ouverture/",
+     "title": "2e édition des journées des théâtres régionaux de Annaba, Macbeth en ouverture (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "ticket prices",
+     "address"
+    ]
+   },
+   "notes": "Name link to Azzedine Medjoubi from search ranking; confirm official name."
+  },
+  {
+   "id": "dz-annaba-palais-de-la-culture",
+   "name": "Palais de la culture Mohamed-Boudiaf",
+   "name_alt": {
+    "fr": "Palais de la culture Mohamed-Boudiaf"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "gallery"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "3d54ec70-b3cc-4b20-b35b-050f0c3d91b6",
+   "short_reason": "City cultural centre that hosts exhibitions during events such as the Annaba Mediterranean Film Festival.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/fr/culture/patrimoine/moiu6yal-exposition-d-habits-traditionnels-algeriens-%C5%93uvre-de-plus-de-30-associations",
+     "title": "Festival d'Annaba du film méditerranéen (exposition d'habits traditionnels) (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/fr/node/84949",
+     "title": "Festival d'Annaba du film méditerranéen : exposition d'habits traditionnels algériens (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "venue named in article text",
+     "address",
+     "opening hours"
+    ]
+   },
+   "notes": "Matched to the quoted name by search ranking only; titles do not show the venue name. Purday catalogue already has this row."
+  },
+  {
+   "id": "dz-annaba-marche-couvert",
+   "name": "Marché couvert (Marché El Hout)",
+   "name_alt": {
+    "fr": "Marché couvert / Marché El Hout",
+    "ar": "سوق الحوت"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": "Block of rues Ibn Khaldoun, Émir Abdelkader, Jean Jaurès and Négrier",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "market",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Covered central food market, also called the 'marché français' or fish market, on the block between rues Ibn Khaldoun, Émir Abdelkader, Jean Jaurès and Négrier.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/les-meilleurs-marches-street-food-quartiers-foodie-a-algerie-annaba/",
+     "title": "Les meilleurs marchés, street food et quartiers foodie à Annaba - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "market days"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

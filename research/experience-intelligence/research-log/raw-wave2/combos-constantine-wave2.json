@@ -1,0 +1,600 @@
+{
+ "city": "constantine",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-constantine-w2-sunset-karaoke-nightcap",
+   "title": "Gorge sunset, karaoke dinner at TakeOff, Marriott nightcap",
+   "title_fr": "Coucher de soleil sur les gorges, dîner karaoké au TakeOff, dernier verre au Marriott",
+   "title_ar": "غروب فوق الخوانق، عشاء وكاريوكي في تيك أوف، ثم مشروب أخير في الماريوت",
+   "city": "constantine",
+   "template_ids": [
+    "friends-night-out",
+    "romantic-evening",
+    "lifestyle-entertainment",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups"
+   ],
+   "memorable_because": "Golden light over the Rhumel gorge, then a lounge dinner that reviewers know for karaoke and live music, and a late drink in the city's best-documented hotel lounge.",
+   "why_it_works": "TakeOff Lounge closes at 22:30, so dinner starts after sunset and the Touareg Lounge, open until midnight about 1.2 km away, takes over for the last hour.",
+   "start_time": "sunset-45min",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 234,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-monument-aux-morts",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "alternatives": [
+      "dz-constantine-sidi-mcid-bridge"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-takeoff-lounge",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-magic-house"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 1.17,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-touareg-lounge-bar",
+     "role": "nightcap",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published menu prices for TakeOff (Tripbase $$) or Touareg (price level 3)."
+   },
+   "transport": "Taxi for both legs; TakeOff sits just south of the centre on Rue Diabaoui Hadda.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "TakeOff Mon–Thu, Sat–Sun 11:00–22:30 (Evendo, Google-derived); Touareg daily 15:30–00:00 (official). Karaoke/live-music nights not scheduled publicly."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "which nights TakeOff runs karaoke or live music",
+    "TakeOff Friday opening"
+   ],
+   "weather_note": "The monument is exposed to wind; in winter sunset is around 17:30."
+  },
+  {
+   "id": "combo-constantine-w2-kantara-bridges-dinner",
+   "title": "El Kantara garden, Sidi M'Cid at dusk, traditional dinner",
+   "title_fr": "Jardin d'El Kantara, Sidi M'Cid au crépuscule, dîner traditionnel",
+   "title_ar": "حديقة القنطرة، جسر سيدي مسيد عند الغسق، عشاء تقليدي",
+   "city": "constantine",
+   "template_ids": [
+    "romantic-first-date",
+    "romantic-affordable",
+    "romantic-sunset",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "tourists"
+   ],
+   "memorable_because": "A slow walk from a quiet garden to the suspension bridge as the gorge darkens, then Algerian dishes at Siniet El Bey.",
+   "why_it_works": "The garden and the Sidi M'Cid bridge are a short walk apart and free; Siniet El Bey serves until 23:00 every day, a short taxi ride south.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 201,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-el-kantara-garden",
+     "role": "opener",
+     "dwell_minutes": 40,
+     "alternatives": [
+      "dz-constantine-bardo-park"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 7,
+      "km": 0.43,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-sidi-mcid-bridge",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "alternatives": [
+      "dz-constantine-bab-el-kantara-bridge"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 9,
+      "km": 3.47,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-siniet-el-bey",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "alternatives": [
+      "dz-constantine-igherssan"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Garden and bridge are free; Siniet El Bey prices not published."
+   },
+   "transport": "Walk from the garden to the bridge (uphill, about 10–15 minutes), then taxi to dinner.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Garden and bridge open 24 h (Evendo); Siniet El Bey daily 09:00–23:00 (Evendo)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "walking route between garden and bridge",
+    "booking at Siniet El Bey"
+   ],
+   "weather_note": "Bridge is windy; skip in heavy rain or strong wind."
+  },
+  {
+   "id": "combo-constantine-w2-birthday-snober-tinbox",
+   "title": "Birthday rides at Snober Land, dinner at TINBOX, sweets at La Calèche",
+   "title_fr": "Anniversaire à Snober Land, dîner au TINBOX, douceurs à La Calèche",
+   "title_ar": "عيد ميلاد في سنوبر لاند، عشاء في تين بوكس، حلويات في لا كاليش",
+   "city": "constantine",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Rides in the afternoon, a burger dinner that runs late, and cake and ice cream to finish.",
+   "why_it_works": "Snober Land opens 11:00–22:00 and TINBOX 12:00–24:00 (not Fridays), both on the El Khroub / Ali Mendjeli side, so the group never goes back into the centre.",
+   "start_time": "16:00",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 294,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-snober-land",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-amira-land"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 24,
+      "km": 9.34,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-tinbox",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "alternatives": [
+      "dz-constantine-restaurant-delices",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-la-caleche",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride and menu prices not published; TINBOX is Tripadvisor $."
+   },
+   "transport": "Car or taxi: Snober Land (El Khroub) to TINBOX (Ali Mendjeli) is about 9 km; La Calèche's exact address is unconfirmed but Evendo places it about 12 km from the centre.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Snober Land 11:00–22:00, TINBOX Mon–Thu/Sat–Sun 12:00–24:00, La Calèche 08:00–23:30 (all Evendo, Google-derived)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "La Calèche address",
+    "Snober Land winter hours",
+    "ride prices"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-friends-magic-house-touareg",
+   "title": "Dinner at Magic House, then the Touareg lounge",
+   "title_fr": "Dîner au Magic House puis le lounge Touareg",
+   "title_ar": "عشاء في ماجيك هاوس ثم صالة الطوارق",
+   "city": "constantine",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "friends-night-out"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "A busy local restaurant followed by a late drink in the Marriott's lounge bar.",
+   "why_it_works": "Magic House is about 1.2 km from the Marriott, so the move from dinner to the lounge is a five-minute taxi.",
+   "start_time": "19:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 193,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-magic-house",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "alternatives": [
+      "dz-constantine-piano-piano-food",
+      "dz-constantine-pizzeria-dar-diaf"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 1.25,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-touareg-lounge-bar",
+     "role": "nightlife",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Magic House prices not published."
+   },
+   "transport": "Taxi between the two stops.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Touareg daily 15:30–00:00 (official); Magic House hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Magic House evening hours"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-museum-mosque-medina-lunch",
+   "title": "Cirta museum, Sidi Lakhdar Mosque, old-town lunch, El Kantara garden",
+   "title_fr": "Musée Cirta, mosquée Sidi Lakhdar, déjeuner en vieille ville, jardin d'El Kantara",
+   "title_ar": "متحف سيرتا، جامع سيدي لخضر، غداء في المدينة القديمة، حديقة القنطرة",
+   "city": "constantine",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "memorable_because": "Roman bronzes in the morning, an 18th-century Ottoman mosque where Ben Badis taught, then lunch and a garden by the bridges.",
+   "why_it_works": "The museum is in Koudiat and the other stops sit within about 1 km of each other in the old town, so after one taxi everything is on foot.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 234,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-cirta-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 0.79,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-sidi-lakhdar-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "alternatives": [
+      "dz-constantine-great-mosque"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.14,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-igherssan",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "alternatives": [
+      "dz-constantine-siniet-el-bey"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 8,
+      "km": 0.44,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-constantine-el-kantara-garden",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "alternatives": [
+      "dz-constantine-bab-el-kantara-bridge"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Museum entry a few hundred dinars (Hostelworld, existing record); Igherssan Petit Futé €€; mosque and garden free."
+   },
+   "transport": "Taxi from the museum to the old town, then on foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and Igherssan hours not published; mosque visits avoid prayer times."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum opening hours",
+    "visitor access at Sidi Lakhdar Mosque"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-family-waterpark-mall",
+   "title": "Amira Land water park, lunch at Delices, Ritaj Mall",
+   "title_fr": "Parc aquatique Amira Land, déjeuner aux Délices, Ritaj Mall",
+   "title_ar": "حديقة أميرة لاند المائية، غداء في ديليس، ريتاج مول",
+   "city": "constantine",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and a lazy river in the morning, a sit-down lunch and an air-conditioned mall for the hottest hours.",
+   "why_it_works": "All three stops sit within about 3 km of each other around Ali Mendjeli; the water park opens at 10:00.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 356,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-amira-land",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 8,
+      "km": 2.99,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-restaurant-delices",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "alternatives": [
+      "dz-constantine-tinbox",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 3,
+      "km": 0.86,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-ritaj-mall",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Water park ticket and lunch prices not published."
+   },
+   "transport": "Car or taxi; short hops around Ali Mendjeli.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Amira Land daily 10:00–19:00 (Evendo); Delices and Ritaj Mall hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Amira Land season dates and ticket prices",
+    "Delices lunch hours"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-mila-day-trip",
+   "title": "Day trip: old Mila and Beni Haroun lake, Tunisian dinner back in town",
+   "title_fr": "Excursion : vieux Mila et lac de Beni Haroun, dîner tunisien au retour",
+   "title_ar": "رحلة يومية: ميلة القديمة وبحيرة بني هارون ثم عشاء تونسي",
+   "city": "constantine",
+   "template_ids": [
+    "tourism-weekend",
+    "solo-exploration",
+    "friends-adventure-day"
+   ],
+   "suitable_for": [
+    "tourists",
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "memorable_because": "Byzantine walls and a mosque founded around 675, a large reservoir lake, and fish couscous with a bridge view at night.",
+   "why_it_works": "Old Mila and the Beni Haroun reservoir are both in Mila wilaya, west of Constantine, so they can share one drive before an evening meal back in the city.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn"
+   ],
+   "duration_minutes": 325,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-mila-old-town",
+     "role": "culture",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-beni-haroun-dam",
+     "role": "main",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-nabeul-tunisien",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "alternatives": [
+      "dz-constantine-siniet-el-bey"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Fuel or driver costs and Nabeul prices not published."
+   },
+   "transport": "Private car or hired driver; no public transport plan checked.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for Nabeul; Sidi Ghanem mosque visitor access unknown."
+   },
+   "confidence": "low",
+   "needs_verification": [
+    "driving times Constantine–Mila–Beni Haroun",
+    "public viewpoint at Beni Haroun",
+    "Nabeul dinner hours"
+   ],
+   "alternatives_note": "Tiddis ruins (dz-constantine-tiddis) make a shorter half-day alternative."
+  }
+ ]
+}

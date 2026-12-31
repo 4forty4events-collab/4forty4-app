@@ -1,0 +1,8480 @@
+{
+ "city": "setif",
+ "city_name": "Sétif",
+ "wilaya": "Sétif",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "dz-setif-restaurant-marina",
+   "name": "Restaurant Marina Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, near the amusement park",
+   "address": "5CV4+V5H, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1946766,
+    "lng": 5.4054773,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grills and salads in a homely dining room near the Sétifis amusement park, open daily until 23:30 with outdoor seating.",
+   "atmosphere": [
+    "homely",
+    "relaxed"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 1000,
+    "max_dzd": 6000,
+    "note": "Restaurant Guru range per person; cash only"
+   },
+   "hours": {
+    "text": "Daily 10:00–23:30 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": "Booking accepted (Restaurant Guru)",
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Restaurant-Marina-Setif-Setif-2",
+     "title": "Restaurant Marina Setif - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "reservations": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "price",
+     "cuisine"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-restaurant-lapinede",
+   "name": "Restaurant Lapinède",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre-west",
+   "address": "5CR2+4GH, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1903229,
+    "lng": 5.4013458,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Reviewers describe a chic, elegant dining room; escalopes, méchoui and grills at lunch and dinner, with outdoor seating.",
+   "atmosphere": [
+    "chic",
+    "elegant",
+    "peaceful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "families",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 2000,
+    "max_dzd": 3000,
+    "note": "Per person, Restaurant Guru"
+   },
+   "hours": {
+    "text": "Daily 12:00–14:30 and 18:00–22:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Restaurant-Lapinede-Setif",
+     "title": "Restaurant Lapinède - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-casa-tranquilo",
+   "name": "Casa Tranquilo",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Boulevard Guessab Lahcen",
+   "address": "59VX+P7J, Bd Guessab Lahcen, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1943295,
+    "lng": 5.3981424,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "steakhouse"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Steaks (T-bone, filet américain) and chakhchoukha in a cosy room; reviewers call it a place to unwind after the work week.",
+   "atmosphere": [
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 11:00–23:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Casa-Tranquilo-Setif",
+     "title": "Casa Tranquilo - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "price",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-nineteen-brunch-coffee",
+   "name": "Nineteen Brunch and Coffee",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Cité 650 Logements",
+   "address": "Bt A1, 239 Cité 650 Logts, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1899215,
+    "lng": 5.3903419,
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "brunch"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Brunch café: avocado toast with poached egg, bagels, pancakes and fresh juices in a calm room; open from 08:30, closed Fridays.",
+   "atmosphere": [
+    "calm",
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "couples",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 1000,
+    "max_dzd": 2000,
+    "note": "Per person, Restaurant Guru; cash only"
+   },
+   "hours": {
+    "text": "Sat–Thu 08:30–19:30, closed Fri (Restaurant Guru)",
+    "opening_days": [
+     "sat",
+     "sun",
+     "mon",
+     "tue",
+     "wed",
+     "thu"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Nineteen-brunch-and-coffee-Setif",
+     "title": "Nineteen brunch and coffee - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-syrian-citadel",
+   "name": "Restaurant the Syrian Citadel",
+   "name_alt": {
+    "fr": "La Citadelle Syrienne",
+    "ar": "القلعة السورية"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "West Sétif",
+   "address": "59RM+4V9, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1902808,
+    "lng": 5.3847438,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Syrian kitchen known for méchoui, mixed grill and soups, with reviewers praising the décor; one of Sétif's most-reviewed restaurants (493 Google reviews).",
+   "atmosphere": [
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 1000,
+    "max_dzd": 2000,
+    "note": "Per person, Restaurant Guru"
+   },
+   "hours": {
+    "text": "Sat–Thu 09:00–00:00; Fri 17:00–00:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Restaurant-the-Syrian-citadel-Setif",
+     "title": "Restaurant the Syrian citadel - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/restaurant/setif-20454-detail/resterant-la-citadelle-syrienne-19853585.html",
+     "title": "Resterant la citadelle syrienne - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-dauphin-bleu",
+   "name": "Restaurant Dauphin Bleu",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "East Sétif, on the N1",
+   "address": "5CWM+3P8, N1, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1951502,
+    "lng": 5.4343167,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant on the N1 east of the centre; one reviewer gives DA3,000–4,000 a head, and it opens daily except for a Friday afternoon break.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": 3000,
+    "max_dzd": 4000,
+    "note": "One reviewer's figure (Restaurant Guru)"
+   },
+   "hours": {
+    "text": "Sat–Thu 10:00–22:30; Fri 12:00–14:00 and 17:00–22:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Restaurant-Dauphin-Bleu-Setif",
+     "title": "Restaurant Dauphin Bleu - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "estimate",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "cuisine",
+     "price"
+    ]
+   },
+   "notes": "Restaurant Guru also tags it 'club'; no evidence of nightlife found."
+  },
+  {
+   "id": "dz-setif-le-brasier",
+   "name": "Restaurant Le Brasier",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "North-east Sétif",
+   "address": "6C5W+9H3, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.2083896,
+    "lng": 5.4464299,
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Steaks and grills in a peaceful room in north-east Sétif; ranked #3 of Sétif restaurants on Restaurant Guru.",
+   "atmosphere": [
+    "peaceful"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": 1000,
+    "max_dzd": 2000,
+    "note": "Restaurant Guru; a lunch review cites DA2,000–3,000"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Restaurant-le-brasier-Setif",
+     "title": "Restaurant le brasier - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-patisserie-raffaello",
+   "name": "Pâtisserie Raffaello",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "South Sétif",
+   "address": null,
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1784375,
+    "lng": 5.4055625,
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "bakery",
+    "pizza"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie open from 06:00 selling mille-feuille, cakes and savoury pâtés and pizza; #4 of Sétif places on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": 1000,
+    "note": "Restaurant Guru: up to DA1,000 per person"
+   },
+   "hours": {
+    "text": "Daily 06:00–22:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Patisserie-Raffaello-Setif",
+     "title": "Patisserie Raffaello - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-beninou-gelato",
+   "name": "Beninou Gelato Coffee Shop",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, Avenue du 1er Novembre",
+   "address": "Avenue du 1er Novembre, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.1897426,
+    "lng": 5.4134297,
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "glacier",
+    "dessert_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Gelato, pancakes and poffertjes on Avenue du 1er Novembre, open until 01:00 (02:00 on Thursdays and Fridays): a late dessert stop.",
+   "atmosphere": [
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sat–Wed 13:00–01:00; Thu 13:00–02:00; Fri 16:00–02:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Beninou-gelato-coffee-shop-Setif",
+     "title": "Beninou gelato coffee shop - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-crepolio",
+   "name": "Crêpolio",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": "Rue Saoula Lakhdar, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "crepes",
+    "dessert_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Crêperie on Rue Saoula Lakhdar for sweet and savoury crêpes and pancakes; 4.7 on Google from 77 ratings.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": 1000,
+    "note": "Restaurant Guru; one reviewer DA1,000–2,000"
+   },
+   "hours": {
+    "text": "Sat–Thu 11:00–23:00; Fri 17:00–00:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Crepolio-Setif",
+     "title": "Crepolio Setif - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-migusto",
+   "name": "Restaurant Migusto",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Top-ranked Sétif restaurant on Restaurant Guru (4.8 from 516 votes), listed as restaurant, pub and bar and open until midnight.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 12AM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price",
+     "cuisine",
+     "alcohol"
+    ]
+   },
+   "notes": "Detail page could not be fetched; 'pub & bar' label is the directory's, alcohol unverified."
+  },
+  {
+   "id": "dz-setif-tasty-crousty",
+   "name": "Tasty Crousty Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Newer fast-casual spot rated 4.8 (190 votes) on Restaurant Guru and listed as open until 01:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 1AM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-lhacienda",
+   "name": "L'Hacienda",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "turkish"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "d5ba2f1b-ab76-594f-ab4b-f1f961ef51c9",
+   "short_reason": "Turkish restaurant listed on Restaurant Guru (153 votes) and open until 23:00; already in Purday's catalogue.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": "Matches existing catalogue row L'Hacienda (Sétif); catalogue coordinates 36.1965, 5.4067 not re-sourced here."
+  },
+  {
+   "id": "dz-setif-maison-de-la-pizza",
+   "name": "Maison de la Pizza",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Italian-style pizzeria rated 5.0 on Tripadvisor and 4.2 on Restaurant Guru, with vegetarian options.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-okidoki",
+   "name": "Okidoki",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": "Rue du 1er Novembre, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget Italian/pizza restaurant on Rue du 1er Novembre, rated 4.3 on Tripadvisor (12 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Tripadvisor 'cheap' tier"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-elysium",
+   "name": "Elysium",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian restaurant listed on Tripadvisor's Sétif ranking (5.0, one review).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-lasiatico",
+   "name": "L'Asiatico Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "japanese",
+    "asian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "One of the few Japanese/Asian restaurants listed in Sétif (Tripadvisor; few, mixed reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-le-serail-lounge",
+   "name": "Le Sérail Restaurant & Lounge",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "lounge",
+    "italian",
+    "french"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Italian-French restaurant and lounge listed on Tripadvisor; no reviews yet, so atmosphere is unverified.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": "Park Mall also lists 'Le Serail Snack' (food court); relationship between the two not established."
+  },
+  {
+   "id": "dz-setif-illusia",
+   "name": "Illusia",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mid-range restaurant rated 4.3 on Tripadvisor (4 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-khaima-ham-ham",
+   "name": "Khaïma Ham Ham",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed on Tripadvisor (4.5, 2 reviews); 'khaïma' names suggest a tent-style traditional setting, unverified.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html",
+     "title": "Best Restaurants in Setif, Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-w11",
+   "name": "W11",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, east of Aïn El Fouara",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Wikivoyage's only Eat listing for Sétif, two blocks east of the fountain, praised as some of the best food outside the capital (undated).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "operating status",
+     "address",
+     "hours",
+     "price",
+     "cuisine"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-cafe-napolitan-djahid",
+   "name": "Café Napolitan Djahid",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ranked #3 of 158 cafés in Sétif on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Crepolio-Setif",
+     "title": "Crepolio Setif - Restaurant Guru (related list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-texmex-setif",
+   "name": "TexMex Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "tex-mex"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tex-Mex restaurant with delivery, one of Sétif's few Mexican-style options (158 votes, open until 22:00).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 10PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-restaurant-healthy",
+   "name": "Restaurant Healthy",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "healthy",
+    "vegetarian_options"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed under vegetarian-friendly restaurants in Sétif on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-cafe-grain-de-soleil",
+   "name": "Café Grain de Soleil",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café with delivery listed on Restaurant Guru (95 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-damasco-shawarma",
+   "name": "Damasco Shawarma",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian",
+    "street_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Syrian shawarma counter with 155 votes on Restaurant Guru, an inexpensive street-food stop.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-the-mix-maison-safri",
+   "name": "The Mix by Maison Safri",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Listed café-snack in Sétif's Restaurant Guru delivery section (61 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-pizzeria-los-tacos",
+   "name": "Pizzeria Los Tacos",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "tacos"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria with 943 votes and a 4.8 score on Restaurant Guru, one of the most-voted pizza places in Sétif.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-khaima-el-hodna",
+   "name": "Khaïmat El Hodna (traditional food)",
+   "name_alt": {
+    "ar": "خيمة الحضنة المسيلية للمأكولات التقليدية"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tent-themed restaurant serving traditional M'sila/Hodna dishes, listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-khaima-el-hadj-ahmed",
+   "name": "Khaïmat El Hadj Ahmed",
+   "name_alt": {
+    "ar": "خمية الحاج احمد"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional-style 'khaïma' restaurant listed on Restaurant Guru, open until 22:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 10PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-chay-el-tadj",
+   "name": "Chay El Tadj Sétif (tea house)",
+   "name_alt": {
+    "ar": "شاي التاج سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Tea shop listed on Restaurant Guru, for Saharan-style tea to take away.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-chay-timimoun",
+   "name": "Chay Timimoun Ammi Abdelkader (tea house)",
+   "name_alt": {
+    "ar": "شاي تيميمون عمي عبد القادر"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Small tea stall named after Timimoun, listed on Restaurant Guru (4.0, 4 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-kunafista",
+   "name": "Kunafista",
+   "name_alt": {
+    "ar": "كنافيستا"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Kunafa dessert shop listed on Restaurant Guru, opening in the evening.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-naturalia-grill",
+   "name": "Naturalia Grill",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill",
+    "barbecue"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Barbecue restaurant with 195 votes on Restaurant Guru, open until 23:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-ferjioua-grills",
+   "name": "Ferjioua Grills",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill house in the Ferdjioua style, listed on Restaurant Guru and open until 23:30.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11:30PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true,
+    "late_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-zitouni-creme",
+   "name": "Zitouni Crème",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Inexpensive spot listed on Restaurant Guru (65 votes), open until 23:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed 'open until 11PM' (Restaurant Guru list)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Setif",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://restaurantguru.com/Setif/2",
+     "title": "Restaurants in Setif - Restaurant Guru (list, page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "type",
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-benouji-tea-shop",
+   "name": "Benouji ML Tea Shop",
+   "name_alt": {
+    "ar": "شاي بنوجي سطيف"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Tea shop listed on Trip.com for Sétif, for mint or Saharan-style tea.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/restaurant/algeria/setif/detail/Benouji%20ML%20tea%20shop%20setif%20%D8%B4%D8%A7%D9%8A%20%D8%A8%D9%86%D9%88%D8%AC%D9%8A%20%D8%B3%D8%B7%D9%8A%D9%81-138183839",
+     "title": "Benouji ML tea shop setif - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-au-coin-gourmand",
+   "name": "Au Coin Gourmand",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Sweet-shop/café listed on Trip.com's Sétif food guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/foods/Setif-20454-restaurant/Au%20Coin%20Gourmand-34719167",
+     "title": "Au Coin Gourmand - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-patisserie-la-bourgeoise",
+   "name": "Pâtisserie La Bourgeoise",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie listed on Trip.com's Sétif food guide.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/Setif-20454-restaurant/Patisserie%20la%20Bourgeoise-19853582",
+     "title": "Patisserie la Bourgeoise - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-complexe-es-salam",
+   "name": "Complexe Es-Salam (café, douche, sauna)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hammam",
+    "cafe"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Neighbourhood complex combining a café with showers and a sauna, listed on Trip.com; a local take on the hammam visit.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/restaurant/algeria/setif/detail/Coffee-Douche%2FShower-Sauna%20Es-Salam%2FPeace%20Complex-138792877",
+     "title": "Coffee-Douche/Shower-Sauna Es-Salam/Peace Complex - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-cafeteria-ferdjallah",
+   "name": "Cafétéria Ferdjallah",
+   "name_alt": {
+    "ar": "مقهى فرج الله"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "El Eulma",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in El Eulma listed on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/El%20Eulma-1911830-restaurant/Cafeteria%20Ferdjallah%20%D9%85%D9%82%D9%87%D9%89%20%D9%81%D8%B1%D8%AC%20%D8%A7%D9%84%D9%84%D9%87-139532492",
+     "title": "Cafeteria Ferdjallah - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-cafe-el-manara-el-eulma",
+   "name": "Café El Manara (El Eulma)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "El Eulma",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in El Eulma listed on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://au.trip.com/travel-guide/foods/El%20Eulma-1911830-restaurant/Caf%C3%A9%20El%20Manara-139746744",
+     "title": "Café El Manara - Trip.com (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "location",
+     "hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-keyf-i-mangal",
+   "name": "Keyf-i Mangal",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "turkish",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Turkish grill counter in Park Mall's level-2 food court, one of 24 outlets on the mall's official list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Turc'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-tajinia",
+   "name": "Tajinia",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "tajine",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tajine specialist in Park Mall's food court, an Algerian/Maghrebi alternative to the burger and pizza counters.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Tajines'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-lemet-zmene",
+   "name": "Lemet Zmene",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "algerian",
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian home-style dishes in Park Mall's food court; the name means 'gathering of old times'.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://restaurantguru.com/lmh-zman-Setif",
+     "title": "لمة زمان - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Algérien'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-art-gelato",
+   "name": "Art Gelato (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "glacier"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ice-cream counter on Park Mall's food-court level, close to Dream Games and the ice rink.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Glacier'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-tutti-frutti",
+   "name": "Tutti Frutti (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "glacier",
+    "dessert_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ice cream and desserts on Park Mall's food-court level.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Glacier & desserts'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-mazaj-coffee",
+   "name": "Mazaj Coffee",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level -2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee shop on Park Mall's level -2, one of the mall's sit-down coffee stops.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Café'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-cafe-mondial",
+   "name": "Café Mondial (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level -1",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café on Park Mall's level -1, beside the bowling, billiards and arcade floor; also delivers (Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://restaurantguru.com/Cafe-mondial-Setif",
+     "title": "Cafe mondial - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Café'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-solyt-cafe",
+   "name": "Solyt Café",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level RDC (ground floor)",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ground-floor café at Park Mall's entrance level, the mall's only outlet on that floor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Café'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-five-stars-coffee",
+   "name": "The Five Stars Coffee (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café-pizzeria in the Park Mall food court with 391 votes on Restaurant Guru, open until 22:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://restaurantguru.com/The-Five-Stars-Coffee-Setif",
+     "title": "The Five Stars Coffee - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Café'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-fresco",
+   "name": "Fresco (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "juice_bar",
+    "crepes"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Fresh juices and crêpes in Park Mall's food court.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Jus & crêpes'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-pause-churros",
+   "name": "Pause Churros",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Churros stand on Park Mall's food-court level, a sweet stop between ice skating and the arcade.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Churros'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-turtle-pizza",
+   "name": "Turtle Pizza",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria featured on Park Mall's food-court page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Pizzeria'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-le-serail-snack",
+   "name": "Le Serail Snack (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "snack"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Snacks and plated dishes in Park Mall's food court, featured on the mall's page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Snacks & plats'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-pizza-hut-park-mall",
+   "name": "Pizza Hut Park Mall",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "chain"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "International pizza chain's Sétif branch in the Park Mall food court.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s4",
+     "url": "https://restaurantguru.com/Pizza-Hut-Park-Mall-Setif",
+     "title": "Pizza Hut Park Mall - Restaurant Guru",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s4"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Pizzeria (franchise)'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-burger-boss",
+   "name": "Burger Boss (Park Mall)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level 2",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger counter in the Park Mall food court.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Mall hours daily 09:00–22:00 in winter, until 23:00 in summer (Park Mall); outlet hours may differ",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/restaurants/",
+     "title": "Restaurants - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates; unit position inside the mall not mapped"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "listed as 'Burgers'"
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "mall-wide hours"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "outlet hours",
+     "price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-dream-games-laser-game",
+   "name": "Laser game arena (Dream Games, Park Mall)",
+   "name_alt": {
+    "fr": "Laser game Dream Games"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall, level -1",
+   "address": "Park Mall, Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s2"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "laser_tag",
+    "billiards",
+    "arcade"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Laser-game arena on Park Mall's level -1, next to the bowling lanes, billiards and arcade machines: a group or birthday activity.",
+   "atmosphere": [
+    "lively"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Hours and prices at Dream Games reception or +213 36 81 42 44 (official page)",
+    "opening_days": null,
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://parkmallsetif-dz.com/dream-games/",
+     "title": "Dream Games - Park Mall Sétif (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "price",
+     "age limits"
+    ]
+   },
+   "notes": "Part of Dream Games (existing record dz-setif-dream-games); kept separate like the bowling and ice-rink records."
+  },
+  {
+   "id": "dz-setif-park-mall-cinema",
+   "name": "Park Mall cinema",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Park Mall",
+   "address": null,
+   "location": {
+    "precision": "approximate",
+    "lat": 36.19082295,
+    "lng": 5.4092021,
+    "source_id": "s3"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Le Mag Voyage lists a cinema among Park Mall's paid leisure options; the mall's own site does not mention it.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lemagvoyage.fr/algerie/que-faire-a-algerie-setif-top-25-30-activites/",
+     "title": "Que faire à Sétif : top 25-30 activités - Le Mag Voyage",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.parkmallsetif-dz.com/",
+     "title": "Park Mall Sétif (official home page)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Park_Mall_S%C3%A9tif",
+     "title": "Park Mall Sétif - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "official site (s2) lists no cinema"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "mall coordinates"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "existence",
+     "hours",
+     "price",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-golden-rose-hotel-spa",
+   "name": "Golden Rose Hotel & Spa",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": "Avenue Saïd Boukhrissa, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "spa"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Three-star hotel on Avenue Saïd Boukhrissa whose name advertises a spa, one of few hotel wellness options in Sétif.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/Setif-Hotels-Golden-Rose-Hotel-Spa.h113465780.Hotel-Information",
+     "title": "Golden Rose Hotel & Spa - Expedia (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-best-western-plus",
+   "name": "Best Western Plus Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Cité El Alia, La Gare",
+   "address": "1 Rue du 1er Novembre, Cité El Alia la Gare, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Four-star hotel near the railway station, reported as the brand's first property in the Maghreb.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tourmag.com/Algerie-Best-Western-Plus-Hotel-Setif-1er-etablissement-de-la-marque-au-Maghreb_a85128.html",
+     "title": "Algérie : Best Western Plus Hotel Sétif, 1er établissement de la marque au Maghreb - TourMaG (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-ibis-setif",
+   "name": "Ibis Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, Avenue de l'ALN",
+   "address": "Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Three-star Accor hotel on Avenue de l'ALN, beside the Novotel and a short walk from Park Mall.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://all.accor.com/gb/city/hotels-setif-v4877.shtml",
+     "title": "All our hotels in Setif - Accor (search result)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-novotel-setif",
+   "name": "Novotel Sétif",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, Avenue de l'ALN",
+   "address": "Avenue de l'ALN, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Four-star Accor hotel on Avenue de l'ALN; home of the Gourmet Bar (separate record).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://all.accor.com/gb/city/hotels-setif-v4877.shtml",
+     "title": "All our hotels in Setif - Accor (search result)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": "Gourmet Bar is recorded as dz-setif-novotel-gourmet-bar."
+  },
+  {
+   "id": "dz-setif-bayazid-hotel",
+   "name": "Bayazid Hotel",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel whose restaurant ranks #2 among Sétif eating places on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/HOTEL-BAYAZID-Setif",
+     "title": "HÔTEL BAYAZID - Restaurant Guru (list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.com/Setif-Hotels-Bayazid-Hotel.h104849545.Hotel-Information",
+     "title": "Bayazid Hotel - Expedia (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": "Restaurant Guru shows 4.8 from 516 votes, identical to Restaurant Migusto's figures; may be a directory glitch."
+  },
+  {
+   "id": "dz-setif-hotel-rue-dor",
+   "name": "Hôtel Rue D'or",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel with a restaurant listing on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Hotel-Rue-Dor-Setif",
+     "title": "Hôtel Rue D'or - Restaurant Guru (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-hotel-el-mokhtar",
+   "name": "Hôtel El Mokhtar",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre, east of Aïn El Fouara",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Budget hotel two blocks east of Aïn El Fouara; Wikivoyage quotes DA4,500 for a twin (undated).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-hotel-frantz-fanon",
+   "name": "Hôtel Frantz Fanon",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": "Rue Frantz Fanon, Sétif",
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Three-star hotel on Rue Frantz Fanon, rated 9.6/10 on Trip.com (3 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.trip.com/travel-guide/destination/setif-20454/",
+     "title": "Setif travel guide - Trip.com",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.de/en/Setif-Hotels-Frantz-Fanon.h13233966.Hotel-Information",
+     "title": "Frantz Fanon - Expedia (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "restaurant hours",
+     "price",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-mausolee-scipion",
+   "name": "Mausoleum known as Scipio's tomb",
+   "name_alt": {
+    "fr": "Mausolée dit de Scipion l'Africain"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ancient mausoleum popularly linked to Scipio Africanus, a link historians dispute; one of Sétif's Roman-era monuments (Routard).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif, Voyage Algérie - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "access",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-remparts-thermes-romains",
+   "name": "Old ramparts and Roman baths",
+   "name_alt": {
+    "fr": "Anciens remparts et bains romains"
+   },
+   "record_type": "heritage_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Fragments of Sitifis's walls and Roman baths, part of the remains of the Roman provincial capital under modern Sétif.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif, Voyage Algérie - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A9tif",
+     "title": "Sétif - Wikivoyage",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-theatre-regional-el-eulma",
+   "name": "Théâtre régional d'El Eulma",
+   "name_alt": {
+    "ar": "المسرح الجهوي بالعلمة"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "El Eulma",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Regional theatre in El Eulma that programmes Ramadan evening shows (Radio Algérie).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/24070",
+     "title": "برنامج متنوع لتنشيط السهرات الرمضانية في المسرح الجهوي بالعلمة - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-stade-8-mai-1945",
+   "name": "8 May 1945 Stadium",
+   "name_alt": {
+    "fr": "Stade 8 Mai 1945",
+    "ar": "ملعب 8 ماي 1945"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Home ground of ES Sétif, one of Algeria's most decorated football clubs; match days are a city-wide event.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/8_May_1945_Stadium",
+     "title": "8 May 1945 Stadium - Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/ES_S%C3%A9tif",
+     "title": "ES Sétif - Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "location",
+     "fixtures",
+     "ticket prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-marche-dubai-el-eulma",
+   "name": "Marché Dubaï (El Eulma)",
+   "name_alt": {
+    "ar": "سوق دبي العلمة"
+   },
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "El Eulma",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "clothing",
+    "imported_goods"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "El Eulma's huge import market for clothes and household goods, drawing families from across eastern Algeria and Tunisia, busiest before Eid.",
+   "atmosphere": [
+    "crowded",
+    "bustling"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "2019 examples: children's shoes from DA2,850; dresses DA4,000–9,000 (Algérie 360)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/setif-marche-dubai-a-el-eulma-les-vetements-de-laid-el-fitr-coutent-plus-cher/",
+     "title": "Sétif / Marché Dubaï à El-Eulma : Les vêtements de l'Aïd El Fitr coûtent plus cher - Algérie 360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://halshs.archives-ouvertes.fr/halshs-01508982v1/file/El%20Eulma,%20anatomie%20d%27une%20place%20embl%C3%A9matique%20du%20commerce%20transnational.pdf",
+     "title": "El Eulma, anatomie d'une place emblématique du commerce transnational - HAL (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "hours",
+     "current prices",
+     "exact location"
+    ]
+   },
+   "notes": "Newest press evidence 2019; the market's existence is long-standing (HAL study)."
+  },
+  {
+   "id": "dz-setif-djebel-babor",
+   "name": "Djebel Babor and the Babor fir forest",
+   "name_alt": {
+    "fr": "Djebel Babor",
+    "ar": "جبل بابور"
+   },
+   "record_type": "natural_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Babor, about 50 km north of Sétif",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "forest",
+    "viewpoint"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Mountain massif over 2,000 m, 50 km north of Sétif, with rare Numidian fir and cedar forest, Barbary macaques and the endemic Kabyle nuthatch.",
+   "atmosphere": [
+    "wild",
+    "panoramic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 3,
+    "view": 3,
+    "basis": "Algérie 360 and Routard descriptions of panoramas and forest"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/setif-babor-telle-une-ile-emergeant-dun-ocean-de-montagnes/",
+     "title": "Sétif: Babor, telle une île émergeant d'un océan de montagnes - Algérie 360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif, Voyage Algérie - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.keybiodiversityareas.org/site/factsheet/6176",
+     "title": "Key Biodiversity Areas factsheet (search result)",
+     "type": "other",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "trail access",
+     "guides",
+     "road conditions",
+     "refuges"
+    ]
+   },
+   "notes": "Algérie 360 (2015, updated 2017) notes no hotels or refuges; Routard puts the national park about 60 km away. Snow possible in winter."
+  },
+  {
+   "id": "dz-setif-cascades-ouled-ayad",
+   "name": "Ouled Ayad waterfalls (Oued El Bared)",
+   "name_alt": {
+    "fr": "Cascades d'Ouled Ayad (« Les sources »)"
+   },
+   "record_type": "natural_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Oued El Bared commune, about 50 km north of Sétif",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "waterfall"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Four waterfalls with icy pools, boulders and old trees in Oued El Bared, a summer escape from the Hauts Plateaux heat; jumping and diving have caused drownings.",
+   "atmosphere": [
+    "green",
+    "cool"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "photography"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "No supervision or warning signs reported (2016); do not jump or dive.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "landscape": 2,
+    "photogenic": 2,
+    "basis": "Algérie 360 description; Routard mention"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/setif-cascades-douled-ayad-un-site-paradisiaque-mais-dangereux/",
+     "title": "Sétif: cascades d'Ouled Ayad, un site paradisiaque mais dangereux - Algérie 360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.routard.com/fr/guide/afrique/algerie/hauts-plateaux-et-atlas-saharien/setif",
+     "title": "Visiter Sétif, Voyage Algérie - Routard",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "access road",
+     "current safety",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-barrage-ain-zada",
+   "name": "Aïn Zada Dam reservoir",
+   "name_alt": {
+    "fr": "Barrage d'Aïn Zada"
+   },
+   "record_type": "natural_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "lake"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Large reservoir west of Sétif on the Oued Bou Sellam; a wide-open landscape for a drive and a picnic.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Ain_Zada_Dam",
+     "title": "Ain Zada Dam - Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "leisure use not documented"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "public access",
+     "location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-hammam-sokhna",
+   "name": "Hammam Sokhna hot springs",
+   "name_alt": {
+    "ar": "حمام السخنة"
+   },
+   "record_type": "natural_site",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Hammam Sokhna, south-east of Sétif",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_baths",
+    "hammam"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Small spa town whose name means 'hot bath', one of the thermal-water sites of the Sétif region studied by Sétif University.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/cn/Hammam-Sokhna.dx942216134462136320",
+     "title": "Hammam Sokhna - Expedia (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://repository.univ-setif.dz/handle/123456789/1149",
+     "title": "Etude des caractéristiques des eaux thermales du territoire Sétifien - Univ. Sétif (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "bath facilities",
+     "hours",
+     "prices",
+     "location"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-djemila-restaurant-belle-vue",
+   "name": "Restaurant Belle Vue (Djémila)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Djémila, at the entrance to the ruins",
+   "address": null,
+   "location": {
+    "precision": "approximate",
+    "lat": 36.317,
+    "lng": 5.733,
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "budget_rooms"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Simple local restaurant right at the Djémila ruins entrance serving lentil soup, pasta and grills, with a few basic rooms (DA2,000).",
+   "atmosphere": [
+    "local",
+    "informal"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/pois/1561077",
+     "title": "Restaurant Belle Vue - Lonely Planet",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+     "title": "Djémila - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "ruins coordinates; LP says right outside the entrance"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "room price only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "operating status",
+     "hours",
+     "meal prices"
+    ]
+   },
+   "notes": "Lonely Planet text is undated and likely pre-2023."
+  },
+  {
+   "id": "dz-setif-djemila-restaurant-des-excursions",
+   "name": "Restaurant des Excursions (Djémila)",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Djémila",
+   "address": null,
+   "location": {
+    "precision": "unknown",
+    "lat": null,
+    "lng": null
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed by Lonely Planet in Djémila, for lunch on a ruins day trip.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo or publication evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.lonelyplanet.com/pois/1561068",
+     "title": "Restaurant des Excursions - Lonely Planet (search result)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "operating status",
+     "location",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

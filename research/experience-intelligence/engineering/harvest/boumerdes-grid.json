@@ -1,0 +1,321 @@
+{
+ "city": "boumerdes",
+ "generated": "2026-12-31",
+ "format": "Same shape as ALGIERS_GRID and KEYWORD_SET in supabase/functions/harvest-algiers/index.ts",
+ "coordinates_note": "Approximate named centroids from the researcher's knowledge, not surveyed. Tune before a paid run; overlap is fine because the harvester dedups on google_place_id.",
+ "grid": [
+  {
+   "name": "Boumerdes centre / Corso",
+   "lat": 36.76,
+   "long": 3.475
+  },
+  {
+   "name": "Front de mer Boumerdes",
+   "lat": 36.77,
+   "long": 3.48
+  },
+  {
+   "name": "Zemmouri / Zemmouri El Bahri",
+   "lat": 36.8,
+   "long": 3.6
+  },
+  {
+   "name": "Boudouaou",
+   "lat": 36.73,
+   "long": 3.41
+  },
+  {
+   "name": "Thenia",
+   "lat": 36.727,
+   "long": 3.555
+  },
+  {
+   "name": "Bordj Menaiel",
+   "lat": 36.74,
+   "long": 3.72
+  },
+  {
+   "name": "Dellys",
+   "lat": 36.915,
+   "long": 3.915
+  },
+  {
+   "name": "Cap Djinet",
+   "lat": 36.877,
+   "long": 3.722
+  },
+  {
+   "name": "Khemis El Khechna",
+   "lat": 36.65,
+   "long": 3.33
+  },
+  {
+   "name": "Ouled Moussa / Reghaia border",
+   "lat": 36.71,
+   "long": 3.35
+  }
+ ],
+ "keyword_set": [
+  {
+   "keyword": "restaurant",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "restaurant traditionnel",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "restaurant gastronomique",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "restaurant vue mer",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "pizzeria",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "sushi",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "grillades",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "fast food",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "مطعم",
+   "category": "restaurant"
+  },
+  {
+   "keyword": "cafe",
+   "category": "cafe"
+  },
+  {
+   "keyword": "coffee shop",
+   "category": "cafe"
+  },
+  {
+   "keyword": "salon de the",
+   "category": "cafe"
+  },
+  {
+   "keyword": "patisserie",
+   "category": "cafe"
+  },
+  {
+   "keyword": "glacier",
+   "category": "cafe"
+  },
+  {
+   "keyword": "brunch",
+   "category": "cafe"
+  },
+  {
+   "keyword": "مقهى",
+   "category": "cafe"
+  },
+  {
+   "keyword": "lounge",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "chicha lounge",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "rooftop",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "bar",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "discotheque",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "night club",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "cabaret",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "piano bar",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "beach club",
+   "category": "nightlife"
+  },
+  {
+   "keyword": "karaoke",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "hotel",
+   "category": "hotel"
+  },
+  {
+   "keyword": "resort",
+   "category": "hotel"
+  },
+  {
+   "keyword": "complexe touristique",
+   "category": "hotel"
+  },
+  {
+   "keyword": "musee",
+   "category": "culture"
+  },
+  {
+   "keyword": "galerie d'art",
+   "category": "culture"
+  },
+  {
+   "keyword": "monument historique",
+   "category": "tourism"
+  },
+  {
+   "keyword": "site archeologique",
+   "category": "tourism"
+  },
+  {
+   "keyword": "mosquee",
+   "category": "tourism"
+  },
+  {
+   "keyword": "theatre",
+   "category": "culture"
+  },
+  {
+   "keyword": "cinema",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "parc",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "jardin",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "foret",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "plage",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "point de vue",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "corniche",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "randonnee",
+   "category": "outdoor"
+  },
+  {
+   "keyword": "karting",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "bowling",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "escape game",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "laser game",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "paintball",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "salle de jeux",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "parc d'attractions",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "trampoline park",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "piscine",
+   "category": "sports"
+  },
+  {
+   "keyword": "parc aquatique",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "jet ski",
+   "category": "sports"
+  },
+  {
+   "keyword": "club nautique",
+   "category": "sports"
+  },
+  {
+   "keyword": "equitation",
+   "category": "sports"
+  },
+  {
+   "keyword": "telepherique",
+   "category": "tourism"
+  },
+  {
+   "keyword": "hammam",
+   "category": "wellness"
+  },
+  {
+   "keyword": "spa",
+   "category": "wellness"
+  },
+  {
+   "keyword": "centre commercial",
+   "category": "shopping"
+  },
+  {
+   "keyword": "souk",
+   "category": "shopping"
+  },
+  {
+   "keyword": "marche",
+   "category": "shopping"
+  },
+  {
+   "keyword": "artisanat",
+   "category": "shopping"
+  },
+  {
+   "keyword": "atelier",
+   "category": "entertainment"
+  },
+  {
+   "keyword": "salle des fetes",
+   "category": "other"
+  }
+ ],
+ "not_run": true
+}

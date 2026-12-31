@@ -1,461 +1,1091 @@
 {
- "city": "bejaia",
- "generated": "2026-12-31",
- "records": [
-  {
-   "place_id": "dz-bejaia-gouraya-national-park",
-   "en": {
-    "description": "Gouraya National Park covers 2,080 hectares of forest and about 12 km of cliffs directly above Béjaïa. Created in 1984 and named a UNESCO biosphere reserve in 2004, it links the summit fort, the Pic des Singes and Cap Carbon by trails. Entry is free; spring and autumn suit hiking, and summer walks are best started early.",
-    "short_reason": "Free coastal park above the city with cliff trails, Barbary macaques and Cap Carbon."
-   },
-   "fr": {
-    "description": "Le parc national de Gouraya couvre 2 080 hectares de forêt et une douzaine de kilomètres de falaises juste au-dessus de Béjaïa. Créé en 1984, réserve de biosphère de l'UNESCO depuis 2004, il relie par ses sentiers le fort du sommet, le Pic des Singes et le cap Carbon. L'entrée est gratuite ; mieux vaut randonner au printemps, à l'automne, ou tôt le matin en été.",
-    "short_reason": "Parc côtier gratuit au-dessus de la ville : falaises, magots et cap Carbon."
-   },
-   "ar": {
-    "description": "تمتد الحظيرة الوطنية لقوراية على 2080 هكتارًا من الغابات ونحو 12 كيلومترًا من المنحدرات الصخرية فوق مدينة بجاية مباشرة. أُنشئت عام 1984 وصنّفتها اليونسكو محمية للمحيط الحيوي عام 2004، وتربط مساراتها بين الحصن في القمة وقمة القردة ورأس كاربون. الدخول مجاني، وأفضل أوقات المشي الربيع والخريف أو الصباح الباكر صيفًا.",
-    "short_reason": "حظيرة ساحلية مجانية فوق المدينة: منحدرات وقردة المغوت ورأس كاربون."
-   },
-   "basis_source_ids": [
-    "a360g",
-    "wpgnp"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-fort-gouraya",
-   "en": {
-    "description": "The Spanish built this fort in the 16th century on the summit of Mount Gouraya, and the French reworked it later. It stands at roughly 660–672 m and is reached by a two-to-three-hour round-trip climb from the city, rewarded by a panorama of the bay and coast. Access runs from sunrise to sunset.",
-    "short_reason": "Summit fort reached on foot, with the widest view over Béjaïa and its bay."
-   },
-   "fr": {
-    "description": "Construit par les Espagnols au XVIe siècle au sommet du mont Gouraya puis remanié par les Français, le fort culmine vers 660-672 m. On l'atteint par une montée de deux à trois heures aller-retour depuis la ville, récompensée par un panorama sur la baie et la côte. Accès du lever au coucher du soleil.",
-    "short_reason": "Fort sommital atteint à pied, avec la plus large vue sur Béjaïa et sa baie."
-   },
-   "ar": {
-    "description": "شيّد الإسبان هذا الحصن في القرن السادس عشر على قمة جبل قوراية، ثم أعاد الفرنسيون تهيئته. يقع على ارتفاع يتراوح بين 660 و672 مترًا، ويُبلغ بصعود يستغرق ساعتين إلى ثلاث ذهابًا وإيابًا من المدينة، ويكافئ الزائر بإطلالة على الخليج والساحل. الدخول من الشروق إلى الغروب.",
-    "short_reason": "حصن في القمة يُبلغ سيرًا، بأوسع إطلالة على بجاية وخليجها."
-   },
-   "basis_source_ids": [
-    "rtb",
-    "a360g",
-    "nom"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-yemma-gouraya-shrine",
-   "en": {
-    "description": "Tradition places the tomb of Yemma Gouraya, the saint who gives the mountain its name, beside the summit fort. The shrine remains a pilgrimage stop and is open during the day, so a climb to the fort can include a quiet, respectful visit with the city spread out below.",
-    "short_reason": "Saint's tomb beside the summit fort, still visited by pilgrims."
-   },
-   "fr": {
-    "description": "La tradition situe à côté du fort sommital le tombeau de Yemma Gouraya, la sainte qui a donné son nom à la montagne. Le sanctuaire reste un lieu de pèlerinage ouvert la journée : la montée au fort peut s'accompagner d'une visite calme et respectueuse, la ville à ses pieds.",
-    "short_reason": "Tombeau de la sainte patronne, à côté du fort, toujours visité par les pèlerins."
-   },
-   "ar": {
-    "description": "يقع وفق التقاليد ضريح يما قوراية، الوليّة التي يحمل الجبل اسمها، بجوار الحصن في القمة. ما يزال الضريح مقصدًا للزيارة ويفتح نهارًا، فيمكن أن يكتمل الصعود إلى الحصن بزيارة هادئة ومحترمة والمدينة ممتدة في الأسفل.",
-    "short_reason": "ضريح الوليّة بجوار حصن القمة، ما يزال يقصده الزوار."
-   },
-   "basis_source_ids": [
-    "a360g",
-    "wpfr",
-    "nom"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-cap-carbon-lighthouse",
-   "en": {
-    "description": "Cap Carbon closes the bay of Béjaïa with sheer limestone cliffs. Its lighthouse stands about 220 m above the water, often described as the highest on a natural site. The tower itself houses a coast-guard post and is closed, so the view is taken from the belvedere and the paths around it.",
-    "short_reason": "A lighthouse 220 m above the sea, seen from cliff-top paths in Gouraya park."
-   },
-   "fr": {
-    "description": "Le cap Carbon ferme la baie de Béjaïa par des falaises calcaires abruptes. Son phare domine la mer d'environ 220 m, souvent présenté comme le plus haut sur un site naturel. La tour abrite un poste des garde-côtes et ne se visite pas : on l'admire depuis le belvédère et les sentiers voisins.",
-    "short_reason": "Un phare à 220 m au-dessus de la mer, vu depuis les sentiers de Gouraya."
-   },
-   "ar": {
-    "description": "يغلق رأس كاربون خليج بجاية بمنحدرات كلسية شاهقة. ترتفع منارته نحو 220 مترًا فوق سطح البحر، ويُقال إنها الأعلى على موقع طبيعي. يضم البرج مركزًا لحرس السواحل ولا يُزار، لذا تُشاهد المنارة من الشرفة والمسارات المحيطة بها.",
-    "short_reason": "منارة على ارتفاع 220 مترًا فوق البحر، تُرى من مسارات حظيرة قوراية."
-   },
-   "basis_source_ids": [
-    "lh",
-    "a360g"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-pic-des-singes",
-   "en": {
-    "description": "This ridge lookout above Cap Carbon takes its name from the Barbary macaques that are often seen along the trail. The round trip takes about one and a half to two hours with some 250 m of climbing, and ends at a view over the sea and the city. Visitors are asked not to feed the monkeys.",
-    "short_reason": "Short ridge walk with Barbary macaques and a view over Cap Carbon."
-   },
-   "fr": {
-    "description": "Ce belvédère sur la crête au-dessus du cap Carbon doit son nom aux magots que l'on croise souvent sur le sentier. Comptez une heure et demie à deux heures aller-retour pour environ 250 m de dénivelé, jusqu'à une vue sur la mer et la ville. Il est demandé de ne pas nourrir les singes.",
-    "short_reason": "Courte balade de crête avec les magots et vue sur le cap Carbon."
-   },
-   "ar": {
-    "description": "يحمل هذا المرصد على الحافة فوق رأس كاربون اسمه من قردة المغوت التي تُرى كثيرًا على المسار. تستغرق الرحلة ذهابًا وإيابًا ساعة ونصفًا إلى ساعتين مع صعود يقارب 250 مترًا، وتنتهي بإطلالة على البحر والمدينة. يُطلب من الزوار عدم إطعام القردة.",
-    "short_reason": "مسار قصير على الحافة مع قردة المغوت وإطلالة على رأس كاربون."
-   },
-   "basis_source_ids": [
-    "a360g",
-    "nom",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-les-aiguades",
-   "en": {
-    "description": "Les Aiguades is a small cove of grey pebbles where the green slopes of Gouraya meet the sea, around 50 m long and shallow near the shore. It has a café, loungers and a lifeguard in season, and it is the start or finish of the coastal walks toward Cap Bouak. Water shoes help.",
-    "short_reason": "Pebble cove under the park for a swim or a coffee facing the bay."
-   },
-   "fr": {
-    "description": "Les Aiguades est une petite crique de galets gris où les pentes vertes de Gouraya rejoignent la mer, longue d'une cinquantaine de mètres et peu profonde près du bord. On y trouve en saison un café, des transats et un surveillant, et c'est le départ ou l'arrivée des balades côtières vers le cap Bouak. Chaussures d'eau conseillées.",
-    "short_reason": "Crique de galets sous le parc, pour une baignade ou un café face à la baie."
-   },
-   "ar": {
-    "description": "لي زيقاد خليج صغير من الحصى الرمادية حيث تلتقي منحدرات قوراية الخضراء بالبحر، يمتد نحو 50 مترًا ومياهه ضحلة قرب الشاطئ. يتوفر فيه موسميًا مقهى وكراسٍ ومنقذ، وهو نقطة انطلاق أو وصول للمسارات الساحلية نحو رأس بواك. يُنصح بأحذية الماء.",
-    "short_reason": "خليج من الحصى تحت الحظيرة للسباحة أو قهوة أمام الخليج."
-   },
-   "basis_source_ids": [
-    "bsa",
-    "a360g"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-place-gueydon",
-   "en": {
-    "description": "Officially Place du 1er Novembre, the square is still called Place Gueydon and is known as the balcony of Béjaïa: it sits on a slope facing the port and the bay. Cafés and ice-cream shops line it, the historic Hôtel de l'Étoile overlooks it, and new granite paving was inaugurated in June 2026.",
-    "short_reason": "The city's balcony over the port, for an evening stroll and the harbour lights."
-   },
-   "fr": {
-    "description": "Officiellement place du 1er-Novembre, elle reste la place Gueydon, le « balcon de Béjaïa » : posée sur une pente face au port et à la baie, bordée de cafés et de glaciers, dominée par l'historique Hôtel de l'Étoile. Son nouveau dallage de granit a été inauguré en juin 2026.",
-    "short_reason": "Le balcon de la ville sur le port, pour la promenade du soir et les lumières du port."
-   },
-   "ar": {
-    "description": "ساحة أول نوفمبر رسميًا، لكنها ما تزال تُعرف بساحة قيدون أو «شرفة بجاية»، إذ تقع على منحدر يطل على الميناء والخليج. تحيط بها المقاهي ومحلات المثلجات ويطل عليها فندق النجمة التاريخي، وقد دُشّن تبليطها الجديد بالغرانيت في جوان 2026.",
-    "short_reason": "شرفة المدينة على الميناء، لنزهة المساء وأضواء المرفأ."
-   },
-   "basis_source_ids": [
-    "va",
-    "kupi",
-    "wpfr"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-bordj-moussa-museum",
-   "en": {
-    "description": "The museum occupies Bordj Moussa, a 16th-century Spanish fort also called Fort Barral, built near the ruins of the Hammadid Palace of the Star. Its rooms hold prehistoric, Roman and Hafsid remains, a natural-history collection of birds and insects, and paintings by Maurice Boitel. Opening hours are not published.",
-    "short_reason": "Spanish fort museum tracing Béjaïa from prehistory to the Hafsids."
-   },
-   "fr": {
-    "description": "Le musée occupe Bordj Moussa, fort espagnol du XVIe siècle aussi appelé fort Barral, élevé près des ruines du palais hammadide de l'Étoile. Ses salles réunissent des vestiges préhistoriques, romains et hafsides, une collection d'oiseaux et d'insectes et des toiles de Maurice Boitel. Horaires non publiés.",
-    "short_reason": "Musée dans un fort espagnol, de la préhistoire aux Hafsides."
-   },
-   "ar": {
-    "description": "يشغل المتحف برج موسى، وهو حصن إسباني من القرن السادس عشر يُسمى أيضًا حصن بارال، بُني قرب أطلال قصر النجمة الحمادي. تضم قاعاته بقايا من عصور ما قبل التاريخ والعهدين الروماني والحفصي، ومجموعة من الطيور والحشرات، ولوحات للرسام موريس بواتيل. أوقات الفتح غير منشورة.",
-    "short_reason": "متحف في حصن إسباني يروي تاريخ بجاية من ما قبل التاريخ إلى الحفصيين."
-   },
-   "basis_source_ids": [
-    "wpfr",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-casbah",
-   "en": {
-    "description": "The Almohads built this citadel in the 12th century and the Spanish later adapted it for defence. It is a listed monument, partly in ruins, that once held government buildings and a mosque where Ibn Khaldun is said to have taught. Check locally which sections are open before planning a visit.",
-    "short_reason": "12th-century citadel at the heart of the old town, linked to Ibn Khaldun."
-   },
-   "fr": {
-    "description": "Les Almohades ont élevé cette citadelle au XIIe siècle ; les Espagnols l'ont ensuite adaptée à la défense. Monument classé, en partie en ruine, elle abritait des bâtiments du pouvoir et une mosquée où Ibn Khaldoun aurait enseigné. Renseignez-vous sur place sur les parties accessibles.",
-    "short_reason": "Citadelle du XIIe siècle au cœur de la vieille ville, liée à Ibn Khaldoun."
-   },
-   "ar": {
-    "description": "بنى الموحدون هذه القلعة في القرن الثاني عشر، ثم كيّفها الإسبان لأغراض الدفاع. وهي معلم مصنف، مهدّم جزئيًا، كان يضم مباني الحكم ومسجدًا يُروى أن ابن خلدون درّس فيه. يُستحسن السؤال محليًا عن الأجزاء المفتوحة قبل الزيارة.",
-    "short_reason": "قلعة من القرن الثاني عشر في قلب المدينة القديمة، مرتبطة بابن خلدون."
-   },
-   "basis_source_ids": [
-    "wpfr",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-bab-el-bahr",
-   "en": {
-    "description": "Bab El Bahr, the Sea Gate, is one of the surviving gates of the medieval Hammadid wall, standing near the port. Listed as national heritage, it is a short stop on a walk between the old town and the waterfront, and a reminder that Béjaïa was a walled Mediterranean capital.",
-    "short_reason": "Medieval Hammadid sea gate near the port."
-   },
-   "fr": {
-    "description": "Bab el Bhar, la porte de la Mer, est l'une des portes subsistantes de l'enceinte hammadide médiévale, près du port. Classée au patrimoine national, elle se découvre lors d'une marche entre la vieille ville et le front de mer et rappelle que Béjaïa fut une capitale méditerranéenne fortifiée.",
-    "short_reason": "Porte médiévale hammadide près du port."
-   },
-   "ar": {
-    "description": "باب البحر من الأبواب الباقية من سور المدينة الحمادي في العصور الوسطى، ويقع قرب الميناء. وهو مصنف تراثًا وطنيًا، ويمثل محطة قصيرة في جولة بين المدينة القديمة والواجهة البحرية، وشاهدًا على أن بجاية كانت عاصمة متوسطية محصنة.",
-    "short_reason": "باب حمادي من العصور الوسطى قرب الميناء."
-   },
-   "basis_source_ids": [
-    "wpfr"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-bab-el-fouka",
-   "en": {
-    "description": "Bab El Fouka, the upper gate, preserves part of a medieval enclosure and is listed on Algeria's national heritage register. It sits on the climb through the old town and pairs naturally with the casbah and the Bordj Moussa museum in a half-day heritage walk.",
-    "short_reason": "Listed medieval gate on the old-town climb."
-   },
-   "fr": {
-    "description": "Bab el Fouka, la porte haute, conserve une partie d'une enceinte médiévale et figure sur la liste du patrimoine national. Elle se trouve sur la montée à travers la vieille ville et s'associe naturellement à la casbah et au musée de Bordj Moussa pour une demi-journée de patrimoine.",
-    "short_reason": "Porte médiévale classée sur la montée de la vieille ville."
-   },
-   "ar": {
-    "description": "باب الفوقة أو الباب العلوي يحفظ جزءًا من سور العصور الوسطى، وهو مدرج في قائمة التراث الوطني. يقع على طريق الصعود عبر المدينة القديمة، ويتكامل مع القصبة ومتحف برج موسى في جولة تراثية لنصف يوم.",
-    "short_reason": "باب مصنف من العصور الوسطى على طريق المدينة القديمة."
-   },
-   "basis_source_ids": [
-    "wpfr"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-theatre-regional",
-   "en": {
-    "description": "The regional theatre on Boulevard Colonel Amirouche opened as the municipal theatre and now carries the name of playwright Abdelmalek Bouguermouh. It stages plays and concerts and hosts the city's international theatre festival, announced for 15–23 October in its 15th edition. Check the programme for evening shows.",
-    "short_reason": "The city's main stage for plays, concerts and the autumn theatre festival."
-   },
-   "fr": {
-    "description": "Le théâtre régional du boulevard Colonel-Amirouche, ancien théâtre municipal, porte le nom du dramaturge Abdelmalek Bouguermouh. Il accueille pièces et concerts ainsi que le Festival international du théâtre de Béjaïa, annoncé du 15 au 23 octobre pour sa 15e édition. Consultez le programme pour les soirées.",
-    "short_reason": "La grande scène de la ville : théâtre, concerts et festival d'automne."
-   },
-   "ar": {
-    "description": "المسرح الجهوي في شارع العقيد عميروش كان مسرحًا بلديًا، ويحمل اليوم اسم الكاتب المسرحي عبد المالك بوقرموح. يقدم عروضًا مسرحية وحفلات، ويستضيف المهرجان الدولي للمسرح الذي أُعلن عن دورته الخامسة عشرة من 15 إلى 23 أكتوبر. يُنصح بمراجعة البرنامج للعروض المسائية.",
-    "short_reason": "الخشبة الرئيسية في المدينة: مسرح وحفلات ومهرجان الخريف."
-   },
-   "basis_source_ids": [
-    "thea",
-    "kupi",
-    "thfest"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-lac-noir-akfadou",
-   "en": {
-    "description": "Lac Noir sits at about 1,250 m in the Akfadou forest above Adekar, its dark colour coming from the dense trees mirrored in the water. It is small, between one and three hectares, and can shrink in summer. A forest road leads there from the RN12, and the forest is a reintroduction area for the Barbary deer.",
-    "short_reason": "Small dark lake in deep Akfadou forest, a cool hiking goal."
-   },
-   "fr": {
-    "description": "Le lac Noir se trouve vers 1 250 m dans la forêt de l'Akfadou, au-dessus d'Adekar ; sa couleur sombre vient des arbres serrés qui s'y reflètent. Petit, d'un à trois hectares, il peut baisser en été. Une route forestière y mène depuis la RN12, et la forêt accueille un programme de réintroduction du cerf de Berbérie.",
-    "short_reason": "Petit lac sombre au cœur de l'Akfadou, but de randonnée au frais."
-   },
-   "ar": {
-    "description": "تقع البحيرة السوداء على ارتفاع نحو 1250 مترًا في غابة أكفادو فوق أدكار، ويأتي لونها الداكن من انعكاس الأشجار الكثيفة على مائها. مساحتها صغيرة بين هكتار وثلاثة، وقد تنحسر صيفًا. يصلها طريق غابي من الطريق الوطني 12، والغابة منطقة لإعادة توطين الأيل البربري.",
-    "short_reason": "بحيرة صغيرة داكنة في عمق غابة أكفادو، وجهة مشي منعشة."
-   },
-   "basis_source_ids": [
-    "a360l",
-    "a360ak"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-boulimat-beach",
-   "en": {
-    "description": "Boulimat is one of the two busiest beaches on the coast west of Béjaïa, close to the green Île des Pisans offshore. Older locals still call it Djerba. In high summer it fills completely and the coast road slows, so early mornings or shoulder-season days suit it best.",
-    "short_reason": "Popular west-coast beach facing the Île des Pisans."
-   },
-   "fr": {
-    "description": "Boulimat est l'une des deux plages les plus fréquentées de la côte ouest de Béjaïa, face à l'île des Pisans et sa végétation. Les anciens l'appellent encore Djerba. En plein été elle est comble et la route côtière ralentit : mieux vaut y aller tôt ou hors saison.",
-    "short_reason": "Plage prisée de la côte ouest, face à l'île des Pisans."
-   },
-   "ar": {
-    "description": "بوليماط من أكثر شاطئين ارتيادًا على الساحل الغربي لبجاية، قبالة جزيرة البيزيين الخضراء. وما يزال كبار السن يسمونها جربة. تمتلئ تمامًا في ذروة الصيف ويزدحم الطريق الساحلي، لذا يناسبها الصباح الباكر أو ما قبل الموسم وبعده.",
-    "short_reason": "شاطئ مقصود على الساحل الغربي قبالة جزيرة البيزيين."
-   },
-   "basis_source_ids": [
-    "a360b",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-tichy-beach",
-   "en": {
-    "description": "Tichy, about 15 km east of Béjaïa, has several kilometres of sandy beach and a seafront of shops and restaurants that comes alive in summer. The Hammadites beach is noted as family-friendly, and the hills behind offer walks through olive groves to perched villages. Spring and early autumn are quieter.",
-    "short_reason": "Long sandy beaches and a summer seafront east of Béjaïa."
-   },
-   "fr": {
-    "description": "À une quinzaine de kilomètres à l'est de Béjaïa, Tichy aligne plusieurs kilomètres de sable et un front de mer de commerces et de restaurants animé l'été. La plage des Hammadites est réputée familiale, et les collines offrent des balades entre oliviers et villages perchés. Printemps et début d'automne sont plus calmes.",
-    "short_reason": "Longues plages de sable et front de mer estival à l'est de Béjaïa."
-   },
-   "ar": {
-    "description": "تمتد شواطئ تيشي الرملية عدة كيلومترات على بعد نحو 15 كيلومترًا شرق بجاية، وتنشط واجهتها البحرية بالمحلات والمطاعم صيفًا. يُعرف شاطئ الحماديين بأنه مناسب للعائلات، وتتيح التلال خلفه مسارات بين أشجار الزيتون والقرى المعلقة. الربيع وبداية الخريف أهدأ.",
-    "short_reason": "شواطئ رملية طويلة وواجهة صيفية شرق بجاية."
-   },
-   "basis_source_ids": [
-    "wptic",
-    "rtt"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-hotel-les-hammadites",
-   "en": {
-    "description": "Les Hammadites is a 125-room beachfront hotel at Tichy with its own private beach, a restaurant serving local and international dishes from breakfast to dinner, and a bar and lounge. It works as a base for the east coast and as an evening stop after a day on the sand; check whether non-residents can use the bar.",
-    "short_reason": "Tichy beachfront hotel with private beach, restaurant and bar-lounge."
-   },
-   "fr": {
-    "description": "Les Hammadites est un hôtel de 125 chambres en bord de mer à Tichy, avec plage privée, restaurant de cuisine locale et internationale du petit-déjeuner au dîner, et un bar-salon. Base pratique pour la côte est et halte du soir après la plage ; vérifiez l'accès au bar pour les non-résidents.",
-    "short_reason": "Hôtel pieds dans l'eau à Tichy : plage privée, restaurant et bar-salon."
-   },
-   "ar": {
-    "description": "فندق الحماديين منشأة من 125 غرفة على شاطئ تيشي، له شاطئ خاص ومطعم يقدم أطباقًا محلية وعالمية من الفطور إلى العشاء، إضافة إلى صالة وبار. يصلح قاعدة لزيارة الساحل الشرقي ومحطة مسائية بعد يوم على الرمال، مع ضرورة التحقق من إمكانية دخول غير النزلاء.",
-    "short_reason": "فندق على شاطئ تيشي بشاطئ خاص ومطعم وصالة."
-   },
-   "basis_source_ids": [
-    "hotham"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-aokas-seafront",
-   "en": {
-    "description": "Aokas lies about 25 km east of Béjaïa on the Mediterranean. Its seaside promenade, known locally as the croisette, is lined with café terraces and faces the bay below Cap d'Aokas. It suits a slow afternoon or a coffee after the climb to the cape.",
-    "short_reason": "Seaside promenade and café terraces on the bay of Aokas."
-   },
-   "fr": {
-    "description": "Aokas s'étend à environ 25 km à l'est de Béjaïa, au bord de la Méditerranée. Sa promenade, surnommée la croisette, est bordée de terrasses de café face à la baie, sous le cap d'Aokas. Idéale pour un après-midi lent ou un café après la montée au cap.",
-    "short_reason": "Promenade et terrasses de café sur la baie d'Aokas."
-   },
-   "ar": {
-    "description": "تقع أوقاس على بعد نحو 25 كيلومترًا شرق بجاية على البحر المتوسط. يصطف على كورنيشها، المعروف محليًا بالكروازيت، عدد من المقاهي المطلة على الخليج أسفل رأس أوقاس. يناسب ظهيرة هادئة أو فنجان قهوة بعد الصعود إلى الرأس.",
-    "short_reason": "كورنيش ومقاهٍ مطلة على خليج أوقاس."
-   },
-   "basis_source_ids": [
-    "wpaok",
-    "a360ao"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-cap-aokas",
-   "en": {
-    "description": "Cap d'Aokas rises about 200 m above the bay, and a walk of nearly 3 km, around 30 minutes from the turn-off, reaches a view over most of the gulf. The headland is also the take-off point for paragliding flights that land on the beach below, a way of seeing the coast from the air.",
-    "short_reason": "Headland walk with a bay panorama, and paragliding down to the beach."
-   },
-   "fr": {
-    "description": "Le cap d'Aokas domine la baie d'environ 200 m : une montée de près de 3 km, une demi-heure depuis l'embranchement, mène à une vue sur presque tout le golfe. C'est aussi le point de décollage des vols en parapente qui se posent sur la plage, pour voir la côte d'en haut.",
-    "short_reason": "Montée au cap, panorama sur la baie et parapente jusqu'à la plage."
-   },
-   "ar": {
-    "description": "يرتفع رأس أوقاس نحو 200 متر فوق الخليج، ويقود مسار يقارب 3 كيلومترات، أي نحو 30 دقيقة من المنعطف، إلى إطلالة على معظم الخليج. وهو أيضًا نقطة انطلاق رحلات الطيران الشراعي التي تهبط على الشاطئ أسفله، لرؤية الساحل من الجو.",
-    "short_reason": "صعود إلى الرأس وإطلالة على الخليج وطيران شراعي نحو الشاطئ."
-   },
-   "basis_source_ids": [
-    "a360ao",
-    "vav",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-kefrida-falls",
-   "en": {
-    "description": "Three falls drop down the Kefrida stream about 4 km north of Taskriout, some 50 km from Béjaïa. The lowest, 44 m high and right beside the road, fans across the cliff into a small pool where people swim, with drink and sweet stalls nearby. The flow is strongest after the rainy season.",
-    "short_reason": "Roadside 44 m waterfall with a swimming pool at its foot."
-   },
-   "fr": {
-    "description": "Trois chutes dévalent l'oued Kefrida à environ 4 km au nord de Taskriout, à une cinquantaine de kilomètres de Béjaïa. La plus basse, haute de 44 m et au bord de la route, s'étale en éventail sur la falaise jusqu'à un petit bassin où l'on se baigne, avec des étals de boissons et de friandises. Débit maximal après la saison des pluies.",
-    "short_reason": "Cascade de 44 m au bord de la route, avec un bassin pour se baigner."
-   },
-   "ar": {
-    "description": "تنحدر ثلاثة شلالات على وادي كفريدة على بعد نحو 4 كيلومترات شمال تاسكريوت، وحوالي 50 كيلومترًا من بجاية. أدناها بارتفاع 44 مترًا بجانب الطريق، وتنبسط مياهه على الجرف نحو بركة صغيرة يسبح فيها الزوار، مع أكشاك للمشروبات والحلويات. يكون التدفق أقوى بعد موسم الأمطار.",
-    "short_reason": "شلال بارتفاع 44 مترًا بجانب الطريق مع بركة للسباحة."
-   },
-   "basis_source_ids": [
-    "kef",
-    "rtb"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-kherrata-gorges",
-   "en": {
-    "description": "The Agrioun river has cut a canyon several kilometres long through the Babors at Kherrata, and the RN9 between Béjaïa and Sétif runs along its walls on a road built into the cliff. The drive itself is the attraction, with views down into the gorge; stop only where it is safe to pull over.",
-    "short_reason": "Cliff-side road through a deep canyon on the way to Sétif."
-   },
-   "fr": {
-    "description": "L'oued Agrioun a creusé à Kherrata un canyon de plusieurs kilomètres dans les Babors, et la RN9 entre Béjaïa et Sétif longe ses parois sur une route taillée dans la falaise. Le trajet est en soi l'attraction, avec des vues plongeantes ; ne s'arrêter qu'aux endroits sûrs.",
-    "short_reason": "Route taillée dans la falaise à travers un canyon, vers Sétif."
-   },
-   "ar": {
-    "description": "شق وادي أقريون في خراطة أخدودًا يمتد عدة كيلومترات عبر جبال البابور، ويسير الطريق الوطني رقم 9 بين بجاية وسطيف على جدرانه في طريق محفور في الصخر. الطريق نفسه هو عامل الجذب، بإطلالات على عمق المضيق، مع التوقف في الأماكن الآمنة فقط.",
-    "short_reason": "طريق محفور في الجرف عبر مضيق عميق نحو سطيف."
-   },
-   "basis_source_ids": [
-    "rtk"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-kalaa-ait-abbas",
-   "en": {
-    "description": "The Kalâa of Ait Abbas was the citadel-capital of a 16th-century Kabyle kingdom, set on a rocky plateau near 1,000 m in the Bibans about 60 km south-west of Béjaïa. Largely destroyed during the 1871 revolt, it keeps ruins of a Hammadid fort and a rampart near the village entrance, where the road ends.",
-    "short_reason": "Ruined mountain capital of the Ait Abbas kingdom, high in the Bibans."
-   },
-   "fr": {
-    "description": "La Kalâa des Ath Abbas fut la citadelle-capitale d'un royaume kabyle du XVIe siècle, sur un plateau rocheux vers 1 000 m dans les Bibans, à une soixantaine de kilomètres au sud-ouest de Béjaïa. Presque détruite lors de la révolte de 1871, elle conserve les ruines d'un fort hammadide et un rempart à l'entrée du village, où s'arrête la route.",
-    "short_reason": "Capitale en ruine du royaume des Ath Abbas, en altitude dans les Bibans."
-   },
-   "ar": {
-    "description": "كانت قلعة بني عباس عاصمة محصنة لمملكة قبائلية في القرن السادس عشر، على هضبة صخرية بارتفاع نحو 1000 متر في جبال البيبان، على بعد نحو 60 كيلومترًا جنوب غرب بجاية. دُمّرت إلى حد كبير خلال ثورة 1871، وبقيت أطلال حصن حمادي وسور قرب مدخل القرية حيث ينتهي الطريق.",
-    "short_reason": "عاصمة جبلية مهدّمة لمملكة بني عباس في أعالي البيبان."
-   },
-   "basis_source_ids": [
-    "wpkal"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-hotel-de-letoile",
-   "en": {
-    "description": "The Hôtel de l'Étoile has overlooked Place Gueydon and the harbour for generations; Manuel Teixeira Gomes, a former president of Portugal exiled to Béjaïa in 1925, spent his last years here. It has 22 rooms, some facing the harbour, and a restaurant serving evening meals on reservation.",
-    "short_reason": "Historic hotel on Place Gueydon with harbour-view rooms."
-   },
-   "fr": {
-    "description": "L'Hôtel de l'Étoile domine la place Gueydon et le port depuis des générations ; Manuel Teixeira Gomes, ancien président portugais exilé à Béjaïa en 1925, y a fini ses jours. Il compte 22 chambres, dont certaines face au port, et un restaurant qui sert le dîner sur réservation.",
-    "short_reason": "Hôtel historique de la place Gueydon, chambres vue port."
-   },
-   "ar": {
-    "description": "يطل فندق النجمة على ساحة قيدون والميناء منذ أجيال، وقد قضى فيه مانويل تيشيرا غوميش، الرئيس البرتغالي الأسبق المنفي إلى بجاية عام 1925، سنواته الأخيرة. يضم 22 غرفة بعضها مطل على الميناء، ومطعمًا يقدم العشاء بالحجز المسبق.",
-    "short_reason": "فندق تاريخي في ساحة قيدون بغرف مطلة على الميناء."
-   },
-   "basis_source_ids": [
-    "etoile",
-    "va"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-ecomuseum-sidi-ahmed",
-   "en": {
-    "description": "On the Sidi Ahmed heights inside Gouraya park, this small ecomuseum presents the crafts and farming know-how of the Béjaïa region. It is open seven days a week, making it an easy indoor stop for families combining a park walk with something to learn.",
-    "short_reason": "Small park museum of local crafts and farming, open daily."
-   },
-   "fr": {
-    "description": "Sur les hauteurs de Sidi Ahmed, dans le parc de Gouraya, ce petit écomusée présente l'artisanat et les savoir-faire agricoles de la région. Ouvert sept jours sur sept, il offre aux familles une halte à l'abri qui complète une balade dans le parc.",
-    "short_reason": "Petit écomusée du parc sur l'artisanat et l'agriculture, ouvert tous les jours."
-   },
-   "ar": {
-    "description": "يعرض هذا المتحف البيئي الصغير على مرتفعات سيدي أحمد داخل حظيرة قوراية الحرف التقليدية والمعارف الفلاحية لمنطقة بجاية. يفتح أبوابه سبعة أيام في الأسبوع، فيشكل محطة داخلية سهلة للعائلات تكمّل جولة المشي في الحظيرة.",
-    "short_reason": "متحف صغير في الحظيرة للحرف والفلاحة المحلية، مفتوح يوميًا."
-   },
-   "basis_source_ids": [
-    "a360g"
-   ]
-  },
-  {
-   "place_id": "dz-bejaia-geology-museum",
-   "en": {
-    "description": "Opened in 2003 at Sidi Ouali near the sacred wood, the park's geology museum is reported to be the first of its kind in Algeria. It has two exhibition rooms, a specialist library and a conference room, and is generally open 9:00–16:00 on weekdays, mainly for school and university groups.",
-    "short_reason": "Algeria's first geology museum, inside Gouraya park."
-   },
-   "fr": {
-    "description": "Ouvert en 2003 à Sidi Ouali, près du Bois sacré, le musée de géologie du parc serait le premier du genre en Algérie. Il compte deux salles d'exposition, une bibliothèque spécialisée et une salle de conférences, et ouvre en général de 9 h à 16 h en semaine, surtout pour les groupes scolaires et universitaires.",
-    "short_reason": "Premier musée de géologie d'Algérie, dans le parc de Gouraya."
-   },
-   "ar": {
-    "description": "افتُتح متحف الجيولوجيا عام 2003 في سيدي والي قرب الغابة المقدسة، ويُقال إنه الأول من نوعه في الجزائر. يضم قاعتين للعرض ومكتبة متخصصة وقاعة محاضرات، ويفتح عادة من التاسعة إلى الرابعة أيام الأسبوع، أساسًا لأفواج التلاميذ والطلبة.",
-    "short_reason": "أول متحف للجيولوجيا في الجزائر، داخل حظيرة قوراية."
-   },
-   "basis_source_ids": [
-    "a360g"
-   ]
-  }
- ]
+  "city": "bejaia",
+  "generated": "2026-12-31",
+  "records": [
+    {
+      "place_id": "dz-bejaia-gouraya-national-park",
+      "en": {
+        "description": "Gouraya National Park covers 2,080 hectares of forest and about 12 km of cliffs directly above Béjaïa. Created in 1984 and named a UNESCO biosphere reserve in 2004, it links the summit fort, the Pic des Singes and Cap Carbon by trails. Entry is free; spring and autumn suit hiking, and summer walks are best started early.",
+        "short_reason": "Free coastal park above the city with cliff trails, Barbary macaques and Cap Carbon."
+      },
+      "fr": {
+        "description": "Le parc national de Gouraya couvre 2 080 hectares de forêt et une douzaine de kilomètres de falaises juste au-dessus de Béjaïa. Créé en 1984, réserve de biosphère de l'UNESCO depuis 2004, il relie par ses sentiers le fort du sommet, le Pic des Singes et le cap Carbon. L'entrée est gratuite ; mieux vaut randonner au printemps, à l'automne, ou tôt le matin en été.",
+        "short_reason": "Parc côtier gratuit au-dessus de la ville : falaises, magots et cap Carbon."
+      },
+      "ar": {
+        "description": "تمتد الحظيرة الوطنية لقوراية على 2080 هكتارًا من الغابات ونحو 12 كيلومترًا من المنحدرات الصخرية فوق مدينة بجاية مباشرة. أُنشئت عام 1984 وصنّفتها اليونسكو محمية للمحيط الحيوي عام 2004، وتربط مساراتها بين الحصن في القمة وقمة القردة ورأس كاربون. الدخول مجاني، وأفضل أوقات المشي الربيع والخريف أو الصباح الباكر صيفًا.",
+        "short_reason": "حظيرة ساحلية مجانية فوق المدينة: منحدرات وقردة المغوت ورأس كاربون."
+      },
+      "basis_source_ids": [
+        "a360g",
+        "wpgnp"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-fort-gouraya",
+      "en": {
+        "description": "The Spanish built this fort in the 16th century on the summit of Mount Gouraya, and the French reworked it later. It stands at roughly 660–672 m and is reached by a two-to-three-hour round-trip climb from the city, rewarded by a panorama of the bay and coast. Access runs from sunrise to sunset.",
+        "short_reason": "Summit fort reached on foot, with the widest view over Béjaïa and its bay."
+      },
+      "fr": {
+        "description": "Construit par les Espagnols au XVIe siècle au sommet du mont Gouraya puis remanié par les Français, le fort culmine vers 660-672 m. On l'atteint par une montée de deux à trois heures aller-retour depuis la ville, récompensée par un panorama sur la baie et la côte. Accès du lever au coucher du soleil.",
+        "short_reason": "Fort sommital atteint à pied, avec la plus large vue sur Béjaïa et sa baie."
+      },
+      "ar": {
+        "description": "شيّد الإسبان هذا الحصن في القرن السادس عشر على قمة جبل قوراية، ثم أعاد الفرنسيون تهيئته. يقع على ارتفاع يتراوح بين 660 و672 مترًا، ويُبلغ بصعود يستغرق ساعتين إلى ثلاث ذهابًا وإيابًا من المدينة، ويكافئ الزائر بإطلالة على الخليج والساحل. الدخول من الشروق إلى الغروب.",
+        "short_reason": "حصن في القمة يُبلغ سيرًا، بأوسع إطلالة على بجاية وخليجها."
+      },
+      "basis_source_ids": [
+        "rtb",
+        "a360g",
+        "nom"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-yemma-gouraya-shrine",
+      "en": {
+        "description": "Tradition places the tomb of Yemma Gouraya, the saint who gives the mountain its name, beside the summit fort. The shrine remains a pilgrimage stop and is open during the day, so a climb to the fort can include a quiet, respectful visit with the city spread out below.",
+        "short_reason": "Saint's tomb beside the summit fort, still visited by pilgrims."
+      },
+      "fr": {
+        "description": "La tradition situe à côté du fort sommital le tombeau de Yemma Gouraya, la sainte qui a donné son nom à la montagne. Le sanctuaire reste un lieu de pèlerinage ouvert la journée : la montée au fort peut s'accompagner d'une visite calme et respectueuse, la ville à ses pieds.",
+        "short_reason": "Tombeau de la sainte patronne, à côté du fort, toujours visité par les pèlerins."
+      },
+      "ar": {
+        "description": "يقع وفق التقاليد ضريح يما قوراية، الوليّة التي يحمل الجبل اسمها، بجوار الحصن في القمة. ما يزال الضريح مقصدًا للزيارة ويفتح نهارًا، فيمكن أن يكتمل الصعود إلى الحصن بزيارة هادئة ومحترمة والمدينة ممتدة في الأسفل.",
+        "short_reason": "ضريح الوليّة بجوار حصن القمة، ما يزال يقصده الزوار."
+      },
+      "basis_source_ids": [
+        "a360g",
+        "wpfr",
+        "nom"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-cap-carbon-lighthouse",
+      "en": {
+        "description": "Cap Carbon closes the bay of Béjaïa with sheer limestone cliffs. Its lighthouse stands about 220 m above the water, often described as the highest on a natural site. The tower itself houses a coast-guard post and is closed, so the view is taken from the belvedere and the paths around it.",
+        "short_reason": "A lighthouse 220 m above the sea, seen from cliff-top paths in Gouraya park."
+      },
+      "fr": {
+        "description": "Le cap Carbon ferme la baie de Béjaïa par des falaises calcaires abruptes. Son phare domine la mer d'environ 220 m, souvent présenté comme le plus haut sur un site naturel. La tour abrite un poste des garde-côtes et ne se visite pas : on l'admire depuis le belvédère et les sentiers voisins.",
+        "short_reason": "Un phare à 220 m au-dessus de la mer, vu depuis les sentiers de Gouraya."
+      },
+      "ar": {
+        "description": "يغلق رأس كاربون خليج بجاية بمنحدرات كلسية شاهقة. ترتفع منارته نحو 220 مترًا فوق سطح البحر، ويُقال إنها الأعلى على موقع طبيعي. يضم البرج مركزًا لحرس السواحل ولا يُزار، لذا تُشاهد المنارة من الشرفة والمسارات المحيطة بها.",
+        "short_reason": "منارة على ارتفاع 220 مترًا فوق البحر، تُرى من مسارات حظيرة قوراية."
+      },
+      "basis_source_ids": [
+        "lh",
+        "a360g"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-pic-des-singes",
+      "en": {
+        "description": "This ridge lookout above Cap Carbon takes its name from the Barbary macaques that are often seen along the trail. The round trip takes about one and a half to two hours with some 250 m of climbing, and ends at a view over the sea and the city. Visitors are asked not to feed the monkeys.",
+        "short_reason": "Short ridge walk with Barbary macaques and a view over Cap Carbon."
+      },
+      "fr": {
+        "description": "Ce belvédère sur la crête au-dessus du cap Carbon doit son nom aux magots que l'on croise souvent sur le sentier. Comptez une heure et demie à deux heures aller-retour pour environ 250 m de dénivelé, jusqu'à une vue sur la mer et la ville. Il est demandé de ne pas nourrir les singes.",
+        "short_reason": "Courte balade de crête avec les magots et vue sur le cap Carbon."
+      },
+      "ar": {
+        "description": "يحمل هذا المرصد على الحافة فوق رأس كاربون اسمه من قردة المغوت التي تُرى كثيرًا على المسار. تستغرق الرحلة ذهابًا وإيابًا ساعة ونصفًا إلى ساعتين مع صعود يقارب 250 مترًا، وتنتهي بإطلالة على البحر والمدينة. يُطلب من الزوار عدم إطعام القردة.",
+        "short_reason": "مسار قصير على الحافة مع قردة المغوت وإطلالة على رأس كاربون."
+      },
+      "basis_source_ids": [
+        "a360g",
+        "nom",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-les-aiguades",
+      "en": {
+        "description": "Les Aiguades is a small cove of grey pebbles where the green slopes of Gouraya meet the sea, around 50 m long and shallow near the shore. It has a café, loungers and a lifeguard in season, and it is the start or finish of the coastal walks toward Cap Bouak. Water shoes help.",
+        "short_reason": "Pebble cove under the park for a swim or a coffee facing the bay."
+      },
+      "fr": {
+        "description": "Les Aiguades est une petite crique de galets gris où les pentes vertes de Gouraya rejoignent la mer, longue d'une cinquantaine de mètres et peu profonde près du bord. On y trouve en saison un café, des transats et un surveillant, et c'est le départ ou l'arrivée des balades côtières vers le cap Bouak. Chaussures d'eau conseillées.",
+        "short_reason": "Crique de galets sous le parc, pour une baignade ou un café face à la baie."
+      },
+      "ar": {
+        "description": "لي زيقاد خليج صغير من الحصى الرمادية حيث تلتقي منحدرات قوراية الخضراء بالبحر، يمتد نحو 50 مترًا ومياهه ضحلة قرب الشاطئ. يتوفر فيه موسميًا مقهى وكراسٍ ومنقذ، وهو نقطة انطلاق أو وصول للمسارات الساحلية نحو رأس بواك. يُنصح بأحذية الماء.",
+        "short_reason": "خليج من الحصى تحت الحظيرة للسباحة أو قهوة أمام الخليج."
+      },
+      "basis_source_ids": [
+        "bsa",
+        "a360g"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-place-gueydon",
+      "en": {
+        "description": "Officially Place du 1er Novembre, the square is still called Place Gueydon and is known as the balcony of Béjaïa: it sits on a slope facing the port and the bay. Cafés and ice-cream shops line it, the historic Hôtel de l'Étoile overlooks it, and new granite paving was inaugurated in June 2026.",
+        "short_reason": "The city's balcony over the port, for an evening stroll and the harbour lights."
+      },
+      "fr": {
+        "description": "Officiellement place du 1er-Novembre, elle reste la place Gueydon, le « balcon de Béjaïa » : posée sur une pente face au port et à la baie, bordée de cafés et de glaciers, dominée par l'historique Hôtel de l'Étoile. Son nouveau dallage de granit a été inauguré en juin 2026.",
+        "short_reason": "Le balcon de la ville sur le port, pour la promenade du soir et les lumières du port."
+      },
+      "ar": {
+        "description": "ساحة أول نوفمبر رسميًا، لكنها ما تزال تُعرف بساحة قيدون أو «شرفة بجاية»، إذ تقع على منحدر يطل على الميناء والخليج. تحيط بها المقاهي ومحلات المثلجات ويطل عليها فندق النجمة التاريخي، وقد دُشّن تبليطها الجديد بالغرانيت في جوان 2026.",
+        "short_reason": "شرفة المدينة على الميناء، لنزهة المساء وأضواء المرفأ."
+      },
+      "basis_source_ids": [
+        "va",
+        "kupi",
+        "wpfr"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-bordj-moussa-museum",
+      "en": {
+        "description": "The museum occupies Bordj Moussa, a 16th-century Spanish fort also called Fort Barral, built near the ruins of the Hammadid Palace of the Star. Its rooms hold prehistoric, Roman and Hafsid remains, a natural-history collection of birds and insects, and paintings by Maurice Boitel. Opening hours are not published.",
+        "short_reason": "Spanish fort museum tracing Béjaïa from prehistory to the Hafsids."
+      },
+      "fr": {
+        "description": "Le musée occupe Bordj Moussa, fort espagnol du XVIe siècle aussi appelé fort Barral, élevé près des ruines du palais hammadide de l'Étoile. Ses salles réunissent des vestiges préhistoriques, romains et hafsides, une collection d'oiseaux et d'insectes et des toiles de Maurice Boitel. Horaires non publiés.",
+        "short_reason": "Musée dans un fort espagnol, de la préhistoire aux Hafsides."
+      },
+      "ar": {
+        "description": "يشغل المتحف برج موسى، وهو حصن إسباني من القرن السادس عشر يُسمى أيضًا حصن بارال، بُني قرب أطلال قصر النجمة الحمادي. تضم قاعاته بقايا من عصور ما قبل التاريخ والعهدين الروماني والحفصي، ومجموعة من الطيور والحشرات، ولوحات للرسام موريس بواتيل. أوقات الفتح غير منشورة.",
+        "short_reason": "متحف في حصن إسباني يروي تاريخ بجاية من ما قبل التاريخ إلى الحفصيين."
+      },
+      "basis_source_ids": [
+        "wpfr",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-casbah",
+      "en": {
+        "description": "The Almohads built this citadel in the 12th century and the Spanish later adapted it for defence. It is a listed monument, partly in ruins, that once held government buildings and a mosque where Ibn Khaldun is said to have taught. Check locally which sections are open before planning a visit.",
+        "short_reason": "12th-century citadel at the heart of the old town, linked to Ibn Khaldun."
+      },
+      "fr": {
+        "description": "Les Almohades ont élevé cette citadelle au XIIe siècle ; les Espagnols l'ont ensuite adaptée à la défense. Monument classé, en partie en ruine, elle abritait des bâtiments du pouvoir et une mosquée où Ibn Khaldoun aurait enseigné. Renseignez-vous sur place sur les parties accessibles.",
+        "short_reason": "Citadelle du XIIe siècle au cœur de la vieille ville, liée à Ibn Khaldoun."
+      },
+      "ar": {
+        "description": "بنى الموحدون هذه القلعة في القرن الثاني عشر، ثم كيّفها الإسبان لأغراض الدفاع. وهي معلم مصنف، مهدّم جزئيًا، كان يضم مباني الحكم ومسجدًا يُروى أن ابن خلدون درّس فيه. يُستحسن السؤال محليًا عن الأجزاء المفتوحة قبل الزيارة.",
+        "short_reason": "قلعة من القرن الثاني عشر في قلب المدينة القديمة، مرتبطة بابن خلدون."
+      },
+      "basis_source_ids": [
+        "wpfr",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-bab-el-bahr",
+      "en": {
+        "description": "Bab El Bahr, the Sea Gate, is one of the surviving gates of the medieval Hammadid wall, standing near the port. Listed as national heritage, it is a short stop on a walk between the old town and the waterfront, and a reminder that Béjaïa was a walled Mediterranean capital.",
+        "short_reason": "Medieval Hammadid sea gate near the port."
+      },
+      "fr": {
+        "description": "Bab el Bhar, la porte de la Mer, est l'une des portes subsistantes de l'enceinte hammadide médiévale, près du port. Classée au patrimoine national, elle se découvre lors d'une marche entre la vieille ville et le front de mer et rappelle que Béjaïa fut une capitale méditerranéenne fortifiée.",
+        "short_reason": "Porte médiévale hammadide près du port."
+      },
+      "ar": {
+        "description": "باب البحر من الأبواب الباقية من سور المدينة الحمادي في العصور الوسطى، ويقع قرب الميناء. وهو مصنف تراثًا وطنيًا، ويمثل محطة قصيرة في جولة بين المدينة القديمة والواجهة البحرية، وشاهدًا على أن بجاية كانت عاصمة متوسطية محصنة.",
+        "short_reason": "باب حمادي من العصور الوسطى قرب الميناء."
+      },
+      "basis_source_ids": [
+        "wpfr"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-bab-el-fouka",
+      "en": {
+        "description": "Bab El Fouka, the upper gate, preserves part of a medieval enclosure and is listed on Algeria's national heritage register. It sits on the climb through the old town and pairs naturally with the casbah and the Bordj Moussa museum in a half-day heritage walk.",
+        "short_reason": "Listed medieval gate on the old-town climb."
+      },
+      "fr": {
+        "description": "Bab el Fouka, la porte haute, conserve une partie d'une enceinte médiévale et figure sur la liste du patrimoine national. Elle se trouve sur la montée à travers la vieille ville et s'associe naturellement à la casbah et au musée de Bordj Moussa pour une demi-journée de patrimoine.",
+        "short_reason": "Porte médiévale classée sur la montée de la vieille ville."
+      },
+      "ar": {
+        "description": "باب الفوقة أو الباب العلوي يحفظ جزءًا من سور العصور الوسطى، وهو مدرج في قائمة التراث الوطني. يقع على طريق الصعود عبر المدينة القديمة، ويتكامل مع القصبة ومتحف برج موسى في جولة تراثية لنصف يوم.",
+        "short_reason": "باب مصنف من العصور الوسطى على طريق المدينة القديمة."
+      },
+      "basis_source_ids": [
+        "wpfr"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-theatre-regional",
+      "en": {
+        "description": "The regional theatre on Boulevard Colonel Amirouche opened as the municipal theatre and now carries the name of playwright Abdelmalek Bouguermouh. It stages plays and concerts and hosts the city's international theatre festival, announced for 15–23 October in its 15th edition. Check the programme for evening shows.",
+        "short_reason": "The city's main stage for plays, concerts and the autumn theatre festival."
+      },
+      "fr": {
+        "description": "Le théâtre régional du boulevard Colonel-Amirouche, ancien théâtre municipal, porte le nom du dramaturge Abdelmalek Bouguermouh. Il accueille pièces et concerts ainsi que le Festival international du théâtre de Béjaïa, annoncé du 15 au 23 octobre pour sa 15e édition. Consultez le programme pour les soirées.",
+        "short_reason": "La grande scène de la ville : théâtre, concerts et festival d'automne."
+      },
+      "ar": {
+        "description": "المسرح الجهوي في شارع العقيد عميروش كان مسرحًا بلديًا، ويحمل اليوم اسم الكاتب المسرحي عبد المالك بوقرموح. يقدم عروضًا مسرحية وحفلات، ويستضيف المهرجان الدولي للمسرح الذي أُعلن عن دورته الخامسة عشرة من 15 إلى 23 أكتوبر. يُنصح بمراجعة البرنامج للعروض المسائية.",
+        "short_reason": "الخشبة الرئيسية في المدينة: مسرح وحفلات ومهرجان الخريف."
+      },
+      "basis_source_ids": [
+        "thea",
+        "kupi",
+        "thfest"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-lac-noir-akfadou",
+      "en": {
+        "description": "Lac Noir sits at about 1,250 m in the Akfadou forest above Adekar, its dark colour coming from the dense trees mirrored in the water. It is small, between one and three hectares, and can shrink in summer. A forest road leads there from the RN12, and the forest is a reintroduction area for the Barbary deer.",
+        "short_reason": "Small dark lake in deep Akfadou forest, a cool hiking goal."
+      },
+      "fr": {
+        "description": "Le lac Noir se trouve vers 1 250 m dans la forêt de l'Akfadou, au-dessus d'Adekar ; sa couleur sombre vient des arbres serrés qui s'y reflètent. Petit, d'un à trois hectares, il peut baisser en été. Une route forestière y mène depuis la RN12, et la forêt accueille un programme de réintroduction du cerf de Berbérie.",
+        "short_reason": "Petit lac sombre au cœur de l'Akfadou, but de randonnée au frais."
+      },
+      "ar": {
+        "description": "تقع البحيرة السوداء على ارتفاع نحو 1250 مترًا في غابة أكفادو فوق أدكار، ويأتي لونها الداكن من انعكاس الأشجار الكثيفة على مائها. مساحتها صغيرة بين هكتار وثلاثة، وقد تنحسر صيفًا. يصلها طريق غابي من الطريق الوطني 12، والغابة منطقة لإعادة توطين الأيل البربري.",
+        "short_reason": "بحيرة صغيرة داكنة في عمق غابة أكفادو، وجهة مشي منعشة."
+      },
+      "basis_source_ids": [
+        "a360l",
+        "a360ak"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-boulimat-beach",
+      "en": {
+        "description": "Boulimat is one of the two busiest beaches on the coast west of Béjaïa, close to the green Île des Pisans offshore. Older locals still call it Djerba. In high summer it fills completely and the coast road slows, so early mornings or shoulder-season days suit it best.",
+        "short_reason": "Popular west-coast beach facing the Île des Pisans."
+      },
+      "fr": {
+        "description": "Boulimat est l'une des deux plages les plus fréquentées de la côte ouest de Béjaïa, face à l'île des Pisans et sa végétation. Les anciens l'appellent encore Djerba. En plein été elle est comble et la route côtière ralentit : mieux vaut y aller tôt ou hors saison.",
+        "short_reason": "Plage prisée de la côte ouest, face à l'île des Pisans."
+      },
+      "ar": {
+        "description": "بوليماط من أكثر شاطئين ارتيادًا على الساحل الغربي لبجاية، قبالة جزيرة البيزيين الخضراء. وما يزال كبار السن يسمونها جربة. تمتلئ تمامًا في ذروة الصيف ويزدحم الطريق الساحلي، لذا يناسبها الصباح الباكر أو ما قبل الموسم وبعده.",
+        "short_reason": "شاطئ مقصود على الساحل الغربي قبالة جزيرة البيزيين."
+      },
+      "basis_source_ids": [
+        "a360b",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-tichy-beach",
+      "en": {
+        "description": "Tichy, about 15 km east of Béjaïa, has several kilometres of sandy beach and a seafront of shops and restaurants that comes alive in summer. The Hammadites beach is noted as family-friendly, and the hills behind offer walks through olive groves to perched villages. Spring and early autumn are quieter.",
+        "short_reason": "Long sandy beaches and a summer seafront east of Béjaïa."
+      },
+      "fr": {
+        "description": "À une quinzaine de kilomètres à l'est de Béjaïa, Tichy aligne plusieurs kilomètres de sable et un front de mer de commerces et de restaurants animé l'été. La plage des Hammadites est réputée familiale, et les collines offrent des balades entre oliviers et villages perchés. Printemps et début d'automne sont plus calmes.",
+        "short_reason": "Longues plages de sable et front de mer estival à l'est de Béjaïa."
+      },
+      "ar": {
+        "description": "تمتد شواطئ تيشي الرملية عدة كيلومترات على بعد نحو 15 كيلومترًا شرق بجاية، وتنشط واجهتها البحرية بالمحلات والمطاعم صيفًا. يُعرف شاطئ الحماديين بأنه مناسب للعائلات، وتتيح التلال خلفه مسارات بين أشجار الزيتون والقرى المعلقة. الربيع وبداية الخريف أهدأ.",
+        "short_reason": "شواطئ رملية طويلة وواجهة صيفية شرق بجاية."
+      },
+      "basis_source_ids": [
+        "wptic",
+        "rtt"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-hotel-les-hammadites",
+      "en": {
+        "description": "Les Hammadites is a 125-room beachfront hotel at Tichy with its own private beach, a restaurant serving local and international dishes from breakfast to dinner, and a bar and lounge. It works as a base for the east coast and as an evening stop after a day on the sand; check whether non-residents can use the bar.",
+        "short_reason": "Tichy beachfront hotel with private beach, restaurant and bar-lounge."
+      },
+      "fr": {
+        "description": "Les Hammadites est un hôtel de 125 chambres en bord de mer à Tichy, avec plage privée, restaurant de cuisine locale et internationale du petit-déjeuner au dîner, et un bar-salon. Base pratique pour la côte est et halte du soir après la plage ; vérifiez l'accès au bar pour les non-résidents.",
+        "short_reason": "Hôtel pieds dans l'eau à Tichy : plage privée, restaurant et bar-salon."
+      },
+      "ar": {
+        "description": "فندق الحماديين منشأة من 125 غرفة على شاطئ تيشي، له شاطئ خاص ومطعم يقدم أطباقًا محلية وعالمية من الفطور إلى العشاء، إضافة إلى صالة وبار. يصلح قاعدة لزيارة الساحل الشرقي ومحطة مسائية بعد يوم على الرمال، مع ضرورة التحقق من إمكانية دخول غير النزلاء.",
+        "short_reason": "فندق على شاطئ تيشي بشاطئ خاص ومطعم وصالة."
+      },
+      "basis_source_ids": [
+        "hotham"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-aokas-seafront",
+      "en": {
+        "description": "Aokas lies about 25 km east of Béjaïa on the Mediterranean. Its seaside promenade, known locally as the croisette, is lined with café terraces and faces the bay below Cap d'Aokas. It suits a slow afternoon or a coffee after the climb to the cape.",
+        "short_reason": "Seaside promenade and café terraces on the bay of Aokas."
+      },
+      "fr": {
+        "description": "Aokas s'étend à environ 25 km à l'est de Béjaïa, au bord de la Méditerranée. Sa promenade, surnommée la croisette, est bordée de terrasses de café face à la baie, sous le cap d'Aokas. Idéale pour un après-midi lent ou un café après la montée au cap.",
+        "short_reason": "Promenade et terrasses de café sur la baie d'Aokas."
+      },
+      "ar": {
+        "description": "تقع أوقاس على بعد نحو 25 كيلومترًا شرق بجاية على البحر المتوسط. يصطف على كورنيشها، المعروف محليًا بالكروازيت، عدد من المقاهي المطلة على الخليج أسفل رأس أوقاس. يناسب ظهيرة هادئة أو فنجان قهوة بعد الصعود إلى الرأس.",
+        "short_reason": "كورنيش ومقاهٍ مطلة على خليج أوقاس."
+      },
+      "basis_source_ids": [
+        "wpaok",
+        "a360ao"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-cap-aokas",
+      "en": {
+        "description": "Cap d'Aokas rises about 200 m above the bay, and a walk of nearly 3 km, around 30 minutes from the turn-off, reaches a view over most of the gulf. The headland is also the take-off point for paragliding flights that land on the beach below, a way of seeing the coast from the air.",
+        "short_reason": "Headland walk with a bay panorama, and paragliding down to the beach."
+      },
+      "fr": {
+        "description": "Le cap d'Aokas domine la baie d'environ 200 m : une montée de près de 3 km, une demi-heure depuis l'embranchement, mène à une vue sur presque tout le golfe. C'est aussi le point de décollage des vols en parapente qui se posent sur la plage, pour voir la côte d'en haut.",
+        "short_reason": "Montée au cap, panorama sur la baie et parapente jusqu'à la plage."
+      },
+      "ar": {
+        "description": "يرتفع رأس أوقاس نحو 200 متر فوق الخليج، ويقود مسار يقارب 3 كيلومترات، أي نحو 30 دقيقة من المنعطف، إلى إطلالة على معظم الخليج. وهو أيضًا نقطة انطلاق رحلات الطيران الشراعي التي تهبط على الشاطئ أسفله، لرؤية الساحل من الجو.",
+        "short_reason": "صعود إلى الرأس وإطلالة على الخليج وطيران شراعي نحو الشاطئ."
+      },
+      "basis_source_ids": [
+        "a360ao",
+        "vav",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-kefrida-falls",
+      "en": {
+        "description": "Three falls drop down the Kefrida stream about 4 km north of Taskriout, some 50 km from Béjaïa. The lowest, 44 m high and right beside the road, fans across the cliff into a small pool where people swim, with drink and sweet stalls nearby. The flow is strongest after the rainy season.",
+        "short_reason": "Roadside 44 m waterfall with a swimming pool at its foot."
+      },
+      "fr": {
+        "description": "Trois chutes dévalent l'oued Kefrida à environ 4 km au nord de Taskriout, à une cinquantaine de kilomètres de Béjaïa. La plus basse, haute de 44 m et au bord de la route, s'étale en éventail sur la falaise jusqu'à un petit bassin où l'on se baigne, avec des étals de boissons et de friandises. Débit maximal après la saison des pluies.",
+        "short_reason": "Cascade de 44 m au bord de la route, avec un bassin pour se baigner."
+      },
+      "ar": {
+        "description": "تنحدر ثلاثة شلالات على وادي كفريدة على بعد نحو 4 كيلومترات شمال تاسكريوت، وحوالي 50 كيلومترًا من بجاية. أدناها بارتفاع 44 مترًا بجانب الطريق، وتنبسط مياهه على الجرف نحو بركة صغيرة يسبح فيها الزوار، مع أكشاك للمشروبات والحلويات. يكون التدفق أقوى بعد موسم الأمطار.",
+        "short_reason": "شلال بارتفاع 44 مترًا بجانب الطريق مع بركة للسباحة."
+      },
+      "basis_source_ids": [
+        "kef",
+        "rtb"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-kherrata-gorges",
+      "en": {
+        "description": "The Agrioun river has cut a canyon several kilometres long through the Babors at Kherrata, and the RN9 between Béjaïa and Sétif runs along its walls on a road built into the cliff. The drive itself is the attraction, with views down into the gorge; stop only where it is safe to pull over.",
+        "short_reason": "Cliff-side road through a deep canyon on the way to Sétif."
+      },
+      "fr": {
+        "description": "L'oued Agrioun a creusé à Kherrata un canyon de plusieurs kilomètres dans les Babors, et la RN9 entre Béjaïa et Sétif longe ses parois sur une route taillée dans la falaise. Le trajet est en soi l'attraction, avec des vues plongeantes ; ne s'arrêter qu'aux endroits sûrs.",
+        "short_reason": "Route taillée dans la falaise à travers un canyon, vers Sétif."
+      },
+      "ar": {
+        "description": "شق وادي أقريون في خراطة أخدودًا يمتد عدة كيلومترات عبر جبال البابور، ويسير الطريق الوطني رقم 9 بين بجاية وسطيف على جدرانه في طريق محفور في الصخر. الطريق نفسه هو عامل الجذب، بإطلالات على عمق المضيق، مع التوقف في الأماكن الآمنة فقط.",
+        "short_reason": "طريق محفور في الجرف عبر مضيق عميق نحو سطيف."
+      },
+      "basis_source_ids": [
+        "rtk"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-kalaa-ait-abbas",
+      "en": {
+        "description": "The Kalâa of Ait Abbas was the citadel-capital of a 16th-century Kabyle kingdom, set on a rocky plateau near 1,000 m in the Bibans about 60 km south-west of Béjaïa. Largely destroyed during the 1871 revolt, it keeps ruins of a Hammadid fort and a rampart near the village entrance, where the road ends.",
+        "short_reason": "Ruined mountain capital of the Ait Abbas kingdom, high in the Bibans."
+      },
+      "fr": {
+        "description": "La Kalâa des Ath Abbas fut la citadelle-capitale d'un royaume kabyle du XVIe siècle, sur un plateau rocheux vers 1 000 m dans les Bibans, à une soixantaine de kilomètres au sud-ouest de Béjaïa. Presque détruite lors de la révolte de 1871, elle conserve les ruines d'un fort hammadide et un rempart à l'entrée du village, où s'arrête la route.",
+        "short_reason": "Capitale en ruine du royaume des Ath Abbas, en altitude dans les Bibans."
+      },
+      "ar": {
+        "description": "كانت قلعة بني عباس عاصمة محصنة لمملكة قبائلية في القرن السادس عشر، على هضبة صخرية بارتفاع نحو 1000 متر في جبال البيبان، على بعد نحو 60 كيلومترًا جنوب غرب بجاية. دُمّرت إلى حد كبير خلال ثورة 1871، وبقيت أطلال حصن حمادي وسور قرب مدخل القرية حيث ينتهي الطريق.",
+        "short_reason": "عاصمة جبلية مهدّمة لمملكة بني عباس في أعالي البيبان."
+      },
+      "basis_source_ids": [
+        "wpkal"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-hotel-de-letoile",
+      "en": {
+        "description": "The Hôtel de l'Étoile has overlooked Place Gueydon and the harbour for generations; Manuel Teixeira Gomes, a former president of Portugal exiled to Béjaïa in 1925, spent his last years here. It has 22 rooms, some facing the harbour, and a restaurant serving evening meals on reservation.",
+        "short_reason": "Historic hotel on Place Gueydon with harbour-view rooms."
+      },
+      "fr": {
+        "description": "L'Hôtel de l'Étoile domine la place Gueydon et le port depuis des générations ; Manuel Teixeira Gomes, ancien président portugais exilé à Béjaïa en 1925, y a fini ses jours. Il compte 22 chambres, dont certaines face au port, et un restaurant qui sert le dîner sur réservation.",
+        "short_reason": "Hôtel historique de la place Gueydon, chambres vue port."
+      },
+      "ar": {
+        "description": "يطل فندق النجمة على ساحة قيدون والميناء منذ أجيال، وقد قضى فيه مانويل تيشيرا غوميش، الرئيس البرتغالي الأسبق المنفي إلى بجاية عام 1925، سنواته الأخيرة. يضم 22 غرفة بعضها مطل على الميناء، ومطعمًا يقدم العشاء بالحجز المسبق.",
+        "short_reason": "فندق تاريخي في ساحة قيدون بغرف مطلة على الميناء."
+      },
+      "basis_source_ids": [
+        "etoile",
+        "va"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-ecomuseum-sidi-ahmed",
+      "en": {
+        "description": "On the Sidi Ahmed heights inside Gouraya park, this small ecomuseum presents the crafts and farming know-how of the Béjaïa region. It is open seven days a week, making it an easy indoor stop for families combining a park walk with something to learn.",
+        "short_reason": "Small park museum of local crafts and farming, open daily."
+      },
+      "fr": {
+        "description": "Sur les hauteurs de Sidi Ahmed, dans le parc de Gouraya, ce petit écomusée présente l'artisanat et les savoir-faire agricoles de la région. Ouvert sept jours sur sept, il offre aux familles une halte à l'abri qui complète une balade dans le parc.",
+        "short_reason": "Petit écomusée du parc sur l'artisanat et l'agriculture, ouvert tous les jours."
+      },
+      "ar": {
+        "description": "يعرض هذا المتحف البيئي الصغير على مرتفعات سيدي أحمد داخل حظيرة قوراية الحرف التقليدية والمعارف الفلاحية لمنطقة بجاية. يفتح أبوابه سبعة أيام في الأسبوع، فيشكل محطة داخلية سهلة للعائلات تكمّل جولة المشي في الحظيرة.",
+        "short_reason": "متحف صغير في الحظيرة للحرف والفلاحة المحلية، مفتوح يوميًا."
+      },
+      "basis_source_ids": [
+        "a360g"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-geology-museum",
+      "en": {
+        "description": "Opened in 2003 at Sidi Ouali near the sacred wood, the park's geology museum is reported to be the first of its kind in Algeria. It has two exhibition rooms, a specialist library and a conference room, and is generally open 9:00–16:00 on weekdays, mainly for school and university groups.",
+        "short_reason": "Algeria's first geology museum, inside Gouraya park."
+      },
+      "fr": {
+        "description": "Ouvert en 2003 à Sidi Ouali, près du Bois sacré, le musée de géologie du parc serait le premier du genre en Algérie. Il compte deux salles d'exposition, une bibliothèque spécialisée et une salle de conférences, et ouvre en général de 9 h à 16 h en semaine, surtout pour les groupes scolaires et universitaires.",
+        "short_reason": "Premier musée de géologie d'Algérie, dans le parc de Gouraya."
+      },
+      "ar": {
+        "description": "افتُتح متحف الجيولوجيا عام 2003 في سيدي والي قرب الغابة المقدسة، ويُقال إنه الأول من نوعه في الجزائر. يضم قاعتين للعرض ومكتبة متخصصة وقاعة محاضرات، ويفتح عادة من التاسعة إلى الرابعة أيام الأسبوع، أساسًا لأفواج التلاميذ والطلبة.",
+        "short_reason": "أول متحف للجيولوجيا في الجزائر، داخل حظيرة قوراية."
+      },
+      "basis_source_ids": [
+        "a360g"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-restaurant-le-phare",
+      "en": {
+        "description": "Restaurant Le Phare is a seafood restaurant listed at Cap Carbon, on the Gouraya side of the city. Reviewers single out the view of the lighthouse and the sea, well-seasoned fish and friendly service. It sits in the upper price tier, though reviewers call it good value. Parking is reported to be limited.",
+        "short_reason": "Seafood at Cap Carbon with a lighthouse and sea view; reviewers praise the fish and the service."
+      },
+      "fr": {
+        "description": "Le Phare est un restaurant de poisson et fruits de mer indiqué au cap Carbon, côté Gouraya. Les avis retiennent la vue sur le phare et la mer, un poisson bien assaisonné et un service aimable. Il se situe dans la gamme de prix haute, mais les clients le jugent d'un bon rapport qualité-prix. Le stationnement serait limité.",
+        "short_reason": "Poisson au cap Carbon face au phare et à la mer ; les avis saluent la cuisine et l'accueil."
+      },
+      "ar": {
+        "description": "مطعم لو فار مختص في الأسماك وثمار البحر، مُدرج في رأس كاربون من جهة قوراية. يُبرز المعلّقون إطلالته على المنارة والبحر، وتتبيل السمك الجيد، ولطف الخدمة. يقع ضمن الفئة السعرية المرتفعة، غير أن الزبائن يرونه مناسبًا لما يقدّمه. ويُذكر أن أماكن ركن السيارات محدودة.",
+        "short_reason": "أسماك في رأس كاربون بإطلالة على المنارة والبحر، مع إشادة بالطبخ والخدمة."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_fdm"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-restaurant-le-lido",
+      "en": {
+        "description": "Le Lido is a long-running seafood restaurant on Boulevard Amirouche in the city centre. A review lists fish soup at 450 DA, sardines at 800 DA and shrimp at 2,200–2,500 DA, alongside grilled skewers. It is an indoor, casual room. Recent reviews are mixed on quality.",
+        "short_reason": "Long-running seafood room on Boulevard Amirouche: fish soup, sardines and skewers at mid-range prices."
+      },
+      "fr": {
+        "description": "Le Lido est une adresse de poisson ancienne, sur le boulevard Amirouche en centre-ville. Un avis indique la soupe de poisson à 450 DA, les sardines à 800 DA et les crevettes entre 2 200 et 2 500 DA, avec aussi des brochettes grillées. La salle est simple et couverte. Les avis récents sont partagés sur la qualité.",
+        "short_reason": "Restaurant de poisson historique du boulevard Amirouche : soupe, sardines, brochettes à prix moyens."
+      },
+      "ar": {
+        "description": "مطعم لو ليدو من مطاعم الأسماك القديمة في شارع عميروش بوسط المدينة. يذكر أحد التعليقات أن حساء السمك بـ450 دج والسردين بـ800 دج والجمبري بين 2200 و2500 دج، إلى جانب أسياخ مشوية. القاعة داخلية وبسيطة. أما التقييمات الأخيرة فمتباينة بشأن الجودة.",
+        "short_reason": "مطعم أسماك قديم في شارع عميروش: حساء السمك والسردين والأسياخ بأسعار متوسطة."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_fdm"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-etoile-de-mer-tichy",
+      "en": {
+        "description": "Etoile de Mer is a family seafood restaurant on the N9 in Tichy, with a terrace above the waves and an indoor room. It is listed as open daily from 11:15 to 22:00 and sits in the budget tier. It ranks among the better-placed restaurants in the area on Winrouh.",
+        "short_reason": "Budget family seafood on the N9 in Tichy, with a terrace over the waves; open daily 11:15–22:00."
+      },
+      "fr": {
+        "description": "Etoile de Mer est un restaurant familial de poisson sur la N9 à Tichy, avec une terrasse au-dessus des vagues et une salle intérieure. Il est indiqué ouvert tous les jours de 11 h 15 à 22 h, dans la gamme petit budget. Sur Winrouh, il figure parmi les adresses les mieux classées du secteur.",
+        "short_reason": "Poisson en famille sur la N9 à Tichy, terrasse au-dessus des vagues ; tous les jours 11 h 15–22 h."
+      },
+      "ar": {
+        "description": "إتوال دو مير مطعم عائلي للأسماك على الطريق الوطني 9 في تيشي، له شرفة تطل مباشرة على الأمواج وقاعة داخلية. يُذكر أنه يفتح يوميًا من 11:15 إلى 22:00، وأسعاره في الفئة الاقتصادية. ويحتل مرتبة متقدمة بين مطاعم المنطقة على موقع Winrouh.",
+        "short_reason": "أسماك بأسعار معتدلة على الطريق 9 في تيشي مع شرفة فوق الأمواج؛ يوميًا 11:15–22:00."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_all"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-sirene-bleu-tichy",
+      "en": {
+        "description": "Sirène Bleu is a seaside fish restaurant in Tichy with tables by the water and an air-conditioned room for the hottest hours. Prices are not posted; reviewers report around 2,000 DA a head for a fish dinner and suggest asking for a quote before ordering. Reviews are mixed.",
+        "short_reason": "Tichy fish restaurant with tables by the water; reported around 2,000 DA a head, ask for a quote first."
+      },
+      "fr": {
+        "description": "Sirène Bleu est un restaurant de poisson en bord de mer à Tichy, avec des tables près de l'eau et une salle climatisée pour les heures chaudes. Les prix ne sont pas affichés : les clients évoquent environ 2 000 DA par personne pour un dîner de poisson et conseillent de demander le prix avant de commander. Les avis sont partagés.",
+        "short_reason": "Poisson les pieds presque dans l'eau à Tichy ; environ 2 000 DA par personne selon les avis."
+      },
+      "ar": {
+        "description": "سيران بلو مطعم أسماك على شاطئ تيشي، فيه طاولات قرب الماء وقاعة مكيّفة لساعات الحر. الأسعار غير معلّقة، ويذكر الزبائن أن عشاء السمك يكلّف نحو 2000 دج للشخص، وينصحون بالسؤال عن السعر قبل الطلب. التقييمات متباينة.",
+        "short_reason": "مطعم أسماك على شاطئ تيشي؛ يُذكر أن العشاء نحو 2000 دج للشخص، ويُستحسن السؤال عن السعر أولًا."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_all"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-house-of-burgers",
+      "en": {
+        "description": "House Of Burgers on Rue Boudechicha Tahar has more than 300 reviews on Winrouh, which praise flavourful burgers and a relaxed room that suits families. Prices are in the budget tier. It is listed as open Saturday to Thursday 11:00–23:00 and Friday 17:00–23:00. One review notes there is no children's menu.",
+        "short_reason": "Budget burger house with 300+ reviews, a relaxed family-friendly room and service until 23:00."
+      },
+      "fr": {
+        "description": "House Of Burgers, rue Boudechicha Tahar, compte plus de 300 avis sur Winrouh, qui saluent des burgers savoureux et une salle détendue où les familles se sentent à l'aise. Les prix restent modestes. Horaires indiqués : du samedi au jeudi 11 h–23 h, le vendredi 17 h–23 h. Un avis signale l'absence de menu enfant.",
+        "short_reason": "Burgers à petit prix, plus de 300 avis, salle détendue et familiale, ouvert jusqu'à 23 h."
+      },
+      "ar": {
+        "description": "يضم هاوس أوف برغرز في شارع بودشيشة الطاهر أكثر من 300 تعليق على Winrouh، تُشيد بنكهة البرغر وبقاعة هادئة تناسب العائلات. الأسعار اقتصادية. المواعيد المذكورة: من السبت إلى الخميس 11:00–23:00، والجمعة 17:00–23:00. ويشير أحد التعليقات إلى عدم وجود قائمة للأطفال.",
+        "short_reason": "برغر بأسعار معتدلة وأكثر من 300 تعليق، في قاعة مريحة للعائلات، مفتوح حتى 23:00."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_all"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-maison-dolce",
+      "en": {
+        "description": "Maison Dolce is a small dessert house in the west of the city, ranked first among Béjaïa's cafés on Winrouh. It is known for entremets such as lemon bûche and crème brûlée. The room is cosy and indoor, with no terrace. Listed hours run Saturday to Thursday 09:00–01:00 and Friday 15:00–01:00.",
+        "short_reason": "Small dessert house known for entremets like lemon bûche and crème brûlée; open until 01:00."
+      },
+      "fr": {
+        "description": "Maison Dolce est une petite maison de desserts dans l'ouest de la ville, classée première des cafés de Béjaïa sur Winrouh. On y vient pour les entremets, comme la bûche au citron ou la crème brûlée. La salle est intime, sans terrasse. Horaires indiqués : samedi–jeudi 9 h–1 h, vendredi 15 h–1 h.",
+        "short_reason": "Petite maison d'entremets (bûche citron, crème brûlée), ouverte jusqu'à 1 h du matin."
+      },
+      "ar": {
+        "description": "ميزون دولتشي محل حلويات صغير غرب المدينة، يتصدّر مقاهي بجاية على موقع Winrouh. يشتهر بالحلويات الفاخرة مثل جذع الليمون والكريم بروليه. القاعة داخلية دافئة ولا شرفة فيها. المواعيد المذكورة: من السبت إلى الخميس 09:00–01:00، والجمعة 15:00–01:00.",
+        "short_reason": "محل حلويات صغير يشتهر بجذع الليمون والكريم بروليه، مفتوح حتى الواحدة ليلًا."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_cafe"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-loiseau-bleu-akbou",
+      "en": {
+        "description": "L'oiseau Bleu is an air-conditioned pizzeria-restaurant in Akbou with nearly 300 reviews. Diners cite careful presentation, veal méchoui and chocolate fondant. Prices are in the budget tier. It is listed as open Monday 10:30–22:00 and Tuesday to Thursday, Saturday and Sunday 10:00–22:00, closed on Friday.",
+        "short_reason": "Air-conditioned Akbou pizzeria-restaurant cited for veal méchoui and chocolate fondant; closed Fridays."
+      },
+      "fr": {
+        "description": "L'oiseau Bleu est une pizzeria-restaurant climatisée d'Akbou, avec près de 300 avis. Les clients citent une présentation soignée, le méchoui de veau et le fondant au chocolat. Les prix sont modestes. Horaires indiqués : lundi 10 h 30–22 h, mardi à jeudi, samedi et dimanche 10 h–22 h ; fermé le vendredi.",
+        "short_reason": "Pizzeria-restaurant climatisée à Akbou : méchoui de veau, fondant au chocolat ; fermée le vendredi."
+      },
+      "ar": {
+        "description": "لوازو بلو مطعم وبيتزيريا مكيّف في أقبو، يحمل قرابة 300 تعليق. يذكر الزبائن العناية بتقديم الأطباق، ومشوي لحم العجل، وكعكة الشوكولاتة الذائبة. الأسعار اقتصادية. المواعيد المذكورة: الاثنين 10:30–22:00، والثلاثاء إلى الخميس والسبت والأحد 10:00–22:00، ومغلق يوم الجمعة.",
+        "short_reason": "بيتزيريا ومطعم مكيّف في أقبو، يُذكر بمشوي العجل وفوندان الشوكولاتة؛ مغلق الجمعة."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_all"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-la-fabrik-akbou",
+      "en": {
+        "description": "La Fabrik is a restaurant in Akbou with an upstairs dining room. Reviewers praise the décor and the professional staff. The menu combines seafood with local and international dishes, at mid-range prices. The setting is quiet, which suits family meals, couples and business lunches.",
+        "short_reason": "Quiet Akbou restaurant with an upstairs room, praised for décor and staff; seafood plus local dishes."
+      },
+      "fr": {
+        "description": "La Fabrik est un restaurant d'Akbou doté d'une salle à l'étage. Les avis apprécient la décoration et le sérieux du personnel. La carte associe produits de la mer, plats locaux et internationaux, à prix moyens. Le cadre calme convient aux repas de famille, aux couples comme aux déjeuners d'affaires.",
+        "short_reason": "Salle à l'étage au calme à Akbou, décor et service salués ; poisson et cuisine locale."
+      },
+      "ar": {
+        "description": "لا فابريك مطعم في أقبو بقاعة طعام في الطابق العلوي. يُثني المعلّقون على الديكور واحترافية العاملين. تجمع القائمة بين ثمار البحر وأطباق محلية وعالمية بأسعار متوسطة. والأجواء هادئة تناسب العائلات والأزواج ووجبات العمل.",
+        "short_reason": "مطعم هادئ في أقبو بقاعة علوية، يُشاد بديكوره وخدمته؛ أسماك وأطباق محلية."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_fdm"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-auberge-mimosa-ouzellaguen",
+      "en": {
+        "description": "Auberge Mimosa is a hotel-restaurant at Ighzer Amokrane, Ouzellaguen, in the Soummam valley. It is known for couscous and regional Algerian dishes and is also used for family receptions. Its directory page gives two sets of hours, 11:30–23:00 and 06:00–22:00 daily, so call ahead.",
+        "short_reason": "Soummam valley hotel-restaurant known for couscous and regional Algerian dishes, also used for receptions."
+      },
+      "fr": {
+        "description": "L'Auberge Mimosa est un hôtel-restaurant d'Ighzer Amokrane, à Ouzellaguen, dans la vallée de la Soummam. On la connaît pour son couscous et ses plats régionaux, et elle accueille aussi des réceptions familiales. Sa fiche annonce deux horaires différents, 11 h 30–23 h et 6 h–22 h, mieux vaut appeler avant.",
+        "short_reason": "Hôtel-restaurant de la vallée de la Soummam réputé pour son couscous et ses plats régionaux."
+      },
+      "ar": {
+        "description": "أوبيرج ميموزا فندق ومطعم في إغزر أمقران بأوزلاقن، في وادي الصومام. يُعرف بالكسكس والأطباق الجزائرية الجهوية، ويستقبل أيضًا الأفراح والمناسبات العائلية. تذكر صفحته موعدين مختلفين يوميًا، 11:30–23:00 و06:00–22:00، لذا يُستحسن الاتصال مسبقًا.",
+        "short_reason": "فندق ومطعم في وادي الصومام معروف بالكسكس والأطباق الجهوية، ويستقبل المناسبات العائلية."
+      },
+      "basis_source_ids": [
+        "wrp",
+        "wr_all"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-mouradi-et-fils",
+      "en": {
+        "description": "Mouradi et Fils is a small family restaurant on the Route de la Briqueterie, near Hôtel du Lac. It serves fish and kid-goat méchoui in a traditional style, and Petit Futé places it in the mid-range price band. A practical choice for a local meal outside the centre.",
+        "short_reason": "Small family restaurant near Hôtel du Lac serving fish and kid-goat méchoui in a traditional style."
+      },
+      "fr": {
+        "description": "Mouradi et Fils est un petit restaurant familial de la route de la Briqueterie, près de l'Hôtel du Lac. On y sert du poisson et du méchoui de chevreau à l'ancienne ; le Petit Futé le classe dans la gamme de prix moyenne. Une adresse simple pour un repas local hors du centre.",
+        "short_reason": "Petite table familiale près de l'Hôtel du Lac : poisson et méchoui de chevreau à l'ancienne."
+      },
+      "ar": {
+        "description": "مرادي وأبناؤه مطعم عائلي صغير على طريق لابريكتري قرب فندق البحيرة. يقدّم السمك ومشوي الجدي على الطريقة التقليدية، ويصنّفه دليل Petit Futé ضمن الأسعار المتوسطة. خيار عملي لوجبة محلية خارج وسط المدينة.",
+        "short_reason": "مطعم عائلي صغير قرب فندق البحيرة يقدّم السمك ومشوي الجدي على الطريقة التقليدية."
+      },
+      "basis_source_ids": [
+        "pf",
+        "evr"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-restaurant-atbaq",
+      "en": {
+        "description": "Atbaq is a small family restaurant in the Naceria district, run by a Kabyle woman and her daughters. The cooking is home-style Algerian, served at midday, and Petit Futé lists it in the budget band. It suits travellers who want a simple, homely lunch.",
+        "short_reason": "Budget home-style Algerian lunches at a small Naceria restaurant run by a Kabyle woman and her daughters."
+      },
+      "fr": {
+        "description": "Atbaq est un petit restaurant familial du quartier Naceria, tenu par une Kabyle et ses filles. La cuisine est algérienne et maison, servie à midi, et le Petit Futé le range dans la catégorie petit budget. Une adresse pour un déjeuner simple, comme à la maison.",
+        "short_reason": "Déjeuner algérien fait maison à Naceria, chez une Kabyle et ses filles ; petit budget."
+      },
+      "ar": {
+        "description": "أطباق مطعم عائلي صغير في حي الناصرية، تديره سيدة قبائلية وبناتها. يقدّم طبخًا جزائريًا منزليًا وقت الغداء، ويصنّفه دليل Petit Futé ضمن الأسعار الاقتصادية. يناسب من يبحث عن غداء بسيط بنكهة البيت.",
+        "short_reason": "غداء جزائري منزلي في الناصرية لدى سيدة قبائلية وبناتها، بأسعار اقتصادية."
+      },
+      "basis_source_ids": [
+        "pf",
+        "evr"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-restaurant-la-citadelle",
+      "en": {
+        "description": "La Citadelle is a traditional Algerian restaurant about 400 m from the city centre, listed on Evendo and Trip.com. Little else is published about it, but its position makes it an easy dinner stop after a walk through the old town and Place Gueydon.",
+        "short_reason": "Traditional Algerian restaurant about 400 m from the centre, close to the old town."
+      },
+      "fr": {
+        "description": "La Citadelle est un restaurant de cuisine algérienne traditionnelle situé à environ 400 m du centre-ville, référencé sur Evendo et Trip.com. Les informations publiées sont rares, mais sa position en fait une étape pratique pour dîner après une promenade dans la vieille ville et sur la place Gueydon.",
+        "short_reason": "Cuisine algérienne traditionnelle à 400 m du centre, près de la vieille ville."
+      },
+      "ar": {
+        "description": "لا سيتاديل مطعم للمأكولات الجزائرية التقليدية على بعد نحو 400 متر من وسط المدينة، مُدرج في Evendo وTrip.com. المعلومات المنشورة عنه قليلة، لكن موقعه يجعله محطة سهلة للعشاء بعد جولة في المدينة القديمة وساحة قيدون.",
+        "short_reason": "مطعم جزائري تقليدي على بعد 400 متر من الوسط، قرب المدينة القديمة."
+      },
+      "basis_source_ids": [
+        "evr",
+        "tc"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-maison-lopera",
+      "en": {
+        "description": "Maison L'Opéra is a large bakery and pâtisserie in the Troisième quartier, with more than 1,400 Google reviews according to Kupi. It covers breakfast pastries through to celebration cakes. Listed hours are Saturday to Thursday 10:00–22:00; it is closed on Friday.",
+        "short_reason": "Large Troisième quartier bakery-pâtisserie with 1,400+ Google reviews; open 10:00–22:00, closed Friday."
+      },
+      "fr": {
+        "description": "La Maison L'Opéra est une grande boulangerie-pâtisserie du Troisième quartier, avec plus de 1 400 avis Google selon Kupi. On y trouve aussi bien les viennoiseries du matin que les gâteaux de fête. Horaires indiqués : du samedi au jeudi, 10 h–22 h ; fermée le vendredi.",
+        "short_reason": "Grande boulangerie-pâtisserie du Troisième quartier, 1 400 avis ; 10 h–22 h, fermée le vendredi."
+      },
+      "ar": {
+        "description": "ميزون لوبرا مخبزة ومحل حلويات كبير في الحي الثالث، يحمل أكثر من 1400 تقييم على غوغل بحسب موقع Kupi. يقدّم معجنات الصباح وكعكات المناسبات. المواعيد المذكورة: من السبت إلى الخميس 10:00–22:00، ومغلق يوم الجمعة.",
+        "short_reason": "مخبزة وحلويات كبيرة في الحي الثالث بأكثر من 1400 تقييم؛ 10:00–22:00، مغلقة الجمعة."
+      },
+      "basis_source_ids": [
+        "kupi",
+        "wr_cafe",
+        "wl"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-raya-tichy",
+      "en": {
+        "description": "Raya Tichy is a beach hotel in Tichy rated 7.8/10 on Expedia. It has a pool area, direct access to a sandy beach and in-house amenities including a sauna. Expedia showed rooms from about $46 a night for January 2027, which places it in the mid-range for the coast.",
+        "short_reason": "Tichy beach hotel with a pool area, sandy beach and sauna, rated 7.8/10 on Expedia."
+      },
+      "fr": {
+        "description": "Raya Tichy est un hôtel de plage à Tichy, noté 7,8/10 sur Expedia. Il dispose d'un espace piscine, d'un accès à une plage de sable et de services sur place, dont un sauna. Expedia affichait des chambres à partir d'environ 46 $ la nuit pour janvier 2027, un tarif moyen pour la côte.",
+        "short_reason": "Hôtel de plage à Tichy avec piscine, plage de sable et sauna ; 7,8/10 sur Expedia."
+      },
+      "ar": {
+        "description": "راية تيشي فندق شاطئي في تيشي حاصل على 7.8 من 10 على إكسبيديا. يضم فضاءً للمسبح ومنفذًا إلى شاطئ رملي ومرافق داخلية منها الساونا. وقد عرض إكسبيديا الغرف بنحو 46 دولارًا لليلة في جانفي 2027، وهو سعر متوسط على هذا الساحل.",
+        "short_reason": "فندق شاطئي في تيشي بمسبح وشاطئ رملي وساونا، بتقييم 7.8/10 على إكسبيديا."
+      },
+      "basis_source_ids": [
+        "hc",
+        "xp_pool",
+        "xp_aokas"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-capritour-tichy",
+      "en": {
+        "description": "Capritour is a holiday village west of Tichy with its own beach, named by Le Routard and in the Algerian press as a popular summer base. It works best in high season for families and couples who want to stay by the sea.",
+        "short_reason": "Holiday village west of Tichy with its own beach, a long-standing summer base on this coast."
+      },
+      "fr": {
+        "description": "Capritour est un village de vacances à l'ouest de Tichy, doté de sa propre plage, cité par Le Routard et la presse algérienne comme une adresse d'été prisée. Il convient surtout en haute saison, aux familles et aux couples qui veulent loger au bord de l'eau.",
+        "short_reason": "Village de vacances à l'ouest de Tichy, avec plage privée, adresse d'été connue."
+      },
+      "ar": {
+        "description": "كابريتور قرية سياحية غرب تيشي لها شاطئها الخاص، ذكرها دليل Routard والصحافة الجزائرية كوجهة صيفية مطلوبة. تناسب العائلات والأزواج الراغبين في الإقامة على البحر خلال موسم الاصطياف.",
+        "short_reason": "قرية سياحية غرب تيشي بشاطئ خاص، وجهة صيفية معروفة على هذا الساحل."
+      },
+      "basis_source_ids": [
+        "rt_tichy",
+        "tsa"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-auberge-thais-toudja",
+      "en": {
+        "description": "Auberge Thais is an inn on the Toudja coast west of Béjaïa, with a pool that looks over the sea. It is rated 7.0/10 on Expedia, which showed about $49 a night for January 2027. A quiet base for the western beaches and the coast road.",
+        "short_reason": "Inn on the Toudja coast with a sea-view pool, rated 7.0/10 on Expedia."
+      },
+      "fr": {
+        "description": "L'Auberge Thais est une auberge sur la côte de Toudja, à l'ouest de Béjaïa, avec une piscine tournée vers la mer. Elle est notée 7,0/10 sur Expedia, qui affichait environ 49 $ la nuit pour janvier 2027. Une base tranquille pour les plages de l'ouest et la route côtière.",
+        "short_reason": "Auberge de la côte de Toudja avec piscine face à la mer ; 7,0/10 sur Expedia."
+      },
+      "ar": {
+        "description": "أوبيرج تايس نُزل على ساحل توجة غرب بجاية، فيه مسبح يطل على البحر. يحمل تقييم 7.0 من 10 على إكسبيديا، الذي عرض سعرًا بنحو 49 دولارًا لليلة في جانفي 2027. قاعدة هادئة لزيارة الشواطئ الغربية والطريق الساحلي.",
+        "short_reason": "نُزل على ساحل توجة بمسبح مطل على البحر، بتقييم 7.0/10 على إكسبيديا."
+      },
+      "basis_source_ids": [
+        "hc",
+        "xp_ocean",
+        "xp_pool"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-atlantis-bejaia-aeroport",
+      "en": {
+        "description": "Hotel Atlantis Béjaïa Aéroport stands on the RN9 in the airport area of Tala Hamza. Forty-eight Expedia guests rate it 8.8/10. It has a glass-enclosed pool and a restaurant, and the beaches are a short drive away. Expedia showed about $91–101 a night for January 2027.",
+        "short_reason": "Airport-area hotel rated 8.8/10 by Expedia guests, with a glass-enclosed pool and a restaurant."
+      },
+      "fr": {
+        "description": "L'Hôtel Atlantis Béjaïa Aéroport se trouve sur la RN9, dans la zone de l'aéroport à Tala Hamza. Quarante-huit clients d'Expedia lui donnent 8,8/10. Il propose une piscine sous verrière et un restaurant, à quelques minutes en voiture des plages. Expedia affichait environ 91 à 101 $ la nuit pour janvier 2027.",
+        "short_reason": "Hôtel près de l'aéroport, 8,8/10 sur Expedia, piscine sous verrière et restaurant."
+      },
+      "ar": {
+        "description": "يقع فندق أتلانتيس بجاية المطار على الطريق الوطني 9 في منطقة المطار بتالة حمزة. منحه 48 نزيلًا على إكسبيديا تقييم 8.8 من 10. يضم مسبحًا مغطى بالزجاج ومطعمًا، والشواطئ على مسافة قصيرة بالسيارة. وعرض إكسبيديا نحو 91 إلى 101 دولار لليلة في جانفي 2027.",
+        "short_reason": "فندق قرب المطار بتقييم 8.8/10 على إكسبيديا، فيه مسبح زجاجي ومطعم."
+      },
+      "basis_source_ids": [
+        "xp_pool",
+        "xp_aokas",
+        "lm",
+        "trip"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-hotel-du-lac",
+      "en": {
+        "description": "Hôtel du Lac on the Route de la Briqueterie is one of the city's best-rated hotels, with 9.6/10 on Expedia and 9.8 on Trip.com. Guests praise the breakfasts, and an outdoor pool opens in season. Expedia showed about $61 a night for January 2027.",
+        "short_reason": "City hotel rated 9.6/10 on Expedia and 9.8 on Trip.com, with a seasonal outdoor pool and praised breakfasts."
+      },
+      "fr": {
+        "description": "L'Hôtel du Lac, route de la Briqueterie, compte parmi les hôtels les mieux notés de la ville : 9,6/10 sur Expedia et 9,8 sur Trip.com. Les clients saluent le petit-déjeuner, et une piscine extérieure ouvre en saison. Expedia affichait environ 61 $ la nuit pour janvier 2027.",
+        "short_reason": "Hôtel très bien noté (9,6 Expedia, 9,8 Trip.com), piscine extérieure en saison, bon petit-déjeuner."
+      },
+      "ar": {
+        "description": "فندق البحيرة على طريق لابريكتري من أعلى فنادق المدينة تقييمًا: 9.6 من 10 على إكسبيديا و9.8 على Trip.com. يُشيد النزلاء بوجبة الفطور، وفيه مسبح خارجي يفتح في الموسم. وعرض إكسبيديا نحو 61 دولارًا لليلة في جانفي 2027.",
+        "short_reason": "فندق بتقييم 9.6 على إكسبيديا و9.8 على Trip.com، بمسبح خارجي موسمي وفطور محل إشادة."
+      },
+      "basis_source_ids": [
+        "trip",
+        "xp_aokas",
+        "xp_pool",
+        "hc"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-hotel-cap-carbon",
+      "en": {
+        "description": "Hôtel Cap Carbon has an indoor pool and a dining room with sea views, and is rated 8.0/10 on Expedia. Expedia showed about $109 a night for January 2027, in the upper price band for the city. One reviewer mentions noise from neighbouring rooms.",
+        "short_reason": "Hotel with an indoor pool and a sea-view dining room, rated 8.0/10 on Expedia."
+      },
+      "fr": {
+        "description": "L'Hôtel Cap Carbon dispose d'une piscine couverte et d'une salle à manger avec vue sur la mer ; il est noté 8,0/10 sur Expedia. Le site affichait environ 109 $ la nuit pour janvier 2027, dans le haut de la fourchette locale. Un client signale du bruit venant des chambres voisines.",
+        "short_reason": "Hôtel avec piscine couverte et salle à manger face à la mer ; 8,0/10 sur Expedia."
+      },
+      "ar": {
+        "description": "فندق رأس كاربون فيه مسبح مغطى وقاعة طعام تطل على البحر، ويحمل تقييم 8.0 من 10 على إكسبيديا. وقد عرض الموقع نحو 109 دولارات لليلة في جانفي 2027، ضمن الفئة السعرية العليا في المدينة. ويذكر أحد النزلاء ضجيجًا من الغرف المجاورة.",
+        "short_reason": "فندق بمسبح مغطى وقاعة طعام مطلة على البحر، بتقييم 8.0/10 على إكسبيديا."
+      },
+      "basis_source_ids": [
+        "xp_pool",
+        "xp_aokas"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-hotel-du-nord",
+      "en": {
+        "description": "Hôtel du Nord is a city hotel rated 8.8/10 by 64 Expedia guests. It is listed with an outdoor pool, spa services and two restaurants, so a stay can include a swim and dinner without leaving the building. The sources do not give its exact address.",
+        "short_reason": "City hotel rated 8.8/10 by 64 Expedia guests, listed with an outdoor pool, spa and two restaurants."
+      },
+      "fr": {
+        "description": "L'Hôtel du Nord est un hôtel de ville noté 8,8/10 par 64 clients d'Expedia. Il est annoncé avec piscine extérieure, soins de spa et deux restaurants, de quoi nager et dîner sans quitter les lieux. Les sources ne précisent pas son adresse exacte.",
+        "short_reason": "Hôtel noté 8,8/10 par 64 clients Expedia : piscine extérieure, spa, deux restaurants."
+      },
+      "ar": {
+        "description": "فندق الشمال فندق داخل المدينة منحه 64 نزيلًا على إكسبيديا تقييم 8.8 من 10. يُذكر أنه يضم مسبحًا خارجيًا وخدمات سبا ومطعمين، فيمكن السباحة والعشاء دون مغادرة المكان. ولا تحدد المصادر عنوانه بدقة.",
+        "short_reason": "فندق بتقييم 8.8/10 من 64 نزيلًا على إكسبيديا، بمسبح خارجي وسبا ومطعمين."
+      },
+      "basis_source_ids": [
+        "xp_pool",
+        "xp_aokas"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-porte-sarrasine",
+      "en": {
+        "description": "Porte Sarrasine is a medieval gate in Béjaïa's old ramparts, one of the city's surviving Hammadid-era portals together with Bab El Bahr and Bab El Fouka. It is a public monument in the open air, best seen in the morning or afternoon as part of a walk along the old walls.",
+        "short_reason": "Medieval gate in the old ramparts, one of Béjaïa's surviving Hammadid-era portals; free to see."
+      },
+      "fr": {
+        "description": "La Porte Sarrasine est une porte médiévale des anciens remparts de Béjaïa, l'un des portails de l'époque hammadide encore debout, avec Bab El Bahr et Bab El Fouka. Monument public en plein air, elle se découvre le matin ou l'après-midi, au fil d'une promenade le long des vieux murs.",
+        "short_reason": "Porte médiévale des remparts, vestige de l'époque hammadide ; accès libre."
+      },
+      "ar": {
+        "description": "الباب الساراسيني بوابة من العصور الوسطى في أسوار بجاية القديمة، وهي من الأبواب الباقية من العهد الحمادي إلى جانب باب البحر وباب الفوقة. معلم عمومي في الهواء الطلق، تحسن زيارته صباحًا أو بعد الظهر ضمن جولة على امتداد الأسوار القديمة.",
+        "short_reason": "بوابة من العصور الوسطى في الأسوار القديمة، من آثار العهد الحمادي؛ زيارة حرة."
+      },
+      "basis_source_ids": [
+        "evp",
+        "idf"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-sidi-soufi-mosque",
+      "en": {
+        "description": "Sidi Soufi is a historic mosque and shrine in the lower town near the port, documented in France's INHA heritage inventory and in the Algerian press. It belongs to the religious heritage of the old town and is usually visited in the morning or afternoon, outside prayer times.",
+        "short_reason": "Historic mosque and shrine in the lower town, documented by the INHA heritage inventory."
+      },
+      "fr": {
+        "description": "Sidi Soufi est une mosquée et un sanctuaire historiques de la ville basse, près du port, documentés par l'inventaire patrimonial de l'INHA et par la presse algérienne. L'édifice fait partie du patrimoine religieux de la vieille ville ; on le visite plutôt le matin ou l'après-midi, en dehors des prières.",
+        "short_reason": "Mosquée et sanctuaire historiques de la ville basse, recensés par l'INHA."
+      },
+      "ar": {
+        "description": "مسجد سيدي صوفي مسجد وضريح تاريخيان في المدينة السفلى قرب الميناء، وثّقهما الجرد التراثي للمعهد الوطني الفرنسي لتاريخ الفن (INHA) والصحافة الجزائرية. يُعدّ جزءًا من التراث الديني للمدينة القديمة، وتكون زيارته عادةً صباحًا أو بعد الظهر خارج أوقات الصلاة.",
+        "short_reason": "مسجد وضريح تاريخيان في المدينة السفلى، موثّقان في جرد التراث."
+      },
+      "basis_source_ids": [
+        "inha",
+        "hz"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-great-mosque",
+      "en": {
+        "description": "The Great Mosque of Béjaïa is the city's historic congregational mosque, in the old town. It is documented on Wikipedia, and published details on visiting are limited. It fits into a morning or afternoon walk through the old quarter; visit outside prayer times.",
+        "short_reason": "The city's historic congregational mosque in the old town."
+      },
+      "fr": {
+        "description": "La Grande Mosquée de Béjaïa est la mosquée historique du vendredi de la ville, dans la vieille ville. Elle est documentée sur Wikipédia, et les informations publiées sur les visites sont rares. Elle s'intègre à une promenade matinale ou d'après-midi dans le vieux quartier, en dehors des heures de prière.",
+        "short_reason": "La mosquée historique du vendredi, au cœur de la vieille ville."
+      },
+      "ar": {
+        "description": "الجامع الكبير ببجاية هو المسجد الجامع التاريخي للمدينة، ويقع في المدينة القديمة. وثّقته ويكيبيديا، والمعلومات المنشورة حول الزيارة محدودة. يمكن إدراجه في جولة صباحية أو مسائية في الحي العتيق، مع مراعاة أوقات الصلاة.",
+        "short_reason": "المسجد الجامع التاريخي للمدينة، في قلب المدينة القديمة."
+      },
+      "basis_source_ids": [
+        "wp"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-cinematheque",
+      "en": {
+        "description": "The Cinémathèque de Béjaïa is the city-centre municipal film theatre. It runs screenings and retrospectives and hosts the annual Rencontres cinématographiques de Béjaïa, one of the country's established film meetings. An indoor option for an afternoon or evening, alone or with friends.",
+        "short_reason": "Municipal film theatre with screenings, retrospectives and the annual Rencontres cinématographiques de Béjaïa."
+      },
+      "fr": {
+        "description": "La Cinémathèque de Béjaïa est la salle municipale de cinéma du centre-ville. Elle propose projections et rétrospectives et accueille chaque année les Rencontres cinématographiques de Béjaïa, rendez-vous reconnu du cinéma en Algérie. Une sortie couverte pour l'après-midi ou le soir, seul ou entre amis.",
+        "short_reason": "Salle municipale : projections, rétrospectives et Rencontres cinématographiques de Béjaïa."
+      },
+      "ar": {
+        "description": "سينماتيك بجاية قاعة سينما بلدية في وسط المدينة، تنظّم عروضًا واستعادات لأعمال سينمائية، وتحتضن سنويًا اللقاءات السينمائية لبجاية، وهي من المواعيد السينمائية المعروفة في الجزائر. خيار داخلي لفترة بعد الظهر أو المساء، فرديًا أو مع الأصدقاء.",
+        "short_reason": "قاعة سينما بلدية تحتضن العروض واللقاءات السينمائية السنوية لبجاية."
+      },
+      "basis_source_ids": [
+        "a360",
+        "ra",
+        "aj"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-ifri-soummam-congress-museum",
+      "en": {
+        "description": "At Ifri, in Ouzellaguen, a museum and memorial mark the place where the FLN's Soummam Congress met on 20 August 1956. Large commemorations are held there each August. The press has also reported neglect of the congress house, so check its current state before a dedicated trip.",
+        "short_reason": "Museum and memorial at Ifri, where the FLN's Soummam Congress met on 20 August 1956."
+      },
+      "fr": {
+        "description": "À Ifri, dans la commune d'Ouzellaguen, un musée et un mémorial marquent le lieu où s'est tenu le congrès de la Soummam du FLN, le 20 août 1956. De grandes commémorations s'y déroulent chaque mois d'août. La presse a aussi signalé l'abandon de la maison du congrès : mieux vaut se renseigner avant d'y aller.",
+        "short_reason": "Musée et mémorial d'Ifri, lieu du congrès de la Soummam du 20 août 1956."
+      },
+      "ar": {
+        "description": "في إفري ببلدية أوزلاقن، يخلّد متحف ونصب تذكاري المكان الذي انعقد فيه مؤتمر الصومام لجبهة التحرير الوطني يوم 20 أوت 1956. وتُقام فيه احتفالات كبيرة كل شهر أوت. وقد أشارت الصحافة إلى إهمال بيت المؤتمر، لذا يُستحسن التحقق من حالته قبل الزيارة.",
+        "short_reason": "متحف ونصب إفري حيث انعقد مؤتمر الصومام في 20 أوت 1956."
+      },
+      "basis_source_ids": [
+        "a360",
+        "wp"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-tubusuctu-tiklat",
+      "en": {
+        "description": "At Tiklat, near El Kseur in the Soummam valley, lie the remains of Tubusuctu, a Roman colony founded for army veterans. The site is known above all for its large cisterns. It is an open-air visit in a rural setting, suited to a morning or afternoon on a valley day trip.",
+        "short_reason": "Remains of the Roman veterans' colony of Tubusuctu at Tiklat, known for its large cisterns."
+      },
+      "fr": {
+        "description": "À Tiklat, près d'El Kseur dans la vallée de la Soummam, subsistent les vestiges de Tubusuctu, colonie romaine fondée pour des vétérans de l'armée. Le site est surtout connu pour ses grandes citernes. La visite se fait en plein air, dans un cadre rural, le matin ou l'après-midi lors d'une journée dans la vallée.",
+        "short_reason": "Vestiges de la colonie romaine de Tubusuctu à Tiklat, connue pour ses grandes citernes."
+      },
+      "ar": {
+        "description": "في تيكلات قرب القصر بوادي الصومام، تقع بقايا توبوسوكتو، المستوطنة الرومانية التي أُسست لقدماء الجنود. ويشتهر الموقع خاصة بصهاريجه الكبيرة. الزيارة في الهواء الطلق وفي محيط ريفي، وتناسب الصباح أو بعد الظهر ضمن رحلة يومية في الوادي.",
+        "short_reason": "بقايا مستوطنة توبوسوكتو الرومانية في تيكلات، المعروفة بصهاريجها الكبيرة."
+      },
+      "basis_source_ids": [
+        "wp",
+        "pl"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-toudja-springs-aqueduct",
+      "en": {
+        "description": "Toudja is a mountain village west of Béjaïa known for its springs and orange groves. Its water fed the Roman aqueduct that once supplied Saldae, the ancient city beneath modern Béjaïa. A green, walkable stop from spring to autumn, with history and landscape in the same visit.",
+        "short_reason": "Mountain village of springs and orange groves, source of the Roman aqueduct that supplied Saldae."
+      },
+      "fr": {
+        "description": "Toudja est un village de montagne à l'ouest de Béjaïa, connu pour ses sources et ses orangeraies. Son eau alimentait l'aqueduc romain qui desservait Saldae, la cité antique sur laquelle s'élève Béjaïa. Une étape verte, à parcourir à pied du printemps à l'automne, entre histoire et paysage.",
+        "short_reason": "Village de sources et d'orangeraies, point de départ de l'aqueduc romain de Saldae."
+      },
+      "ar": {
+        "description": "توجة قرية جبلية غرب بجاية تشتهر بينابيعها وبساتين البرتقال. كانت مياهها تغذي القناة الرومانية التي زوّدت مدينة صلداي القديمة، الواقعة تحت بجاية الحالية. محطة خضراء تُزار سيرًا على الأقدام من الربيع إلى الخريف، تجمع بين التاريخ والطبيعة.",
+        "short_reason": "قرية الينابيع وبساتين البرتقال، منبع القناة الرومانية التي زوّدت صلداي."
+      },
+      "basis_source_ids": [
+        "wp",
+        "rq"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-parc-de-loisirs",
+      "en": {
+        "description": "The Parc de Loisirs is a family amusement park in town, with rides, games, shaded seating and a snack restaurant. It is rated 3.8 and suits young children and teenagers on an afternoon or evening out, including birthdays.",
+        "short_reason": "Town amusement park with rides, games, shaded seating and a snack restaurant, for families and birthdays."
+      },
+      "fr": {
+        "description": "Le Parc de Loisirs est un parc d'attractions familial en ville, avec manèges, jeux, coins ombragés et snack. Noté 3,8, il convient aux jeunes enfants comme aux adolescents pour un après-midi ou une soirée, anniversaire compris.",
+        "short_reason": "Parc d'attractions en ville : manèges, jeux, ombre et snack, pour familles et anniversaires."
+      },
+      "ar": {
+        "description": "حديقة التسلية حديقة ألعاب عائلية داخل المدينة، فيها ألعاب ميكانيكية وألعاب أخرى ومقاعد مظللة ومطعم للوجبات الخفيفة. تحمل تقييم 3.8، وتناسب الأطفال الصغار والمراهقين في فترة بعد الظهر أو المساء، بما في ذلك أعياد الميلاد.",
+        "short_reason": "حديقة ألعاب في المدينة بألعاب ومقاعد مظللة ومطعم خفيف، للعائلات وأعياد الميلاد."
+      },
+      "basis_source_ids": [
+        "rj",
+        "evp"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-plage-tighremt",
+      "en": {
+        "description": "Tighremt is a near-wild pebble beach on the western coast, toward Toudja, rated 9/10 by 73 reviewers. Kayak rental is available nearby. The large stones make it less suited to small children, but it is quiet and works well for couples, friends and solo swimmers in summer.",
+        "short_reason": "Quiet, near-wild pebble beach on the west coast, rated 9/10, with kayak rental nearby."
+      },
+      "fr": {
+        "description": "Tighremt est une plage de galets presque sauvage sur la côte ouest, vers Toudja, notée 9/10 par 73 visiteurs. On peut louer des kayaks à proximité. Les gros galets la rendent peu pratique pour les jeunes enfants, mais elle reste calme et convient aux couples, aux amis et aux nageurs solitaires en été.",
+        "short_reason": "Plage de galets presque sauvage sur la côte ouest, notée 9/10, kayaks à proximité."
+      },
+      "ar": {
+        "description": "تيغرمت شاطئ حصوي شبه بري على الساحل الغربي باتجاه توجة، منحه 73 زائرًا تقييم 9 من 10. يمكن استئجار قوارب الكاياك بالقرب منه. حجارته الكبيرة لا تناسب الأطفال الصغار، لكنه هادئ ويلائم الأزواج والأصدقاء ومن يسبح بمفرده صيفًا.",
+        "short_reason": "شاطئ حصوي شبه بري على الساحل الغربي بتقييم 9/10، مع كاياك قريب."
+      },
+      "basis_source_ids": [
+        "bs"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-plage-sahel",
+      "en": {
+        "description": "Sahel is a pebble cove on the western coast, rated 9.2/10 by 62 reviewers who describe it as picturesque and relaxing. Parking is some distance from the water, so expect a short walk. A calm summer swim for families, friends and couples.",
+        "short_reason": "Picturesque pebble cove on the west coast, rated 9.2/10; parking is a walk away."
+      },
+      "fr": {
+        "description": "Sahel est une crique de galets de la côte ouest, notée 9,2/10 par 62 visiteurs qui la jugent pittoresque et reposante. Le parking est à quelque distance de l'eau, il faut donc marcher un peu. Une baignade d'été au calme, en famille, entre amis ou à deux.",
+        "short_reason": "Crique de galets pittoresque sur la côte ouest, notée 9,2/10 ; parking un peu éloigné."
+      },
+      "ar": {
+        "description": "الساحل خليج صغير حصوي على الساحل الغربي، منحه 62 زائرًا تقييم 9.2 من 10 ووصفوه بالجميل والمريح. موقف السيارات بعيد قليلًا عن الماء، فيلزم مشي قصير. مكان هادئ للسباحة صيفًا مع العائلة أو الأصدقاء أو الشريك.",
+        "short_reason": "خليج حصوي جميل على الساحل الغربي بتقييم 9.2/10؛ الموقف على مسافة مشي."
+      },
+      "basis_source_ids": [
+        "bs"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-plage-melbou",
+      "en": {
+        "description": "Melbou beach is a long stretch of sand at Melbou, near Souk El Tenine on the eastern coast. It has parking and kayak hire and is rated 8/10 by 108 reviewers. The size and facilities make it a straightforward summer day for families and groups of friends.",
+        "short_reason": "Long sandy beach at Melbou with parking and kayak hire, rated 8/10 by 108 reviewers."
+      },
+      "fr": {
+        "description": "La plage de Melbou est une longue étendue de sable près de Souk El Tenine, sur la côte est. Elle dispose d'un parking et d'une location de kayaks, et 108 visiteurs lui donnent 8/10. Sa taille et ses équipements en font une journée d'été simple pour les familles et les groupes d'amis.",
+        "short_reason": "Longue plage de sable à Melbou, parking et kayaks, notée 8/10 par 108 visiteurs."
+      },
+      "ar": {
+        "description": "شاطئ ملبو امتداد رملي طويل قرب سوق الإثنين على الساحل الشرقي. يتوفر على موقف للسيارات وكراء قوارب الكاياك، ومنحه 108 زوار تقييم 8 من 10. اتساعه ومرافقه يجعلانه خيارًا سهلًا ليوم صيفي مع العائلة أو الأصدقاء.",
+        "short_reason": "شاطئ رملي طويل في ملبو بموقف وكاياك، بتقييم 8/10 من 108 زوار."
+      },
+      "basis_source_ids": [
+        "bs"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-tala-ilef-boat-trips",
+      "en": {
+        "description": "Tala Ilef is a small port west of the city where boat trips leave for Île de Nizla, the sea caves and Cap Carbon. Sea kayaks and jet-skis can also be hired. Reported prices are about 2,000 DA for 2.5–3 hours of kayaking, jet-ski from 15,000 DA and boat trips from 20,000 DA; confirm before booking.",
+        "short_reason": "Small west-coast port for boat trips to Île de Nizla, sea caves and Cap Carbon, plus kayak and jet-ski hire."
+      },
+      "fr": {
+        "description": "Tala Ilef est un petit port à l'ouest de la ville, d'où partent des sorties en bateau vers l'île de Nizla, les grottes marines et le cap Carbon. On y loue aussi kayaks de mer et jet-skis. Tarifs rapportés : environ 2 000 DA pour 2 h 30 à 3 h de kayak, jet-ski dès 15 000 DA, bateau dès 20 000 DA ; à confirmer avant de réserver.",
+        "short_reason": "Petit port de la côte ouest : bateau vers Nizla, grottes et cap Carbon, kayak et jet-ski."
+      },
+      "ar": {
+        "description": "تالا إيلف ميناء صغير غرب المدينة تنطلق منه رحلات بالقارب نحو جزيرة نزلة والمغارات البحرية ورأس كاربون، ويمكن فيه أيضًا استئجار قوارب الكاياك والدراجات المائية. الأسعار المتداولة: نحو 2000 دج لساعتين ونصف إلى ثلاث ساعات من الكاياك، والدراجة المائية من 15000 دج، والقارب من 20000 دج؛ يُستحسن التأكد قبل الحجز.",
+        "short_reason": "ميناء صغير غربًا لرحلات القارب نحو نزلة والمغارات ورأس كاربون، مع كاياك ودراجات مائية."
+      },
+      "basis_source_ids": [
+        "mag"
+      ]
+    },
+    {
+      "place_id": "dz-bejaia-tizi-n-berber",
+      "en": {
+        "description": "Tizi N'Berber is a mountain commune east of Tichy, above the Aokas coast. It offers hiking and wide, green landscapes looking down to the sea. Best from spring to autumn, in the morning or afternoon, for walkers, photographers and groups of friends.",
+        "short_reason": "Mountain commune east of Tichy with hiking and wide views above the Aokas coast."
+      },
+      "fr": {
+        "description": "Tizi N'Berber est une commune de montagne à l'est de Tichy, au-dessus de la côte d'Aokas. On y randonne au milieu de paysages verts et ouverts qui descendent vers la mer. À privilégier du printemps à l'automne, le matin ou l'après-midi, pour les marcheurs, les photographes et les groupes d'amis.",
+        "short_reason": "Commune de montagne à l'est de Tichy : randonnée et larges vues sur la côte d'Aokas."
+      },
+      "ar": {
+        "description": "تيزي نبربر بلدية جبلية شرق تيشي تطل على ساحل أوقاس. توفر مسارات للمشي ومناظر خضراء واسعة تنحدر نحو البحر. أفضل وقت لزيارتها من الربيع إلى الخريف، صباحًا أو بعد الظهر، لهواة المشي والتصوير ومجموعات الأصدقاء.",
+        "short_reason": "بلدية جبلية شرق تيشي للمشي ومناظر واسعة فوق ساحل أوقاس."
+      },
+      "basis_source_ids": [
+        "rt_tichy",
+        "tc"
+      ]
+    }
+  ]
 }

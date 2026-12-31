@@ -2,7 +2,7 @@
  "theme": "family",
  "generated": "2026-12-31",
  "source": "combinations/cities/*.json",
- "count": 32,
+ "count": 60,
  "records": [
   {
    "id": "combo-algiers-family-hamma-memorial-sablettes",
@@ -95,6 +95,261 @@
    "needs_verification": [
     "Jardin d'Essai hours and fee",
     "cable car service"
+   ]
+  },
+  {
+   "id": "combo-algiers-birthday-teri-park-taj-mahal-tmv",
+   "title": "Birthday in Chéraga: Teri Park, Indian dinner, then a film",
+   "title_fr": "Anniversaire à Chéraga : Teri Park, dîner indien puis cinéma",
+   "title_ar": "عيد ميلاد في الشراقة: تيري بارك، عشاء هندي ثم السينما",
+   "city": "algiers",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families",
+    "birthdays"
+   ],
+   "memorable_because": "Rides and the 4D theatre at one of the capital’s biggest indoor parks, then a decorated Indian dining room and a late screening.",
+   "why_it_works": "All three stops are in Chéraga within a few kilometres, indoors and weather-proof; the park burns energy, the restaurant suits a group table, and the multiplex closes the night.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 403,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-teri-park-cheraga",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 0.63,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-fantasia-land",
+      "dz-algiers-megakart-cheraga"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-taj-mahal-cheraga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 0.52,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-casbah-istanbul-ben-aknoun"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-tmv-cinemas-garden-city",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Teri Park uses a prepaid play card; no ride, menu or ticket prices found."
+   },
+   "transport": "Car or taxi between stops (all in Chéraga). Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours found for Teri Park, Taj Mahal Chéraga or TMV screen times."
+   },
+   "weather_note": "Fully indoor.",
+   "alternatives_note": "Fantasia Land or MégaKart Chéraga can replace Teri Park for older groups.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Teri Park hours and card prices",
+    "TMV screening times",
+    "restaurant booking for groups"
+   ]
+  },
+  {
+   "id": "combo-algiers-west-coast-madrague-cercle-frenchy",
+   "title": "La Madrague port at golden hour, seafood, then ice cream",
+   "title_fr": "Port de La Madrague à l'heure dorée, fruits de mer puis glace",
+   "title_ar": "ميناء لامادراغ عند الغروب، مأكولات بحرية ثم مثلجات",
+   "city": "algiers",
+   "template_ids": [
+    "romantic-sunset",
+    "friends-relaxed-evening",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "memorable_because": "Fishing boats and the small beach at La Madrague as the sun drops over the western coast, then the day’s catch on a terrace.",
+   "why_it_works": "Everything is on the Aïn Benian waterfront: a walk around the port, dinner at a seafood restaurant that cooks the daily catch, and a dessert café on the port road.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 214,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-port-la-madrague-el-djamila",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.28,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-cercle-nautique-ain-benian",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.35,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-algiers-noor-el-hani-la-madrague",
+      "dz-algiers-mercure-olivetto"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-frenchy-ain-benian",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cercle Nautique described as above-average prices; no figures."
+   },
+   "transport": "Car or taxi to Aïn Benian (about 15 km west of the centre); then on foot. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for the three stops."
+   },
+   "weather_note": "Outdoor port walk; on wind or rain go straight to dinner.",
+   "alternatives_note": "Noor El Hani La Madrague (on the port) or Olivetto at the Mercure replace dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Cercle Nautique hours",
+    "Frenchy closing time",
+    "parking at the port"
+   ]
+  },
+  {
+   "id": "combo-algiers-family-djamaa-wheel-sablettes",
+   "title": "Family afternoon: Djamaa El Djazaïr, the big wheel and the Sablettes",
+   "title_fr": "Après-midi en famille : Djamaa El Djazaïr, la grande roue et les Sablettes",
+   "title_ar": "مساء عائلي: جامع الجزائر، العجلة الكبيرة والصابلات",
+   "city": "algiers",
+   "template_ids": [
+    "family-young-children",
+    "family-multigenerational",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "memorable_because": "The world’s tallest minaret, then a ride on the giant wheel over the bay and crêpes on the seafront.",
+   "why_it_works": "The mosque and the Sablettes promenade face the same stretch of bay; the wheel and the crêpe café sit on the promenade, so children walk, ride and eat without long transfers.",
+   "start_time": "15:30",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 251,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-algiers-djamaa-el-djazair",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 2.73,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-algiers-grande-roue-dalger",
+     "role": "activity",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.66,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-algiers-sablettes-promenade",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.74,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-algiers-gofrino-sablettes",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No wheel ticket or café prices found."
+   },
+   "transport": "Taxi between the mosque and the Sablettes (short coastal hop); then on foot. Distances are straight-line (haversine) between record pins, most of them approximate (neighbourhood level); minutes are rough estimates (walk ~13 min/km, taxi ~2.5 min/km + 5).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sablettes promenade open 24 hours (directory); wheel and mosque visiting hours not found."
+   },
+   "weather_note": "Mostly outdoor; windy days make the wheel less pleasant.",
+   "alternatives_note": "Jardin d’Essai suits a cooler or greener version of the day.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Grande Roue opening hours and ticket price",
+    "Djamaa El Djazaïr visiting hours for non-worshippers"
    ]
   },
   {
@@ -311,6 +566,247 @@
    ]
   },
   {
+   "id": "combo-annaba-w2-saint-cloud-corniche-poolbar",
+   "title": "Saint-Cloud beach, corniche walk, Sheraton pool bar and Feast",
+   "title_fr": "Plage Saint-Cloud, corniche, pool bar et Feast",
+   "title_ar": "شاطئ سان كلو والكورنيش ثم بار المسبح وفيست",
+   "city": "annaba",
+   "template_ids": [
+    "friends-relaxed-evening",
+    "family-teenagers",
+    "tourism-one-day"
+   ],
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "The whole evening stays within walking distance of the sea.",
+   "why_it_works": "A city beach, the evening promenade where families walk after the heat, then a drink and dinner in the hotel.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 393,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-saint-cloud-beach",
+     "role": "opener",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-annaba-rizzi-amor-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-corniche",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-sheraton-pool-bar",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-feast",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; Sheraton prices unpublished"
+   },
+   "transport": "On foot along the seafront boulevard (distances not computed: no pins for the beach and corniche).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Pool Bar daily 10:00–23:30; Feast daily 06:30–23:30 (official)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "pool-bar access for non-residents",
+    "distance Saint-Cloud–Sheraton"
+   ]
+  },
+  {
+   "id": "combo-annaba-w2-family-beach-cable-car-down",
+   "title": "Family day: Grande Plage, Seraïdi, cable car down to the Cours",
+   "title_fr": "Journée famille : Grande Plage, Seraïdi, téléphérique jusqu'au Cours",
+   "title_ar": "يوم عائلي: الشاطئ الكبير وسرايدي ثم التلفريك",
+   "city": "annaba",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-multigenerational",
+    "family-young-children"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "The descent by cable car from the Edough to the city centre ends the day with the whole bay below.",
+   "why_it_works": "A beach with lifeguards, showers and a café for the morning, the cooler mountain village at midday, and the cable car as the children's ride home.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 379,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-djenen-el-bey-beach",
+     "role": "opener",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 14,
+      "km": 4.96,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-seraidi-village",
+     "role": "rest",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "cable_car",
+      "minutes": 23,
+      "km": 5.36,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-annaba-seraidi-cable-car",
+     "role": "main",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 3.55,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-annaba-cours-de-la-revolution",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; cable-car fare unpublished"
+   },
+   "transport": "Car to the beach and up to Seraïdi (one driver collects the car later, or use a taxi); cable car down; on foot on the Cours.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cable-car hours unpublished; beach has lifeguards in season per Beachsearcher."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cable-car operating days and fare",
+    "car access to the beach"
+   ],
+   "weather_note": "On windy days the cable car may not run; drive down instead."
+  },
+  {
+   "id": "combo-annaba-w2-war-cemetery-fetzara",
+   "title": "Bône War Cemetery and Lac Fetzara birdwatching",
+   "title_fr": "Cimetière militaire de Bône et lac Fetzara",
+   "title_ar": "مقبرة الحرب ببونة وبحيرة فتزارة",
+   "city": "annaba",
+   "template_ids": [
+    "solo-culture",
+    "solo-photography",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "solo",
+    "photography",
+    "seniors"
+   ],
+   "memorable_because": "868 Second World War graves and a lake full of wintering waterbirds, both within reach of the city.",
+   "why_it_works": "A quiet Commonwealth war cemetery on the Constantine road, then a Ramsar wetland that is an Important Bird Area, early in the day when birds are active.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-annaba-bone-war-cemetery",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-annaba-lac-fetzara",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Both sites free as far as known; fuel/taxi extra"
+   },
+   "transport": "Own car or a hired driver; no public-transport information found.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cemetery visiting hours and lake access points not published in sources read."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "cemetery opening hours",
+    "lake viewing points",
+    "driving time"
+   ],
+   "weather_note": "Wetland is fullest in winter and spring (inference)."
+  },
+  {
    "id": "combo-bejaia-old-town-heritage-walk",
    "title": "Old Béjaïa: gates, casbah and museum to the square",
    "title_fr": "Vieux Béjaïa : portes, casbah et musée jusqu'à la place",
@@ -466,6 +962,364 @@
     "travel minutes are researcher estimates"
    ],
    "weather_note": "Falls are strongest after the rainy season (Routard)."
+  },
+  {
+   "id": "combo-bejaia-birthday-fun-park-burgers-desserts",
+   "title": "Birthday: fun park rides, burgers and a dessert-house cake",
+   "title_fr": "Anniversaire : manèges, burgers et gâteau chez un pâtissier",
+   "title_ar": "عيد ميلاد: ألعاب الملاهي، برغر وحلويات",
+   "city": "bejaia",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "family-young-children",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "Rides, a burger feast and a proper pâtisserie dessert in one evening",
+   "why_it_works": "Rides and games at the town amusement park burn energy, House Of Burgers is a relaxed family room open to 23:00, and Maison Dolce supplies entremets and cakes until late.",
+   "start_time": "16:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 265,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-parc-de-loisirs",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": 3.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-house-of-burgers",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-homeburger"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-maison-dolce",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-maison-lopera"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "Both food stops listed as budget; ride prices unknown."
+   },
+   "transport": "Short taxi hops inside the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "House Of Burgers Sat–Thu 11:00–23:00, Fri from 17:00; Maison Dolce to 01:00 (Winrouh). Park hours unverified."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "amusement park hours and ride prices",
+    "House Of Burgers group booking"
+   ],
+   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late."
+  },
+  {
+   "id": "combo-bejaia-old-town-heritage-kabyle-lunch",
+   "title": "Mosques, Bordj Moussa museum and a Kabyle family lunch",
+   "title_fr": "Mosquées, musée Bordj Moussa et déjeuner kabyle en famille",
+   "title_ar": "مساجد، متحف برج موسى وغداء قبائلي عائلي",
+   "city": "bejaia",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families",
+    "students"
+   ],
+   "memorable_because": "Five centuries of Béjaïa in a morning, then home-style Kabyle food",
+   "why_it_works": "Starts at the historic Sidi Soufi mosque in the lower town, climbs to the 16th-century Spanish fort that houses Bordj Moussa museum, then lunch at a small restaurant run by a Kabyle woman and her daughters, ending with the bay view from Place Gueydon.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 255,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-sidi-soufi-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-great-mosque"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-bordj-moussa-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-casbah"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-restaurant-atbaq",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-restaurant-la-citadelle"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 800,
+    "per_person_max_dzd": 2000,
+    "basis": "inference",
+    "note": "Atbaq listed € by Petit Futé; museum fee not published."
+   },
+   "transport": "Walk in the old town, taxi to Naceria for lunch.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and restaurant hours not published; avoid Friday midday prayers at the mosque."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Bordj Moussa opening hours and fee",
+    "Sidi Soufi visiting rules",
+    "Atbaq hours"
+   ]
+  },
+  {
+   "id": "combo-bejaia-family-hammadites-fish-lunch-aokas-lookout",
+   "title": "Family beach day: Hammadites sands, fish lunch, Aokas lookout",
+   "title_fr": "Journée plage en famille : Hammadites, déjeuner de poisson, belvédère d'Aokas",
+   "title_ar": "يوم عائلي: شاطئ الحماديين، غداء سمك ومطل أوقاس",
+   "city": "bejaia",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "Paragliders over the bay after a calm family beach morning",
+   "why_it_works": "The equipped, family-friendly beach in front of Hôtel Les Hammadites, a seaside fish lunch with an air-conditioned room for the hottest hours, then the short drive to Cap d'Aokas to watch paragliders and the bay.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 345,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-hotel-les-hammadites",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-tichy-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-sirene-bleu-tichy",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": 7.3,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-etoile-de-mer-tichy"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-cap-aokas",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Sirène Bleu reviewers report about 2,000 DA per head for fish; beach free, parasol hire extra."
+   },
+   "transport": "Car on the N9.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sirène Bleu hours unverified; ask for a price quote before ordering (reviews)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Sirène Bleu hours and hygiene",
+    "paragliding activity days at Cap d'Aokas"
+   ]
+  },
+  {
+   "id": "combo-bejaia-soummam-valley-heritage-day",
+   "title": "Soummam valley: Toudja springs, Roman Tiklat and Ifri memorial",
+   "title_fr": "Vallée de la Soummam : sources de Toudja, Tiklat romaine et mémorial d'Ifri",
+   "title_ar": "وادي الصومام: ينابيع توجة، تيكلات الرومانية ونصب إفري",
+   "city": "bejaia",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "students",
+    "solo"
+   ],
+   "memorable_because": "Roman water engineering and the site where the 1956 revolution was organised, in one valley",
+   "why_it_works": "Begins at Toudja's springs that fed the Roman aqueduct, follows the valley to the Roman cisterns of Tubusuctu at Tiklat, lunches on couscous at Auberge Mimosa in Ouzellaguen and ends at the Ifri memorial of the 1956 Soummam Congress.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "duration_minutes": 365,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-toudja-springs-aqueduct",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 40,
+      "km": 9.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-tubusuctu-tiklat",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 40,
+      "km": 28.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-auberge-mimosa-ouzellaguen",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 0.5,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-ifri-soummam-congress-museum",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Sites free or low-cost per sources; Mimosa prices not published."
+   },
+   "transport": "Car required (RN12 / RN26 through the Soummam valley); drive times are estimates.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Auberge Mimosa listed 11:30–23:00 (conflicting 06:00–22:00 on same page); museum hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Ifri museum hours",
+    "Tiklat site access",
+    "coordinates for Toudja, Tiklat and Ifri are estimates"
+   ]
   },
   {
    "id": "combo-biskra-sidi-okba-and-hot-spring",
@@ -844,6 +1698,99 @@
    ]
   },
   {
+   "id": "combo-boumerdes-w2-family-corso-beach-day",
+   "title": "Corso forest, family lunch and Boumerdès beach",
+   "title_fr": "Forêt de Corso, déjeuner en famille et plage",
+   "title_ar": "غابة قورصو وغداء عائلي وشاطئ بومرداس",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "why_it_works": "Morning shade and play in the Corso recreational forest, lunch at a well-rated family restaurant, the central beach in the afternoon and the promenade at dusk.",
+   "start_time": "10:00",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 450,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Forest and beach free; lunch $$ marker"
+   },
+   "transport": "Car between Corso and Boumerdès (about 6 km).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant hours not published"
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)"
+   ],
+   "city": "boumerdes",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-boumerdes-corso-forest",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-boumerdes-le-coin-familial",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-boumerdes-pimpim"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-boumerdes-central-beach",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-boumerdes-seafront",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
    "id": "combo-constantine-museum-lunch-mosque",
    "title": "Cirta museum, terrace lunch, Emir Abdelkader Mosque",
    "title_fr": "Musée Cirta, déjeuner en terrasse, mosquée Émir Abdelkader",
@@ -993,6 +1940,279 @@
    "needs_verification": [
     "site opening hours",
     "cable car hours and fare"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-birthday-snober-tinbox",
+   "title": "Birthday rides at Snober Land, dinner at TINBOX, sweets at La Calèche",
+   "title_fr": "Anniversaire à Snober Land, dîner au TINBOX, douceurs à La Calèche",
+   "title_ar": "عيد ميلاد في سنوبر لاند، عشاء في تين بوكس، حلويات في لا كاليش",
+   "city": "constantine",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Rides in the afternoon, a burger dinner that runs late, and cake and ice cream to finish.",
+   "why_it_works": "Snober Land opens 11:00–22:00 and TINBOX 12:00–24:00 (not Fridays), both on the El Khroub / Ali Mendjeli side, so the group never goes back into the centre.",
+   "start_time": "16:00",
+   "best_days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "sat",
+    "sun"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 294,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-snober-land",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "alternatives": [
+      "dz-constantine-amira-land"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 24,
+      "km": 9.34,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-tinbox",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "alternatives": [
+      "dz-constantine-restaurant-delices",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-la-caleche",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride and menu prices not published; TINBOX is Tripadvisor $."
+   },
+   "transport": "Car or taxi: Snober Land (El Khroub) to TINBOX (Ali Mendjeli) is about 9 km; La Calèche's exact address is unconfirmed but Evendo places it about 12 km from the centre.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Snober Land 11:00–22:00, TINBOX Mon–Thu/Sat–Sun 12:00–24:00, La Calèche 08:00–23:30 (all Evendo, Google-derived)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "La Calèche address",
+    "Snober Land winter hours",
+    "ride prices"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-museum-mosque-medina-lunch",
+   "title": "Cirta museum, Sidi Lakhdar Mosque, old-town lunch, El Kantara garden",
+   "title_fr": "Musée Cirta, mosquée Sidi Lakhdar, déjeuner en vieille ville, jardin d'El Kantara",
+   "title_ar": "متحف سيرتا، جامع سيدي لخضر، غداء في المدينة القديمة، حديقة القنطرة",
+   "city": "constantine",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-one-day",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "memorable_because": "Roman bronzes in the morning, an 18th-century Ottoman mosque where Ben Badis taught, then lunch and a garden by the bridges.",
+   "why_it_works": "The museum is in Koudiat and the other stops sit within about 1 km of each other in the old town, so after one taxi everything is on foot.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 234,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-cirta-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 0.79,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-sidi-lakhdar-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "alternatives": [
+      "dz-constantine-great-mosque"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.14,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-igherssan",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "alternatives": [
+      "dz-constantine-siniet-el-bey"
+     ],
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 8,
+      "km": 0.44,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-constantine-el-kantara-garden",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "alternatives": [
+      "dz-constantine-bab-el-kantara-bridge"
+     ],
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Museum entry a few hundred dinars (Hostelworld, existing record); Igherssan Petit Futé €€; mosque and garden free."
+   },
+   "transport": "Taxi from the museum to the old town, then on foot.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and Igherssan hours not published; mosque visits avoid prayer times."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "museum opening hours",
+    "visitor access at Sidi Lakhdar Mosque"
+   ]
+  },
+  {
+   "id": "combo-constantine-w2-family-waterpark-mall",
+   "title": "Amira Land water park, lunch at Delices, Ritaj Mall",
+   "title_fr": "Parc aquatique Amira Land, déjeuner aux Délices, Ritaj Mall",
+   "title_ar": "حديقة أميرة لاند المائية، غداء في ديليس، ريتاج مول",
+   "city": "constantine",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and a lazy river in the morning, a sit-down lunch and an air-conditioned mall for the hottest hours.",
+   "why_it_works": "All three stops sit within about 3 km of each other around Ali Mendjeli; the water park opens at 10:00.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 356,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-constantine-amira-land",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 8,
+      "km": 2.99,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-constantine-restaurant-delices",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "alternatives": [
+      "dz-constantine-tinbox",
+      "dz-constantine-apex-restaurant-cafe"
+     ],
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 3,
+      "km": 0.86,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-constantine-ritaj-mall",
+     "role": "rest",
+     "dwell_minutes": 90,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Water park ticket and lunch prices not published."
+   },
+   "transport": "Car or taxi; short hops around Ali Mendjeli.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Amira Land daily 10:00–19:00 (Evendo); Delices and Ritaj Mall hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Amira Land season dates and ticket prices",
+    "Delices lunch hours"
    ]
   },
   {
@@ -1159,6 +2379,90 @@
    "title_ar": "جولة بني يزقن ومزاد الدلالة",
    "memorable_because": "Watching licensed criers auction wool and dates in a square unchanged for centuries.",
    "weather_note": "Avoid midsummer afternoons; best October–April."
+  },
+  {
+   "id": "combo-ghardaia-family-tafilelt-lunch-sweets",
+   "title": "Family morning at Tafilelt eco-ksar, lunch and traditional sweets",
+   "title_fr": "Matinée en famille au ksar Tafilelt, déjeuner et douceurs traditionnelles",
+   "title_ar": "صباح عائلي في قصر تافيلالت ثم غداء وحلويات تقليدية",
+   "city": "ghardaia",
+   "template_ids": [
+    "family-multigenerational",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "Seeing how a new ksar was built on old Mozabite rules, then baklawa and almond halva.",
+   "why_it_works": "Tafilelt shows the valley's architecture in a lived-in modern form without the stricter rules of the old ksour, Bashachi has a broad menu for mixed ages, and Al Nawras sells pastries through the afternoon.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-tafilelt-tajdite",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 2.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bashachi",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-al-nawras-tent-sweets",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 500,
+    "per_person_max_dzd": 1500,
+    "basis": "inference",
+    "note": "Lunch in Restaurant Guru's DZD 1–1,000 band plus pastries; Tafilelt visit cost not published"
+   },
+   "transport": "Taxi: Tafilelt to Bashachi about 2.9 km; Al Nawras pin is the town point, so the last leg is nominal.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bashachi Sat–Thu from 11:00; Al Nawras Sat–Thu 09:00–21:30, Friday from 16:30 (Tripadvisor). Tafilelt visit hours not published."
+   },
+   "weather_note": "Mornings are best; avoid summer middays.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Tafilelt visit arrangements",
+    "Al Nawras exact location",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
   },
   {
    "id": "combo-jijel-corniche-west-day",
@@ -1624,6 +2928,281 @@
    "weather_note": "Summer only; check sea conditions."
   },
   {
+   "id": "combo-oran-family-zoo-park-lunch-rides",
+   "title": "Zoo morning, park, M'Sirda lunch, Djanat El Ahlam rides",
+   "title_fr": "Zoo le matin, parc, déjeuner chez M'Sirda, manèges de Djanat El Ahlam",
+   "title_ar": "حديقة الحيوانات صباحاً، الحديقة، غداء في مسيردة، ألعاب جنة الأحلام",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "memorable_because": "Animals, ponds and rides in one day, with a traditional Oranese lunch in between.",
+   "why_it_works": "The zoo and Medina Djedida park are next to each other; lunch is a short taxi away and the amusement park in El Hamri opens at 14:00, just as lunch ends.",
+   "start_time": "10:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "budget": {
+    "per_person_min_dzd": 60,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Zoo DA100 adult, DA60 child (Wikivoyage); M'Sirda budget (€); ride prices not found."
+   },
+   "transport": "Walk zoo to park; taxis for lunch and the amusement park. M'Sirda has no pin, so legs to and from it are estimated.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Zoo Mon–Sat 11:00–19:30, Sun from 10:00 (Evendo); Djanat El Ahlam Mon–Sat 14:00–20:30 (Evendo). Start at 11:00 except Sundays."
+   },
+   "weather_note": "On hot summer afternoons swap the amusement park for Kiddy Garden (indoor).",
+   "confidence": "medium",
+   "needs_verification": [
+    "M'Sirda location",
+    "Djanat El Ahlam ride prices",
+    "Friday zoo hours"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-oran-zoo",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.19,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-medina-djedida-park",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-jardin-mediterraneen-akid-lotfi"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-msirda",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-khayma-beni-chougrane",
+      "dz-oran-le-royaume-du-couscous"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-djanat-el-ahlam-park",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-kiddy-garden",
+      "dz-oran-cool-park"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-kids-birthday-kiddy-pralin-vanille",
+   "title": "Kids' birthday: Kiddy Garden, Pralin Illusion, Vanille Fraise",
+   "title_fr": "Anniversaire enfant : Kiddy Garden, dîner chez Pralin Illusion, glaces Vanille Fraise",
+   "title_ar": "عيد ميلاد طفل: كيدي غاردن، عشاء في برالين إيليوجن، ثم مثلجات فانيل فريز",
+   "template_ids": [
+    "celebration-birthday",
+    "family-young-children",
+    "celebration-surprise"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "An afternoon of indoor play, a white-tablecloth family dinner and homemade ice cream to finish.",
+   "why_it_works": "Kiddy Garden opens at 14:30 for children aged 1–12; Pralin Illusion in Gambetta is a family favourite for pizzas and Algerian dishes and serves until late; Vanille Fraise closes the day with dessert.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for Kiddy Garden; Pralin Illusion €€ (Petit Futé); Vanille Fraise €€€ (Winrouh)."
+   },
+   "transport": "Taxi or car; distances are short but crossing the centre at rush hour is slow.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Kiddy Garden daily 14:30–21:30 (Evendo); Pralin Illusion open until about 23:45 per Restaurant Guru; Vanille Fraise hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Kiddy Garden entry price and party packages",
+    "Vanille Fraise closing time",
+    "reservation at Pralin Illusion"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-kiddy-garden",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.65,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-djanat-el-ahlam-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-pralin-illusion",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-bekhchi-restaurant"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-vanille-fraise",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-deylice-glaces"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-teen-cinema-dinner-juice",
+   "title": "Teen evening: AZ Grand Ciné, dinner nearby, then Fruitella juices",
+   "title_fr": "Soirée ados : AZ Grand Ciné, dîner, puis jus chez Fruitella",
+   "title_ar": "سهرة مراهقين: سينما AZ غراند، عشاء، ثم عصائر فروتيلا",
+   "template_ids": [
+    "family-teenagers",
+    "lifestyle-entertainment",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "teenagers",
+    "friends",
+    "families"
+   ],
+   "memorable_because": "A new multiplex film, a casual dinner and fresh fruit juices in the eastern districts.",
+   "why_it_works": "The multiplex sits in the 2023 AZ Mall in Es Senia; The Mexican offers a casual, budget dinner, and Fruitella in Bir El Djir is known for fresh juices.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cinema ticket prices not found; The Mexican $ and Fruitella $$ on Restaurant Guru."
+   },
+   "transport": "Taxi or car between Es Senia, the centre and Bir El Djir.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cinema schedules and juice-bar hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "AZ Grand Ciné schedule and prices",
+    "The Mexican exact location",
+    "Fruitella hours"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-az-grand-cine",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-cine-gold"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-the-mexican",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-pralin-illusion"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-fruitella",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-vanille-fraise"
+     ]
+    }
+   ]
+  },
+  {
    "id": "combo-setif-djemila-day-trip",
    "title": "Djémila's mosaics and Roman town, then Aïn El Fouara at dusk",
    "title_fr": "Mosaïques et ville romaine de Djémila, puis Aïn El Fouara au crépuscule",
@@ -1861,6 +3440,106 @@
    "needs_verification": [
     "museum hours",
     "Bab El Hara lunch service"
+   ]
+  },
+  {
+   "id": "combo-setif-w2-family-park-mall-day",
+   "title": "Amusement park morning, food-court lunch, ice skating and gelato",
+   "title_fr": "Parc d'attractions, déjeuner, patinoire et glace",
+   "title_ar": "حديقة الألعاب وغداء والتزلج على الجليد ومثلجات",
+   "city": "setif",
+   "template_ids": [
+    "family-young-children",
+    "family-teenagers",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Pedal boats and rides outdoors, then Algeria's largest ice rink indoors when the kids need a change.",
+   "why_it_works": "Sétifis park and Park Mall are next door to each other; the indoor half of the day covers bad weather.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 278,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-setif-parc-attractions-setifis",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 4,
+      "km": 0.33,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-setif-tajinia",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-keyf-i-mangal",
+      "dz-setif-lemet-zmene",
+      "dz-setif-pizza-hut-park-mall"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-setif-park-mall-ice-rink",
+     "role": "activity",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 2,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-setif-park-mall-bowling",
+      "dz-setif-dream-games"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-setif-art-gelato",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-setif-tutti-frutti",
+      "dz-setif-pause-churros"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Ride, rink and food prices unpublished"
+   },
+   "transport": "On foot between the park and the mall.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Park 08:00–23:00 (Kupi); mall 09:00–22:00 winter (official); ice rink open all year (official)."
+   },
+   "weather_note": "Ice rink and food court are indoor fallbacks in rain or heat.",
+   "alternatives_note": "Bowling or Dream Games rides can replace the ice rink.",
+   "confidence": "medium",
+   "needs_verification": [
+    "ride and rink prices"
    ]
   },
   {
@@ -2113,6 +3792,201 @@
    ]
   },
   {
+   "id": "combo-tipaza-w2-family-tipazia-parc-beach",
+   "title": "Tipazia Parc rides, lunch and Chenoua beach",
+   "title_fr": "Manèges au Tipazia Parc, déjeuner et plage du Chenoua",
+   "title_ar": "ألعاب تيبازيا بارك وغداء وشاطئ شنوة",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "celebration-birthday",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers",
+    "birthdays"
+   ],
+   "why_it_works": "Rides first while children have energy (a family coaster and a thrill coaster for older kids), a quick lunch in town, then the sandy Chenoua beach and an ice cream on the way home.",
+   "start_time": "10:30",
+   "best_days": [
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "duration_minutes": 390,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Park ride prices not found"
+   },
+   "transport": "Car or taxi; the park is on the eastern edge of Tipaza, Chenoua beach on the western side.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Tipazia Parc days and hours not published; RCDB phone +213 24 37 11 54"
+   },
+   "weather_note": "Beach stop suits May–September; in cooler months swap it for the Tipaza port promenade.",
+   "alternatives_note": "Pizzeria la parisienne instead of Aloha vibes.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)",
+    "park opening days and ride prices"
+   ],
+   "city": "tipaza",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-tipazia-parc",
+     "role": "activity",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-aloha-vibes",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tipaza-pizzeria-la-parisienne"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-chenoua-beach",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-so-frisco-glace",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-tipaza-w2-tizirine-cove-and-cherchell-port",
+   "title": "Tizirine cove swim, seafood lunch and Cherchell at sunset",
+   "title_fr": "Baignade à Tizirine, déjeuner de poisson et Cherchell au couchant",
+   "title_ar": "سباحة في تيزيرين وغداء بحري وغروب في شرشال",
+   "template_ids": [
+    "lifestyle-outdoor",
+    "family-outdoor-day",
+    "tourism-weekend",
+    "romantic-sunset"
+   ],
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends"
+   ],
+   "why_it_works": "A sheltered family cove for the morning, the town's busiest fish restaurant at lunch, the Roman theatre in the cooler afternoon and the old port lighthouse for sunset.",
+   "memorable_because": "Tizirine is the calm, no-jet-ski beach Cherchell families return to every summer (Horizons)",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; lunch $$ marker only"
+   },
+   "transport": "Tizirine is 1.3 km from Cherchell's main square (Horizons), walkable or a short drive.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Restaurant and theatre hours not published"
+   },
+   "weather_note": "Summer only for swimming; midday sun is strong, bring shade.",
+   "alternatives_note": "Ouled El Belaa or El Hamdania beaches if Tizirine is full.",
+   "confidence": "medium",
+   "needs_verification": [
+    "opening hours of every stop",
+    "travel minutes are researcher estimates",
+    "venue pins (town-centroid coordinates only for most new stops)"
+   ],
+   "city": "tipaza",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tipaza-plage-tizirine-cherchell",
+     "role": "main",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tipaza-plage-ouled-el-belaa",
+      "dz-tipaza-plage-el-hamdania"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tipaza-le-chalutier-cherchell",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tipaza-cherchell-roman-theatre",
+     "role": "culture",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.76,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tipaza-cherchell-museum"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-tipaza-cherchell-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
    "id": "combo-tizi-ouzou-tigzirt-azeffoun-coast",
    "title": "Tigzirt ruins and port, then Azeffoun",
    "title_fr": "Tigzirt, ses ruines et son port, puis Azeffoun",
@@ -2264,6 +4138,264 @@
    "needs_verification": [
     "Lekhmis restaurant names and hours",
     "travel minutes are researcher estimates"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-yakouren-forest-azazga-dinner",
+   "title": "Yakouren forest afternoon and dinner in Azazga",
+   "title_fr": "Après-midi en forêt de Yakouren et dîner à Azazga",
+   "title_ar": "عصر في غابة ياكورن وعشاء في عزازقة",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "romantic-spontaneous",
+    "lifestyle-outdoor",
+    "family-outdoor-day"
+   ],
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "memorable_because": "Cork-oak and cedar forest walks followed by a highly rated table in the nearest town.",
+   "why_it_works": "Yakouren and Lekhmis forests sit just east of Azazga, and Chez Moh Lounes opens for dinner at 19:00, so the forest fills the afternoon without a long drive back.",
+   "start_time": "14:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-yakouren-forest",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-lekhmis-forest",
+     "role": "rest",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-chez-moh-lounes-azazga",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-mouaici-azazga",
+      "dz-tizi-ouzou-boston-street-azazga"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Forests free; restaurant prices not published."
+   },
+   "transport": "Car or taxi from Tizi Ouzou (about 1 hour to Azazga per Evendo distance estimates).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Chez Moh Lounes 19:00–22:00 dinner service per Evendo; forests have no published hours."
+   },
+   "weather_note": "Forest tracks can be muddy after rain; in winter the restaurant alone works as a lunch stop (10:00–16:00).",
+   "alternatives_note": "Restaurant traditionnel Mouaici (to midnight) if you run late.",
+   "confidence": "medium",
+   "needs_verification": [
+    "forest coordinates",
+    "drive times"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-birthday-games-sadoudi",
+   "title": "Birthday: pool and arcade, Maison Sadoudi dinner, evening rides",
+   "title_fr": "Anniversaire : billard et jeux, dîner chez Maison Sadoudi, manèges",
+   "title_ar": "عيد ميلاد: بلياردو وألعاب ثم عشاء وحلويات ثم ملاهٍ",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "celebration-group"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "Games first, then a dinner that can end with the house's own pastries, then rides under the lights.",
+   "why_it_works": "Flash Games is an indoor pool hall and arcade, Maison Sadoudi pairs Algerian dishes with pastries until 23:00, and Parc Loisirs Enfants stays open until 01:30.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-flash-games",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-maison-sadoudi",
+     "role": "meal",
+     "dwell_minutes": 100,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-va-bene",
+      "dz-tizi-ouzou-restaurant-l-algeria"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa",
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "No published prices for games, menu or rides."
+   },
+   "transport": "Short taxis within the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Maison Sadoudi 10:30–23:00 and Parc Loisirs Enfants 15:00–01:30 per Evendo; Flash Games hours not published."
+   },
+   "alternatives_note": "City Park near Boukhalfa (to 22:30, not Sunday) as the final stop.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Flash Games hours",
+    "exact addresses of Flash Games and Maison Sadoudi"
+   ]
+  },
+  {
+   "id": "combo-tizi-ouzou-w2-family-octopus-day",
+   "title": "Family day: Octopus water park, lunch, evening rides",
+   "title_fr": "Journée famille : parc aquatique Octopus, déjeuner, manèges",
+   "title_ar": "يوم عائلي: حديقة أوكتوبوس المائية ثم الغداء ثم الملاهي",
+   "city": "tizi-ouzou",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "lifestyle-entertainment"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "memorable_because": "Slides and pools at Tamda, then rides in town as it cools down.",
+   "why_it_works": "Octopus opens at 10:00; leaving mid-afternoon fits a late lunch at L'Algeria (to 21:00) and Parc Loisirs Enfants, which opens at 15:00.",
+   "start_time": "10:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 570,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tizi-ouzou-aqua-parc-octopus-tamda",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 30,
+      "km": 12.34,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-thamaghra-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tizi-ouzou-restaurant-l-algeria",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tizi-ouzou-mac-ben",
+      "dz-tizi-ouzou-restaurant-pranzo"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tizi-ouzou-parc-loisirs-enfants",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tizi-ouzou-city-park-boukhalfa"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2500,
+    "per_person_max_dzd": 4500,
+    "basis": "sourced_estimate",
+    "note": "Octopus 2,000 DA adult / 1,000 DA child at its 2022 opening; lunch and rides inferred."
+   },
+   "transport": "Car or taxi to Tamda (about 20 km east), back to the city centre.",
+   "hours_compatibility": {
+    "status": "checked_against_published_hours",
+    "note": "Octopus 10:00–19:00, L'Algeria 10:30–21:00 (closed Friday), Parc Loisirs Enfants 15:00–01:30, all per Evendo; avoid Fridays."
+   },
+   "weather_note": "Water park is summer-only; outside summer use Thamaghra Park's covered pool (if still operating).",
+   "confidence": "medium",
+   "needs_verification": [
+    "Octopus 2026 prices and season",
+    "L'Algeria Friday closure"
    ]
   },
   {
@@ -2515,6 +4647,322 @@
    "needs_verification": [
     "park opening hours",
     "cable car hours"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-aqua-center-sebs-garden-gelato",
+   "title": "Pool afternoon, garden dinner at Seb's, gelato to finish",
+   "title_fr": "Après-midi piscine, dîner au Seb's Garden, glace pour finir",
+   "title_ar": "ظهيرة في المسبح، عشاء في سيبز غاردن، ثم المثلجات",
+   "city": "tlemcen",
+   "template_ids": [
+    "celebration-birthday",
+    "celebration-group",
+    "family-teenagers"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends",
+    "birthdays"
+   ],
+   "memorable_because": "An active afternoon at a family pool, a celebratory dinner in Seb's garden setting, then artisanal gelato.",
+   "why_it_works": "Swimming first uses the daylight hours; Seb's Garden is the city's best-reviewed upscale garden restaurant and is listed as suiting birthdays; gelato is a light, alcohol-free ending for mixed ages.",
+   "start_time": "14:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 330,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-aqua-center",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-sebs-garden",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-tlemcen-le-loft",
+      "dz-tlemcen-l-equinoxe"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-quindi-gelato",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-universo-del-gelato",
+      "dz-tlemcen-ambiance-la-patisserie"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Aqua Center described as budget-friendly and Seb's Garden as high-end; no DZD prices found."
+   },
+   "transport": "Taxi between stops; addresses of Aqua Center and Quindi Gelato need confirming.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No published hours for any stop."
+   },
+   "weather_note": "Aqua Center indoor/outdoor status unknown; treat as a summer plan.",
+   "alternatives_note": "Order a cake from Pâtisserie l'Élysée Les Dahlias (custom celebration cakes) for the dinner.",
+   "confidence": "low",
+   "needs_verification": [
+    "Aqua Center address, hours and season",
+    "Seb's Garden booking",
+    "Quindi Gelato address"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-moscarda-to-marsa-promenade",
+   "title": "Moscarda cove, then the Marsa Ben M'hidi seafront at dusk",
+   "title_fr": "Crique de Moscarda, puis le front de mer de Marsa Ben M'hidi au crépuscule",
+   "title_ar": "خليج موسكاردة ثم كورنيش مرسى بن مهيدي عند الغروب",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "friends-weekend",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "memorable_because": "Fine sand and clear water in a pine-backed cove split by a rock, then the evening promenade of the region's busiest summer resort.",
+   "why_it_works": "Moscarda sits right next to the main Marsa Ben M'hidi beach, so the day moves from a quieter cove to the lively seafront without driving.",
+   "start_time": "10:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 480,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-moscarda-beach",
+     "role": "main",
+     "dwell_minutes": 300,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": null,
+      "km": null,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-marsa-ben-mhidi-beach",
+     "role": "walk",
+     "dwell_minutes": 120,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Beach access is free by wilaya rule (2018); pedal-boat and food prices not found."
+   },
+   "transport": "Car or shared taxi to Marsa Ben M'hidi (about 2 hours from Tlemcen by road, not computed); walk between the beaches.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Beaches have no hours; lifeguard season dates not found."
+   },
+   "weather_note": "Summer only; swim at authorised beaches when lifeguards are on duty.",
+   "alternatives_note": "No waterfront restaurant with medium confidence was found; Hotel La Bourgeoise (low confidence) is the only named venue in the resort. Stay well away from the closed Moroccan border.",
+   "confidence": "medium",
+   "needs_verification": [
+    "walking route between Moscarda and the main beach",
+    "seafront restaurants"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-honaine-beaches-family-day",
+   "title": "Honaine family day: Tafsout beach, old port, Agla",
+   "title_fr": "Journée en famille à Honaïne : plage de Tafsout, vieux port, Agla",
+   "title_ar": "يوم عائلي في هنين: شاطئ تافسوت، الميناء القديم، أقلة",
+   "city": "tlemcen",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-multigenerational",
+    "family-young-children"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "A morning swim, the ramparts and casbah of the former Zayyanid port, and an afternoon on a pebble beach with watersports rental.",
+   "why_it_works": "Tafsout is under a kilometre from Honaine and Agla about three kilometres away, so the family moves between beach and heritage in short hops, with facilities at both beaches.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 420,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-plage-tafsout",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 5,
+      "km": 1.1,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-honaine",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 3.4,
+      "basis": "sourced"
+     },
+     "alternatives": [
+      "dz-tlemcen-plage-mkhalled"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-plage-agla",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Beach access free; watersports rental prices not found."
+   },
+   "transport": "Car (about 60 km from Tlemcen per Hostelworld).",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "No opening hours apply; lifeguard dates not found."
+   },
+   "weather_note": "Summer only; Agla is pebbly, so bring water shoes.",
+   "alternatives_note": "M'khalled was not authorised for bathing in 2018; use it only to look, not to swim.",
+   "confidence": "medium",
+   "needs_verification": [
+    "beach coordinates",
+    "food options in Honaine"
+   ]
+  },
+  {
+   "id": "combo-tlemcen-nedroma-mosque-medina-sea",
+   "title": "Nedroma's Almoravid mosque and medina, then Sidna Youchaa beach",
+   "title_fr": "Mosquée almoravide et médina de Nedroma, puis plage de Sidna Youchaa",
+   "title_ar": "جامع ندرومة المرابطي ومدينتها العتيقة ثم شاطئ سيدنا يوشع",
+   "city": "tlemcen",
+   "template_ids": [
+    "tourism-weekend",
+    "solo-culture",
+    "family-educational"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "solo"
+   ],
+   "memorable_because": "The 1145 Great Mosque with the earliest surviving Almoravid minbar, the lanes of a UNESCO-tentative old town, then the sea.",
+   "why_it_works": "The mosque is inside Nedroma's old town, a few hundred metres from its centre; the coast lies a short drive north, so the cultural morning ends with a summer afternoon on the beach.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-tlemcen-great-mosque-of-nedroma",
+     "role": "culture",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.43,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-tlemcen-nedroma",
+     "role": "walk",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-tlemcen-plage-sidna-youchaa",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-tlemcen-plage-oued-abdellah",
+      "dz-tlemcen-ghazaouet-beach"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 0,
+    "per_person_max_dzd": null,
+    "basis": "inference",
+    "note": "Mosque and old town free; no sourced food prices."
+   },
+   "transport": "Car from Tlemcen (Nedroma about 77 km per Hostelworld), then to the coast.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Visit the mosque outside prayer times; Friday excluded for that reason."
+   },
+   "weather_note": "Outside summer, drop the beach and continue to Honaine's ruins instead.",
+   "alternatives_note": "Oued Abdellah beach near Ghazaouet is an alternative with facilities.",
+   "confidence": "medium",
+   "needs_verification": [
+    "drive time Nedroma to Sidna Youchaa",
+    "non-Muslim access to the mosque"
    ]
   }
  ]

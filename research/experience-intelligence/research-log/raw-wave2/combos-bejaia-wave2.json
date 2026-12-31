@@ -1,0 +1,694 @@
+{
+ "city": "bejaia",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-bejaia-cap-carbon-sunset-phare-dinner",
+   "title": "Cap Carbon sunset, lighthouse-view dinner, late dessert",
+   "title_fr": "Coucher de soleil au Cap Carbon, dîner face au phare, dessert tardif",
+   "title_ar": "غروب في رأس كاربون، عشاء مطل على المنارة وحلوى ليلية",
+   "city": "bejaia",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-evening",
+    "friends-relaxed-evening",
+    "tourism-first-time"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "tourists"
+   ],
+   "memorable_because": "The lighthouse at golden hour followed by fish with the same view",
+   "why_it_works": "Watch the sun drop from the 220 m lighthouse belvedere, eat fish at a restaurant whose reviewers praise the lighthouse and sea view, then drive back into town for entremets at a dessert house open until 01:00.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 225,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-cap-carbon-lighthouse",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 2.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-restaurant-le-phare",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 3.4,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-restaurant-le-lido"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-maison-dolce",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-maison-lopera"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 5000,
+    "basis": "inference",
+    "note": "Le Phare is listed €€€ with no published prices; lighthouse is free. Range is a researcher estimate."
+   },
+   "transport": "Car or taxi; the Cap Carbon road is narrow and parking at the restaurant is limited per reviews.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Maison Dolce open to 01:00 (Fri from 15:00) per Winrouh; Le Phare hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Le Phare opening hours and exact location",
+    "Le Phare prices",
+    "road access to Cap Carbon after dark"
+   ],
+   "weather_note": "Skip on windy or misty evenings when the cape is clouded."
+  },
+  {
+   "id": "combo-bejaia-old-town-gueydon-traditional-dinner",
+   "title": "Old-town gates, Place Gueydon sunset and a traditional dinner",
+   "title_fr": "Portes de la vieille ville, coucher de soleil place Gueydon et dîner traditionnel",
+   "title_ar": "أبواب المدينة القديمة، غروب ساحة قيدون وعشاء تقليدي",
+   "city": "bejaia",
+   "template_ids": [
+    "romantic-affordable",
+    "romantic-sunset",
+    "tourism-authentic-local",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "couples",
+    "tourists",
+    "solo"
+   ],
+   "memorable_because": "Sunset over the bay from the city's balcony square",
+   "why_it_works": "A short walk through the medieval Bab El Fouka gate and the old town ends on the Place Gueydon balcony over the bay at sunset, then a traditional Algerian dinner a few hundred metres away.",
+   "start_time": "sunset-90min",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 205,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-bab-el-fouka",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 1.4,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-porte-sarrasine"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-restaurant-la-citadelle",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-restaurant-atbaq",
+      "dz-bejaia-restaurant-le-lido"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Monuments and square are free; La Citadelle has no published prices."
+   },
+   "transport": "On foot; the old town is steep with stairs.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "La Citadelle hours not published; open-air stops."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "La Citadelle opening hours and prices",
+    "walking times (researcher estimates)"
+   ]
+  },
+  {
+   "id": "combo-bejaia-birthday-fun-park-burgers-desserts",
+   "title": "Birthday: fun park rides, burgers and a dessert-house cake",
+   "title_fr": "Anniversaire : manèges, burgers et gâteau chez un pâtissier",
+   "title_ar": "عيد ميلاد: ألعاب الملاهي، برغر وحلويات",
+   "city": "bejaia",
+   "template_ids": [
+    "celebration-birthday",
+    "family-teenagers",
+    "family-young-children",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "Rides, a burger feast and a proper pâtisserie dessert in one evening",
+   "why_it_works": "Rides and games at the town amusement park burn energy, House Of Burgers is a relaxed family room open to 23:00, and Maison Dolce supplies entremets and cakes until late.",
+   "start_time": "16:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 265,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-parc-de-loisirs",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": 3.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-house-of-burgers",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 0.8,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-homeburger"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-maison-dolce",
+     "role": "dessert",
+     "dwell_minutes": 45,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-maison-lopera"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3500,
+    "basis": "inference",
+    "note": "Both food stops listed as budget; ride prices unknown."
+   },
+   "transport": "Short taxi hops inside the city.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "House Of Burgers Sat–Thu 11:00–23:00, Fri from 17:00; Maison Dolce to 01:00 (Winrouh). Park hours unverified."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "amusement park hours and ride prices",
+    "House Of Burgers group booking"
+   ],
+   "alternatives_note": "On Friday start after 17:00 because House Of Burgers opens late."
+  },
+  {
+   "id": "combo-bejaia-tichy-beach-seafood-aokas-evening",
+   "title": "Tichy beach, sea-view fish dinner, Aokas seafront evening",
+   "title_fr": "Plage de Tichy, dîner de poisson face à la mer, soirée sur le front de mer d'Aokas",
+   "title_ar": "شاطئ تيشي، عشاء سمك مطل على البحر وسهرة على كورنيش أوقاس",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-weekend",
+    "tourism-weekend",
+    "romantic-affordable",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "Fish on a terrace above the waves after a beach afternoon",
+   "why_it_works": "An afternoon on Tichy's long sandy beach rolls into dinner on a terrace above the waves on the N9, then a short drive east to the Aokas promenade for an evening walk.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 360,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-tichy-beach",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": 1.0,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-hotel-les-hammadites"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-etoile-de-mer-tichy",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 7.9,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-sirene-bleu-tichy"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-aokas-seafront",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1500,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Etoile de Mer is listed budget; nearby Sirène Bleu reviewers report about 2,000 DA per head for fish."
+   },
+   "transport": "Car along the N9 coast road; heavy summer traffic.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Etoile de Mer open daily 11:15–22:00 (Winrouh)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "summer traffic times",
+    "Aokas promenade evening activity"
+   ]
+  },
+  {
+   "id": "combo-bejaia-old-town-heritage-kabyle-lunch",
+   "title": "Mosques, Bordj Moussa museum and a Kabyle family lunch",
+   "title_fr": "Mosquées, musée Bordj Moussa et déjeuner kabyle en famille",
+   "title_ar": "مساجد، متحف برج موسى وغداء قبائلي عائلي",
+   "city": "bejaia",
+   "template_ids": [
+    "tourism-first-time",
+    "solo-culture",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families",
+    "students"
+   ],
+   "memorable_because": "Five centuries of Béjaïa in a morning, then home-style Kabyle food",
+   "why_it_works": "Starts at the historic Sidi Soufi mosque in the lower town, climbs to the 16th-century Spanish fort that houses Bordj Moussa museum, then lunch at a small restaurant run by a Kabyle woman and her daughters, ending with the bay view from Place Gueydon.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 255,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-sidi-soufi-mosque",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-great-mosque"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-bordj-moussa-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-casbah"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-restaurant-atbaq",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-bejaia-restaurant-la-citadelle"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-place-gueydon",
+     "role": "walk",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 800,
+    "per_person_max_dzd": 2000,
+    "basis": "inference",
+    "note": "Atbaq listed € by Petit Futé; museum fee not published."
+   },
+   "transport": "Walk in the old town, taxi to Naceria for lunch.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Museum and restaurant hours not published; avoid Friday midday prayers at the mosque."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Bordj Moussa opening hours and fee",
+    "Sidi Soufi visiting rules",
+    "Atbaq hours"
+   ]
+  },
+  {
+   "id": "combo-bejaia-west-coast-kayak-boulimat-tighremt",
+   "title": "West coast by sea: Tala Ilef kayak, Boulimat and Tighremt",
+   "title_fr": "La côte ouest par la mer : kayak à Tala Ilef, Boulimat et Tighremt",
+   "title_ar": "الساحل الغربي: كاياك في تالا إيلف، بوليمات وتيغرمت",
+   "city": "bejaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "solo-adventure",
+    "tourism-weekend"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "memorable_because": "Sea caves and islets seen from a kayak",
+   "why_it_works": "Morning paddle (or a boat trip to Île de Nizla and the sea caves) from Tala Ilef, a sandy swim at Boulimat with SUP hire, and a quieter late afternoon on Tighremt's near-wild pebble beach further west.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 490,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-tala-ilef-boat-trips",
+     "role": "activity",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-boulimat-beach",
+     "role": "rest",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 25,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-plage-tighremt",
+     "role": "rest",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-bejaia-plage-sahel"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 20000,
+    "basis": "sourced_estimate",
+    "note": "Kayak about 2,000 DA; boat trip from 20,000 DA (likely per boat); jet-ski from 15,000 DA (Le Mag Voyage). Food not included."
+   },
+   "transport": "Car along the RN24 west coast road.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Water activities are seasonal; operators not named in sources."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "names of kayak/boat operators",
+    "whether boat price is per boat or per person",
+    "Tighremt access road"
+   ],
+   "weather_note": "Cancel water activities in onshore wind or swell."
+  },
+  {
+   "id": "combo-bejaia-family-hammadites-fish-lunch-aokas-lookout",
+   "title": "Family beach day: Hammadites sands, fish lunch, Aokas lookout",
+   "title_fr": "Journée plage en famille : Hammadites, déjeuner de poisson, belvédère d'Aokas",
+   "title_ar": "يوم عائلي: شاطئ الحماديين، غداء سمك ومطل أوقاس",
+   "city": "bejaia",
+   "template_ids": [
+    "family-outdoor-day",
+    "family-young-children",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "seniors"
+   ],
+   "memorable_because": "Paragliders over the bay after a calm family beach morning",
+   "why_it_works": "The equipped, family-friendly beach in front of Hôtel Les Hammadites, a seaside fish lunch with an air-conditioned room for the hottest hours, then the short drive to Cap d'Aokas to watch paragliders and the bay.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 345,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-hotel-les-hammadites",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 10,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-tichy-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-sirene-bleu-tichy",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 20,
+      "km": 7.3,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-bejaia-etoile-de-mer-tichy"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-cap-aokas",
+     "role": "sunset",
+     "dwell_minutes": 45,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 2000,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Sirène Bleu reviewers report about 2,000 DA per head for fish; beach free, parasol hire extra."
+   },
+   "transport": "Car on the N9.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sirène Bleu hours unverified; ask for a price quote before ordering (reviews)."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Sirène Bleu hours and hygiene",
+    "paragliding activity days at Cap d'Aokas"
+   ]
+  },
+  {
+   "id": "combo-bejaia-soummam-valley-heritage-day",
+   "title": "Soummam valley: Toudja springs, Roman Tiklat and Ifri memorial",
+   "title_fr": "Vallée de la Soummam : sources de Toudja, Tiklat romaine et mémorial d'Ifri",
+   "title_ar": "وادي الصومام: ينابيع توجة، تيكلات الرومانية ونصب إفري",
+   "city": "bejaia",
+   "template_ids": [
+    "tourism-one-day",
+    "family-educational",
+    "solo-culture"
+   ],
+   "suitable_for": [
+    "tourists",
+    "families",
+    "students",
+    "solo"
+   ],
+   "memorable_because": "Roman water engineering and the site where the 1956 revolution was organised, in one valley",
+   "why_it_works": "Begins at Toudja's springs that fed the Roman aqueduct, follows the valley to the Roman cisterns of Tubusuctu at Tiklat, lunches on couscous at Auberge Mimosa in Ouzellaguen and ends at the Ifri memorial of the 1956 Soummam Congress.",
+   "start_time": "08:30",
+   "best_days": null,
+   "season": [
+    "spring",
+    "autumn",
+    "summer"
+   ],
+   "duration_minutes": 365,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-bejaia-toudja-springs-aqueduct",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 40,
+      "km": 9.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-bejaia-tubusuctu-tiklat",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 40,
+      "km": 28.2,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-bejaia-auberge-mimosa-ouzellaguen",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 15,
+      "km": 0.5,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-bejaia-ifri-soummam-congress-museum",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 1000,
+    "per_person_max_dzd": 3000,
+    "basis": "inference",
+    "note": "Sites free or low-cost per sources; Mimosa prices not published."
+   },
+   "transport": "Car required (RN12 / RN26 through the Soummam valley); drive times are estimates.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Auberge Mimosa listed 11:30–23:00 (conflicting 06:00–22:00 on same page); museum hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Ifri museum hours",
+    "Tiklat site access",
+    "coordinates for Toudja, Tiklat and Ifri are estimates"
+   ]
+  }
+ ]
+}

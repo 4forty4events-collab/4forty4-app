@@ -1892,6 +1892,6582 @@
     ]
    },
    "notes": ""
+  },
+  {
+   "id": "dz-boumerdes-bosnian-kabab",
+   "name": "الكباب البوسني Bosnian Kabab",
+   "name_alt": {
+    "ar": "الكباب البوسني"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill",
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Bosnian-style kebab grill in Boumerdès rated 4.9 from 230 votes on Restaurant Guru, an unusual Balkan option on this coast.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: barbecue, Bosnian kebab; rating 4.9 (230 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-red-mango",
+   "name": "Red mango BOUMERDES",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria in Boumerdès scoring 4.9 from 260 votes on Restaurant Guru; branch of a chain with outlets around Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: pizza; rating 4.9 (260 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-restaurant-bifana",
+   "name": "Restaurant Bifana",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mid-priced Boumerdès restaurant rated 4.8 from 357 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.8 (357 votes). Live 'open until' badges were not recorded as hours. Bifana is a Portuguese sandwich name; menu not confirmed. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-bent-zman",
+   "name": "مطعم بنت زمان (Bent Zman)",
+   "name_alt": {
+    "ar": "مطعم بنت زمان"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in Boumerdès whose name means 'girl of the old days', rated 4.8 from 273 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant (name suggests traditional home cooking); rating 4.8 (273 votes). Live 'open until' badges were not recorded as hours. Traditional cooking inferred from the name. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-il-paradosso",
+   "name": "Restaurant il paradosso By ChoiX",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.7573181,
+    "lng": 3.4553499,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "c9233c4e-242d-4fc2-b92a-170cf37eace0",
+   "short_reason": "Mediterranean restaurant in Boumerdès rated 4.8 from 171 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "first_date"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Coordinates of the matching existing Purday venue row; not independently checked"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Mediterranean; rating 4.8 (171 votes). Live 'open until' badges were not recorded as hours. Matches Purday venue c9233c4e (36.7573, 3.4553). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-le-coin-familial",
+   "name": "Restaurant Le Coin Familial",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Family restaurant in Boumerdès rated 4.8 from 365 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.8 (365 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-mc-grill",
+   "name": "Mc grill restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant in Boumerdès with 387 votes and a 4.8 score on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: grill restaurant; rating 4.8 (387 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-la-rambla",
+   "name": "La Rambla Restaurant Caféteria",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant-cafeteria in Boumerdès, the most-voted of its top-rated list on Restaurant Guru (4.8, 599 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant and cafeteria; rating 4.8 (599 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-speed-shawerma",
+   "name": "Speed shawerma on fire",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget shawarma spot in Boumerdès with Turkish-style grills, 4.8 from 160 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Turkish, shawarma; rating 4.8 (160 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-pimpim",
+   "name": "Pimpim restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in Boumerdès rated 4.7 from 488 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 4.7 (488 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-miscipssa",
+   "name": "Miscipssa",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Upper-priced Boumerdès restaurant with a broad French, Spanish, Arab and Algerian menu, 4.3 from 68 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "business",
+    "first_date"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Eastern European, French, Spanish, Arabic, Algerian; rating 4.3 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-rahoui",
+   "name": "Rahoui boumerdes",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Upper-priced steakhouse in Boumerdès rated 4.8 from 83 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: steakhouse; rating 4.8 (83 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-la-terrasse",
+   "name": "La terrasse restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in Boumerdès mixing American, French and Algerian dishes, 3.8 from 301 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: American, French, Algerian; rating 3.8 (301 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-chouay-el-baz",
+   "name": "شواي الباز (Chouay El Baz)",
+   "name_alt": {
+    "ar": "شواي الباز"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Charcoal grill house in Boumerdès listed on Restaurant Guru (3.7, 91 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: barbecue; rating 3.7 (91 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-brunche-and-lunch",
+   "name": "Brunche & lunch",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "brunch"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Brunch-and-lunch spot in Boumerdès with 185 votes on Restaurant Guru, one of the few brunch options in the wilaya.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: brunch and lunch (by name); rating 3.5 (185 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-restaurant-arona",
+   "name": "Restaurant Arona",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Ukrainian-cuisine restaurant in Boumerdès listed on Restaurant Guru, an uncommon cuisine in Algeria.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Ukrainian; rating 3.5 (63 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-restaurant-syrien",
+   "name": "Restaurant syrien Boumerdes",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international",
+    "levantine"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget Syrian restaurant in Boumerdès with 357 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Syrian; rating 3.4 (357 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-aquarium-cafe-restaurant",
+   "name": "Aquarium café restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "cafe"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Café-restaurant in Boumerdès with pizza and fast food, 309 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: pizza, fast food, café; rating 3.3 (309 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-pizzeria-saporito",
+   "name": "Pizzeria Saporito",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria in Boumerdès, 3.6 from 235 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: pizza; rating 3.6 (235 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-house-of-burgers",
+   "name": "House of Burgers",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger restaurant in Boumerdès with 1,139 votes (4.6) on Restaurant Guru, the most-reviewed eatery in the town; branch of an Algiers chain.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: American fast food, burgers; rating 4.6 (1139 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-buono-gelato",
+   "name": "Buono GELATO Boumerdès",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "glacier",
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Gelato shop in Boumerdès, a branch of the Buono Gelato chain known in Algiers, 3.7 from 126 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: gelato; rating 3.7 (126 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-madaure-cafe",
+   "name": "Madaure café",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Boumerdès listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: café; rating 3.2 (25 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-bagna",
+   "name": "Bagna Boumerdes",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian-cuisine eatery in Boumerdès rated 4.1 from 27 votes on Restaurant Guru; Purday lists a Bagna in Kouba (Algiers).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes",
+     "title": "Restaurants in Boumerdes - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: Algerian; rating 4.1 (27 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-patisserie-berdioui",
+   "name": "Pâtisserie Berdioui",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pastry shop in Boumerdès listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes/2",
+     "title": "Top restaurants in Boumerdes - Restaurant Guru (list page 2, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: pastry shop; rating no score shown (42 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-maison-declairs",
+   "name": "Maison d'eclairs",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Éclair and pastry shop in Boumerdès listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes/2",
+     "title": "Top restaurants in Boumerdes - Restaurant Guru (list page 2, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: pastry (éclairs, by name); rating no score shown (21 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-woodpecker",
+   "name": "Woodpecker Boumerdes",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès branch of the Woodpecker restaurant name known in Algiers, with 343 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boumerdes/2",
+     "title": "Top restaurants in Boumerdes - Restaurant Guru (list page 2, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.1 (343 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-redone-grille",
+   "name": "RedOne Grille",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant at Zemmouri, top of Restaurant Guru's Zemmouri list (5, 54 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Zemmouri",
+     "title": "Restaurants in Zemmouri - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (54 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-restaut-grilladed",
+   "name": "Restaut Grilladed",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill house at Zemmouri scoring 5 from 68 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Zemmouri",
+     "title": "Restaurants in Zemmouri - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: grill; rating 5 (68 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-vaga-restaurant",
+   "name": "VAGA Restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Zemmouri restaurant rated 5 from 15 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Zemmouri",
+     "title": "Restaurants in Zemmouri - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 5 (15 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-courbet-marine",
+   "name": "Restaurant Courbet Marine",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "waterfront"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant at Zemmouri El Bahri (formerly Courbet Marine) with 43 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Zemmouri",
+     "title": "Restaurants in Zemmouri - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating no score shown (43 votes). Live 'open until' badges were not recorded as hours. Courbet Marine is the colonial name of Zemmouri El Bahri; seafront position not confirmed. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-restaurant-foret-zemmouri",
+   "name": "Restaurant Foret Zamouri",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant named after the Zemmouri forest, listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Zemmouri",
+     "title": "Restaurants in Zemmouri - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (17 votes). Live 'open until' badges were not recorded as hours. Forest setting implied by the name only. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-bouya-restaurant",
+   "name": "bouya restaurant",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.73,
+    "lng": 3.41,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Boudouaou rated 3.8 from 113 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Restaurants in Boudouaou - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating 3.8 (113 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-chef-rahim",
+   "name": "Resturant chef rahim",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.73,
+    "lng": 3.41,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Boudouaou restaurant with 177 votes and a 3.6 score on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Restaurants in Boudouaou - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating 3.6 (177 votes). Live 'open until' badges were not recorded as hours. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dz-forest-thenia",
+   "name": "DZ Forest",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Thénia",
+   "address": null,
+   "location": {
+    "lat": 36.727,
+    "lng": 3.555,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mid-priced restaurant in Thénia with 145 votes on Restaurant Guru, the most-reviewed in the town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Thenia",
+     "title": "Restaurants in Thenia - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: restaurant; rating no score shown (145 votes). Live 'open until' badges were not recorded as hours. Purday's Algiers index has a 'Dz Forest' in Algiers; no link established. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-la-ostra-bordj-menaiel",
+   "name": "Restaurant La Ostra",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Bordj Menaïel",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 3.72,
+    "precision": "city_centre"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Bordj Menaïel, the town's most-reviewed sit-down option on Restaurant Guru (72 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price marker $$; no DZD figures published"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Bordj-Menaiel",
+     "title": "Restaurants in Bordj Menaiel - Restaurant Guru (list page, fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price marker only"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Restaurant Guru listing on 2026-12-31: seafood; rating 2.9 (72 votes). Live 'open until' badges were not recorded as hours. Low score (2.9); included as the only seafood option found inland. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-coast-hotel",
+   "name": "Coast Hotel",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès hotel about 1.2 km from the centre, scored 9.0/10 from 6 reviews on Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Trip.com listing from about US$40–44 a night (Dec 2026)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/hotels/province/dz-boumerdes.html",
+     "title": "Hotels in Boumerdes, Algeria - Trip.com (fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.trip.com/hotels/boumerdes-hotel-detail-119926154/coast-hotel",
+     "title": "Coast Hotel - Trip.com (search result)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "[wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-medina-hotel",
+   "name": "Hôtel Medina",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Three-star, 55-room hotel in Boumerdès with a restaurant, listed by the wilaya and Trip.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.trip.com/hotels/province/dz-boumerdes.html",
+     "title": "Hotels in Boumerdes, Algeria - Trip.com (fetched)",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Wilaya fiche: 3 stars, 55 rooms, 122 beds. Trip.com: 1.6 km from centre, restaurant and parking, 4.0/10 from 1 review. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-hotel-el-amine",
+   "name": "Hôtel El Amine",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Four-star, 120-room private hotel in Boumerdès, the largest classified hotel in the commune's official list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Only the undated wilaya investment fiche found; check it still operates under this name. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-ennasr",
+   "name": "Jardin Ennasr",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Boumerdès listed by the commune as a natural tourist site; the commune also lists a Jardin El Nasr swimming beach.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche on the wilaya site. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-jardin-21-mai",
+   "name": "Jardin 21 Mai",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Boumerdès listed by the commune as a natural tourist site.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche on the wilaya site. '21 Mai' link to 2003 earthquake is researcher inference. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-figuier-forest",
+   "name": "Figuier forest",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "50-hectare forest of Aleppo pine, maquis and cork oak behind Le Figuier beach, per the commune's official fiche.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche on the wilaya site. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-rocher-noir",
+   "name": "Rocher Noir historic site",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic site of Rocher Noir, Boumerdès's colonial-era name, listed as the commune's historical monument.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche on the wilaya site. The fiche gives no description; what is visitable is unconfirmed. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-les-salines",
+   "name": "Les Salines",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Undeveloped sand-and-stone beach at Les Salines on the Dellys–Afir coast, one of the best-rated in the wilaya on Beachsearcher (8.4).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public beach; fees for umbrellas or parking not documented"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201100/les-salines",
+     "title": "Les Salines - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/boumerdes",
+     "title": "Province de Boumerdès: 8 plages - Beachsearcher (fetched)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Beachsearcher score 8.4 (168 reviews). Features: natural, no facilities, beige sand and stones, blue water, public. Dellys fiche lists 'Saline ouest' as authorised for swimming and Salines (Dellys and Afir) as a seaside development zone. Beachsearcher locates it 1 mi from Sidi Sliman. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-bateau-casse",
+   "name": "Plage Bateau Cassé",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Cap Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.877,
+    "lng": 3.722,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Equipped pebble beach right at Cap Djinet with clear water, the top-scored beach in the wilaya on Beachsearcher (8.6).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public beach; fees for umbrellas or parking not documented"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201098/plage-bateau-casse",
+     "title": "Plage Bateau Cassé - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/boumerdes",
+     "title": "Province de Boumerdès: 8 plages - Beachsearcher (fetched)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Beachsearcher score 8.6 (39 reviews). Features: beige pebbles, equipped, clear water, public, easy access. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-sahel-bouberak",
+   "name": "Plage De Sahel Bouberak",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Equipped pebble beach at Sahel Bouberak, between Cap Djinet and Dellys, rated 8.0 on Beachsearcher.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public beach; fees for umbrellas or parking not documented"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201099/plage-de-sahel-bouberak",
+     "title": "Plage De Sahel Bouberak - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/boumerdes",
+     "title": "Province de Boumerdès: 8 plages - Beachsearcher (fetched)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Beachsearcher score 8.0 (54 reviews). Features: beige pebbles, equipped, blue water, public, easy access. Sebaou river-mouth location is researcher knowledge, not from the source. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-adim",
+   "name": "Plage Adim",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Equipped grey-sand beach at Zemmouri El Bahri.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer",
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Public beach; fees for umbrellas or parking not documented"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/beach/12201097/plage-adim",
+     "title": "Plage Adim - Beachsearcher",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/boumerdes",
+     "title": "Province de Boumerdès: 8 plages - Beachsearcher (fetched)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Beachsearcher score 6.8 (101 reviews). Features: grey sand, equipped, clear water, public, busy in season. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-hadjeret-ezzaouche",
+   "name": "Hadjeret Ezzaouech beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Dellys beach that the commune lists as authorised for swimming, also listed by Sandee.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://sandee.com/algeria/boumerdes/dellys/hadjeret-ezzaouche",
+     "title": "Hadjeret Ezzaouech beach - Sandee (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Official list of beaches authorised for swimming (undated fiche). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-takdemt",
+   "name": "Takdemt beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach at Takdemt west of Dellys, authorised for swimming and earmarked as a 162-hectare seaside development zone by the commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Official list of beaches authorised for swimming (undated fiche). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-dar-lhadjar",
+   "name": "Dar Lhadjar beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach listed by Sandee at Dellys.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/boumerdes/dellys/dar-lhadjar",
+     "title": "Dar Lhadjar beach - Sandee (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Single directory listing; facilities unknown. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-dar-dhelam",
+   "name": "Dar Dhelam beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach listed by Sandee in Afir commune, east of Dellys.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/boumerdes/afir/dar-dhelam",
+     "title": "Dar Dhelam beach - Sandee (search result)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Single directory listing; facilities unknown. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-le-dauphin",
+   "name": "Le Dauphin beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Le Dauphin is one of the beaches the commune of Boumerdès lists as authorised for swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "May overlap with segments of the central beach already recorded (dz-boumerdes-central-beach); check whether these are named sections of the same shore. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-bleue",
+   "name": "La Plage Bleue",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "La Plage Bleue is one of the beaches the commune of Boumerdès lists as authorised for swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "May overlap with segments of the central beach already recorded (dz-boumerdes-central-beach); check whether these are named sections of the same shore. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-el-yassamine",
+   "name": "El Yassamine beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "El Yassamine is one of the beaches the commune of Boumerdès lists as authorised for swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "May overlap with segments of the central beach already recorded (dz-boumerdes-central-beach); check whether these are named sections of the same shore. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-el-djawhara",
+   "name": "El Djawhara beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "El Djawhara is one of the beaches the commune of Boumerdès lists as authorised for swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "May overlap with segments of the central beach already recorded (dz-boumerdes-central-beach); check whether these are named sections of the same shore. [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-plage-rocher-pourri",
+   "name": "Rocher Pourri beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès centre",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.475,
+    "precision": "city_centre"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Rocher Pourri is one of the beaches the commune of Boumerdès lists as authorised for swimming.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Commune de Boumerdès - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "May overlap with segments of the central beach already recorded (dz-boumerdes-central-beach); check whether these are named sections of the same shore. [wave 2]",
+   "name_alt": {
+    "fr": "Plage du Rocher Pourri"
+   }
+  },
+  {
+   "id": "dz-boumerdes-dellys-chateau-fort",
+   "name": "Dellys fortress (château fort)",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Fortress in Dellys listed among the commune's historical monuments.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-city-wall",
+   "name": "Dellys city wall",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Old city wall of Dellys, listed by the commune as a historical monument.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-mausoleum-sidi-mohamed-el-herfi",
+   "name": "Mausoleum of Sidi Mohamed El Herfi",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Mausoleum of the saint Sidi Mohamed El Herfi in Dellys, listed by the commune as a historical site.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-bordj-sidi-soussane",
+   "name": "Bordj Sidi Soussane",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Fortified tower at Sidi Soussane, Dellys, listed among the commune's historical monuments.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-mosquee-el-islah",
+   "name": "El Islah Mosque",
+   "record_type": "heritage_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Mosque in Dellys listed among the commune's historical monuments.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-site-assouaf",
+   "name": "Assouaf natural site",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Natural tourist site at Assouaf near Dellys, per the commune's official list.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  },
+  {
+   "id": "dz-boumerdes-dellys-bouarbi-forest",
+   "name": "Bouarbi forest",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.915,
+    "lng": 3.915,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "74-hectare Aleppo pine forest at Bouarbi, Dellys, listed as a natural and leisure site by the commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "No photos or publication descriptions assessed; not scored"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3523.pdf",
+     "title": "Commune de Dellys - fiche opportunités d'investissement, Wilaya de Boumerdès (fetched)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "Town-level only: coordinates are the town/district centroid used in the harvest grid, not the venue pin"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "access and visiting conditions",
+     "opening hours",
+     "price range",
+     "exact location / map pin"
+    ]
+   },
+   "notes": "Source is the commune's undated investment fiche; no description beyond the name. Pairs with the Casbah of Dellys (dz-boumerdes-casbah-of-dellys). [wave 2]"
+  }
+ ],
+ "waves": [
+  {
+   "wave": 1,
+   "generated": "2026-12-31"
+  },
+  {
+   "wave": 2,
+   "generated": "2026-12-31",
+   "added": 62
   }
  ]
 }

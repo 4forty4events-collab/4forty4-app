@@ -1,0 +1,806 @@
+{
+ "city": "oran",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-oran-canastel-sunset-coralia-sky-lounge",
+   "title": "Canastel forest sunset, fish at Coralia, rooftop at Sky Lounge",
+   "title_fr": "Coucher de soleil à Canastel, poisson chez Coralia, rooftop au Sky Lounge",
+   "title_ar": "غروب في غابة كناستال، سمك في كوراليا، ثم سطح سكاي لاونج",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-evening",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends"
+   ],
+   "memorable_because": "Bay views from the Canastel cliffs at dusk, then a fresh fish dinner and a late rooftop drink in the eastern districts.",
+   "why_it_works": "All three stops sit on the eastern side of the city: the forest for sunset, Coralia (open until 23:00) for dinner a few km away in Bir El Djir, and Sky Lounge (open until 02:30) for the end of the night.",
+   "start_time": "sunset-60min",
+   "best_days": null,
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 300,
+   "budget": {
+    "per_person_min_dzd": 4000,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Sky Lounge spend 4,000–6,000 DZD per the wave 1 record; Coralia is in Restaurant Guru's $$$ band with no figure; forest is free."
+   },
+   "transport": "Taxi between stops; Sky Lounge has no mapped pin, so the last leg is estimated.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Coralia daily 11:00–23:00 and Sky Lounge 19:00–02:30 per Evendo; forest hours unknown, go before dark."
+   },
+   "weather_note": "Skip the forest in wind or rain; go straight to dinner.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Coralia dinner prices",
+    "Sky Lounge current hours",
+    "Canastel forest access at dusk"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-canastel-forest",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 16,
+      "km": 5.15,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-coralia-pecherie",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-favola-meridien",
+      "dz-oran-le-cliff-four-points"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-sky-lounge-by-liberte",
+     "role": "nightcap",
+     "dwell_minutes": 90,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-latitude-35-meridien"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-old-port-fish-and-gardens",
+   "title": "Spanish gates, fish at La Mouette II, Ibn Badis garden and seafront",
+   "title_fr": "Portes espagnoles, poisson à La Mouette II, jardin Ibn Badis et Front de mer",
+   "title_ar": "البوابات الإسبانية، سمك في لا موات 2، حديقة ابن باديس والواجهة البحرية",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-authentic-local",
+    "solo-culture",
+    "tourism-one-day"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "memorable_because": "Spanish-era stone gates in Sidi El Houari, a fish lunch in the old port quarter, then the garden slope and the palm-lined promenade.",
+   "why_it_works": "The stops follow one walking line from the old town to the seafront, each under 1.5 km from the next, with lunch in the middle at a long-standing port fish restaurant.",
+   "start_time": "10:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "La Mouette II is mid-range (€€ Petit Futé); no figures. Gates, garden and promenade are free."
+   },
+   "transport": "On foot; the old town streets are steep in places.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "La Mouette II hours not published; garden hours unknown."
+   },
+   "weather_note": "In rain, swap the garden for the Ahmed Zabana museum.",
+   "confidence": "medium",
+   "needs_verification": [
+    "La Mouette II lunch hours",
+    "Ibn Badis garden opening hours and upkeep"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-porte-d-espagne",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 9,
+      "km": 0.55,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-porte-de-santon",
+      "dz-oran-bey-palace"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-la-mouette-ii",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 6,
+      "km": 0.37,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-pecherie-le-corsaire",
+      "dz-oran-chez-mani-pecherie"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-ibn-badis-park",
+     "role": "walk",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 35,
+      "km": 2.16,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-front-de-mer",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-family-zoo-park-lunch-rides",
+   "title": "Zoo morning, park, M'Sirda lunch, Djanat El Ahlam rides",
+   "title_fr": "Zoo le matin, parc, déjeuner chez M'Sirda, manèges de Djanat El Ahlam",
+   "title_ar": "حديقة الحيوانات صباحاً، الحديقة، غداء في مسيردة، ألعاب جنة الأحلام",
+   "template_ids": [
+    "family-young-children",
+    "family-outdoor-day",
+    "family-multigenerational"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "memorable_because": "Animals, ponds and rides in one day, with a traditional Oranese lunch in between.",
+   "why_it_works": "The zoo and Medina Djedida park are next to each other; lunch is a short taxi away and the amusement park in El Hamri opens at 14:00, just as lunch ends.",
+   "start_time": "10:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "duration_minutes": 420,
+   "budget": {
+    "per_person_min_dzd": 60,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Zoo DA100 adult, DA60 child (Wikivoyage); M'Sirda budget (€); ride prices not found."
+   },
+   "transport": "Walk zoo to park; taxis for lunch and the amusement park. M'Sirda has no pin, so legs to and from it are estimated.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Zoo Mon–Sat 11:00–19:30, Sun from 10:00 (Evendo); Djanat El Ahlam Mon–Sat 14:00–20:30 (Evendo). Start at 11:00 except Sundays."
+   },
+   "weather_note": "On hot summer afternoons swap the amusement park for Kiddy Garden (indoor).",
+   "confidence": "medium",
+   "needs_verification": [
+    "M'Sirda location",
+    "Djanat El Ahlam ride prices",
+    "Friday zoo hours"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-oran-zoo",
+     "role": "activity",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 3,
+      "km": 0.19,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-medina-djedida-park",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-jardin-mediterraneen-akid-lotfi"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-msirda",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-khayma-beni-chougrane",
+      "dz-oran-le-royaume-du-couscous"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-oran-djanat-el-ahlam-park",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-kiddy-garden",
+      "dz-oran-cool-park"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-kids-birthday-kiddy-pralin-vanille",
+   "title": "Kids' birthday: Kiddy Garden, Pralin Illusion, Vanille Fraise",
+   "title_fr": "Anniversaire enfant : Kiddy Garden, dîner chez Pralin Illusion, glaces Vanille Fraise",
+   "title_ar": "عيد ميلاد طفل: كيدي غاردن، عشاء في برالين إيليوجن، ثم مثلجات فانيل فريز",
+   "template_ids": [
+    "celebration-birthday",
+    "family-young-children",
+    "celebration-surprise"
+   ],
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "memorable_because": "An afternoon of indoor play, a white-tablecloth family dinner and homemade ice cream to finish.",
+   "why_it_works": "Kiddy Garden opens at 14:30 for children aged 1–12; Pralin Illusion in Gambetta is a family favourite for pizzas and Algerian dishes and serves until late; Vanille Fraise closes the day with dessert.",
+   "start_time": "15:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 300,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for Kiddy Garden; Pralin Illusion €€ (Petit Futé); Vanille Fraise €€€ (Winrouh)."
+   },
+   "transport": "Taxi or car; distances are short but crossing the centre at rush hour is slow.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Kiddy Garden daily 14:30–21:30 (Evendo); Pralin Illusion open until about 23:45 per Restaurant Guru; Vanille Fraise hours unknown."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Kiddy Garden entry price and party packages",
+    "Vanille Fraise closing time",
+    "reservation at Pralin Illusion"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-kiddy-garden",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.65,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-djanat-el-ahlam-park"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-pralin-illusion",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 7,
+      "km": 2.21,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-bekhchi-restaurant"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-vanille-fraise",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-deylice-glaces"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-bollywood-then-modjo-lounge",
+   "title": "Friends' night: Bollywood curry, then late hours at Le Modjo Lounge",
+   "title_fr": "Soirée entre amis : curry au Bollywood, puis Le Modjo Lounge",
+   "title_ar": "سهرة أصدقاء: كاري في بوليوود ثم لو موجو لاونج",
+   "template_ids": [
+    "friends-night-out",
+    "friends-food-crawl",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "memorable_because": "Oran's best-reviewed Indian kitchen followed by a lounge that runs until 03:00.",
+   "why_it_works": "Bollywood serves until about 23:30; Le Modjo Lounge is open 14:00–03:00 with hookah and catering, so the evening can continue without a hard stop.",
+   "start_time": "20:00",
+   "best_days": [
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No figures; Restaurant Guru shows Bollywood in a high $ band."
+   },
+   "transport": "Taxi; neither venue has a mapped pin.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Modjo daily 14:00–03:00 (Evendo, wave 1 record); Bollywood closing time from Restaurant Guru only."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Bollywood prices and full hours",
+    "Modjo hookah/entry policy"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-bollywood-restaurant",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-the-mexican",
+      "dz-oran-7heavens-bistrot"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-le-modjo-lounge",
+     "role": "nightlife",
+     "dwell_minutes": 150,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-le-qg-lounge",
+      "dz-oran-latitude-35-meridien"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-ain-el-turk-beach-fish-club",
+   "title": "Beau Séjour beach, seaside dinner at El Bahri, Neptune Club",
+   "title_fr": "Plage Beau Séjour, dîner face à la mer à El Bahri, Neptune Club",
+   "title_ar": "شاطئ بو سيجور، عشاء على البحر في البحري، نبتون كلوب",
+   "template_ids": [
+    "friends-weekend",
+    "friends-clubbing",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends"
+   ],
+   "memorable_because": "A summer afternoon on the Aïn El Turk corniche, a panoramic seaside dinner at Bousfer and one of the corniche's large clubs.",
+   "why_it_works": "Beach, restaurant and club are all on the western corniche within a few km, so after the drive from Oran each hop is short.",
+   "start_time": "15:00",
+   "best_days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beach free; no published prices for dinner or club entry."
+   },
+   "transport": "Car or taxi from Oran (about 15 km west); arrange the return before going to the club.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Club and restaurant hours not published; summer season only."
+   },
+   "weather_note": "Summer only; out of season the clubs may be closed.",
+   "confidence": "medium",
+   "needs_verification": [
+    "El Bahri evening opening",
+    "Neptune Club opening nights and entry",
+    "Beau Séjour beach exact access"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-beau-sejour-beach",
+     "role": "rest",
+     "dwell_minutes": 180,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 14,
+      "km": 4.56,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-paradis-plage-ain-el-turk",
+      "dz-oran-saint-germain-beach"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-el-bahri-bousfer",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 12,
+      "km": 3.71,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-rendez-vous-des-pecheurs-ain-el-turk"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-neptune-club",
+     "role": "nightlife",
+     "dwell_minutes": 180,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-sun-club-house"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-madagh-bousfer-day-trip",
+   "title": "Day trip west: Madagh coves, lunch at El Bahri, Aïn El Turk corniche",
+   "title_fr": "Escapade à l'ouest : criques de Madagh, déjeuner à El Bahri, corniche d'Aïn El Turk",
+   "title_ar": "رحلة نحو الغرب: خلجان مداغ، غداء في البحري، كورنيش عين الترك",
+   "template_ids": [
+    "friends-adventure-day",
+    "lifestyle-outdoor",
+    "romantic-spontaneous",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "friends",
+    "couples",
+    "photography"
+   ],
+   "memorable_because": "Clear-water coves in the morning and a panoramic lunch by the sea on the way back.",
+   "why_it_works": "Madagh is the furthest point; El Bahri at Bousfer and the Aïn El Turk corniche fall on the drive back to Oran, so there is no backtracking.",
+   "start_time": "09:00",
+   "best_days": null,
+   "season": [
+    "summer"
+   ],
+   "duration_minutes": 540,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Beaches free; El Bahri €€ (Petit Futé) with no figures; fuel or taxi hire extra."
+   },
+   "transport": "Car needed; Madagh is roughly 40–50 km west of Oran by road. Coordinates are approximate, so distances are indicative.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "El Bahri hours not published."
+   },
+   "weather_note": "Swim only in calm sea; the coves are exposed to westerly wind.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Madagh road access and parking",
+    "El Bahri opening in season"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-madagh-beach",
+     "role": "main",
+     "dwell_minutes": 240,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 73,
+      "km": 23.46,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-cap-blanc-beach",
+      "dz-oran-les-andalouses"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-el-bahri-bousfer",
+     "role": "meal",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-ain-el-turk-corniche",
+     "role": "sunset",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-cap-falcon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-literary-coffee-zabana-central-perk",
+   "title": "Rainy day: Le Manifeste café, Zabana museum, Central Perk",
+   "title_fr": "Jour de pluie : café Le Manifeste, musée Ahmed Zabana, Central Perk",
+   "title_ar": "يوم ممطر: مقهى لو مانيفست، متحف أحمد زبانة، سنترال بيرك",
+   "template_ids": [
+    "romantic-rainy-day",
+    "solo-culture",
+    "romantic-first-date"
+   ],
+   "suitable_for": [
+    "couples",
+    "solo",
+    "students"
+   ],
+   "memorable_because": "An artsy literary café, the national museum's mosaics, history and paintings, and a cosy café-restaurant, all indoors in the city centre.",
+   "why_it_works": "Three indoor stops in the centre, so the plan works in bad weather, each a short taxi ride apart.",
+   "start_time": "11:00",
+   "best_days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 240,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "No published prices for the cafés or museum entry."
+   },
+   "transport": "Short taxi or walk within the centre; the cafés have district-level coordinates only, so distances are indicative.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Wanderlog reviewers say the Zabana museum closes at weekends and on holidays; café hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "Zabana museum opening days and entry",
+    "Le Manifeste hours",
+    "Central Perk exact location"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-le-manifeste",
+     "role": "opener",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 0.83,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-havana-coffee"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-ahmed-zabana-museum",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 3,
+      "km": 0.83,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-oran-mamo-modern-art-museum"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-central-perk",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-le-marquis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combo-oran-teen-cinema-dinner-juice",
+   "title": "Teen evening: AZ Grand Ciné, dinner nearby, then Fruitella juices",
+   "title_fr": "Soirée ados : AZ Grand Ciné, dîner, puis jus chez Fruitella",
+   "title_ar": "سهرة مراهقين: سينما AZ غراند، عشاء، ثم عصائر فروتيلا",
+   "template_ids": [
+    "family-teenagers",
+    "lifestyle-entertainment",
+    "friends-relaxed-evening"
+   ],
+   "suitable_for": [
+    "teenagers",
+    "friends",
+    "families"
+   ],
+   "memorable_because": "A new multiplex film, a casual dinner and fresh fruit juices in the eastern districts.",
+   "why_it_works": "The multiplex sits in the 2023 AZ Mall in Es Senia; The Mexican offers a casual, budget dinner, and Fruitella in Bir El Djir is known for fresh juices.",
+   "start_time": "17:00",
+   "best_days": null,
+   "season": [
+    "all_year"
+   ],
+   "duration_minutes": 270,
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Cinema ticket prices not found; The Mexican $ and Fruitella $$ on Restaurant Guru."
+   },
+   "transport": "Taxi or car between Es Senia, the centre and Bir El Djir.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Cinema schedules and juice-bar hours not published."
+   },
+   "confidence": "medium",
+   "needs_verification": [
+    "AZ Grand Ciné schedule and prices",
+    "The Mexican exact location",
+    "Fruitella hours"
+   ],
+   "city": "oran",
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-oran-az-grand-cine",
+     "role": "activity",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-cine-gold"
+     ]
+    },
+    {
+     "order": 2,
+     "place_id": "dz-oran-the-mexican",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": null,
+      "km": null,
+      "basis": "inference"
+     },
+     "alternatives": [
+      "dz-oran-pralin-illusion"
+     ]
+    },
+    {
+     "order": 3,
+     "place_id": "dz-oran-fruitella",
+     "role": "dessert",
+     "dwell_minutes": 40,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-oran-vanille-fraise"
+     ]
+    }
+   ]
+  }
+ ]
+}

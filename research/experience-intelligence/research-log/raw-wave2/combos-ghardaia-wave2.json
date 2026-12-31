@@ -1,0 +1,542 @@
+{
+ "city": "ghardaia",
+ "generated": "2026-12-31",
+ "wave": 2,
+ "records": [
+  {
+   "id": "combo-ghardaia-ksar-market-and-local-lunch",
+   "title": "Guided Ghardaïa ksar, market square and a local lunch",
+   "title_fr": "Ksar de Ghardaïa guidé, place du marché et déjeuner local",
+   "title_ar": "قصر غرداية مع مرشد، ساحة السوق وغداء محلي",
+   "city": "ghardaia",
+   "template_ids": [
+    "tourism-first-time",
+    "tourism-authentic-local",
+    "solo-culture",
+    "tourism-budget"
+   ],
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "families"
+   ],
+   "memorable_because": "Climbing the stepped lanes to the pyramid minaret, then coming down into the arcaded square at its busiest.",
+   "why_it_works": "Guides are arranged at the visitor centre, the morning guided slot covers the upper ksar, the market square at its foot is liveliest in the morning, and Bashachi opens at 11:00 for lunch a short taxi ride away.",
+   "start_time": "09:00",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 285,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-association-orientation-touristique",
+     "role": "opener",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-ksar-ghardaia",
+     "role": "culture",
+     "dwell_minutes": 120,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-souk-place-rahba",
+     "role": "walk",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-ghardaia-mozabite-carpet-cooperative"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-bashachi",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-ghardaia-sultan-sefir"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 250,
+    "per_person_max_dzd": 1500,
+    "basis": "sourced_estimate",
+    "note": "Guide 250–500 DZD (2025 posted fees) plus lunch in Restaurant Guru's DZD 1–1,000 band; taxi extra"
+   },
+   "transport": "On foot from the visitor centre through the ksar to the square, then a short taxi to Bashachi.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Guided visits about 09:00–13:00 (2025 report); Bashachi Sat–Thu from 11:00, Friday only from 17:00 (Restaurant Guru). Visitor-centre hours not found."
+   },
+   "weather_note": "Summer middays are very hot and streets empty; keep this to October–April.",
+   "alternatives_note": "Swap lunch for Sultan & Sefir on Avenue de l'ALN; add the carpet cooperative (mornings) after the market.",
+   "confidence": "medium",
+   "needs_verification": [
+    "visitor centre location and hours",
+    "market activity on the day",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-bounoura-melika-sunset-dinner",
+   "title": "Bounoura lanes, Melika at sunset, dinner on Avenue de l'ALN",
+   "title_fr": "Ruelles de Bounoura, Melika au coucher du soleil, dîner avenue de l'ALN",
+   "title_ar": "أزقة بنورة، مليكة عند الغروب، ثم العشاء في شارع جيش التحرير",
+   "city": "ghardaia",
+   "template_ids": [
+    "romantic-sunset",
+    "romantic-affordable",
+    "friends-relaxed-evening",
+    "solo-photography"
+   ],
+   "suitable_for": [
+    "couples",
+    "friends",
+    "photography",
+    "tourists"
+   ],
+   "memorable_because": "The white domes of Melika's cemetery catching the last light, with Ghardaïa's hill opposite.",
+   "why_it_works": "Bounoura is free to wander and quiet in late afternoon, Melika's hill faces Ghardaïa for the sunset, and Sultan & Sefir, about 0.7 km away, serves until 22:00 with outdoor seating.",
+   "start_time": "sunset-120min",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 230,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-bounoura",
+     "role": "walk",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bounoura-grand-mosque",
+     "role": "culture",
+     "dwell_minutes": 20,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-cimetiere-melika-sidi-aissa",
+     "role": "sunset",
+     "dwell_minutes": 40,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 0.7,
+      "basis": "computed_haversine"
+     },
+     "alternatives": [
+      "dz-ghardaia-belvedere-viewpoint"
+     ]
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-sultan-sefir",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-ghardaia-bashachi"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 500,
+    "per_person_max_dzd": 3000,
+    "basis": "sourced_estimate",
+    "note": "Bounoura free; dinner per Restaurant Guru band and reviewers (DZD 1–1,000, some paid 2,000–3,000); taxis extra"
+   },
+   "transport": "Taxi between the hills (Bounoura to Melika about 1.6 km, Melika to Avenue de l'ALN about 0.7 km straight-line).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Sultan & Sefir 10:00–22:00 (Restaurant Guru); Melika has no published hours. Mosque viewed from outside only."
+   },
+   "weather_note": "Sunset is about 17:30 in winter and 19:45 in midsummer; summer evenings stay hot.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Melika cemetery access at dusk",
+    "Bounoura mosque coordinates (ksar point used)",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-beni-isguen-auction-palm-grove-dinner",
+   "title": "Beni Isguen auction, then dinner in the palm grove at Taskift",
+   "title_fr": "Criée de Béni Isguen puis dîner dans la palmeraie à Taskift",
+   "title_ar": "مزاد بني يزقن ثم عشاء في الواحة بدار تاسكيفت",
+   "city": "ghardaia",
+   "template_ids": [
+    "romantic-evening",
+    "romantic-anniversary",
+    "tourism-premium",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "couples",
+    "tourists"
+   ],
+   "memorable_because": "Going from the crier's calls in Lalla Achou square to wood-fire tea in a palm garden.",
+   "why_it_works": "The afternoon guided slot ends at the auction, visitors must leave the walls by sunset anyway, and Taskift sits in the Beni Isguen palm grove where reviewers describe tent dinners and tea over a wood fire.",
+   "start_time": "16:00",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 285,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-beni-isguen",
+     "role": "culture",
+     "dwell_minutes": 60,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bordj-boulila",
+     "role": "main",
+     "dwell_minutes": 25,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 5,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-marche-criee-beni-isguen",
+     "role": "main",
+     "dwell_minutes": 45,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 10,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 4,
+     "place_id": "dz-ghardaia-maison-hotes-taskift",
+     "role": "meal",
+     "dwell_minutes": 120,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-ghardaia-mzab-ghardaia-ranch",
+      "dz-ghardaia-maison-hote-akham"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 250,
+    "per_person_max_dzd": 500,
+    "basis": "sourced",
+    "note": "Guide fee only (2025 posted fees); Taskift dinner price not published"
+   },
+   "transport": "On foot inside Beni Isguen with the guide, then a short taxi to the palm grove (Taskift is a few minutes' walk from Akham).",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Afternoon guide slot 16:00–18:00 and auction from about 17:00 (2025 reports). Dinner at Taskift must be arranged; non-guest dinners not confirmed."
+   },
+   "weather_note": "Best October–April; the pool and garden are pleasant on warm spring evenings.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Taskift dinner for non-residents and price",
+    "auction start time",
+    "travel minutes are nominal: stops share approximate coordinates"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-el-atteuf-guerrara-desert",
+   "title": "El Atteuf in the morning, Guerrara desert by 4x4 at sunset",
+   "title_fr": "El Atteuf le matin, désert de Guerrara en 4x4 au coucher du soleil",
+   "title_ar": "العطف صباحاً ثم صحراء القرارة بسيارة رباعية عند الغروب",
+   "city": "ghardaia",
+   "template_ids": [
+    "friends-adventure-day",
+    "tourism-weekend",
+    "solo-adventure",
+    "lifestyle-outdoor"
+   ],
+   "suitable_for": [
+    "friends",
+    "groups",
+    "tourists"
+   ],
+   "memorable_because": "The valley's oldest ksar in the morning and dinner under the desert sky the same evening.",
+   "why_it_works": "El Atteuf is at the eastern, downstream end of the valley, on the way out toward Guerrara; tour operators run a half-day 4x4 safari there that ends with a traditional dinner under the sky.",
+   "start_time": "09:30",
+   "best_days": null,
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 600,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-el-atteuf",
+     "role": "culture",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "walk",
+      "minutes": 10,
+      "km": 0.0,
+      "basis": "inference"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-mosquee-sidi-brahim-el-atteuf",
+     "role": "culture",
+     "dwell_minutes": 30,
+     "travel_to_next": {
+      "mode": "car",
+      "minutes": 152,
+      "km": 77.7,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-el-guerrara",
+     "role": "activity",
+     "dwell_minutes": 300,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "unknown",
+    "note": "Safari is sold by agencies (e.g. Discover Ghardaia, UTILIS TRAVEL); no per-activity price published"
+   },
+   "transport": "Private car or agency 4x4; El Atteuf to Guerrara is about 77 km straight-line.",
+   "hours_compatibility": {
+    "status": "unchecked",
+    "note": "Safari timing set by the agency; El Atteuf has no published hours."
+   },
+   "weather_note": "Not in summer; desert nights are cold in winter.",
+   "alternatives_note": "For a shorter outing, use the existing Metlili and Sebseb dunes day instead.",
+   "confidence": "medium",
+   "needs_verification": [
+    "agency safari price and start time",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-family-tafilelt-lunch-sweets",
+   "title": "Family morning at Tafilelt eco-ksar, lunch and traditional sweets",
+   "title_fr": "Matinée en famille au ksar Tafilelt, déjeuner et douceurs traditionnelles",
+   "title_ar": "صباح عائلي في قصر تافيلالت ثم غداء وحلويات تقليدية",
+   "city": "ghardaia",
+   "template_ids": [
+    "family-multigenerational",
+    "family-educational",
+    "tourism-authentic-local"
+   ],
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "memorable_because": "Seeing how a new ksar was built on old Mozabite rules, then baklawa and almond halva.",
+   "why_it_works": "Tafilelt shows the valley's architecture in a lived-in modern form without the stricter rules of the old ksour, Bashachi has a broad menu for mixed ages, and Al Nawras sells pastries through the afternoon.",
+   "start_time": "09:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 210,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-ksar-tafilelt-tajdite",
+     "role": "culture",
+     "dwell_minutes": 90,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 6,
+      "km": 2.9,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bashachi",
+     "role": "meal",
+     "dwell_minutes": 75,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 5,
+      "km": 1.6,
+      "basis": "computed_haversine"
+     }
+    },
+    {
+     "order": 3,
+     "place_id": "dz-ghardaia-al-nawras-tent-sweets",
+     "role": "dessert",
+     "dwell_minutes": 30,
+     "travel_to_next": null
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": 500,
+    "per_person_max_dzd": 1500,
+    "basis": "inference",
+    "note": "Lunch in Restaurant Guru's DZD 1–1,000 band plus pastries; Tafilelt visit cost not published"
+   },
+   "transport": "Taxi: Tafilelt to Bashachi about 2.9 km; Al Nawras pin is the town point, so the last leg is nominal.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bashachi Sat–Thu from 11:00; Al Nawras Sat–Thu 09:00–21:30, Friday from 16:30 (Tripadvisor). Tafilelt visit hours not published."
+   },
+   "weather_note": "Mornings are best; avoid summer middays.",
+   "confidence": "medium",
+   "needs_verification": [
+    "Tafilelt visit arrangements",
+    "Al Nawras exact location",
+    "travel minutes assume 1.3x straight-line distance at 40 km/h by road or 4.5 km/h on foot"
+   ]
+  },
+  {
+   "id": "combo-ghardaia-berriane-morning-trip",
+   "title": "Half-day to Berriane's carpets and palm grove, lunch back in town",
+   "title_fr": "Demi-journée à Berriane, tapis et palmeraie, déjeuner à Ghardaïa",
+   "title_ar": "نصف يوم في بريان بين الزرابي والواحة ثم الغداء في غرداية",
+   "city": "ghardaia",
+   "template_ids": [
+    "solo-exploration",
+    "tourism-weekend",
+    "lifestyle-shopping"
+   ],
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography"
+   ],
+   "memorable_because": "A quieter Mozabite town known for its carpets, away from the main valley.",
+   "why_it_works": "Berriane is about 45 minutes by shared taxi; a morning visit avoids the midday heat and lands back in Ghardaïa when restaurants open.",
+   "start_time": "08:30",
+   "best_days": [
+    "sat",
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "season": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "duration_minutes": 315,
+   "stops": [
+    {
+     "order": 1,
+     "place_id": "dz-ghardaia-berriane",
+     "role": "main",
+     "dwell_minutes": 150,
+     "travel_to_next": {
+      "mode": "taxi",
+      "minutes": 45,
+      "km": 38.7,
+      "basis": "sourced"
+     }
+    },
+    {
+     "order": 2,
+     "place_id": "dz-ghardaia-bashachi",
+     "role": "meal",
+     "dwell_minutes": 60,
+     "travel_to_next": null,
+     "alternatives": [
+      "dz-ghardaia-sultan-sefir"
+     ]
+    }
+   ],
+   "budget": {
+    "per_person_min_dzd": null,
+    "per_person_max_dzd": null,
+    "basis": "sourced_estimate",
+    "note": "Day costs about US$8–14 with shared taxi (Take Your Backpack); lunch in DZD 1–1,000 band"
+   },
+   "transport": "Shared taxi about 45 minutes each way (Take Your Backpack); km is straight-line from the approximate Berriane point.",
+   "hours_compatibility": {
+    "status": "partly_checked",
+    "note": "Bashachi from 11:00 Sat–Thu; Berriane sites have no published hours."
+   },
+   "weather_note": "Bring water: few cafés open outside the centre.",
+   "confidence": "medium",
+   "needs_verification": [
+    "named sites and carpet workshops in Berriane",
+    "whether a guide is needed"
+   ]
+  }
+ ]
+}
