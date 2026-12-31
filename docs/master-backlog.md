@@ -21,6 +21,8 @@ removed together; no production database, data, function or web change without a
 
 # Part 1: still to do
 
+**Since 31 December, growth comes first: see `docs/growth-progress.md`.** Reliability continues beside it.
+
 ## A. The owner's instructions of 28 December
 
 These came as a short list. Only the list reached this project: any longer version written

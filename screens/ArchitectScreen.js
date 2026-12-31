@@ -1,10 +1,9 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { leave } from '../lib/leave';
 import { View, ScrollView, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useMarket } from '../providers/MarketProvider';
 import { useLocation } from '../providers/LocationProvider';
-import { defaultCurrency } from '../lib/plans';
 import { VIBES, WHO, budgetPresets } from '../lib/architect/intents';
 import { hhmm, LENGTHS, OCCASIONS, STARTS, ymd } from '../lib/architect/day';
 import { partOf } from '../lib/time/dayParts';
@@ -17,6 +16,9 @@ import { AppText, colors, space, radius, fonts, TAP } from '../lib/theme';
 import { Chip } from '../components/ui/Chip';
 import { Button } from '../components/ui/Button';
 import { Icon } from '../components/ui/Icon';
+import { defaultCurrency, placesPool } from '../lib/plans';
+import { normalizeVenue } from '../lib/feed';
+import { readyCities } from '../lib/places/cities';
 import { useLocale } from '../providers/LocaleProvider';
 
 function Stepper({ value, less, more, onLess, onMore, canLess, canMore }) {
@@ -27,7 +29,7 @@ function Stepper({ value, less, more, onLess, onMore, canLess, canMore }) {
 // Outing Architect — the flagship entry. Structured intent (who / vibe / budget /
 // when / near me) that the composer turns into a real, sequenced outing. Chips over
 // free text so the result is solid even with a still-growing catalog.
-export default function ArchitectScreen({ navigation }) {
+export default function ArchitectScreen({ navigation, route }) {
   const { market } = useMarket();
   const { t, language, isRTL } = useLocale();
   const { coords, request } = useLocation();
@@ -35,6 +37,9 @@ export default function ArchitectScreen({ navigation }) {
   const presets = budgetPresets(market);
 
   const [say, setSay] = useState(''); const ask = () => { if (say.trim()) navigation.navigate('Search', { q: say.trim() }); };
+  // Only cities with enough places to fill a day are offered.
+  const [cities, setCities] = useState([]); const [city, setCity] = useState(route?.params?.city ?? 'algiers');
+  useEffect(() => { let on = true; if (market === 'DZ') placesPool(market, normalizeVenue).then((p) => { if (on) setCities(readyCities(p.venues).map((c) => c.key)); }).catch(() => {}); return () => { on = false; }; }, [market]);
   const [who, setWho] = useState(null);
   const [vibe, setVibe] = useState('surprise');
   // The day and hour the outing is FOR. Everything is judged then, whatever the time is now.
@@ -61,7 +66,7 @@ export default function ArchitectScreen({ navigation }) {
     setOutingNear(nearMe && coords ? { lat: coords.lat, lng: coords.lng } : null);
     navigation.navigate('OutingResult', outingParams({
       market, budget: budgetValue, currency, who, vibe, date, start, hours, people: who === 'solo' ? 1 : people, occasion,
-      near: nearMe && coords ? true : null,
+      near: nearMe && coords ? true : null, city: market === 'DZ' && !(nearMe && coords) && city !== 'algiers' ? city : null,
     }));
   };
 
@@ -86,6 +91,9 @@ export default function ArchitectScreen({ navigation }) {
           <TextInput dataSet={{ field: 'big' }} style={[styles.sayInput, isRTL && { textAlign: 'right', writingDirection: 'rtl' }]} value={say} onChangeText={setSay} onSubmitEditing={ask} returnKeyType="search" placeholder={t('wish.sayPh')} placeholderTextColor={colors.textMute} accessibilityLabel={t('wish.say')} />
           <Button full={false} label={t('wish.sayGo')} onPress={ask} disabled={!say.trim()} />
         </View>
+
+        {cities.length > 1 && !(nearMe && coords) ? <><AppText variant="heading" style={styles.label}>{t('pl.where')}</AppText>
+          <View style={styles.wrap}>{cities.map((c) => <Chip key={c} label={t(`city.${c}`)} selected={city === c} onPress={() => setCity(c)} />)}</View></> : null}
 
         <AppText variant="heading" style={styles.label}>{t('pl.day')}</AppText>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm }}>

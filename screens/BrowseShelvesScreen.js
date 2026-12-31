@@ -11,6 +11,7 @@ import { LazyShelf } from '../components/discovery/LazyShelf';
 import { Shelf } from '../components/discovery/Shelf';
 import { FeaturedHero } from '../components/discovery/FeaturedHero';
 import { TasteShelf } from '../components/taste/TasteShelf';
+import { CityShelf } from '../components/discovery/CityShelf';
 import { VibeCollections } from '../components/discovery/VibeCollections';
 import { ComingUp } from '../components/events/ComingUp';
 import { TripMakers } from '../components/organisers/TripMakers';
@@ -353,6 +354,7 @@ export default function BrowseShelvesScreen({ navigation }) {
         <LazyShelf><Shelf onSeeAll={all('outdoor')} title={t('home.outdoor')} query={outdoorQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf onSeeAll={all('culture')} title={t('home.culture')} query={cultureQuery} onPressItem={onPressItem} /></LazyShelf>
         <LazyShelf><Shelf onSeeAll={all('fun')} title={t('home.fun')} query={funQuery} onPressItem={onPressItem} /></LazyShelf>
+        <LazyShelf estHeight={300}><CityShelf market={market} onPick={(c) => navigation.navigate('Places', { list: `city-${c}` })} /></LazyShelf>
         <LazyShelf estHeight={300}><TripMakers market={market} onOpen={(o) => navigation.navigate('Organiser', { organiserId: o.id })} onSeeAll={() => navigation.navigate('Organisers', { group: 'trips' })} /></LazyShelf>
 
         <LazyShelf estHeight={160}><RadarTeaserCard onPress={() => navigation.navigate('Radar')} /></LazyShelf>

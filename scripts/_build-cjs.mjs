@@ -46,6 +46,7 @@ const FILES = [
   'lib/images/variants.js',
   'lib/architect/select.js',
   'lib/architect/meal.js',
+  'lib/places/cities.js', 'lib/discovery/lists.js', 'lib/discovery/query.js', 'lib/discovery/seasons.js', 'lib/occasion/traits.js', 'lib/occasion/profiles.js', 'lib/occasion/compose.js',
   'lib/architect/day.js',
   'lib/architect/intents.js',
   'lib/architect/outingLink.js',
