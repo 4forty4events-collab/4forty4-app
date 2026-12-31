@@ -177,3 +177,12 @@ republished without the owner's permission. Only Commons/Wikidata files whose li
   only ranks. `scripts/image_review.py` measures images and builds contact sheets for a person.
 - `ig-report` writes `data/review/instagram-queue.html` and `instagram-permission-requests.csv`
   (FR/EN drafts for venues without a cover; never sent by the tool).
+
+## Keeping it running: the supervisor
+
+`node supervise.mjs` (or double-click `start-collection.cmd`) keeps the national collection going by itself: one collector,
+restarted if it dies (after 1 minute, then less often), stopped below 300 MB free and started again at 600 MB; results placed,
+checked, merged and counted every 45 minutes beside it when 1,300 MB are free, otherwise in its place for a few minutes.
+Create `data/STOP` to stop everything. Where it is: `data/national/status.md`; what is covered, by province and kind:
+`data/national/assessment.md`; history: `data/national/progress.jsonl` and `data/logs/supervisor.log`.
+An empty queue is not the end: thin provinces and kinds are asked again with every word, then websites are read. It publishes nothing.
