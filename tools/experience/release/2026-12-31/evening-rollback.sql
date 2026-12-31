@@ -1,0 +1,21 @@
+-- Hides the new places (a saved place or review is never deleted) and puts back what was read.
+begin;
+update public.venues set is_stub = true where id in ('51b2d914-590c-57e5-a423-fe1cee61049a', '416fdb20-7633-50f9-a037-d7ff9c972132', '51bb4d38-3904-5421-ad9e-e9d804c9eca8', 'ffb0d709-d111-5022-a51b-d7f890efa3f6', '7f89beb0-126e-5fc1-a7a8-2492ee179c9b', '3f5335ba-f704-57d9-a19b-3d4e05b0d696', '136ed75e-cc90-538c-afcf-8825224075c0', 'be5ff4c3-71eb-537a-aea5-2dfaa01a9489', 'befcfe05-4a38-5e6d-aa6b-1a44a84f1d4d', '451ec472-c771-5652-af32-4979860e6b70', '2ae3860f-c180-543b-a5b9-52a3db76b364', '21347cdf-e4e6-5ba7-ac6d-83a6909b08cd', '0f4ff16c-07b2-5e62-ae42-4b887163d4b8', 'c4d1fa36-d12f-5b82-a1db-3ef351e17576', 'f894c7bb-c67b-5153-a81f-cbc04f720b99', '5553836f-8f00-51e9-a87e-9b19526e8869', '16badea8-3038-5a31-a6b9-5223b4eebdc4', '75fc1410-37f1-5c8f-a68f-4cd3f1af65f8', '9295e3f3-d8d0-57e2-a334-709f210d9217', 'defe7818-1c3f-5377-a84c-423fa69c55db', '3e853cf5-af35-5bb3-a0ff-3155745b0481', 'bcceb6f9-4509-50f8-a036-2b230978601a', '2e6d1580-1db6-5512-ad35-a1eeb2dcb4b8', '4386e58c-02de-5c5c-a8d0-1b42ec28066a', 'befd9cd9-49f3-56be-a431-e28b71e6072e', '6fd71c9b-e1b5-5ee3-a6d8-fa5fa73fd67e', 'f7684d6b-3806-52ed-ab05-1621c50b5d71', 'c1fcae4b-e0fa-5792-abf3-54c99f415a4b', '5443df17-91b8-5c9b-a9a5-9748da3f8d92', '1521101b-b24e-5a6f-a678-5e55d2338d44', '6d30632f-da6a-56f1-a682-1da02e06e90b', '29a38900-69d1-59b4-a4c1-01bc38b231c0', '35cd012f-5f0e-5236-adbf-eddbfe0f4224', '08a64bfe-5d76-51eb-a002-d7e46951daa9', '62cf9a50-c3a9-5fbf-a433-02198c0b3798', 'd5ba2f1b-ab76-594f-ab4b-f1f961ef51c9');
+update public.venues set hours = null, moments = null, description = null where id = 'e6c6cd3f-264f-4915-b130-f98922f09e9c';
+update public.venues set moments = null where id = 'b33b5d92-ece2-48dd-bdce-a7297802b5d3';
+update public.venues set hours = null, moments = null where id = 'ecac2dbc-74f7-4174-b7c1-b99074b4a4c9';
+update public.venues set hours = null where id = 'cfe396ef-3588-4f2f-a733-6fec447d1756';
+update public.venues set moments = '{"why":[{"on":"2026-12-26","from":"https://elaurassi.dz/restaurants/","field":"kind"}],"kind":"lounge"}'::jsonb where id = 'df83fd03-7cb7-4661-ab89-fb29fb785e22';
+update public.venues set moments = null where id = '37e0f1d2-4502-4dc4-ad25-4df0cab16b53';
+update public.venues set hours = null, moments = null where id = '2ef9ec2a-3de1-5db4-a523-223588389f28';
+update public.venues set hours = null where id = 'a31a4078-6fc9-5a9a-a010-e7c162e2cf69';
+update public.venues set hours = null where id = 'dd1bb8f7-83c6-5e34-afda-f628e4d56496';
+update public.venues set hours = null where id = '5b4a0194-52d1-50fa-a1f9-6445676b7fdf';
+update public.venues set is_stub = false where id = 'f18bbb5c-42cb-4f02-8716-ca6978681beb';
+update public.venues set category = 'nightlife' where id = 'f02c08de-7a0d-409d-9408-ebb5bb03756a';
+update public.venues set category = 'nightlife' where id = '6eb2fc9d-438e-458b-9469-1217ad02c55f';
+update public.venues set category = 'nightlife' where id = '50ee5944-b6b4-41ef-a81c-0f9874697af2';
+update public.venues set category = 'nightlife' where id = 'fb2975d2-0022-4213-9be5-676451a13f4c';
+update public.venues set category = 'nightlife' where id = 'ccfc22cb-ea7c-4be8-8152-e85f7af80391';
+delete from public.venue_attributions where venue_id in ('e6c6cd3f-264f-4915-b130-f98922f09e9c', 'ecac2dbc-74f7-4174-b7c1-b99074b4a4c9', 'cfe396ef-3588-4f2f-a733-6fec447d1756', '2ef9ec2a-3de1-5db4-a523-223588389f28', 'a31a4078-6fc9-5a9a-a010-e7c162e2cf69', 'dd1bb8f7-83c6-5e34-afda-f628e4d56496', '5b4a0194-52d1-50fa-a1f9-6445676b7fdf') and field = 'hours' and retrieved_at = '2026-12-31';
+commit;
