@@ -26,3 +26,21 @@ Write down each phone's model and the time you started. For anything that fails:
 Then tell Claude the start time. `sql/call-check.sql` (reads only) gives a verdict for each call. Calls count as proved only at
 **BOTH CONNECTED**: each phone separately reported hearing the other, and time was counted for both. "ONE SIDE ONLY", "ANSWERED, NO
 SOUND EITHER WAY" and "NOT ANSWERED" are failures to look into, with the step at which each phone stopped.
+
+## While you have the phones: 8 minutes each, before the call
+
+Best with one iPhone and one ordinary Android. On mobile data unless it says otherwise. Mark each: works / does not (what you saw).
+
+| # | Do | Should happen | iPhone | Android |
+|---|---|---|---|---|
+| A | Open purday.app in a private tab, on mobile data; count the seconds | places appear; write the seconds down | | |
+| B | Open a place, then go back | the photo and hours show; back returns to the same spot in the list | | |
+| C | Open Radar and allow the location | places around you, nearest first; refusing the location gives an explanation, not a blank page | | |
+| D | Settings, French, then Arabic | words change; Arabic reads from the right | | |
+| E | Sign in with Google | you come back to the page you left, signed in | | |
+| F | Open a chat and type a long message | the keyboard never covers what you type | | |
+| G | Make a private outing, send its link to the other phone | the other person opens it, joins, and you are told | | |
+| H | Add Purday to the home screen and open it from there | opens full screen, still signed in (an iPhone may ask to sign in again: write it down) | | |
+| I | Turn on flight mode, open Purday | it opens and says you are offline | | |
+
+Delete the outing afterwards. Voice messages and photos in chat stay hidden until their storage keys are set: not part of this test.
