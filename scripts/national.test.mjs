@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { batchSql } from '../tools/discovery/lib/publish.mjs';
 import { openDb } from '../tools/discovery/lib/db.mjs';
-import { circles, confirm, kindOf, slug, refresh, cityList, sameplace, siteRows } from '../tools/discovery/lib/national.mjs';
+import { circles, confirm, kindOf, slug, refresh, cityList, sameplace, siteRows, HIJACKED } from '../tools/discovery/lib/national.mjs';
 let k = 0; const ok = (c, m) => { assert.ok(c, m); k += 1; };
 
 ok(slug('Bordj Bou Arreridj\u200e') === 'bordj-bou-arreridj' && slug('Sétif') === 'setif');
@@ -47,4 +47,5 @@ const sql = batchSql([{ ...row, city: 'Sétif' }], 'b'); ok(sql.includes("'Séti
 // websites worth reading: a confirmed place before a lead, never one already read
 for (const id of ['g1', 'g3']) { db.prepare("update places set website = ?, website_kind = 'website' where place_id = ?").run(`https://${id}.example`, id); db.prepare('update national set website = 1 where place_id = ?').run(id); }
 ok(siteRows(db).map((r) => r.place_id).join() === 'g1,g3');
+ok(HIJACKED.test('INDOWD Daftar Akun Simple') && HIJACKED.test('Slot Gacor hari ini') && !HIJACKED.test('Grand Hôtel Cirta — Constantine') && !HIJACKED.test('Restaurant Le Situé'));
 console.log(`national: ${k} checks passed`);
