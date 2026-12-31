@@ -1,0 +1,3767 @@
+{
+ "city": "tlemcen",
+ "city_name": "Tlemcen",
+ "wilaya": "Tlemcen",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream dining-b: restaurants, cafés, pâtisseries and tea rooms harvested from directory list pages (Winrouh city, category, occasion and neighbourhood lists; Tripadvisor city lists; Petit Futé; Tripbase; Trip.com search-result titles). No coordinates; ratings kept in notes only. Deduplicated loosely against places/algeria/tlemcen.json (near-name matches skipped).",
+ "records": [
+  {
+   "id": "dz-tlemcen-ftair-mrad",
+   "name": "Ftair Mrad",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Chetouane",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Chetouane, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.8/5 (150) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-koub-coffee-shop",
+   "name": "Koub Coffee Shop",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Kiffane (Les Amandiers)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.3/5 (75) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-ambiance-resto-cafe-hartoun",
+   "name": "Ambiance Resto Café Hartoun",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "13 Rue des Frères Kara Terki",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "oriental"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (oriental) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.7/5 (6) [Winrouh]. Listed type/cuisine: Oriental. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-l-equinoxe-hartoun",
+   "name": "L'Équinoxe Hartoun",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Hartoun",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "pub"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean, pub) in Tlemcen, listed on Tripadvisor and Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €, £"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.6/5 (7) [Winrouh]; 4.4 (8) Tripadvisor [Tripadvisor]. Listed type/cuisine: Méditerranéen; Cafe, Pub. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-the-grill-bbq",
+   "name": "The Grill BBQ",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Mansourah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (grill) in Mansourah, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.5/5 (6) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-larry-fried-chicken",
+   "name": "Larry Fried Chicken",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.4/5 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-patisserie-la-charlotte",
+   "name": "Pâtisserie la Charlotte",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.3/5 (15) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-l-ours-blanc",
+   "name": "L'Ours Blanc",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.9/5 (7) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-cyno-fast-food",
+   "name": "Cyno Fast Food",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Boulevard de la Soummam",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.7/5 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-mc-burger-home",
+   "name": "Mc Burger Home",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Rue Ahmed Bellabas",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (burgers) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.5/5 (6) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-pizza-ajoued",
+   "name": "Restaurant Pizza Ajoued",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Bab El Assa (Rue du 5 Juillet)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.2/5 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-best-chicken",
+   "name": "Restaurant Best Chicken",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Kiffane (Boulevard Sbiaa Ali)",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.4/5 (5) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-oum-mohamed",
+   "name": "Restaurant Oum Mohamed",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Hay Cheikh Taleb Ibrahimi",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-le-pizz-wich",
+   "name": "Restaurant Le Pizz'Wich",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Boulevard Inal Ahmed",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria, traditional algerian) in Tlemcen, listed on Tripadvisor and Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €, £"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]; 5.0 (1) Tripadvisor [Tripadvisor]. Listed type/cuisine: Pizzeria; Algerian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-chez-baba-le-chef-patisserie-viennoiserie-les-ce",
+   "name": "Chez Baba Le Chef Pâtisserie Viennoiserie Les Cerisiers",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Les Cerisiers",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-original-pasta",
+   "name": "Original Pasta",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-la-crouste",
+   "name": "Pizzeria la Crouste",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "26 Bd Larbi Ben M'Hidi",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.3/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-cafe-dib",
+   "name": "Café Dib",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Bd Pasteur",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.1/5 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-sidi-said-tlemcen",
+   "name": "Sidi Said Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-el-karam",
+   "name": "El Karam",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Boulevard du 18 Février",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (grill) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0/5 [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-wonder-food-tlemcen",
+   "name": "Wonder Food Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "10 Rue Mohamed Abdellaoui",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.6/5 (5) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-latina-house-restaurant",
+   "name": "Latina House Restaurant",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Rue de la Mosquée",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tlemcen, listed on Tripadvisor and Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.9/5 (7) [Winrouh]. Listed type/cuisine: Algérien traditionnel; Algerian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-tebnidja",
+   "name": "Tebnidja",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "Boulevard Derrar Abderrahman",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-abou-le-bon-gout",
+   "name": "Abou Le Bon Goût",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-caprese-italian-food",
+   "name": "Caprese Italian Food",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (italian) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.6/5 (5) [Winrouh]. Listed type/cuisine: Italien. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-bab-sidi-boumediene-pizzeria",
+   "name": "Bab Sidi Boumediene (pizzeria)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-green-paradi",
+   "name": "Green Paradi",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "french"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (italian, french) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: ££-£££"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (4) Tripadvisor [Tripadvisor]. Listed type/cuisine: Italian, French. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-patisserie-lounge-paradise",
+   "name": "Restaurant Pâtisserie Lounge Paradise",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "pizzeria",
+    "lounge"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie (pizzeria, lounge) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: ££-£££"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 3.5 (11) Tripadvisor [Tripadvisor]. Listed type/cuisine: Pizza, pâtisserie, lounge. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-cote-d-or-tlemcen",
+   "name": "Restaurant Côte d'Or Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria, fast food) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: £"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (1) Tripadvisor [Tripadvisor]. Listed type/cuisine: Pizza, Fast food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-restaurant-el-nassr",
+   "name": "Restaurant El Nassr",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "moroccan"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean, moroccan) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (2) Tripadvisor [Tripadvisor]. Listed type/cuisine: Moroccan, Mediterranean. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-la-marina-tlemcen",
+   "name": "La Marina Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 3.8 (6) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-le-mythique",
+   "name": "Le Mythique",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "mexican"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria, mexican) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (1) Tripadvisor [Tripadvisor]. Listed type/cuisine: Mexican, Pizza. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-cafe-kazi",
+   "name": "Café Kazi",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 4.0 (1) Tripadvisor [Tripadvisor]. Listed type/cuisine: Cafe. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-check-it",
+   "name": "Check'it",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-honeycafe",
+   "name": "Honeycafe",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "lebanese"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean, lebanese) in Tlemcen, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: ££-£££"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Lebanese, Mediterranean. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tlemcen-arabasta-tlemcen",
+   "name": "Arabasta Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Tlemcen",
+   "address": "13 Bd Derrar Abderrahmane",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Tlemcen, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tlemcen/occasion/familial",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  }
+ ]
+}

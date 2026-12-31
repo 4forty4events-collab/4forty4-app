@@ -1,0 +1,226 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 heritage stream: official protected-property lists (Ministry of Culture LBCP PDFs for Annaba, Constantine, Tipasa; Ministry 2019 list as reproduced on Wikipedia for other wilayas), UNESCO tentative lists, wilaya monograph and university heritage studies. Visitor access mostly unconfirmed.",
+ "records": [
+  {
+   "id": "dz-annaba-citerne-hippone",
+   "name": "Cisterns of Hippo",
+   "name_alt": {
+    "fr": "Citerne d'Hippone"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba (Hippone)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ancient cistern of Hippo Regius, classified as a historic monument on the Ministry of Culture's list (ordinance 67-281).",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov23",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/23-Annaba.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya d'Annaba (23)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "gov23"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov23"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "May be reachable with the Hippo Regius ruins; not confirmed."
+  },
+  {
+   "id": "dz-annaba-koubba-sidi-brahim-mirdassi",
+   "name": "Koubba of Sidi Brahim El Mirdassi",
+   "name_alt": {
+    "fr": "Koubba de Sidi Brahim El Mirdassi"
+   },
+   "record_type": "heritage_site",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Medieval domed shrine entered on the general inventory in 2007, per the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov23",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/23-Annaba.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya d'Annaba (23)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "gov23"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov23"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

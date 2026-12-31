@@ -1,0 +1,76 @@
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "restaurantguru Bejaia restaurants", "results_used": 0, "new_records": 0, "note": "search; surfaced winrouh, Restaurant Guru, Trip.com URLs"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "restaurantguru Tizi Ouzou cafes", "results_used": 0, "new_records": 0, "note": "search; mainly D&B and trip.com single pages"}
+{"stream": "dining-b", "city": "setif", "query_or_url": "restaurantguru Setif restaurants", "results_used": 0, "new_records": 0, "note": "search; surfaced Tripadvisor Setif list"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://es.restaurantguru.com/Bejaia", "results_used": 0, "new_records": 0, "note": "fetch failed (server error); Restaurant Guru unreachable"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://restaurantguru.com/El-Padre-Bejaia", "results_used": 0, "new_records": 0, "note": "fetch failed (server error)"}
+{"stream": "dining-b", "city": "algiers", "query_or_url": "https://wanderlog.com/list/geoCategory/208543", "results_used": 0, "new_records": 0, "note": "Algiers list, out of scope for this stream"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/cuisine-generale", "results_used": 36, "new_records": 29, "note": "fetch; 41 listed, junk/generic names dropped; new_records counts records citing this page"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/cafe-desserts", "results_used": 110, "new_records": 91, "note": "fetch; 143 listed; plain bakeries and address-like names dropped"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia", "results_used": 5, "new_records": 0, "note": "fetch; load-more page, 12 shown; gave extra cuisine tags"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/pizzeria", "results_used": 32, "new_records": 27, "note": "fetch; 34 listed"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/algerien-traditionnel", "results_used": 20, "new_records": 13, "note": "fetch; 23 listed; salles des fêtes dropped"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/fruits-de-mer", "results_used": 9, "new_records": 0, "note": "fetch; 11 listed, most already in city file"}
+{"stream": "dining-b", "city": "setif", "query_or_url": "https://www.tripadvisor.co.uk/Restaurants-g424904-Setif_Setif_Province.html", "results_used": 20, "new_records": 4, "note": "fetch; 20 listed"}
+{"stream": "dining-b", "city": "setif", "query_or_url": "https://winrouh.com/restaurants/setif", "results_used": 0, "new_records": 0, "note": "fetch; category/occasion links"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "https://winrouh.com/restaurants/tizi-ouzou", "results_used": 0, "new_records": 0, "note": "fetch; category/occasion/neighbourhood links (Tizi Ouzou, Tigzirt)"}
+{"stream": "dining-b", "city": "setif", "query_or_url": "https://winrouh.com/restaurants/setif/occasion/budget", "results_used": 44, "new_records": 28, "note": "fetch; 45 of 45 listed"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "https://winrouh.com/restaurants/tizi-ouzou/occasion/budget", "results_used": 42, "new_records": 28, "note": "fetch; 42 of 45 listed"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "https://winrouh.com/restaurants/tizi-ouzou/tigzirt", "results_used": 9, "new_records": 7, "note": "fetch; 10 listed in Tigzirt"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://winrouh.com/restaurants/tlemcen", "results_used": 1, "new_records": 1, "note": "fetch; 48 total, 14 shown"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "https://winrouh.com/restaurants/tipaza", "results_used": 0, "new_records": 0, "note": "fetch; 28 total, links only used"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://winrouh.com/restaurants/tlemcen/occasion/budget", "results_used": 40, "new_records": 25, "note": "fetch; 40 of 48 with addresses"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "https://winrouh.com/restaurants/tipaza/occasion/budget", "results_used": 26, "new_records": 18, "note": "fetch; 29 listed incl. Douaouda, Fouka, Bou Ismaïl, Aïn Tagourait"}
+{"stream": "dining-b", "city": "boumerdes", "query_or_url": "https://winrouh.com/restaurants/boumerdes", "results_used": 0, "new_records": 0, "note": "fetch; 38 total; neighbourhoods Boumerdès, Thénia"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://winrouh.com/restaurants/ghardaia", "results_used": 2, "new_records": 2, "note": "fetch; 51 total, 12+5 shown"}
+{"stream": "dining-b", "city": "boumerdes", "query_or_url": "https://winrouh.com/restaurants/boumerdes/occasion/familial", "results_used": 32, "new_records": 22, "note": "fetch; 32 listed"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://winrouh.com/restaurants/ghardaia/occasion/budget", "results_used": 29, "new_records": 24, "note": "fetch; 30 listed"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://winrouh.com/restaurants/ghardaia/occasion/familial", "results_used": 0, "new_records": 0, "note": "fetch; 26 listed, no new names beyond budget page"}
+{"stream": "dining-b", "city": "boumerdes", "query_or_url": "https://winrouh.com/restaurants/boumerdes/thenia", "results_used": 8, "new_records": 8, "note": "fetch; 9 listed in Thénia"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://petitfute.com/v41778-bejaia/c1165-restaurants/c4-cuisine-francaise", "results_used": 8, "new_records": 1, "note": "fetch; 10 listed, most already in city file"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://uk.trip.com/travel-guide/destination/bejaia-20445", "results_used": 0, "new_records": 0, "note": "fetch; 3 restaurants, all already known"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://uk.trip.com/restaurant/bejaia-20445/", "results_used": 0, "new_records": 0, "note": "fetch failed (client error)"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "https://www.cybo.com/DZ/cherchell/restaurants", "results_used": 0, "new_records": 0, "note": "fetch failed (client error)"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "https://www.tripadvisor.ca/Restaurants-g4363354-Cherchell.html", "results_used": 4, "new_records": 4, "note": "fetch; 5 listed"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://restaurantguru.com/Tlemcen", "results_used": 0, "new_records": 0, "note": "fetch failed (server error); Restaurant Guru unreachable all session"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://www.tripadvisor.co.uk/Restaurants-g734462-Tlemcen_Tlemcen_Province.html", "results_used": 26, "new_records": 12, "note": "fetch; 30 listed"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://www.tripbase.com/destinations/tlemcen-algeria/food/", "results_used": 10, "new_records": 0, "note": "fetch; 11 featured"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://www.tripbase.com/destinations/tlemcen-algeria/venues/", "results_used": 11, "new_records": 0, "note": "fetch; 60 of 128 loaded"}
+{"stream": "dining-b", "city": "all", "query_or_url": "https://www.tripbase.com/destinations/country/dz/", "results_used": 0, "new_records": 0, "note": "fetch; only Ghardaia and Tlemcen among target cities"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/", "results_used": 6, "new_records": 5, "note": "fetch; 52 of 140 loaded, 14 food venues"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://www.tripadvisor.co.uk/Restaurants-g317053-Ghardaia_Ghardaia_Province.html", "results_used": 3, "new_records": 1, "note": "fetch; 6 listed"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html", "results_used": 9, "new_records": 4, "note": "fetch; 12 listed"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://www.tripadvisor.co.uk/Restaurants-g1903178-Bejaia_Bejaia_Province.html", "results_used": 23, "new_records": 11, "note": "fetch; 25 listed"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "https://www.dnb.com/business-directory/company-information.food_services_and_drinking_places.dz.wilaya_de_tizi_ouzou.html", "results_used": 0, "new_records": 0, "note": "fetch; landing page only, no companies"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://petitfute.com/d445-kabylie/c1165-restaurants/c4-cuisine-francaise", "results_used": 1, "new_records": 0, "note": "fetch; 11 listed; added El Fouara (Sétif), Le Petit Samy (Azeffoun)"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://www.petitfute.com/v58649-adekar/c1165-restaurants", "results_used": 0, "new_records": 0, "note": "fetch; 1 Adekar entry, already known"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "https://winrouh.com/restaurants/tlemcen/occasion/familial", "results_used": 1, "new_records": 1, "note": "fetch; 37 listed; 1 new (Arabasta)"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://au.trip.com/restaurant/bejaia-20445", "results_used": 0, "new_records": 0, "note": "fetch refused (robots disallowed); Trip.com list pages unusable"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/occasion/budget", "results_used": 9, "new_records": 7, "note": "3 fetches; 60 listed with addresses; used for communes (Akbou, Tichy, Tazmalt, Aokas...)"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/occasion/brunch", "results_used": 1, "new_records": 1, "note": "fetch; 60 listed with communes"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/occasion/terrasse", "results_used": 2, "new_records": 1, "note": "fetch; 58 listed; added La Mignonne; Westminster already in city file"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/occasion/groupe", "results_used": 2, "new_records": 2, "note": "fetch; 60 listed with communes"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "https://winrouh.com/restaurants/ghardaia/occasion/groupe", "results_used": 0, "new_records": 0, "note": "fetch; 10 listed, none new"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "https://winrouh.com/restaurants/tizi-ouzou/occasion/familial", "results_used": 1, "new_records": 0, "note": "fetch; 40 listed with street addresses"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "https://winrouh.com/restaurants/bejaia/occasion/familial", "results_used": 3, "new_records": 3, "note": "fetch; 60 listed with communes"}
+{"stream": "dining-b", "city": "boumerdes", "query_or_url": "https://winrouh.com/restaurants/boumerdes/occasion/budget", "results_used": 3, "new_records": 1, "note": "fetch; 33 listed"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "tripadvisor Restaurants Bejaia Province", "results_used": 0, "new_records": 0, "note": "search; Trip.com/Petit Futé URLs"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "tripadvisor Restaurants Tlemcen Province", "results_used": 0, "new_records": 0, "note": "search; Trip.com pages, Tenes TA"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "\"Best Restaurants in Bejaia\" tripadvisor", "results_used": 0, "new_records": 0, "note": "search; TA LocalMaps id g1903178"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "\"Restaurants in Tizi Ouzou\" tripadvisor", "results_used": 0, "new_records": 0, "note": "search; Trip.com Tizi Ufella/Azazga/Tigzirt titles"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "\"Restaurants in Tlemcen\" tripadvisor best", "results_used": 0, "new_records": 0, "note": "search; tripbase, restaurantguru URLs"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "\"Restaurants in Ghardaia/Tipaza/Boumerdes\" tripadvisor", "results_used": 0, "new_records": 0, "note": "search; Cybo Cherchell, TA Cherchell"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "tripadvisor Restaurants Tizi_Ouzou_Tizi_Ouzou_Province", "results_used": 0, "new_records": 0, "note": "search; no TA list found for Tizi Ouzou"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "tripadvisor Restaurants Tlemcen_Tlemcen_Province", "results_used": 0, "new_records": 0, "note": "search; TA geo id g734462"}
+{"stream": "dining-b", "city": "ghardaia", "query_or_url": "tripadvisor Restaurants Ghardaia_Ghardaia_Province", "results_used": 0, "new_records": 0, "note": "search; TA geo id g317053"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "tripadvisor Restaurants Tipaza_Tipaza_Province", "results_used": 0, "new_records": 0, "note": "search; TA geo id g424906"}
+{"stream": "dining-b", "city": "all", "query_or_url": "tripbase.com destinations algeria food ...", "results_used": 0, "new_records": 0, "note": "search; tripbase country index"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "tripadvisor \"Tizi Ouzou\" restaurants \"Restaurants-g\"", "results_used": 0, "new_records": 0, "note": "search; none"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "meilleurs cafés salons de thé Béjaïa liste", "results_used": 0, "new_records": 0, "note": "search; Trip.com El Boss (Souk El Tenine)"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "trip.com travel-guide foods Akbou restaurant", "results_used": 0, "new_records": 0, "note": "search; Bistrot Le Consul (Tazmalt)"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "trip.com travel-guide foods Azazga restaurant", "results_used": 0, "new_records": 0, "note": "search; Restaurant la Grotte Azazga"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "trip.com travel-guide foods Aokas restaurant", "results_used": 0, "new_records": 0, "note": "search; nothing relevant"}
+{"stream": "dining-b", "city": "setif", "query_or_url": "trip.com travel-guide foods El Eulma restaurant", "results_used": 0, "new_records": 0, "note": "search; 4 El Eulma venues"}
+{"stream": "dining-b", "city": "bejaia", "query_or_url": "Akbou café restaurant (trip.com only)", "results_used": 0, "new_records": 0, "note": "search; nothing relevant"}
+{"stream": "dining-b", "city": "tizi-ouzou", "query_or_url": "Tigzirt restaurant café (trip.com only)", "results_used": 0, "new_records": 0, "note": "search; nothing relevant"}
+{"stream": "dining-b", "city": "tipaza", "query_or_url": "Cherchell restaurant café (trip.com only)", "results_used": 0, "new_records": 0, "note": "search; nothing relevant"}
+{"stream": "dining-b", "city": "tlemcen", "query_or_url": "Maghnia restaurant café (trip.com only)", "results_used": 0, "new_records": 0, "note": "search; nothing relevant"}

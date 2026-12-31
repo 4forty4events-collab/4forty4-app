@@ -1,0 +1,5897 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "stream": "activities",
+ "researcher_notes": "Wave 3 activities stream: list-source harvest (ministry annuaire, Tripadvisor/Petit Futé lists, official social pages via domain-filtered search). Most records are low confidence single-source existence; verify location/hours before promotion.",
+ "records": [
+  {
+   "id": "dz-oran-game-land-dz",
+   "name": "Game Land.DZ",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Bir El Djir",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Game and entertainment centre in Bir El Djir listed on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293717-Activities-c56-Algeria.html",
+     "title": "THE 10 BEST Fun Things to Do in Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-lazer-game-oran",
+   "name": "Lazer Game Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "laser_game"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": "284bad30-5c2a-42d2-bc20-8e359ad1f042",
+   "short_reason": "Laser game venue in Oran listed on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293717-Activities-c56-Algeria.html",
+     "title": "THE 10 BEST Fun Things to Do in Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-youthopia",
+   "name": "Youthopia",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Game and entertainment centre in Oran listed on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293717-Activities-c56-Algeria.html",
+     "title": "THE 10 BEST Fun Things to Do in Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "what it offers"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-avr-coffee-and-gaming",
+   "name": "AVR Coffee and Gaming",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "escape_room",
+    "cafe"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Café combining gaming and escape games in Oran, listed on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293717-Activities-c56-Algeria.html",
+     "title": "THE 10 BEST Fun Things to Do in Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-la-salle-maghreb-le-regent",
+   "name": "La Salle Maghreb – Le Régent",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Historic Oran cinema hall (ex-Le Régent) with an official Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/SalleMaghreb/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/SalleMaghreb/",
+     "title": "La Salle Maghreb - Le Régent - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "current programme",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-salle-es-saada-le-colisee",
+   "name": "Salle Es-Saâda – Le Colisée",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Historic Oran cinema hall (ex-Le Colisée) with an official Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/salleessaada/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/salleessaada/",
+     "title": "La salle Es-Saàda - le Colisée - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "current programme",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-az-aquapark",
+   "name": "AZ Aquapark",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "Centre Commercial AZ Grand Oran, Oran",
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Water park attached to the AZ Grand Oran shopping centre, listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/p64-algerie/c1173-visites-points-d-interet/c972-parcs-d-attractions",
+     "title": "Parcs d'attractions en Algérie - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "season",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-mystery-loft-escape-room",
+   "name": "Mystery Loft (escape room)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": "En face Café Lamartine, Oran",
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "escape_room",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Escape room in Oran, opposite Café Lamartine according to a local listings page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/oranlapage/photos/mystery-loftescape-room-gameadresse-httpsgooglmapsgs8jx3dnweu-en-face-caf%C3%A9-lamar/200772340541187/",
+     "title": "Oran Adresses & Evénements - Mystery Loft (Escape room game) post",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": "Source is a third-party Facebook listing page (Oran Adresses & Evénements); post is old."
+  },
+  {
+   "id": "dz-oran-ritaj-mall-oran",
+   "name": "Ritaj Mall Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Oran branch of the Ritaj Mall shopping centre chain, with an official Facebook page; surfaced in a search for bowling.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ritajmalloran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ritajmalloran/",
+     "title": "Ritaj Mall Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "leisure offer (bowling?)",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-kart-live-es-senia",
+   "name": "Kart Live Es-Senia",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Es-Senia",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "karting",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Karting circuit at Es-Senia, Oran, promoted on its own Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/kart_live__oran/",
+    "facebook": "https://www.facebook.com/kart.live.oran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kart.live.oran/",
+     "title": "Kart Live - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/kart_live__oran/",
+     "title": "kart_live__oran - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-kimo-karting",
+   "name": "KIMO Karting",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "karting",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Karting venue surfaced in Oran searches with its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/KIMO-Karting-100064157345012/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/KIMO-Karting-100064157345012/",
+     "title": "KIMO Karting - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "confirm city",
+     "address",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-centre-equestre-l-etrier-oranais",
+   "name": "Centre Équestre l'Étrier Oranais",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Equestrian centre in Oran with an official Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Etrier.oranais31/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Etrier.oranais31/",
+     "title": "Centre Équestre l'Étrier Oranais - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "lesson prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-club-equestre-des-andalouses",
+   "name": "Club équestre des Andalouses",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turk (Les Andalouses)",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Riding club at Les Andalouses on the coast west of Oran, with an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/club_equestre_des_andalouses/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/club_equestre_des_andalouses/",
+     "title": "Club équestre des Andalouses - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-ecuries-oranaises",
+   "name": "Les Écuries Oranaises",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Stables in Oran offering riding, per their Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/les_ecuries_oranaise31/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/les_ecuries_oranaise31/",
+     "title": "les écuries oranaises - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-csauo-plongee-sous-marine-oran",
+   "name": "CSAUO Plongée sous-marine Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Scuba diving club in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/CSAUO/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/CSAUO/",
+     "title": "Plongée sous-marine oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "courses and prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cap-plongee-oran",
+   "name": "CAP Plongée Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving outfit running scuba outings from Oran, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/oransortieplongesousmarine/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/oransortieplongesousmarine/",
+     "title": "CAP Plongée Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-habibas-club-nautique-oran",
+   "name": "Habibas Club Nautique Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving",
+    "kayak",
+    "nautical_club"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Nautical club in Oran offering diving and kayaking, per its Facebook and Instagram accounts.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/habibas_club_nautique_oran/",
+    "facebook": "https://www.facebook.com/habibas.club.oran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/habibas.club.oran/",
+     "title": "Habibas Club Nautique Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/habibas_club_nautique_oran/",
+     "title": "habibas_club_nautique_oran - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-les-amis-de-plongee-oran",
+   "name": "Les Amis de Plongée Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving association in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Les-amis-de-plong%C3%A9e-oran-100064250942985/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Les-amis-de-plong%C3%A9e-oran-100064250942985/",
+     "title": "Les amis de plongée oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "membership"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-scuba-oran-plongee",
+   "name": "Scuba Oran Plongée",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Scuba diving outfit in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ScubaOranPlonGee/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ScubaOranPlonGee/",
+     "title": "SCUBA ORAN PLONGée - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-team-pelagic-oran",
+   "name": "Team Pelagic Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Oran diving/spearfishing team with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Teampelagic",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Teampelagic",
+     "title": "Team Pelagic Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "what it offers",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-aventure-oran-paintball",
+   "name": "Aventure Oran Paintball",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "paintball"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Paintball venue in Oran with Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/aventureoran/",
+    "facebook": "https://www.facebook.com/p/Aventure-Oran-paintball-100087934423403/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Aventure-Oran-paintball-100087934423403/",
+     "title": "Aventure Oran paintball - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/aventureoran/",
+     "title": "Aventure Oran paintball (@aventureoran) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-khaled-space-kids",
+   "name": "Khaled Space Kids",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Children's play and games space in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/khaledspacekids/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/khaledspacekids/",
+     "title": "Khaled space kids - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-location-jet-ski-la-corniche",
+   "name": "Location Jet Ski La Corniche",
+   "record_type": "seasonal_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Corniche oranaise",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Jet-ski rental on the Oran corniche, promoted on Facebook and Instagram.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/31LaCorniche/",
+     "title": "Location JET SKI - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/location_jetski_oran/",
+     "title": "location jetski oran - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "base location",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": "Two accounts may be distinct operators; merged as jet-ski rental in Oran."
+  },
+  {
+   "id": "dz-oran-club-bahia-nautique-d-oran",
+   "name": "Club Bahia Nautique d'Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "nautical_club"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Nautical club in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Club-bahia-Nautique-doran-100077826654646/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Club-bahia-Nautique-doran-100077826654646/",
+     "title": "Club bahia Nautique d'oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "activities",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-ligue-oranaise-de-voile",
+   "name": "Ligue oranaise de voile",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "sailing"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Regional sailing league of Oran, the body that runs sailing activity and regattas locally.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "teenagers",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/liguedevoileoran/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/liguedevoileoran/",
+     "title": "Ligue oranaise de voile - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public courses",
+     "base location"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-galerie-civoeil",
+   "name": "Galerie Civoeil",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/civoeil.galerie/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/civoeil.galerie/",
+     "title": "Civoeil Galerie - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-art-gallery-kour",
+   "name": "Art Gallery Kour",
+   "name_alt": {
+    "ar": "رواق الفن كور"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/kournourreddine/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kournourreddine/",
+     "title": "Art Gallery KOUR رواق الفن كور - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-dar-d-art",
+   "name": "Dar d'Art",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art space in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Dar-dArt-100057355455093/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Dar-dArt-100057355455093/",
+     "title": "Dar d'Art - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm city",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-palais-des-expositions-d-oran-emec",
+   "name": "Palais des Expositions d'Oran (EMEC)",
+   "name_alt": {
+    "ar": "قصر المعارض وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "exhibition_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Oran's exhibition centre, hosting trade fairs and public salons.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/EMECORAN/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/EMECORAN/",
+     "title": "Palais des Expositions - Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Palais-des-expositions-Oran-_-%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%B6-%D9%88%D9%87%D8%B1%D8%A7%D9%86-100095749411543/",
+     "title": "Palais des expositions Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event calendar"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-galerie-artkos",
+   "name": "Galerie ARTkos",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery surfaced in Oran searches, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Galerieartkos/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Galerieartkos/",
+     "title": "Galerie ARTkos - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm city",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-instituto-cervantes-de-oran",
+   "name": "Instituto Cervantes de Orán",
+   "name_alt": {
+    "fr": "Institut Cervantès d'Oran",
+    "ar": "معهد سرفانتس وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Spanish cultural institute in Oran, which moved into new headquarters inaugurated by Spain's foreign minister; runs exhibitions, films and Spanish courses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.aps.dz/en/culture/arts/mn8yhuew-spanish-fm-inaugurates-new-cervantes-institute-headquarters-in-oran",
+     "title": "Spanish FM inaugurates new Cervantes Institute headquarters in Oran - APS",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/en/node/82508",
+     "title": "Spanish Foreign Minister Inaugurates New Headquarters of the Cervantes Cultural Center in Oran - Radio Algérie",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/nouveau-centre-culturel-cervantes-a-oran-le-ministre-espagnol-des-affaires-inaugure-le-siege/",
+     "title": "Nouveau centre culturel Cervantès à Oran - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-institut-francais-d-algerie-oran",
+   "name": "Institut français d'Algérie – Oran",
+   "name_alt": {
+    "fr": "Institut français d'Oran",
+    "ar": "المعهد الفرنسي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute",
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "French cultural institute in Oran, part of the Institut français d'Algérie network; runs films, concerts, exhibitions, a library and French courses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.if-algerie.com/oran",
+     "title": "Institut français d'Algérie (official site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-stade-miloud-hadefi",
+   "name": "Stade Miloud-Hadefi",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Bir El Djir",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (40,143 seats) and home ground of MC Oran; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-stade-ahmed-zabana",
+   "name": "Stade Ahmed-Zabana",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (40,000 seats) and home ground of ASM Oran; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-stade-habib-bouakeul",
+   "name": "Stade Habib-Bouakeul",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (20,000 seats) and home ground of SCM Oran; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-oran-quad-aventures",
+   "name": "Oran Quad Aventures",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "quad"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Quad-bike outings around Oran, per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/oran_quad__aventures/",
+     "title": "ORAN QUAD AVENTURES - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "base",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-wahran-quad-location",
+   "name": "Wahran Quad Location",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "quad"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Quad-bike rental in Oran, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Wahran-QUAD-location-100057401112160/",
+     "title": "Wahran QUAD location - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "base",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-harmonie-spa-oran",
+   "name": "Harmonie Spa Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Spa in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/harmonie.oran/",
+     "title": "Harmonie Spa - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-relax-time-spa-oran",
+   "name": "Relax Time Spa Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "spa",
+    "massage"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Spa in Oran with an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/relax_time_oran/",
+     "title": "RELAX TIME SPA (@relax_time_oran) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-sweet-city-oran",
+   "name": "Sweet City Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Children's play city in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/sweetcityoran/",
+     "title": "Sweet City - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cinema-mardjadjou",
+   "name": "Cinéma Mardjadjou",
+   "name_alt": {
+    "ar": "سينما مرجاجو"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Cinema in Oran mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N5626330323",
+     "title": "Cinéma Mardjadjou سينما مرجاجو - Movie theater - Commune d'Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-bibliotheque-aubert-oran",
+   "name": "Bibliothèque Aubert (Oran)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic Aubert library in Oran, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W368976141",
+     "title": "Aubert Library of Oran - Commune d'Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-palais-d-or-bir-el-djir",
+   "name": "Palais d'Or (Bir El Djir)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Bir El Djir",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Bir El Djir, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W306069494",
+     "title": "Palais d'or - Shopping center - Bir El Djir (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-hippodrome-d-oran-es-senia",
+   "name": "Hippodrome d'Oran (Es-Senia)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "El Karma (Es-Senia)",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "horse_racing",
+    "equestrian"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Oran's horse-racing track at El Karma, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W233578971",
+     "title": "Hippodrome d'Oran - Sports venue - El Karma (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "race calendar",
+     "public access"
+    ]
+   },
+   "notes": "A 2025 Facebook post mentioned a karting circuit opening next to the Es-Senia equestrian centre."
+  },
+  {
+   "id": "dz-oran-kristel-park-gdyel",
+   "name": "Kristel Park (Gdyel)",
+   "record_type": "seasonal_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Gdyel",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Water park at Gdyel east of Oran, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W568507845",
+     "title": "Kristel Park - Water park - Gdyel (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "season",
+     "prices",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-centre-des-loisirs-scientifiques-d-oran",
+   "name": "Centre des Loisirs Scientifiques d'Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "science_centre",
+    "kids_workshops"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Science leisure centre in Oran running youth science activities, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W233444071",
+     "title": "Centre des Loisirs Scientifiques - Commune d'Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-lawn-tennis-club-d-oran",
+   "name": "Lawn Tennis Club d'Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "tennis"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Historic tennis club in Oran, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W233197536",
+     "title": "Lawn Tennis Club d'Oran - Sports venue - Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public access",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-foret-moulay-ismail",
+   "name": "Forêt Moulay Ismaïl",
+   "record_type": "natural_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Forest in Oran wilaya used for outings and picnics, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W357011667",
+     "title": "Forêt Moulay Ismail - Forest - Oran Province (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "commune",
+     "facilities",
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-oran-trampoline",
+   "name": "Oran Trampoline",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "trampoline_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Trampoline venue in Oran with an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/trampoline_oran/",
+     "title": "Oran Trampoline (@trampoline_oran) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-school-of-pool-oran",
+   "name": "School of Pool Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "billiards"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Pool (billiards) hall in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/School-of-pool-Oran-100054368147009/",
+     "title": "School of pool - Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-cp-chill-billard-oran",
+   "name": "CP Chill & Billard Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "billiards"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Billiards lounge in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/cpbillard/",
+     "title": "CP Chill&Billard Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-billard-club-cafe-oran",
+   "name": "Billard Club Café Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "billiards",
+    "cafe"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Billiards café in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/auxbonsamis31/",
+     "title": "Billard Club Café , Oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-parapente-oran",
+   "name": "Parapente Oran",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "paragliding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Paragliding group/operator in Oran with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Parapente-oran-100063854711693/",
+     "title": "Parapente oran - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "take-off site",
+     "tandem offer",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-moli-park-el-boukaa-beach",
+   "name": "Moli Park (El Boukâa beach)",
+   "record_type": "seasonal_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Aïn El Turck (El Boukâa)",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park",
+    "beach"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Water park by El Boukâa beach at Aïn El Turck, listed on Tripadvisor under beaches and water parks.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g2600638-Activities-c57-Oran_Province.html",
+     "title": "Nature & Parks in Oran Province - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "season",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-hirfa-concept-store",
+   "name": "Hirfa Concept Store",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "crafts",
+    "concept_store"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Concept store for Algerian crafts in Oran, listed on Tripadvisor under specialty and gift shops.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g303167-Activities-c26-Oran_Oran_Province.html",
+     "title": "Places to Go Shopping in Oran - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-conservatoire-ahmed-wahbi",
+   "name": "Conservatoire Ahmed Wahbi",
+   "name_alt": {
+    "ar": "المعهد الموسيقي أحمد وهبي"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "music_school",
+    "concerts"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Oran's municipal music conservatory named after singer Ahmed Wahbi, which also hosts recitals.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W370006111",
+     "title": "Conservatoire Ahmed Wahbi المعهد الموسيقي أحمد وهبي - Arts center - Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "concert programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-association-sante-sidi-el-houari-sdh",
+   "name": "Association Santé Sidi El Houari (SDH)",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "heritage_association",
+    "workshops"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Heritage association in Oran's old Sidi El Houari quarter running restoration workshops, guided walks and cultural events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W687380301",
+     "title": "Association Santé Sidi El Houari (SDH) 'L'école de la citoyenneté' - Arts center - Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "visit/tour schedule"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-jardin-de-la-roseraie",
+   "name": "Jardin de la Roseraie",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Oran, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W151591674",
+     "title": "Jardin de La Roseraie - Garden - Oran (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-oran-jardin-de-la-place-d-armes",
+   "name": "Jardin de la Place d'Armes",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Place du 1er-Novembre (Place d'Armes)",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Garden on Oran's historic Place d'Armes, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W687380305",
+     "title": "Jardin Place d'armes - Garden - Oran Province (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

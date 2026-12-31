@@ -1,0 +1,8220 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Algiers",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "stream": "activities",
+ "researcher_notes": "Wave 3 activities stream: list-source harvest (ministry annuaire, Tripadvisor/Petit Futé lists, official social pages via domain-filtered search). Most records are low confidence single-source existence; verify location/hours before promotion.",
+ "records": [
+  {
+   "id": "dz-algiers-palais-de-la-culture-moufdi-zakaria",
+   "name": "Palais de la Culture Moufdi Zakaria",
+   "name_alt": {
+    "fr": "Palais de la Culture Moufdi Zakaria",
+    "ar": "قصر الثقافة مفدي زكريا"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Kouba",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre",
+    "exhibitions"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "State cultural palace in Algiers listed by the Ministry of Culture; hosts exhibitions, concerts and festivals.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.m-culture.gov.dz/images/pdf/annuaire_culture_2010_fr.pdf",
+     "title": "Annuaire de la culture 2010, Ministère de la Culture",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme",
+     "hours"
+    ]
+   },
+   "notes": "Name in annuaire: 'Palais de la culture' (Décret 86-139); Moufdi Zakaria name and Kouba location from general knowledge, verify."
+  },
+  {
+   "id": "dz-algiers-bibliotheque-nationale-d-algerie-el-hamma",
+   "name": "Bibliothèque nationale d'Algérie (El Hamma)",
+   "name_alt": {
+    "fr": "Bibliothèque nationale d'Algérie",
+    "ar": "المكتبة الوطنية الجزائرية"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "El Hamma (Belouizdad)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library",
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Algeria's national library at El Hamma, an official cultural establishment that hosts readings, exhibitions and events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.m-culture.gov.dz/images/pdf/annuaire_culture_2010_fr.pdf",
+     "title": "Annuaire de la culture 2010, Ministère de la Culture",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "event programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-decapalm-centre-de-plongee-sous-marine",
+   "name": "Décapalm – centre de plongée sous-marine",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bordj El Bahri (Déca Plage)",
+   "address": "Cité Déca plage N°07, Alger",
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Scuba diving centre on the eastern Algiers coast listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c290-loisirs-et-sports-nautiques/c287-plongee-apnee",
+     "title": "Plongée sous-marine et apnée à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "season",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-club-de-plongee-kalypso",
+   "name": "Club de plongée Kalypso",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Sidi Fredj)",
+   "address": "Port de Sidi Fredj, Alger",
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving club based at Sidi Fredj marina, listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c290-loisirs-et-sports-nautiques/c287-plongee-apnee",
+     "title": "Plongée sous-marine et apnée à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-club-de-voile-de-sidi-fredj",
+   "name": "Club de voile de Sidi Fredj",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Sidi Fredj)",
+   "address": "Port de plaisance, Sidi Fredj",
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "sailing",
+    "nautical_club"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Sailing club at the Sidi Fredj marina west of Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c290-loisirs-et-sports-nautiques/c287-plongee-apnee",
+     "title": "Plongée sous-marine et apnée à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c1253-loisirs-et-sports-individuels/",
+     "title": "Loisirs et sports individuels à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "courses and prices",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-icosium-jeux-de-societe",
+   "name": "Icosium (jeux de société)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "board_games"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Board-game venue in Algiers listed by Petit Futé under jeux de société.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c1253-loisirs-et-sports-individuels/",
+     "title": "Loisirs et sports individuels à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-tennis-club-de-ben-aknoun",
+   "name": "Tennis Club de Ben Aknoun",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Ben Aknoun",
+   "address": "Avenue Abdelkader Gadouche, Alger",
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "tennis"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Tennis club in Ben Aknoun listed by Petit Futé.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.petitfute.com/d1091-alger-et-sa-region/c1171-sports-loisirs/c1253-loisirs-et-sports-individuels/",
+     "title": "Loisirs et sports individuels à Alger - Petit Futé",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public access",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-the-table-of-8",
+   "name": "The Table of 8",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Game and entertainment centre in Zéralda listed on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293717-Activities-c56-Algeria.html",
+     "title": "THE 10 BEST Fun Things to Do in Algeria - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "what it offers",
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-aire-de-detente-et-de-jeux-el",
+   "name": "Aire de détente et de jeux El Marsa",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park",
+    "playground"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "ff78694b-22ad-4b01-a175-d3ef0faa02ce",
+   "short_reason": "Seaside relaxation and play area at El Marsa, east of Algiers, listed among Algiers parks on Tripadvisor.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "kids": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.com/Attractions-g293718-Activities-c57-Algiers_Algiers_Province.html",
+     "title": "Nature & Parks in Algiers - Tripadvisor",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-l-escape-escape-game",
+   "name": "L'escape (escape game)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "escape_room",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": "6d22615c-47d6-406b-a9dd-332046548b88",
+   "short_reason": "Escape game in Algiers with its own Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/l_escape_dz/",
+    "facebook": "https://www.facebook.com/LescapeDZ",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/LescapeDZ",
+     "title": "L'escape - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/l_escape_dz/",
+     "title": "L'escape (@l_escape_dz) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-strike-bowling-alger",
+   "name": "Strike Bowling Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "bowling",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Bowling venue in Algiers with its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/STRIKE-BOWLING-ALGER-100077844873449/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/STRIKE-BOWLING-ALGER-100077844873449/",
+     "title": "STRIKE BOWLING ALGER - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-rolling-bowl-bab-ezzouar",
+   "name": "Rolling Bowl Bab Ezzouar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "bowling",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Bowling venue in Bab Ezzouar with official Instagram accounts.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/rollingbowlofficiel/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/rollingbowlofficiel/",
+     "title": "Rolling Bowl Bab Ezzouar (@rollingbowlofficiel) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/rollingbowlbabezzouar/",
+     "title": "rolling bowl bab ezzouar - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-equestre-les-grands-vents",
+   "name": "Centre équestre Les Grands Vents",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Les Grands Vents",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Equestrian centre in the Grands Vents area of Algiers with an official Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/cegv.dz/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/cegv.dz/",
+     "title": "Centre équestre Les Grands Vents - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "lesson prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-ferme-equestre-de-ouled-fayet",
+   "name": "Ferme équestre de Ouled Fayet",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Ouled Fayet",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Equestrian farm in Ouled Fayet offering riding, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/kahoulyoucef/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kahoulyoucef/",
+     "title": "Ferme équestre de Ouled Fayet - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-equestre-du-caroubier-opla",
+   "name": "Centre équestre du Caroubier (OPLA)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hussein Dey (Caroubier)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Equestrian centre at Le Caroubier run under OPLA, Algiers' parks and leisure office.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Centre-%C3%A9questre-du-caroubier-OPLA-100057573784405/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Centre-%C3%A9questre-du-caroubier-OPLA-100057573784405/",
+     "title": "Centre équestre du caroubier OPLA - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-institut-francais-d-algerie-alger",
+   "name": "Institut français d'Algérie – Alger",
+   "name_alt": {
+    "fr": "Institut français d'Alger",
+    "ar": "المعهد الفرنسي"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute",
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "French cultural institute in Alger, part of the Institut français d'Algérie network; runs films, concerts, exhibitions, a library and French courses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.if-algerie.com/alger/etudes/en-france/campus-france",
+     "title": "Institut français d'Algérie (official site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-goethe-institut-algier",
+   "name": "Goethe-Institut Algier",
+   "name_alt": {
+    "fr": "Goethe-Institut Alger",
+    "ar": "معهد غوته الجزائر"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Germany's cultural institute in Algiers, running German courses and cultural events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.goethe.de/ins/dz/fr/ueb/kon.html",
+     "title": "Contact et horaires d'ouverture - Goethe-Institut Algérie",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.goethe.de/ins/dz/fr/ueb.html",
+     "title": "Qui sommes nous ? - Goethe-Institut Algérie",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-istituto-italiano-di-cultura-di-algeri",
+   "name": "Istituto Italiano di Cultura di Algeri",
+   "name_alt": {
+    "fr": "Institut culturel italien d'Alger",
+    "ar": "المعهد الثقافي الإيطالي بالجزائر"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Italian government cultural institute in Algiers, hosting Italian courses, films and cultural events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://italiana.esteri.it/italiana/en/sedi/istituto-italiano-di-cultura-di-algeri/",
+     "title": "Istituto Italiano di Cultura di Algeri - italiana.esteri.it",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-de-thalassotherapie-de-sidi-fredj",
+   "name": "Centre de thalassothérapie de Sidi Fredj",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Sidi Fredj)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thalassotherapy"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Seawater thalassotherapy centre at Sidi Fredj using heated mineral-rich seawater (33–39°C), listed among Algeria's spa destinations.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "seniors",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/sources-thermales-en-algerie-bien-etre-eaux-a-98c-et-soins-accessibles-des-200-da-cet-ete-2025/",
+     "title": "Sources thermales en Algérie : bien-être, eaux à 98°C et soins dès 200 DA - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "hours",
+     "booking"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-salle-ibn-khaldoun",
+   "name": "Salle Ibn Khaldoun",
+   "name_alt": {
+    "fr": "Salle Ibn Khaldoun",
+    "ar": "قاعة ابن خلدون"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "concert_hall"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Central Algiers hall used for film screenings, concerts and shows, with new releases listed by a national cinema programme page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/profile.php?id=352355881556542",
+     "title": "Salle Ibn Khaldoun, Alger - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/programmecinemadz/videos/dune-est-actuellement-au-cin%C3%A9ma-s%C3%A9ances-de-ce-week-end-vendredi-%C3%A0-18h00-%C3%A0-la-sal/348120600443943/",
+     "title": "Programme Cinéma Algérie - DUNE screenings at Ibn Zeydoun and Ibn Khaldoun",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-salle-atlas-onci-bab-el-oued",
+   "name": "Salle Atlas (ONCI) Bab El Oued",
+   "name_alt": {
+    "fr": "Salle Atlas",
+    "ar": "قاعة الأطلس"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bab El Oued",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "concert_hall",
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic ONCI-run concert and cinema hall in Bab El Oued, with official Facebook pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Salle-Atlas-ONCI-%D9%82%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A-100080383243956/",
+     "title": "Salle Atlas ONCI قاعة الأطلس باب الوادي - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Salle-atlasonci-100066632531673/",
+     "title": "Salle atlas/onci - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-ezzou-art-galerie",
+   "name": "Ezzou'Art Galerie",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Algiers with its own social media page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Ezzou-Art-Galerie-100064630034503/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Ezzou-Art-Galerie-100064630034503/",
+     "title": "Ezzou' Art Galerie - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "current exhibition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-galerie-dar",
+   "name": "Galerie Dar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Algiers with its own social media page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/galeriedar/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/galeriedar/",
+     "title": "Galerie Algerie Dar - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "current exhibition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-hang-art-garden-city",
+   "name": "Hang'Art (Garden City)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Chéraga (Garden City)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Algiers with its own social media page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/hangart_gardencitydz/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/hangart_gardencitydz/",
+     "title": "HANG'ART (@hangart_gardencitydz) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "current exhibition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jenina-art-gallery",
+   "name": "Jénina Art Gallery",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Algiers with its own social media page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/J%C3%89NINA-Art-Gallery-Alger-100070365156766/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/J%C3%89NINA-Art-Gallery-Alger-100070365156766/",
+     "title": "JÉNINA Art Gallery Alger - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "current exhibition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-gallery-el-djazair",
+   "name": "Gallery El Djazair",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery in Algiers with its own social media page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Galleryeldjazair/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Galleryeldjazair/",
+     "title": "Gallery El Djazair - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "current exhibition"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-galerie-d-arts-aicha-haddad",
+   "name": "Galerie d'arts Aïcha Haddad",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": "84, rue Didouche Mourad, Alger Centre",
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Public art gallery on rue Didouche Mourad that hosts collective painting exhibitions.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://m.facebook.com/119583428059883/photos/a.134915279860031/1800592209958988/?type=3",
+     "title": "Arts et Culture Alger - exposition 'Arc En Toiles' à la Galerie d'arts Aicha Haddad (84, rue Didouche Mourad)",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "current programme"
+    ]
+   },
+   "notes": "Source is a 2017 exhibition post by the Arts et Culture Alger page."
+  },
+  {
+   "id": "dz-algiers-garden-city-mall",
+   "name": "Garden City Mall",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Lifestyle mall in Chéraga with a 300 m central street and about 127 shops, home to the TMV cinema complex.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/gardencityshoppingmall/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/gardencityshoppingmall/",
+     "title": "Garden City Alger (@gardencityshoppingmall) - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/gardencityshoppingmall/videos/garden-city-lifestyle-mall-algeren-quelques-secondes-d%C3%A9couvrez-la-rue-centrale-3/3692726314124826/",
+     "title": "Garden City Lifestyle Mall Alger - 300 m promenade, 127 enseignes",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-commercial-ardis-medina-center",
+   "name": "Centre commercial Ardis (Medina Center)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Mohammadia (Les Pins Maritimes)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Ardis shopping centre and hypermarket at Medina Center on the Algiers bay, with official Facebook pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/MedinaCenter.Ardis/",
+     "title": "Ardis-Medina Center - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/372772006123781/",
+     "title": "Centre commercial Ardis - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-sidi-yahia-shopping-center",
+   "name": "Sidi Yahia Shopping Center",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hydra (Sidi Yahia)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in the Sidi Yahia area of Hydra, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/SidiYahiaCenter/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/SidiYahiaCenter/",
+     "title": "Sidi Yahia Shopping Center - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-virtual-game-alger",
+   "name": "Virtual Game Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "vr"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Virtual-reality gaming venue in Algiers with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Virtual-Game-Alger/100051289524859/",
+     "title": "Virtual Game - Alger - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-l-echappee-belle-location-bateaux-et-jet",
+   "name": "L'Échappée Belle – location bateaux et jet ski",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski",
+    "boat_rental"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Boat and jet-ski rental in Algiers, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/afondlefunalger/",
+     "title": "L'echappée belle location de bateaux et jet ski alger - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "base",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-la-madrague-nautique",
+   "name": "La Madrague Nautique",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Aïn Benian (La Madrague)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski",
+    "nautical_club"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Water-sports outfit at the La Madrague fishing port west of Algiers, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/marinanautique/",
+     "title": "Lamadrague nautique - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "activities",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-club-a-n-a-activite-nautique-alger",
+   "name": "Club A.N.A (Activité Nautique Alger)",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "nautical_club"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Water-sports club in Algiers, per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/activite.nautique.alger/",
+     "title": "CLUB A.N.A (@activite.nautique.alger) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "base",
+     "activities",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-palm-beach-sky-jet-ski",
+   "name": "Palm Beach Sky – jet ski",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Palm Beach)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "jet_ski"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Jet-ski rental at Palm Beach west of Algiers, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/locaction.jet.ski/",
+     "title": "Palm beach Sky (@locaction.jet.ski) - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-telepherique-de-notre-dame-d-afrique",
+   "name": "Téléphérique de Notre-Dame d'Afrique",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bologhine",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "cable_car"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Cable car climbing from Bologhine to the Notre-Dame d'Afrique basilica, with bay views.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9ph%C3%A9rique_de_Notre-Dame_d'Afrique",
+     "title": "Téléphérique de Notre-Dame d'Afrique - Wikipédia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "fares",
+     "hours",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-telepherique-du-palais-de-la-culture",
+   "name": "Téléphérique du Palais de la Culture",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Kouba / El Annasser",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "cable_car"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Urban cable car serving the Palais de la Culture Moufdi Zakaria heights.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "couples",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9ph%C3%A9rique_du_Palais_de_la_Culture",
+     "title": "Téléphérique du Palais de la Culture - Wikipédia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "fares",
+     "hours",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-telecabine-oued-koriche-bouzareah",
+   "name": "Télécabine Oued Koriche – Bouzaréah",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Oued Koriche / Bouzaréah",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "cable_car"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Urban gondola line between Oued Koriche and the Bouzaréah heights, reported opened by Algérie360.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/telepherique-mise-en-service-lundi-de-la-ligne-oued-koriche-bouzareah/",
+     "title": "Téléphérique : mise en service lundi de la ligne Oued Koriche-Bouzaréah - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "fares",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-telepherique-bab-el-oued-zghara",
+   "name": "Téléphérique Bab El Oued – Zghara",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bab El Oued / Zghara",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "cable_car"
+   ],
+   "purday_category": "tourism",
+   "existing_venue_id": null,
+   "short_reason": "Cable car from Bab El Oued up to Zghara, reported in service by TSA.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tsa-algerie.com/alger-le-telepherique-bab-el-oued-zghara-mis-en-service/",
+     "title": "Alger : le téléphérique Bab El Oued-Zghara mis en service - TSA",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "fares",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-stade-du-5-juillet-1962",
+   "name": "Stade du 5-Juillet-1962",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bab Ezzouar / Dely Ibrahim (Ben Aknoun)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (64,200 seats) and home ground of USM Alger; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": "Neighbourhood for 5-Juillet is the Olympic complex area; verify."
+  },
+  {
+   "id": "dz-algiers-stade-du-20-aout-1955",
+   "name": "Stade du 20-Août-1955",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Belouizdad",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (12,000 seats) and home ground of CR Belouizdad; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-stade-nelson-mandela",
+   "name": "Stade Nelson-Mandela",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (40,784 seats) and home ground of CR Belouizdad; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-stade-ali-la-pointe",
+   "name": "Stade Ali-La-Pointe",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Douéra",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (40,000 seats) and home ground of MC Alger; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-stade-omar-hamadi",
+   "name": "Stade Omar-Hamadi",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bologhine",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (17,000 seats) and home ground of USM Alger; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-stade-du-1er-novembre-1954-el-harrach",
+   "name": "Stade du 1er-Novembre-1954 (El Harrach)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "El Harrach",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (6,000 seats) and home ground of USM El Harrach; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-algiers-golf-club-dely-ibrahim",
+   "name": "Algiers Golf Club (Dely Ibrahim)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Dély Ibrahim",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "golf"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Golf course in Dély Ibrahim, listed by two golf directories with scorecards.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.hole19golf.com/courses/algiers-golf-club",
+     "title": "Algiers Golf Club - Hole19",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.golfpass.com/courses/31796-algiers-golf-club/scorecard-and-layout",
+     "title": "Algiers Golf Club scorecard and layout - GolfPass",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access policy",
+     "green fees",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-spa-maison-al-fatiha-hydra",
+   "name": "SPA Maison Al Fatiha (Hydra)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hydra",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hammam",
+    "spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Spa and hammam house in Hydra, per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/spa.maison.alfatiha/",
+     "title": "SPA Maison Al Fatiha Hydra Alger - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-hammam-spa-mezghena",
+   "name": "Hammam & Spa Mezghena",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "hammam",
+    "spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Hammam and spa in Algiers with Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/hammam.mezghana/",
+     "title": "Hammam et Spa mezghana - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/hammam_spa_mezghena/",
+     "title": "Hammam&Spa Mezghena - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-hammam-lalla-meriem-draria",
+   "name": "Hammam Lalla Meriem (Draria)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Draria",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "traditional_hammam"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Traditional hammam in Draria with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/hlelameriem/",
+     "title": "Hammam lala meriem Draria - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "men/women schedule"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-kid-s-park-alger",
+   "name": "Kid's Park Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Indoor children's play park in Algiers with Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/kidsparkdz/",
+     "title": "KID'S PARK - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/kids_park_alg/",
+     "title": "Kids'Park (@kids_park_alg) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-cinema-l-algeria",
+   "name": "Cinéma l'Algéria",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic cinema hall in central Algiers (Sidi M'Hamed), mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N4423394396",
+     "title": "Cinéma Algeria - Movie theater - Sidi M'hamed (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-salle-el-mougar",
+   "name": "Salle El Mougar",
+   "name_alt": {
+    "ar": "قاعة الموقار"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "concert_hall"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Central Algiers cinema and concert hall, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N2558080169",
+     "title": "قاعة الموقار - Movie theater - Alger Centre (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-cinema-7d-ardis",
+   "name": "Cinéma 7D Ardis",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Mohammadia",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "7d_cinema"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "7D motion cinema at the Ardis centre in Mohammadia, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N3233869368",
+     "title": "Cinema 7D Ardis - Movie theater - Mohammadia (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-minou-parc",
+   "name": "Minou Parc",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Mohammadia",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Small amusement park in Mohammadia, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W388065996",
+     "title": "Minou Parc - Theme park - Mohammadia (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "rides",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-al-qods-shopping-mall",
+   "name": "Al Qods Shopping Mall",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Chéraga, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W365190296",
+     "title": "Al Qods Shopping Mall - Shopping center - Chéraga (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-commercial-zemzem",
+   "name": "Centre Commercial ZemZem",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bir Mourad Raïs",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Bir Mourad Raïs, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W207030917",
+     "title": "Centre Commercial ZemZem - Shopping center - Bir Mourad Raïs (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-piscine-aquapark-ardis",
+   "name": "Piscine Aquapark Ardis",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Mohammadia",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park",
+    "pool"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Aquapark pool at the Ardis centre in Mohammadia, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N2675975551",
+     "title": "Piscine Aquapark Ardis - Sports venue - Mohammadia (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "season",
+     "prices",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-piscine-olympique-de-beni-messous",
+   "name": "Piscine olympique de Beni Messous",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Beni Messous",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Olympic swimming pool in Beni Messous, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W26321661",
+     "title": "Piscine olympique - Sports venue - Beni Messous (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public sessions",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-piscine-de-kouba",
+   "name": "Piscine de Kouba",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Kouba",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Public swimming pool in Kouba, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W218337545",
+     "title": "Piscine de Kouba - Sports venue - Kouba (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public sessions",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-culturel-aissa-messaoudi",
+   "name": "Centre Culturel Aïssa Messaoudi",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hussein Dey",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Municipal cultural centre in Hussein Dey, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W260300746",
+     "title": "Centre Culturel Aissa Messaoudi - Arts center - Hussein Dey (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-centre-culturel-ibn-badis-douera",
+   "name": "Centre Culturel Ibn Badis (Douéra)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Douéra",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Cultural centre with a theatre hall in Douéra, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N4336728085",
+     "title": "Centre Culturel Ibn Badis - Theater building - Douéra (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-bibliotheque-nationale-site-frantz-fanon",
+   "name": "Bibliothèque nationale – site Frantz Fanon",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Central Algiers site of the National Library, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/32108744",
+     "title": "Bibliothèque nationale site Frantz Fanon - Library - Alger Centre (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-theatre-en-plein-air-du-casif-sidi",
+   "name": "Théâtre en plein air du CASIF (Sidi Fredj)",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Sidi Fredj)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "open_air_theatre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "1518a5cc-3f28-4339-8fde-2b20545c9a42",
+   "short_reason": "Open-air theatre of the CASIF at Sidi Fredj, a summer concert venue.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W178138958",
+     "title": "Théâtre en plein air (CASIF) - Theater building - Staouéli (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "event calendar"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-foret-de-ben-aknoun",
+   "name": "Forêt de Ben Aknoun",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Ben Aknoun",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "urban_forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Urban forest in Ben Aknoun used for walks and jogging, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W216697050",
+     "title": "Forêt de Ben Aknoun - Forest - Ben Aknoun (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access points",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-bois-des-arcades",
+   "name": "Bois des Arcades",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "urban_forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Wooded area in El Madania near Riadh El Feth, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W29079138",
+     "title": "Bois des Arcades - Forest - El Madania (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-parc-doudou-mokhtar",
+   "name": "Parc Doudou Mokhtar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Ben Aknoun",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public park in Ben Aknoun, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W331261330",
+     "title": "Parc Doudou Mokhtar - Park - Ben Aknoun (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-instituto-cervantes-de-argel",
+   "name": "Instituto Cervantes de Argel",
+   "name_alt": {
+    "fr": "Institut Cervantès d'Alger",
+    "ar": "معهد سرفانتس الجزائر"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute",
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Spanish cultural institute in Algiers with the Max Aub library, Spanish courses and a programme of film screenings and cultural events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://argel.cervantes.es/es/default.shtm",
+     "title": "Instituto Cervantes de Argel (official site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://argel.cervantes.es/es/donde_esta_instituto_cervantes.htm",
+     "title": "Dónde estamos - Instituto Cervantes de Argel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://blogs.cervantes.es/argel/",
+     "title": "Blog de la Biblioteca Max Aub - Instituto Cervantes de Argel",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-cinema-debussy",
+   "name": "Cinéma Debussy",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic cinema in central Algiers, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N4423349408",
+     "title": "Cinema Debussy - Movie theater - Alger Centre (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-salle-el-afrique",
+   "name": "Salle El Afrique",
+   "name_alt": {
+    "ar": "قاعة الأفريك"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "concert_hall",
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Large historic hall in Sidi M'Hamed used for concerts and shows, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N2558081148",
+     "title": "Cinema l'Afrique - Movie theater - Sidi M'hamed (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-teri-jump",
+   "name": "Teri Jump",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "trampoline_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Trampoline park in Algiers with Instagram and Facebook pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers",
+    "young_children",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/teri.jump/",
+     "title": "Teri Jump (@teri.jump) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/TeriJumpDZ/",
+     "title": "Teri Jump (@TeriJumpDZ) - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": "Possibly part of Teri Park (already in city file)."
+  },
+  {
+   "id": "dz-algiers-parc-aux-pirates-alger",
+   "name": "Parc aux Pirates Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Pirate-themed children's play park in Algiers with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/parcauxpiratesalger/",
+     "title": "Parc aux pirates Alger - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-la-coupole-d-alger-arena",
+   "name": "La Coupole d'Alger (Arena)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Chéraga / Beni Messous (Olympic complex)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "arena",
+    "concert_venue"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Indoor arena at the 5-Juillet Olympic complex used for sport events and big concerts, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W435490853",
+     "title": "La Coupole d'Alger Arena - Sports venue - Beni Messous (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "event calendar"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-public-de-oued-smar",
+   "name": "Jardin public de Oued Smar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Oued Smar",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Oued Smar, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W30289317",
+     "title": "Jardin public de Oued Smar (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-de-beyrouth",
+   "name": "Jardin de Beyrouth",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Alger Centre, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W28963259",
+     "title": "Jardin de Beyrouth (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-de-la-liberte",
+   "name": "Jardin de la Liberté",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Alger Centre, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/32700910",
+     "title": "Jardin de la Liberté (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-du-8-fevrier",
+   "name": "Jardin du 8-Février",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Djisr Kasentina",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Djisr Kasentina, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W305735021",
+     "title": "Jardin du 8-Février (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-de-prague",
+   "name": "Jardin de Prague",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Casbah, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/35898584",
+     "title": "Jardin de Prague (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-tifariti",
+   "name": "Jardin Tifariti",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Alger Centre, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W28962691",
+     "title": "Jardin Tifariti (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-soustara",
+   "name": "Jardin Soustara",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Alger Centre, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W631988577",
+     "title": "Jardin Soustara (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-sofia",
+   "name": "Jardin Sofia",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Alger Centre, Algiers, mapped on OpenStreetMap; a green stop for a walk or rest.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W208737618",
+     "title": "Jardin Sofia (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-medina-parc-women-only-water-park-sidi",
+   "name": "Medina Parc (women-only water park, Sidi Abdallah)",
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi Abdallah (Rahmania)",
+   "address": null,
+   "location": {
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "water_park",
+    "women_only"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Women-only water park at Sidi Abdallah with a wave pool, lazy river and family slides; adult entry 4,000 DA, children 2,800 DA.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": 2800,
+    "max_dzd": 4000,
+    "note": "Adult 4,000 DA; child (≤10) 2,800 DA, per Algérie Nomades"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/medinaparc/",
+     "title": "Medina parc - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerienomades.com/parc-aquatique-feminin-alger/",
+     "title": "Parc aquatique féminin Alger - Algérie Nomades",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://rcdb.com/22562.htm",
+     "title": "Parc Sidi Abdellah - RCDB",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "season",
+     "confirm RCDB 'Parc Sidi Abdellah' is the same site"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,3310 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream stays-coast: hotels/resorts with non-guest facilities (chain official pages, booking-site list pages) and beaches from wilaya/press lists of authorised beaches. Beach coordinates are commune-level approximations.",
+ "records": [
+  {
+   "id": "dz-bejaia-plage-ait-mendil-beach",
+   "name": "Aït Mendil beach",
+   "name_alt": {
+    "ar": "شاطئ آيث منديل"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Beni Ksila",
+   "address": null,
+   "location": {
+    "lat": 36.885,
+    "lng": 4.66,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Beni Ksila listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-azghar-beach",
+   "name": "Azghar beach",
+   "name_alt": {
+    "ar": "شاطئ أزغار"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Beni Ksila",
+   "address": null,
+   "location": {
+    "lat": 36.885,
+    "lng": 4.68,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Beni Ksila listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-oudas-beach",
+   "name": "Oudas beach",
+   "name_alt": {
+    "ar": "شاطئ واداس"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Toudja",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 4.76,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Toudja listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-tirdamt-beach",
+   "name": "Tirdamt beach",
+   "name_alt": {
+    "ar": "شاطئ تردامت"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Toudja",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 4.78,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Toudja listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-timrijine-beach",
+   "name": "Timrijine beach",
+   "name_alt": {
+    "ar": "شاطئ تيمريجين"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Toudja",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 4.8,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Toudja listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-ziwawat-beach",
+   "name": "Ziwawat beach",
+   "name_alt": {
+    "ar": "شاطئ الزيڤواط"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 4.97,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Béjaïa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-oued-djoua-beach",
+   "name": "Oued Djoua beach",
+   "name_alt": {
+    "ar": "شاطئ واد جوة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boukhelifa",
+   "address": null,
+   "location": {
+    "lat": 36.7,
+    "lng": 5.13,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boukhelifa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-acherchour-beach",
+   "name": "Acherchour beach",
+   "name_alt": {
+    "ar": "شاطئ أشرشور"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boukhelifa",
+   "address": null,
+   "location": {
+    "lat": 36.7,
+    "lng": 5.14,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boukhelifa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-el-djabia-beach",
+   "name": "El Djabia beach",
+   "name_alt": {
+    "ar": "شاطئ الجابية"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boukhelifa",
+   "address": null,
+   "location": {
+    "lat": 36.69,
+    "lng": 5.14,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boukhelifa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-oued-afalou-beach",
+   "name": "Oued Afalou beach",
+   "name_alt": {
+    "ar": "شاطئ واد أفالو"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Boukhelifa",
+   "address": null,
+   "location": {
+    "lat": 36.69,
+    "lng": 5.15,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boukhelifa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-el-hamadia-beach",
+   "name": "El Hamadia beach",
+   "name_alt": {
+    "ar": "شاطئ الحمادية"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": 36.675,
+    "lng": 5.15,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Tichy listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-tichy-stadium-beach",
+   "name": "Tichy Stadium beach",
+   "name_alt": {
+    "ar": "شاطئ ملعب تيشي"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": 36.67,
+    "lng": 5.16,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Tichy listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-bakaro-beach",
+   "name": "Bakaro beach",
+   "name_alt": {
+    "ar": "شاطئ باكارو"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": 36.665,
+    "lng": 5.17,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Tichy listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-taghzerit-beach",
+   "name": "Taghzerit beach",
+   "name_alt": {
+    "ar": "شاطئ تاغزريث"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy",
+   "address": null,
+   "location": {
+    "lat": 36.66,
+    "lng": 5.18,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Tichy listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-oued-djemaa-beach",
+   "name": "Oued Djemaa beach",
+   "name_alt": {
+    "ar": "شاطئ واد الجمعة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.65,
+    "lng": 5.22,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-zitouna-beach",
+   "name": "Zitouna beach",
+   "name_alt": {
+    "ar": "شاطئ زيتونة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.645,
+    "lng": 5.23,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-aokas-centre-beach",
+   "name": "Aokas centre beach",
+   "name_alt": {
+    "ar": "شاطئ أوقاس مركز"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.64,
+    "lng": 5.245,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-sidi-rihane-beach",
+   "name": "Sidi Rihane beach",
+   "name_alt": {
+    "ar": "شاطئ سيدي ريحان"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.635,
+    "lng": 5.26,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-tablout-beach",
+   "name": "Tablout beach",
+   "name_alt": {
+    "ar": "شاطئ تابلوط"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.63,
+    "lng": 5.27,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-acherit-beach",
+   "name": "Acherit beach",
+   "name_alt": {
+    "ar": "شاطئ أشريط"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.63,
+    "lng": 5.28,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aokas listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-ighil-hassein-beach",
+   "name": "Ighil Hassein beach",
+   "name_alt": {
+    "ar": "شاطئ إغيل حساين"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.625,
+    "lng": 5.3,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-en-nouar-beach",
+   "name": "En-Nouar beach",
+   "name_alt": {
+    "ar": "شاطئ النوار"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.625,
+    "lng": 5.31,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-loutha-beach",
+   "name": "Loutha beach",
+   "name_alt": {
+    "ar": "شاطئ لوطة"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.62,
+    "lng": 5.32,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-souk-el-tenine-centre-beach",
+   "name": "Souk El Tenine centre beach",
+   "name_alt": {
+    "ar": "شاطئ سوق الاثنين مركز"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.62,
+    "lng": 5.33,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-ighzer-lebleth-beach",
+   "name": "Ighzer Lebleth beach",
+   "name_alt": {
+    "ar": "شاطئ إغزر لبلاط"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.62,
+    "lng": 5.34,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-tsabount-beach",
+   "name": "Tsabount beach",
+   "name_alt": {
+    "ar": "شاطئ تصابونت"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": 36.625,
+    "lng": 5.345,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Souk El Tenine listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-oued-agrioun-beach",
+   "name": "Oued Agrioun beach",
+   "name_alt": {
+    "ar": "شاطئ واد أڤريون"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou",
+   "address": null,
+   "location": {
+    "lat": 36.63,
+    "lng": 5.35,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Melbou listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-8-mai-45-beach",
+   "name": "8 Mai 45 beach",
+   "name_alt": {
+    "ar": "شاطئ 8 ماي 45"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou",
+   "address": null,
+   "location": {
+    "lat": 36.635,
+    "lng": 5.36,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Melbou listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-el-djorf-beach",
+   "name": "El Djorf beach",
+   "name_alt": {
+    "ar": "شاطئ الجرف"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou",
+   "address": null,
+   "location": {
+    "lat": 36.64,
+    "lng": 5.37,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Melbou listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  },
+  {
+   "id": "dz-bejaia-plage-tassift-el-marsa-beach",
+   "name": "Tassift El Marsa beach",
+   "name_alt": {
+    "ar": "شاطئ تاسيفت المرسى"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Melbou",
+   "address": null,
+   "location": {
+    "lat": 36.645,
+    "lng": 5.38,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Melbou listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/السباحة-مسموحة-في-35-شاطئا-ببجاية",
+     "title": "السباحة مسموحة في 35 شاطئا ببجاية (Echorouk, 4 June 2025)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "press report of the wilaya's 2025 authorised list"
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed by Echorouk (4 June 2025) among Béjaïa wilaya's 35 beaches authorised for swimming in summer 2025; Latin spelling is a transliteration."
+  }
+ ]
+}

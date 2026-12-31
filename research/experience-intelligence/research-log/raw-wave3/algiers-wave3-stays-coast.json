@@ -1,0 +1,7226 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream stays-coast: hotels/resorts with non-guest facilities (chain official pages, booking-site list pages) and beaches from wilaya/press lists of authorised beaches. Beach coordinates are commune-level approximations.",
+ "records": [
+  {
+   "id": "dz-algiers-plage-sidi-fredj-ouest-beach",
+   "name": "Sidi Fredj Ouest beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.762,
+    "lng": 2.843,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "12190c94-febe-4b8f-93fa-718029d4d32e",
+   "short_reason": "Beach in Staouéli listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/leur-gestion-est-toujours-confiee-au-privealger-69-plages-ouvertes-a-la-baignade/",
+     "title": "Alger : 69 plages ouvertes à la baignade (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Opened as an authorised beach in 2013 (Algérie360); Purday catalogue has 'Plage Sidi Fredj'."
+  },
+  {
+   "id": "dz-algiers-plage-fontaine-beach",
+   "name": "Fontaine beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.9,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Benian listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/leur-gestion-est-toujours-confiee-au-privealger-69-plages-ouvertes-a-la-baignade/",
+     "title": "Alger : 69 plages ouvertes à la baignade (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Opened as an authorised beach in 2013 (Algérie360)."
+  },
+  {
+   "id": "dz-algiers-plage-aouinet-hasni-2-beach",
+   "name": "Aouinet Hasni 2 beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Raïs Hamidou",
+   "address": null,
+   "location": {
+    "lat": 36.81,
+    "lng": 2.99,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Raïs Hamidou listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/leur-gestion-est-toujours-confiee-au-privealger-69-plages-ouvertes-a-la-baignade/",
+     "title": "Alger : 69 plages ouvertes à la baignade (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Opened as an authorised beach in 2013 (Algérie360)."
+  },
+  {
+   "id": "dz-algiers-plage-sidi-el-hadj-beach",
+   "name": "Sidi El Hadj beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.81,
+    "lng": 3.25,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in El Marsa listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/leur-gestion-est-toujours-confiee-au-privealger-69-plages-ouvertes-a-la-baignade/",
+     "title": "Alger : 69 plages ouvertes à la baignade (Algérie360, 2013)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Opened as an authorised beach in 2013 (Algérie360)."
+  },
+  {
+   "id": "dz-algiers-plage-kheloufi-beach",
+   "name": "Kheloufi beach",
+   "name_alt": {
+    "ar": "شاطئ خلوفي"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 2.83,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming; also in Beachsearcher (Plage Khelloufi)."
+  },
+  {
+   "id": "dz-algiers-plage-plage-bleue-zeralda",
+   "name": "Plage Bleue (Zéralda)",
+   "name_alt": {
+    "ar": "الشاطئ الأزرق"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 2.835,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming."
+  },
+  {
+   "id": "dz-algiers-plage-sables-d-or-beach",
+   "name": "Sables d'Or beach",
+   "name_alt": {
+    "ar": "الرمال الذهبية"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.738,
+    "lng": 2.84,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "e259c96d-cf38-4437-83c9-8b8d4a0e09e0",
+   "short_reason": "Beach in Zéralda listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list; Beachsearcher 'Sables D'or Beach'."
+  },
+  {
+   "id": "dz-algiers-plage-les-dunes-beach-ain-benian",
+   "name": "Les Dunes beach (Aïn Benian)",
+   "name_alt": {
+    "ar": "الكثبان"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.91,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "5f0dcc1d-e4ec-4936-90b2-7777d5ef53fa",
+   "short_reason": "Beach in Aïn Benian listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list; matches Purday catalogue row."
+  },
+  {
+   "id": "dz-algiers-plage-el-djamila-beach",
+   "name": "El Djamila beach",
+   "name_alt": {
+    "ar": "جميلة"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 2.92,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Benian listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list of Algiers beaches open for swimming."
+  },
+  {
+   "id": "dz-algiers-plage-bateau-casse-beach-stamboul",
+   "name": "Bateau Cassé beach (Stamboul)",
+   "name_alt": {
+    "ar": "شاطئ الباخرة المحطمة"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bordj El Kiffan",
+   "address": null,
+   "location": {
+    "lat": 36.765,
+    "lng": 3.21,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "49e4df54-a7b6-4fc2-8b46-26614d208a31",
+   "short_reason": "Beach in Bordj El Kiffan listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list; Algérie360 2014 calls it Stamboul (ex-Bateau cassé)."
+  },
+  {
+   "id": "dz-algiers-plage-el-kadous-beach",
+   "name": "El Kadous beach",
+   "name_alt": {
+    "ar": "القادوس"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Heraoua",
+   "address": null,
+   "location": {
+    "lat": 36.785,
+    "lng": 3.33,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Heraoua listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ennaharonline.com/العاصمة-هذه-الشواطئ-مسموحة-للسباحة/",
+     "title": "العاصمة.. هذه الشواطئ مسموحة للسباحة (Ennahar, 18 June 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a27dc1f9-2457-4c6c-b2d4-5fef2758bc27/download",
+     "title": "Etude d'impact des brise-lames de la commune d'Aïn Taya (ENSSMAL thesis, 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "In Ennahar's 2022 list (Rouiba area); also Algérie360 2014 and an ENSSMAL thesis."
+  },
+  {
+   "id": "dz-algiers-plage-sirenes-i-beach",
+   "name": "Sirènes I beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bordj El Kiffan",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.2,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "99d7691c-7922-4987-8089-96773da655ce",
+   "short_reason": "Beach in Bordj El Kiffan listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Described as authorised for swimming in 2014 (Algérie360)."
+  },
+  {
+   "id": "dz-algiers-plage-tamentfoust-beach",
+   "name": "Tamentfoust beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 3.23,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in El Marsa named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-surcouf-beach",
+   "name": "Surcouf beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.305,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Taya named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a27dc1f9-2457-4c6c-b2d4-5fef2758bc27/download",
+     "title": "Etude d'impact des brise-lames de la commune d'Aïn Taya (ENSSMAL thesis, 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Bathing beach studied in a 2022 ENSSMAL thesis; also Algérie360 2014."
+  },
+  {
+   "id": "dz-algiers-plage-flot-bleu-beach",
+   "name": "Flot Bleu beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Taya",
+   "address": null,
+   "location": {
+    "lat": 36.795,
+    "lng": 3.29,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Taya named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a27dc1f9-2457-4c6c-b2d4-5fef2758bc27/download",
+     "title": "Etude d'impact des brise-lames de la commune d'Aïn Taya (ENSSMAL thesis, 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Bathing-water analyses reported in a 2022 ENSSMAL thesis."
+  },
+  {
+   "id": "dz-algiers-plage-deca-plage",
+   "name": "Deca Plage",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Taya",
+   "address": null,
+   "location": {
+    "lat": 36.79,
+    "lng": 3.32,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Taya named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a27dc1f9-2457-4c6c-b2d4-5fef2758bc27/download",
+     "title": "Etude d'impact des brise-lames de la commune d'Aïn Taya (ENSSMAL thesis, 2022)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-reghaia-plage",
+   "name": "Réghaïa Plage",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Réghaïa",
+   "address": null,
+   "location": {
+    "lat": 36.78,
+    "lng": 3.37,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "41f4536c-9f13-4c57-b18c-da2ce6383af9",
+   "short_reason": "Beach in Réghaïa named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/saison-estivale-les-plages-de-lest-algerois-sous-equipees-mal-gerees/",
+     "title": "Saison estivale : les plages de l'Est algérois sous-équipées (Algérie360, 2014)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-azur-plage",
+   "name": "Azur Plage",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 2.87,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "d49d1672-0f43-480b-ac3e-1f9be76a56be",
+   "short_reason": "Beach in Staouéli named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/plages-dalger-ouest-a-la-veille-de-louverture-de-la-saison-estivale-entre-concession-clandestine-et-abandon/",
+     "title": "Plages d'Alger ouest (Algérie360, 2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-palm-beach",
+   "name": "Palm Beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.755,
+    "lng": 2.86,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "69985ef4-facb-4566-beec-5ff2aad84537",
+   "short_reason": "Beach in Staouéli named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/plages-dalger-ouest-a-la-veille-de-louverture-de-la-saison-estivale-entre-concession-clandestine-et-abandon/",
+     "title": "Plages d'Alger ouest (Algérie360, 2011)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-plage-ouest-sidi-fredj",
+   "name": "Plage Ouest (Sidi Fredj)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 2.84,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "892a1707-3171-4308-82d1-68d87abbdd7b",
+   "short_reason": "Beach in Staouéli named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-plage-dominique",
+   "name": "Plage Dominique",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.905,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "4a0a77af-3da0-4be6-bced-8fdc5e5cfc2c",
+   "short_reason": "Beach in Aïn Benian named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-plage-de-l-ilot",
+   "name": "Plage de l'Îlot",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bordj El Kiffan",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.19,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "754966c0-0baa-45f5-b19e-1b0c6cd86606",
+   "short_reason": "Beach in Bordj El Kiffan named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://beachsearcher.fr/fr/algeria/algiers",
+     "title": "Province d'Alger: 15 plages (Beachsearcher)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-plage-plage-mediterranee-la-madrague",
+   "name": "Plage Méditerranée (La Madrague)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 2.915,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Benian named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-el-djamila-artificial-beach",
+   "name": "El Djamila artificial beach",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 2.92,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Aïn Benian named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-el-riadh-sidi-fredj",
+   "name": "Plage El Riadh (Sidi Fredj)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.765,
+    "lng": 2.85,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Staouéli named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-moretti-sidi-fredj-est",
+   "name": "Plage Moretti (Sidi Fredj Est)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli",
+   "address": null,
+   "location": {
+    "lat": 36.765,
+    "lng": 2.86,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Staouéli named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-crf-zeralda",
+   "name": "Plage CRF (Zéralda)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.73,
+    "lng": 2.82,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-champ-de-tir-zeralda",
+   "name": "Plage Champ de Tir (Zéralda)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.73,
+    "lng": 2.81,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-familiale-zeralda",
+   "name": "Plage Familiale (Zéralda)",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.73,
+    "lng": 2.815,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-plage-plage-mazafran",
+   "name": "Plage Mazafran",
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 2.85,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zéralda named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://dspace.enssmal.edu.dz/bitstreams/a0b2278b-8d51-49d3-982b-e2dea9a4df97/download",
+     "title": "Les aménagements côtiers de la baie de Bou-Ismail (ENSSMAL thesis, 2020)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2020 ENSSMAL thesis on the Bou-Ismail bay coastline; authorisation status not stated."
+  },
+  {
+   "id": "dz-algiers-algiers-marriott-bab-ezzouar-hotel",
+   "name": "Algiers Marriott Hotel Bab Ezzouar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.7215,
+    "lng": 3.183,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "9002fa44-4d23-469d-9b09-3ed5f6e1509d",
+   "short_reason": "Business-district Marriott with an outdoor pool, Les Saveurs du Sahel restaurant and JW Steak House.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+     "title": "Marriott – hotels with restaurant in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-marriott-les-saveurs-du-sahel",
+   "name": "Les Saveurs du Sahel (Algiers Marriott Bab Ezzouar)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.7215,
+    "lng": 3.183,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "e278626c-cf52-42cc-8c31-9437128c92f7",
+   "short_reason": "Restaurant inside the Algiers Marriott Bab Ezzouar, named on Marriott's Algeria page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+     "title": "Marriott – hotels with restaurant in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Algiers Marriott Hotel Bab Ezzouar. "
+  },
+  {
+   "id": "dz-algiers-sheraton-club-des-pins-resort",
+   "name": "Sheraton Club des Pins Resort",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli (Club des Pins)",
+   "address": null,
+   "location": {
+    "lat": 36.77,
+    "lng": 2.875,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "a07068ad-57a1-45e7-b3a3-372139eac912",
+   "short_reason": "Seafront resort with a private beach, seasonal pools and several restaurants including La Dorade, Le Tassili and the 1001 Nuits club.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 4,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "pool": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+     "title": "Marriott – hotels with restaurant in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.marriott.com/fr/hotels/algsi-sheraton-club-des-pins-resort/dining/",
+     "title": "Sheraton Club des Pins Resort – restauration (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-sheraton-le-cafe",
+   "name": "Le Café (Sheraton Club des Pins)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli (Club des Pins)",
+   "address": null,
+   "location": {
+    "lat": 36.77,
+    "lng": 2.875,
+    "precision": "approximate"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "All-day café-restaurant at the heart of the Sheraton Club des Pins serving salads, snacks, coffee and cocktails until midnight.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 06:00–00:00",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/fr/hotels/algsi-sheraton-club-des-pins-resort/dining/",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/fr/hotels/algsi-sheraton-club-des-pins-resort/dining/",
+     "title": "Sheraton Club des Pins Resort – restauration (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Sheraton Club des Pins Resort. "
+  },
+  {
+   "id": "dz-algiers-residence-inn-bab-ezzouar",
+   "name": "Residence Inn by Marriott Algiers Bab Ezzouar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.722,
+    "lng": 3.184,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Extended-stay Marriott in Bab Ezzouar with an outdoor pool and The Hub bar and lobby café.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+     "title": "Marriott – hotels with restaurant in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-residence-inn-the-hub-bar",
+   "name": "The Hub Bar (Residence Inn Bab Ezzouar)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.722,
+    "lng": 3.184,
+    "precision": "approximate"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Bar and lobby café of the Residence Inn by Marriott in Bab Ezzouar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+     "title": "Marriott – hotels with restaurant in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Residence Inn by Marriott Algiers Bab Ezzouar. "
+  },
+  {
+   "id": "dz-algiers-mercure-alger-aeroport-hotel",
+   "name": "Mercure Alger Aéroport",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.711,
+    "lng": 3.205,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Airport-zone Mercure with a pool, garden and Kela restaurant.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+     "title": "Accor – hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-mercure-aeroport-kela",
+   "name": "Kela (Mercure Alger Aéroport)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.711,
+    "lng": 3.205,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant of the Mercure Alger Aéroport, named in a booking-site listing.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Mercure Alger Aéroport. "
+  },
+  {
+   "id": "dz-algiers-sofitel-algiers-hamma-garden-hotel",
+   "name": "Sofitel Algiers Hamma Garden",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "address": null,
+   "location": {
+    "lat": 36.747,
+    "lng": 3.074,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "6d416abf-345c-4215-91af-89fa32b819aa",
+   "short_reason": "Five-star hotel beside the Jardin d'Essai with El Mordjane, Le Difa brasserie, Bar Oasis and a heated outdoor pool lounge.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 4,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "pool": true,
+    "garden": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sofitel.accor.com/en/hotels/1540.html",
+     "title": "Sofitel Algiers Hamma Garden (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+     "title": "Accor – hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-sofitel-le-difa",
+   "name": "Le Difa (Sofitel Algiers Hamma Garden)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "address": null,
+   "location": {
+    "lat": 36.747,
+    "lng": 3.074,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "1aee2d6d-74a7-4700-b431-b393e8d7f0cf",
+   "short_reason": "Mediterranean-style lobby brasserie at the Sofitel with a daily fresh-fish menu and buffet; breakfast is served on its terrace.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sofitel.accor.com/en/hotels/1540.html",
+     "title": "Sofitel Algiers Hamma Garden (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Sofitel Algiers Hamma Garden. "
+  },
+  {
+   "id": "dz-algiers-sofitel-o92",
+   "name": "Ô'92 (Sofitel Algiers Hamma Garden)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "address": null,
+   "location": {
+    "lat": 36.747,
+    "lng": 3.074,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant listed on the Sofitel Algiers Hamma Garden's official page; no description given.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sofitel.accor.com/en/hotels/1540.html",
+     "title": "Sofitel Algiers Hamma Garden (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Sofitel Algiers Hamma Garden. "
+  },
+  {
+   "id": "dz-algiers-sofitel-infinite-pool-lounge",
+   "name": "Infinite Pool Lounge (Sofitel Algiers Hamma Garden)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "address": null,
+   "location": {
+    "lat": 36.747,
+    "lng": 3.074,
+    "precision": "approximate"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Poolside lounge at the Sofitel serving Mediterranean dishes and cocktails by the heated outdoor pool.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sofitel.accor.com/en/hotels/1540.html",
+     "title": "Sofitel Algiers Hamma Garden (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Sofitel Algiers Hamma Garden. "
+  },
+  {
+   "id": "dz-algiers-mercure-alger-palais-des-congres-hotel",
+   "name": "Mercure Alger Palais des Congrès",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli (Club des Pins)",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 2.885,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel next to the International Conference Centre with a gastronomic restaurant, hammam, sauna and outdoor pool.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+     "title": "Accor – hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-holiday-inn-cheraga-tower-hotel",
+   "name": "Holiday Inn Algiers – Cheraga Tower",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 2.958,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "eabe334d-a95e-4a26-b743-6f4568d3ccfc",
+   "short_reason": "Tower hotel with Le 101 panoramic restaurant, a summer terrace, the Jasm'inn spa and indoor/outdoor pools.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "pool": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+     "title": "Holiday Inn Algiers – Cheraga Tower (IHG official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-holiday-inn-la-terrasse",
+   "name": "La Terrasse (Holiday Inn Chéraga Tower)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 2.958,
+    "precision": "approximate"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Outdoor terrace at the Holiday Inn Chéraga Tower for evening drinks, open 15:00–23:00, especially in summer.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "15:00–23:00 (especially summer)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+     "title": "Holiday Inn Algiers – Cheraga Tower (IHG official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Holiday Inn Algiers – Cheraga Tower. "
+  },
+  {
+   "id": "dz-algiers-holiday-inn-llb-lobby-lounge",
+   "name": "LLB Lobby Lounge Bar (Holiday Inn Chéraga Tower)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 2.958,
+    "precision": "approximate"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Lobby lounge bar and cafeteria of the Holiday Inn Chéraga Tower.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+     "title": "Holiday Inn Algiers – Cheraga Tower (IHG official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Holiday Inn Algiers – Cheraga Tower. "
+  },
+  {
+   "id": "dz-algiers-holiday-inn-jasminn-spa",
+   "name": "Jasm'inn Spa (Holiday Inn Chéraga Tower)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Chéraga",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 2.958,
+    "precision": "approximate"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Second-floor spa at the Holiday Inn Chéraga Tower, giving access to its indoor and outdoor pools.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+     "title": "Holiday Inn Algiers – Cheraga Tower (IHG official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Holiday Inn Algiers – Cheraga Tower. "
+  },
+  {
+   "id": "dz-algiers-hilton-alger-hotel",
+   "name": "Hilton Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Mohammadia (Pins Maritimes)",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 3.123,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hilton by the bay at Pins Maritimes with The Pool House, Casbah restaurant, Kantara late-night bar and an outdoor pool.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 4,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cvent.com/venues/algiers/hotel/hilton-alger/venue-7209a76f-b730-47b3-9350-f084e8acd921",
+     "title": "Hilton Alger – Cvent venue page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-hilton-the-pool-house",
+   "name": "The Pool House (Hilton Alger)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Mohammadia (Pins Maritimes)",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 3.123,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Poolside lunch restaurant at the Hilton Alger with a view over the bay.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cvent.com/venues/algiers/hotel/hilton-alger/venue-7209a76f-b730-47b3-9350-f084e8acd921",
+     "title": "Hilton Alger – Cvent venue page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Hilton Alger. "
+  },
+  {
+   "id": "dz-algiers-hilton-casbah-restaurant",
+   "name": "Casbah (Hilton Alger)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Mohammadia (Pins Maritimes)",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 3.123,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Hilton Alger restaurant serving traditional tagines.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cvent.com/venues/algiers/hotel/hilton-alger/venue-7209a76f-b730-47b3-9350-f084e8acd921",
+     "title": "Hilton Alger – Cvent venue page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Hilton Alger. "
+  },
+  {
+   "id": "dz-algiers-hilton-kantara-bar",
+   "name": "Kantara (Hilton Alger)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Mohammadia (Pins Maritimes)",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 3.123,
+    "precision": "approximate"
+   },
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Late-night bar at the Hilton Alger.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.cvent.com/venues/algiers/hotel/hilton-alger/venue-7209a76f-b730-47b3-9350-f084e8acd921",
+     "title": "Hilton Alger – Cvent venue page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Hilton Alger. "
+  },
+  {
+   "id": "dz-algiers-el-aurassi-hotel",
+   "name": "Hôtel El Aurassi",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Alger Centre (El Biar heights)",
+   "address": null,
+   "location": {
+    "lat": 36.767,
+    "lng": 3.044,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "17f352ed-7e34-4069-b25c-8d062743bb70",
+   "short_reason": "Hilltop landmark hotel overlooking the bay with a seasonal outdoor pool; home of El Daqdaq restaurant.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Existing Purday record El Daqdaq is an outlet of this hotel."
+  },
+  {
+   "id": "dz-algiers-yot-hotel-ain-benian",
+   "name": "Yot Hotel Algiers",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.92,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Aïn Benian hotel listed with a private beach.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-kyriad-prestige-le-patio",
+   "name": "Kyriad Prestige Le Patio",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.9,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Aïn Benian hotel listed with a restaurant and bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-az-hotel-vague-dor",
+   "name": "AZ Hôtel Vague d'Or",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Staouéli (Palm Beach)",
+   "address": null,
+   "location": {
+    "lat": 36.758,
+    "lng": 2.865,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "80ba8dd4-e922-40e9-97d9-c17b0199ed42",
+   "short_reason": "AZ Hotels property at Palm Beach listed with a private beach and loungers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-az-hotel-zeralda",
+   "name": "AZ Hôtel Zéralda",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Zéralda",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 2.84,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "AZ Hotels property in Zéralda listed near a private beach, with loungers and a full-service spa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-az-hotels-kouba",
+   "name": "AZ Hôtels Kouba",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Kouba",
+   "address": null,
+   "location": {
+    "lat": 36.725,
+    "lng": 3.085,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Kouba hotel with a restaurant, bar and gym; its rooftop restaurant Le Ciel d'Alger is already in Purday.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Existing record dz-algiers-ciel-dalger-az-kouba is its rooftop restaurant."
+  },
+  {
+   "id": "dz-algiers-rais-el-marsa-hotel",
+   "name": "Rais El Marsa",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.24,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Eastern-Algiers hotel listed with a seasonal outdoor pool.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-beaurivage-bleu-hotel-resort",
+   "name": "Le Beaurivage Bleu Hôtel & Resort",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Aïn Benian",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 2.91,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Aïn Benian resort near the beach with a seasonal outdoor pool.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/de1635760-th6/beach-hotels-in-algiers-algeria",
+     "title": "Algiers Beach Hotels (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-golden-tulip-opera-alger-hotel",
+   "name": "Golden Tulip Opera Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ouled Fayet",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 2.95,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "1765378d-bb07-4f1b-9e5a-c05a9a05c482",
+   "short_reason": "Ouled Fayet hotel with The Tulip restaurant and a 360° rooftop with panoramic views.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "rooftop": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger",
+     "title": "Golden Tulip Opera Alger (Louvre Hotels official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.goldentulip.com/en-us/our-hotels/algeria/",
+     "title": "Golden Tulip – our hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-golden-tulip-the-tulip",
+   "name": "The Tulip (Golden Tulip Opera Alger)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ouled Fayet",
+   "address": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 2.95,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Main restaurant of the Golden Tulip Opera Alger with Algerian specialties and international buffet.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-opera-alger",
+     "title": "Golden Tulip Opera Alger (Louvre Hotels official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Golden Tulip Opera Alger. "
+  },
+  {
+   "id": "dz-algiers-golden-tulip-royaume-hotel",
+   "name": "Golden Tulip Royaume",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Les Eucalyptus",
+   "address": null,
+   "location": {
+    "lat": 36.67,
+    "lng": 3.17,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "92dda5dd-a977-4d1e-a2b7-bcdc45f4f64e",
+   "short_reason": "Les Eucalyptus hotel with Peppino Italian restaurant, an evening shisha terrace and indoor and outdoor pools.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "terrace": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-royaume",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-royaume",
+     "title": "Golden Tulip Royaume (Louvre Hotels official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.goldentulip.com/en-us/our-hotels/algeria/",
+     "title": "Golden Tulip – our hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-golden-tulip-royaume-peppino",
+   "name": "Peppino (Golden Tulip Royaume)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Les Eucalyptus",
+   "address": null,
+   "location": {
+    "lat": 36.67,
+    "lng": 3.17,
+    "precision": "approximate"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Signature Mediterranean and Italian restaurant of the Golden Tulip Royaume.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-royaume",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.louvrehotels.com/en-us/hotels/golden-tulip-royaume",
+     "title": "Golden Tulip Royaume (Louvre Hotels official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Part of Golden Tulip Royaume. "
+  },
+  {
+   "id": "dz-algiers-hyatt-regency-algiers-airport-hotel",
+   "name": "Hyatt Regency Algiers Airport",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beïda",
+   "address": null,
+   "location": {
+    "lat": 36.7,
+    "lng": 3.215,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Airport hotel with an indoor pool; its Palmette restaurant and bar are already in Purday.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Existing records dz-algiers-hyatt-palmette-* are its outlets."
+  },
+  {
+   "id": "dz-algiers-hotel-best-day-dar-el-beida",
+   "name": "Hotel Best Day",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beïda",
+   "address": null,
+   "location": {
+    "lat": 36.71,
+    "lng": 3.21,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Dar El Beïda hotel shown with an indoor pool and spa area.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-hani-hotel-bab-ezzouar",
+   "name": "Hani Hotel",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bab Ezzouar",
+   "address": null,
+   "location": {
+    "lat": 36.72,
+    "lng": 3.19,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Bab Ezzouar hotel shown with an indoor pool and restaurant.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.ie/Boumerdes-Hotels-Hotels-With-Pool.0-0-d6326885-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool – Boumerdès area (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

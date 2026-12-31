@@ -1,0 +1,440 @@
+{
+ "city": "setif",
+ "city_name": "Sétif",
+ "wilaya": "Sétif",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream stays-coast: hotels/resorts with non-guest facilities (chain official pages, booking-site list pages) and beaches from wilaya/press lists of authorised beaches. Beach coordinates are commune-level approximations.",
+ "records": [
+  {
+   "id": "dz-setif-park-mall-hotel",
+   "name": "Park Mall Hotel & Conference Center",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.19,
+    "lng": 5.41,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "City-centre hotel at Park Mall with a seasonal outdoor pool, buffet restaurant and snack bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.in/Setif-Hotels-Hotels-With-Pool.0-0-d6344796-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool in Sétif (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-noxi-hotel",
+   "name": "Noxi Hotel",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": null,
+   "location": {
+    "lat": 36.19,
+    "lng": 5.41,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Sétif hotel listed with a pool, buffet and lounge bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.in/Setif-Hotels-Hotels-With-Pool.0-0-d6344796-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool in Sétif (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-renea-hotel",
+   "name": "Rénéa Hotel",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": null,
+   "location": {
+    "lat": 36.19,
+    "lng": 5.41,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Sétif hotel listed with a seasonal outdoor pool, children's pool and lounge bar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "kids": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.in/Setif-Hotels-Hotels-With-Pool.0-0-d6344796-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool in Sétif (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-setif-hotel-zidane",
+   "name": "Hotel Zidane",
+   "record_type": "permanent_venue",
+   "city": "setif",
+   "wilaya": "Sétif",
+   "neighbourhood": "Sétif",
+   "address": null,
+   "location": {
+    "lat": 36.19,
+    "lng": 5.41,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Sétif hotel listed with an indoor pool and spa.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.in/Setif-Hotels-Hotels-With-Pool.0-0-d6344796-tHotelswithPool.Travel-Guide-Filter-Hotels",
+     "title": "Hotels with pool in Sétif (Expedia list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

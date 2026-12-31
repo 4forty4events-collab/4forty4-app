@@ -1,0 +1,454 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 heritage stream: official protected-property lists (Ministry of Culture LBCP PDFs for Annaba, Constantine, Tipasa; Ministry 2019 list as reproduced on Wikipedia for other wilayas), UNESCO tentative lists, wilaya monograph and university heritage studies. Visitor access mostly unconfirmed.",
+ "records": [
+  {
+   "id": "dz-constantine-el-bey-mosque",
+   "name": "El Bey Mosque (Souk El Ghezel Mosque)",
+   "name_alt": {
+    "fr": "Mosquée Souk El Ghezel"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Old town",
+   "address": null,
+   "location": {
+    "lat": 36.367222,
+    "lng": 6.61175,
+    "precision": "exact",
+    "source_id": "wp_elbey"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mosque completed in 1730 by Hussein Bey near the old wool market; a cathedral from 1838 to 1962 and a mosque again since independence.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov25",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya de Constantine (25)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_elbey",
+     "url": "https://en.wikipedia.org/wiki/El_Bey_Mosque",
+     "title": "El Bey Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "gov25",
+      "wp_elbey"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov25"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_elbey"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "high",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Classified 27/04/1903 (Ministry list)."
+  },
+  {
+   "id": "dz-constantine-sidi-mohamed-el-ghourab",
+   "name": "Mausoleum of Sidi Mohamed El Ghourab",
+   "name_alt": {
+    "fr": "Mausolée Sidi Mohamed El Ghourab"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Modern-period mausoleum entered on the supplementary inventory by wali order in 2011, per the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov25",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya de Constantine (25)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "gov25"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov25"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-zaouia-rahmania",
+   "name": "Zaouïa Rahmania",
+   "name_alt": {
+    "fr": "Zaouïa Rahmania"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Zaouïa of the Rahmania order, entered on the supplementary inventory in 2012 according to the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov25",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya de Constantine (25)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "gov25"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov25"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-dolmens-djebel-mazala",
+   "name": "Dolmens and cromlechs of Djebel Mazala",
+   "name_alt": {
+    "fr": "Dolmens et cromlechs du Djebel Mazala"
+   },
+   "record_type": "heritage_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Ouled Rahmoune",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Protohistoric dolmens and stone circles at Djebel Mazala, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "gov25",
+     "url": "https://www.m-culture.gov.dz/images/DCRPC/LBCP_PDF/25-Constantine.pdf",
+     "title": "Ministère de la Culture – Liste des biens culturels protégés, wilaya de Constantine (25)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "gov25"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "gov25"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

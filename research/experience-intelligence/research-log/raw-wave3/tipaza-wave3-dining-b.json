@@ -1,0 +1,2687 @@
+{
+ "city": "tipaza",
+ "city_name": "Tipaza",
+ "wilaya": "Tipaza",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream dining-b: restaurants, cafés, pâtisseries and tea rooms harvested from directory list pages (Winrouh city, category, occasion and neighbourhood lists; Tripadvisor city lists; Petit Futé; Tripbase; Trip.com search-result titles). No coordinates; ratings kept in notes only. Deduplicated loosely against places/algeria/tipaza.json (near-name matches skipped).",
+ "records": [
+  {
+   "id": "dz-tipaza-mostefa-delices",
+   "name": "Mostefa Délices",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue piétonnière, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.8 (31) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-kunafa-tipaza",
+   "name": "Kunafa Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.8 (28) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-mustang-food-42",
+   "name": "Mustang Food 42",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue Kadour Ben Khadidja, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (burgers) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.3 (55) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-manel-bouhendi",
+   "name": "Manel Bouhendi",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Cité Abane Ramdane, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.6 (11) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-les-grands-thermes-2",
+   "name": "Restaurant les Grands Thermes",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue Aissat Idir, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.2 (43) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-street-food-tipaza",
+   "name": "Street Food Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue du Port, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.0 (53) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-switch",
+   "name": "Restaurant Switch",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (seafood) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0 (14) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-patisserie-mansouria",
+   "name": "Patisserie Mansouria",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.6 (24) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-bim-tipaza",
+   "name": "Bim Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue du 1er Novembre, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (burgers) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.3 (40) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-youvi",
+   "name": "Youvi",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.3 (39) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-wonder-foods-tipaza-ville",
+   "name": "Wonder Foods Tipaza Ville",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "snack"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.2 (100) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-les-oursins",
+   "name": "Restaurant Les Oursins",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Aïn Tagourait",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (seafood) in Aïn Tagourait, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-el-kahina",
+   "name": "El Kahina",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Corniche, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (seafood) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.2 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-le-romain",
+   "name": "Le Romain",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Centre-ville, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-le-perdrix",
+   "name": "Le Perdrix",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Bou Ismaïl",
+   "address": "RN11, Bou Ismaïl",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Bou Ismaïl, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.7 [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-oz-mutlu-istanbul",
+   "name": "Oz Mutlu Istanbul",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Centre commercial El Manar, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "international"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (international) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Internationale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-tipasa-en-cornet",
+   "name": "Tipasa en Cornet",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Rue Piétonnière, Tipaza",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (seafood) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-le-chenoua",
+   "name": "Restaurant Le Chenoua",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": "Mont Chenoua",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (seafood) in Tipaza, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tipaza/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.5 [Winrouh]. Listed type/cuisine: Fruits de mer. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-necib",
+   "name": "Restaurant Necib",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Cherchell, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.ca/Restaurants-g4363354-Cherchell.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 4.0 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-patrimoine-cherchell",
+   "name": "Patrimoine Cherchell",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Cherchell, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.ca/Restaurants-g4363354-Cherchell.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 2.5 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-casanova-tedj-cherchell",
+   "name": "Casanova Tedj Cherchell",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "american"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria, american) in Cherchell, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.ca/Restaurants-g4363354-Cherchell.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: American, Pizza, Cafe. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-le-green-cherchell",
+   "name": "Le Green Cherchell",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Cherchell",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Cherchell, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.ca/Restaurants-g4363354-Cherchell.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Cafe. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-piccadilly-fast-food-tipaza",
+   "name": "Piccadilly Fast Food Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "american",
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (american, italian) in Tipaza, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (2) Tripadvisor [Tripadvisor]. Listed type/cuisine: Italian, American. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-le-romarin",
+   "name": "Restaurant Le Romarin",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tipaza, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-restaurant-le-petit-pecheur",
+   "name": "Restaurant Le Petit Pêcheur",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Tipaza, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Algerian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-tipaza-arsenal-tipaza",
+   "name": "Arsenal Tipaza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Tipaza",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean",
+    "lebanese"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean, lebanese) in Tipaza, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g424906-Tipasa_Tipaza_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Listed type/cuisine: Lebanese, Mediterranean. Wave 3 dining-b list-page harvest."
+  }
+ ]
+}

@@ -1,0 +1,3315 @@
+{
+ "city": "ghardaia",
+ "city_name": "Ghardaïa",
+ "wilaya": "Ghardaïa",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream dining-b: restaurants, cafés, pâtisseries and tea rooms harvested from directory list pages (Winrouh city, category, occasion and neighbourhood lists; Tripadvisor city lists; Petit Futé; Tripbase; Trip.com search-result titles). No coordinates; ratings kept in notes only. Deduplicated loosely against places/algeria/ghardaia.json (near-name matches skipped).",
+ "records": [
+  {
+   "id": "dz-ghardaia-aouf-llddjadj",
+   "name": "Aouf Llddjadj",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.6 (54) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-l-escale-in-town",
+   "name": "L'Escale In Town",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Av. du 1er Novembre, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.5 (114) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-taqimit-tizefri-n-tacha",
+   "name": "Taqimit Tizefri N Tacha",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 4.5 (46) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-super-gute",
+   "name": "Super Gûte",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-monopoly-chicken",
+   "name": "Monopoly Chicken",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (grill) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Très bien 3.9 (31) [Winrouh]. Listed type/cuisine: Viandes & Grillades. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-mc-daddy",
+   "name": "MC Daddy",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Centre-ville, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.6 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-oasis-cafe-restaurant",
+   "name": "Oasis Café Restaurant",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Place du marché, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "snack"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.4 (5) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-explore-ghardaia-tizefri",
+   "name": "Explore Ghardaia Tizefri",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.4 (7) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-miryas",
+   "name": "Miryas",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (mediterranean) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.1 (16) [Winrouh]. Listed type/cuisine: Méditerranéen. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-restaurant-djurdjura",
+   "name": "Restaurant Djurdjura",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": "Sidi Abaz, Bounoura",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0 (8) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-mkhbza-ouhlouiat-tadj-alhadj-mousa",
+   "name": "Mkhbza Ouhlouiat Tadj Alhadj Mousa",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 5.0 (8) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-cafeteria-elgosto",
+   "name": "Cafétéria Elgosto",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Avenue Ahmed Talbi, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.6 [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-marina-burger",
+   "name": "Marina Burger",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "Centre-ville, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.4 [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-safir-sultan",
+   "name": "Safir & Sultan",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.7 (98) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-le-rondpoint",
+   "name": "Le Rondpoint",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "N1, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (burgers) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.5 (47) [Winrouh]. Listed type/cuisine: Burgers. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-zaim",
+   "name": "Zaim",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (fast food) in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.7 (7) [Winrouh]. Listed type/cuisine: Fast Food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-liknor-restaurant",
+   "name": "Liknor Restaurant",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": "Av. du 1er Novembre, Bounoura",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.9 (1) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-patisseries-hadboune",
+   "name": "Patisseries Hadboune",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.5 (3) [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-tizefri",
+   "name": "Tizefri",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (pizzeria) in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.3 (5) [Winrouh]. Listed type/cuisine: Pizzeria. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-restaurant-beni-isguen",
+   "name": "Restaurant Beni Isguen",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian) in Bounoura, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.1 (1) [Winrouh]. Listed type/cuisine: Algérien traditionnel. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-cafeteria-keddici",
+   "name": "Cafeteria Keddici",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 4.0 (1) [Winrouh]. Listed type/cuisine: Café & Desserts. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-fastfood-amidoll",
+   "name": "Fastfood Amidoll",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": "N1, Ghardaïa",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien 3.8 (9) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-miluna",
+   "name": "Miluna",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-naaim-shop",
+   "name": "Naaim Shop",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: €€"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia/occasion/budget",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: Bien [Winrouh]. Listed type/cuisine: Pâtisserie & Boulangerie. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-art-bites",
+   "name": "Art Bites",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (3) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-chicken-family",
+   "name": "Chicken Family",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Winrouh list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/ghardaia",
+     "title": "Winrouh restaurant directory list page",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 5.0 (6) [Winrouh]. Listed type/cuisine: Cuisine générale. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-karantika-makouda-ghardaia",
+   "name": "Karantika & Makouda Ghardaïa",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "street_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (traditional algerian, street food) in Ghardaïa, listed on Tripbase list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/",
+     "title": "Tripbase food & drink venues list",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 8.2/10 tripbase [Tripbase]. Listed type/cuisine: Traditional street food. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-khaimat-en-nawras-al-nawras-tent-for-sweets-and",
+   "name": "Khaïmat En-Nawras (Al Nawras Tent for Sweets and Traditional Food)",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie (traditional algerian) in Ghardaïa, listed on Tripbase list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/",
+     "title": "Tripbase food & drink venues list",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 6.9/10 tripbase; TA 5.0 (1) [Tripbase]. Listed type/cuisine: Restaurant, traditional food and sweets. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-restaurant-errokn-echami-syrian-corner",
+   "name": "Restaurant Errokn Echami (Syrian corner)",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (syrian) in Ghardaïa, listed on Tripbase list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: $$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/",
+     "title": "Tripbase food & drink venues list",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 6.7/10 tripbase [Tripbase]. Listed type/cuisine: Syrian. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-bacha-nuts",
+   "name": "Bâcha Nuts",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "traditional_algerian",
+    "turkish",
+    "syrian"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pâtisserie (traditional algerian, turkish, syrian) in Ghardaïa, listed on Tripbase list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/",
+     "title": "Tripbase food & drink venues list",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 6.4/10 tripbase [Tripbase]. Listed type/cuisine: Syrian, Turkish and Algerian sweets. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-cafe-benamcha",
+   "name": "Café Benamcha",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Ghardaïa, listed on Tripbase list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "List-page price band: $"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripbase.com/destinations/ghardaia-algeria/venues/",
+     "title": "Tripbase food & drink venues list",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Directory price-band symbol only"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 6/10 tripbase [Tripbase]. Listed type/cuisine: Café. Wave 3 dining-b list-page harvest."
+  },
+  {
+   "id": "dz-ghardaia-eldjawhara-hotel-restaurant",
+   "name": "Eldjawhara Hotel Restaurant",
+   "record_type": "permanent_venue",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghardaïa, listed on Tripadvisor list pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed (list-page mention only)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.co.uk/Restaurants-g317053-Ghardaia_Ghardaia_Province.html",
+     "title": "Tripadvisor city restaurant list",
+     "type": "review_platform",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location/coordinates",
+     "opening hours",
+     "operating status",
+     "price in DZD"
+    ]
+   },
+   "notes": "Ratings shown on list pages: 3.0 (2) Tripadvisor [Tripadvisor]. Wave 3 dining-b list-page harvest."
+  }
+ ]
+}

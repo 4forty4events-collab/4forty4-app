@@ -1,0 +1,2554 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "stream": "activities",
+ "researcher_notes": "Wave 3 activities stream: list-source harvest (ministry annuaire, Tripadvisor/Petit Futé lists, official social pages via domain-filtered search). Most records are low confidence single-source existence; verify location/hours before promotion.",
+ "records": [
+  {
+   "id": "dz-annaba-laser-strike-dz-annaba",
+   "name": "Laser Strike Dz Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [
+    "laser_game"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Annaba branch of the Laser Strike laser-game chain, per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers",
+    "birthdays"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/lasergame.annaba/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/lasergame.annaba/",
+     "title": "Laser Strike Dz (@lasergame.annaba) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-annexe-de-la-bibliotheque-nationale-d-algerie",
+   "name": "Annexe de la Bibliothèque nationale d'Algérie – Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Regional annex of the National Library of Algeria in Annaba, an official cultural establishment.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.m-culture.gov.dz/images/pdf/annuaire_culture_2010_fr.pdf",
+     "title": "Annuaire de la culture 2010, Ministère de la Culture",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "events"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-the-escape-23",
+   "name": "The Escape 23 (شوفلي حل)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "escape_room",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Escape game in Annaba (wilaya 23), per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/the_escape_23/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/the_escape_23/",
+     "title": "شوفلي حل (@the_escape_23) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "confirm city"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hippone-sub-annaba",
+   "name": "Hippone Sub Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving club in Annaba with an active Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/hipponesub/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/hipponesub/",
+     "title": "Hippone Sub Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "courses and prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-club-equestre-d-annaba",
+   "name": "Club équestre d'Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Riding club in Annaba with an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/club__hippique_de_annaba/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/club__hippique_de_annaba/",
+     "title": "Club équestre annaba (@club__hippique_de_annaba) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-nhcfa-club-hippique-annaba",
+   "name": "NHCFA Club hippique Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Horse-riding club in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/NHCFA-club-hippique-Annaba-144366816023342/",
+     "title": "NHCFA club hippique Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cinematheque-d-annaba",
+   "name": "Cinémathèque d'Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "repertory_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's repertory cinema of the Algerian Cinémathèque network, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Cin%C3%A9math%C3%A8que-Annaba-100057131124034/",
+     "title": "Cinémathèque Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cinema-olympia-annaba",
+   "name": "Cinéma Olympia Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Cinema in Annaba with an official Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Cinema-Olympia-ANNABA-Officiel-100068115519929/",
+     "title": "Cinema Olympia ANNABA (Officiel) - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cinema-magma-annaba",
+   "name": "Cinéma Magma Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Cinema in Annaba operating as Magma, with Facebook pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Cin%C3%A9ma-magma-annaba-100069303639768/",
+     "title": "Cinéma magma /annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/p/Magma-Annaba-61567157140217/",
+     "title": "Magma Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-magic-land-annaba",
+   "name": "Magic Land Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family amusement/play venue in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/magiclandannaba/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/magiclandannaba/",
+     "title": "Magic Land Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "rides",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-game-zone-annaba",
+   "name": "Game Zone Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Gaming venue in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Game-Zone-Annaba/100083043205294/",
+     "title": "Game Zone Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-les-jeux-de-annaba",
+   "name": "Les Jeux de Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Games venue in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/LesJeuxDeAnnaba/",
+     "title": "Les Jeux De Annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "what it offers",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-bouna-ball-game",
+   "name": "Bouna Ball Game",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Ball-game play venue in Annaba (Bouna), per its Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/bouna.ball.game/",
+     "title": "BOUNA BALL GAME (@bouna.ball.game) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "what it offers",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-viva-mall-annaba",
+   "name": "Viva Mall Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping mall in Annaba with official Facebook and Instagram pages.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/vivamall23/",
+    "facebook": "https://www.facebook.com/VivaMallannaba/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/VivaMallannaba/",
+     "title": "Viva Mall - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.instagram.com/vivamall23/",
+     "title": "Viva Mall (@vivamall23) - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": "Possibly linked to Viva Land park already in the city file; verify."
+  },
+  {
+   "id": "dz-annaba-centre-commercial-marignan",
+   "name": "Centre Commercial Marignan",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/CentreCommercialMarignan/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/CentreCommercialMarignan/",
+     "title": "Centre Commercial Marignan - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-centre-commercial-essalem",
+   "name": "Centre commercial Essalem",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Annaba with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Centre-commercial-Essalem/100057508147101/",
+     "title": "Centre commercial Essalem - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-institut-francais-d-algerie-annaba",
+   "name": "Institut français d'Algérie – Annaba",
+   "name_alt": {
+    "fr": "Institut français d'Annaba",
+    "ar": "المعهد الفرنسي"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "cultural_centre",
+    "language_institute",
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "French cultural institute in Annaba, part of the Institut français d'Algérie network; runs films, concerts, exhibitions, a library and French courses.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.if-algerie.com/annaba/cours-de-francais/tous-les-cours",
+     "title": "Institut français d'Algérie (official site)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "event programme",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-stade-abdelkader-chabou",
+   "name": "Stade Abdelkader-Chabou",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (10,000 seats) and home ground of Hamra Annaba; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-hammam-taher-arifa-montplaisant",
+   "name": "Hammam Taher & Arifa (Montplaisant)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Montplaisant",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "traditional_hammam"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Traditional hammam in the Montplaisant district of Annaba.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Hammam-Taher-Arifa-montplaisant-annaba-100063905571443/",
+     "title": "Hammam Taher & Arifa-montplaisant annaba - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-luxury-spa-annaba",
+   "name": "Luxury Spa Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "spa"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Spa in Annaba with an Instagram account.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/luxury_spa_annaba/",
+     "title": "luxury_spa_annaba - Instagram",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-cinema-l-afrique-ifrikia",
+   "name": "Cinéma l'Afrique (Ifrikia)",
+   "name_alt": {
+    "ar": "سينما إفريقيا"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Large historic Annaba cinema hall, described by Algérie360 as a symbol of neglected cinemas.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W341082328",
+     "title": "Cinéma d'Afrique (Ifrikia) - Movie theater - Annaba (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/lafrique-symbole-massif-de-la-non-gestion-des-salles-des-cinemas-en-algerie/",
+     "title": "« L'Afrique », symbole massif de la non-gestion des salles des cinémas en Algérie - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "exact location",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-foire-el-bouni-ex-galerie-el-bouni",
+   "name": "Foire El Bouni (ex-Galerie El Bouni)",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping gallery in El Bouni, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W342541578",
+     "title": "Foire El Bouni (ex Galerie El Bouni) - Shopping center - El Bouni (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-jardin-du-champ-de-mars",
+   "name": "Jardin du Champ de Mars",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public garden in Annaba, mapped on OpenStreetMap as a park.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W341079098",
+     "title": "Jardin du Champs de Mars - Parc - Annaba (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-bibliotheque-d-annaba",
+   "name": "Bibliothèque d'Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Public library in Annaba, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W377885026",
+     "title": "Bibliothèque d'Annaba - Library - Commune d'Annaba (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours",
+     "relation to BN annex"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-tennis-club-d-annaba",
+   "name": "Tennis Club d'Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "tennis"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Tennis club in Annaba, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/N2111477662",
+     "title": "Tennis Club d'Annaba - Installation sportive (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public access",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-annaba-game-force-dz",
+   "name": "Game Force Dz",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.7667,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Gaming venue in Annaba (wilaya 23) with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/gameforcedz23/",
+     "title": "Game Force Dz - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "what it offers"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

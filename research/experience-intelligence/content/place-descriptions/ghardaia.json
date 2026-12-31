@@ -449,6 +449,353 @@
    "basis_source_ids": [
     "tsa"
    ]
+  },
+  {
+   "place_id": "dz-ghardaia-sultan-sefir",
+   "en": {
+    "description": "Sultan & Sefir on Avenue de l'ALN is the best-rated eatery on Restaurant Guru's Ghardaïa list, serving pizza, tacos and burgers with outdoor seating and table booking. It opens 10:00–22:00 most days and is cash only, listed at up to 1,000 DZD per person, though some paid 2,000–3,000. During Ramadan it opens in the evening.",
+    "short_reason": "Best-rated eatery on Restaurant Guru's Ghardaïa list: pizza, tacos, burgers."
+   },
+   "fr": {
+    "description": "Sultan & Sefir, avenue de l'ALN, est l'adresse la mieux notée de la liste Restaurant Guru pour Ghardaïa : pizzas, tacos et burgers, terrasse et réservation possible. Ouvert de 10 h à 22 h la plupart des jours, espèces uniquement, jusqu'à 1 000 DA par personne selon l'annuaire, certains ayant payé 2 000 à 3 000. Pendant le ramadan, ouverture le soir.",
+    "short_reason": "Adresse la mieux notée de Ghardaïa sur Restaurant Guru : pizzas, tacos, burgers."
+   },
+   "ar": {
+    "description": "سلطان وسفير في شارع جيش التحرير الوطني أعلى المطاعم تقييمًا في قائمة ريستورانت غورو لغرداية، يقدم البيتزا والتاكوس والبرغر بجلسات خارجية وإمكانية الحجز. يفتح من 10:00 إلى 22:00 في أغلب الأيام، والدفع نقدًا فقط، بما لا يتجاوز 1000 دج للفرد بحسب الدليل، وإن دفع بعضهم 2000 إلى 3000. في رمضان يفتح مساءً.",
+    "short_reason": "أعلى مطاعم غرداية تقييمًا على ريستورانت غورو: بيتزا وتاكوس وبرغر."
+   },
+   "basis_source_ids": [
+    "rg_sultan",
+    "rg_list"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-bashachi",
+   "en": {
+    "description": "Bashachi ranks first of 74 Ghardaïa restaurants on Restaurant Guru and holds 4.8 on Google. It serves chicken and rice, couscous, grills and pastries, plus breakfast and delivery, at up to 1,000 DZD per person. Reviewers use it as a stop after walking the M'zab valley; it opens from 17:00 on Fridays.",
+    "short_reason": "Top-ranked Ghardaïa restaurant for couscous, grills and pastries."
+   },
+   "fr": {
+    "description": "Bashachi se classe premier des 74 restaurants de Ghardaïa sur Restaurant Guru et obtient 4,8 sur Google. Poulet au riz, couscous, grillades et pâtisseries, petit-déjeuner et livraison, jusqu'à 1 000 DA par personne. Les visiteurs s'y arrêtent après la promenade dans la vallée du M'zab ; ouverture dès 17 h le vendredi.",
+    "short_reason": "Premier restaurant de Ghardaïa : couscous, grillades et pâtisseries."
+   },
+   "ar": {
+    "description": "يحتل بشاشي المرتبة الأولى بين 74 مطعمًا في غرداية على ريستورانت غورو، وتقييمه 4.8 على غوغل. يقدم الدجاج بالأرز والكسكس والمشويات والحلويات، والفطور والتوصيل، بما لا يتجاوز 1000 دج للفرد. يتوقف فيه الزوار بعد التجول في وادي ميزاب، ويفتح من 17:00 يوم الجمعة.",
+    "short_reason": "المطعم الأول في غرداية للكسكس والمشويات والحلويات."
+   },
+   "basis_source_ids": [
+    "rg_bashachi",
+    "rg_list"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-al-nawras-tent-sweets",
+   "en": {
+    "description": "Al Nawras Tent sells sweets and traditional food; a 2024 visitor praised its baklawa and almond halva and found the shop clean and well stocked. It opens 09:00–21:30, and from 16:30 on Fridays. A stop for families and visitors buying sweets to share or take home.",
+    "short_reason": "Sweets and traditional food shop praised for baklawa and almond halva."
+   },
+   "fr": {
+    "description": "Al Nawras Tent vend douceurs et plats traditionnels ; un visiteur de 2024 a salué sa baklawa et sa halva aux amandes, dans une boutique propre et bien fournie. Ouvert de 9 h à 21 h 30, dès 16 h 30 le vendredi. Une halte pour familles et visiteurs qui achètent des douceurs à partager ou à emporter.",
+    "short_reason": "Douceurs et plats traditionnels : baklawa et halva aux amandes appréciées."
+   },
+   "ar": {
+    "description": "خيمة النورس محل للحلويات والأكل التقليدي، أشاد زائر سنة 2024 ببقلاوته وحلوى اللوز ووجده نظيفًا ومليئًا بالبضاعة. يفتح من 09:00 إلى 21:30، ومن 16:30 يوم الجمعة. محطة للعائلات والزوار لشراء حلويات للمشاركة أو للأخذ.",
+    "short_reason": "محل حلويات وأكل تقليدي يُشاد ببقلاوته وحلوى اللوز."
+   },
+   "basis_source_ids": [
+    "ta_list",
+    "ta_nawras"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-maison-hotes-taskift",
+   "en": {
+    "description": "Taskift is a seven-room guesthouse in the Beni Isguen palm grove, rated 4.8 from about 80 reviews. Guests mention the palm garden, a pool, tea over a wood fire and dinners in a traditional tent, including couscous with dates and camel meat. Book ahead; airport transfers and dune trips can be arranged.",
+    "short_reason": "Seven-room palm-grove guesthouse with a pool and dinners in a traditional tent."
+   },
+   "fr": {
+    "description": "Taskift est une maison d'hôtes de sept chambres dans la palmeraie de Beni Isguen, notée 4,8 sur environ 80 avis. Les clients évoquent le jardin de palmiers, la piscine, le thé au feu de bois et les dîners sous une tente traditionnelle, dont un couscous aux dattes et à la viande de chameau. Réserver ; transfert aéroport et sorties dans les dunes possibles.",
+    "short_reason": "Maison d'hôtes de 7 chambres en palmeraie, piscine, dîners sous la tente."
+   },
+   "ar": {
+    "description": "تاسكيفت دار ضيافة بسبع غرف في واحة نخيل بني يزقن، بتقييم 4.8 من نحو 80 مراجعة. يذكر النزلاء حديقة النخيل والمسبح والشاي على نار الحطب والعشاء في خيمة تقليدية، ومنه الكسكس بالتمر ولحم الإبل. احجز مسبقًا، ويمكن ترتيب النقل من المطار ورحلات إلى الكثبان.",
+    "short_reason": "دار ضيافة بسبع غرف في واحة النخيل بمسبح وعشاء في خيمة تقليدية."
+   },
+   "basis_source_ids": [
+    "ta_taskift",
+    "ta_bb"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-habib-farm",
+   "en": {
+    "description": "Habib Farm is a working farm stay about 42 km from Ghardaïa, closer to the dunes, with chalets, a restaurant styled as a Ghardaïa house, and horse and camel outings. It is rated 4.8 on Tripadvisor, with reviewers praising the quiet. Book ahead; it is far from town, so packages with transfers help.",
+    "short_reason": "Farm stay 42 km out, near the dunes, with chalets and horse and camel outings."
+   },
+   "fr": {
+    "description": "La ferme Habib est une ferme en activité à environ 42 km de Ghardaïa, plus près des dunes : chalets, restaurant aménagé comme une maison ghardaouie, sorties à cheval et à dos de chameau. Notée 4,8 sur Tripadvisor, les clients saluent le calme. Réserver ; loin de la ville, les formules avec transfert sont utiles.",
+    "short_reason": "Ferme à 42 km, près des dunes : chalets, sorties à cheval et à chameau."
+   },
+   "ar": {
+    "description": "مزرعة حبيب مزرعة عاملة للإقامة على بعد نحو 42 كم من غرداية، أقرب إلى الكثبان، فيها أكواخ ومطعم مصمم كبيت غرداوي وجولات على الخيل والإبل. تقييمها 4.8 على تريب أدفايزر، ويشيد الزوار بهدوئها. احجز مسبقًا، فهي بعيدة عن المدينة، والباقات مع النقل مفيدة.",
+    "short_reason": "مزرعة للإقامة على بعد 42 كم قرب الكثبان بأكواخ وجولات على الخيل والإبل."
+   },
+   "basis_source_ids": [
+    "ta_habib",
+    "ex_habib"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-residence-deux-tours",
+   "en": {
+    "description": "Résidence des Deux Tours in Beni Isguen has an outdoor pool, a restaurant and a gym, about six minutes' drive from the M'zab valley sights. It is rated 3.7 from about 55 Tripadvisor reviews. Breakfast runs 06:00–10:00. A practical base for families and groups.",
+    "short_reason": "Beni Isguen residence with a pool, restaurant and gym near the M'zab sights."
+   },
+   "fr": {
+    "description": "La Résidence des Deux Tours, à Beni Isguen, dispose d'une piscine extérieure, d'un restaurant et d'une salle de sport, à environ six minutes en voiture des sites de la vallée du M'zab. Note de 3,7 sur environ 55 avis Tripadvisor. Petit-déjeuner de 6 h à 10 h. Une base pratique pour familles et groupes.",
+    "short_reason": "Résidence à Beni Isguen : piscine, restaurant et salle de sport."
+   },
+   "ar": {
+    "description": "إقامة البرجين في بني يزقن تضم مسبحًا خارجيًا ومطعمًا وقاعة رياضة، على بعد نحو ست دقائق بالسيارة من معالم وادي ميزاب. تقييمها 3.7 من نحو 55 مراجعة على تريب أدفايزر. الفطور من 06:00 إلى 10:00. مقر عملي للعائلات والمجموعات.",
+    "short_reason": "إقامة في بني يزقن بمسبح ومطعم وقاعة رياضة قرب معالم ميزاب."
+   },
+   "basis_source_ids": [
+    "ex_deux",
+    "ta_bb"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-caravanserail-ghardaia",
+   "en": {
+    "description": "Caravansérail is a small Mozabite-style guesthouse in the palm grove outside Beni Isguen, at Ntissa, offering a quieter base than central Ghardaïa. It is rated 3.6 from about 15 Tripadvisor reviews. It suits couples and visitors who want the oasis setting for evenings and mornings.",
+    "short_reason": "Small Mozabite-style guesthouse in the palm grove outside Beni Isguen."
+   },
+   "fr": {
+    "description": "Le Caravansérail est une petite maison d'hôtes de style mozabite dans la palmeraie, à Ntissa près de Beni Isguen, plus calme que le centre de Ghardaïa. Note de 3,6 sur une quinzaine d'avis Tripadvisor. Pour couples et visiteurs qui veulent l'oasis le soir et le matin.",
+    "short_reason": "Petite maison d'hôtes mozabite dans la palmeraie de Beni Isguen."
+   },
+   "ar": {
+    "description": "الكرفانسراي دار ضيافة صغيرة على الطراز الميزابي في واحة النخيل خارج بني يزقن، في نتيسة، وتوفر مقرًا أهدأ من وسط غرداية. تقييمها 3.6 من نحو 15 مراجعة على تريب أدفايزر. تناسب الأزواج والزوار الراغبين في أجواء الواحة صباحًا ومساءً.",
+    "short_reason": "دار ضيافة ميزابية صغيرة في واحة النخيل خارج بني يزقن."
+   },
+   "basis_source_ids": [
+    "rjt_carav",
+    "ta_carav"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-mzab-ghardaia-ranch",
+   "en": {
+    "description": "M'Zab Ghardaïa is a twelve-room lodge in the Beni Isguen palm grove with a pool, a garden, traditional-style rooms and home-cooked dinners, and it organises desert trips. Reviews from 2022 to 2025 are mixed, at 4.0, praising meals and views but criticising dated rooms. A car is advised.",
+    "short_reason": "Twelve-room palm-grove lodge with a pool and home-cooked dinners."
+   },
+   "fr": {
+    "description": "M'Zab Ghardaïa est un lodge de douze chambres dans la palmeraie de Beni Isguen : piscine, jardin, chambres de style traditionnel et dîners maison ; il organise des sorties dans le désert. Les avis de 2022 à 2025 sont partagés (4,0) : repas et vue appréciés, chambres jugées vieillottes. Voiture conseillée.",
+    "short_reason": "Lodge de 12 chambres en palmeraie, piscine et dîners maison."
+   },
+   "ar": {
+    "description": "ميزاب غرداية نُزل باثنتي عشرة غرفة في واحة نخيل بني يزقن، بمسبح وحديقة وغرف تقليدية الطابع وعشاء منزلي، وينظم رحلات إلى الصحراء. مراجعات 2022 إلى 2025 متباينة (4.0)، تشيد بالأكل والإطلالة وتنتقد قِدم الغرف. يُنصح بسيارة.",
+    "short_reason": "نُزل باثنتي عشرة غرفة في واحة النخيل بمسبح وعشاء منزلي."
+   },
+   "basis_source_ids": [
+    "ta_mzabranch",
+    "trip_mzab"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-le-garden-ghardaia",
+   "en": {
+    "description": "Le Garden is a guest house in Ghardaïa with an outdoor pool open all year, a garden and terrace, and family rooms. It holds a 9.5 guest score and is cash only. The listing places it about 19 km from Noumérat airport. Suited to families, couples and small groups.",
+    "short_reason": "Guest house with a year-round pool, garden and family rooms; cash only."
+   },
+   "fr": {
+    "description": "Le Garden est une maison d'hôtes de Ghardaïa avec piscine extérieure ouverte toute l'année, jardin, terrasse et chambres familiales. Note clients de 9,5, espèces uniquement. L'annonce la situe à environ 19 km de l'aéroport de Noumérat. Pour familles, couples et petits groupes.",
+    "short_reason": "Maison d'hôtes : piscine toute l'année, jardin, chambres familiales ; espèces."
+   },
+   "ar": {
+    "description": "لو غاردن دار ضيافة في غرداية بمسبح خارجي مفتوح طوال السنة وحديقة وشرفة وغرف عائلية. تقييم النزلاء 9.5، والدفع نقدًا فقط. يضعها الإعلان على بعد نحو 19 كم من مطار نوميرات. تناسب العائلات والأزواج والمجموعات الصغيرة.",
+    "short_reason": "دار ضيافة بمسبح طوال السنة وحديقة وغرف عائلية، والدفع نقدًا."
+   },
+   "basis_source_ids": [
+    "ej_garden",
+    "sky_garden",
+    "ta_bb"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-dar-el-diaf",
+   "en": {
+    "description": "Dar El Diaf is a residence on Place Andalousse in the town centre with a palm garden and a pool. It also arranges home-stays and packages with meals and guiding. A central base for families and visitors who want help organising their time in the M'zab.",
+    "short_reason": "City-centre residence with a palm garden and pool, also arranging home-stays."
+   },
+   "fr": {
+    "description": "Dar El Diaf est une résidence de la place Andalousse, au centre-ville, avec jardin de palmiers et piscine. Elle organise aussi des séjours chez l'habitant et des formules avec repas et guide. Une base centrale pour familles et visiteurs qui veulent de l'aide pour organiser leur séjour au M'zab.",
+    "short_reason": "Résidence du centre : jardin de palmiers, piscine, séjours chez l'habitant."
+   },
+   "ar": {
+    "description": "دار الضياف إقامة في ساحة الأندلس بوسط المدينة بحديقة نخيل ومسبح. ترتب أيضًا الإقامة لدى السكان وباقات بالوجبات والإرشاد. مقر مركزي للعائلات والزوار الراغبين في مساعدة لتنظيم وقتهم في ميزاب.",
+    "short_reason": "إقامة في الوسط بحديقة نخيل ومسبح، ترتب أيضًا الإقامة لدى السكان."
+   },
+   "basis_source_ids": [
+    "cz_dardiaf",
+    "ta_dardiaf",
+    "fb_dardiaf"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-association-orientation-touristique",
+   "en": {
+    "description": "The Association d'orientation touristique de Ghardaïa is a visitor centre, rated 4.4 from about 20 Tripadvisor reviews, where travellers arrange local guides. Guides are required inside the walled ksour; tourist offices by the main gates posted fees of 250–500 DZD per person in 2025. Contact them in advance.",
+    "short_reason": "Visitor centre for booking the guides required inside the walled ksour."
+   },
+   "fr": {
+    "description": "L'Association d'orientation touristique de Ghardaïa est un centre d'accueil, noté 4,4 sur une vingtaine d'avis Tripadvisor, où l'on réserve des guides locaux. Le guide est obligatoire dans les ksour fortifiés ; les bureaux près des portes principales affichaient 250 à 500 DA par personne en 2025. À contacter à l'avance.",
+    "short_reason": "Centre d'accueil pour réserver les guides obligatoires dans les ksour."
+   },
+   "ar": {
+    "description": "جمعية التوجيه السياحي بغرداية مركز استقبال للزوار، بتقييم 4.4 من نحو 20 مراجعة على تريب أدفايزر، يرتب فيه المسافرون المرشدين المحليين. المرشد إلزامي داخل القصور المسورة، وعرضت مكاتب السياحة قرب الأبواب الرئيسية رسومًا بين 250 و500 دج للفرد سنة 2025. تواصل معهم مسبقًا.",
+    "short_reason": "مركز استقبال لحجز المرشدين الإلزاميين داخل القصور."
+   },
+   "basis_source_ids": [
+    "ta_aot",
+    "ta_attr",
+    "rjt_assoc",
+    "hw"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-discover-ghardaia",
+   "en": {
+    "description": "Discover Ghardaia is a local travel agency rated 4.8 from about 55 Tripadvisor reviews, running multi-day tours of the M'zab valley and the surrounding desert. Contact it in advance to arrange guiding, transport and itineraries for families, groups or solo travellers.",
+    "short_reason": "Local agency running multi-day M'zab and desert tours, rated 4.8."
+   },
+   "fr": {
+    "description": "Discover Ghardaia est une agence locale notée 4,8 sur environ 55 avis Tripadvisor, qui organise des circuits de plusieurs jours dans la vallée du M'zab et le désert alentour. À contacter à l'avance pour guide, transport et itinéraire, en famille, en groupe ou seul.",
+    "short_reason": "Agence locale : circuits de plusieurs jours au M'zab et dans le désert."
+   },
+   "ar": {
+    "description": "ديسكفر غرداية وكالة سفر محلية بتقييم 4.8 من نحو 55 مراجعة على تريب أدفايزر، تنظم جولات لعدة أيام في وادي ميزاب والصحراء المحيطة. تواصل معها مسبقًا لترتيب الإرشاد والنقل والمسار للعائلات أو المجموعات أو المسافرين الفرادى.",
+    "short_reason": "وكالة محلية لجولات متعددة الأيام في ميزاب والصحراء."
+   },
+   "basis_source_ids": [
+    "ta_discover",
+    "ta_attr",
+    "rjt_discover"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-utilis-travel",
+   "en": {
+    "description": "UTILIS TRAVEL is a tour operator based in Bouhraoua, rated 5.0 on Tripadvisor and Petit Futé, which organises trips across Algeria including the M'zab. Petit Futé lists it as opening from 08:00. Contact it in advance for desert or valley excursions.",
+    "short_reason": "Bouhraoua tour operator organising trips across Algeria, including the M'zab."
+   },
+   "fr": {
+    "description": "UTILIS TRAVEL est un voyagiste basé à Bouhraoua, noté 5,0 sur Tripadvisor et le Petit Futé, qui organise des voyages dans toute l'Algérie, M'zab compris. Le Petit Futé indique une ouverture dès 8 h. À contacter à l'avance pour une excursion dans le désert ou la vallée.",
+    "short_reason": "Voyagiste de Bouhraoua : voyages dans toute l'Algérie, M'zab compris."
+   },
+   "ar": {
+    "description": "يوتيليس ترافل منظم رحلات مقره بوهراوة، بتقييم 5.0 على تريب أدفايزر وبوتي فوتي، ينظم رحلات في أنحاء الجزائر ومنها ميزاب. يذكر بوتي فوتي أنه يفتح من 08:00. تواصل معه مسبقًا لرحلات الصحراء أو الوادي.",
+    "short_reason": "منظم رحلات في بوهراوة لرحلات عبر الجزائر ومنها ميزاب."
+   },
+   "basis_source_ids": [
+    "ta_utilis",
+    "pf_guides"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-izelwan-travel",
+   "en": {
+    "description": "Izelwan Travel is an agency at 1 avenue du 5 Juillet in Beni Isguen, rated 5 out of 5 from about 30 reviews on Petit Futé and listed as wheelchair accessible. It arranges desert and valley excursions; contact it in advance.",
+    "short_reason": "Beni Isguen travel agency rated 5/5 on Petit Futé, wheelchair accessible."
+   },
+   "fr": {
+    "description": "Izelwan Travel est une agence au 1, avenue du 5-Juillet à Beni Isguen, notée 5/5 sur une trentaine d'avis du Petit Futé et indiquée accessible en fauteuil roulant. Elle organise des excursions dans le désert et la vallée ; à contacter à l'avance.",
+    "short_reason": "Agence de Beni Isguen notée 5/5 sur le Petit Futé, accessible en fauteuil."
+   },
+   "ar": {
+    "description": "إيزلوان ترافل وكالة سفر في 1 شارع 5 جويلية ببني يزقن، بتقييم 5 من 5 من نحو 30 مراجعة على بوتي فوتي، ومُدرجة مهيأة للكراسي المتحركة. ترتب رحلات إلى الصحراء والوادي، فتواصل معها مسبقًا.",
+    "short_reason": "وكالة سفر في بني يزقن بتقييم 5 من 5 ومهيأة للكراسي المتحركة."
+   },
+   "basis_source_ids": [
+    "pf_guides"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-berriane",
+   "en": {
+    "description": "Berriane is a Mozabite oasis town 43 km north of Ghardaïa, known for hand-woven carpets and its palm grove. It makes a half-day trip by shared taxi, about 45 minutes, for roughly US$8–14 in all. Dress modestly, ask before photographing people, and bring water, as few cafés open outside the centre.",
+    "short_reason": "Mozabite oasis town 43 km north, known for carpets, a half-day trip."
+   },
+   "fr": {
+    "description": "Berriane est une ville-oasis mozabite à 43 km au nord de Ghardaïa, connue pour ses tapis tissés à la main et sa palmeraie. Une demi-journée en taxi collectif, environ 45 minutes, pour 8 à 14 dollars au total. Tenue correcte, demander avant de photographier, et prévoir de l'eau : peu de cafés hors du centre.",
+    "short_reason": "Oasis mozabite à 43 km au nord, réputée pour ses tapis, en demi-journée."
+   },
+   "ar": {
+    "description": "بريان مدينة واحة ميزابية على بعد 43 كم شمال غرداية، معروفة بالزرابي المنسوجة يدويًا وواحة نخيلها. رحلة نصف يوم بسيارة الأجرة الجماعية في نحو 45 دقيقة، بكلفة إجمالية بين 8 و14 دولارًا تقريبًا. البس لباسًا محتشمًا، واستأذن قبل تصوير الناس، واحمل الماء فالمقاهي قليلة خارج الوسط.",
+    "short_reason": "واحة ميزابية على بعد 43 كم شمالًا معروفة بالزرابي، رحلة نصف يوم."
+   },
+   "basis_source_ids": [
+    "wp_berriane",
+    "alg_berriane",
+    "hw",
+    "tyb"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-el-guerrara",
+   "en": {
+    "description": "El Guerrara is a Mozabite oasis east of Ghardaïa. Tour operators use the surrounding desert for half-day 4x4 safaris that end with dinner under the sky, best booked through an agency. It suits visitors, friends and groups in the afternoon, through sunset and into the evening.",
+    "short_reason": "Oasis east of Ghardaïa, base for half-day 4x4 safaris with dinner under the sky."
+   },
+   "fr": {
+    "description": "El Guerrara est une oasis mozabite à l'est de Ghardaïa. Les voyagistes utilisent le désert alentour pour des safaris en 4x4 d'une demi-journée qui se terminent par un dîner à la belle étoile, à réserver via une agence. Pour visiteurs, amis et groupes, de l'après-midi au soir en passant par le coucher du soleil.",
+    "short_reason": "Oasis à l'est de Ghardaïa, départ de safaris 4x4 avec dîner sous les étoiles."
+   },
+   "ar": {
+    "description": "القرارة واحة ميزابية شرق غرداية. يستخدم منظمو الرحلات الصحراء المحيطة بها لجولات نصف يوم بسيارات رباعية الدفع تنتهي بعشاء تحت السماء، ويُفضَّل حجزها عبر وكالة. تناسب الزوار والأصدقاء والمجموعات من العصر مرورًا بالغروب إلى المساء.",
+    "short_reason": "واحة شرق غرداية لجولات رباعية الدفع تنتهي بعشاء تحت السماء."
+   },
+   "basis_source_ids": [
+    "wp_guerrara",
+    "oryx4",
+    "tyb"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-bounoura-grand-mosque",
+   "en": {
+    "description": "The Bounoura Grand Mosque stands on the rocky hill of Bounoura, where the M'zab and Oued Azouil wadis meet, and marks the valley's quietest ksar. Guides report that M'zab mosques are generally closed to non-Muslims, so view it from outside. Dress modestly and do not photograph residents.",
+    "short_reason": "Old mosque on Bounoura's rocky hill, landmark of the valley's quietest ksar."
+   },
+   "fr": {
+    "description": "La grande mosquée de Bounoura se dresse sur la colline rocheuse où confluent les oueds M'zab et Azouil ; elle signale le ksar le plus calme de la vallée. Selon les guides, les mosquées du M'zab sont en général fermées aux non-musulmans : on la regarde de l'extérieur. Tenue correcte et pas de photos des habitants.",
+    "short_reason": "Mosquée sur la colline de Bounoura, repère du ksar le plus calme de la vallée."
+   },
+   "ar": {
+    "description": "يقف الجامع الكبير ببونورة على تلة بونورة الصخرية حيث يلتقي واديا ميزاب وأزويل، وهو معلم أهدأ قصور الوادي. يذكر المرشدون أن مساجد ميزاب مغلقة عمومًا أمام غير المسلمين، فشاهده من الخارج. البس لباسًا محتشمًا ولا تصور السكان.",
+    "short_reason": "جامع على تلة بونورة الصخرية، معلم أهدأ قصور الوادي."
+   },
+   "basis_source_ids": [
+    "hw"
+   ]
+  },
+  {
+   "place_id": "dz-ghardaia-belvedere-viewpoint",
+   "en": {
+    "description": "Routard recommends this viewpoint for a panoramic look over Ghardaïa's stepped ksar and the palm oasis around it. Come in the late afternoon and stay for sunset, when the light picks out the houses climbing the hill. A stop for couples, photographers and visitors.",
+    "short_reason": "Viewpoint over Ghardaïa's stepped ksar and palm oasis, best at sunset."
+   },
+   "fr": {
+    "description": "Le Routard recommande ce belvédère pour une vue panoramique sur le ksar en gradins de Ghardaïa et la palmeraie qui l'entoure. Venir en fin d'après-midi et rester pour le coucher du soleil, quand la lumière souligne les maisons qui grimpent la colline. Pour couples, photographes et visiteurs.",
+    "short_reason": "Belvédère sur le ksar en gradins de Ghardaïa et la palmeraie, au couchant."
+   },
+   "ar": {
+    "description": "يوصي دليل روتار بهذه الشرفة لإطلالة بانورامية على قصر غرداية المدرج وواحة النخيل حوله. تعال آخر العصر وابقَ حتى الغروب، حين يبرز الضوء البيوت المتسلقة للتلة. محطة للأزواج والمصورين والزوار.",
+    "short_reason": "شرفة على قصر غرداية المدرج وواحة النخيل، الأجمل عند الغروب."
+   },
+   "basis_source_ids": [
+    "rout_gh"
+   ]
   }
  ]
 }

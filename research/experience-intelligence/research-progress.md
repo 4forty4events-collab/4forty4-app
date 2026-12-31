@@ -4,29 +4,29 @@ Regenerated from the data by `tools/progress_report.py` on 2026-12-31. Every num
 
 ## Totals
 
-- Place records: **1394** in 16 cities (181 high, 595 medium, 618 low confidence).
-- Linked to an existing Purday venue (enrichment, not duplicates): 226.
-- With coordinates: 843; with published hours: 219; with a sourced DZD price: 53.
-- Records with EN/FR/AR descriptions: 361.
+- Place records: **3876** in 16 cities (198 high, 802 medium, 2876 low confidence).
+- Linked to an existing Purday venue (enrichment, not duplicates): 504.
+- With coordinates: 1295; with published hours: 220; with a sourced DZD price: 54.
+- Records with EN/FR/AR descriptions: 778.
 - Curated combinations: 146.
-- Searches logged: 877; district × category cells marked done: 252, marked thin after retries: 761.
-- Ingest dry-run: 561 new rows, 226 enrichments of existing rows, 607 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
+- Searches logged: 1357; district × category cells marked done: 252, marked thin after retries: 761.
+- Ingest dry-run: 756 new rows, 504 enrichments of existing rows, 2616 held for review (low confidence, suspected duplicates of existing rows, possibly closed).
 
 ## By city (the 11 target cities first)
 
 | City | Records | High/Med/Low | Nightlife | Dining | Cafés | Outdoors | Culture | Activities | Stays | Linked to DB | Districts searched | Searches | Combos |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Algiers | 202 | 22/104/76 | 40 | 71 | 28 | 18 | 29 | 15 | 1 | 122 | 39 | 83 | 17 |
-| Oran | 197 | 28/75/94 | 26 | 73 | 33 | 25 | 29 | 10 | 1 | 27 | 22 | 88 | 17 |
-| Constantine | 138 | 20/44/74 | 14 | 56 | 20 | 8 | 25 | 11 | 4 | 14 | 13 | 98 | 13 |
-| Annaba | 91 | 18/22/51 | 3 | 20 | 4 | 29 | 11 | 8 | 16 | 14 | 12 | 111 | 13 |
-| Béjaïa | 136 | 7/50/79 | 4 | 44 | 18 | 27 | 18 | 3 | 22 | 8 | 11 | 87 | 13 |
-| Tizi Ouzou | 91 | 7/45/39 | 1 | 31 | 2 | 30 | 14 | 7 | 6 | 5 | 13 | 60 | 12 |
-| Tipaza | 87 | 6/33/48 | 0 | 36 | 5 | 28 | 10 | 1 | 7 | 9 | 11 | 62 | 9 |
-| Boumerdès | 77 | 1/53/23 | 1 | 30 | 5 | 28 | 8 | 1 | 4 | 7 | 11 | 36 | 8 |
-| Sétif | 105 | 18/48/39 | 2 | 41 | 25 | 5 | 13 | 7 | 12 | 6 | 12 | 80 | 10 |
-| Tlemcen | 113 | 18/64/31 | 5 | 33 | 13 | 22 | 25 | 3 | 12 | 10 | 13 | 103 | 12 |
-| Ghardaïa | 89 | 13/27/49 | 0 | 25 | 6 | 14 | 19 | 3 | 22 | 3 | 11 | 69 | 10 |
+| Algiers | 1370 | 30/173/1167 | 44 | 917 | 192 | 78 | 63 | 49 | 27 | 394 | 39 | 184 | 17 |
+| Oran | 618 | 34/89/495 | 27 | 334 | 94 | 55 | 49 | 39 | 20 | 30 | 22 | 150 | 17 |
+| Constantine | 298 | 22/61/215 | 14 | 158 | 59 | 10 | 30 | 19 | 8 | 14 | 13 | 133 | 13 |
+| Annaba | 216 | 18/34/164 | 3 | 114 | 7 | 33 | 17 | 24 | 18 | 14 | 12 | 132 | 13 |
+| Béjaïa | 384 | 8/82/294 | 4 | 139 | 110 | 71 | 29 | 8 | 23 | 8 | 11 | 128 | 13 |
+| Tizi Ouzou | 158 | 7/58/93 | 1 | 56 | 14 | 37 | 30 | 14 | 6 | 6 | 13 | 89 | 12 |
+| Tipaza | 155 | 6/57/92 | 0 | 57 | 10 | 46 | 31 | 3 | 8 | 9 | 11 | 85 | 9 |
+| Boumerdès | 140 | 1/68/71 | 1 | 54 | 12 | 47 | 13 | 7 | 6 | 9 | 11 | 64 | 8 |
+| Sétif | 163 | 18/50/95 | 2 | 72 | 29 | 8 | 18 | 14 | 20 | 6 | 12 | 94 | 10 |
+| Tlemcen | 176 | 18/72/86 | 5 | 62 | 20 | 25 | 41 | 9 | 14 | 10 | 13 | 125 | 12 |
+| Ghardaïa | 130 | 13/28/89 | 0 | 46 | 17 | 19 | 20 | 4 | 24 | 3 | 11 | 95 | 10 |
 | Biskra | 10 | 4/5/1 | 0 | 0 | 0 | 5 | 2 | 0 | 3 | 0 | — | — | 2 |
 | Blida | 13 | 3/7/3 | 0 | 1 | 0 | 7 | 3 | 0 | 2 | 0 | — | — | 3 |
 | Djanet | 13 | 6/2/5 | 0 | 0 | 0 | 6 | 5 | 0 | 2 | 0 | — | — | 2 |
@@ -47,17 +47,21 @@ Regenerated from the data by `tools/progress_report.py` on 2026-12-31. Every num
 - **Tlemcen:** activities (12), nightlife (11), cafes (11), day_trips (9), dining (8), aesthetic (8), culture (6)
 - **Ghardaïa:** nightlife (11), cafes (11), activities (10), dining (10), aesthetic (9), culture (9), day_trips (7)
 
+## Waves
+
+- Wave 3: 2482 records added, 20 duplicates folded into existing records.
+
 ## Sources by type
 
-- directory: 809
-- publication: 791
-- review_platform: 534
-- wiki: 223
-- official_site: 102
-- other: 91
-- government: 31
-- official_social: 5
-- map_data: 2
+- directory: 2889
+- publication: 922
+- review_platform: 598
+- wiki: 303
+- official_social: 157
+- official_site: 143
+- other: 94
+- government: 90
+- map_data: 69
 - event_organiser: 1
 
 ## Known limits of this environment

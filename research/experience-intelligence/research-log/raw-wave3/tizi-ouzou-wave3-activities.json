@@ -1,0 +1,1982 @@
+{
+ "city": "tizi-ouzou",
+ "city_name": "Tizi Ouzou",
+ "wilaya": "Tizi Ouzou",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "stream": "activities",
+ "researcher_notes": "Wave 3 activities stream: list-source harvest (ministry annuaire, Tripadvisor/Petit Futé lists, official social pages via domain-filtered search). Most records are low confidence single-source existence; verify location/hours before promotion.",
+ "records": [
+  {
+   "id": "dz-tizi-ouzou-annexe-de-la-bibliotheque-nationale-d-algerie",
+   "name": "Annexe de la Bibliothèque nationale d'Algérie – Tizi Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Regional annex of the National Library of Algeria in Tizi Ouzou, an official cultural establishment.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.m-culture.gov.dz/images/pdf/annuaire_culture_2010_fr.pdf",
+     "title": "Annuaire de la culture 2010, Ministère de la Culture",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "events"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-club-de-plongee-djzeera-tigzirt",
+   "name": "Club de plongée Djzeera Tigzirt",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving club at Tigzirt on the Kabyle coast, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/ClubDjzeeraTigzirt/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/ClubDjzeeraTigzirt/",
+     "title": "Club de Plongée Djzeera Tigzirt - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices",
+     "season"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-tizi-plongee",
+   "name": "Tizi Plongée",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving club from Tizi Ouzou wilaya with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Tizi-Plong%C3%A9e/100063773941169/",
+     "title": "Tizi Plongée - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "base location",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-centre-commercial-de-loisirs-l-usine",
+   "name": "Centre Commercial & de Loisirs L'Usine",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [
+    "leisure_centre"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping and leisure centre surfaced in Tizi Ouzou searches, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/LusineCCL/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/LusineCCL/",
+     "title": "Centre Commercial & de Loisirs L'Usine - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm city",
+     "address",
+     "leisure offer"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-centre-commercial-ameyoud",
+   "name": "Centre Commercial Ameyoud",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Tizi Ouzou with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Centre-Commercial-Ameyoud-100093351715164/",
+     "title": "Centre Commercial Ameyoud - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-cinematheque-de-tizi-ouzou-le-mondial",
+   "name": "Cinémathèque de Tizi Ouzou – Le Mondial",
+   "name_alt": {
+    "fr": "Cinémathèque de Tizi-Ouzou"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "repertory_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou's repertory cinema in the former Le Mondial hall, part of the Algerian Cinémathèque network.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Cin%C3%A9math%C3%A8que-de-Tizi-Ouzou-Le-Mondial-100057540155419/",
+     "title": "Cinémathèque de Tizi-Ouzou, Le Mondial - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-stade-hocine-ait-ahmed",
+   "name": "Stade Hocine-Aït-Ahmed",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou (Boukhalfa)",
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (50,766 seats) and home ground of JS Kabylie; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-stade-du-1er-novembre-1954-tizi-ouzou",
+   "name": "Stade du 1er-Novembre-1954 (Tizi Ouzou)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (18,000 seats) and home ground of JS Kabylie (historic home); a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-les-randonneurs-de-tizi-ouzou",
+   "name": "Les Randonneurs de Tizi-Ouzou",
+   "record_type": "recurring_event",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "hiking_club"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Hiking group in Tizi Ouzou that organises regular group hikes in Kabylie and the Djurdjura.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/RDTtiziouzou/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/RDTtiziouzou/",
+     "title": "Les Randonneurs de Tizi-Ouzou - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "outing calendar",
+     "fees"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-loisirs-et-sports-de-montagne-tizi-ouzou",
+   "name": "Loisirs et Sports de Montagne – Tizi-Ouzou",
+   "record_type": "recurring_event",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "hiking",
+   "secondary_categories": [
+    "hiking_club",
+    "mountain_sports"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Mountain leisure and sports association in Tizi Ouzou running outings in the Djurdjura.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/djurdjura.lounes/",
+     "title": "Loisirs et Sports de Montagne - Tizi-Ouzou - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "outing calendar"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-centre-culturel-matoub-lounes-ain-el-hammam",
+   "name": "Centre culturel Matoub Lounès (Aïn El Hammam)",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Aïn El Hammam",
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Cultural centre named after singer Matoub Lounès in the mountain town of Aïn El Hammam.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W238787984",
+     "title": "centre culturel ain el hammam matoub lounes - Arts center - Aïn El Hammam (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "programme"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-maison-de-l-artisanat-de-tizi-ouzou",
+   "name": "Maison de l'Artisanat de Tizi Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.70589,
+    "lng": 4.03494,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "workshop",
+   "secondary_categories": [
+    "crafts",
+    "exhibition"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Crafts house in central Tizi Ouzou near the railway station, mapped on OpenStreetMap as a craft building.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W372528405",
+     "title": "Maison de l'Artisanat - Tizi Ouzou (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "what is on sale"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-bibliotheque-principale-de-lecture-publique-de-tizi",
+   "name": "Bibliothèque principale de lecture publique de Tizi Ouzou",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Main public reading library of Tizi Ouzou, listed near the Maison de l'Artisanat on Mapcarta.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W372528405",
+     "title": "Maison de l'Artisanat - Tizi Ouzou (nearby list) (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-centre-commercial-djurdjura",
+   "name": "Centre commercial Djurdjura",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre in Tizi Ouzou wilaya, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N3770985898",
+     "title": "Centre commercial Djurdjura - Shopping center - Tizi Ouzou Province (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "commune",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-parc-de-hasnaoua",
+   "name": "Parc de Hasnaoua",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Hasnaoua",
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "urban_park"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Park in the Hasnaoua university district of Tizi Ouzou, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/N12637397461",
+     "title": "hasnaoua parc - Park - Tizi Ouzou (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-cinema-djurdjura",
+   "name": "Cinéma Djurdjura",
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Cinema in Tizi Ouzou wilaya, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/W1124135308",
+     "title": "Cinéma Djurdjura - Movie theater - Tizi Ouzou Province (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "commune",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-foret-de-taksebt",
+   "name": "Forêt de Taksebt",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Forest around the Taksebt dam area in Tizi Ouzou wilaya, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/17302446",
+     "title": "Forêt de Taksebt - Wilaya de Tizi Ouzou (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-foret-d-azzouza",
+   "name": "Forêt d'Azzouza",
+   "record_type": "natural_site",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Forest near Azzouza in Tizi Ouzou wilaya, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/17357472",
+     "title": "Forêt d'Azzouza - Forest - Tizi Ouzou Province (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "access",
+     "facilities"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-maison-de-la-culture-krim-belkacem-azazga",
+   "name": "Maison de la Culture Krim Belkacem (Azazga)",
+   "name_alt": {
+    "fr": "Maison de la culture Krim Belkacem d'Azazga"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Cultural house in Azazga, named after Krim Belkacem, hosting shows and exhibitions for the eastern Tizi Ouzou area.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/celebration-du-20-aout-1956-a-tizi-ouzou-la-maison-de-la-culture-dazazga-baptisee-au-nom-de-krim-belkacem/",
+     "title": "La Maison de la culture d'Azazga baptisée au nom de Krim Belkacem - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "programme",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tizi-ouzou-theatre-de-verdure-de-tizi-ouzou",
+   "name": "Théâtre de verdure de Tizi Ouzou",
+   "record_type": "seasonal_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 36.7169,
+    "lng": 4.0497,
+    "precision": "city_centre"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "open_air_theatre",
+    "gallery"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Newly inaugurated open-air theatre in Tizi Ouzou with a visual-arts gallery and artists' meeting space, per the wilaya culture director.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/nabila-goumeziene-directrice-de-la-culture-a-tizi-ouzou-nos-infrastructures-sont-de-grande-qualite/",
+     "title": "Nabila Goumeziene, directrice de la culture à Tizi Ouzou - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact location",
+     "event calendar"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

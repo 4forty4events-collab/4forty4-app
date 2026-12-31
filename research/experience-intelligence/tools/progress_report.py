@@ -20,7 +20,7 @@ desc = {r["place_id"] for f in glob.glob(P("content/place-descriptions/*.json"))
 logs = collections.defaultdict(list)
 for f in glob.glob(P("research-log/*.jsonl")):
     for line in open(f):
-        try: logs[os.path.basename(f)[:-6]].append(json.loads(line))
+        try: e = json.loads(line); key = e.get("city") if os.path.basename(f).startswith("wave") and e.get("city") else os.path.basename(f)[:-6]; logs[key].append(e)
         except Exception: pass
 summ = json.load(open(P("engineering/ingest/summary.json")))["outputs"] if os.path.exists(P("engineering/ingest/summary.json")) else {}
 L = ["# Research progress", "", f"Regenerated from the data by `tools/progress_report.py` on {datetime.date.today().isoformat()}. Every number below is counted from the files, not estimated.", "",
@@ -32,7 +32,7 @@ L += [f"- Place records: **{len(allr)}** in {len(places)} cities ({conf['high']}
       f"- With coordinates: {sum(1 for r in allr if r['location'].get('lat') is not None)}; with published hours: {sum(1 for r in allr if (r.get('hours') or {}).get('text'))}; with a sourced DZD price: {sum(1 for r in allr if (r.get('price') or {}).get('min_dzd'))}.",
       f"- Records with EN/FR/AR descriptions: {len(desc & {r['id'] for r in allr})}.",
       f"- Curated combinations: {sum(len(v) for v in combos.values())}.",
-      f"- Searches logged: {sum(1 for v in logs.values() for e in v if 'query' in e)}; district × category cells marked done: {sum(1 for v in logs.values() for e in v if e.get('status')=='done')}, marked thin after retries: {sum(1 for v in logs.values() for e in v if e.get('status')=='thin')}.",
+      f"- Searches logged: {sum(1 for v in logs.values() for e in v if ('query' in e or 'query_or_url' in e))}; district × category cells marked done: {sum(1 for v in logs.values() for e in v if e.get('status')=='done')}, marked thin after retries: {sum(1 for v in logs.values() for e in v if e.get('status')=='thin')}.",
       f"- Ingest dry-run: {summ.get('venues_inserts','?')} new rows, {summ.get('venues_updates','?')} enrichments of existing rows, {summ.get('venues_review_queue','?')} held for review (low confidence, suspected duplicates of existing rows, possibly closed).", "",
       "## By city (the 11 target cities first)", "",
       "| City | Records | High/Med/Low | Nightlife | Dining | Cafés | Outdoors | Culture | Activities | Stays | Linked to DB | Districts searched | Searches | Combos |",
@@ -40,11 +40,14 @@ L += [f"- Place records: **{len(allr)}** in {len(places)} cities ({conf['high']}
 for c in TARGET + sorted(set(places) - set(TARGET)):
     rs = places.get(c, []); g = collections.Counter(grp(r) for r in rs); cf = collections.Counter(r["verification"]["confidence"] for r in rs)
     lg = logs.get(c, []); dists = {e["district"] for e in lg if e.get("district")}
-    L.append(f"| {names.get(c,c)} | {len(rs)} | {cf['high']}/{cf['medium']}/{cf['low']} | {g['nightlife']} | {g['dining']} | {g['cafes']} | {g['outdoors']} | {g['culture']} | {g['activities']} | {g['stays']} | {sum(1 for r in rs if r.get('existing_venue_id'))} | {len(dists) or '—'} | {sum(1 for e in lg if 'query' in e) or '—'} | {len(combos.get(c, []))} |")
+    L.append(f"| {names.get(c,c)} | {len(rs)} | {cf['high']}/{cf['medium']}/{cf['low']} | {g['nightlife']} | {g['dining']} | {g['cafes']} | {g['outdoors']} | {g['culture']} | {g['activities']} | {g['stays']} | {sum(1 for r in rs if r.get('existing_venue_id'))} | {len(dists) or '—'} | {sum(1 for e in lg if ('query' in e or 'query_or_url' in e)) or '—'} | {len(combos.get(c, []))} |")
 L += ["", "## Category cells still thin after retries (district × category group, from the research logs)", ""]
 for c in TARGET:
     th = collections.Counter(e.get("category_group", "?") for e in logs.get(c, []) if e.get("status") == "thin")
     if th: L.append(f"- **{names.get(c,c)}:** " + ", ".join(f"{k} ({v})" for k, v in th.most_common()))
+L += ["", "## Waves", ""]
+for f in sorted(glob.glob(P("research-log/merge-wave*.json"))):
+    m = json.load(open(f)); L.append(f"- Wave {m['wave']}: {sum(m['added_by_city'].values())} records added, {m['duplicates_folded']} duplicates folded into existing records.")
 L += ["", "## Sources by type", ""]
 st = collections.Counter(s["type"] for r in allr for s in r["sources"])
 L += [f"- {k}: {v}" for k, v in st.most_common()]

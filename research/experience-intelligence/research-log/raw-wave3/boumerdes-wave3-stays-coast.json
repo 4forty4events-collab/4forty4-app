@@ -1,0 +1,1941 @@
+{
+ "city": "boumerdes",
+ "city_name": "Boumerdès",
+ "wilaya": "Boumerdès",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream stays-coast: hotels/resorts with non-guest facilities (chain official pages, booking-site list pages) and beaches from wilaya/press lists of authorised beaches. Beach coordinates are commune-level approximations.",
+ "records": [
+  {
+   "id": "dz-boumerdes-plage-jardin-el-nasr-beach",
+   "name": "Jardin El Nasr beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès",
+   "address": null,
+   "location": {
+    "lat": 36.765,
+    "lng": 3.47,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boumerdès listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3501.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Boumerdès, opportunités d'investissement (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-dzira-beach",
+   "name": "El Dzira beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.795,
+    "lng": 3.58,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-takhyime-beach",
+   "name": "El Takhyime beach",
+   "name_alt": {
+    "fr": "Plage El Takhyime (camping)"
+   },
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.795,
+    "lng": 3.59,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-foret-du-sahel-beach",
+   "name": "Forêt du Sahel beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.61,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées (Algérie360, 2016) – 'Zemmouri Sahel'",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-ben-younes-beach",
+   "name": "Ben Younes beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.62,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-mouilha-beach",
+   "name": "Mouilha beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou El Bahri",
+   "address": null,
+   "location": {
+    "lat": 36.78,
+    "lng": 3.37,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boudouaou El Bahri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3527.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Boudouaou El Bahri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-sidi-el-kheither-beach",
+   "name": "Sidi El Kheither beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou El Bahri",
+   "address": null,
+   "location": {
+    "lat": 36.78,
+    "lng": 3.385,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boudouaou El Bahri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3527.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Boudouaou El Bahri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-elma-marine-beach",
+   "name": "Elma Marine beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou El Bahri",
+   "address": null,
+   "location": {
+    "lat": 36.78,
+    "lng": 3.39,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boudouaou El Bahri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3527.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Boudouaou El Bahri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-setara-beach",
+   "name": "El Setara beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 3.71,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Djinet listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3508.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Djinet (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-oued-el-ghoraf-beach",
+   "name": "Oued El Ghoraf beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.875,
+    "lng": 3.73,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Djinet listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3508.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Djinet (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-azrak-beach",
+   "name": "El Azrak beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Sidi Daoud",
+   "address": null,
+   "location": {
+    "lat": 36.865,
+    "lng": 3.85,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Sidi Daoud listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3506.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Sidi Daoud (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Listed under 'Plages autorisées à la baignade' in the wilaya of Boumerdès's official commune investment profile (CENEAPED, data to 2022)."
+  },
+  {
+   "id": "dz-boumerdes-plage-souanine-beach",
+   "name": "Souanine beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Sidi Daoud",
+   "address": null,
+   "location": {
+    "lat": 36.86,
+    "lng": 3.84,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Sidi Daoud named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-marmala-beach",
+   "name": "El Marmala beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès",
+   "address": null,
+   "location": {
+    "lat": 36.76,
+    "lng": 3.49,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boumerdès named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified."
+  },
+  {
+   "id": "dz-boumerdes-plage-el-karma-beach",
+   "name": "El Karma beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès",
+   "address": null,
+   "location": {
+    "lat": 36.77,
+    "lng": 3.45,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Boumerdès named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified."
+  },
+  {
+   "id": "dz-boumerdes-plage-edark-beach",
+   "name": "Edark beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 3.72,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Djinet named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified."
+  },
+  {
+   "id": "dz-boumerdes-plage-mazer-beach",
+   "name": "Mazer beach",
+   "record_type": "natural_site",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Djinet",
+   "address": null,
+   "location": {
+    "lat": 36.88,
+    "lng": 3.7,
+    "precision": "approximate"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Beach in Djinet named in coastal sources; a summer swimming spot.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Access to beaches is free by law; parasol/parking operators may charge."
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/boumerdes-amenagement-en-cours-de-20-plages-autorisees-a-la-baignade/",
+     "title": "Boumerdès : aménagement en cours de 20 plages autorisées à la baignade (Algérie360, 2016)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: commune-level coordinates, not the beach itself"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "seasonal",
+    "needs_verification": [
+     "exact coordinates",
+     "current season authorisation status",
+     "facilities and access"
+    ]
+   },
+   "notes": "Named in a 2016 press report on beaches being equipped as authorised bathing beaches; current status unverified."
+  },
+  {
+   "id": "dz-boumerdes-complexe-adim",
+   "name": "Complexe touristique Adim",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Large private seaside complex in Zemmouri (248 rooms) next to Adim beach, listed in the wilaya's commune profile.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Plage Adim is an existing record."
+  },
+  {
+   "id": "dz-boumerdes-complexe-le-grand-bleu",
+   "name": "Complexe Le Grand Bleu",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Zemmouri",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.6,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": "be96e20b-c557-56dc-ab3c-1a97026ed9ef",
+   "short_reason": "Private seaside complex in Zemmouri (120 rooms) listed in the wilaya's commune profile.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.wilaya-boumerdes.dz/assets/CTOIC/Fr/Data/Dossier_pdf/3510.pdf",
+     "title": "Wilaya de Boumerdès – Commune de Zemmouri (CENEAPED)",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Purday catalogue has 'Grand Bleu beach' (Boumerdès)."
+  }
+ ]
+}

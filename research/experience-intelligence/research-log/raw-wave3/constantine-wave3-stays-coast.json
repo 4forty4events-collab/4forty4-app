@@ -1,0 +1,329 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream stays-coast: hotels/resorts with non-guest facilities (chain official pages, booking-site list pages) and beaches from wilaya/press lists of authorised beaches. Beach coordinates are commune-level approximations.",
+ "records": [
+  {
+   "id": "dz-constantine-novotel-constantine-hotel",
+   "name": "Novotel Constantine",
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": 36.34,
+    "lng": 6.62,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Novotel with a French-cuisine restaurant, bar, sauna and mountain-view rooms; Massinissa and Le Gourmet Bar are its outlets.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+     "title": "Accor – hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-ibis-constantine-hotel",
+   "name": "ibis Constantine",
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": 36.36,
+    "lng": 6.61,
+    "precision": "city_centre"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Downtown ibis with a French-cuisine restaurant and mountain-view rooms.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://all.accor.com/gb/country/hotels-algeria-pdz.shtml",
+     "title": "Accor – hotels in Algeria (official)",
+     "type": "official_site",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-constantine-hocine-hotel-el-khroub",
+   "name": "Hocine Hotel Constantine",
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "El Khroub",
+   "address": null,
+   "location": {
+    "lat": 36.26,
+    "lng": 6.69,
+    "precision": "approximate"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "El Khroub hotel listed with an outdoor pool and a rooftop terrace.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true,
+    "rooftop": true
+   },
+   "aesthetic": {
+    "basis": "not assessed from evidence"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.hotels.com/tgp/lodging/theme/spa/967/constantine",
+     "title": "Spa hotels in Constantine (Hotels.com list)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: area-level coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "non-guest access",
+     "prices",
+     "exact coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

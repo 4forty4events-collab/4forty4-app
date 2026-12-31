@@ -1,0 +1,1274 @@
+{
+ "city": "tlemcen",
+ "city_name": "Tlemcen",
+ "wilaya": "Tlemcen",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "stream": "activities",
+ "researcher_notes": "Wave 3 activities stream: list-source harvest (ministry annuaire, Tripadvisor/Petit Futé lists, official social pages via domain-filtered search). Most records are low confidence single-source existence; verify location/hours before promotion.",
+ "records": [
+  {
+   "id": "dz-tlemcen-annexe-de-la-bibliotheque-nationale-d-algerie",
+   "name": "Annexe de la Bibliothèque nationale d'Algérie – Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "library"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Regional annex of the National Library of Algeria in Tlemcen, an official cultural establishment.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.m-culture.gov.dz/images/pdf/annuaire_culture_2010_fr.pdf",
+     "title": "Annuaire de la culture 2010, Ministère de la Culture",
+     "type": "government",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours",
+     "events"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-centre-equestre-de-tlemcen",
+   "name": "Centre équestre de Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "horse_riding"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Riding centre in Tlemcen with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Khalidibnekwalid/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Khalidibnekwalid/",
+     "title": "Centre équestre tlemcen - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-orca-club-tlemcen-plongee",
+   "name": "ORCA Club Tlemcen Plongée",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "adventure",
+   "secondary_categories": [
+    "diving"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Diving club from Tlemcen wilaya, diving on its coast, per its Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/ORCA-CLUB-Tlemcen-Plong%C3%A9e-100064332264010/",
+     "title": "ORCA CLUB Tlemcen Plongée - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "base location",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-mansourah-mall",
+   "name": "Mansourah Mall",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Imama (Mansourah)",
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "shopping_mall",
+   "secondary_categories": [],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Shopping centre at Imama/Mansourah in Tlemcen with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Centre.commercial.Mansourah.imama/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/Centre.commercial.Mansourah.imama/",
+     "title": "Mansourah Mall - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-jeux-et-loisirs-tlemcen",
+   "name": "Jeux et Loisirs Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Games and leisure venue in Tlemcen with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/JLTlemcen/",
+     "title": "Jeux et Loisirs Tlemcen - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "what it offers",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-galerie-le-phenix",
+   "name": "Galerie Le Phénix",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery surfaced in Tlemcen searches, with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/galerielephenix/",
+     "title": "Galerie Le Phenix - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "confirm city",
+     "address"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-cine-box-tlemcen",
+   "name": "Ciné Box Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Cinema venue in Tlemcen with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/cineboxtlm/",
+     "title": "Ciné box - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "programme",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-united-games-tlemcen",
+   "name": "United Games Tlemcen",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "gaming",
+   "secondary_categories": [],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Gaming venue in Tlemcen with a Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/United-Games-Tlemcen-100070222053233/",
+     "title": "United Games Tlemcen - Facebook",
+     "type": "official_social",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "address",
+     "hours"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-hammam-chiguer",
+   "name": "Hammam Chiguer",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "near Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_bath"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Thermal spring near Maghnia earmarked for development; basic facilities as of the 2013 report.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "seniors",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-tourisme-les-stations-thermales-font-leur-mue/",
+     "title": "Tlemcen / Tourisme, Les stations thermales font leur mue - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "current facilities",
+     "operating status"
+    ]
+   },
+   "notes": "Source dated Feb 2013."
+  },
+  {
+   "id": "dz-tlemcen-tahmamit-thermal-spring-ouzidane",
+   "name": "Tahmamit thermal spring (Ouzidane)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ouzidane (Chetouane)",
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "spa",
+   "secondary_categories": [
+    "thermal_spring",
+    "traditional_hammam"
+   ],
+   "purday_category": "wellness",
+   "existing_venue_id": null,
+   "short_reason": "Traditionally run leisure and cure site around a thermal spring at Ouzidane, near Tlemcen.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/tlemcen-tourisme-les-stations-thermales-font-leur-mue/",
+     "title": "Tlemcen / Tourisme, Les stations thermales font leur mue - Algérie360",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "facilities",
+     "operating status"
+    ]
+   },
+   "notes": "Source dated Feb 2013."
+  },
+  {
+   "id": "dz-tlemcen-stade-colonel-lotfi",
+   "name": "Stade Colonel-Lotfi",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "stadium",
+    "football"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Football stadium (25,000 seats) and home ground of WA Tlemcen; a place to watch Algerian league matches.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/List_of_football_stadiums_in_Algeria",
+     "title": "List of football stadiums in Algeria - Wikipedia",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "match calendar",
+     "ticketing"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-piscine-olympique-de-mansourah",
+   "name": "Piscine olympique de Mansourah",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Mansourah",
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Olympic swimming pool in Mansourah, Tlemcen, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W96095158",
+     "title": "Piscine olympique - Installation sportive - Mansourah (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "public sessions",
+     "prices"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-tlemcen-cinema-lux",
+   "name": "Cinéma Lux",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": 34.8783,
+    "lng": -1.315,
+    "precision": "city_centre"
+   },
+   "primary_category": "cinema",
+   "secondary_categories": [
+    "historic_cinema"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Historic cinema hall in Tlemcen, mapped on OpenStreetMap.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed in wave 3 (list-source harvest)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapcarta.com/fr/W419507367",
+     "title": "Cinéma LUX - Salle de cinéma - Tlemcen (Mapcarta / OpenStreetMap)",
+     "type": "map_data",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "note": "city centre placeholder; exact position not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "operating status"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

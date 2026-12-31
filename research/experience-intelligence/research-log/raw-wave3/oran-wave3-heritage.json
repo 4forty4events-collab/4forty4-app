@@ -1,0 +1,1131 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 heritage stream: official protected-property lists (Ministry of Culture LBCP PDFs for Annaba, Constantine, Tipasa; Ministry 2019 list as reproduced on Wikipedia for other wilayas), UNESCO tentative lists, wilaya monograph and university heritage studies. Visitor access mostly unconfirmed.",
+ "records": [
+  {
+   "id": "dz-oran-portus-magnus",
+   "name": "Portus Magnus Roman ruins",
+   "name_alt": {
+    "fr": "Ruines de Portus Magnus"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Bethioua",
+   "address": null,
+   "location": {
+    "lat": 35.80472,
+    "lng": -0.25972,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ruins of the Roman port colony of Portus Magnus under and around Bethioua: forum, a large temple of Venus, cisterns and villas; its mosaics are in Oran's museum.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_portus",
+     "url": "https://en.wikipedia.org/wiki/Portus_Magnus,_Algeria",
+     "title": "Portus Magnus, Algeria (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_portus"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-001."
+  },
+  {
+   "id": "dz-oran-imam-al-houari-mosque",
+   "name": "Imam al-Houari Mosque (Bey Mohamed El Kébir Mosque)",
+   "name_alt": {
+    "fr": "Mosquée Sidi El Houari"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.7044613,
+    "lng": -0.654515,
+    "precision": "exact",
+    "source_id": "wp_houari"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mosque completed in 1799 for Bey Mohamed El Kébir, with a 1793 minaret decorated in the Tlemcen manner, in the old Sidi El Houari quarter.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_houari",
+     "url": "https://en.wikipedia.org/wiki/Imam_al-Houari_Mosque",
+     "title": "Imam al-Houari Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_houari"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_houari"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-013. Entry 31-005 'Mosque of the Bey Mohamed el-Kébir' has different coordinates and was not split out."
+  },
+  {
+   "id": "dz-oran-minaret-du-campement",
+   "name": "Minaret du Campement",
+   "name_alt": {
+    "fr": "Minaret du Campement"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70444,
+    "lng": -0.65444,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Ottoman-era minaret in the old quarter of Oran, on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-007."
+  },
+  {
+   "id": "dz-oran-chateau-neuf",
+   "name": "Château Neuf (Rozalcazar)",
+   "name_alt": {
+    "fr": "Château Neuf"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari / Front de mer",
+   "address": null,
+   "location": {
+    "lat": 35.70583,
+    "lng": -0.64972,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Spanish-era 'new castle' of Oran, whose entrance gate, south-east bastion watchtower and Spanish escutcheon are each classified.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Access unknown; the fortress has long had official use. Exterior visible.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entries 31-015, 31-020, 31-024; coordinates are those of the entrance gate."
+  },
+  {
+   "id": "dz-oran-posada-espagnole",
+   "name": "Posada Espagnole",
+   "name_alt": {
+    "fr": "Posada espagnole"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70694,
+    "lng": -0.65583,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Spanish-period inn building in the Sidi El Houari quarter, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-021."
+  },
+  {
+   "id": "dz-oran-tambour-san-jose",
+   "name": "Tambour de San José",
+   "name_alt": {
+    "fr": "Tambour de San José"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70139,
+    "lng": -0.65333,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Spanish fortification work in old Oran, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-016."
+  },
+  {
+   "id": "dz-oran-porte-de-castel",
+   "name": "Porte de Castel",
+   "name_alt": {
+    "fr": "Porte de Castel"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70472,
+    "lng": -0.6525,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified old city gate of the Sidi El Houari quarter.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-019."
+  },
+  {
+   "id": "dz-oran-fontaine-place-emerat",
+   "name": "Fountain of Place Emerat",
+   "name_alt": {
+    "fr": "Fontaine de la place Emérat"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Sidi El Houari",
+   "address": null,
+   "location": {
+    "lat": 35.70667,
+    "lng": -0.65556,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified public fountain on a square of the old Sidi El Houari quarter.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public square.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 31-017."
+  },
+  {
+   "id": "dz-oran-grottes-el-cuartel",
+   "name": "El Cuartel caves",
+   "name_alt": {
+    "fr": "Grottes d'El Cuartel"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Prehistoric caves in Oran classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 31-004."
+  },
+  {
+   "id": "dz-oran-abri-alain",
+   "name": "Abri Alain prehistoric shelter",
+   "name_alt": {
+    "fr": "Abri Alain"
+   },
+   "record_type": "heritage_site",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Prehistoric rock shelter in Oran classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 31-003."
+  }
+ ]
+}

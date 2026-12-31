@@ -1,0 +1,2462 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Algiers",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 heritage stream: official protected-property lists (Ministry of Culture LBCP PDFs for Annaba, Constantine, Tipasa; Ministry 2019 list as reproduced on Wikipedia for other wilayas), UNESCO tentative lists, wilaya monograph and university heritage studies. Visitor access mostly unconfirmed.",
+ "records": [
+  {
+   "id": "dz-algiers-ali-bitchin-mosque",
+   "name": "Ali Bitchin Mosque",
+   "name_alt": {
+    "fr": "Mosquée Ali Bitchin"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.7870337,
+    "lng": 3.0619106,
+    "precision": "exact",
+    "source_id": "wp_bitchin"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman-era mosque built in 1622 at the foot of the Casbah, with a Maghrebi-style minaret; used as a church in the French period and a mosque again since 1962.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_bitchin",
+     "url": "https://en.wikipedia.org/wiki/Ali_Bitchin_Mosque",
+     "title": "Ali Bitchin Mosque (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_bitchin"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_bitchin"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Listed as 16-005 in the Ministry list reproduced on Wikipedia."
+  },
+  {
+   "id": "dz-algiers-zawiya-thaalibia",
+   "name": "Zawiya Thaalibia (Mausoleum of Sidi Abderrahmane Et-Thaalibi)",
+   "name_alt": {
+    "fr": "Zaouïa Thaâlibia – mausolée de Sidi Abderrahmane"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.7884592,
+    "lng": 3.05956,
+    "precision": "exact",
+    "source_id": "wp_thaalibia"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Complex of mosque, mausoleum and cemetery around the tomb of Algiers' patron saint Sidi Abderrahmane (d. 1471), on the upper edge of the Casbah.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_thaalibia",
+     "url": "https://en.wikipedia.org/wiki/Zawiya_Thaalibia_(Algiers)",
+     "title": "Zawiya Thaalibia (Algiers) (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_thaalibia"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_thaalibia"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry list entry 16-007 (Mosque Abderrahmane El-Tâalbi)."
+  },
+  {
+   "id": "dz-algiers-sidi-ramdane-mosque",
+   "name": "Sidi Ramdane Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi Ramdane"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.78639,
+    "lng": 3.05861,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified mosque in the upper Casbah, on the Ministry of Culture's list of protected cultural property.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-safir-mosque",
+   "name": "Safir Mosque (Djamaa Safir)",
+   "name_alt": {
+    "fr": "Mosquée Safir"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Ottoman-period mosque of the Casbah, on the Ministry of Culture's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Coordinates on the list page (36°43′56″N) fall well south of the Casbah, so they were not used."
+  },
+  {
+   "id": "dz-algiers-sidi-mohamed-cherif-mosque",
+   "name": "Sidi Mohamed Cherif Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi Mohamed Cherif"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah",
+   "address": null,
+   "location": {
+    "lat": 36.78389,
+    "lng": 3.05806,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Small classified mosque and shrine inside the Casbah, on the Ministry of Culture's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-jardin-marengo",
+   "name": "Jardin Marengo (Prague Garden) and the Tomb of the Queen marabout",
+   "name_alt": {
+    "fr": "Jardin Marengo (Jardin de Prague)"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah-Oued Koriche",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "a28c97ed-4dfa-4bb5-8595-0e29f6e14e26",
+   "short_reason": "Classified 19th-century garden below the Casbah, together with the marabout known as the Tomb of the Queen, both on the Ministry's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public garden; current opening not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "garden": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-012 and 16-029. Matched to catalogue row 'Prague Garden'."
+  },
+  {
+   "id": "dz-algiers-dar-hassan-pacha",
+   "name": "Dar Hassan Pacha",
+   "name_alt": {
+    "fr": "Dar Hassan Pacha"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah-Oued Koriche",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "f17253ed-aebf-4785-951f-316cfe7e8d83",
+   "short_reason": "Ottoman palace of the lower Casbah, classified on the Ministry of Culture's list of protected cultural property.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-014."
+  },
+  {
+   "id": "dz-algiers-dar-es-souf",
+   "name": "Dar Es Souf",
+   "name_alt": {
+    "fr": "Palais Dar Es Souf"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah-Oued Koriche",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "19ca5236-4ce4-4b38-8c4d-8a2d9e9dd2c8",
+   "short_reason": "Ottoman-era palace in the lower Casbah, on the Ministry of Culture's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-016."
+  },
+  {
+   "id": "dz-algiers-bois-de-boulogne",
+   "name": "Bois de Boulogne forest",
+   "name_alt": {
+    "fr": "Forêt domaniale du Bois de Boulogne"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Birmandreis",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "State forest on the heights of Birmandreis, classified as a protected site on the Ministry of Culture's list.",
+   "atmosphere": [
+    "natural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public forest; access arrangements not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-030."
+  },
+  {
+   "id": "dz-algiers-fort-l-empereur",
+   "name": "Fort l'Empereur (Bordj Moulay Hassan)",
+   "name_alt": {
+    "fr": "Fort l'Empereur"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "El Biar",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman citadel on the El Biar heights with its surrounding woods, both classified on the Ministry's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Access unknown; may be restricted. Visible from outside.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-032 and 16-033."
+  },
+  {
+   "id": "dz-algiers-sidi-fredj-roman-ruins",
+   "name": "Sidi Fredj Roman ruins and forest",
+   "name_alt": {
+    "fr": "Vestiges romains et forêt de Sidi Fredj"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Staouéli (Sidi Fredj)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "nature_park"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Roman remains at the north-west tip of the Sidi Fredj peninsula, with the adjoining classified Sidi Fredj forest.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-035 and 16-058."
+  },
+  {
+   "id": "dz-algiers-bordj-polignac",
+   "name": "Bordj Polignac",
+   "name_alt": {
+    "fr": "Bordj Polignac"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bouzaréah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman-era bordj in Bouzaréah, classified with its setting on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Access unknown.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-037 and 16-038."
+  },
+  {
+   "id": "dz-algiers-sidi-madjouba",
+   "name": "Sidi Madjouba mosque, marabouts and cemetery",
+   "name_alt": {
+    "fr": "Mosquée et marabouts de Sidi Madjouba"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bouzaréah",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified mosque, marabouts and cemetery of Sidi Madjouba in Bouzaréah, on the Ministry's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-039 and 16-040."
+  },
+  {
+   "id": "dz-algiers-villa-abdelatif",
+   "name": "Villa Abdelatif",
+   "name_alt": {
+    "fr": "Villa Abd-el-Tif"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi M'Hamed (Hamma)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Moorish villa above the Hamma, on the Ministry of Culture's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-047."
+  },
+  {
+   "id": "dz-algiers-villa-mahieddine",
+   "name": "Villa Mahieddine",
+   "name_alt": {
+    "fr": "Villa Mahieddine"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Ottoman-period villa and grounds in Sidi M'Hamed, on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-048 and 16-050."
+  },
+  {
+   "id": "dz-algiers-parc-de-la-liberte",
+   "name": "Parc de la Liberté",
+   "name_alt": {
+    "fr": "Parc de la Liberté (ex-parc de Galland)"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Classified public park in central Algiers, on the Ministry of Culture's list of protected sites.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "couples",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public park; opening hours not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "walk": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-052."
+  },
+  {
+   "id": "dz-algiers-cap-caxine-lighthouse",
+   "name": "Cap Caxine lighthouse",
+   "name_alt": {
+    "fr": "Phare du Cap Caxine"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Hammamet (Cap Caxine)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [
+    "heritage"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": "c7d878e6-9dd6-4c90-a66c-bd73591685c1",
+   "short_reason": "Classified 19th-century lighthouse on Cap Caxine, west of Algiers, on the Ministry's protected list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Lighthouse interior access unknown; the headland is visible from the coast road.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true,
+    "view": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-055 (listed under Sidi M'Hamed on the page)."
+  },
+  {
+   "id": "dz-algiers-bordj-el-kiffan-fort",
+   "name": "Bordj El Kiffan Turkish fort (Fort de l'Eau)",
+   "name_alt": {
+    "fr": "Fort turc de Bordj El Kiffan"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bordj El Kiffan",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "18th-century Ottoman coastal fort that gave Bordj El Kiffan (Fort de l'Eau) its name, classified on the Ministry's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Access unknown.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_kiffan",
+     "url": "https://en.wikipedia.org/wiki/Bordj_El_Kiffan",
+     "title": "Bordj El Kiffan (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_kiffan"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-056 lists it under Bordj El Bahri."
+  },
+  {
+   "id": "dz-algiers-el-oumma-mosque",
+   "name": "El Oumma Mosque",
+   "name_alt": {
+    "fr": "Mosquée El Oumma"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Bologhine",
+   "address": null,
+   "location": {
+    "lat": 36.80667,
+    "lng": 3.04167,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mosque in Bologhine on the Ministry of Culture's list of protected property.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-algiers-grande-poste",
+   "name": "Grande Poste d'Alger",
+   "name_alt": {
+    "fr": "Grande Poste d'Alger"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Alger Centre",
+   "address": null,
+   "location": {
+    "lat": 36.7731,
+    "lng": 3.0594,
+    "precision": "exact",
+    "source_id": "wp_poste"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "museum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": "e25c4573-5c65-4404-9b42-a2aa0e8bb583",
+   "short_reason": "Neo-Moorish central post office of 1910 by Voinot and Toudoire, turned into a museum by the state in 2015; a protected monument at the heart of Algiers.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Museum opening hours not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wp_poste",
+     "url": "https://en.wikipedia.org/wiki/Grande_Poste_d%27Alger",
+     "title": "Grande Poste d'Alger (Wikipedia)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist",
+      "wp_poste"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wp_poste"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 16-061. Existing algiers.json has 'Grande Poste café terraces' (cafés around it), not the building."
+  },
+  {
+   "id": "dz-algiers-amiraute-penon",
+   "name": "Admiralty of Algiers (Peñón) – gates and fountain",
+   "name_alt": {
+    "fr": "Amirauté d'Alger (Peñon)"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Casbah-Oued Koriche (port)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Classified Turkish Arsenal gate, Peñón gate and Admiralty fountain on the old Peñón islet at the port of Algiers.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Inside the naval Admiralty area; access likely restricted. Visible from the port side.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 16-021, 16-022 and 16-024."
+  },
+  {
+   "id": "dz-algiers-beni-messous-megaliths",
+   "name": "Beni Messous megalithic tombs",
+   "name_alt": {
+    "fr": "Nécropole mégalithique de Beni Messous"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Algiers",
+   "neighbourhood": "Beni Messous",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Protohistoric tombs and megaliths on the Beni Messous plateau, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 16-041."
+  }
+ ]
+}

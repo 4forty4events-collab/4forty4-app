@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-31",
  "note": "Index of permanent evening/nightlife venues. Full records live in places/algeria/{city}.json under the same id.",
- "count": 97,
+ "count": 102,
  "records": [
   {
    "id": "dz-algiers-sheraton-1001-nuits",
@@ -705,6 +705,62 @@
    ]
   },
   {
+   "id": "dz-algiers-sofitel-infinite-pool-lounge",
+   "name": "Infinite Pool Lounge (Sofitel Algiers Hamma Garden)",
+   "city": "algiers",
+   "neighbourhood": "Belouizdad (Hamma)",
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://sofitel.accor.com/en/hotels/1540.html",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.747,
+    "lng": 3.074,
+    "precision": "approximate"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "non-guest access",
+    "prices",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://sofitel.accor.com/en/hotels/1540.html"
+   ]
+  },
+  {
    "id": "dz-algiers-larq-restaurant-lounge-hydra",
    "name": "L'ARQ Restaurant & Lounge",
    "city": "algiers",
@@ -827,6 +883,62 @@
    "source_urls": [
     "https://evendo.com/locations/algeria/algiers/el-madania/nightclub/l-amiral-night-club",
     "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-algiers-holiday-inn-llb-lobby-lounge",
+   "name": "LLB Lobby Lounge Bar (Holiday Inn Chéraga Tower)",
+   "city": "algiers",
+   "neighbourhood": "Chéraga",
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 2.958,
+    "precision": "approximate"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "non-guest access",
+    "prices",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://www.ihg.com/holidayinn/hotels/gb/en/cheraga-alger/algct/hoteldetail"
    ]
   },
   {
@@ -1090,7 +1202,7 @@
     "maps": null,
     "booking": null
    },
-   "existing_venue_id": null,
+   "existing_venue_id": "85d37a44-5452-4683-bdd9-ecd244f31922",
    "location": {
     "lat": 36.768,
     "lng": 2.874,
@@ -1107,7 +1219,9 @@
     "images (none licensed found)"
    ],
    "source_urls": [
-    "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining"
+    "https://www.marriott.com/en-us/hotels/algsi-sheraton-club-des-pins-resort/dining",
+    "https://es.restaurantguru.com/Rouiba",
+    "https://es.restaurantguru.com/Staoueli"
    ]
   },
   {
@@ -1510,6 +1624,62 @@
    ]
   },
   {
+   "id": "dz-algiers-residence-inn-the-hub-bar",
+   "name": "The Hub Bar (Residence Inn Bab Ezzouar)",
+   "city": "algiers",
+   "neighbourhood": "Bab Ezzouar",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.722,
+    "lng": 3.184,
+    "precision": "approximate"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "non-guest access",
+    "prices",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi"
+   ]
+  },
+  {
    "id": "dz-algiers-el-djazair-bar-el-dey",
    "name": "Bar El Dey (Hôtel El Djazaïr)",
    "city": "algiers",
@@ -1870,6 +2040,62 @@
    "source_urls": [
     "https://www.tripadvisor.com/Attraction_Review-g293718-d3552828-Reviews-Havana_Club-Algiers_Algiers_Province.html",
     "https://www.tripadvisor.com/Attractions-g293718-Activities-c20-Algiers_Algiers_Province.html"
+   ]
+  },
+  {
+   "id": "dz-algiers-hilton-kantara-bar",
+   "name": "Kantara (Hilton Alger)",
+   "city": "algiers",
+   "neighbourhood": "El Mohammadia (Pins Maritimes)",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.735,
+    "lng": 3.123,
+    "precision": "approximate"
+   },
+   "confidence": "low",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "non-guest access",
+    "prices",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://www.cvent.com/venues/algiers/hotel/hilton-alger/venue-7209a76f-b730-47b3-9350-f084e8acd921"
    ]
   },
   {
@@ -4571,6 +4797,62 @@
    "source_urls": [
     "https://evendo.com/locations/algeria/oran-coast/best-bars",
     "https://www.jarniascyril.com/expatriation/guide-installation-algeria-expatriate/algeria-nightlife-where-to-go-out/"
+   ]
+  },
+  {
+   "id": "dz-oran-four-points-lotus-lounge",
+   "name": "Lotus Lounge (Four Points by Sheraton Oran)",
+   "city": "oran",
+   "neighbourhood": "Hai Seddikia",
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi",
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 35.711,
+    "lng": -0.588,
+    "precision": "approximate"
+   },
+   "confidence": "medium",
+   "operating_status": "operating",
+   "last_verified": "2026-12-31",
+   "needs_verification": [
+    "opening hours",
+    "non-guest access",
+    "prices",
+    "exact coordinates"
+   ],
+   "source_urls": [
+    "https://www.marriott.com/en-gb/destinations/algeria/hotels-with-restaurant.mi"
    ]
   },
   {

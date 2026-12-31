@@ -102,6 +102,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-algiers-sheraton-le-tassili",
+     "score": 0.5587,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-algiers-club-gentleman-bordj-el-kiffan",
      "score": 0.5575,
      "components": {
@@ -112,7 +125,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Bar and grill in Bordj El Kiffan named among the capital’s restaurant-lounges with music and dancing.",
-     "rank": 8
+     "rank": 9
     },
     {
      "place_id": "dz-algiers-tamtam-sidi-fredj",
@@ -125,19 +138,6 @@
       "evidence_depth": 0.35
      },
      "reason": "Summer pool-and-lounge club at Sidi Fredj with a private pool and high-end loungers, aimed at couples and friends.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-algiers-sheraton-le-tassili",
-     "score": 0.5062,
-     "components": {
-      "fit": 0.6,
-      "aesthetic": 0.2,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.475
-     },
-     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
      "rank": 10
     }
    ]
@@ -242,6 +242,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-algiers-sheraton-le-tassili",
+     "score": 0.6462,
+     "components": {
+      "fit": 0.85,
+      "aesthetic": 0.2,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.825
+     },
+     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-algiers-golden-tulip-360-rooftop",
      "score": 0.6404,
      "components": {
@@ -252,7 +265,7 @@
       "evidence_depth": 0.475
      },
      "reason": "Hotel rooftop near the Algiers Opera with panoramic views, light bites and mocktails — an option before or after a show.",
-     "rank": 8
+     "rank": 9
     },
     {
      "place_id": "dz-algiers-marriott-champions-tavern",
@@ -265,7 +278,7 @@
       "evidence_depth": 0.65
      },
      "reason": "Sports bar of the Marriott showing the day's big matches, open until 01:00 every night.",
-     "rank": 9
+     "rank": 10
     },
     {
      "place_id": "dz-algiers-le-tantra",
@@ -278,7 +291,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Lounge-restaurant near the Martyrs' Memorial with plush sofas, French-Mediterranean cooking and a long wine list.",
-     "rank": 10
+     "rank": 11
     },
     {
      "place_id": "dz-algiers-seasons-rooftop-hydra",
@@ -291,19 +304,6 @@
       "evidence_depth": 0.175
      },
      "reason": "Third-floor café terrace in Hydra with a panoramic city view, serving brunch, set lunches and desserts until 23:00.",
-     "rank": 11
-    },
-    {
-     "place_id": "dz-algiers-sheraton-le-tassili",
-     "score": 0.5938,
-     "components": {
-      "fit": 0.85,
-      "aesthetic": 0.2,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.475
-     },
-     "reason": "Algerian and Middle Eastern dinner restaurant where the resort lists a live band and a belly dancer.",
      "rank": 12
     }
    ]
@@ -460,16 +460,16 @@
      "rank": 11
     },
     {
-     "place_id": "dz-oran-le-qg-lounge",
-     "score": 0.4775,
+     "place_id": "dz-oran-four-points-lotus-lounge",
+     "score": 0.4962,
      "components": {
       "fit": 0.5,
       "aesthetic": 0.3,
       "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 0.7,
-      "evidence_depth": 0.35
+      "evidence_depth": 0.475
      },
-     "reason": "Lounge and tea house in Bir El Djir named in Oran's lounge scene by a 2026 nightlife guide.",
+     "reason": "Bar-lounge at the Four Points by Sheraton Oran, named on Marriott's Algeria page.",
      "rank": 12
     }
    ]
@@ -561,6 +561,19 @@
      "rank": 6
     },
     {
+     "place_id": "dz-oran-four-points-lotus-lounge",
+     "score": 0.5312,
+     "components": {
+      "fit": 0.6,
+      "aesthetic": 0.3,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Bar-lounge at the Four Points by Sheraton Oran, named on Marriott's Algeria page.",
+     "rank": 7
+    },
+    {
      "place_id": "dz-oran-le-qg-lounge",
      "score": 0.5125,
      "components": {
@@ -571,19 +584,6 @@
       "evidence_depth": 0.35
      },
      "reason": "Lounge and tea house in Bir El Djir named in Oran's lounge scene by a 2026 nightlife guide.",
-     "rank": 7
-    },
-    {
-     "place_id": "dz-oran-le-modjo-lounge",
-     "score": 0.5125,
-     "components": {
-      "fit": 0.6,
-      "aesthetic": 0.3,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.35
-     },
-     "reason": "Lounge-restaurant open from 14:00 to 03:00 daily, part of the lounge scene listed in a 2026 nightlife guide.",
      "rank": 8
     }
    ]
@@ -779,16 +779,16 @@
      "rank": 14
     },
     {
-     "place_id": "dz-constantine-nabeul-tunisien",
-     "score": 0.5087,
+     "place_id": "dz-oran-le-petit-chalet-ain-franin",
+     "score": 0.5275,
      "components": {
-      "fit": 0.35,
-      "aesthetic": 0.35,
+      "fit": 0.5,
+      "aesthetic": 0.5,
       "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 0.7,
-      "evidence_depth": 0.825
+      "evidence_depth": 0.35
      },
-     "reason": "Tunisian restaurant known on Tripbase for fish couscous, brik and panoramic views over the new bridge and the city.",
+     "reason": "Seaside fish and seafood restaurant at Aïn Franin, east of Oran, that Petit Futé rates worth the trip for a day out.",
      "rank": 15
     }
    ]
@@ -1004,8 +1004,34 @@
    "scope": "national",
    "criteria": "Rooftop venues or places flagged with a rooftop moment.",
    "evidence_strength": "moderate",
-   "count": 6,
+   "count": 7,
    "items": [
+    {
+     "place_id": "dz-algiers-golden-tulip-opera-alger-hotel",
+     "score": 0.7775,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Ouled Fayet hotel with The Tulip restaurant and a 360° rooftop with panoramic views.",
+     "rank": 1
+    },
+    {
+     "place_id": "dz-oran-four-points-oran-hotel",
+     "score": 0.7775,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.65
+     },
+     "reason": "Hotel with a rooftop pool, spa, ocean-view restaurant and the Lotus Lounge; Le Cliff and Café Cosy are its outlets.",
+     "rank": 2
+    },
     {
      "place_id": "dz-oran-sky-lounge-by-liberte",
      "score": 0.7725,
@@ -1017,7 +1043,7 @@
       "evidence_depth": 0.7
      },
      "reason": "Rooftop lounge on the Hôtel Liberté with panoramic views over Oran and the port, cocktails and light bites, open until 02:30.",
-     "rank": 1
+     "rank": 3
     },
     {
      "place_id": "dz-algiers-lamaraz-arts-hotel-rooftop",
@@ -1030,7 +1056,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Art-themed hotel whose guests single out its rooftop dining and views.",
-     "rank": 2
+     "rank": 4
     },
     {
      "place_id": "dz-algiers-olya-rooftop-ralf",
@@ -1043,7 +1069,7 @@
       "evidence_depth": 0.65
      },
      "reason": "Hotel rooftop with a panoramic city view and music every evening: DJ and saxophone Mon–Tue, live music on Thursdays.",
-     "rank": 3
+     "rank": 5
     },
     {
      "place_id": "dz-algiers-diamond-lounge-el-biar",
@@ -1056,20 +1082,7 @@
       "evidence_depth": 0.525
      },
      "reason": "Alcohol-free rooftop lounge in El Biar known for city views at dusk, fruit drinks, shisha and burgers.",
-     "rank": 4
-    },
-    {
-     "place_id": "dz-algiers-golden-tulip-360-rooftop",
-     "score": 0.6929,
-     "components": {
-      "fit": 0.8,
-      "aesthetic": 0.667,
-      "aesthetic_basis": "scored",
-      "confidence": 0.7,
-      "evidence_depth": 0.475
-     },
-     "reason": "Hotel rooftop near the Algiers Opera with panoramic views, light bites and mocktails — an option before or after a show.",
-     "rank": 5
+     "rank": 6
     },
     {
      "place_id": "dz-oran-rooftop-hotel-melissa",
@@ -1082,7 +1095,7 @@
       "evidence_depth": 0.35
      },
      "reason": "Alcohol-free rooftop café on the hotel's 11th and top floor with a 360° view over the city and the sea; crêpes, fresh juice, music evenings and big-screen matches.",
-     "rank": 6
+     "rank": 7
     }
    ]
   },
@@ -2543,6 +2556,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-algiers-sheraton-club-des-pins-resort",
+     "score": 0.8037,
+     "components": {
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 1.0,
+      "evidence_depth": 0.825
+     },
+     "reason": "Seafront resort with a private beach, seasonal pools and several restaurants including La Dorade, Le Tassili and the 1001 Nuits club.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-oran-latitude-35-meridien",
      "score": 0.7925,
      "components": {
@@ -2553,20 +2579,20 @@
       "evidence_depth": 0.825
      },
      "reason": "Chill-out bar on the Méridien's sea-view terrace serving specialty coffee, wine and cocktails, open late; the cliff-top hotel looks over the Mediterranean.",
-     "rank": 8
+     "rank": 9
     },
     {
-     "place_id": "dz-algiers-le-bardo-restaurant",
-     "score": 0.7871,
+     "place_id": "dz-oran-four-points-oran-hotel",
+     "score": 0.7775,
      "components": {
-      "fit": 0.833,
-      "aesthetic": 0.667,
-      "aesthetic_basis": "scored",
+      "fit": 0.8,
+      "aesthetic": 0.6,
+      "aesthetic_basis": "derived_from_category_and_moments",
       "confidence": 1.0,
-      "evidence_depth": 0.525
+      "evidence_depth": 0.65
      },
-     "reason": "Smart, romantic dining room serving traditional Algerian cuisine with a modern touch and an Algerian wine list, near the Bardo Museum.",
-     "rank": 9
+     "reason": "Hotel with a rooftop pool, spa, ocean-view restaurant and the Lotus Lounge; Le Cliff and Café Cosy are its outlets.",
+     "rank": 10
     },
     {
      "place_id": "dz-tlemcen-renaissance-tlemcen-hotel",
@@ -2579,7 +2605,7 @@
       "evidence_depth": 0.825
      },
      "reason": "Marriott hotel on the Lalla Setti plateau with Arabesque, Alcazar, the Hawzi lobby café-bar, a pool bar and an Ibiza-inspired nightclub.",
-     "rank": 10
+     "rank": 11
     },
     {
      "place_id": "dz-annaba-sheraton-hotel",
@@ -2592,19 +2618,6 @@
       "evidence_depth": 0.65
      },
      "reason": "Annaba's largest and newest hotel, home to the 19th-floor Al Pesto, the all-day Feast, a pool bar and the Hugo Lounge Bar with a DJ.",
-     "rank": 11
-    },
-    {
-     "place_id": "dz-oran-les-ambassadeurs-royal-hotel",
-     "score": 0.6887,
-     "components": {
-      "fit": 0.775,
-      "aesthetic": 0.55,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.7
-     },
-     "reason": "The Royal Hotel's gourmet room, mixing local know-how with international dishes; reservations are recommended and it suits business dinners and family occasions.",
      "rank": 12
     }
    ]
@@ -3497,6 +3510,19 @@
      "rank": 2
     },
     {
+     "place_id": "dz-boumerdes-zemmouri-el-bahri-vestiges",
+     "score": 0.7875,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Medieval and Roman remains at Zemmouri El Bahri, classified on the Ministry of Culture's list and cited in the wilaya monograph.",
+     "rank": 3
+    },
+    {
      "place_id": "dz-boumerdes-les-salines",
      "score": 0.75,
      "components": {
@@ -3507,7 +3533,7 @@
       "evidence_depth": 0.825
      },
      "reason": "Undeveloped sand-and-stone beach at Les Salines on the Dellys–Afir coast, one of the best-rated in the wilaya on Beachsearcher (8.4).",
-     "rank": 3
+     "rank": 4
     },
     {
      "place_id": "dz-boumerdes-plage-hadjeret-ezzaouche",
@@ -3520,7 +3546,33 @@
       "evidence_depth": 0.65
      },
      "reason": "Dellys beach that the commune lists as authorised for swimming, also listed by Sandee.",
-     "rank": 4
+     "rank": 5
+    },
+    {
+     "place_id": "dz-boumerdes-plage-foret-du-sahel-beach",
+     "score": 0.7238,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Beach in Zemmouri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+     "rank": 6
+    },
+    {
+     "place_id": "dz-boumerdes-plage-sidi-el-kheither-beach",
+     "score": 0.7238,
+     "components": {
+      "fit": 0.825,
+      "aesthetic": 0.65,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.65
+     },
+     "reason": "Beach in Boudouaou El Bahri listed among the wilaya's beaches authorised for swimming; a summer swimming spot.",
+     "rank": 7
     },
     {
      "place_id": "dz-boumerdes-seafront",
@@ -3533,7 +3585,7 @@
       "evidence_depth": 0.525
      },
      "reason": "The city-centre promenade along a 2 km sandy beach, refreshed in 2024, lined with ice-cream shops, pizzerias and restaurants and busy on summer evenings.",
-     "rank": 5
+     "rank": 8
     },
     {
      "place_id": "dz-boumerdes-central-beach",
@@ -3546,7 +3598,7 @@
       "evidence_depth": 0.525
      },
      "reason": "Wide, shallow sandy beach in the city centre with showers, loungers, a café and lifeguards in season.",
-     "rank": 6
+     "rank": 9
     },
     {
      "place_id": "dz-boumerdes-zemmouri-el-bahri",
@@ -3559,45 +3611,6 @@
       "evidence_depth": 0.525
      },
      "reason": "Popular seaside resort, formerly Courbet Marine, with tourist complexes and a recreational forest close to the sea.",
-     "rank": 7
-    },
-    {
-     "place_id": "dz-boumerdes-corso-forest",
-     "score": 0.705,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.525
-     },
-     "reason": "Pine forest just over 2 ha with 600 m of beach frontage 3 km west of Boumerdès, with paths, play areas and pony rides.",
-     "rank": 8
-    },
-    {
-     "place_id": "dz-boumerdes-port-of-dellys",
-     "score": 0.705,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.525
-     },
-     "reason": "Fishing and commercial port below the casbah, with an old Turkish harbour under Cap Bengut.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-boumerdes-cap-djinet",
-     "score": 0.705,
-     "components": {
-      "fit": 0.825,
-      "aesthetic": 0.65,
-      "aesthetic_basis": "derived_from_category_and_moments",
-      "confidence": 0.7,
-      "evidence_depth": 0.525
-     },
-     "reason": "Cape about 50 km east of Algiers with a fishing port and wild beaches.",
      "rank": 10
     }
    ]
@@ -4643,6 +4656,19 @@
      "rank": 7
     },
     {
+     "place_id": "dz-tipaza-ruines-trois-ilots",
+     "score": 0.7612,
+     "components": {
+      "fit": 0.9,
+      "aesthetic": 0.8,
+      "aesthetic_basis": "derived_from_category_and_moments",
+      "confidence": 0.7,
+      "evidence_depth": 0.475
+     },
+     "reason": "Roman ruins on the headland known as Les Trois Îlots near Cherchell, classified in 1982.",
+     "rank": 8
+    },
+    {
      "place_id": "dz-tipaza-museum",
      "score": 0.7587,
      "components": {
@@ -4653,7 +4679,7 @@
       "evidence_depth": 0.525
      },
      "reason": "Museum opened in 1955 a short walk from the ruins, showing Roman and Byzantine finds and villa mosaics.",
-     "rank": 8
+     "rank": 9
     },
     {
      "place_id": "dz-tipaza-cherchell-museum",
@@ -4666,19 +4692,6 @@
       "evidence_depth": 0.525
      },
      "reason": "Museum of ancient Caesarea, Juba II's capital, holding some of the finest Greek and Roman statues and mosaics found in Africa; 20 km west of Tipaza.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-tipaza-mount-chenoua",
-     "score": 0.7567,
-     "components": {
-      "fit": 0.917,
-      "aesthetic": 0.833,
-      "aesthetic_basis": "scored",
-      "confidence": 0.7,
-      "evidence_depth": 0.35
-     },
-     "reason": "The massif west of Tipaza, with trails to the summit taking a few hours and coastal views; its foothills suit cycling.",
      "rank": 10
     }
    ]
@@ -4972,46 +4985,60 @@
    "count": 15,
    "items": [
     {
-     "city": "constantine",
-     "score": 1.0,
-     "high_confidence_sights": 13,
-     "hotels_recorded": 3,
-     "dining_recorded": 20,
-     "anchor_place_ids": [
-      "dz-constantine-sidi-mcid-bridge",
-      "dz-constantine-mellah-slimane-footbridge",
-      "dz-constantine-monument-aux-morts",
-      "dz-constantine-rhumel-gorges"
-     ],
-     "rank": 1
-    },
-    {
-     "city": "tlemcen",
-     "score": 1.0,
-     "high_confidence_sights": 15,
-     "hotels_recorded": 5,
-     "dining_recorded": 25,
-     "anchor_place_ids": [
-      "dz-tlemcen-great-mosque",
-      "dz-tlemcen-sidi-boumediene",
-      "dz-tlemcen-mansourah",
-      "dz-tlemcen-lalla-setti-plateau"
-     ],
-     "rank": 2
-    },
-    {
      "city": "annaba",
-     "score": 0.88,
+     "score": 1.0,
      "high_confidence_sights": 13,
      "hotels_recorded": 6,
-     "dining_recorded": 2,
+     "dining_recorded": 9,
      "anchor_place_ids": [
       "dz-annaba-basilica-saint-augustine",
       "dz-annaba-seraidi-village",
       "dz-annaba-corniche",
       "dz-annaba-cap-de-garde-lighthouse"
      ],
+     "rank": 1
+    },
+    {
+     "city": "constantine",
+     "score": 1.0,
+     "high_confidence_sights": 15,
+     "hotels_recorded": 5,
+     "dining_recorded": 28,
+     "anchor_place_ids": [
+      "dz-constantine-sidi-mcid-bridge",
+      "dz-constantine-mellah-slimane-footbridge",
+      "dz-constantine-monument-aux-morts",
+      "dz-constantine-rhumel-gorges"
+     ],
+     "rank": 2
+    },
+    {
+     "city": "tlemcen",
+     "score": 1.0,
+     "high_confidence_sights": 15,
+     "hotels_recorded": 5,
+     "dining_recorded": 28,
+     "anchor_place_ids": [
+      "dz-tlemcen-great-mosque",
+      "dz-tlemcen-sidi-boumediene",
+      "dz-tlemcen-mansourah",
+      "dz-tlemcen-lalla-setti-plateau"
+     ],
      "rank": 3
+    },
+    {
+     "city": "oran",
+     "score": 0.94,
+     "high_confidence_sights": 9,
+     "hotels_recorded": 6,
+     "dining_recorded": 46,
+     "anchor_place_ids": [
+      "dz-oran-santa-cruz-fort",
+      "dz-oran-santa-cruz-chapel",
+      "dz-oran-canastel-forest",
+      "dz-oran-front-de-mer"
+     ],
+     "rank": 4
     },
     {
      "city": "ghardaia",
@@ -5025,7 +5052,7 @@
       "dz-ghardaia-ksar-beni-isguen",
       "dz-ghardaia-bordj-boulila"
      ],
-     "rank": 4
+     "rank": 5
     },
     {
      "city": "bejaia",
@@ -5038,20 +5065,6 @@
       "dz-bejaia-cap-carbon-lighthouse",
       "dz-bejaia-pic-des-singes",
       "dz-bejaia-fort-gouraya"
-     ],
-     "rank": 5
-    },
-    {
-     "city": "oran",
-     "score": 0.807,
-     "high_confidence_sights": 9,
-     "hotels_recorded": 1,
-     "dining_recorded": 43,
-     "anchor_place_ids": [
-      "dz-oran-santa-cruz-fort",
-      "dz-oran-santa-cruz-chapel",
-      "dz-oran-canastel-forest",
-      "dz-oran-front-de-mer"
      ],
      "rank": 6
     },
@@ -5101,7 +5114,7 @@
      "city": "boumerdes",
      "score": 0.46,
      "high_confidence_sights": 1,
-     "hotels_recorded": 3,
+     "hotels_recorded": 5,
      "dining_recorded": 20,
      "anchor_place_ids": [
       "dz-boumerdes-casbah-of-dellys"
@@ -5182,7 +5195,7 @@
    "scope": "per_city_dynamic",
    "criteria": "Computed at request time: candidates with published hours that are open between now+30min and now+3h, in the user's city, plus events from events/ and nightlife/recurring-events.json happening tonight; ranked by the same score with fit = 0.6 + 0.2 late_close + 0.2 live_music/dj. Static list below is only the candidate pool (places with published hours).",
    "evidence_strength": "moderate",
-   "count": 120,
+   "count": 121,
    "candidate_place_ids": [
     "dz-algiers-sofitel-bar-oasis",
     "dz-algiers-sheraton-1001-nuits",
@@ -5214,6 +5227,7 @@
     "dz-algiers-sapori-casbah",
     "dz-algiers-mikawsen-el-biar",
     "dz-algiers-masagran-el-biar",
+    "dz-algiers-sheraton-le-cafe",
     "dz-annaba-hugo-lounge-bar",
     "dz-annaba-al-pesto",
     "dz-annaba-feast",

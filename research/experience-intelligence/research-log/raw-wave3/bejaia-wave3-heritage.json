@@ -1,0 +1,1320 @@
+{
+ "city": "bejaia",
+ "city_name": "Béjaïa",
+ "wilaya": "Béjaïa",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 heritage stream: official protected-property lists (Ministry of Culture LBCP PDFs for Annaba, Constantine, Tipasa; Ministry 2019 list as reproduced on Wikipedia for other wilayas), UNESCO tentative lists, wilaya monograph and university heritage studies. Visitor access mostly unconfirmed.",
+ "records": [
+  {
+   "id": "dz-bejaia-roman-cisterns",
+   "name": "Roman cisterns of Béjaïa",
+   "name_alt": {
+    "fr": "Citernes romaines de Béjaïa"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa (old town)",
+   "address": null,
+   "location": {
+    "lat": 36.75694,
+    "lng": 5.08361,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Roman cisterns of ancient Saldae in Béjaïa's old town, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 06-012."
+  },
+  {
+   "id": "dz-bejaia-mihrab-ibn-tumart",
+   "name": "Mihrab of the Ibn Tumart mosque (Mellala)",
+   "name_alt": {
+    "fr": "Mihrab de la mosquée d'Ibn Toumert"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Oued Ghir (Mellala)",
+   "address": null,
+   "location": {
+    "lat": 36.71361,
+    "lng": 5.02056,
+    "precision": "exact",
+    "source_id": "wlist"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mihrab of the mosque associated with Ibn Tumart, founder of the Almohad movement, classified on the Ministry's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price"
+    ]
+   },
+   "notes": "Ministry entry 06-010."
+  },
+  {
+   "id": "dz-bejaia-lassouar-citadel",
+   "name": "Lassouar citadel",
+   "name_alt": {
+    "fr": "Citadelle de Lassouar"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "El Kseur",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Medieval citadel at Lassouar near El Kseur, classified on the Ministry of Culture's list.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entry 06-011 (attributed there to the Zayyanids)."
+  },
+  {
+   "id": "dz-bejaia-corniches-tichy-aokas-souk-el-tenine",
+   "name": "Classified corniches of Tichy, Aokas and Souk El Tenine",
+   "name_alt": {
+    "fr": "Corniches de Tichy, Aokas et Souk El Ténine"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Tichy / Aokas / Souk El Tenine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Coastal corniche landscapes east of Béjaïa, each classified as a protected site on the Ministry of Culture's list.",
+   "atmosphere": [
+    "natural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families",
+    "tourists",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public coast road.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true,
+    "nature": true,
+    "sunset": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "wlist",
+     "url": "https://en.wikipedia.org/wiki/List_of_cultural_assets_of_Algeria",
+     "title": "List of cultural assets of Algeria (Wikipedia; reproduces the Ministry of Culture list of Sept 2019)",
+     "type": "wiki",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "wlist"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "wlist"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": "Ministry entries 06-005, 06-006, 06-007."
+  },
+  {
+   "id": "dz-bejaia-bab-el-bounoud",
+   "name": "Bab El Bounoud gate",
+   "name_alt": {
+    "fr": "Bab El Bounoud"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "City gate of Béjaïa listed among the classified monuments of the city in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-fort-abdelkader",
+   "name": "Fort Abdelkader monumental ensemble",
+   "name_alt": {
+    "fr": "Ensemble monumental du Fort Abdelkader"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Fortified ensemble in Béjaïa listed among the city's classified monuments in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-sidi-el-mouhoub-mosque",
+   "name": "Sidi El Mouhoub Mosque",
+   "name_alt": {
+    "fr": "Mosquée Sidi El Mouhoub"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mosque in Béjaïa listed among the city's classified monuments in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Active place of worship; access for non-Muslim visitors and outside prayer times not confirmed.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-koubba-sidi-touati",
+   "name": "Koubba of Sidi Touati",
+   "name_alt": {
+    "fr": "Koubba Sidi Touati"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Domed shrine of Sidi Touati, listed among Béjaïa's classified monuments in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-fort-lemercier",
+   "name": "Fort Lemercier",
+   "name_alt": {
+    "fr": "Fort Lemercier"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Fort in Béjaïa listed among the classified monuments of the city in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-plateau-des-ruines",
+   "name": "Plateau des Ruines",
+   "name_alt": {
+    "fr": "Plateau des Ruines"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Hill site in Béjaïa listed among the city's classified sites in a University of Béjaïa study.",
+   "atmosphere": [
+    "historic"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-anse-de-tamlaht",
+   "name": "Tamlaht cove",
+   "name_alt": {
+    "fr": "Anse de Tamlaht"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Coastal cove listed among Béjaïa's classified natural sites in a University of Béjaïa study.",
+   "atmosphere": [
+    "natural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "dz-bejaia-cap-bouak",
+   "name": "Cap Bouak",
+   "name_alt": {
+    "fr": "Cap Bouak"
+   },
+   "record_type": "natural_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Headland listed among Béjaïa's classified natural sites in a University of Béjaïa study.",
+   "atmosphere": [
+    "natural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": "Public access not confirmed by the source; check locally before visiting.",
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "Not assessed: no photos or visual descriptions reviewed in this pass"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "ubej",
+     "url": "https://univ-bejaia.dz/jspui/bitstream/123456789/23497/1/%c3%89valuation%20de%20la%20m%c3%a9diatisation%20des%20monuments%20et%20sites%20class%c3%a9s%20%c3%a0%20Bejaia.pdf",
+     "title": "Université de Béjaïa – Évaluation de la médiatisation des monuments et sites classés à Béjaïa (thesis)",
+     "type": "publication",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "ubej"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "ubej"
+     ],
+     "note": "Category from the nature of the listed property"
+    },
+    "location": {
+     "status": "unknown"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "visitor access",
+     "entry price",
+     "coordinates"
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

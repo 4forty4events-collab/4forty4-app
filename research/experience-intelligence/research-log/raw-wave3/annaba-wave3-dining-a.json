@@ -1,0 +1,6915 @@
+{
+ "city": "annaba",
+ "city_name": "Annaba",
+ "wilaya": "Annaba",
+ "generated": "2026-12-31",
+ "wave": 3,
+ "researcher_notes": "Wave 3 stream dining-a: dining venues harvested from directory list pages (Restaurant Guru city/commune lists, Winrouh category/occasion lists). Single-directory mentions are low confidence; places listed by both directories are medium. No coordinates collected; ratings kept as text in notes only.",
+ "records": [
+  {
+   "id": "dz-annaba-mtam-tbrqa",
+   "name": "مطعم طبرقة",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "tunisian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: tunisian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: tunisian. Rating text shown on list page — Restaurant Guru: 4.9 (769 votes).",
+   "name_alt": {
+    "ar": "مطعم طبرقة"
+   }
+  },
+  {
+   "id": "dz-annaba-restaurant-le-baroque",
+   "name": "Restaurant Le Baroque",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian",
+    "tunisian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: tunisian, italian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: tunisian, italian. Rating text shown on list page — Restaurant Guru: 4.8 (206 votes)."
+  },
+  {
+   "id": "dz-annaba-le-jasmin",
+   "name": "Le Jasmin",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza",
+    "traditional_algerian",
+    "algerian",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: pizza, grill, algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$); Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza, grill, algerian, traditional algerian. Rating text shown on list page — Restaurant Guru: 4.8 (384 votes); Winrouh: Excellent (6 avis)."
+  },
+  {
+   "id": "dz-annaba-restaurant-l-oscar",
+   "name": "Restaurant L'Oscar",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: european.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: european, restaurant. Rating text shown on list page — Restaurant Guru: 4.5 (138 votes); Winrouh: Bien (103 avis)."
+  },
+  {
+   "id": "dz-annaba-diyarbakir-turkish-restaurant",
+   "name": "Diyarbakir Turkish Restaurant",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "turkish"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: turkish.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: turkish. Rating text shown on list page — Restaurant Guru: 4.2 (118 votes)."
+  },
+  {
+   "id": "dz-annaba-thaisty-crousty-annaba",
+   "name": "Thaisty Crousty Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "thai"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: thai.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: thai. Rating text shown on list page — Restaurant Guru: 4.0 (69 votes)."
+  },
+  {
+   "id": "dz-annaba-restaurant-l-olivier",
+   "name": "Restaurant L'Olivier",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Seraïdi (Annaba); type shown: international.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: international. Rating text shown on list page — Restaurant Guru: 4.0 (237 votes)."
+  },
+  {
+   "id": "dz-annaba-bourek-annabi",
+   "name": "Bourek Annabi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: bourek, local.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: bourek, local. Rating text shown on list page — Restaurant Guru: 4.0 (162 votes)."
+  },
+  {
+   "id": "dz-annaba-mtam-sydy-bwsayd",
+   "name": "مطعم سيدي بوسعيد",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant, fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant, fast food. Rating text shown on list page — Restaurant Guru: 3.9 (18 votes).",
+   "name_alt": {
+    "ar": "مطعم سيدي بوسعيد"
+   }
+  },
+  {
+   "id": "dz-annaba-fiizo",
+   "name": "Fiizo",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$); Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: algerian, restaurant. Rating text shown on list page — Restaurant Guru: 3.7 (94 votes)."
+  },
+  {
+   "id": "dz-annaba-restaurant-la-marina",
+   "name": "Restaurant La Marina",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: 3.6 (75 votes)."
+  },
+  {
+   "id": "dz-annaba-chez-baby",
+   "name": "Chez Baby",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.6 (17 votes)."
+  },
+  {
+   "id": "dz-annaba-khaimat-ouled-azouz-khyma-awlad-azwz",
+   "name": "Khaimat Ouled Azouz خيمة اولاد عزوز",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant, traditional algerian. Rating text shown on list page — Restaurant Guru: 3.4 (59 votes); Winrouh: Bien (57 avis).",
+   "name_alt": {
+    "ar": "خيمة اولاد عزوز"
+   }
+  },
+  {
+   "id": "dz-annaba-pizzamania",
+   "name": "PizzaMania",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.4 (14 votes)."
+  },
+  {
+   "id": "dz-annaba-mtam-albyk",
+   "name": "مطعم البيك",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.4 (17 votes).",
+   "name_alt": {
+    "ar": "مطعم البيك"
+   }
+  },
+  {
+   "id": "dz-annaba-bourek-le-doyen",
+   "name": "Bourek Le Doyen",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: bourek.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: bourek. Rating text shown on list page — Restaurant Guru: 3.3 (24 votes)."
+  },
+  {
+   "id": "dz-annaba-draidi",
+   "name": "Draidi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: american fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: american fast food. Rating text shown on list page — Restaurant Guru: 3.2 (19 votes)."
+  },
+  {
+   "id": "dz-annaba-sultan-corniche",
+   "name": "Sultan Corniche",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Corniche",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Corniche (Annaba); type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (41 votes)."
+  },
+  {
+   "id": "dz-annaba-mega-pizza-saint-cloud",
+   "name": "Méga Pizza Saint Cloud",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Saint-Cloud",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Saint-Cloud (Annaba); type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 4.8 (461 votes)."
+  },
+  {
+   "id": "dz-annaba-zone-burgers",
+   "name": "Zone Burgers",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: burgers.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.6 (22 votes)."
+  },
+  {
+   "id": "dz-annaba-riz-os",
+   "name": "Riz'os",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes)."
+  },
+  {
+   "id": "dz-annaba-burger-corner",
+   "name": "Burger Corner",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: burgers, halal.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: burgers, halal. Rating text shown on list page — Restaurant Guru: 2.4 (32 votes)."
+  },
+  {
+   "id": "dz-annaba-texmex",
+   "name": "Texmex",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: tex-mex.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: tex-mex. Rating text shown on list page — Restaurant Guru: (16 votes)."
+  },
+  {
+   "id": "dz-annaba-kskad-lbnan",
+   "name": "كسكاد لبنان",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill",
+    "lebanese"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: grill (lebanese).",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: grill (lebanese). Rating text shown on list page — Restaurant Guru: (106 votes).",
+   "name_alt": {
+    "ar": "كسكاد لبنان"
+   }
+  },
+  {
+   "id": "dz-annaba-bar-restaurant-le-grand-bleu",
+   "name": "Bar Restaurant Le Grand Bleu",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant, bar.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant, bar. Rating text shown on list page — Restaurant Guru: 2.4 (30 votes)."
+  },
+  {
+   "id": "dz-annaba-the-chic-n",
+   "name": "The Chic'n",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (36 votes)."
+  },
+  {
+   "id": "dz-annaba-taco-tacos",
+   "name": "Taco Tacos",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (20 votes)."
+  },
+  {
+   "id": "dz-annaba-pizza-rio",
+   "name": "Pizza Rio",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes)."
+  },
+  {
+   "id": "dz-annaba-santiago-food",
+   "name": "Santiago Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: (8 votes)."
+  },
+  {
+   "id": "dz-annaba-bourek-amar-yezza",
+   "name": "Bourek Amar Yezza",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: bourek, pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: bourek, pizza. Rating text shown on list page — Restaurant Guru: 2.3 (96 votes)."
+  },
+  {
+   "id": "dz-annaba-american-snacks",
+   "name": "American Snacks",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.5 (20 votes)."
+  },
+  {
+   "id": "dz-annaba-red-pepper",
+   "name": "Red Pepper",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$); Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (193 votes)."
+  },
+  {
+   "id": "dz-annaba-burgista",
+   "name": "Burgista",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: burgers.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.2 (29 votes)."
+  },
+  {
+   "id": "dz-annaba-shwa-naym",
+   "name": "شواء نعيم",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: grill.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: grill. Rating text shown on list page — Restaurant Guru: 3.1 (15 votes).",
+   "name_alt": {
+    "ar": "شواء نعيم"
+   }
+  },
+  {
+   "id": "dz-annaba-quickline",
+   "name": "QuickLine",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.1 (57 votes)."
+  },
+  {
+   "id": "dz-annaba-planete-burger",
+   "name": "Planète Burger",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: burgers.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 3.0 (21 votes)."
+  },
+  {
+   "id": "dz-annaba-fast-food-sindbad",
+   "name": "Fast Food Sindbad",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 2.1 (46 votes)."
+  },
+  {
+   "id": "dz-annaba-patisserie-telepherique",
+   "name": "Pâtisserie Téléphérique",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: patisserie.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: patisserie. Rating text shown on list page — Restaurant Guru: (13 votes)."
+  },
+  {
+   "id": "dz-annaba-el-mexicano",
+   "name": "El Mexicano",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mexican"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: mexican.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: mexican. Rating text shown on list page — Restaurant Guru: (7 votes)."
+  },
+  {
+   "id": "dz-annaba-jaguar-food",
+   "name": "Jaguar Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Restaurant Guru: 3.6 (71 votes)."
+  },
+  {
+   "id": "dz-annaba-mega-pizza",
+   "name": "Méga Pizza",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 3.5 (553 votes)."
+  },
+  {
+   "id": "dz-annaba-gaadet-ezman",
+   "name": "Gaadet Ezman",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: traditional.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional. Rating text shown on list page — Restaurant Guru: 3.4 (33 votes)."
+  },
+  {
+   "id": "dz-annaba-poissonnerie-et-restaurant-el-bahja",
+   "name": "Poissonnerie et Restaurant El Bahja",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (46 votes)."
+  },
+  {
+   "id": "dz-annaba-msmka-mshawy-almyna",
+   "name": "مسمكة مشاوي الميناء",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Port",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Port (Annaba); type shown: seafood grill.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood grill. Rating text shown on list page — Restaurant Guru: (26 votes).",
+   "name_alt": {
+    "ar": "مسمكة مشاوي الميناء"
+   }
+  },
+  {
+   "id": "dz-annaba-restaurant-la-perle",
+   "name": "Restaurant La Perle",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (169 votes)."
+  },
+  {
+   "id": "dz-annaba-poissonnerie-l-avant-port",
+   "name": "Poissonnerie L'Avant Port",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Avant-port",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Avant-port (Annaba); type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. "
+  },
+  {
+   "id": "dz-annaba-poissonnerie-bouna",
+   "name": "Poissonnerie Bouna",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. "
+  },
+  {
+   "id": "dz-annaba-le-216",
+   "name": "Le 216",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 3.2 (120 votes)."
+  },
+  {
+   "id": "dz-annaba-petit-bleu",
+   "name": "Petit Bleu",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: mediterranean, algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: mediterranean, algerian. Rating text shown on list page — Restaurant Guru: (1 vote)."
+  },
+  {
+   "id": "dz-annaba-takoul-tahssel",
+   "name": "Takoul Tahssel",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (8 votes)."
+  },
+  {
+   "id": "dz-annaba-restaurant-mama-saliha",
+   "name": "Restaurant Mama Saliha",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (3 votes)."
+  },
+  {
+   "id": "dz-annaba-restaurant-nassim-ali-jouanou",
+   "name": "Restaurant Nassim Ali Jouanou",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Restaurant Guru: 2.6 (39 votes)."
+  },
+  {
+   "id": "dz-annaba-mtam-altwna-alanyda",
+   "name": "مطعم التونة العنيدة",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: seafood.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: seafood. Rating text shown on list page — Restaurant Guru: (10 votes).",
+   "name_alt": {
+    "ar": "مطعم التونة العنيدة"
+   }
+  },
+  {
+   "id": "dz-annaba-el-cherif",
+   "name": "El Cherif",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.7 (33 votes)."
+  },
+  {
+   "id": "dz-annaba-la-tranche-23",
+   "name": "La Tranche 23",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: 2.4 (18 votes)."
+  },
+  {
+   "id": "dz-annaba-patron-food",
+   "name": "Patron Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (18 votes)."
+  },
+  {
+   "id": "dz-annaba-le-rouge-gorge-pizza-fast-food",
+   "name": "Le Rouge Gorge Pizza Fast Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (12 votes)."
+  },
+  {
+   "id": "dz-annaba-la-casa-del-food",
+   "name": "La Casa Del Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (13 votes)."
+  },
+  {
+   "id": "dz-annaba-homies-pizza",
+   "name": "Homies Pizza",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (7 votes)."
+  },
+  {
+   "id": "dz-annaba-pizzeria-la-carree",
+   "name": "Pizzeria La Carrée",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (9 votes)."
+  },
+  {
+   "id": "dz-annaba-pizza-fougasse",
+   "name": "Pizza Fougasse",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (5 votes)."
+  },
+  {
+   "id": "dz-annaba-fast-food-chez-nadjib",
+   "name": "Fast Food Chez Nadjib",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (3 votes)."
+  },
+  {
+   "id": "dz-annaba-mtam-alshaf-khlyl",
+   "name": "مطعم الشاف خليل",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: pizza.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 1)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizza. Rating text shown on list page — Restaurant Guru: (6 votes).",
+   "name_alt": {
+    "ar": "مطعم الشاف خليل"
+   }
+  },
+  {
+   "id": "dz-annaba-mtam-sybws-and-abd-alnwr",
+   "name": "مطعم سيبوس عند عبد النور",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (11 votes).",
+   "name_alt": {
+    "ar": "مطعم سيبوس عند عبد النور"
+   }
+  },
+  {
+   "id": "dz-annaba-fast-food-mourad",
+   "name": "Fast Food Mourad",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: Fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Fast food. Rating text shown on list page — Restaurant Guru: 3.1 (12 votes)."
+  },
+  {
+   "id": "dz-annaba-copa-cabana",
+   "name": "Copa Cabana",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3.1 (17 votes)."
+  },
+  {
+   "id": "dz-annaba-mega-pizza-centre-ville",
+   "name": "Méga Pizza Centre Ville",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Centre-ville",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Centre-ville (Annaba); type shown: Pizzeria.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Pizzeria. Rating text shown on list page — Restaurant Guru: 4.3 (249 votes)."
+  },
+  {
+   "id": "dz-annaba-minos",
+   "name": "Minos",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (40 votes)."
+  },
+  {
+   "id": "dz-annaba-bbq-house-grillade-chez-lili-et-maman",
+   "name": "BBQ House Grillade Chez Lili et Maman",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: Barbecue.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Barbecue. Rating text shown on list page — Restaurant Guru: 3 (61 votes)."
+  },
+  {
+   "id": "dz-annaba-the-kim",
+   "name": "The Kim",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 3 (18 votes)."
+  },
+  {
+   "id": "dz-annaba-uncle-s-burger-zaafrania",
+   "name": "Uncle's Burger Zaafrania",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Zaafrania",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Zaafrania (Annaba); type shown: burgers.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: burgers. Rating text shown on list page — Restaurant Guru: 2.9 (111 votes)."
+  },
+  {
+   "id": "dz-annaba-el-hadj-echarif",
+   "name": "El Hadj Echarif",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (16 votes)."
+  },
+  {
+   "id": "dz-annaba-eucalyptus-annaba",
+   "name": "Eucalyptus Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$); Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant, restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (75 votes)."
+  },
+  {
+   "id": "dz-annaba-villa-le-pacha",
+   "name": "Villa Le Pacha",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru and Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$ (of $$$$); Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "s3",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant, traditional algerian. Rating text shown on list page — Restaurant Guru: 2.9 (62 votes); Winrouh: Très bien (55 avis)."
+  },
+  {
+   "id": "dz-annaba-slow-food-annaba",
+   "name": "Slow Food Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (20 votes)."
+  },
+  {
+   "id": "dz-annaba-ksar-carthage",
+   "name": "Ksar Carthage",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Annaba/2",
+     "title": "Restaurant Guru — Restaurantes en Annaba (list page 2)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: 2.9 (30 votes)."
+  },
+  {
+   "id": "dz-annaba-mshawy-hlb",
+   "name": "مشاوي حلب",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: Restaurant (grill).",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant (grill). Rating text shown on list page — Restaurant Guru: 2.4 (12 votes).",
+   "name_alt": {
+    "ar": "مشاوي حلب"
+   }
+  },
+  {
+   "id": "dz-annaba-mtam-mlak-alsham",
+   "name": "مطعم ملاك الشام",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: Restaurant (syrian).",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant (syrian). Rating text shown on list page — Restaurant Guru: 2.2 (51 votes).",
+   "name_alt": {
+    "ar": "مطعم ملاك الشام"
+   }
+  },
+  {
+   "id": "dz-annaba-pizza-et-glaces-viva-mall",
+   "name": "Pizza et Glaces Viva Mall",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni (Viva Mall)",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "pizza",
+    "ice_cream"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Viva Mall) (Annaba); type shown: Pizza, ice cream.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Pizza, ice cream. Rating text shown on list page — Restaurant Guru: 2.1 (10 votes)."
+  },
+  {
+   "id": "dz-annaba-mtam-wmshawy-alhlby",
+   "name": "مطعم ومشاوي الحلبي",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: Syrian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Syrian. Rating text shown on list page — Restaurant Guru: 5 (40 votes).",
+   "name_alt": {
+    "ar": "مطعم ومشاوي الحلبي"
+   }
+  },
+  {
+   "id": "dz-annaba-restaurant-new-carthage",
+   "name": "Restaurant New Carthage",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (10 votes)."
+  },
+  {
+   "id": "dz-annaba-chill-food",
+   "name": "Chill Food",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $ (of $$$$)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: Restaurant. Rating text shown on list page — Restaurant Guru: (7 votes)."
+  },
+  {
+   "id": "dz-annaba-coffee-house-el-bouni",
+   "name": "Coffee House El Bouni",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Restaurant Guru directory pages for El Bouni (Annaba); type shown: café.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Bouni",
+     "title": "Restaurant Guru — Restaurantes en El Bouni (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: café. Rating text shown on list page — Restaurant Guru: (6 votes)."
+  },
+  {
+   "id": "dz-annaba-zoom-saint-cloud",
+   "name": "Zoom Saint Cloud",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Saint-Cloud",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Saint-Cloud (Annaba); type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. "
+  },
+  {
+   "id": "dz-annaba-la-criee",
+   "name": "La Criée",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant (seafood).",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant (seafood). "
+  },
+  {
+   "id": "dz-annaba-restaurant-beldi",
+   "name": "Restaurant Beldi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. "
+  },
+  {
+   "id": "dz-annaba-l-atelier-du-chef",
+   "name": "L'Atelier du Chef",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. "
+  },
+  {
+   "id": "dz-annaba-ouadfrcha",
+   "name": "Ouadfrcha",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Très bien (9 avis)."
+  },
+  {
+   "id": "dz-annaba-restaurant-el-arabi",
+   "name": "Restaurant El Arabi",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/cuisine-generale",
+     "title": "Winrouh — Cuisine générale à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: Bien (95 avis)."
+  },
+  {
+   "id": "dz-annaba-mille-sapori",
+   "name": "Mille Sapori",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: restaurant.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status",
+     "price"
+    ]
+   },
+   "notes": "Cuisine/type on list page: restaurant. Rating text shown on list page — Winrouh: 4.8 (5 avis)."
+  },
+  {
+   "id": "dz-annaba-restaurant-donatella",
+   "name": "Restaurant Donatella",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: italian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: italian. Rating text shown on list page — Winrouh: Bien (109 avis)."
+  },
+  {
+   "id": "dz-annaba-machaoui-el-boustane",
+   "name": "Machaoui El Boustane",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian",
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: traditional algerian, grill.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional algerian, grill. Rating text shown on list page — Winrouh: Très bien (7 avis)."
+  },
+  {
+   "id": "dz-annaba-restaurant-tabarka-annaba-2",
+   "name": "Restaurant Tabarka Annaba 2",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Cours de la Révolution",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "tunisian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Cours de la Révolution (Annaba); type shown: pizzeria, tunisian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: pizzeria, tunisian. Rating text shown on list page — Winrouh: Très bien (7 avis)."
+  },
+  {
+   "id": "dz-annaba-chapati-annaba",
+   "name": "Chapati Annaba",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: fast food.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band € (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba",
+     "title": "Winrouh — Restaurants à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: fast food. Rating text shown on list page — Winrouh: Très bien (36 avis)."
+  },
+  {
+   "id": "dz-annaba-le-castanea",
+   "name": "Le Castanea",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: traditional algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional algerian. "
+  },
+  {
+   "id": "dz-annaba-restaurant-nassim-la-caroube",
+   "name": "Restaurant Nassim La Caroube",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "La Caroube",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for La Caroube (Annaba); type shown: traditional algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "area as given on the list page"
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional algerian. "
+  },
+  {
+   "id": "dz-annaba-lala-torkia-restaurant",
+   "name": "Lala Torkia Restaurant",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: traditional algerian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional algerian. "
+  },
+  {
+   "id": "dz-annaba-restaurant-manar-el-cham",
+   "name": "Restaurant Manar El Cham",
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": null,
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian",
+    "algerian",
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Listed on Winrouh directory pages for Annaba; type shown: traditional algerian, syrian.",
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Winrouh price band €€ (of €€€)"
+   },
+   "alcohol": "unknown",
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/annaba/algerien-traditionnel",
+     "title": "Winrouh — Algérien traditionnel à Annaba (list page)",
+     "type": "directory",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directory list-page mention only"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2026-12-31",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location / coordinates",
+     "opening hours",
+     "operating status"
+    ]
+   },
+   "notes": "Cuisine/type on list page: traditional algerian, syrian. "
+  }
+ ]
+}

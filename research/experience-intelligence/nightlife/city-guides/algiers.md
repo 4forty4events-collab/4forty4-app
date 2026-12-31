@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-40 venues (4 high, 18 medium, 18 low confidence).
+44 venues (4 high, 21 medium, 19 low confidence).
 
 ## Venues
 
@@ -18,8 +18,10 @@ Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-ev
 | Club Gentleman | bar | Bordj El Kiffan | Music and dancing (article, not venue-specific detail) | unknown | medium | operating |
 | Cosmopolitain | nightclub | Bois des Arcades, El Madania | DJs and themed party nights (secondary) | unknown | medium | unknown |
 | Diamond Lounge | rooftop | El Biar |  | Sun–Wed 14:00–00:00; Thu 14:00–02:00; Fri 15:00–02:00; Sat 14:00–01:00 (secondary) | medium | unknown |
+| Infinite Pool Lounge (Sofitel Algiers Hamma Garden) | lounge | Belouizdad (Hamma) |  | unknown | medium | operating |
 | L'ARQ Restaurant & Lounge | lounge | Hydra | Music and dancing (article) | unknown | medium | operating |
 | L'Amiral Night Club (Hilton Alger) | nightclub | Mohammadia (Pins Maritimes) | Live DJs, themed nights, mixed genres (directory) | unknown | medium | operating |
+| LLB Lobby Lounge Bar (Holiday Inn Chéraga Tower) | lounge | Chéraga |  | unknown | medium | operating |
 | Lamaraz Arts Hotel rooftop restaurant | rooftop | Kouba |  | unknown | medium | operating |
 | Le Perchoir | rooftop | Hydra |  | Daily 12:00–23:00 (directory) | medium | operating |
 | Le Tantra | lounge | El Madania (near Maqam Echahid) |  | Daily 12:00–00:00 (secondary) | medium | operating |
@@ -30,12 +32,14 @@ Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-ev
 | Salle Ibn Zeydoun | live_music | Riadh El Feth, El Madania | Concerts by Algerian and international artists (secondary) | unknown | medium | operating |
 | Seasons Rooftop | rooftop | Hydra |  | Daily 11:00–23:00; Friday from 15:00 | medium | operating |
 | TamTam Pool & Lounge | beach_club | Sidi Fredj, Staouéli |  | unknown | medium | seasonal |
+| The Hub Bar (Residence Inn Bab Ezzouar) | bar | Bab Ezzouar |  | unknown | medium | operating |
 | Bar El Dey (Hôtel El Djazaïr) | bar | El Mouradia |  | unknown | low | unknown |
 | Black Empire Lounge | lounge | Chéraga |  | unknown | low | operating |
 | CHAMS (ex Les Voiles Beach Club) | beach_club | Staouéli (near Sheraton Club des Pins) |  | unknown | low | seasonal |
 | Crystal Lounge | lounge |  |  | unknown | low | unknown |
 | Hapiness Lounge | lounge | Bordj El Kiffan |  | unknown | low | operating |
 | Havana Club (Bab Ezzouar) | lounge | Bab Ezzouar | Occasional band / jazz player (reviews 2014–2019) | unknown | low | possibly_closed |
+| Kantara (Hilton Alger) | bar | El Mohammadia (Pins Maritimes) |  | unknown | low | operating |
 | Le Phoenix | bar | Sidi M'Hamed |  | unknown | low | operating |
 | Le Quartier Latin | lounge | Val d'Hydra | Musical atmosphere every evening (social post) | unknown | low | unknown |
 | Le Tonneau - Bar | bar | Sidi M'Hamed |  | Mon–Thu and Sat–Sun 11:00–15:00, 18:00–23:00 (directory); Friday not listed | low | operating |
@@ -64,11 +68,11 @@ Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-ev
 
 ## What still needs checking
 
-- prices (25 venues)
+- prices (29 venues)
+- exact coordinates (25 venues)
 - images (none licensed found) (24 venues)
-- exact coordinates (21 venues)
 - hours (18 venues)
 - alcohol (11 venues)
+- opening hours (10 venues)
 - alcohol policy (7 venues)
-- opening hours (6 venues)
 - address (5 venues)
