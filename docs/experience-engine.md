@@ -90,3 +90,5 @@ Not kept or sent: the memory is place ids and days on the device, off when perso
 What the comparison changed: typed requests now reach the occasion engine (`lib/search/ask.js`); dinner is in the plan when it is asked for; no bar when somebody says no alcohol or women only; teenagers get something to do; a hike is in nature; something sweet can follow dinner, on foot.
 
 Where ChatGPT still does better, and why: dessert after dinner (18 of 21 missing: only 4 of 123 dessert places have known hours), workshops (9 of 9 missing: no class is confirmed in the catalogue), live music (5 of 5: these requests get the events list, not a plan), weekends away with a night (no plan is made).
+
+Open data tried on 31 December: WildChat-1M (Allen AI, ODC-BY), 8,900 conversations read, 219 matched and about 50 were real timed day plans, nearly all 2023 holiday trips abroad by older models. Too thin and too old to change anything here; not used (`tools/experience/wildchat.mjs`).

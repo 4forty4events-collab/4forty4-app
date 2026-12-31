@@ -30,4 +30,6 @@ const sweet = ['saturday', 'friday', 'thursday', 'wednesday'].map((d) => plan(`r
 // the day: this evening if there is time, tomorrow when there is not, and never two different answers
 ok(specOf(U('romantic evening for two'), { now }).date === '2026-12-28'); const night = new Date(2026, 11, 28, 22, 30); ok(specOf(understand('a date with my girlfriend', { now: night }), { now: night }).moved === true);
 assert.deepEqual(names(plan('birthday for 8 friends saturday evening')), names(plan('birthday for 8 friends saturday evening'))); ok(plan('romantic evening saturday, budget 3000').cost.perPerson <= 3000);
+// reopened from its link, the parts of the day keep their names
+const { layOut } = r('./lib/architect/day.js'); for (const x of sweet) { const again = layOut(x.stops.map((s) => s.item), { ...x.spec, at: x.stops.map((s) => s.arrive), stay: x.stops.map((s) => s.leave - s.arrive) }); ok(x.stops.every((s, i) => s.role !== 'after' || again.stops[i].role === 'after'), 'after dinner stays after dinner'); }
 console.log(`ask: ${k} checks passed`);
