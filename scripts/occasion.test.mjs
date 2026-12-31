@@ -29,6 +29,7 @@ const fam = run({ who: 'family' }); assert.ok(names(fam).has('Parc des enfants')
 assert.ok(new Set(run({ who: 'date' }).map((p) => p.stops.map((s) => s.item.id).join())).size > 3); assert.deepEqual(planDay(city, { ...base, who: 'date' }, { rng: seeded('a') }).stops.map((s) => s.item.id), planDay(city, { ...base, who: 'date' }, { rng: seeded('a') }).stops.map((s) => s.item.id));
 // No one and nothing named: the everyday planner answers, unchanged.
 assert.equal(planDay(city, base, { rng: seeded('a') }).occasion, undefined); assert.equal(profileFor({}), null);
+assert.equal(profileFor({ centre: { key: 'oran' } }).key, 'visitors'); assert.equal(profileFor({ centre: { key: 'algiers' } }), null); assert.equal(profileFor({ centre: { key: 'oran' }, who: 'date' }).key, 'date');
 // A place closed at that hour is never proposed; one that never says is said.
 const shut = city.map((c) => (c.title === 'Belvédère du Port' ? { ...c, hours: Object.fromEntries(Object.keys(all).map((d) => [d, 'Closed'])) } : c)); assert.ok(!planDay(shut, { ...base, who: 'date' }, { rng: seeded('s') }).stops.some((s) => s.item.title === 'Belvédère du Port'));
 const p1 = run({ who: 'date' })[0]; assert.ok(p1.limits.some((l) => l.k === 'mood') || p1.stops.filter((s) => s.role === 'meal').every((s) => s.why.length));
