@@ -1,8 +1,9 @@
 // The national acquisition layer: where it searches, and how it decides what it has found.
 // An in-memory database with made-up places; no network, no data files.
 import assert from 'node:assert/strict';
+import { batchSql } from '../tools/discovery/lib/publish.mjs';
 import { openDb } from '../tools/discovery/lib/db.mjs';
-import { circles, confirm, kindOf, slug, refresh } from '../tools/discovery/lib/national.mjs';
+import { circles, confirm, kindOf, slug, refresh, cityList } from '../tools/discovery/lib/national.mjs';
 let k = 0; const ok = (c, m) => { assert.ok(c, m); k += 1; };
 
 ok(slug('Bordj Bou Arreridj\u200e') === 'bordj-bou-arreridj' && slug('Sétif') === 'setif');
@@ -34,4 +35,7 @@ db.prepare("insert into regions(id, name, geometry) values ('algiers', 'Algiers'
 const job = (cell, region, status, age) => { db.prepare('insert into cells(id, region_id, lat, lng, radius_m, level) values (?,?,1,1,2500,0)').run(cell, region); db.prepare("insert into jobs(cell_id, keyword_id, priority, status, finished_at) values (?, 1, 1, ?, datetime('now', ?))").run(cell, status, `-${age} days`); };
 job(1, 'setif', 'done', 90); job(2, 'setif', 'done', 3); job(3, 'algiers', 'done', 90); job(4, 'setif', 'failed', 1);
 ok(refresh(db, { days: 60, log() {} }) === 2 && refresh(db, { days: 60, log() {} }) === 0, 'only what is old or failed, and only once');
+// every row carries its own city: nothing outside the capital is written as "Algiers"
+ok(cityList().length === 10 && cityList().some((c) => c.name === 'Sétif')); const row = { gid: 'g1', name: "L'Olivier", raw_category: 'restaurant', lat: 36.19, lng: 5.41, attributions: [] };
+const sql = batchSql([{ ...row, city: 'Sétif' }], 'b'); ok(sql.includes("'Sétif')") && !sql.includes("'Algiers'") && sql.includes("L''Olivier")); ok(batchSql([row], 'b').includes("'Algiers')"), 'the Algiers batches stay as they were');
 console.log(`national: ${k} checks passed`);

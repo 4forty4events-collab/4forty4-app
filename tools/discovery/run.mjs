@@ -203,7 +203,7 @@ function split(j) {
     const pr = db.prepare('select priority from jobs where id = ?').get(j.id).priority;
     for (const k of splitCircle({ lat: j.lat, lng: j.lng }, j.radius_m)) {
       const id = findChild.get(j.cell_id, k.lat, k.lng)?.id ?? ic.run(j.region_id, k.lat, k.lng, k.r, j.level + 1, j.cell_id, j.cell_id).lastInsertRowid;
-      ij.run(id, j.keyword_id, pr + 1);
+      ij.run(id, j.keyword_id, pr + (j.region_id === 'algiers' ? 1 : 4000)); // outside Algiers a closer look waits until every province has had its first
     }
   });
 }
@@ -318,7 +318,7 @@ const handlers = {
     return st;
   },
   // The whole country (lib/national.mjs): seed -> plan -> discover -> validate -> catalog -> match -> confirm -> coverage
-  national: () => recorded(async () => { const N = await import('./lib/national.mjs'); const only = opt('only', null); const f = { seed: () => N.seed(db, { log }), assign: () => N.assign(db, { log }), plan: () => N.plan(db, { only: typeof only === 'string' ? only.split(',') : null, maxP: Number(opt('max-priority', 3)), log }), confirm: () => N.confirm(db, { log }), coverage: () => N.coverage(db, { log }), refresh: () => N.refresh(db, { days: opt('days', 60), limit: opt('limit', 500), log }) }[pos[0]]; if (!f) throw new Error('national seed | plan | assign | confirm | coverage | refresh'); return f(); }),
+  national: () => recorded(async () => { const N = await import('./lib/national.mjs'); const only = opt('only', null); const f = { seed: () => N.seed(db, { log }), assign: () => N.assign(db, { log }), plan: () => N.plan(db, { only: typeof only === 'string' ? only.split(',') : null, maxP: Number(opt('max-priority', 3)), log }), confirm: () => N.confirm(db, { log }), coverage: () => N.coverage(db, { log }), propose: async () => { const C = (await import('./lib/national.mjs')).cityList(); return N.propose(db, { cities: C, perKind: Number(opt('per-kind', 25)), log }); }, refresh: () => N.refresh(db, { days: opt('days', 60), limit: opt('limit', 500), log }) }[pos[0]]; if (!f) throw new Error('national seed | plan | assign | confirm | coverage | propose | refresh'); return f(); }),
   report: async () => (await import('./lib/report.mjs')).report(db, pos[0] ?? 'algiers', log),
   // Catalogue intelligence (local only). Each long command is recorded in runs.
   visual: () => recorded(async () => (await import('./lib/visual.mjs')).visualCrawl(db, { limit: Number(opt('limit', 100)), parallel: Number(opt('parallel', 2)), stopFile: STOP, log })),

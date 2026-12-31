@@ -9,7 +9,7 @@
 //   coverage  what each province holds, by kind, and what is still missing; `refresh` queues old searches again
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
 import { DATA, ROOT, tx } from './db.mjs'; import { bboxOf, hexCircles, inGeometry, metres, centroidOf } from './geo.mjs'; import { GeoIndex, LOCATED } from './quality.mjs';
-import { phoneKey, tokens, addPlaceWords } from './normalize.mjs'; import { typeFromCategory, typeFromName, kindOfType } from './taxonomy.mjs'; import { namesAgree, kindsAgree, isDestination, distinct, setPlaceWords } from './dataset.mjs'; import { catalogueCategory } from './publish.mjs';
+import { phoneKey, tokens, addPlaceWords } from './normalize.mjs'; import { typeFromCategory, typeFromName, kindOfType } from './taxonomy.mjs'; import { namesAgree, kindsAgree, isDestination, distinct, setPlaceWords } from './dataset.mjs'; import { catalogueCategory, batchSql } from './publish.mjs';
 
 export const RELEASE = process.env.OVERTURE_RELEASE ?? '2026-12-16.0'; const DIR = path.join(DATA, 'national'); const SEED = path.join(DIR, 'overture-dz.jsonl');
 export const slug = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f\u200e\u200f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -50,14 +50,18 @@ export function circles(geometry, places, { near = 2500, wide = 12000, min = 6 }
   return { near: cover(near, min), wide: cover(wide, 1) };
 }
 
+// Breadth first: a term's busiest circle in every province before any province's second one, so an interrupted run
+// leaves the whole country begun rather than one city finished. The cities Purday already offers have a head start.
+export const orderOf = (p, i, rank, firsts) => p * 1e6 + (Math.min(i, 90) + (rank > firsts ? 3 : 0)) * 1000 + rank * 10;
+
 export function plan(db, { only = null, maxP = 3, log = console.log } = {}) {
   const cfg = config(); const P = provinces().filter((p) => p.id !== 'algiers' && (!only || only.includes(p.id))); const first = cfg.first.map(slug); const adm3 = JSON.parse(fs.readFileSync(path.join(DATA, 'boundaries', 'DZA-ADM3.geojson'), 'utf8')).features.map((f) => ({ name: f.properties.shapeName, g: f.geometry, c: centroidOf(f.geometry) })).filter((x) => x.c); const out = {};
   for (const p of P) { const open = db.prepare('select name, category, lat, lng from overture_places where region_id = ?').all(p.id).map((o) => ({ ...o, k: kindOf(o.category, o.name) })).filter((o) => o.k && OUT.has(o.k.kind)); const C = circles(p.geometry, open); const rank = first.includes(p.id) ? first.indexOf(p.id) : first.length + 1; const sea = open.some((o) => o.k.type === 'beach');
     const communes = adm3.filter((c) => inGeometry(c.c, p.geometry)); const of = (pt) => communes.find((c) => inGeometry(pt, c.g))?.name ?? null; let jobs = 0;
     tx(db, () => { const ic = db.prepare('insert or ignore into communes(region_id, name, geometry, lat, lng) values (?,?,?,?,?)'); if (!db.prepare('select 1 from communes where region_id = ?').get(p.id)) for (const c of communes) ic.run(p.id, c.name, JSON.stringify(c.g), c.c.lat, c.c.lng);
       const kw = db.prepare('insert into keywords(category, term, lang, priority) values (?,?,?,?) on conflict(term) do nothing'); const kid = db.prepare('select id from keywords where term = ?'); const cs = db.prepare('insert into cells(region_id, lat, lng, radius_m, level, commune) values (?,?,?,?,0,?)'); const near = db.prepare('select id, lat, lng from cells where region_id = ? and level = 0 and radius_m = ?'); const ij = db.prepare("insert or ignore into jobs(cell_id, keyword_id, priority, status) values (?,?,?,'pending')");
-      for (const [list, r, terms] of [[C.near, 2500, cfg.near], [C.wide, 12000, cfg.wide]]) { const have = near.all(p.id, r).filter((h) => !db.prepare("select 1 from jobs where cell_id = ? and error = 'parked' limit 1").get(h.id)); list.sort((a, b) => b.n - a.n).forEach((c, i) => { const id = have.find((h) => metres(h, c) < r * 0.4)?.id ?? cs.run(p.id, c.lat, c.lng, r, of(c)).lastInsertRowid; for (const t of terms) { if (t.p > maxP || (t.sea && !sea)) continue; kw.run(t.c, t.t, t.l, t.p); // priority: term order, then the province, then the busiest circle
-            jobs += ij.run(id, kid.get(t.t).id, t.p * 1e6 + rank * 10000 + Math.min(i, 99) * 100).changes; } }); } });
+      for (const [list, r, terms] of [[C.near, 2500, cfg.near], [C.wide, 12000, cfg.wide]]) { const have = near.all(p.id, r).filter((h) => !db.prepare("select 1 from jobs where cell_id = ? and error = 'parked' limit 1").get(h.id)); list.sort((a, b) => b.n - a.n).forEach((c, i) => { const id = have.find((h) => metres(h, c) < r * 0.4)?.id ?? cs.run(p.id, c.lat, c.lng, r, of(c)).lastInsertRowid; for (const t of terms) { if (t.p > maxP || (t.sea && !sea)) continue; kw.run(t.c, t.t, t.l, t.p); 
+            jobs += ij.run(id, kid.get(t.t).id, orderOf(t.p, i, rank, first.length)).changes; } }); } });
     out[p.id] = { near: C.near.length, wide: C.wide.length, jobs, open: open.length }; }
   log(`plan: ${Object.keys(out).length} provinces, ${Object.values(out).reduce((s, x) => s + x.jobs, 0)} searches`); return out;
 }
@@ -99,6 +103,33 @@ export function coverage(db, { log = console.log } = {}) {
   if (db.prepare("select 1 from sqlite_master where name = 'national'").get()) for (const x of q('select region_id r, level l, kind k, ordinary o, count(*) n from national group by 1, 2, 3, 4')) { const a = at(x.r); a.levels[x.l] = (a.levels[x.l] ?? 0) + x.n; if (x.l === 'A' || x.l === 'lead') { const k = (a.kinds[x.k] ??= { A: 0, lead: 0 }); k[x.l] += x.n; } }
   for (const v of q('select lat, lng from catalog where lat is not null')) { const p = box.find((b) => inBox(v, b.box) && inGeometry(v, b.geometry)); if (p) at(p.id).ours += 1; } fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(path.join(DIR, 'coverage.json'), JSON.stringify({ at: new Date().toISOString(), provinces: R }, null, 1));
   const L = Object.entries(R).sort((a, b) => b[1].google - a[1].google); console.table(Object.fromEntries(L.slice(0, 20).map(([k, x]) => [k, { purday: x.ours, google: x.google, overture: x.overture, osm: x.osm, searches: x.searches, waiting: x.waiting, failed: x.failed, confirmed: x.levels.A ?? 0, leads: x.levels.lead ?? 0 }]))); log(`coverage: ${L.length} provinces, ${L.filter(([, x]) => x.searches).length} searched`); return R;
+}
+
+// The label a place carries: the city when it stands in it (12 km), otherwise its own commune. The app itself goes by position.
+export const cityList = () => { const N = { oran: 'Oran', constantine: 'Constantine', bejaia: 'Béjaïa', tizi_ouzou: 'Tizi Ouzou', tipaza: 'Tipaza', boumerdes: 'Boumerdès', setif: 'Sétif', annaba: 'Annaba', tlemcen: 'Tlemcen', ghardaia: 'Ghardaïa' }; const src = fs.readFileSync(path.join(ROOT, '..', '..', 'lib', 'places', 'cities.js'), 'utf8'); return [...src.matchAll(/key: '(\w+)', lat: ([\d.-]+), lng: ([\d.-]+), km/g)].filter((m) => N[m[1]]).map((m) => ({ name: N[m[1]], lat: +m[2], lng: +m[3], reach: 12000 })); };
+
+// What is ready for a person to look at: level A only, named and placed from the open record, best first and with
+// every kind represented. Writes data/national/review/<province>.{json,md} and one insert-only SQL file. Runs nothing.
+const NEVER = /(^|[/.])hotelcirta\.com/i; // taken over by a gambling site; open data still lists it (seen 31 Dec 2026)
+const LIC = { overture: 'CDLA-Permissive-2.0', osm: 'ODbL-1.0' }; const SOCIAL = /facebook\.com|instagram\.com|tiktok\.com|twitter\.com|x\.com\/|linktr\.ee|wa\.me|whatsapp/i;
+export function propose(db, { perKind = 25, cities = null, log = console.log } = {}) {
+  const out = path.join(DIR, 'review'); fs.mkdirSync(out, { recursive: true }); const parse = (t, d) => { try { return JSON.parse(t) ?? d; } catch { return d; } };
+  setPlaceWords(db.prepare('select name from communes').all().flatMap((r) => [...tokens(r.name)]));
+  const R = db.prepare("select n.*, p.name gname, p.commune, p.phone_key, g.name province from national n join places p on p.place_id = n.place_id join regions g on g.id = n.region_id where n.level = 'A' order by n.worth desc").all();
+  const ov = db.prepare('select name, category, lat, lng, phones, websites, socials, confidence, retrieved_at from overture_places where id = ?'); const os = db.prepare('select name, category, lat, lng, tags, retrieved_at from osm_places where osm_id = ?'); const by = {}; const skip = {}; const no = (w) => { skip[w] = (skip[w] ?? 0) + 1; };
+  for (const r of R) {
+    const osm = r.open_source === 'osm'; const o = (osm ? os : ov).get(r.open_ref); if (!o) { no('record gone'); continue; } const cat = catalogueCategory(r.kind, r.type); if (!cat) { no('kind not shown in Purday'); continue; }
+    if (r.ordinary) { no('ordinary'); continue; } if (!distinct(o.name).size) { no('name says nothing'); continue; }
+    const L = (by[r.region_id] ??= []); if (L.filter((x) => x.raw_category === cat).length >= perKind) { no('enough of its kind'); continue; }
+    const tags = osm ? parse(o.tags, {}) : {}; const phone = phoneKey(osm ? tags.phone ?? tags['contact:phone'] ?? '' : parse(o.phones, [])[0] ?? '') ?? null; const site = (osm ? [tags.website ?? tags['contact:website']] : parse(o.websites, [])).find((u) => u && !SOCIAL.test(u) && !NEVER.test(u)) ?? null; const insta = (osm ? [tags['contact:instagram']] : parse(o.socials, [])).find((u) => /instagram\.com\//i.test(u ?? '')) ?? null;
+    const at = o.retrieved_at; const A = (field, more = '') => ({ field, source: r.open_source, ref: r.open_ref + more, licence: LIC[r.open_source], at });
+    const city = cities?.find((c) => metres(c, o) <= c.reach)?.name ?? r.commune ?? r.province;
+    L.push({ gid: r.place_id, name: o.name.trim(), raw_category: cat, kind: r.kind, type: r.type, lat: +o.lat.toFixed(7), lng: +o.lng.toFixed(7), city, address: r.commune ?? null, phone, website: site, instagram: insta, opening_hours: tags.opening_hours ?? null, confidence: r.both ? 'three sources' : 'two sources', distance_m: Math.round(r.distance_m), worth: r.worth,
+      unknown: ['price', 'photo', 'atmosphere', ...(tags.opening_hours ? [] : ['hours']), ...(phone ? [] : ['phone']), ...(site ? [] : ['website'])], attributions: [A('name'), A('position'), A('category', ` (${o.category ?? 'uncategorised'}; mapped by Purday)`), ...(phone ? [A('phone')] : []), ...(site ? [A('website')] : [])] });
+  }
+  const all = Object.values(by).flat(); for (const [k, L] of Object.entries(by)) { fs.writeFileSync(path.join(out, `${k}.json`), JSON.stringify(L, null, 1)); fs.writeFileSync(path.join(out, `${k}.md`), `# ${k}: ${L.length} places confirmed by two or more sources\n\n| Place | Kind | City | Sources | Apart | Still unknown |\n|---|---|---|---|---|---|\n${L.map((x) => `| ${x.name.replace(/\|/g, '/')} | ${x.type} | ${x.city} | ${x.confidence} | ${x.distance_m} m | ${x.unknown.join(', ')} |`).join('\n')}\n`); }
+  const stamp = `discovery-national-${new Date().toISOString().slice(0, 10)}`; if (all.length) fs.writeFileSync(path.join(out, 'publish.sql'), `-- ${all.length} places. NOT applied: needs the owner's approval. Insert-only; undo with the batch id ${stamp}.\n${batchSql(all, stamp)}\n`);
+  log(`propose: ${all.length} ready for review in ${Object.keys(by).length} provinces; left out ${JSON.stringify(skip)}`); return { ready: all.length, by: Object.fromEntries(Object.entries(by).map(([k, L]) => [k, L.length])), skip };
 }
 
 // Searches older than `days` go back in the queue, the most changeable kinds first; failed ones too. Nothing is searched twice by accident.

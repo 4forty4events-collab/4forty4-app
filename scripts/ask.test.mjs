@@ -43,4 +43,9 @@ p = planAsked(both, U('full weekend for a couple with one night away'), { now })
 ok(!cats(plan('romantic dinner saturday evening then dessert')).includes('nightlife'), 'dessert is not a bar'); ok(!isOuting(U('pottery workshop for two then dinner saturday')), 'a workshop is looked up, not guessed');
 // "a day in Oran" is a day, not what is left of this afternoon; asked in the afternoon it is tomorrow, and says so
 for (const s of ['a day in Oran with friends', 'une journée à Oran en famille']) { const x = specOf(U(s), { now }); ok(U(s).hours >= 8 && x.start === '10:00' && x.moved && x.date === '2026-12-29', s); } ok(U('one day we will go out').hours == null); ok(specOf(U('a day in Oran with friends saturday'), { now }).moved === false);
+// "an afternoon and dinner" begins in the afternoon and still ends at a table
+for (const s of ['an afternoon and dinner in Oran with friends saturday', 'un après-midi et un dîner à Oran entre amis samedi']) { ok(specOf(U(s), { now }).start <= '16:00', s); const x = planAsked(both, U(s), { now }); ok(x.stops[0].arrive < 17 * 60 && x.stops.some((y) => y.item.category === 'restaurant' && y.arrive >= 18 * 60), s); }
+// one great place an hour out of town must not cost the afternoon its dinner
+const far = [['Grande Ruine', 'tourism', { moments: M('historic', 'notable', 'nature'), latitude: 35.98, longitude: -0.4 }]].map(([a, b, x]) => ({ ...oran[0], id: 'far', title: a, category: b, ...x })); const small = [...far, ...oran.slice(1, 6)];
+for (const s of ['an afternoon and dinner in Oran with friends saturday', 'an afternoon in Oran with friends saturday']) ok(planAsked(small, U(s), { now }).stops.length >= 2, s);
 console.log(`ask: ${k} checks passed`);

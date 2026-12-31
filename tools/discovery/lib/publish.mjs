@@ -102,8 +102,8 @@ export function buildCandidates(db, { log = console.log, agencies = false } = {}
 
 // One batch statement: inserts what is new, skips what exists, returns one row per candidate.
 export function batchSql(rows, batchId) {
-  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions)), q(r.force_category ?? null), q(r.description ?? null), num(r.dup_radius ?? (String(r.gid).startsWith('parentsite:') ? 600 : 80))].join(', ')})`).join(',\n');
-  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs, force_category, description, dup_radius) as (values
+  const vals = rows.map((r) => `(${[q(r.gid), q(r.name), q(r.raw_category), num(r.lat), num(r.lng), q(r.address), q(r.phone), q(r.website), q(r.instagram), q(JSON.stringify(r.attributions)), q(r.force_category ?? null), q(r.description ?? null), num(r.dup_radius ?? (String(r.gid).startsWith('parentsite:') ? 600 : 80)), q(r.city ?? 'Algiers')].join(', ')})`).join(',\n');
+  return `with c(gid, name, raw_category, lat, lng, address, phone, website, instagram, attrs, force_category, description, dup_radius, city) as (values
 ${vals}
 ), r as (
   select c.*, coalesce(c.force_category, public.resolve_category(c.raw_category, c.name)) as category,
@@ -122,7 +122,7 @@ ${vals}
 ), ins as (
   insert into public.venues (google_place_id, name, category, address, city, market, latitude, longitude,
     contact_phone, website, contact_instagram, google_maps_url, source, is_stub, needs_review, tags, description)
-  select gid, name, category, address, 'Algiers', 'DZ', lat, lng, phone, website, instagram,
+  select gid, name, category, address, city, 'DZ', lat, lng, phone, website, instagram,
     case when gid like 'osm:%' or gid like 'parentsite:%' then null else 'https://www.google.com/maps/place/?q=place_id:' || gid end, 'discovery', false, false, '{}', description
   from r where not id_exists and near_dup is null and category <> 'other'
   on conflict (google_place_id) do nothing
