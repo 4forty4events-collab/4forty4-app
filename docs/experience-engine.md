@@ -4,7 +4,7 @@ What changed in how Purday chooses places, and how it was measured. Branch `feat
 
 ## How it was tested
 
-- **ChatGPT scenarios tested: 0.** OpenAI's terms do not allow automated extraction, and the owner stopped the browser work on 28 December. Nothing here is a comparison with ChatGPT's answers. (61 requests were collected on 28 December: requests only, no answers.)
+- **ChatGPT: 62 scenarios compared.** An earlier version of this page said 0; that was wrong. On 28 December 2026, 20:05-21:42, chatgpt.com really answered in the browser: 61 example requests, then 4 answers holding 62 scenarios (each with ChatGPT's own order of stops) and 24 rules for combining stops (`tools/scenarios/research/`). Nothing was sent to ChatGPT after that. On 31 December the site was opened once to see that the session is signed in; no prompt was sent, because OpenAI's terms (in force since 1 January 2026) forbid to "Automatically or programmatically extract data or Output" (https://openai.com/policies/row-terms-of-use/).
 - **Alternative benchmark, run in full:** 1,786 different outing requests (19 reasons, 19 places, 6 times of day, varied budgets, and "on foot" or "indoors" on some) and 100 "best places for…" questions (8 kinds, 10 cities). Each was asked of the planner as it was before, and of the new one.
 - **The judge is a set of fixed rules** (`tools/experience/judge.mjs`), separate from the engine's own scoring and the same for before and after: a plan was given, enough in it, nothing odd, open or at least half with known hours, a meal at mealtime, suits the reason, within budget, varied, no fast food on a romantic evening, on foot when asked, indoors when asked, no viewpoint in the dark, nothing unsuitable for children.
 - It is written by the same hands as the engine and judges facts, not charm. **No real person has judged these plans.**
@@ -75,3 +75,18 @@ Not kept or sent: the memory is place ids and days on the device, off when perso
 - OpenStreetMap hours are what a volunteer recorded, some years ago. They are shown as such, not as confirmed.
 - Ten places still make up about 46% of all stops in Algiers plans across the benchmark (45% before): there are few sights with good evidence. Memory spreads them for one person, not across everybody.
 - Boumerdès scores slightly lower than before (19% to 16%).
+
+## Purday beside ChatGPT, 31 December 2026
+
+`node tools/experience/vs-chatgpt.mjs [--evening] [--old] [--show]`: the same 62 sentences, ChatGPT's stops against Purday's. ChatGPT was asked for kinds of place, not names, so this compares the **shape** of a day. It does not say whether ChatGPT's venues are better, and covering its steps is not the same as being right. Measured with the 36 evening places included, which are not published yet.
+
+| | before | after |
+|---|---|---|
+| A plan instead of only a list | 32 of 62 | 46 of 62 |
+| Stops in a day (ChatGPT: 3.3) | 1.2 | 2.0 |
+| ChatGPT's kinds of stop that are in ours | 25% | 40% |
+| Its main stop is in ours | 37% | 52% |
+
+What the comparison changed: typed requests now reach the occasion engine (`lib/search/ask.js`); dinner is in the plan when it is asked for; no bar when somebody says no alcohol or women only; teenagers get something to do; a hike is in nature; something sweet can follow dinner, on foot.
+
+Where ChatGPT still does better, and why: dessert after dinner (18 of 21 missing: only 4 of 123 dessert places have known hours), workshops (9 of 9 missing: no class is confirmed in the catalogue), live music (5 of 5: these requests get the events list, not a plan), weekends away with a night (no plan is made).

@@ -16,3 +16,5 @@ scenarios written by hand (`../written.mjs`); requests real visitors type, once 
 The question to paste is in `question.md`.
 
 Then `node tools/scenarios/measure.mjs` marks the search engine on everything collected, and `judge.mjs` prints the answers.
+
+On 31 December 2026 the 62 scenarios were compared with Purday: `tools/experience/vs-chatgpt.mjs`, results in `docs/experience-engine.md`. Nothing new was collected.
