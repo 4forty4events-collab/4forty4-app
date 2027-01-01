@@ -1,0 +1,405 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-east2",
+ "researcher_notes": "Wave 5 ar-east2: Arabic-first commune sweep; records are mostly from directory/search snippets, confidence low unless a second source was found.",
+ "records": [
+  {
+   "id": "dz-constantine-rahala-restaurant-cafe-lounge",
+   "name": "Rahala Restaurant & Café Lounge",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Hamma Bouziane",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and café-lounge in Hamma Bouziane, one of few lounge listings north of Constantine (Restaurant Guru, 4 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Hamma-Bouziane",
+     "title": "Restaurantes en Hamma Bouziane (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "operating status",
+     "what 'lounge' covers (shisha, music)",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-constantine-djebel-chettaba",
+   "name": "Djebel Chettaba (Chettaba mountains)",
+   "name_alt": {
+    "ar": "جبال شطابة"
+   },
+   "record_type": "natural_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "hiking",
+    "picnic"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Mountains outside Constantine named by Echorouk among the places families go for spring outings and wild-flower picking.",
+   "atmosphere": [
+    "green",
+    "open"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/في-ظل-الطقس-الربيعي-اكتساح-سياحي-للمن",
+     "title": "في ظل الطقس الربيعي.. اكتساح سياحي للمناطق الطبيعية (Echorouk, 11 May 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "commune (source names only Constantine)",
+     "access points and facilities",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-constantine-el-mridj",
+   "name": "El Mridj",
+   "name_alt": {
+    "ar": "المريج"
+   },
+   "record_type": "natural_site",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "picnic"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Green outing area near Constantine named by Echorouk alongside Djebel El Ouahch and Chettaba as a spring picnic destination.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/في-ظل-الطقس-الربيعي-اكتساح-سياحي-للمن",
+     "title": "في ظل الطقس الربيعي.. اكتساح سياحي للمناطق الطبيعية (Echorouk, 11 May 2025)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "operating",
+    "needs_verification": [
+     "coordinates",
+     "exact location",
+     "facilities",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-constantine-chay-rimal-dhahabiya-timimoun-boualem",
+   "name": "Chay w Mkasrat Er-Rimal Edh-Dhahabiya Timimoun (Boualem)",
+   "name_alt": {
+    "ar": "شاي ومكسرات الرمال الذهبية تيميمون (بوعلام)"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [
+    "saharan_tea",
+    "nuts"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Saharan-style tea and roasted-nuts stand in Constantine named after Timimoun's golden sands, listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Constantine/3",
+     "title": "Restaurants in Constantine, page 3 (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "address",
+     "hours",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  }
+ ]
+}

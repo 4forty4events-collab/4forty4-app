@@ -1,0 +1,2789 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-c2",
+ "researcher_notes": "Wave 5 stream alg-c2: Birtouta, Tessala El Merdja, Ouled Chebel, Sidi Moussa, Mahelma, Rahmania, Souidania (south-west periphery of Algiers). Arabic-first sweep. English-language search engine returns very little local content for these communes; Restaurant Guru commune pages were the main dining source. Low-confidence records rest on a single directory page; coordinates are commune-centre approximations unless stated.",
+ "records": [
+  {
+   "id": "dz-algiers-mamlakat-el-kebda-birtouta",
+   "name": "Mamlakat El Kebda (مملكة الكبدة)",
+   "name_alt": {
+    "ar": "مملكة الكبدة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Birtouta",
+   "address": null,
+   "location": {
+    "lat": 36.65,
+    "lng": 3.0,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant in Birtouta whose name means 'kingdom of liver'; rated 3.9 from 113 Restaurant Guru reviews, budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Birtouta",
+     "title": "Restaurantes en Birtouta – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Birtouta",
+     "title": "Birtouta – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-pizzeria-red-mango-birtouta-birtouta",
+   "name": "Pizzeria Red Mango Birtouta",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Birtouta",
+   "address": null,
+   "location": {
+    "lat": 36.65,
+    "lng": 3.0,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "740bccc9-d0cd-4bd8-afea-e30f5c32ac57",
+   "short_reason": "Pizzeria in Birtouta rated 3.5 from over 220 Restaurant Guru reviews, one of the commune's most reviewed eateries.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Birtouta",
+     "title": "Restaurantes en Birtouta – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Birtouta",
+     "title": "Birtouta – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-crousty-birtouta-birtouta",
+   "name": "Crousty Birtouta",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Birtouta",
+   "address": null,
+   "location": {
+    "lat": 36.65,
+    "lng": 3.0,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-food restaurant in Birtouta rated 3.8 from 102 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Birtouta",
+     "title": "Restaurantes en Birtouta – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Birtouta",
+     "title": "Birtouta – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-wall-street-food-mahelma",
+   "name": "Wall Street Food",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": "Sidi Abdellah, Mahelma 16000",
+   "location": {
+    "lat": 36.6904329,
+    "lng": 2.8508173,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Top-ranked restaurant on Restaurant Guru's Mahelma page (4.8 from 139 reviews), in the Sidi Abdellah new town, mid-range prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://mawilaya.com/alger/sidi-abdellah/wall-street-food/",
+     "title": "Wall street food à Sidi Abdellah – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "opening hours"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-snack-day-mahelma",
+   "name": "Snack Day",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Snack restaurant in Mahelma rated 4.8 from 73 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-rustic-pizza-mahelma",
+   "name": "Rustic Pizza",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Mahelma rated 4.8 from 153 Restaurant Guru reviews, budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-mr-burger-16-mahelma",
+   "name": "Mr Burger 16",
+   "name_alt": {
+    "ar": "البنة و الحڤرة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food",
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger and pizza spot in Mahelma (also listed as البنة و الحڤرة) rated 4.5 from 145 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-gang-s-pizza-mahelma",
+   "name": "Gang's Pizza",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Mahelma rated 4.4 from 109 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-sunflower-restaurant-mahelma",
+   "name": "Sunflower Restaurant",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Sit-down restaurant in Mahelma with 228 Restaurant Guru reviews (rating 3.9), the most reviewed on the commune page, mid-range prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-burger-h-mahelma",
+   "name": "Burger H",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger restaurant in Mahelma rated about 4.6 from 122 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-restaurant-al-quds-al-atiqa-mahelma",
+   "name": "Restaurant Al Quds Al Atiqa (مطعم القدس العتيقة)",
+   "name_alt": {
+    "ar": "مطعم القدس العتيقة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Mahelma rated 5.0 from 66 Restaurant Guru reviews, budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-restaurant-sofra-kebab-mahelma",
+   "name": "Restaurant Sofra Kebab (مطعم سفرة كباب)",
+   "name_alt": {
+    "ar": "مطعم سفرة كباب"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "kebab"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Kebab restaurant in Mahelma rated 5.0 from 120 Restaurant Guru reviews, budget prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-lokmah-pastry-mahelma",
+   "name": "LokmaH Pastry",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.683,
+    "lng": 2.883,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pastry spot listed on Restaurant Guru's Mahelma page with a 4.8 rating from 123 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mahelma",
+     "title": "Restaurantes en Mahelma – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Mahelma",
+     "title": "Mahelma – Wikipedia (commune coordinates, fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune-centre coordinates; venue position not known"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "type of pastry (possibly lokma/loukoumades)",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-abdo-kebab-souidania",
+   "name": "Abdo Kebab (عبدو كباب)",
+   "name_alt": {
+    "ar": "عبدو كباب"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Souidania",
+   "address": "PW75+M4J, Souidania",
+   "location": {
+    "lat": 36.714206,
+    "lng": 2.9077641,
+    "precision": "exact",
+    "source_id": "s2"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "kebab"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Kebab restaurant in Souidania rated 5.0 from 66 Restaurant Guru reviews, budget prices; open daily except Friday, 11:00–22:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": "Sat–Thu 11:00–22:00; closed Friday (MaWilaya, updated 13 Jul 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Souidania",
+     "title": "Restaurantes en Souidania – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://mawilaya.com/alger/souidania/abdo-kebab/",
+     "title": "Abdo kebab à Souidania – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "hours"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-pizza-vibes-ouled-chebel",
+   "name": "Pizza Vibes",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ouled Chebel",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Best-rated pizzeria on Restaurant Guru's Ouled Chebel page (3.9 from 34 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru (markup ambiguous)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Ouled-Chebel",
+     "title": "Restaurantes en Ouled Chebel – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "unknown",
+     "note": "commune known, coordinates not found"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-mahelma-forest-mahelma",
+   "name": "Mahelma Forest",
+   "name_alt": {
+    "fr": "Forêt de Mahelma"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": null,
+   "location": {
+    "lat": 36.65194,
+    "lng": 2.89222,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "9.5-hectare forest of Aleppo pine, cypress and cork oak south-east of Mahelma, replanted with 1,000 trees in 2013 and noted for birds and insects.",
+   "atmosphere": [
+    "green",
+    "quiet"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "forest; no fee reported"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Mahelma_Forest",
+     "title": "Mahelma Forest – Wikipedia (fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access and paths",
+     "facilities",
+     "whether it is used for leisure"
+    ]
+   },
+   "notes": "Wikipedia gives no information on recreational use or access; also called Oulad Monedel Forest.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-parc-des-sports-et-de-loisirs-sidi-abdellah-mahelma",
+   "name": "Parc des Sports et de Loisirs – Sidi Abdellah",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": "MVRF+W7G, Sidi Abdellah, Mahelma",
+   "location": {
+    "lat": 36.6923161,
+    "lng": 2.8732182,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "sports",
+    "leisure_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Sports and leisure park in the Sidi Abdellah new town (Mahelma), listed as open Thursday to Saturday from 16:00 to midnight.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Thu–Sat 16:00–00:00; closed Sun–Wed (MaWilaya, updated 14 Jul 2026)",
+    "opening_days": [
+     "thu",
+     "fri",
+     "sat"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/sidi-abdellah/parc-des-sports-et-de-loisirs-sidi-abdellah/",
+     "title": "Parc des Sports et de Loisirs – Sidi Abdellah à Sidi Abdellah – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "facilities and activities",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": "Purday catalogue rows 'Laser game + patinoire' (b8a47aa7…, 36.69297,2.87256) and 'MEGAKART karting Mahelma' (f914e1e6…) sit within about 100–600 m; they may be activities inside this park, but no page read confirms it, so existing_venue_id is left null.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-parc-d-attraction-sidi-abdellah-mahelma",
+   "name": "Parc d'attraction Sidi Abdellah",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": "MVRG+V65, Sidi Abdellah, Mahelma",
+   "location": {
+    "lat": 36.6921319,
+    "lng": 2.8756144,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "amusement_park"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": "b0c22b25-47e2-417f-a355-871c8fb12f45",
+   "short_reason": "Amusement park listed in the Sidi Abdellah new town (Mahelma), next to the sports and leisure park.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/sidi-abdellah/parc-dattraction-sidi-abdellah/",
+     "title": "Parc d'attraction Sidi Abdellah à Sidi Abdellah – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "rides",
+     "opening hours",
+     "prices",
+     "whether distinct from Parc des Sports et de Loisirs"
+    ]
+   },
+   "notes": "About 200 m from Parc des Sports et de Loisirs – Sidi Abdellah; may be part of the same site.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-medina-jump-mahelma",
+   "name": "Medina Jump",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": "MVVF+82X, Sidi Abdellah, Mahelma",
+   "location": {
+    "lat": 36.6937156,
+    "lng": 2.8729312,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "theme_park",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": "4cdba7f7-4ea7-4b44-90db-82c36aebd214",
+   "short_reason": "Leisure venue in the Sidi Abdellah new town (Mahelma) listed as open daily 10:00–22:00; the name suggests a trampoline park.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–22:00 (MaWilaya, updated 14 Jul 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "play": true,
+    "kids": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/sidi-abdellah/medina-jump/",
+     "title": "Medina jump à Sidi Abdellah – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "activity type (trampoline park not confirmed)",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-crepes-et-delice-mahelma",
+   "name": "Crêpes et Délice",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Mahelma",
+   "address": "MVR3+74M, Sidi Abdellah, Mahelma",
+   "location": {
+    "lat": 36.6907135,
+    "lng": 2.8527874,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "crepes",
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Crêpe spot in the Sidi Abdellah new town (Mahelma) listed as open daily from noon to 01:30, one of the few late options in the area.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 12:00–01:30 (MaWilaya, updated 14 Jul 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/sidi-abdellah/crepes-et-delice/",
+     "title": "Crêpes et delice à Sidi Abdellah – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "prices",
+     "hours"
+    ]
+   },
+   "notes": "MaWilaya files it under 'Restaurants traditionnels'; the name indicates crêpes and sweets.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-piscine-de-tessala-el-merdja-tessala-el-merdja",
+   "name": "Piscine de Tessala El Merdja",
+   "name_alt": {
+    "fr": "Piscine tassala elmerdja"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Tessala El Merdja",
+   "address": "JWMX+P62, Tessala El Merdja",
+   "location": {
+    "lat": 36.6349095,
+    "lng": 2.9476834,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool",
+    "sports"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Swimming pool in Tessala El Merdja, one of the few leisure facilities listed for the commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/tessala-el-merdja/piscine-tassala-elmerdja/",
+     "title": "Piscine tassala elmerdja à Tessala El Merdja – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "indoor or outdoor",
+     "public or private",
+     "prices",
+     "opening hours (listed hours look unreliable)"
+    ]
+   },
+   "notes": "MaWilaya files it under 'Artisans' and lists irregular hours (e.g. Fri 14:00–05:00); hours not copied into the record.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-marche-de-birtouta-birtouta",
+   "name": "Marché de Birtouta",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Birtouta",
+   "address": "JXVR+JP9, Birtouta 16045",
+   "location": {
+    "lat": 36.6440492,
+    "lng": 2.9918544,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "local_market"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Birtouta's town market, open from 06:00 most days, a place to see everyday Mitidja commerce.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Sat–Thu 06:00–19:00; Fri 06:00–12:30 and 14:00–18:00 (MaWilaya, updated 13 Jul 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/birtouta/marche-de-birtouta/",
+     "title": "Marché de Birtouta à Birtouta – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what is sold (food, general goods)",
+     "hours"
+    ]
+   },
+   "notes": "MaWilaya gives no description of goods sold.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-mina-s-pool-birtouta",
+   "name": "Mina's Pool",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Birtouta",
+   "address": "M224+X85, unnamed road (address given as Khraicia)",
+   "location": {
+    "lat": 36.6523833,
+    "lng": 3.0058477,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "other",
+   "secondary_categories": [
+    "swimming_pool"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Swimming pool on the Birtouta–Khraicia edge, listed as a tourism venue open daily 10:00–18:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Daily 10:00–18:00 (MaWilaya, updated 13 Jul 2026)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mawilaya.com/alger/birtouta/minas-pool/",
+     "title": "Mina's pool à Birtouta – MaWilaya (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "indoor_outdoor": {
+     "status": "inference",
+     "note": "assumed outdoor pool; not stated"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public pool or private rental",
+     "prices",
+     "season",
+     "indoor/outdoor"
+    ]
+   },
+   "notes": "MaWilaya files it under Birtouta but its address line says Khraicia; neighbourhood set to Birtouta as listed.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c2: commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}

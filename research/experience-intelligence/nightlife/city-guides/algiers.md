@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-52 venues (5 high, 34 medium, 13 low confidence).
+53 venues (5 high, 34 medium, 14 low confidence).
 
 ## Venues
 
@@ -47,6 +47,7 @@ Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-ev
 | TamTam Pool & Lounge | beach_club | Sidi Fredj, Staouéli |  | unknown | medium | seasonal |
 | The Hub Bar (Residence Inn Bab Ezzouar) | bar | Bab Ezzouar |  | unknown | medium | operating |
 | White Dream | lounge | Dely Ibrahim | Music (unspecified) | Happy hour daily 11:00–18:00 (secondary); closing time not listed | medium | unknown |
+| Aquasport Plage Privée (El Marsa) | beach_club | El Marsa |  | unknown | low | unknown |
 | Crystal Lounge | lounge | Mohammadia (Pins Maritimes) |  | unknown | low | unknown |
 | El Dorado (Souidania) | nightclub | Souidania | Local and international DJs (directory) | unknown | low | unknown |
 | Hapiness Lounge | lounge | Bordj El Kiffan |  | unknown | low | unknown |
@@ -76,7 +77,7 @@ Generated 2026-12-31 from places/algeria/algiers.json and nightlife/recurring-ev
 
 ## What still needs checking
 
-- prices (30 venues)
+- prices (31 venues)
 - exact coordinates (25 venues)
 - images (none licensed found) (24 venues)
 - hours (22 venues)

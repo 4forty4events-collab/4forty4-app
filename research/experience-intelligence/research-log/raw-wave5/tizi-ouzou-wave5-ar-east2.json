@@ -1,0 +1,3440 @@
+{
+ "city": "tizi-ouzou",
+ "city_name": "Tizi Ouzou",
+ "wilaya": "Tizi Ouzou",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-east2",
+ "researcher_notes": "Wave 5 ar-east2: Arabic-first commune sweep; records are mostly from directory/search snippets, confidence low unless a second source was found.",
+ "records": [
+  {
+   "id": "dz-tizi-ouzou-la-roche-tigzirt",
+   "name": "La Roche",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "fast_food"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Small sea-view spot a little outside central Tigzirt serving homemade crêpes, ice cream and sandwiches; reviewers call it quiet and clean.",
+   "atmosphere": [
+    "quiet",
+    "sea view"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "view": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurant/la-roche-tigzirt",
+     "title": "La Roche – Tigzirt (Winrouh listing, seen via category page)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurants/tigzirt/fast-food",
+     "title": "Fast food à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "exact location",
+     "menu and prices",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-patisserie-la-lycienne-tigzirt",
+   "name": "Pâtisserie La Lycienne",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Tigzirt pâtisserie-bakery rated 4.8/5 on the Winrouh directory.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-du-boulevard-tigzirt",
+   "name": "Restaurant du Boulevard",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "General-cuisine restaurant in Tigzirt rated 5/5 from a handful of Winrouh reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-404-food-tigzirt",
+   "name": "404 Food",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria in Tigzirt with one of the town's larger review counts (45) on Winrouh, rated 'très bien'.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "€ on Winrouh"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-la-petite-vague-tigzirt",
+   "name": "Hôtel La Petite Vague (résidence, restaurant, pizzeria)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "pizzeria"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Seaside-town residence hotel in Tigzirt with its own restaurant-pizzeria, the most-reviewed Tigzirt listing on Winrouh (122 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "tourists"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "€ on Winrouh"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-bord-d-eau-tigzirt",
+   "name": "Restaurant le Bord d'eau",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean-cuisine restaurant in Tigzirt, rated 'très bien' on Winrouh.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://winrouh.com/restaurant/restaurant-le-bord-d-eau",
+     "title": "Restaurant le Bord d'eau (Winrouh, search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-feraoun-beach",
+   "name": "Restaurant Feraoun Beach",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean-cuisine restaurant listed under Tigzirt, named after the nearby Feraoun beach.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt",
+     "title": "Restaurants à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "whether it is at Feraoun beach (Iflissen) or in Tigzirt town",
+     "seasonal opening",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-sardines-chez-karim-tigzirt",
+   "name": "Sardines chez Karim",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fast_food",
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tigzirt sardine spot listed as fast food on Winrouh, rated 'très bien' by a few reviewers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tigzirt/fast-food",
+     "title": "Fast food à Tigzirt (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-la-province-freha",
+   "name": "Restaurant La Province",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Fréha",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood",
+    "fast_food"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Highly rated restaurant (4.9 from 339 votes on Restaurant Guru) listed under Fréha near Azazga, serving seafood and fast food.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-La-Province-Freha",
+     "title": "Restaurant La Province (Restaurant Guru, listed on Azazga page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "commune (Fréha slug vs Azazga; a second listing 'Restaurant La Province (Azazga)' also exists)",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-cafe-du-rond-point-azazga",
+   "name": "Café du Rond Point",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Azazga café-restaurant rated 4.8 from 28 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-majestic-azazga",
+   "name": "Restaurant Le Majestic",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill",
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill and pizzeria in Azazga rated 4.5 from 175 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-gros-chene-azazga",
+   "name": "Restaurant Le Gros Chêne",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Azazga restaurant listed on Restaurant Guru (3.6 from 37 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-manoir-azazga",
+   "name": "Restaurant Le Manoir",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Azazga restaurant listed on Restaurant Guru (3.6 from 17 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-yemma-gouraya-azazga",
+   "name": "Restaurant Yemma Gouraya",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Azazga restaurant with Italian dishes, 50 votes on Restaurant Guru (3.4).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-cafeteria-les-palmiers-azazga",
+   "name": "Cafétéria Les Palmiers",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azazga",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee house and cafeteria in Azazga listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azazga",
+     "title": "Restaurantes en Azazga (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-chaplin-pizza-au-feu-de-bois",
+   "name": "Chaplin Pizza Au Feu De Bois",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Wood-fired pizzeria in Tizi Ouzou rated 4.8 from 110 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-le-restaurant-le-dauphin",
+   "name": "Le Restaurant le Dauphin",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant rated 4.8 on Restaurant Guru from a small number of votes (17).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-bois-et-saveurs",
+   "name": "Bois & Saveurs",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant rated 4.2 from 66 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-la-consigne",
+   "name": "La Consigne",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant rated 4.2 from 64 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-taghrifth",
+   "name": "Taghrifth",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Newly listed Tizi Ouzou restaurant with a Kabyle name, rated 4.8 from 49 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "cuisine type",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-happy-days-coffee-food",
+   "name": "Happy Day.s Coffee Food",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee house with food in Tizi Ouzou, 129 votes on Restaurant Guru (3.8).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-mamas-brunch",
+   "name": "Mama's Brunch",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "brunch",
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Brunch spot in Tizi Ouzou, 60 votes on Restaurant Guru (3.7); one of few brunch listings in the city.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "may be the same as existing 'Restaurant Mama's' (Evendo)",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-chicago-burger",
+   "name": "Chicago Burger",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "american",
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "American-style burger restaurant in Tizi Ouzou with 217 votes on Restaurant Guru (3.8).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/American-burger-tizi-ouzou-Tizi-Ouzou",
+     "title": "Chicago Burger (Restaurant Guru slug, seen on city page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-le-bonheur",
+   "name": "Le Bonheur",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant listed on Restaurant Guru (3.7 from 36 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-seriana",
+   "name": "Restaurant Seriana",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "middle_eastern"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Middle Eastern restaurant in Tizi Ouzou with 101 votes on Restaurant Guru (3.5).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-le-romain",
+   "name": "Le Romain",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant with 80 votes on Restaurant Guru; type and rating not shown.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "cuisine type",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-tafsut",
+   "name": "Restaurant Tafsut",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou restaurant named after the Kabyle word for spring, listed on Restaurant Guru (39 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Tizi-Ouzou",
+     "title": "Restaurantes en Tizi Ouzou (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-nutella-house-draa-ben-khedda",
+   "name": "Nutella House",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Draâ Ben Khedda",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria",
+    "desserts"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "The top-rated listing in Draâ Ben Khedda on Restaurant Guru (4.8 from 114 votes), typed as restaurant and pizzeria.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Draa-Ben-Khedda",
+     "title": "Restaurantes en Draâ Ben Khedda (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "whether it is mainly a dessert shop",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-papy-sanchez-coffee-shop-dbk",
+   "name": "Papy Sanchez Coffee Shop",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Draâ Ben Khedda",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Coffee shop in Draâ Ben Khedda listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Draa-Ben-Khedda",
+     "title": "Restaurantes en Draâ Ben Khedda (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-le-petit-mignon-ami-rabah-dbk",
+   "name": "Restaurant Le Petit Mignon Ami Rabah",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Draâ Ben Khedda",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Draâ Ben Khedda listed in Restaurant Guru's seafood section.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Draa-Ben-Khedda",
+     "title": "Restaurantes en Draâ Ben Khedda (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-sardine-chez-si-moh-azeffoun",
+   "name": "Sardine chez Si-Moh",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Sardine and seafood restaurant in the fishing town of Azeffoun, listed on Restaurant Guru (3.3 from 21 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-azaghar-azeffoun",
+   "name": "Restaurant Azaghar",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Azeffoun restaurant with 39 votes on Restaurant Guru (3.3).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-excellente-famille-azeffoun",
+   "name": "Restaurant Excellente Famille",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Family seafood restaurant in Azeffoun with 48 votes on Restaurant Guru (3.2).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-phare-d-azeffoun",
+   "name": "Restaurant Le Phare d'Azeffoun",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Azeffoun named after the town's lighthouse, listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-chez-kali-malik-glaces-azeffoun",
+   "name": "Pizzeria salon de glaces artisanales chez Kali Malik",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "ice_cream",
+    "pizzeria"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Azeffoun pizzeria and artisanal ice-cream parlour listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "summer",
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-restaurant-le-vieux-pecheur-azeffoun",
+   "name": "Restaurant Le Vieux Pêcheur",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Azeffoun",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in the port town of Azeffoun listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Azeffoun",
+     "title": "Restaurantes en Azeffoun (Restaurant Guru)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] "
+  },
+  {
+   "id": "dz-tizi-ouzou-boston-street-tizi-ouzou",
+   "name": "Boston Street Tizi-Ouzou",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tizi Ouzou",
+   "address": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "burgers"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tizi Ouzou branch of the Boston Street burger restaurant, rated 'excellent' (4.5) from 64 Winrouh reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "€ on Winrouh"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photos reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://winrouh.com/restaurants/tizi-ouzou",
+     "title": "Restaurants à Tizi Ouzou (Winrouh)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "coordinates",
+     "opening hours"
+    ]
+   },
+   "notes": "[wave 5, ar-east2] Separate branch from existing dz-tizi-ouzou-boston-street-azazga."
+  }
+ ]
+}

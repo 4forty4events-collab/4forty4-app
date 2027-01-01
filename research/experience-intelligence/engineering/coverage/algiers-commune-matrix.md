@@ -1,6 +1,6 @@
 # Algiers coverage matrix
 
-Generated 2027-01-01 by `tools/coverage_matrix.py` from the research files. 1494 Algiers records; 199 could not be placed in a commune from their text (no neighbourhood or address).
+Generated 2027-01-01 by `tools/coverage_matrix.py` from the research files. 1559 Algiers records; 199 could not be placed in a commune from their text (no neighbourhood or address).
 
 Verified = medium or high confidence and not flagged closed. Groups: N nightlife, D dining, C cafés, S stays, Cu culture, O outdoors, A activities.
 
@@ -14,55 +14,55 @@ Verified = medium or high confidence and not flagged closed. Groups: N nightlife
 | Bab Ezzouar | yes 0/1/0 | 66 | 27 | 4 | 51 | 5 | 4 | 0 | 0 | 2 | culture, outdoors |
 | Alger Centre | yes 1/0/0 | 63 | 17 | 2 | 32 | 10 | 1 | 9 | 6 | 3 |  |
 | Ain Benian | yes 1/0/0 | 61 | 23 | 1 | 39 | 5 | 3 | 0 | 9 | 4 | culture |
-| Bir Mourad Rais | no | 56 | 5 | 0 | 49 | 6 | 0 | 0 | 0 | 1 | nightlife, stays, culture, outdoors |
+| Bir Mourad Rais | yes 3/2/3 | 57 | 5 | 0 | 49 | 6 | 1 | 0 | 0 | 1 | nightlife, culture, outdoors |
 | Mohammadia | yes 2/1/0 | 54 | 5 | 3 | 38 | 6 | 1 | 2 | 0 | 4 | outdoors |
+| El Biar | yes 5/2/5 | 52 | 9 | 1 | 41 | 7 | 0 | 1 | 2 | 0 | stays, activities |
 | Bordj El Kiffan | yes 1/0/0 | 51 | 6 | 2 | 32 | 9 | 0 | 1 | 3 | 4 | stays |
-| El Biar | no | 49 | 7 | 1 | 40 | 7 | 0 | 1 | 0 | 0 | stays, outdoors, activities |
 | Draria | yes 1/0/0 | 48 | 1 | 0 | 42 | 4 | 1 | 0 | 0 | 1 | nightlife, culture, outdoors |
+| Rouiba | yes 6/1/5 | 41 | 5 | 0 | 34 | 5 | 2 | 0 | 0 | 0 | nightlife, culture, outdoors, activities |
 | Sidi M'Hamed | yes 1/1/1 | 39 | 9 | 3 | 27 | 2 | 0 | 6 | 1 | 0 | stays, activities |
 | Ben Aknoun | yes 1/0/0 | 39 | 11 | 0 | 31 | 4 | 0 | 0 | 2 | 2 | nightlife, stays, culture |
-| Rouiba | no | 38 | 3 | 0 | 33 | 5 | 0 | 0 | 0 | 0 | nightlife, stays, culture, outdoors, activities |
-| Ouled Fayet | no | 38 | 8 | 2 | 28 | 3 | 1 | 1 | 1 | 2 |  |
+| Ouled Fayet | yes 4/3/6 | 38 | 8 | 2 | 28 | 3 | 1 | 1 | 1 | 2 |  |
 | Birkhadem | yes 0/1/0 | 36 | 7 | 0 | 31 | 5 | 0 | 0 | 0 | 0 | nightlife, stays, culture, outdoors, activities |
 | Casbah | no | 34 | 17 | 0 | 16 | 2 | 0 | 15 | 1 | 0 | nightlife, stays, activities |
+| El Madania | yes 4/2/7 | 31 | 20 | 6 | 12 | 2 | 0 | 9 | 2 | 0 | stays, activities |
 | Bab El Oued | yes 1/0/0 | 29 | 10 | 0 | 24 | 2 | 0 | 1 | 2 | 0 | nightlife, stays, activities |
-| El Madania | no | 21 | 13 | 6 | 8 | 0 | 0 | 5 | 2 | 0 | cafes, stays, activities |
+| Mahelma | yes 13/5/8 | 15 | 1 | 0 | 9 | 2 | 0 | 0 | 1 | 3 | nightlife, stays, culture |
 | Belouizdad | yes 1/0/0 | 14 | 10 | 3 | 4 | 0 | 1 | 3 | 1 | 2 | cafes |
 | El Mouradia | no | 14 | 5 | 2 | 7 | 2 | 3 | 0 | 0 | 0 | culture, outdoors, activities |
 | Zeralda | yes 0/1/0 | 14 | 3 | 0 | 5 | 0 | 1 | 0 | 7 | 1 | nightlife, cafes, culture |
 | Dar El Beida | no | 13 | 6 | 1 | 10 | 0 | 2 | 0 | 0 | 0 | cafes, culture, outdoors, activities |
 | Bouzareah | no | 12 | 3 | 0 | 8 | 1 | 0 | 3 | 0 | 0 | nightlife, stays, outdoors, activities |
 | Baraki | yes 3/2/5 | 10 | 1 | 0 | 6 | 2 | 1 | 0 | 0 | 1 | nightlife, culture, outdoors |
+| El Marsa | yes 4/2/7 | 10 | 1 | 1 | 4 | 0 | 1 | 1 | 3 | 0 | cafes, activities |
+| El Achour | yes 2/5/2 | 10 | 3 | 0 | 9 | 0 | 0 | 0 | 0 | 1 | nightlife, cafes, stays, culture, outdoors |
 | Bologhine | no | 9 | 6 | 0 | 2 | 1 | 0 | 3 | 2 | 1 | nightlife, stays |
 | Hussein Dey | yes 0/1/0 | 9 | 3 | 0 | 3 | 2 | 0 | 1 | 1 | 2 | nightlife, stays |
 | Djasr Kasentina | no | 9 | 1 | 0 | 8 | 1 | 0 | 0 | 0 | 0 | nightlife, stays, culture, outdoors, activities |
+| Baba Hassen | yes 2/2/4 | 9 | 0 | 0 | 6 | 2 | 0 | 0 | 0 | 1 | nightlife, stays, culture, outdoors |
+| Oued Koriche | yes 1/3/1 | 8 | 3 | 0 | 1 | 0 | 0 | 5 | 2 | 0 | nightlife, cafes, stays, activities |
 | Les Eucalyptus | no | 8 | 5 | 1 | 4 | 0 | 1 | 0 | 0 | 2 | cafes, culture, outdoors |
+| Birtouta | yes 6/3/7 | 8 | 1 | 0 | 3 | 2 | 0 | 1 | 1 | 1 | nightlife, stays |
 | Ain Taya | no | 8 | 5 | 0 | 2 | 1 | 0 | 0 | 3 | 2 | nightlife, stays, culture |
 | El Harrach | yes 4/2/9 | 7 | 2 | 0 | 3 | 2 | 0 | 0 | 1 | 1 | nightlife, stays, culture |
 | Reghaia | no | 7 | 0 | 0 | 5 | 1 | 0 | 0 | 1 | 0 | nightlife, stays, culture, activities |
-| Oued Koriche | no | 6 | 1 | 0 | 1 | 0 | 0 | 3 | 2 | 0 | nightlife, cafes, stays, activities |
-| Beni Messous | no | 6 | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 2 | nightlife, stays, outdoors |
+| Beni Messous | yes 4/2/5 | 6 | 0 | 0 | 1 | 2 | 0 | 1 | 0 | 2 | nightlife, stays, outdoors |
 | Bordj El Bahri | yes 1/0/0 | 6 | 1 | 0 | 2 | 0 | 0 | 0 | 2 | 2 | nightlife, cafes, stays, culture |
-| El Marsa | no | 5 | 0 | 0 | 1 | 0 | 1 | 0 | 3 | 0 | nightlife, cafes, culture, activities |
-| Douera | no | 5 | 1 | 0 | 2 | 0 | 0 | 2 | 0 | 1 | nightlife, cafes, stays, outdoors |
-| Baba Hassen | no | 5 | 0 | 0 | 3 | 1 | 0 | 0 | 0 | 1 | nightlife, stays, culture, outdoors |
-| El Achour | no | 4 | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 1 | nightlife, cafes, stays, culture, outdoors |
+| Douera | yes 4/5/6 | 6 | 1 | 0 | 3 | 0 | 0 | 2 | 0 | 1 | nightlife, cafes, stays, outdoors |
+| El Hammamet | yes 4/2/4 | 5 | 0 | 0 | 3 | 0 | 1 | 0 | 1 | 0 | nightlife, cafes, culture, activities |
+| Khraicia | yes 2/1/2 | 4 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 1 | nightlife, cafes, stays, culture, outdoors |
 | Oued Smar | yes 2/1/2 | 3 | 1 | 0 | 0 | 1 | 0 | 0 | 2 | 0 | nightlife, dining, stays, culture, activities |
 | Bachdjerrah | no | 3 | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
-| Birtouta | no | 3 | 1 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | nightlife, dining, stays, culture, activities |
-| Khraicia | no | 3 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | nightlife, cafes, stays, culture, outdoors |
-| Rahmania | no | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | nightlife, dining, stays, culture, outdoors |
+| Saoula | yes 2/2/3 | 3 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | nightlife, cafes, stays, culture, activities |
+| Rahmania | yes 2/1/5 | 2 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | nightlife, dining, stays, culture, outdoors |
+| Souidania | yes 4/3/4 | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | cafes, stays, culture, outdoors, activities |
 | Bourouba | yes 1/0/1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
-| El Hammamet | no | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
 | Rais Hamidou | yes 1/0/0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | nightlife, dining, cafes, stays, culture, activities |
 | El Magharia | no | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
+| Tessala El Merdja | yes 2/1/4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | nightlife, dining, cafes, stays, culture, outdoors |
+| Ouled Chebel | yes 3/1/4 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
 | Haraoua | no | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
-| Souidania | no | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | dining, cafes, stays, culture, outdoors, activities |
-| Saoula | no | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | nightlife, cafes, stays, culture, outdoors, activities |
-| Tessala El Merdja | no | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nightlife, dining, cafes, stays, culture, outdoors, activities |
-| Ouled Chebel | no | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nightlife, dining, cafes, stays, culture, outdoors, activities |
-| Sidi Moussa | no | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nightlife, dining, cafes, stays, culture, outdoors, activities |
-| Mahelma | no | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nightlife, dining, cafes, stays, culture, outdoors, activities |
+| Sidi Moussa | yes 3/3/5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | nightlife, dining, cafes, stays, culture, outdoors, activities |
 
-Communes with no record at all (4): Tessala El Merdja, Ouled Chebel, Sidi Moussa, Mahelma
-Communes never searched by name: 33 of 57.
+Communes with no record at all (1): Sidi Moussa
+Communes never searched by name: 12 of 57.

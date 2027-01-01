@@ -1,0 +1,3043 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-a3",
+ "records": [
+  {
+   "id": "dz-algiers-villa-sesini-villa-susini",
+   "name": "Villa Sésini (Villa Susini)",
+   "name_alt": {
+    "fr": "Villa Sésini"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": "1ce42070-ba9b-4f70-b92b-3b9ab0588de6",
+   "short_reason": "Protected villa in El Madania (ex-Clos Salembier), a detention and torture centre during the war of independence, listed as protected cultural property in 2016.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Villa_Susini",
+     "title": "Villa Susini – Wikipedia (fetched 2027-01-01)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether it is open to visitors",
+     "exact location (Wikipedia coordinates appear wrong)",
+     "current use"
+    ]
+   },
+   "notes": "Wikipedia infobox coordinates (36.7075, 3.5928) fall outside Algiers, so commune centroid used. Page does not say it is open to visitors. Catalogue row Villa Sésini listed under Alger Centre. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-bainem-beach",
+   "name": "Bainem Beach",
+   "name_alt": {
+    "fr": "Plage de Baïnem",
+    "ar": "شاطئ بينام"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Hammamet",
+   "address": "322, Rue Hamid Kebladj, El Hammamet (as listed by Sandee)",
+   "location": {
+    "lat": 36.805,
+    "lng": 2.983,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "221e93f7-7a08-4c48-9ac2-7692c83ee649",
+   "short_reason": "Beach in El Hammamet on the western Algiers coast; directory lists lifeguards, showers, parking and nearby restaurants.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "public beach; directory says parking free"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://sandee.com/algeria/algiers/el-hammamet/bainem-beach",
+     "title": "Bainem Beach – Sandee beach directory (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "whether swimming is authorised this season",
+     "amenities (directory is internally inconsistent)"
+    ]
+   },
+   "notes": "Sandee page has contradictory amenity fields; treat amenities as unverified. Sandee also lists nearby Tire Aux Pigeons, Sofienne and The Big Beach. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-la-veranda",
+   "name": "La Véranda",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": "Riadh El-Feth, Bois des Arcades, El Madania (plus code P3RG+Q72)",
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "19c14785-2ab6-4696-9477-16beffede845",
+   "short_reason": "Mediterranean restaurant at Riadh El Feth / Bois des Arcades with outdoor seating, open until 02:30–03:30; rated 4.2 on Restaurant Guru.",
+   "atmosphere": [
+    "cosy"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "friends",
+    "business"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 3,
+    "min_dzd": 4000,
+    "max_dzd": 10000,
+    "note": "Restaurant Guru: about DZD 4,000–10,000 per person"
+   },
+   "hours": {
+    "text": "Mon–Wed 12:00–02:30, Thu 12:00–03:30, Fri 14:00–03:30, Sat 12:00–03:00, Sun 12:00–02:30 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/laveranda.alger",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/La-Veranda-El-Madania",
+     "title": "La Véranda – Restaurant Guru venue page (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "review summary: cosy, outdoor seating, views"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "whether it serves alcohol (page mentions a wine list)",
+     "current hours"
+    ]
+   },
+   "notes": "Restaurant Guru mentions a good wine list in reviews; alcohol left unknown. Phone listed +213 550 41 14 20. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-el-mahroussa-el-madania",
+   "name": "El Mahroussa (El Madania)",
+   "name_alt": {
+    "ar": "المحروسة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": "Rue Frères Boukhari, El Madania (plus code P3R8+R9X)",
+   "location": {
+    "lat": 36.7421211,
+    "lng": 3.0659895,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "ice_cream",
+    "dessert_cafe"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Busy coffee house near the Jardin d'Essai side of El Madania serving ice cream, crêpes, pastries and pizza, open daily until 03:00.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": 1000,
+    "note": "Restaurant Guru: DZD 1–1,000 per person; cash only"
+   },
+   "hours": {
+    "text": "Daily 10:00–03:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/%E2%80%8Falmhrwsh-El-Madania-2",
+     "title": "المحروسة – Restaurant Guru venue page (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directions link coordinates on the Restaurant Guru page"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current hours",
+     "exact name spelling in Latin script"
+    ]
+   },
+   "notes": "Rated 4.8 on Restaurant Guru (526 votes) but 4.1 on Google; reviews complain of crowding and slow service. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-miro-restaurant",
+   "name": "Miro Restaurant",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "698b219f-dcf8-4bc8-a6a5-77d80b75c957",
+   "short_reason": "Restaurant in El Madania rated 4.8 from 523 votes on Restaurant Guru, in the top price band.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$$$ shown (markup unclear)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Miro-Restaurant-El-Madania",
+     "title": "Miro restaurant – Restaurant Guru venue listing (linked from El Madania page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-thailando",
+   "name": "Thailando",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "asian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Asian (Thai-style) restaurant in El Madania rated 4.8 from 148 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Thailando-El-Madania",
+     "title": "Thailando – Restaurant Guru venue listing (linked from El Madania page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-grill-room-el-madania",
+   "name": "Grill Room (El Madania)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": "El Madania (plus code P3RG+JF5, Riadh El Feth area)",
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant at Riadh El Feth with indoor and outdoor seating, 4.3 from 127 votes on Restaurant Guru; Wanderlog lists it as temporarily closed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Grill-Room-El-Madania",
+     "title": "Grill Room – Restaurant Guru venue listing (linked from El Madania page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://wanderlog.com/list/geoCategory/208543",
+     "title": "Wanderlog – Where to eat: the 50 best restaurants in Algiers Province (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "Wanderlog marks it temporarily closed"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Catalogue has a Grill Room under Alger Centre (ff113861-…); not linked because the match is uncertain. Wanderlog flags temporarily closed; confirm before use. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-maison-serir-el-madania",
+   "name": "Maison Serir El Madania",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "El Madania branch of the Maison Serir pastry chain, rated 3.8 from 117 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Maison-Serir-El-Madania-El-Madania",
+     "title": "Maison Serir El Madania – Restaurant Guru venue listing (linked from El Madania page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Madania",
+     "title": "Restaurant Guru – El Madania commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Chain branch; other branches (Ouled Fayet, Birtouta) are separate records. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-salle-de-diner-ritage",
+   "name": "Salle de dîner Ritage",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": "El Achour (plus code PXGX+WRX)",
+   "location": {
+    "lat": 36.7273549,
+    "lng": 2.9996122,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Top-ranked restaurant in El Achour on Restaurant Guru (4.8, 300+ votes) with outdoor seating, breakfast to dinner, also used for family events.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "groups",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "morning",
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": 2,
+    "min_dzd": 1000,
+    "max_dzd": 4000,
+    "note": "Restaurant Guru: DZD 1,000–4,000 per person"
+   },
+   "hours": {
+    "text": "Mon–Thu, Sat, Sun 09:30–22:00; Fri 10:00–23:00 (Restaurant Guru)",
+    "opening_days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri",
+     "sat",
+     "sun"
+    ],
+    "late_close": false
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true,
+    "breakfast": true
+   },
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/salle_ritage_",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Salle-de-diner-ritage-El-Achour",
+     "title": "Salle de dîner ritage – Restaurant Guru venue page (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Achour",
+     "title": "Restaurant Guru – El Achour commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "directions link coordinates on the Restaurant Guru page"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current hours",
+     "menu focus"
+    ]
+   },
+   "notes": "Instagram handle as shown by Restaurant Guru (link not opened). (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-burger-time-el-achour",
+   "name": "Burger Time El Achour",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": null,
+   "location": {
+    "lat": 36.733,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "20647ddf-25de-4d19-b2fa-391e9afe687b",
+   "short_reason": "Burger restaurant in El Achour rated 4.8 from 133 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Burger-Time-El-Achour",
+     "title": "Burger Time – Restaurant Guru venue listing (linked from El Achour page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Achour",
+     "title": "Restaurant Guru – El Achour commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-hicham-cook-pizza-pasta-el-achour",
+   "name": "Hicham Cook Pizza Pasta El Achour",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": null,
+   "location": {
+    "lat": 36.733,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "El Achour pizza-and-pasta branch of the Hicham Cook chain, rated 4.3 from 741 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Hicham-cook-pizza-pasta-El-Achour",
+     "title": "Hicham cook pizza pasta – Restaurant Guru venue listing (linked from El Achour page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Achour",
+     "title": "Restaurant Guru – El Achour commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Other Hicham Cook branches (Chéraga, Kouba, Ouled Fayet) are separate records. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-pizza-slice-el-achour",
+   "name": "Pizza Slice El Achour",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": null,
+   "location": {
+    "lat": 36.733,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in El Achour with 135 votes (3.7) on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Pizza-slice-El-Achour",
+     "title": "Pizza slice – Restaurant Guru venue listing (linked from El Achour page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Achour",
+     "title": "Restaurant Guru – El Achour commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-l-espadonier",
+   "name": "L'Espadonier",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": null,
+   "location": {
+    "lat": 36.733,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "El Achour restaurant with 223 votes on Restaurant Guru (rating not shown on the commune page).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band $"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Lespadonier-El-Achour",
+     "title": "L'espadonier – Restaurant Guru venue listing (linked from El Achour page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Achour",
+     "title": "Restaurant Guru – El Achour commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "rating",
+     "cuisine",
+     "exact location",
+     "current operating status"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-restaurant-le-marcala",
+   "name": "Restaurant Le Marcala",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Hammamet",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 2.983,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in El Hammamet on the western Algiers coast, 3.7 from 75 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price band shown as $$$ (markup unclear)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-le-Marcala-El-Hammamet",
+     "title": "Restaurant le Marcala – Restaurant Guru venue listing (linked from El Hammamet page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Hammamet",
+     "title": "Restaurant Guru – El Hammamet (Algiers) commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "(wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-restaurant-la-falaise",
+   "name": "Restaurant La Falaise",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Hammamet",
+   "address": null,
+   "location": {
+    "lat": 36.805,
+    "lng": 2.983,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "210db8e4-8948-4bd8-a2ef-0edd98375b25",
+   "short_reason": "Restaurant in coastal El Hammamet, 3.2 from 49 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-La-Falaise-El-Hammamet",
+     "title": "Restaurant La Falaise – Restaurant Guru venue listing (linked from El Hammamet page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Hammamet",
+     "title": "Restaurant Guru – El Hammamet (Algiers) commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Name suggests a clifftop setting but no source confirms a sea view. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-el-kettar-cemetery",
+   "name": "El Kettar Cemetery",
+   "name_alt": {
+    "fr": "Cimetière d'El Kettar",
+    "ar": "مقبرة القطار"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Oued Koriche",
+   "address": null,
+   "location": {
+    "lat": 36.78056,
+    "lng": 3.04278,
+    "precision": "approximate",
+    "source_id": "s2"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "cemetery"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Hillside Muslim cemetery founded in 1838 in Oued Koriche, resting place of chaabi masters El Hadj M'Hamed El Anka, Dahmane El Harrachi and Amar Ezzahi.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/El_Kettar_Cemetery",
+     "title": "El Kettar Cemetery – Wikipedia (fetched 2027-01-01)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.org/wiki/Oued_Koriche",
+     "title": "Oued Koriche – Wikipedia (fetched 2027-01-01)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "Oued Koriche commune coordinates from Wikipedia; cemetery position not given"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "visiting etiquette and access hours"
+    ]
+   },
+   "notes": "A place of remembrance rather than leisure; suits culture/solo heritage walks with respect for mourners. Contains an Ottoman-era funerary monument (the Bridja) per Wikipedia. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-climat-de-france-fernand-pouillon-housing",
+   "name": "Climat de France (Fernand Pouillon housing)",
+   "name_alt": {
+    "fr": "Climat de France",
+    "ar": "كليما دو فرانس"
+   },
+   "record_type": "district",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Oued Koriche",
+   "address": null,
+   "location": {
+    "lat": 36.78056,
+    "lng": 3.04278,
+    "precision": "approximate",
+    "source_id": "s3"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "architecture",
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Fernand Pouillon's 1954–57 housing estate in Oued Koriche, with a monumental forum-like square (place des 200 colonnes) that is a landmark of modern architecture in Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 3,
+    "basis": "ArchDaily architecture-classics feature and Insaniyat academic article describe the monumental square and S-shaped building"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.archdaily.com/tag/oued-koriche",
+     "title": "ArchDaily – tag Oued Koriche, summary of \"Climat de France: Colonial Social Housing in Algeria by Fernand Pouillon\" (fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://insaniyat.crasc.dz/en/article/larchitecture-de-fernand-pouillon-en-algerie",
+     "title": "Insaniyat – L'architecture de Fernand Pouillon en Algérie (fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://en.wikipedia.org/wiki/Oued_Koriche",
+     "title": "Oued Koriche – Wikipedia (fetched 2027-01-01)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s3"
+     ],
+     "note": "Oued Koriche commune coordinates from Wikipedia; estate position not given"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "visitor suitability (residential estate)",
+     "current condition"
+    ]
+   },
+   "notes": "A lived-in residential estate, not a visitor attraction; photography should respect residents. ArchDaily says the estate is now called Oued Koriche. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-hotel-royal-sahel-said-hamdine",
+   "name": "Hotel Royal Sahel – Saïd Hamdine",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bir Mourad Raïs",
+   "address": "Zone d'activité Saïd Hamdine, Alger 16017",
+   "location": {
+    "lat": 36.73189,
+    "lng": 3.03111,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Small hotel in the Saïd Hamdine business zone of Bir Mourad Raïs with an on-site restaurant; 10/10 from 5 Hotels.com reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://uk.hotels.com/ho3977014976/hotel-royal-sahel-said-hamdine",
+     "title": "Hotel Royal Sahel - Said Hamdine – Hotels.com (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "map link coordinates on Hotels.com"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "on-site restaurant listed; no pool or spa listed"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "star rating",
+     "restaurant opening hours",
+     "prices"
+    ]
+   },
+   "notes": "Hotels.com property class 3.5. Catalogue has a \"Royal Sahel Hotel\" under Sidi M'Hamed (42b843bd-…), possibly another branch; not linked. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-galerie-le-paon-centre-des-arts-de-riadh-el-feth",
+   "name": "Galerie Le Paon (Centre des arts de Riadh El Feth)",
+   "name_alt": {
+    "fr": "Galerie Le Paon"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": "Centre des arts, Riadh El Feth, El Madania",
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "gallery",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Art gallery founded by artist Amal Mihoub in the Centre des arts at Riadh El Feth, opened in November 2018 to show Algerian and lesser-known artists.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/situee-au-complexe-de-riadh-el-feth-le-paon-une-nouvelle-galerie-darts-a-alger/",
+     "title": "Algérie360 – Située au complexe de Riadh El Feth, Le Paon, une nouvelle galerie d'arts à Alger (29 Oct 2018, fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current operating status (only source is a 2018 opening article)",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Arabic name is a researcher translation, not sourced. Only an opening announcement was found. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-salad-box-val-hydra",
+   "name": "Salad Box Val Hydra",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Biar",
+   "address": "Boulevard du 11 Décembre 1960, El Biar",
+   "location": {
+    "lat": 36.769,
+    "lng": 3.029,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "healthy"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Salad and healthy-meal branch on Boulevard du 11 Décembre 1960 (Val d'Hydra side of El Biar), listed in Wanderlog's best restaurants and lunch spots in Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "business",
+    "students"
+   ],
+   "time_of_day": [
+    "midday"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://wanderlog.com/list/geoCategory/208543",
+     "title": "Wanderlog – Where to eat: the 50 best restaurants in Algiers Province (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://wanderlog.com/list/geoCategory/321231",
+     "title": "Wanderlog – The 50 best spots for lunch in Algiers Province (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Branch of the Salad Box chain; the Sidi Yahia branch is a separate record. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-fun-lund-family-restaurant-with-play-area",
+   "name": "Fun Lund (family restaurant with play area)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Achour",
+   "address": null,
+   "location": {
+    "lat": 36.733,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "kids_play"
+   ],
+   "purday_category": "entertainment",
+   "existing_venue_id": null,
+   "short_reason": "Family restaurant in El Achour built around a supervised children's play area with trampoline and video-game screens, described in a 2016 press feature.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "birthdays"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "children's menu with games about DZD 800 (2016 press)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "play": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerie360.com/restaurants-ces-nouveaux-espaces-ou-les-enfants-sont-rois",
+     "title": "Algérie360 – Restaurants : ces nouveaux espaces où les enfants sont rois (Aug 2016, updated Feb 2018; fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "2016 figure"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "possibly_closed",
+    "needs_verification": [
+     "current operating status (only source dates from 2016–2018)",
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "Name spelled \"Fun Lund\" in the article. No recent source found; treat as possibly closed until confirmed. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-hotel-hammamet-alger",
+   "name": "Hôtel Hammamet Alger",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Hammamet",
+   "address": "Route nationale n°11, Grand Rocher, Cap Caxine, 16061 (listed as Aïn Benian)",
+   "location": {
+    "lat": 36.805,
+    "lng": 2.983,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Three-star hotel on the RN11 coast road at Grand Rocher, Cap Caxine, with a restaurant and coffee shop; 6.4 from 5 reviews on Holiwise.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.holiwise.com/stays/dz/algiers_dz/hotel-hammamet-alger/1155543",
+     "title": "Hôtel Hammamet Alger – Holiwise listing (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.booking.com/hotel/dz/hammamet-alger1.en-gb.html",
+     "title": "Hotel Hammamet – Booking.com (search result; page not readable)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "facilities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "restaurant, coffee shop, limited-hours room service"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "commune (address says Aïn Benian; Grand Rocher/Cap Caxine lie in El Hammamet)",
+     "sea view",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Neighbourhood set to El Hammamet because Grand Rocher / Cap Caxine are in that commune (the existing catalogue puts Cap Caxine lighthouse under Hammamet); the listing address says Aïn Benian. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-riadh-el-feth-complex",
+   "name": "Riadh El Feth complex",
+   "name_alt": {
+    "fr": "Riadh El Feth",
+    "ar": "رياض الفتح"
+   },
+   "record_type": "district",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.746,
+    "lng": 3.069,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "shopping",
+    "crafts",
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Commercial and cultural complex built in the early 1980s below the Martyrs' Memorial, with an artisans' village, arts centre and the Forêt des Arcades; under rehabilitation since 2022.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families",
+    "photography"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "walk": true,
+    "art": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tsa-algerie.com/alger-riadh-el-feth-va-faire-peau-neuve/",
+     "title": "TSA Algérie – Alger : Riadh el Feth va faire peau neuve (10 Aug 2022, fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/ar/node/84618",
+     "title": "Radio Algérie – الوزير والي ولاية الجزائر يتفقد أشغال تهيئة رياض الفتح (search result; page not fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.algerie360.com/situee-au-complexe-de-riadh-el-feth-le-paon-une-nouvelle-galerie-darts-a-alger/",
+     "title": "Algérie360 – Le Paon gallery at the Centre des arts de Riadh El Feth (2018, fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "operating_status": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ],
+     "note": "2022: described as run-down and largely deserted by merchants; rehabilitation launched; later Radio Algérie headline reports works being inspected"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "state of rehabilitation works",
+     "which shops/artisans are open",
+     "exact location"
+    ]
+   },
+   "notes": "Individual venues inside the complex (Maqam Echahid, Army Museum, Cinéma Cosmos, Salle Ibn Zeydoun, Bois des Arcades, restaurants) are separate records in the city file. This record is the complex/area itself. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-diar-es-saada-fernand-pouillon-housing",
+   "name": "Diar Es Saâda (Fernand Pouillon housing)",
+   "name_alt": {
+    "fr": "Diar Es Saâda",
+    "ar": "ديار السعادة"
+   },
+   "record_type": "district",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Madania",
+   "address": null,
+   "location": {
+    "lat": 36.7440637,
+    "lng": 3.0613762,
+    "precision": "exact",
+    "source_id": "s1"
+   },
+   "primary_category": "district",
+   "secondary_categories": [
+    "architecture",
+    "heritage"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Fernand Pouillon's 1953–54 \"cité du bonheur\": 732 limestone flats set around courtyards, squares and gardens on a ridge, with a sculpted totem tower by Georges Amado.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "photography",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "walk": true,
+    "view": true
+   },
+   "aesthetic": {
+    "architecture": 3,
+    "distinctiveness": 2,
+    "basis": "Insaniyat academic description (tiled crown, roof-terrace palms, Amado totem tower) and Petit Futé text quoted on Mapstr"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://mapstr.com/place/TcuTZvxPy5g",
+     "title": "Diar Es Saada – Mapstr place page quoting Petit Futé (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://insaniyat.crasc.dz/en/article/larchitecture-de-fernand-pouillon-en-algerie",
+     "title": "Insaniyat – L'architecture de Fernand Pouillon en Algérie (fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Mapstr coordinates"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "commune (inferred El Madania from coordinates)",
+     "visitor suitability (residential estate)",
+     "current condition"
+    ]
+   },
+   "notes": "Commune assigned from Mapstr coordinates (researcher inference); sources name no commune. A lived-in residential estate: an architecture walk, not an attraction with facilities. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-balcon-saint-raphael",
+   "name": "Balcon Saint-Raphaël",
+   "name_alt": {
+    "fr": "Balcon Saint-Raphaël"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Biar",
+   "address": null,
+   "location": {
+    "lat": 36.769,
+    "lng": 3.029,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "viewpoint",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "b8e9ce41-b388-49c1-96e6-a4c40be8488c",
+   "short_reason": "Belvedere in El Biar inaugurated in 1933 and classified as a picturesque site, overlooking the whole Bay of Algiers; a free sunset viewpoint.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "couples",
+    "first_date",
+    "photography",
+    "tourists",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Airial: no entrance fee typically required"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "sea": true,
+    "sunset": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "view": 3,
+    "distinctiveness": 2,
+    "basis": "Both sources describe a panorama over the whole bay; classified picturesque site (Visas & Voyages)"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.visa-algerie.com/huit-bonnes-raisons-de-visiter-les-jardins-et-forets-dalger-2",
+     "title": "Visas & Voyages Algérie – Huit bonnes raisons de visiter les jardins et forêts d'Alger (May 2019, updated 2023; fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://airial.travel/attractions/algeria/el-biar/el-biar-algiers-hn551jmz",
+     "title": "Airial – El Biar, Algiers attraction page (fetched 2027-01-01)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "access/opening times"
+    ]
+   },
+   "notes": "Arabic name is a transliteration by the researcher. (wave 5, stream alg-a3)"
+  },
+  {
+   "id": "dz-algiers-jardin-de-tunis",
+   "name": "Jardin de Tunis",
+   "name_alt": {
+    "fr": "Jardin de Tunis"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Biar",
+   "address": "Boulevard Colonel Bougara, El Biar",
+   "location": {
+    "lat": 36.769,
+    "lng": 3.029,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "9982b49e-0086-43bc-b6bb-9c14213c8b1a",
+   "short_reason": "Family garden on a bend of Boulevard Colonel Bougara in El Biar with carousels and slides for children and a view over the bay.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "view": true,
+    "kids": true,
+    "garden": true,
+    "play": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.visa-algerie.com/huit-bonnes-raisons-de-visiter-les-jardins-et-forets-dalger-2",
+     "title": "Visas & Voyages Algérie – Huit bonnes raisons de visiter les jardins et forêts d'Alger (May 2019, updated 2023; fetched 2027-01-01)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location",
+     "opening hours",
+     "current state of play equipment"
+    ]
+   },
+   "notes": "Catalogue row \"Tunis Garden\" (listed under Alger Centre) linked as likely the same garden. (wave 5, stream alg-a3)"
+  }
+ ]
+}

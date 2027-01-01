@@ -2953,6 +2953,19 @@
      "rank": 8
     },
     {
+     "place_id": "dz-algiers-climat-de-france-fernand-pouillon-housing",
+     "score": 0.8537,
+     "components": {
+      "fit": 1.0,
+      "aesthetic": 1.0,
+      "aesthetic_basis": "scored",
+      "confidence": 0.7,
+      "evidence_depth": 0.525
+     },
+     "reason": "Fernand Pouillon's 1954–57 housing estate in Oued Koriche, with a monumental forum-like square (place des 200 colonnes) that is a landmark of modern architecture in Algiers.",
+     "rank": 9
+    },
+    {
      "place_id": "dz-algiers-place-el-kettani",
      "score": 0.8438,
      "components": {
@@ -2963,19 +2976,6 @@
       "evidence_depth": 0.525
      },
      "reason": "Redeveloped Bab El Oued seafront square with walking paths, play areas and sports fields, next to Qaâ Essour beach.",
-     "rank": 9
-    },
-    {
-     "place_id": "dz-algiers-sofitel-bar-oasis",
-     "score": 0.8321,
-     "components": {
-      "fit": 0.833,
-      "aesthetic": 0.667,
-      "aesthetic_basis": "scored",
-      "confidence": 1.0,
-      "evidence_depth": 0.825
-     },
-     "reason": "Art-deco hotel bar with picture windows over the Bay of Algiers and live piano during cocktail hour.",
      "rank": 10
     }
    ]
@@ -5208,7 +5208,7 @@
    "scope": "per_city_dynamic",
    "criteria": "Computed at request time: candidates with published hours that are open between now+30min and now+3h, in the user's city, plus events from events/ and nightlife/recurring-events.json happening tonight; ranked by the same score with fit = 0.6 + 0.2 late_close + 0.2 live_music/dj. Static list below is only the candidate pool (places with published hours).",
    "evidence_strength": "moderate",
-   "count": 164,
+   "count": 168,
    "candidate_place_ids": [
     "dz-algiers-sofitel-bar-oasis",
     "dz-algiers-sheraton-1001-nuits",
@@ -5261,6 +5261,10 @@
     "dz-algiers-aquapool-bar-marriott-bab-ezzouar",
     "dz-algiers-sos-pizza-eplf-bab-ezzouar",
     "dz-algiers-la-rose-bleue",
+    "dz-algiers-la-veranda",
+    "dz-algiers-el-mahroussa-el-madania",
+    "dz-algiers-salle-de-diner-ritage",
+    "dz-algiers-abdo-kebab-souidania",
     "dz-annaba-hugo-lounge-bar",
     "dz-annaba-al-pesto",
     "dz-annaba-feast",

@@ -1,0 +1,2258 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-c3",
+ "researcher_notes": "Wave 5 stream alg-c3: Douera, Baba Hassen, Khraicia, Saoula, El Marsa, Rouiba. Arabic-first sweep; the search engine returned few Algeria-relevant Arabic results. Coordinates are commune-level approximations unless stated. Low-confidence records rest on a single directory page.",
+ "records": [
+  {
+   "id": "dz-algiers-restaurant-basilico-douera",
+   "name": "Restaurant Basilico (Douéra)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Douera",
+   "address": null,
+   "location": {
+    "lat": 36.67,
+    "lng": 2.944,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizzeria"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Douéra rated 4.8 from 314 reviews on Restaurant Guru, the best-rated venue on the commune page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "price marker shown on Restaurant Guru; level not stated"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it closed until 17:30 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Douera",
+     "title": "Restaurantes en Douéra – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "Different from Pizzeria Basilico (Ben Aknoun) already in algiers.json. Existing catalogue has a \"Basilico Restaurant\" with city Algiers only; not a clear match, so existing_venue_id left null.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-rym-al-sham-douera",
+   "name": "ريم الشّام (Rym al-Sham, Douéra)",
+   "name_alt": {
+    "ar": "ريم الشّام"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Douera",
+   "address": null,
+   "location": {
+    "lat": 36.67,
+    "lng": 2.944,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Syrian restaurant listed on the Douéra Restaurant Guru page with 106 votes; adds Levantine food to the commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Douera",
+     "title": "Restaurantes en Douéra – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location",
+     "menu"
+    ]
+   },
+   "notes": "Existing catalogue has \"مطعم ريم الشام فرع 2\" with city Algiers only; branch location unknown, so not matched.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-mtam-alzaim-baba-hassen",
+   "name": "مطعم الزعيم (Al Zaim, Baba Hassen)",
+   "name_alt": {
+    "ar": "مطعم الزعيم"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baba Hassen",
+   "address": null,
+   "location": {
+    "lat": 36.696,
+    "lng": 2.974,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "syrian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "3af5b839-c5b0-4a59-becc-57267c923031",
+   "short_reason": "Syrian restaurant in Baba Hassen with 557 votes on Restaurant Guru, the most-reviewed venue on the commune page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it closed until 15:30 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baba-Hassen",
+     "title": "Restaurantes en Baba Hassen – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "RG rating 3.2. existing_venue_id set on exact Arabic name match in algiers-dining-venues-index (city Algiers).",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-mtam-abou-amine-baba-hassen",
+   "name": "مطعم أبو أمين (Abou Amine, Baba Hassen)",
+   "name_alt": {
+    "ar": "مطعم أبو أمين"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baba Hassen",
+   "address": null,
+   "location": {
+    "lat": 36.696,
+    "lng": 2.974,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Baba Hassen rated 3.6 from 91 votes on Restaurant Guru, with budget price markers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baba-Hassen",
+     "title": "Restaurantes en Baba Hassen – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-brosted-baba-hassen",
+   "name": "Brosted (Baba Hassen)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baba Hassen",
+   "address": null,
+   "location": {
+    "lat": 36.696,
+    "lng": 2.974,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "fried_chicken"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": "130feb82-9b46-439e-9deb-44ead51e7bc4",
+   "short_reason": "Budget restaurant in Baba Hassen rated 4.8 from 196 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it closed until 16:00 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baba-Hassen",
+     "title": "Restaurantes en Baba Hassen – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Name suggests broasted chicken; not confirmed. existing_venue_id set on name match \"Brosted\" (city Algiers) in catalogue; verify it is this branch.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-boulangerie-patisserie-le-sesame-baba-hassen",
+   "name": "Boulangerie Pâtisserie Le Sésame (Baba Hassen)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baba Hassen",
+   "address": null,
+   "location": {
+    "lat": 36.696,
+    "lng": 2.974,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "bakery"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": "ab0a6b7f-7dd2-45a4-baf8-b822f8321241",
+   "short_reason": "Bakery-pâtisserie in Baba Hassen rated 3.6 from 25 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baba-Hassen",
+     "title": "Restaurantes en Baba Hassen – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-khaimet-lamima-khraicia",
+   "name": "خيمة لميمة للمأكولات التقليدية (Khaimet Lamima)",
+   "name_alt": {
+    "ar": "خيمة لميمة للمأكولات التقليدية"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Khraicia",
+   "address": null,
+   "location": {
+    "lat": 36.675,
+    "lng": 2.993,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "traditional_algerian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional-food tent restaurant (khaima) in Khraïcia listed on Restaurant Guru, open until midnight on the day checked.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it open until 00:00 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Khraicia",
+     "title": "Restaurantes en Khraïcia – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "atmosphere": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "\"traditional food\" taken from the venue name"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "RG rating 2.7 from 24 votes; kept as the only traditional-cuisine listing in the commune.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-foret-de-saoula",
+   "name": "Forêt de Saoula",
+   "name_alt": {
+    "fr": "Forêt de Saoula",
+    "ar": "غابة السحاولة"
+   },
+   "record_type": "natural_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Saoula",
+   "address": null,
+   "location": {
+    "lat": 36.74133,
+    "lng": 3.03258,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [
+    "forest"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "30-hectare state forest in Saoula managed by the Algiers forest conservation service, with hedgehog, hare, rabbit and wild boar recorded.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true,
+    "walk": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.izeria.com/en/places/p-en5deus0/Foret_de_Saoula",
+     "title": "Forêt de Saoula – Izeria (text adapted from fr.wikipedia, fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "coordinates as given by Izeria (OSM-based map); the same page also calls the locality Hydra and gives a distance that does not fit Saoula, so treat as approximate"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "public access and facilities",
+     "exact location",
+     "whether a leisure area exists"
+    ]
+   },
+   "notes": "Regulated by decree 84-45 (1984) amended by decree 07-09 (2007) per the source. Visitor facilities not documented.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-machawi-cheikh-zakou-saoula",
+   "name": "Machawi Cheikh Zakou – مشاوي الشيخ زاكو",
+   "name_alt": {
+    "ar": "مشاوي الشيخ زاكو"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Saoula",
+   "address": null,
+   "location": {
+    "lat": 36.704,
+    "lng": 3.025,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant in Saoula with 187 votes on Restaurant Guru, the most-reviewed venue in the commune.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it closed until 16:00 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Saoula",
+     "title": "Restaurantes en Saoula – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "RG rating 2.7.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-bordj-tamentfoust",
+   "name": "Bordj Tamentfoust",
+   "name_alt": {
+    "fr": "Fort de Tamentfoust",
+    "ar": "برج تامنتفوست"
+   },
+   "record_type": "heritage_site",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.8,
+    "lng": 3.23,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "museum",
+    "fort"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Ottoman fort of 1661 at Tamentfoust, octagonal with a moat and drawbridge, turned into a history museum in 1999 with prehistoric, Roman and Islamic finds.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "photography",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://en.wikipedia.org/wiki/Bordj_Tamentfoust",
+     "title": "Bordj Tamentfoust – Wikipedia (fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://jguaa.journals.ekb.eg/article_3354.html?lang=en",
+     "title": "The defensive fortification in the city of Algiers in the Ottoman period: Tamentfoust tower – Journal of General Union of Arab Archaeologists (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "approximate: near Tamentfoust port, El Marsa; no coordinates on the page"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "history": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "entry fee",
+     "whether the museum is currently open",
+     "exact location"
+    ]
+   },
+   "notes": "Classified heritage 1967 (Ordinance 67-281). Restored 2002-2005; used for cultural events. Built partly with stone from Roman Rusguniae. Construction date contested (1661/1685/1722).",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ],
+   "aesthetic": {
+    "architecture": 2,
+    "distinctiveness": 2,
+    "basis": "Wikipedia description: octagonal stone fort, moat, drawbridge, 9 m walls with turrets"
+   }
+  },
+  {
+   "id": "dz-algiers-restaurant-le-must-el-marsa",
+   "name": "Restaurant Le Must (El Marsa)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in El Marsa rated 4.6 from 256 votes on Restaurant Guru, where a reviewer mentions eating while viewing the sea.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Restaurant Guru listed it as open 24 hours (unverified)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "view": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "from a user review snippet"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location",
+     "prices"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-fleur-d-eden-el-marsa",
+   "name": "Fleur D'Éden (El Marsa)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in El Marsa rated 4.6 from 71 votes on Restaurant Guru, with mid-range price markers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it open until 22:30 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-remal-restaurant-el-marsa",
+   "name": "Remal Restaurant (El Marsa)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in El Marsa rated 5 from 63 votes on Restaurant Guru, open until 00:30 on the day checked.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it open until 00:30 on the day fetched",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "late_close": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "single-day status on RG"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-babylone-el-marsa",
+   "name": "Babylone (El Marsa)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "mediterranean"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mediterranean restaurant in El Marsa rated 5 from 23 votes on Restaurant Guru, with budget price markers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$' marker on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-restaurant-porto-rico-el-marsa",
+   "name": "Restaurant Porto Rico (El Marsa)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in El Marsa with vegetarian options, rated 3.2 from 24 votes on Restaurant Guru and open until 23:30 on the day checked.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Restaurant Guru showed it open until 23:30 on the day fetched",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-aquasport-plage-privee-el-marsa",
+   "name": "Aquasport Plage Privée (El Marsa)",
+   "name_alt": {},
+   "record_type": "seasonal_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Marsa",
+   "address": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "restaurant",
+    "beach"
+   ],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Private-beach restaurant listing in El Marsa on Restaurant Guru; the name indicates a private beach with water sports.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-Marsa",
+     "title": "Restaurantes en El Marsa – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "beach-club category inferred from the name \"Plage Privée\""
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what it offers",
+     "season and hours",
+     "prices",
+     "exact location"
+    ]
+   },
+   "notes": "Only 9 votes on RG; category inferred from the name.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-bournissa-hotel-rouiba",
+   "name": "Bournissa Hotel",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Rouiba",
+   "address": "Impasse 19 Mars, Rouiba 16012",
+   "location": {
+    "lat": 36.738,
+    "lng": 3.281,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "terrace"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": "cb5c8817-8eb1-458e-a4fa-f272d67b6d74",
+   "short_reason": "Small hotel in Rouiba with a restaurant, snack bar and terrace, rated 9.2/10 from 32 external reviews on Hotels.com.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "terrace": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://in.hotels.com/ho2447419232/bournissa-hotel-algiers-algeria",
+     "title": "Bournissa Hotel – Hotels.com (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.booking.com/hotel/dz/bourbissa.html?aid=325542",
+     "title": "Hotel Bournissa – Booking.com (search result)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation; street address from Hotels.com"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "room prices",
+     "restaurant hours"
+    ]
+   },
+   "notes": "Property class 2.5 on Hotels.com; free on-site parking.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-hotel-amsterdam-rouiba",
+   "name": "Hotel Amsterdam (Rouiba)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Rouiba",
+   "address": "04 rue Rezig Ahmed, Rouiba 16012",
+   "location": {
+    "lat": 36.738,
+    "lng": 3.281,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [
+    "restaurant",
+    "pool"
+   ],
+   "purday_category": "hotel",
+   "existing_venue_id": "6ebbea0c-1b15-459c-9245-ce5348d8ee5c",
+   "short_reason": "Hotel in Rouiba listed by Expedia with two restaurants, two cafés and an indoor pool, rated 9.6/10 from 4 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "pool": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.com/Algiers-Hotels-HOTEL-AMSTERDAM.h44460321.Hotel-Information",
+     "title": "Hotel Amsterdam – Expedia (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://m.booking.com/hotel/dz/amsterdam.en-gb.html",
+     "title": "HOTEL AMSTERDAM – Booking.com (search result)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation; street address from Expedia"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "address": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "amenities": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "exact location",
+     "pool access for non-guests",
+     "room prices"
+    ]
+   },
+   "notes": "Property class 3 on Expedia; only 4 reviews.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-le-moulin-de-la-galette-rouiba",
+   "name": "Le Moulin de la Galette (Rouiba)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Rouiba",
+   "address": null,
+   "location": {
+    "lat": 36.738,
+    "lng": 3.281,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "french",
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Rouiba restaurant listed with French and pizza cuisine on Tripadvisor and as a dinner hall (salle dînatoire) with 62 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.tripadvisor.fr/Restaurants-g2012132-Rouiba_Algiers_Province.html",
+     "title": "Les meilleurs restaurants à Rouiba – Tripadvisor (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Rouiba",
+     "title": "Restaurantes en Rouiba – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location",
+     "whether it works mainly as an event hall"
+    ]
+   },
+   "notes": "TA: 5/5 from 1 review; RG: 3.0 from 62 votes.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c3: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}

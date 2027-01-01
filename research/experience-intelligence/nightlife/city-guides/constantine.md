@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/constantine.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-14 venues (1 high, 5 medium, 8 low confidence).
+15 venues (1 high, 5 medium, 9 low confidence).
 
 ## Venues
 
@@ -20,13 +20,14 @@ Generated 2026-12-31 from places/algeria/constantine.json and nightlife/recurrin
 | Cristal Pub | bar | El Khroub |  | unknown | low | unknown |
 | Dar Younes | nightclub | El Khroub |  | unknown | low | unknown |
 | Nirvana Night Club | nightclub | El Khroub |  | unknown | low | unknown |
+| Rahala Restaurant & Café Lounge | lounge | Hamma Bouziane |  | unknown | low | unknown |
 | Seven Eleven | lounge |  |  | unknown | low | unknown |
 | Zanqat Tabarna | bar |  |  | unknown | low | unknown |
 
 ## What still needs checking
 
-- opening hours (9 venues)
-- coordinates (9 venues)
+- opening hours (10 venues)
+- coordinates (10 venues)
 - address (8 venues)
 - whether it is operating (4 venues)
 - venue type (3 venues)

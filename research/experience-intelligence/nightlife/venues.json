@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-31",
  "note": "Index of permanent evening/nightlife venues. Full records live in places/algeria/{city}.json under the same id.",
- "count": 124,
+ "count": 129,
  "records": [
   {
    "id": "dz-algiers-sheraton-1001-nuits",
@@ -2618,6 +2618,65 @@
    ]
   },
   {
+   "id": "dz-algiers-aquasport-plage-privee-el-marsa",
+   "name": "Aquasport Plage Privée (El Marsa)",
+   "city": "algiers",
+   "neighbourhood": "El Marsa",
+   "primary_category": "beach_club",
+   "secondary_categories": [
+    "restaurant",
+    "beach"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 36.808,
+    "lng": 3.24,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "what it offers",
+    "season and hours",
+    "prices",
+    "exact location"
+   ],
+   "source_urls": [
+    "https://es.restaurantguru.com/El-Marsa"
+   ]
+  },
+  {
    "id": "dz-algiers-crystal-lounge",
    "name": "Crystal Lounge",
    "city": "algiers",
@@ -3743,6 +3802,173 @@
    ]
   },
   {
+   "id": "dz-annaba-bar-es-safir",
+   "name": "Bar es Safir",
+   "city": "annaba",
+   "neighbourhood": "Annaba",
+   "primary_category": "bar",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "serves",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "coordinates",
+    "operating status",
+    "live music claim in directory tips is unverified",
+    "opening hours"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/annaba/bar/bar-es-safir"
+   ]
+  },
+  {
+   "id": "dz-annaba-casa-del-rio",
+   "name": "Casa del Río",
+   "city": "annaba",
+   "neighbourhood": "Annaba",
+   "primary_category": "tea_room",
+   "secondary_categories": [
+    "shisha",
+    "fast_food"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "coordinates",
+    "address",
+    "operating status",
+    "opening hours"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/annaba/bar/bar-es-safir"
+   ]
+  },
+  {
+   "id": "dz-annaba-le-bamako-lounge",
+   "name": "Le Bamako",
+   "city": "annaba",
+   "neighbourhood": "Annaba",
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "coordinates",
+    "address",
+    "operating status",
+    "what it offers",
+    "opening hours"
+   ],
+   "source_urls": [
+    "https://evendo.com/locations/algeria/annaba/bar/bar-es-safir"
+   ]
+  },
+  {
    "id": "dz-bejaia-beau-rivage-night-club",
    "name": "Beau-Rivage Night Club",
    "city": "bejaia",
@@ -4838,6 +5064,64 @@
    ],
    "source_urls": [
     "https://evendo.com/locations/algeria/constantine/zouaghi/nightclub/chicha-club"
+   ]
+  },
+  {
+   "id": "dz-constantine-rahala-restaurant-cafe-lounge",
+   "name": "Rahala Restaurant & Café Lounge",
+   "city": "constantine",
+   "neighbourhood": "Hamma Bouziane",
+   "primary_category": "lounge",
+   "secondary_categories": [
+    "restaurant",
+    "cafe"
+   ],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "couples"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": null,
+    "lng": null,
+    "precision": "unknown"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "coordinates",
+    "operating status",
+    "what 'lounge' covers (shisha, music)",
+    "opening hours"
+   ],
+   "source_urls": [
+    "https://es.restaurantguru.com/Hamma-Bouziane"
    ]
   },
   {
