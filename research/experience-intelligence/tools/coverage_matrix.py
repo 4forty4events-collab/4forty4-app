@@ -22,7 +22,7 @@ logs = [json.loads(l) for f in glob.glob(P('research-log/*.jsonl')) for l in ope
 alog = [e for e in logs if (e.get('city') in (None, 'algiers'))]
 searched = collections.defaultdict(lambda: collections.Counter())
 for e in alog:
-    d = e.get('district') or ''
+    d = e.get('district') or e.get('commune') or ''
     c = commune({'name': d}) if d else None
     if c and (e.get('query') or e.get('query_or_url')): searched[c][e.get('lang', '?')] += 1
 M = {c: {"records": 0, "verified": 0, "by_group": collections.Counter(), "verified_by_group": collections.Counter()} for c in COMMUNES}

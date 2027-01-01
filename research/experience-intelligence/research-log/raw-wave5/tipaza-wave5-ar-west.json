@@ -1,0 +1,697 @@
+{
+ "city": "tipaza",
+ "city_name": "Tipaza",
+ "wilaya": "Tipaza",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-west",
+ "records": [
+  {
+   "id": "dz-tipaza-grand-arena-kolea",
+   "name": "Grand Arena",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Koléa",
+   "address": null,
+   "location": {
+    "lat": 36.6389,
+    "lng": 2.7686,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Koléa restaurant listed as open 24 hours on Restaurant Guru (3.0 from 72 votes); a late-night food option in the town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "groups"
+   ],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed as open 24 hours (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Kolea",
+     "title": "Top restaurants in Koléa - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tipaza-cafe-le-rond-point-kolea",
+   "name": "Café le Rond-Point",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Koléa",
+   "address": null,
+   "location": {
+    "lat": 36.6389,
+    "lng": 2.7686,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café-restaurant in Koléa listed as open 24 hours on Restaurant Guru (17 votes, budget).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed as open 24 hours (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Kolea",
+     "title": "Top restaurants in Koléa - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tipaza-le-joli-coin-kolea",
+   "name": "Le Joli Coin",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Koléa",
+   "address": null,
+   "location": {
+    "lat": 36.6389,
+    "lng": 2.7686,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mid-priced restaurant in Koléa with 29 votes on Restaurant Guru (2.9).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Kolea",
+     "title": "Top restaurants in Koléa - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tipaza-pasa-kunefe-kolea",
+   "name": "Paşa Künefe (كنافة باشا)",
+   "name_alt": {
+    "ar": "كنافة باشا"
+   },
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Koléa",
+   "address": null,
+   "location": {
+    "lat": 36.6389,
+    "lng": 2.7686,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "turkish",
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Turkish künefe and dessert house in Koléa listed on Restaurant Guru (17 votes), one of few Turkish dessert specialists found west of Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "couples"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Kolea",
+     "title": "Top restaurants in Koléa - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tipaza-330-food-hadjout",
+   "name": "330 Food",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Hadjout",
+   "address": null,
+   "location": {
+    "lat": 36.5136,
+    "lng": 2.4178,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant-pizzeria in Hadjout listed as open 24 hours on Restaurant Guru (46 votes), the town's most-reviewed eatery.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "evening",
+    "late_night"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed as open 24 hours (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Hadjout",
+     "title": "Top restaurants in Hadjout - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tipaza-barcelona-pizza-hadjout",
+   "name": "Barcelona Pizza",
+   "record_type": "permanent_venue",
+   "city": "tipaza",
+   "wilaya": "Tipaza",
+   "neighbourhood": "Hadjout",
+   "address": null,
+   "location": {
+    "lat": 36.5136,
+    "lng": 2.4178,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Hadjout, 3.3 from 30 votes on Restaurant Guru, budget.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Hadjout",
+     "title": "Top restaurants in Hadjout - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1655 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-a2",
+ "records": [
+  {
+   "id": "dz-algiers-moh-one-pizza-carree",
+   "name": "Moh One \"Pizza Carrée\"",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria known for square pizza in Sidi M'Hamed, rated 4.8/5 from 248 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Moh-One-pizza-carree-Sidi-MHamed",
+     "title": "Moh One \"Pizza Carrée\" – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-shawarma-al-arab",
+   "name": "Shawarma Al Arab",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Shawarma restaurant in Sidi M'Hamed, rated 4.8/5 from 426 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/SHAWARMA-AL-ARAB-Sidi-MHamed",
+     "title": "Shawarma Al Arab – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-yack-steak-house-dz",
+   "name": "YACK Steak House DZ",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Algerian steak house in Sidi M'Hamed, rated 4.8/5 from 126 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/YAK-Steak-House-DZ-Alger-Centre",
+     "title": "YACK Steak House DZ – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-restaurant-le-satisfait-chez-tonton",
+   "name": "Restaurant Le Satisfait Chez Tonton",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "7d0408cf-139b-41f0-9905-31d7e957461b",
+   "short_reason": "Algerian home-style restaurant in Sidi M'Hamed, rated 3.9/5 from 22 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $$$ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-le-satisfait-Chez-tonton-Sidi-MHamed",
+     "title": "Restaurant Le Satisfait Chez Tonton – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-chawarma-el-chem",
+   "name": "Chawarma El Chem",
+   "name_alt": {
+    "ar": "شاورما الشام"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Syrian shawarma restaurant in Sidi M'Hamed, rated 3.8/5 from 90 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/shawrma-alsham-Chawarma-El-Chem-Sidi-MHamed",
+     "title": "Chawarma El Chem – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-la-touche-food",
+   "name": "La Touche Food",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Casual restaurant in Sidi M'Hamed, rated 3.6/5 from 43 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/La-touche-food-Sidi-MHamed",
+     "title": "La Touche Food – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-le-centenaire",
+   "name": "Le Centenaire",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "b5a26336-010d-482a-9927-4e7b459c8e06",
+   "short_reason": "Restaurant in Sidi M'Hamed, rated 3.4/5 from 18 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $$ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Le-Centenaire-Sidi-MHamed",
+     "title": "Le Centenaire – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-restaurant-specialite-sardine",
+   "name": "Restaurant Spécialité Sardine",
+   "name_alt": {
+    "ar": "مطعم اختصاص سردين"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant specialising in sardines in Sidi M'Hamed, rated 3.3/5 from 25 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $$ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/mtam-akhtsas-srdyn-Sidi-MHamed",
+     "title": "Restaurant Spécialité Sardine – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-restaurant-cafeteria-badidou",
+   "name": "Restaurant Cafétéria Badidou",
+   "name_alt": {
+    "ar": "مطعم و كافتيريا باديدو"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "b90b3b5c-119e-4911-b8ed-daf6b666d908",
+   "short_reason": "Restaurant and cafeteria in Sidi M'Hamed, rated 3.1/5 from 21 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-Cafeteria-Badidoumtam-w-kaftyrya-badydw-Sidi-MHamed",
+     "title": "Restaurant Cafétéria Badidou – Restaurant Guru venue listing (linked from Sidi M'Hamed commune page; not fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-salon-de-the-bouchaib",
+   "name": "Salon de Thé Bouchaib",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": "e22afe60-39e8-4296-9b11-778aa39b4764",
+   "short_reason": "Tea room in Sidi M'Hamed, rated 3.8/5 from 244 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-pizzeria-restaurant-maestro-sidi-mhamed",
+   "name": "Pizzeria Restaurant Maestro",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "72a8e5aa-f46f-4ab1-8c73-c275f14334e5",
+   "short_reason": "Pizzeria with American-style menu in Sidi M'Hamed listed on Restaurant Guru (428 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. Different commune from the similarly named record in the city file (separate branch or namesake). (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-mega-pizza-sidi-mhamed",
+   "name": "Mega Pizza",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "d920aff6-59b2-427a-a1dd-d0e7d40f8c2c",
+   "short_reason": "Pizzeria in Sidi M'Hamed listed on Restaurant Guru (346 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. Different commune from the similarly named record in the city file (separate branch or namesake). (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-cuicha",
+   "name": "Cuicha",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Sidi M'Hamed, rated 3.6/5 from 92 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-restaurant-la-mer-mediterranee",
+   "name": "Restaurant La Mer Méditerranée",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "ec4dfb8e-81d0-41d6-840e-ef56af70c42f",
+   "short_reason": "Restaurant in Sidi M'Hamed listed on Restaurant Guru (25 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $$ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  },
+  {
+   "id": "dz-algiers-genevoise",
+   "name": "Genevoise",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Sidi M'Hamed",
+   "address": null,
+   "location": {
+    "lat": 36.7597,
+    "lng": 3.0561,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Snack and fast-food spot in Sidi M'Hamed, rated 2.9/5 from 51 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru price indicator $ of $$$$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Sidi-MHamed",
+     "title": "Restaurant Guru – Sidi M'Hamed commune listing (fetched 2027-01-01)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid (researcher inference), not the venue"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru Sidi M'Hamed commune listing; venue page not fetched. Coordinates are the commune centroid. (wave 5, stream alg-a2)"
+  }
+ ]
+}

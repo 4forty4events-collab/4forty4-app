@@ -1,0 +1,2404 @@
+{
+ "city": "tlemcen",
+ "city_name": "Tlemcen",
+ "wilaya": "Tlemcen",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-west",
+ "records": [
+  {
+   "id": "dz-tlemcen-cremerie-de-ghazaouet",
+   "name": "Crémerie de Ghazaouet",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "ice_cream"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Ice-cream and crémerie in the port town of Ghazaouet, rated 4.8 from about 600 reviews on Restaurant Guru, the most reviewed place in town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "young_children"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Rating and review count from Restaurant Guru listing, accessed 2027-01-01.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-lala-ghazouana",
+   "name": "Restaurant Lala Ghazouana",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood and Algerian restaurant in Ghazaouet, one of the better-reviewed tables in the fishing port (3.5 from 67 reviews on Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru shows $$$ (approximate)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-costa",
+   "name": "Restaurant Costa",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in Ghazaouet with around 50 reviews on Restaurant Guru (3.1).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-ami-dali",
+   "name": "Restaurant Ami Dali",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghazaouet listed on Restaurant Guru with 29 reviews (3.2).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-poissonnerie-msmka-ghazaouet",
+   "name": "Poissonnerie (مسمكة) Ghazaouet",
+   "name_alt": {
+    "ar": "مسمكة"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fishmonger-restaurant in Ghazaouet serving seafood, with 36 reviews on Restaurant Guru; fits the port town's fresh-fish tradition.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-perfecto",
+   "name": "Pizzeria Perfecto",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria in Ghazaouet (3.3 from 29 reviews on Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-la-paix",
+   "name": "Restaurant La Paix",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Mid-priced restaurant in Ghazaouet with 25 reviews on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-tarragona-ghazaouet",
+   "name": "Tarragona",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Ghazaouet",
+   "address": null,
+   "location": {
+    "lat": 35.0936,
+    "lng": -1.8606,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Ghazaouet listed on Restaurant Guru with 24 reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Ghazaouet/2",
+     "title": "Top restaurants in Ghazaouet - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-santorino-nedroma",
+   "name": "Santorino",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "italian"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Italian restaurant in Nedroma, the most voted table in the town on Restaurant Guru (8 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru shows $$$ (approximate)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-crazy",
+   "name": "Pizzeria Crazy",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Nedroma listed on Restaurant Guru (8 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-el-fath-nedroma",
+   "name": "Restaurant El Fath",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Nedroma listed on Restaurant Guru (7 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-tramezzino-nedroma",
+   "name": "Tramezzino",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café-snack in Nedroma listed on Restaurant Guru (8 votes, $$).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-cafe-bahdja-nedroma",
+   "name": "Café Bahdja",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Nedroma's town centre listed on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-le-diplomate-nedroma",
+   "name": "Le Diplomate pizzeria & cafétéria",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Nedroma",
+   "address": null,
+   "location": {
+    "lat": 35.0133,
+    "lng": -1.7481,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-cafeteria in Nedroma listed on Restaurant Guru (8 votes).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Nedroma",
+     "title": "Restaurantes en Nedroma - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-rais-maghnia",
+   "name": "Restaurant Rais (مطعم الرايس)",
+   "name_alt": {
+    "ar": "مطعم الرايس"
+   },
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Maghnia's best-known restaurant: rated 4.8 from about 700 votes on Restaurant Guru, with its own TikTok account welcoming diners from other wilayas.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "Restaurant Guru $$"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.tiktok.com/@restaurant.rais/video/7472464971247471878",
+     "title": "مطعم الرايس - TikTok (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether the two Restaurant Guru 'Rais' listings are one venue",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Phone shown in the venue's TikTok caption: 0774 19 10 11. Restaurant Guru also lists a 'Restaurant Rais' open 24 hours (109 votes), possibly the same or a second outlet.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-best-kebab-maghnia",
+   "name": "Best Kebab Maghnia",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Kebab restaurant in Maghnia rated 4.9 from about 200 votes on Restaurant Guru, one of the town's most-praised budget tables.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-restaurant-pecherie-el-bahia",
+   "name": "Restaurant Pêcherie El Bahia",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant (pêcherie) in Maghnia, 3.1 from 28 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-haouaca-restaurant-maghnia",
+   "name": "Haouaça Restaurant (Hawata)",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Barbecue restaurant in Maghnia with about 136 votes on Restaurant Guru (2.5) and a TikTok following; grill-house format.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Also appears on TikTok as 'Restaurant Hawata Maghnia' (https://www.tiktok.com/discover/restaurant-hawata-maghnia). Rating is modest.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-paradiso-twin-maghnia",
+   "name": "Pizzeria Paradiso Twin",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Maghnia with 42 votes on Restaurant Guru; TikTok users search it as Paradise/Twins restaurant Maghnia.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-pizzeria-tacology",
+   "name": "Pizzeria Tacology",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizza and tacos place in Maghnia rated 3.5 from 36 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-cafe-venezia-maghnia",
+   "name": "Café Venezia",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Maghnia listed on Restaurant Guru (2.9 from 25 votes, budget).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-tlemcen-chicha-club-ritadj-maghnia",
+   "name": "Chicha Club Ritadj",
+   "record_type": "permanent_venue",
+   "city": "tlemcen",
+   "wilaya": "Tlemcen",
+   "neighbourhood": "Maghnia",
+   "address": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "purday_category": "nightlife",
+   "existing_venue_id": null,
+   "short_reason": "Shisha venue in Maghnia listed on Restaurant Guru (9 votes); one of very few evening venues found for the town.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Maghnia",
+     "title": "Top restaurants in Maghnia - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "type of venue",
+     "current operation",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  }
+ ]
+}

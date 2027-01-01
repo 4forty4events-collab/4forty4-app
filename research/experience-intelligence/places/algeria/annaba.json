@@ -20149,6 +20149,801 @@
     ]
    },
    "notes": "OSM tags it amenity=bar; content of the Instagram account not readable. [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-annaba-hotel-touring-annaba",
+   "name": "Hotel Touring Annaba",
+   "name_alt": {
+    "ar": "فندق التورينغ"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.755,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel with its own Facebook page as \"Hotel Touring Annaba\"; an additional city stay option beyond the large chain hotels already catalogued.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "business"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Hotel-Touring-Annaba-100069960755219/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Hotel-Touring-Annaba-100069960755219/",
+     "title": "Hotel Touring Annaba - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "commune within Annaba agglomeration",
+     "operating status",
+     "rooms and prices",
+     "Arabic name"
+    ]
+   },
+   "notes": "Arabic name is a researcher transliteration. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-restaurant-abou-karam-annaba",
+   "name": "Restaurant Abou Karam Annaba",
+   "name_alt": {
+    "ar": "مطعم أبو كرم عنابة"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.755,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant with an official Facebook page \"مطعم أبو كرم عنابة\"; the name suggests Levantine/Syrian cooking, unconfirmed.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/AbouKaram.Restaurant.Annaba/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/AbouKaram.Restaurant.Annaba/",
+     "title": "مطعم أبو كرم عنابة - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "commune within Annaba agglomeration",
+     "hours",
+     "operating status"
+    ]
+   },
+   "notes": "Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-nassamat-seraidi-travel-ecofamily",
+   "name": "Nassamat Séraïdi Travel (EcoFamily)",
+   "name_alt": {
+    "ar": "نسمات سرايدي ترافل"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Seraïdi",
+   "address": null,
+   "location": {
+    "lat": 36.911,
+    "lng": 7.67,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "other",
+   "secondary_categories": [],
+   "purday_category": "travel",
+   "existing_venue_id": null,
+   "short_reason": "Local Seraïdi outfit with Facebook pages \"Nassamat Séraidi Travel\" and \"سرايدي ترافل EcoFamily\", apparently offering family eco-outings in the Edough hills.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "groups",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/nassamtseraidi3/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/Nassamat-S%C3%A9raidi-Travel-100082015143576/",
+     "title": "Nassamat Séraidi Travel - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/nassamtseraidi3/",
+     "title": "سرايدي ترافل EcoFamily - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "what outings are offered",
+     "prices",
+     "licensing as travel agency",
+     "whether still active"
+    ]
+   },
+   "notes": "Category inferred from page names only (travel/eco family). Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-mediterranean-garden-annaba",
+   "name": "Mediterranean Garden (Annaba)",
+   "name_alt": {
+    "ar": "الحديقة المتوسطية"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.755,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "garden",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Natural green space run by the national tourism development agency (ANDT) that An-Nasr described in 2021 as drawing Annaba families.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "garden": true,
+    "nature": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.annasronline.com/%D8%B1%D9%88%D8%A8%D9%88%D8%B1%D8%AA%D8%A7%D8%AC/173815-2021-03-25-09-23-31",
+     "title": "تُسيّرها الوكالة الوطنية للتنمية السياحية : الحديقة المتوسطية.. فضاء طبيعي رحب يستقطب العائلات العنابية - An-Nasr (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location and commune",
+     "hours and entry fee",
+     "current state (2021 report)"
+    ]
+   },
+   "notes": "Article page blocked to fetch; only the headline was read. Commune set to Annaba provisionally. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-esplanade-de-sidi-salem",
+   "name": "Esplanade de Sidi Salem",
+   "name_alt": {
+    "ar": "ساحة سيدي سالم"
+   },
+   "record_type": "permanent_venue",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "El Bouni",
+   "address": null,
+   "location": {
+    "lat": 36.861,
+    "lng": 7.715,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "waterfront",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Public square at Sidi Salem on the El Bouni seafront; An-Nasr reported its inauguration set for 1 June after works had sat finished and unused for three years.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "sunset",
+    "evening"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true,
+    "walk": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.annasronline.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/177565-3-440",
+     "title": "تدشيـن ساحـــة سيدي سالم بعنابـــة في الفــاتح جـــوان - An-Nasr (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "year of inauguration and whether it took place",
+     "facilities",
+     "current condition"
+    ]
+   },
+   "notes": "Headline only (article fetch blocked). Sits by the existing record Plage Sidi Salem. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-national-festival-of-urban-music-and-song-annaba",
+   "name": "National Festival of Urban Music and Song (Annaba)",
+   "name_alt": {
+    "fr": "Festival national de la musique et de la chanson urbaine",
+    "ar": "المهرجان الوطني للموسيقى والأغنية الحضرية"
+   },
+   "record_type": "recurring_event",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.755,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "live_music",
+    "andalusian",
+    "hawzi",
+    "malouf"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annaba's national festival of urban music: evening concerts of hawzi, Andalusian and malouf; Radio Algérie reported 18 artists for its 16th edition.",
+   "atmosphere": [
+    "traditional",
+    "festive"
+   ],
+   "music_entertainment": "Hawzi, Andalusian and malouf concerts",
+   "suitable_for": [
+    "families",
+    "couples",
+    "seniors",
+    "tourists"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/23858",
+     "title": "عنابة: 18 فنانا لتنشيط الطبعة الـ16 من المهرجان الوطني للموسيقى والأغنية الحضرية - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/ar/node/7485",
+     "title": "الحوزي والأندلسي والمالوف في افتتاح سهرات المهرجان الوطني للموسيقى والأغنية الحضرية بعنابة - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "dates of next edition",
+     "venue",
+     "ticketing",
+     "whether still held annually"
+    ]
+   },
+   "notes": "Radio Algérie headlines only (site blocks fetching). Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-annaba-national-festival-of-women-s-theatre-production-annaba",
+   "name": "National Festival of Women's Theatre Production (Annaba)",
+   "name_alt": {
+    "fr": "Festival national du théâtre féminin",
+    "ar": "المهرجان الثقافي الوطني للإنتاج المسرحي النسوي"
+   },
+   "record_type": "recurring_event",
+   "city": "annaba",
+   "wilaya": "Annaba",
+   "neighbourhood": "Annaba",
+   "address": null,
+   "location": {
+    "lat": 36.9,
+    "lng": 7.755,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "theatre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annual national festival of theatre made by women, hosted in Annaba; Radio Algérie covered its 6th edition and announced the 8th for late September.",
+   "atmosphere": [
+    "cultural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "students",
+    "couples"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "autumn"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/32706",
+     "title": "المهرجان الثقافي الوطني للإنتاج المسرحي النسوي: انطلاق الطبعة ال6 بعنابة - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://news.radioalgerie.dz/ar/node/91899",
+     "title": "عنابة تستقطب ثامن أعراس المسرح النسوي نهاية سبتمبر القادم - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact dates",
+     "venue (likely Annaba regional theatre, unconfirmed)",
+     "free or ticketed"
+    ]
+   },
+   "notes": "Wave 5 ar-east stream. [wave 5]"
   }
  ],
  "waves": [
@@ -20170,6 +20965,11 @@
    "wave": 4,
    "generated": "2026-12-31",
    "added": 3
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 7
   }
  ]
 }

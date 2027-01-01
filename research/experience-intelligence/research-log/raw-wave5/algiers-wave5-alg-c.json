@@ -1,0 +1,801 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-c",
+ "researcher_notes": "Wave 5 stream alg-c: south/west/east periphery communes of Algiers (Baraki, Birtouta, Tessala El Merdja, Ouled Chebel, Sidi Moussa, Mahelma, Rahmania, Souidania, Douera, Baba Hassen, Khraicia, Saoula, El Marsa, Rouiba). Arabic-first sweep. Low-confidence records rest on a single directory/search snippet.",
+ "records": [
+  {
+   "id": "dz-algiers-marina-restaurant-baraki",
+   "name": "Marina Restaurant (Baraki)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Neighbourhood restaurant in Baraki with a 3.4 rating from 54 Restaurant Guru reviews and mid-range prices.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-ricotta-baraki",
+   "name": "Ricotta (Baraki)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Baraki rated 3.3 from 56 Restaurant Guru reviews.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-al-nouri-chawaya-baraki",
+   "name": "Al Nouri Chawaya",
+   "name_alt": {
+    "fr": "Alnouri Chawaya",
+    "ar": "النوري الشواي"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill house (chawaya) in Baraki with 138 Restaurant Guru reviews, one of the most-reviewed eateries in the commune; a local spot for grilled meat.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "groups"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "'$$' on Restaurant Guru"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-oggi-pizza-baraki",
+   "name": "Oggi Pizza (Baraki)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Baraki branch of the Oggi pizza name, the most-reviewed eatery on Baraki's Restaurant Guru page (241 reviews, 3.4).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "students"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "relationship to Oggi Pizza El Biar",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Distinct from existing 'Oggi Pizza' record in El Biar; branch relationship unconfirmed.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-chicago-burger-baraki",
+   "name": "Chicago Burger (Baraki)",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Burger and pizza spot in Baraki, the highest-rated casual eatery on its Restaurant Guru page (3.8 from 37 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "students",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Catalogue has a 'Chicago burger' (fa82281a…) with city 'Algiers' only; not linked because branch is unclear.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-khaimet-bou-saada-baraki",
+   "name": "Khaimet Bou Saada",
+   "name_alt": {
+    "ar": "خيمة بوسعادة"
+   },
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "restaurant"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": "894ce2af-c911-4890-af39-2ea6f597cb1a",
+   "short_reason": "Café-restaurant in Baraki named after Bou Saâda's tent tradition, rated 3.7 on Restaurant Guru (20 reviews).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Baraki",
+     "title": "Restaurantes en Baraki – Restaurant Guru (commune page, fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "whether tent-style seating exists",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "dz-algiers-barkat-hotel-conferences",
+   "name": "Barkat Hotel & Conferences",
+   "name_alt": {},
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Baraki",
+   "address": null,
+   "location": {
+    "lat": 36.667,
+    "lng": 3.096,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "3.5-star business hotel in Baraki with a restaurant, conference centre and free parking, listed on Hotels.com and Expedia.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "families"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": "about USD 86/night on sample dates (Hotels.com)"
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://hotels.com/nh676849321483825152/hotels-in-baraki-algiers-algeria",
+     "title": "Hotels in Baraki – Hotels.com (fetched)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.expedia.co.uk/Algiers-Hotels-Barkat-Hotel-Conferences.h125114157.Hotel-Information",
+     "title": "Barkat Hotel & Conferences – Expedia (search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune-level approximation"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "address",
+     "restaurant opening to non-guests",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "A separate 2.5-star 'Barkat hôtel' listing also exists; relationship unclear.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "note": "stream alg-c: found in commune sweep",
+     "on": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}

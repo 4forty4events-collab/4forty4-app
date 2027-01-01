@@ -16303,6 +16303,1639 @@
     ]
    },
    "notes": "[wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-boumerdes-restaurant-thala-ouldoune",
+   "name": "Restaurant Thala Ouldoune",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "The top-rated restaurant in Dellys on Restaurant Guru: 4.8 from about 530 votes, mid-priced.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "couples"
+   ],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Restaurant Guru also lists 'Café Tala Oualdoun Mahchcha' (3.5, 107 votes), probably at the same site; Tala Ouldoune is a locality name. [wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-cafe-tala-oualdoun-mahchcha",
+   "name": "Café Tala Oualdoun Mahchcha",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Café in Dellys with about 107 votes on Restaurant Guru (3.5), apparently linked to the Tala Ouldoune restaurant.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-coquillage-dellys",
+   "name": "Coquillage",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Dellys restaurant rated 5 from 162 votes on Restaurant Guru; the name suggests shellfish and seafood in this fishing port.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "cuisine",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-restaurant-la-marina-dellys",
+   "name": "Restaurant La Marina",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Dellys, mid-priced, 16 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-fromagerie-trabzi-dellys",
+   "name": "Fromagerie Trabzi Dellys (أجبان و ألبان)",
+   "name_alt": {
+    "ar": "أجبان و ألبان ترابزي"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Dairy and cheese shop-eatery in Dellys (3.3 from 31 votes on Restaurant Guru), a local-produce stop.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-am-saad-sweets-dellys",
+   "name": "Am Saad Sweets (أم سعد)",
+   "name_alt": {
+    "ar": "أم سعد"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "patisserie",
+   "secondary_categories": [
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Cafeteria and Algerian desserts shop in Dellys, 4.0 from 33 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-restaurant-el-baraka-dellys",
+   "name": "Restaurant El Baraka",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget restaurant in Dellys, 3.7 from 21 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-restaurant-ach-el-baz-dellys",
+   "name": "Restaurant Ach-El-Baz",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Dellys restaurant with about 137 votes on Restaurant Guru (2.8); name suggests a grill house.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-la-casa-di-pizza-dellys",
+   "name": "La Casa Di Pizza",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Dellys",
+   "address": null,
+   "location": {
+    "lat": 36.9139,
+    "lng": 3.9142,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Budget pizzeria in Dellys listed as open 24 hours, rated 5 from 74 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed as open 24 hours (Restaurant Guru)",
+    "opening_days": null,
+    "late_close": true
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "late_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Delles",
+     "title": "Top restaurants in Dellys (Delles) - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-roi-du-poisson-boudouaou",
+   "name": "Roi du Poisson",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.7283,
+    "lng": 3.4098,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Seafood restaurant in Boudouaou, 3.4 from 14 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Top restaurants in Boudouaou - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-castle-food-plus-boudouaou",
+   "name": "Castle Food Plus",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.7283,
+    "lng": 3.4098,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "pizza"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria-restaurant in Boudouaou rated 5 from 48 votes on Restaurant Guru (marked new).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Top restaurants in Boudouaou - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-grillades-bakalem-boudouaou",
+   "name": "Grillades Bakalem",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.7283,
+    "lng": 3.4098,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "grill"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill house in Boudouaou with 30 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Top restaurants in Boudouaou - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    },
+    "price": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-twist-crepes-ice-cream-boudouaou",
+   "name": "TWIST Crêpes & Ice Cream",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boudouaou",
+   "address": null,
+   "location": {
+    "lat": 36.7283,
+    "lng": 3.4098,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "cafe",
+   "secondary_categories": [
+    "dessert"
+   ],
+   "purday_category": "cafe",
+   "existing_venue_id": null,
+   "short_reason": "Crêpe and ice-cream spot in Boudouaou (2.8 from 25 votes on Restaurant Guru).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://restaurantguru.com/Boudouaou",
+     "title": "Top restaurants in Boudouaou - Restaurant Guru (fetched)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-restaurant-amwaj-boumerdes",
+   "name": "Restaurant Amwaj (مطعم أمواج)",
+   "name_alt": {
+    "ar": "مطعم أمواج بومرداس"
+   },
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès",
+   "address": null,
+   "location": {
+    "lat": 36.7664,
+    "lng": 3.4772,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Boumerdès restaurant with its own Facebook page ('Amwaj' = waves); single-source find.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/restaurant.amwaj35/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/restaurant.amwaj35/",
+     "title": "مطعم أمواج بومرداس - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-boumerdes-el-walima-restaurant-boumerdes",
+   "name": "El Walima Restaurant Boumerdès",
+   "record_type": "permanent_venue",
+   "city": "boumerdes",
+   "wilaya": "Boumerdès",
+   "neighbourhood": "Boumerdès",
+   "address": null,
+   "location": {
+    "lat": 36.7664,
+    "lng": 3.4772,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Boumerdès with an Instagram account; single-source find.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/elwalima_restaurant_boumerdes/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/elwalima_restaurant_boumerdes/",
+     "title": "El walima restaurant Boumerdes - Instagram (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "address",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
   }
  ],
  "waves": [
@@ -16324,6 +17957,11 @@
    "wave": 4,
    "generated": "2026-12-31",
    "added": 4
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 15
   }
  ]
 }

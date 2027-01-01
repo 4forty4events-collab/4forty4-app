@@ -17974,6 +17974,350 @@
     ]
    },
    "notes": "[wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-tizi-ouzou-grande-traversee-de-l-ilot-de-tigzirt",
+   "name": "Grande traversée de l'îlot de Tigzirt",
+   "name_alt": {
+    "ar": "العبور الكبير لجزيرة تيقزيرت"
+   },
+   "record_type": "recurring_event",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Tigzirt",
+   "address": null,
+   "location": {
+    "lat": 36.889,
+    "lng": 4.123,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "open_water_swimming",
+    "sport_event"
+   ],
+   "purday_category": "sports",
+   "existing_venue_id": null,
+   "short_reason": "Open-water swim around the Tigzirt islet run by the Club du littoral de Tigzirt: a 1.9 km loop from the port beach plus a 1 km course for children and swimmers with specific needs, open to amateurs.",
+   "atmosphere": [
+    "sporty",
+    "seaside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends",
+    "families",
+    "teenagers"
+   ],
+   "time_of_day": [
+    "morning"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "sea": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://algerie-eco.com/2023/08/16/nage-en-eau-libre-1e-edition-de-la-grande-traversee-de-lilot-de-tigzirt-samedi/",
+     "title": "Nage en eau libre: 1re édition de la Grande traversée de l'îlot de Tigzirt - Algérie Eco, 16 Aug 2023",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aps.dz/ar/societe/147998-65",
+     "title": "تيزي وزو: مشاركة 65 سباحا في العبور الكبير لجزيرة تيقزيرت - APS (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether held every August since 2023",
+     "registration method and fee",
+     "date of next edition"
+    ]
+   },
+   "notes": "1st edition August 2023 (Algérie Eco); APS reports 65 swimmers (edition not read). Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-tizi-ouzou-fete-de-la-cerise-larbaa-nath-irathen",
+   "name": "Fête de la cerise (Larbaâ Nath Irathen)",
+   "name_alt": {
+    "ar": "عيد الكرز"
+   },
+   "record_type": "recurring_event",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Larbaâ Nath Irathen",
+   "address": null,
+   "location": {
+    "lat": 36.636,
+    "lng": 4.197,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "food_festival",
+    "local_products"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Cherry festival of Larbaâ Nath Irathen, held in early June with cherry and local-product sales (honey, basketry, carpets), talks and folk entertainment; 8th edition reported in 2013.",
+   "atmosphere": [
+    "festive",
+    "rural",
+    "traditional"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "spring",
+    "summer"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/larbaa-nath-irathen-la-cerise-festoie-mais-timidement/",
+     "title": "Larbaâ Nath Irathen: la cerise festoie mais timidement - Algérie360, 4 Jun 2013",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "whether held after 2013",
+     "dates",
+     "venue"
+    ]
+   },
+   "notes": "Only a 2013 report found; current status unknown. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-tizi-ouzou-centre-culturel-ahcene-mezani",
+   "name": "Centre culturel Ahcène-Mezani",
+   "name_alt": {
+    "ar": "المركز الثقافي أحسن مزاني"
+   },
+   "record_type": "permanent_venue",
+   "city": "tizi-ouzou",
+   "wilaya": "Tizi Ouzou",
+   "neighbourhood": "Larbaâ Nath Irathen",
+   "address": null,
+   "location": {
+    "lat": 36.636,
+    "lng": 4.197,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "theatre",
+   "secondary_categories": [
+    "cultural_centre"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Cultural centre of Larbaâ Nath Irathen that hosted the town's cherry festival with exhibitions and talks.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "students"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/larbaa-nath-irathen-la-cerise-festoie-mais-timidement/",
+     "title": "Larbaâ Nath Irathen: la cerise festoie mais timidement - Algérie360, 4 Jun 2013",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "current programme",
+     "hours",
+     "exact location",
+     "Arabic name (researcher transliteration)"
+    ]
+   },
+   "notes": "Category approximated as theatre/cultural centre. Wave 5 ar-east stream. [wave 5]"
   }
  ],
  "waves": [
@@ -17995,6 +18339,11 @@
    "wave": 4,
    "generated": "2026-12-31",
    "added": 2
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 3
   }
  ]
 }

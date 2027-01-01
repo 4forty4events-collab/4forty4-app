@@ -1,0 +1,114 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-west",
+ "records": [
+  {
+   "id": "dz-oran-grilled-arzew-chez-majid",
+   "name": "Grilled Arzew chez Majid",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Arzew",
+   "address": null,
+   "location": {
+    "lat": 35.8545,
+    "lng": -0.3105,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant in Arzew with its own Facebook page; single-source find, details unverified.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/people/Grilled-Arzew-chez-majid/61566717362505/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Grilled-Arzew-chez-majid/61566717362505/",
+     "title": "Grilled Arzew chez majid (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "price",
+     "current operation",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location is Arzew town centre as a placeholder; only the page title was seen.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  }
+ ]
+}

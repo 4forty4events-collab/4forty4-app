@@ -1,52 +1,53 @@
 {
  "generated": "2027-01-01",
- "unique_places": 3951,
+ "unique_places": 4111,
  "duplicates_marked": 8,
- "independently_verified": 776,
+ "independently_verified": 787,
  "by_confidence": {
-  "high": 215,
-  "medium": 994,
-  "low": 2742
+  "high": 216,
+  "medium": 1036,
+  "low": 2859
  },
  "possibly_closed": 28,
- "with_published_hours": 308,
+ "with_published_hours": 313,
  "with_hours_from_official_source": 63,
- "with_coordinates": 1421,
+ "with_coordinates": 1581,
  "with_exact_coordinates": 247,
  "with_sourced_price_dzd": 105,
  "with_website": 81,
- "with_social_link": 238,
+ "with_social_link": 247,
  "with_licensed_image": 0,
- "investigated_by_enrichment": 510,
+ "investigated_by_enrichment": 611,
  "enrichment_verdicts": {
   "enriched": 240,
   "not_found": 215,
   "closed": 5,
   "confirmed": 52,
+  "new_record": 101,
   "recategorised": 1
  },
  "by_city_group": {
   "algiers": {
    "nightlife": 51,
-   "cafes": 194,
-   "culture": 68,
-   "dining": 918,
-   "outdoors": 64,
+   "cafes": 201,
+   "culture": 73,
+   "dining": 985,
+   "outdoors": 66,
    "activities": 84,
-   "stays": 28
+   "stays": 31
   },
   "annaba": {
-   "culture": 17,
-   "outdoors": 28,
-   "activities": 30,
-   "stays": 18,
+   "culture": 19,
+   "outdoors": 30,
+   "activities": 31,
+   "stays": 19,
    "nightlife": 5,
-   "dining": 114,
+   "dining": 115,
    "cafes": 7
   },
   "bejaia": {
    "outdoors": 61,
-   "culture": 29,
+   "culture": 33,
    "stays": 23,
    "activities": 20,
    "dining": 143,
@@ -71,13 +72,13 @@
    "stays": 6,
    "nightlife": 1,
    "culture": 14,
-   "dining": 53,
-   "cafes": 12
+   "dining": 65,
+   "cafes": 15
   },
   "constantine": {
-   "culture": 30,
+   "culture": 32,
    "outdoors": 11,
-   "stays": 8,
+   "stays": 10,
    "nightlife": 14,
    "cafes": 59,
    "dining": 159,
@@ -90,7 +91,7 @@
    "stays": 2
   },
   "ghardaia": {
-   "culture": 20,
+   "culture": 32,
    "outdoors": 4,
    "stays": 26,
    "dining": 46,
@@ -105,7 +106,7 @@
   },
   "oran": {
    "nightlife": 31,
-   "dining": 333,
+   "dining": 336,
    "cafes": 94,
    "culture": 49,
    "outdoors": 38,
@@ -131,15 +132,15 @@
    "culture": 31,
    "outdoors": 42,
    "stays": 8,
-   "dining": 57,
-   "cafes": 10,
+   "dining": 61,
+   "cafes": 12,
    "activities": 10
   },
   "tizi-ouzou": {
    "outdoors": 34,
    "stays": 6,
    "activities": 18,
-   "culture": 30,
+   "culture": 33,
    "dining": 56,
    "cafes": 14,
    "nightlife": 2
@@ -148,16 +149,16 @@
    "culture": 41,
    "activities": 14,
    "outdoors": 22,
-   "nightlife": 7,
-   "dining": 62,
-   "cafes": 20,
+   "nightlife": 8,
+   "dining": 78,
+   "cafes": 25,
    "stays": 14
   }
  },
  "search_language_share": {
-  "fr": 462,
-  "en": 350,
-  "ar": 32
+  "fr": 478,
+  "en": 357,
+  "ar": 109
  },
  "outings": {
   "partially_verified": 107,

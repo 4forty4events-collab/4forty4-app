@@ -44132,6 +44132,488 @@
     ]
    },
    "notes": "Restaurant Guru Tichy list: 5 from 67 votes in \"Otros resultados\". [wave 4, other-dining] [wave 4]"
+  },
+  {
+   "id": "dz-bejaia-princess-palace-qasr-el-amira-aokas",
+   "name": "Princess Palace (Qasr El Amira), Aokas",
+   "name_alt": {
+    "fr": "Palais de la Princesse",
+    "ar": "قصر الأميرة"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": "Hill beside RN9, western entrance of Aokas",
+   "location": {
+    "lat": 36.637,
+    "lng": 5.246,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "cultural_centre",
+    "viewpoint",
+    "museum"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Late-19th-century hilltop residence at the western entrance of Aokas, restored as a youth cultural and tourism centre with a small regional-history museum, café, restaurant and gardens over the sea.",
+   "atmosphere": [
+    "historic",
+    "sea view",
+    "cultural"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "tourists",
+    "solo",
+    "photography",
+    "groups"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "mixed",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "sea": true,
+    "garden": true,
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D8%A9-%D8%A8%D8%A3%D9%88%D9%82%D8%A7%D8%B3-%D9%85%D9%86-%D8%B9%D8%B1%D8%A8%D9%88%D9%86-%D9%88%D9%81%D8%A7%D8%A1-%D8%A5%D9%84%D9%89",
+     "title": "قصر الأميرة بأوقاس… من عربون وفاء إلى ريفييرا بجاية - Echorouk, 16 Aug 2025",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entry rules for non-guests",
+     "official name of the youth centre",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Echorouk (Aug 2025): built 1870–1890, municipal property since 1986, once leased as a nightclub that closed; now restored with 120+ beds, 200-seat hall, library, café, restaurant, museum; hosted summer 2025 poetry, art and music evenings. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-bejaia-hanouz-bridge-chaabet-el-akhra",
+   "name": "Hanouz Bridge (Chaabet El Akhra)",
+   "name_alt": {
+    "fr": "Pont Hanouz",
+    "ar": "جسر حنوز"
+   },
+   "record_type": "heritage_site",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Kherrata",
+   "address": null,
+   "location": {
+    "lat": 36.493,
+    "lng": 5.277,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [
+    "memorial",
+    "gorge",
+    "bridge"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Seven-arch stone bridge of 1868 over the Kherrata gorges (Chaabet El Akhra), named for the Hanouz family killed there in May 1945; a place of memory on the Béjaïa–Sétif road.",
+   "atmosphere": [
+    "historic",
+    "solemn",
+    "gorge"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "solo",
+    "tourists",
+    "photography",
+    "students"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "view": true,
+    "nature": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/%D8%AC%D8%B3%D8%B1-%D8%AD%D9%86%D9%88%D8%B2-%D8%A8%D8%AE%D8%B1%D8%A7%D8%B7%D8%A9-%D8%AD%D9%8A%D9%86-%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AC%D8%B1-%D8%B4%D8%A7%D9%87%D8%AF%D8%A7-%D9%88%D8%A7",
+     "title": "جسر حنوز بخراطة... حين صار الحجر شاهدا والوادي مقبرة - Echorouk, 9 May 2026",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "whether a plaque or viewing point exists",
+     "safe stopping place on the road",
+     "exact coordinates"
+    ]
+   },
+   "notes": "Sits within the Kherrata gorges already in the city file (dz-bejaia-kherrata-gorges); kept as its own heritage record. Sensitive memorial: describe soberly. Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-bejaia-aokas-crafts-centre",
+   "name": "Aokas Crafts Centre",
+   "name_alt": {
+    "fr": "Centre de l'artisanat d'Aokas",
+    "ar": "مركز الصناعة التقليدية أوقاس"
+   },
+   "record_type": "permanent_venue",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Aokas",
+   "address": null,
+   "location": {
+    "lat": 36.637,
+    "lng": 5.246,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "market",
+   "secondary_categories": [
+    "crafts"
+   ],
+   "purday_category": "shopping",
+   "existing_venue_id": null,
+   "short_reason": "Traditional-crafts centre in Aokas with 22 sales shops, cited by Echorouk in 2026 among Béjaïa's tourism facilities; a place to buy local crafts on the coast road.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "tourists",
+    "families"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.echoroukonline.com/%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D9%81%D9%86%D8%AF%D9%82%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82",
+     "title": "مشاريع سياحية جديدة ووحدات فندقية في قلب بجاية - Echorouk, 14 Feb 2026",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "which shops are open",
+     "exact location",
+     "crafts on sale"
+    ]
+   },
+   "notes": "Wave 5 ar-east stream. [wave 5]"
+  },
+  {
+   "id": "dz-bejaia-festival-of-amazigh-poetry-bejaia",
+   "name": "Festival of Amazigh Poetry (Béjaïa)",
+   "name_alt": {
+    "fr": "Festival de la poésie amazighe",
+    "ar": "مهرجان الشعر الأمازيغي"
+   },
+   "record_type": "recurring_event",
+   "city": "bejaia",
+   "wilaya": "Béjaïa",
+   "neighbourhood": "Béjaïa",
+   "address": null,
+   "location": {
+    "lat": 36.755,
+    "lng": 5.084,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "poetry",
+    "culture"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Recurring festival of Amazigh poetry in Béjaïa; its 14th edition gathered about 130 poets from 20 wilayas.",
+   "atmosphere": [
+    "cultural",
+    "literary"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "students",
+    "solo",
+    "seniors"
+   ],
+   "time_of_day": [
+    "afternoon",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "art": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.awras.com/130-%d8%b4%d8%a7%d8%b9%d8%b1%d8%a7-%d9%85%d9%86-20-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%b7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d9%8014-%d9%84%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86/",
+     "title": "130 شاعرا من 20 ولاية في الطبعة الـ14 لمهرجان الشعر الأمازيغي - Awras (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://maghrebemergent.news/ar/بجاية-افتتاح-المهرجان-الـ-14-للشعر-الأ/",
+     "title": "بجاية : افتتاح المهرجان الـ 14 للشعر الأمازيغي - Maghreb Emergent (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "year of 14th edition",
+     "venue",
+     "whether held annually since",
+     "commune (headline says Béjaïa wilaya)"
+    ]
+   },
+   "notes": "Two headlines; articles not read. Wave 5 ar-east stream. [wave 5]"
   }
  ],
  "waves": [
@@ -44153,6 +44635,11 @@
    "wave": 4,
    "generated": "2026-12-31",
    "added": 7
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 4
   }
  ]
 }

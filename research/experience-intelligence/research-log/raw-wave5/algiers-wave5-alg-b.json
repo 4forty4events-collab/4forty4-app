@@ -1,0 +1,2969 @@
+{
+ "city": "algiers",
+ "city_name": "Algiers",
+ "wilaya": "Alger",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "alg-b",
+ "records": [
+  {
+   "id": "dz-algiers-restaurant-diagusto-haraoua",
+   "name": "Restaurant Diagusto",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Haraoua",
+   "address": null,
+   "location": {
+    "lat": 36.775,
+    "lng": 3.31,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "c9e60180-a767-48e5-ae28-21b1225b1df4",
+   "short_reason": "Restaurant and fast-food spot in Haraoua, rated 4.8/5 from 551 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-diagusto-Hraoua",
+     "title": "Restaurant Diagusto – Restaurant Guru venue listing (linked from Haraoua commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Hraoua",
+     "title": "Restaurantes en Haraoua – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-fetta-bella-reghaia",
+   "name": "Fetta Bella",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant and pizzeria in Reghaia, rated 4.7/5 from 116 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Fetta-Bella-Reghaia",
+     "title": "Fetta Bella – Restaurant Guru venue listing (linked from Reghaia commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Reghaia – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-rabah-chouay-reghaia",
+   "name": "Rabah El Chouay (رابح الشواي)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant (chouaya) in Reghaia, rated 4.3/5 from 122 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/rabh-alshway-Reghaia",
+     "title": "Rabah El Chouay (رابح الشواي) – Restaurant Guru venue listing (linked from Reghaia commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Reghaia – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue.",
+   "name_alt": {
+    "ar": "رابح الشواي"
+   }
+  },
+  {
+   "id": "dz-algiers-khaimet-ammi-kaddour-reghaia",
+   "name": "Khaimet Ammi Kaddour – traditional dishes (خيمة عمي قدور)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional Algerian food tent-restaurant in Reghaia, rated 3.1/5 from 59 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/khymh-amy-qdwr-llmakwlat-altqlydyh-alrghayh-Reghaia",
+     "title": "Khaimet Ammi Kaddour – traditional dishes (خيمة عمي قدور) – Restaurant Guru venue listing (linked from Reghaia commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Reghaia – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue.",
+   "name_alt": {
+    "ar": "خيمة عمي قدور للمأكولات التقليدية الرغاية"
+   }
+  },
+  {
+   "id": "dz-algiers-khadraoui-bennet-zman-reghaia",
+   "name": "Khadraoui – Bennet Zman (بنة زمان خضراوي)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Reghaia",
+   "address": null,
+   "location": {
+    "lat": 36.74,
+    "lng": 3.34,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Traditional \"bennet zman\" food spot in Réghaïa listed on Restaurant Guru (44 votes, no rating shown).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Khadraoui-bnh-zman-khdhrawy-Reghaia",
+     "title": "Khadraoui – Bennet Zman (بنة زمان خضراوي) – Restaurant Guru venue listing (linked from Reghaia commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Reghaia",
+     "title": "Restaurantes en Reghaia – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue.",
+   "name_alt": {
+    "ar": "بنة زمان خضراوي"
+   }
+  },
+  {
+   "id": "dz-algiers-al-jardino-ain-taya",
+   "name": "Al-Jardino Restaurant",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Ain Taya",
+   "address": null,
+   "location": {
+    "lat": 36.793,
+    "lng": 3.288,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "71b15473-cbfc-4362-b6cf-d8447ec5368a",
+   "short_reason": "Restaurant in Ain Taya, rated 4.8/5 from 731 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Al-Jardino-Restaurant-Ain-Taya",
+     "title": "Al-Jardino Restaurant – Restaurant Guru venue listing (linked from Ain Taya commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Ain-Taya",
+     "title": "Restaurantes en Ain Taya – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-arzata-pizza-dar-el-beida",
+   "name": "ARZATA Pizza",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.715,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Dar El Beida, rated 4.8/5 from 159 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/ARZATA-Pizza-Dar-El-Beida",
+     "title": "ARZATA Pizza – Restaurant Guru venue listing (linked from Dar El Beida commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beida – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-mim-restaurant-dar-el-beida",
+   "name": "MIM Restaurant",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.715,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "5e5bd37f-1f4a-41da-9df5-9fcd872f2d02",
+   "short_reason": "European/fusion restaurant in Dar El Beida, rated 4.8/5 from 424 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/MIM-Restaurant-Dar-El-Beida",
+     "title": "MIM Restaurant – Restaurant Guru venue listing (linked from Dar El Beida commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beida – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-pink-tacos-dar-el-beida",
+   "name": "Pink Tacos",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.715,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Tacos and pizza fast-casual spot in Dar El Beida, rated 4.8/5 from 1559 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Pink-tacos-Dar-El-Beida",
+     "title": "Pink Tacos – Restaurant Guru venue listing (linked from Dar El Beida commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beida – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-northeast-chinese-bbq-dar-el-beida",
+   "name": "Northeast Restaurant (东北烧烤)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.715,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Chinese northeastern barbecue restaurant in Dar El Beïda, rated 3.7/5 from 30 votes on Restaurant Guru; an unusual regional cuisine for Algiers.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/筋头巴脑-东北烧烤-Dar-El-Beida",
+     "title": "Northeast Restaurant (东北烧烤) – Restaurant Guru venue listing (linked from Dar El Beida commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beida – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-restaurant-best-night-2-dar-el-beida",
+   "name": "Restaurant Best Night 2",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Dar El Beida",
+   "address": null,
+   "location": {
+    "lat": 36.715,
+    "lng": 3.212,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Hotel restaurant (Best Night 2 hotel) in Dar El Beida, rated 3.7/5 from 14 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 3,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-Best-Night-2-Dar-El-Beida",
+     "title": "Restaurant Best Night 2 – Restaurant Guru venue listing (linked from Dar El Beida commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Dar-El-Beida",
+     "title": "Restaurantes en Dar El Beida – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-al-fakhama-les-eucalyptus",
+   "name": "Al Fakhama Restaurant",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Les Eucalyptus",
+   "address": null,
+   "location": {
+    "lat": 36.668,
+    "lng": 3.125,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Les Eucalyptus, rated 4.8/5 from 890 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 2,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Al-Fakhama-Restaurant-Les-Eucalyptus",
+     "title": "Al Fakhama Restaurant – Restaurant Guru venue listing (linked from Les Eucalyptus commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Les-Eucalyptus",
+     "title": "Restaurantes en Les Eucalyptus – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-mc-bel-fajitas-el-harrach",
+   "name": "Mc Bel – Le Roi de Fajitas",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Harrach",
+   "address": null,
+   "location": {
+    "lat": 36.716,
+    "lng": 3.135,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fajitas and fast-food spot in El Harrach, rated 4.8/5 from 751 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": 1,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Mc-Bel-Le-Roi-de-Fajitas-El-Harrach",
+     "title": "Mc Bel – Le Roi de Fajitas – Restaurant Guru venue listing (linked from El Harrach commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Harrach",
+     "title": "Restaurantes en El Harrach – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-bicycle-food-bourouba",
+   "name": "Bicycle Food",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bourouba",
+   "address": null,
+   "location": {
+    "lat": 36.718,
+    "lng": 3.108,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fast-food restaurant in Bourouba, rated 5.0/5 from 53 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Bicycle-food-Bourouba",
+     "title": "Bicycle Food – Restaurant Guru venue listing (linked from Bourouba commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Bourouba",
+     "title": "Restaurantes en Bourouba – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-pizza-original-ain-naadja",
+   "name": "Pizza Original Aïn Naâdja",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Djasr Kasentina, rated 4.8/5 from 67 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/pizza-original-Ain-naadja-Djasr-Kasentina",
+     "title": "Pizza Original Aïn Naâdja – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-restaurant-essalam-djasr-kasentina",
+   "name": "Restaurant Essalam (Djasr Kasentina)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Djasr Kasentina, rated 4.7/5 from 115 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-Essalam-Djasr-Kasentina",
+     "title": "Restaurant Essalam (Djasr Kasentina) – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-pizza-byblos-oven-djasr-kasentina",
+   "name": "Pizza Byblos Oven",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Oven pizzeria in Djasr Kasentina, rated 4.6/5 from 110 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Pizza-prinz-Djasr-Kasentina",
+     "title": "Pizza Byblos Oven – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-restaurant-le-berbere-djasr-kasentina",
+   "name": "Restaurant Le Berbère",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant (listed as new) in Djasr Kasentina, rated 4.8/5 from 32 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Restaurant-le-berbere-Djasr-Kasentina",
+     "title": "Restaurant Le Berbère – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-el-fuego-djasr-kasentina",
+   "name": "El Fuego (Djasr Kasentina)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Pizzeria in Djasr Kasentina, rated 4.5/5 from 105 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/El-fuego-Djasr-Kasentina",
+     "title": "El Fuego (Djasr Kasentina) – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-dar-el-bastilla-djasr-kasentina",
+   "name": "Dar El Bastilla",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Kitchen specialising in bastilla (pastilla) in Gué de Constantine, listed on Restaurant Guru with 40 votes.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "local_food": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Dar-el-bastilla-Djasr-Kasentina",
+     "title": "Dar El Bastilla – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-shooting-star-cafe-djasr-kasentina",
+   "name": "Shooting Star – Café Concert, Salon de Thé, Pizzeria",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Djasr Kasentina (Gué de Constantine)",
+   "address": null,
+   "location": {
+    "lat": 36.695,
+    "lng": 3.092,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "tea_room",
+   "secondary_categories": [],
+   "purday_category": "cafe",
+   "existing_venue_id": "8b0807c9-8264-426c-8fdf-b439352c47ed",
+   "short_reason": "Tea room and pizzeria in Gué de Constantine whose listing name calls it a \"café concert\"; no evidence of a regular music programme found.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Shooting-Star-Cafe-Concert-Salon-De-The-Pizzeria-Djasr-Kasentina",
+     "title": "Shooting Star – Café Concert, Salon de Thé, Pizzeria – Restaurant Guru venue listing (linked from Djasr Kasentina (Gué de Constantine) commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Djasr-Kasentina",
+     "title": "Restaurantes en Djasr Kasentina (Gué de Constantine) – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Name says \"Café Concert\"; live music is NOT verified — do not treat as a live-music venue. Seen on Restaurant Guru (wave 5, alg-b). Coordinates are commune centroid."
+  },
+  {
+   "id": "dz-algiers-king-of-burger-bachdjerrah",
+   "name": "King of Burger Bachdjerrah",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bachdjerrah",
+   "address": null,
+   "location": {
+    "lat": 36.726,
+    "lng": 3.113,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": "3411084d-0854-4cac-80c8-ad44a3de2299",
+   "short_reason": "Burger restaurant in Bachdjerrah, rated 4.8/5 from 424 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/KING-OF-BURGER-BACHJERRAH-Bachdjerah",
+     "title": "King of Burger Bachdjerrah – Restaurant Guru venue listing (linked from Bachdjerrah commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Bachdjerah",
+     "title": "Restaurantes en Bachdjerrah – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-fratello-bachdjerrah",
+   "name": "Fratello",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bachdjerrah",
+   "address": null,
+   "location": {
+    "lat": 36.726,
+    "lng": 3.113,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant in Bachdjerrah, rated 4.3/5 from 106 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Fratello-Bachdjerah",
+     "title": "Fratello – Restaurant Guru venue listing (linked from Bachdjerrah commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Bachdjerah",
+     "title": "Restaurantes en Bachdjerrah – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-resto-hout-bachdjerrah",
+   "name": "Resto Hout (حوت)",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Bachdjerrah",
+   "address": null,
+   "location": {
+    "lat": 36.726,
+    "lng": 3.113,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [
+    "seafood"
+   ],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Fish restaurant in Bachdjerrah, rated 3.1/5 from 117 votes on Restaurant Guru.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/Resto-hwt-Bachdjerah",
+     "title": "Resto Hout (حوت) – Restaurant Guru venue listing (linked from Bachdjerrah commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/Bachdjerah",
+     "title": "Restaurantes en Bachdjerrah – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue.",
+   "name_alt": {
+    "ar": "مطعم حوت"
+   }
+  },
+  {
+   "id": "dz-algiers-savor-lab-el-magharia",
+   "name": "Savor Lab",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Magharia",
+   "address": null,
+   "location": {
+    "lat": 36.734,
+    "lng": 3.108,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant with a sushi menu in El Magharia, listed on Restaurant Guru with 120 votes (no rating shown).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "midday",
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://es.restaurantguru.com/SAVOR-LAB-El-Magharia",
+     "title": "Savor Lab – Restaurant Guru venue listing (linked from El Magharia commune page)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://es.restaurantguru.com/El-Magharia",
+     "title": "Restaurantes en El Magharia – Restaurant Guru (commune listing)",
+     "type": "review_platform",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s2"
+     ],
+     "note": "commune centroid"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location (commune centroid only)",
+     "current operating status",
+     "prices"
+    ]
+   },
+   "notes": "Seen on Restaurant Guru commune listing (wave 5, alg-b); venue page not fetched. Coordinates are the commune centroid (researcher inference), not the venue."
+  },
+  {
+   "id": "dz-algiers-parc-oued-el-harrach-riverside",
+   "name": "Parc de l'Oued El Harrach",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "El Harrach",
+   "address": null,
+   "location": {
+    "lat": 36.7098,
+    "lng": 3.1187,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": null,
+   "short_reason": "Riverside park along the rehabilitated Oued El Harrach with children's play areas, a football pitch, picnic tables and walking paths.",
+   "atmosphere": [
+    "family",
+    "open-air",
+    "riverside"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "young_children",
+    "friends"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": "Listed as open 24 hours (aggregated listing)",
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "kids": true,
+    "walk": true,
+    "nature": true,
+    "play": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://airial.travel/attractions/algeria/el-harrach/parc-de-loued-el-harrach-algiers-NSG7CQRq",
+     "title": "Parc de l'Oued El Harrach Algiers – Airial (aggregated Google data)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://en.wikipedia.com/wiki/Oued_El_Harrach",
+     "title": "Oued El Harrach – Wikipedia (search result)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "location": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "hours": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "official opening hours",
+     "official name",
+     "facilities current state"
+    ]
+   },
+   "notes": "Airial page aggregates Google data: 4.4/5 from 33 reviews; Plus code P459+WF3. Part of the Oued El Harrach rehabilitation.",
+   "name_alt": {
+    "fr": "Parc de l'Oued El Harrach",
+    "ar": "حديقة وادي الحراش"
+   }
+  },
+  {
+   "id": "dz-algiers-ecoparc-oued-smar",
+   "name": "Écoparc d'Oued Smar",
+   "record_type": "permanent_venue",
+   "city": "algiers",
+   "wilaya": "Alger",
+   "neighbourhood": "Oued Smar",
+   "address": null,
+   "location": {
+    "lat": 36.705,
+    "lng": 3.165,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "nature_park",
+   "secondary_categories": [],
+   "purday_category": "outdoor",
+   "existing_venue_id": "878410b9-052f-4f3c-a7eb-8a5aa3001e44",
+   "short_reason": "Landscaped eco-park built on Algiers' former Oued Smar landfill, open to the public since 2025, with green spaces, paths and rest areas.",
+   "atmosphere": [
+    "green",
+    "calm",
+    "open-air"
+   ],
+   "music_entertainment": null,
+   "suitable_for": [
+    "families",
+    "friends",
+    "solo",
+    "photography"
+   ],
+   "time_of_day": [
+    "morning",
+    "afternoon",
+    "sunset"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": 0,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "walk": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.algerie360.com/de-decharge-geante-a-espace-verdoyant-le-pari-reussi-dalger-pour-lecoparc-doued-smar/",
+     "title": "De décharge géante à espace verdoyant : le pari réussi d'Alger pour l'écoparc d'Oued Smar – Algérie360 (3 Jan 2026)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://algerie-eco.com/2023/11/27/ouverture-prochaine-du-parc-de-oued-smar/",
+     "title": "Ouverture prochaine du Parc de Oued Smar – Algérie Eco (27 Nov 2023)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s3",
+     "url": "https://www.aps.dz/fr/algerie/sante-et-environnement/mupwl9vk-le-conseil-des-ministres-arabes-de-l-environnement-adopte-une-resolution-pour-tirer-parti-de-l-experience-de-l-algerie",
+     "title": "Ecopark de Oued Smar – APS (search result)",
+     "type": "government",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centroid; exact entrance unknown"
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "operating",
+    "needs_verification": [
+     "opening hours",
+     "entrance location",
+     "facilities (playgrounds, cafés)",
+     "entry fee"
+    ]
+   },
+   "notes": "Existing catalogue row \"Oued Smar's Urban Park\" taken as the same place (name+concept match). Distinct from the small Jardin public de Oued Smar already in algiers.json.",
+   "name_alt": {
+    "fr": "Écoparc d'Oued Smar",
+    "ar": "الحديقة البيئية لوادي السمار"
+   }
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Generated 2026-12-31 from places/algeria/tlemcen.json and nightlife/recurring-events.json. Confidence is per record; 'low' means check before recommending.
 
-7 venues (0 high, 5 medium, 2 low confidence).
+8 venues (0 high, 5 medium, 3 low confidence).
 
 ## Venues
 
@@ -13,6 +13,7 @@ Generated 2026-12-31 from places/algeria/tlemcen.json and nightlife/recurring-ev
 | Renaissance Tlemcen nightclub | nightclub |  |  | unknown | medium | unknown |
 | Renaissance Tlemcen poolside bar | bar | Lalla Setti |  | unknown | medium | seasonal |
 | Théâtre de Verdure (Tlemcen) | live_music |  |  | unknown | medium | seasonal |
+| Chicha Club Ritadj | lounge | Maghnia |  | unknown | low | unknown |
 | Chicha Les Jumeaux (Pomaria) | lounge | Pomaria |  | unknown | low | unknown |
 | Chicha Ritej Plus | lounge |  |  | unknown | low | unknown |
 

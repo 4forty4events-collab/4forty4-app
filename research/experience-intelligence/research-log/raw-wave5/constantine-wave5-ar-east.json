@@ -1,0 +1,468 @@
+{
+ "city": "constantine",
+ "city_name": "Constantine",
+ "wilaya": "Constantine",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-east",
+ "researcher_notes": "",
+ "records": [
+  {
+   "id": "dz-constantine-hotel-el-khayem",
+   "name": "Hotel El Khayem",
+   "name_alt": {
+    "ar": "فندق الخيام"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "El Khroub",
+   "address": null,
+   "location": {
+    "lat": 36.263,
+    "lng": 6.693,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel listed by Expedia and Hotels.com under El Khroub, Constantine; useful budget base south of the city near Ali Mendjeli.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.expedia.co.uk/El-Khroub-Hotels-Hotel-El-Khayem.h36166608.Hotel-Reviews",
+     "title": "Hotel El Khayem - Expedia (search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://uk.hotels.com/ho1158331456/hotel-el-khayem-constantine-algeria",
+     "title": "Hotel El Khayem - Hotels.com (search result)",
+     "type": "directory",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening status",
+     "rooms and restaurant",
+     "exact location",
+     "relation to Resto El Khayem Plus"
+    ]
+   },
+   "notes": "Possibly linked to the existing record Resto El Khayem Plus; not merged because the link is unconfirmed. Wave 5 ar-east stream."
+  },
+  {
+   "id": "dz-constantine-hotel-el-gariyoun",
+   "name": "Hôtel El Gariyoun",
+   "name_alt": {
+    "ar": "فندق القريون"
+   },
+   "record_type": "permanent_venue",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "El Khroub",
+   "address": null,
+   "location": {
+    "lat": 36.263,
+    "lng": 6.693,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "hotel",
+   "secondary_categories": [],
+   "purday_category": "hotel",
+   "existing_venue_id": null,
+   "short_reason": "Hotel in El Khroub with its own Facebook page titled \"فندق القريون الخروب قسنطينة\"; a stay option south of Constantine.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "business",
+    "tourists"
+   ],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%A8-%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9-100064776966627/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%A8-%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9-100064776966627/",
+     "title": "فندق القريون الخروب قسنطينة - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "official",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "Latin spelling of name",
+     "operating status",
+     "rooms, restaurant",
+     "exact location"
+    ]
+   },
+   "notes": "Latin transliteration of the name is the researcher's; only the Arabic name is sourced. Wave 5 ar-east stream."
+  },
+  {
+   "id": "dz-constantine-international-malouf-festival-constantine",
+   "name": "International Malouf Festival (Constantine)",
+   "name_alt": {
+    "fr": "Festival international du Malouf",
+    "ar": "المهرجان الثقافي الدولي للمالوف"
+   },
+   "record_type": "recurring_event",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": 36.365,
+    "lng": 6.6147,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "live_music",
+    "traditional_music"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Constantine's international festival of malouf, the city's Andalusian classical music; Radio Algérie reported the opening of its 12th edition.",
+   "atmosphere": [
+    "traditional",
+    "cultural"
+   ],
+   "music_entertainment": "Malouf (Andalusian classical) concerts",
+   "suitable_for": [
+    "couples",
+    "families",
+    "seniors",
+    "tourists",
+    "solo"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true,
+    "historic": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/56794",
+     "title": "افتتاح المهرجان الدولي الثقافي للمالوف في طبعته الـ12 بقسنطينة - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.aljazeera.net/culture/2015/10/26/%d9%82%d8%b3%d9%86%d8%b7%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d8%aa%d8%ad%d8%aa%d9%81%d9%8a-%d8%a8%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%89",
+     "title": "قسنطينة الجزائرية تحتفي بموسيقى المالوف - Al Jazeera, Oct 2015 (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "dates of next edition",
+     "venue(s)",
+     "whether held every year",
+     "ticketing"
+    ]
+   },
+   "notes": "Headlines only (Radio Algérie blocks fetching). Al Jazeera 2015 item on a malouf celebration in Constantine, likely the same festival. Wave 5 ar-east stream."
+  },
+  {
+   "id": "dz-constantine-international-inchad-festival-constantine",
+   "name": "International Inchad Festival (Constantine)",
+   "name_alt": {
+    "fr": "Festival international du Inchad",
+    "ar": "المهرجان الدولي للإنشاد"
+   },
+   "record_type": "recurring_event",
+   "city": "constantine",
+   "wilaya": "Constantine",
+   "neighbourhood": "Constantine",
+   "address": null,
+   "location": {
+    "lat": 36.365,
+    "lng": 6.6147,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "festival",
+   "secondary_categories": [
+    "live_music",
+    "religious_song"
+   ],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Annual festival of inchad (devotional song) in Constantine; Radio Algérie announced an 11th edition running 25–30 June.",
+   "atmosphere": [
+    "spiritual",
+    "traditional"
+   ],
+   "music_entertainment": "Inchad (devotional song) performances",
+   "suitable_for": [
+    "families",
+    "seniors"
+   ],
+   "time_of_day": [
+    "evening"
+   ],
+   "season": [
+    "summer"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "live_music": true
+   },
+   "aesthetic": {
+    "basis": "not assessed: no photo evidence reviewed"
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://news.radioalgerie.dz/ar/node/66525",
+     "title": "قسنطينة: الطبعة الـ11 للمهرجان الدولي للإنشاد من الـ25 إلى الـ30 جوان - Radio Algérie (search result)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "commune centre only; venue position not established"
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "year of the 11th edition",
+     "venue",
+     "whether still held"
+    ]
+   },
+   "notes": "Headline only. Wave 5 ar-east stream."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "city": "oran",
+ "city_name": "Oran",
+ "wilaya": "Oran",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-oran",
+ "records": [
+  {
+   "id": "dz-oran-bent-wahran",
+   "name": "Bent Wahran (بنة وهران)",
+   "name_alt": {
+    "ar": "بنة وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Oran restaurant with an Arabic-named Instagram account (restaurant.benetewahran); single-source find.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/restaurant.benetewahran/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/restaurant.benetewahran/",
+     "title": "بنة وهران (@restaurant.benetewahran) Instagram (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-centre placeholder; only the commune/area is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation",
+     "menu",
+     "cuisine"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-oran (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-oran-matam-wahran-oran-restaurant",
+   "name": "Oran Restaurant (مطعم وهران)",
+   "name_alt": {
+    "ar": "مطعم وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant with a bilingual Facebook page titled 'مطعم وهران - Oran Restaurant'; single-source find, address unknown.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%87%D8%B1%D8%A7%D9%86-Oran-Restaurant-61559480585048/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%87%D8%B1%D8%A7%D9%86-Oran-Restaurant-61559480585048/",
+     "title": "مطعم وهران - Oran Restaurant (Facebook, search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-centre placeholder; only the commune/area is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation",
+     "city confirmation"
+    ]
+   },
+   "notes": "Generic name; could not confirm that the page is in Oran city rather than named after it.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-oran (Arabic-first search)."
+    }
+   ]
+  }
+ ]
+}

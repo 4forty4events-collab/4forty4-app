@@ -1,0 +1,1308 @@
+{
+ "city": "ghardaia",
+ "city_name": "Ghardaïa",
+ "wilaya": "Ghardaïa",
+ "generated": "2027-01-01",
+ "wave": 5,
+ "stream": "ar-west",
+ "records": [
+  {
+   "id": "dz-ghardaia-old-maliki-mosque-guerrara",
+   "name": "Old Maliki Mosque of Guerrara (المسجد العتيق المالكي)",
+   "name_alt": {
+    "ar": "المسجد العتيق المالكي"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Guerrara",
+   "address": null,
+   "location": {
+    "lat": 32.7903,
+    "lng": 4.4939,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mosque in the west of Guerrara's ksar, founded around 1840; the Algerian Muslim Scouts were founded inside it and it served as a stop for Maghrebi Hajj pilgrims.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marefa.org/%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A9",
+     "title": "القرارة - المعرفة (fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Facts from Marefa (last edited 2009). Visiting rules for non-worshippers unknown.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-grand-mosque-guerrara",
+   "name": "Grand Mosque of Guerrara (المسجد الكبير)",
+   "name_alt": {
+    "ar": "المسجد الكبير القرارة"
+   },
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Guerrara",
+   "address": null,
+   "location": {
+    "lat": 32.7903,
+    "lng": 4.4939,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The Grand Mosque of the Guerrara ksar, where the reformist scholar Sheikh Mohamed Tahar Ben Amara Choushan taught; it keeps its own Facebook page.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "indoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.marefa.org/%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A9",
+     "title": "القرارة - المعرفة (fetched)",
+     "type": "wiki",
+     "accessed": "2027-01-01"
+    },
+    {
+     "id": "s2",
+     "url": "https://www.facebook.com/Mosque.elkabir/",
+     "title": "المسجد الكبير القرارة - Facebook (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "verified",
+     "source_ids": [
+      "s1",
+      "s2"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Religious site; visits by non-worshippers and photography rules in M'zab ksour are restricted, check locally.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-mausoleum-of-oukhira-el-atteuf",
+   "name": "Mausoleum of Oukhira",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Atteuf",
+   "address": null,
+   "location": {
+    "lat": 32.4738,
+    "lng": 3.753,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mausoleum east of El Atteuf across the wadi, beside an old cemetery; regarded as the surviving extension of the vanished Oukhira ksar.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location approximate (east bank of the wadi opposite El Atteuf).",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-ksar-talezdit-el-atteuf",
+   "name": "Ksar Talezdit ruins",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Atteuf",
+   "address": null,
+   "location": {
+    "lat": 32.44,
+    "lng": 3.79,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Hilltop ruins about 6 km south-east of El Atteuf where parts of the fort walls of an early M'zab ksar survive.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Approximate position from the guide's '6 km south-east'; no path or access information found.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-ksar-aoulaoual-el-atteuf",
+   "name": "Ksar Aoulaoual ruins",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Atteuf",
+   "address": null,
+   "location": {
+    "lat": 32.455,
+    "lng": 3.75,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Remains of an enclosure wall and guard tower about 2 km south of El Atteuf at the entrance to its palm grove.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-el-atteuf-dam",
+   "name": "El Atteuf dam and water-sharing system",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "El Atteuf",
+   "address": null,
+   "location": {
+    "lat": 32.468,
+    "lng": 3.742,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The large dam at El Atteuf is part of the M'zab valley's traditional rain-flood sharing network of barrages and canals run by water-keepers (oumana).",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true,
+    "nature": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Dam position approximate.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-mausoleum-cheikh-ba-dahmane-bounoura",
+   "name": "Mausoleum of Cheikh Bâ-Dahmane (Bounoura)",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.488,
+    "lng": 3.706,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Mausoleum on the outskirts of the Bounoura ksar, grouped with other mausoleums; part of the valley's open-air prayer and cemetery spaces.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-mausoleum-cheikh-ba-mhamed-beni-isguen",
+   "name": "Mausoleum of Cheikh Ba-Mhamed (Beni Isguen)",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.477,
+    "lng": 3.703,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Prayer complex of about 2,700 m² in the cemetery east of Beni Isguen, dedicated to a sheikh consulted for religious rulings.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Beni Isguen is in Bounoura commune.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-beni-isguen-rampart-bordj-ba-dahmane",
+   "name": "Beni Isguen rampart (1860) and Bordj Ba-Dahmane",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Bounoura",
+   "address": null,
+   "location": {
+    "lat": 32.4775,
+    "lng": 3.699,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Beni Isguen's 1860 enclosure wall, about 2.5 km long and 3 m high, with its East and West gates and the Ba-Dahmane tower; Bordj Boulila is already catalogued.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Walls can be seen from outside; entry to the ksar requires a local guide.",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-monument-anou-ouamane-melika",
+   "name": "Monument Anou-Ouamane (Melika)",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.4805,
+    "lng": 3.6835,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Roughly 14th-century monument south-west of the Melika ksar, restored for reuse.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-gates-of-melika",
+   "name": "Gates of Melika: Bab Amidoul and Bab Bentrache",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.4825,
+    "lng": 3.686,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "heritage",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "The two best-known gates in Melika's ramparts of fortified houses; Melika's souk sits unusually next to its old mosque.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-ghardaia-mausoleum-ammi-said",
+   "name": "Mausoleum of Ammi-Saïd",
+   "record_type": "heritage_site",
+   "city": "ghardaia",
+   "wilaya": "Ghardaïa",
+   "neighbourhood": "Ghardaïa",
+   "address": null,
+   "location": {
+    "lat": 32.489,
+    "lng": 3.68,
+    "precision": "approximate",
+    "source_id": "s1"
+   },
+   "primary_category": "religious_site",
+   "secondary_categories": [],
+   "purday_category": "culture",
+   "existing_venue_id": null,
+   "short_reason": "Two-part mausoleum east of the Ghardaïa ksar on the far bank of the wadi, once a teaching centre and seat of the Ammi-Saïd council.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [
+    "morning",
+    "afternoon"
+   ],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "outdoor",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {
+    "historic": true
+   },
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://openarchive.icomos.org/id/eprint/1390/1/MZAB_guide_LR.pdf",
+     "title": "Vallée du M'Zab - guide (ICOMOS open archive, fetched)",
+     "type": "publication",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ]
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "medium",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "visitor access",
+     "exact location",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  }
+ ]
+}

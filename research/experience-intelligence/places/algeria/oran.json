@@ -60151,6 +60151,323 @@
     ]
    },
    "notes": "Blog gives phone +213 796 59 99 94. May be the same name family as the Aïn El Turk 'Djawhara' club; kept separate because the addresses differ. [wave 4, night stream] [wave 4]"
+  },
+  {
+   "id": "dz-oran-grilled-arzew-chez-majid",
+   "name": "Grilled Arzew chez Majid",
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Arzew",
+   "address": null,
+   "location": {
+    "lat": 35.8545,
+    "lng": -0.3105,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Grill restaurant in Arzew with its own Facebook page; single-source find, details unverified.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/people/Grilled-Arzew-chez-majid/61566717362505/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/people/Grilled-Arzew-chez-majid/61566717362505/",
+     "title": "Grilled Arzew chez majid (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Town-centre placeholder; only the commune is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "menu",
+     "price",
+     "current operation",
+     "opening hours",
+     "exact location"
+    ]
+   },
+   "notes": "Location is Arzew town centre as a placeholder; only the page title was seen. [wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-west (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-oran-bent-wahran",
+   "name": "Bent Wahran (بنة وهران)",
+   "name_alt": {
+    "ar": "بنة وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Oran restaurant with an Arabic-named Instagram account (restaurant.benetewahran); single-source find.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": "https://www.instagram.com/restaurant.benetewahran/",
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.instagram.com/restaurant.benetewahran/",
+     "title": "بنة وهران (@restaurant.benetewahran) Instagram (search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-centre placeholder; only the commune/area is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation",
+     "menu",
+     "cuisine"
+    ]
+   },
+   "notes": "[wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-oran (Arabic-first search)."
+    }
+   ]
+  },
+  {
+   "id": "dz-oran-matam-wahran-oran-restaurant",
+   "name": "Oran Restaurant (مطعم وهران)",
+   "name_alt": {
+    "ar": "مطعم وهران"
+   },
+   "record_type": "permanent_venue",
+   "city": "oran",
+   "wilaya": "Oran",
+   "neighbourhood": "Oran",
+   "address": null,
+   "location": {
+    "lat": 35.6971,
+    "lng": -0.6308,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "primary_category": "restaurant",
+   "secondary_categories": [],
+   "purday_category": "restaurant",
+   "existing_venue_id": null,
+   "short_reason": "Restaurant with a bilingual Facebook page titled 'مطعم وهران - Oran Restaurant'; single-source find, address unknown.",
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [],
+   "time_of_day": [],
+   "season": [
+    "all_year"
+   ],
+   "indoor_outdoor": "unknown",
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "moments": {},
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%87%D8%B1%D8%A7%D9%86-Oran-Restaurant-61559480585048/",
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "images": [],
+   "sources": [
+    {
+     "id": "s1",
+     "url": "https://www.facebook.com/p/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%87%D8%B1%D8%A7%D9%86-Oran-Restaurant-61559480585048/",
+     "title": "مطعم وهران - Oran Restaurant (Facebook, search result)",
+     "type": "official_social",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "evidence": {
+    "existence": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "category": {
+     "status": "secondary",
+     "source_ids": [
+      "s1"
+     ]
+    },
+    "location": {
+     "status": "inference",
+     "source_ids": [
+      "s1"
+     ],
+     "note": "Commune-centre placeholder; only the commune/area is sourced."
+    }
+   },
+   "verification": {
+    "last_verified": "2027-01-01",
+    "confidence": "low",
+    "operating_status": "unknown",
+    "needs_verification": [
+     "opening hours",
+     "exact location",
+     "current operation",
+     "city confirmation"
+    ]
+   },
+   "notes": "Generic name; could not confirm that the page is in Oran city rather than named after it. [wave 5]",
+   "investigations": [
+    {
+     "wave": 5,
+     "verdict": "new_record",
+     "on": "2027-01-01",
+     "note": "Found by wave 5 stream ar-oran (Arabic-first search)."
+    }
+   ]
   }
  ],
  "waves": [
@@ -60172,6 +60489,16 @@
    "wave": 4,
    "generated": "2026-12-31",
    "added": 10
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 1
+  },
+  {
+   "wave": 5,
+   "generated": "2026-12-31",
+   "added": 2
   }
  ]
 }

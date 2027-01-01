@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-31",
  "note": "Index of permanent evening/nightlife venues. Full records live in places/algeria/{city}.json under the same id.",
- "count": 123,
+ "count": 124,
  "records": [
   {
    "id": "dz-algiers-sheraton-1001-nuits",
@@ -7668,6 +7668,61 @@
    ],
    "source_urls": [
     "https://www.hostelworld.com/blog/africa/algeria/tlemcen/"
+   ]
+  },
+  {
+   "id": "dz-tlemcen-chicha-club-ritadj-maghnia",
+   "name": "Chicha Club Ritadj",
+   "city": "tlemcen",
+   "neighbourhood": "Maghnia",
+   "primary_category": "lounge",
+   "secondary_categories": [],
+   "atmosphere": [],
+   "music_entertainment": null,
+   "suitable_for": [
+    "friends"
+   ],
+   "price": {
+    "level": null,
+    "min_dzd": null,
+    "max_dzd": null,
+    "note": null
+   },
+   "hours": {
+    "text": null,
+    "opening_days": null,
+    "late_close": null
+   },
+   "reservations": null,
+   "entry_requirements": null,
+   "dress_code": null,
+   "alcohol": "unknown",
+   "links": {
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "tiktok": null,
+    "maps": null,
+    "booking": null
+   },
+   "existing_venue_id": null,
+   "location": {
+    "lat": 34.8613,
+    "lng": -1.7306,
+    "precision": "city_centre",
+    "source_id": "s1"
+   },
+   "confidence": "low",
+   "operating_status": "unknown",
+   "last_verified": "2027-01-01",
+   "needs_verification": [
+    "type of venue",
+    "current operation",
+    "opening hours",
+    "exact location"
+   ],
+   "source_urls": [
+    "https://restaurantguru.com/Maghnia"
    ]
   },
   {
